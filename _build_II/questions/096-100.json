@@ -1,0 +1,512 @@
+{
+  "096": [
+    {
+      "q": "Bozor xodimlari ishni boshlashdan oldin nima qilishi kerak?",
+      "c": "qo'llarni sovun bilan yuvib, toza kiyim kiyishi kerak",
+      "w": [
+        "tirnoqlarni uzun qoldirib, sochlarni ochiq qoldirishi kerak",
+        "bozor ma'muriyatiga xabar berib, tibbiyot muassasasiga murojaat qilishi kerak",
+        "uzuk va sirg'a taqib, maxsus kiyimni to'g'nog'ich bilan qistirishi kerak"
+      ],
+      "x": "«ishni boshlashdan oldin qo'llarni sovun bilan yuvib, toza kiyim kiyish, sochlarni qalpoq va ro'mol tagiga yashirish»"
+    },
+    {
+      "q": "Isitma ko'tarilganda yoki boshqa kasallik belgilari paydo bo'lganda xodim qanday harakat qilishi kerak?",
+      "c": "bozor ma'muriyatiga xabar berib, tibbiyot muassasasiga murojaat qilishi kerak",
+      "w": [
+        "sanitariya daftarchasiga yozib, ishni boshlashi kerak",
+        "oshqozon-ichak kasalliklari alomatlarini yashirib, sanitariya minimumini topshirishi kerak",
+        "tibbiy daftarchani taqdim etib, ishni boshlashi kerak"
+      ],
+      "x": "«isitma ko'tarilganda, teri va oshqozon-ichak kasalliklari alomatlari hamda boshqa kasallik belgilari paydo bo'lganda bozor ma'muriyatiga xabar berib, maslahat va davolanish uchun tibbiyot muassasasiga murojaat qilish»"
+    },
+    {
+      "q": "Oziq-ovqat tarmog'i xodimlari tibbiy ko'rikdan qanday davriylikda o'tadi?",
+      "c": "yilda 2 marta",
+      "w": [
+        "har ikki yilda bir marta",
+        "har kuni bir marta",
+        "yilda 10 marta"
+      ],
+      "x": "«oziq-ovqat tarmog'i xodimlari ko'rikdan yilda 2 marta o'tadi»"
+    },
+    {
+      "q": "Xodimlar sanitariya minimumini qanday davriylikda topshiradi?",
+      "c": "har ikki yilda",
+      "w": [
+        "har kuni",
+        "har yilda",
+        "har besh yilda"
+      ],
+      "x": "«xodimlar har ikki yilda sanitariya minimumini topshiradi»"
+    },
+    {
+      "q": "Oshxona xodimlari har kuni kim tomonidan ko'rikdan o'tkaziladi?",
+      "c": "hamshira tomonidan",
+      "w": [
+        "sanitariya vrachi tomonidan",
+        "terapevt tomonidan",
+        "dermatovenerolog tomonidan"
+      ],
+      "x": "«Oshxona xodimlari har kuni hamshira tomonidan ko'rikdan o'tkaziladi»"
+    },
+    {
+      "q": "Oshxona xodimlarining har kungi ko'rigida nimalar tekshiriladi?",
+      "c": "tanasida kesilgan, yiringlagan, ko'kargan joylar va yuqori nafas yo'llarining kataral holati",
+      "w": [
+        "najas, RW uchun qon, gonokokklar va flyuorografiya bo'yicha laboratoriya tekshiruvlari natijalari",
+        "kasallik varaqalari, ishga chiqish tabellari va bakteriya tashuvchanlik natijalari",
+        "tirnoqlarning uzunligi, uzuk va sirg'a taqilganligi hamda xalat tozaligi"
+      ],
+      "x": "«tanasida kesilgan, yiringlagan, ko'kargan joylar va yuqori nafas yo'llarining kataral holati tekshirilib, jurnalga yoziladi»"
+    },
+    {
+      "q": "Maxsus kiyim va poyabzal qanday turlarga bo'linadi?",
+      "c": "sanitariya, ishlab chiqarish va rasmiy kiyimga",
+      "w": [
+        "sanitariya, maishiy va ishlab chiqarish kiyimiga",
+        "ishlab chiqarish, maxsus va uy kiyimiga",
+        "xalat, fartuk va yenglik kiyimiga"
+      ],
+      "x": "«Maxsus kiyim va poyabzal sanitariya, ishlab chiqarish va rasmiy kiyimga bo'linadi»"
+    },
+    {
+      "q": "Sanitariya kiyimlari qanday saqlanadi?",
+      "c": "ochiq holda, maishiy xonalardagi ilgichlar yoki ochiq shkaflarda",
+      "w": [
+        "yopiq holda, uy kiyimi bilan bir shkafda",
+        "ish joyida, xodimlarning shaxsiy buyumlari bilan birga",
+        "ochiq holda, to'g'nog'ich bilan qistirilib, ish joyida"
+      ],
+      "x": "«Sanitariya kiyimlari ochiq holda saqlanadi, ular uchun maishiy xonalarda ilgichlar yoki ochiq shkaflar va poyabzal qo'ygichlar jihozlanadi»"
+    },
+    {
+      "q": "Oziq-ovqat bo'limi xodimlariga ish vaqtida nima taqiqlanadi?",
+      "c": "uzuk va sirg'a taqish, ish joyida ovqatlanish va chekish",
+      "w": [
+        "ishga toza kiyim va poyabzalda kelish, tirnoqlarni qisqa olish",
+        "ish boshlashdan oldin qo'llarni tozalab yuvish va xalat kiyish",
+        "hojatxonadan chiqqandan keyin qo'llarni sovunlab yuvish"
+      ],
+      "x": "«ish vaqtida uzuk va sirg'a taqish, maxsus kiyimni to'g'nog'ich bilan qistirish, ish joyida ovqatlanish va chekish taqiqlanadi»"
+    },
+    {
+      "q": "Zaharlanish holatida infeksiya manbai bo'lgan shaxslar bilan qanday munosabatda bo'linadi?",
+      "c": "zudlik bilan ishdan chetlatiladi yoki oziq-ovqatga aloqasi bo'lmagan ishlarga o'tkaziladi",
+      "w": [
+        "ishdan chetlatilmaydi, har kuni hamshira ko'rigidan o'tkazilib, ishni davom ettiradi",
+        "sanitariya daftarchasiga yoziladi va bozor ma'muriyatiga topshirilib, ishni davom ettiradi",
+        "oziq-ovqatga aloqasi bo'lgan ishlarda qoldirilib, yilda 2 marta ko'rikdan o'tkaziladi"
+      ],
+      "x": "«zaharlanish holatida infeksiya manbai bo'lgan shaxslar zudlik bilan ishdan chetlatiladi yoki oziq-ovqatga aloqasi bo'lmagan ishlarga o'tkaziladi»"
+    }
+  ],
+  "097": [
+    {
+      "q": "Yorug'lik koeffitsienti (YoK) nimani ifodalaydi?",
+      "c": "deraza oynasi bilan yoritiladigan maydonning xona poli maydoniga nisbatini",
+      "w": [
+        "ichki va tashqi yoritilganlikning ochiq osmon sharoitida foizdagi nisbatini",
+        "deraza maydonining xona hajmiga nisbatini",
+        "yorug'lik zali maydonining deraza maydoniga nisbatini"
+      ],
+      "x": "«Yorug'lik koeffitsienti (YoK) ayni xonada deraza oynasi bilan yoritiladigan maydonning xona poli maydoniga nisbatidir»"
+    },
+    {
+      "q": "Yaxshi yoritilish uchun tushish burchagi qancha bo'lishi kerak?",
+      "c": "kamida 27°",
+      "w": [
+        "kamida 22°",
+        "kamida 36°",
+        "kamida 70°"
+      ],
+      "x": "«yaxshi yoritilish uchun u kamida 27° bo'lishi kerak»"
+    },
+    {
+      "q": "Tabiiy yorug'lik bilan loyihalanadigan operatsiya xonalari qaysi gorizontlarga qaratilishi kerak?",
+      "c": "shimoli-g'arb, shimol, shimoli-sharq gorizontlariga",
+      "w": [
+        "gorizontning 70–290° sektoriga qaratilgan gorizontlarga",
+        "yon devordagi derazalar va yorug'lik zallari gorizontlariga",
+        "insolyatsiya 22 martdan 22 sentabrgacha ta'minlanadigan gorizontlarga"
+      ],
+      "x": "«Tabiiy yorug'lik bilan loyihalanadigan operatsiya xonalari shimoliy gorizontlarga (shimoli-g'arb, shimol, shimoli-sharq) qaratilishi kerak»"
+    },
+    {
+      "q": "Binolarning joylashuvi 22 martdan 22 sentabrgacha insolyatsiyaning qanday davomiyligini ta'minlashi kerak?",
+      "c": "uzluksiz 3 soatlik davomiylikni",
+      "w": [
+        "uzluksiz 24 soatlik davomiylikni",
+        "uzluksiz 36 soatlik davomiylikni",
+        "uzluksiz 10 soatlik davomiylikni"
+      ],
+      "x": "«Binolarning joylashuvi va yo'nalishi 22 martdan 22 sentabrgacha insolyatsiyaning uzluksiz 3 soatlik davomiyligini ta'minlashi kerak»"
+    },
+    {
+      "q": "TYoK ni aniqlashda tashqi yoritilganlik qanday sharoitda o'lchanadi?",
+      "c": "ochiq osmon sharoitida tashqaridagi gorizontal yuzada",
+      "w": [
+        "xona ichida 3–4 ta gorizontal ish joyida",
+        "fotoelementga quyoshning to'g'ri nurlari tushadigan sharoitda",
+        "yorug'lik zallari orasidagi gorizontal yuzada"
+      ],
+      "x": "«TYoK xona ichidagi tabiiy yoritilganlikning (E_ichki) ochiq osmon sharoitida tashqaridagi gorizontal yuzadagi yoritilganlikka (E_tashqi) foizdagi nisbati»"
+    },
+    {
+      "q": "Danilyuk chizmalarida osmon nechta bo'lakka bo'linadi va har bir nur TYoK ning qancha foiziga to'g'ri keladi?",
+      "c": "10000 bo'lakka, har bir nur 0,01 foiz",
+      "w": [
+        "1000 bo'lakka, har bir nur 0,1 foiz",
+        "100 bo'lakka, har bir nur 1 foiz",
+        "10000 bo'lakka, har bir nur 0,1 foiz"
+      ],
+      "x": "«osmon yarim sfera sifatida 10000 bo'lakka bo'linib, har bir nur 0,01 foiz TYoK ga to'g'ri keladi»"
+    },
+    {
+      "q": "Kunduzgi palatalarda TYoK qancha bo'lishi kerak?",
+      "c": "0,5 foiz",
+      "w": [
+        "1,0 foiz",
+        "0,7 foiz",
+        "1,5 foiz"
+      ],
+      "x": "«fizioterapiya, massaj, suv bilan davolash va davolash vannalari xonalarida 0,7 foiz; kunduzgi palatalarda 0,5 foiz»"
+    },
+    {
+      "q": "Tibbiyot muassasalari yo'laklarida umumiy sun'iy yoritilganlik qancha bo'lishi kerak?",
+      "c": "yo'laklarda 150 lk",
+      "w": [
+        "yo'laklarda 75 lk",
+        "yo'laklarda 500 lk",
+        "yo'laklarda 200 lk"
+      ],
+      "x": "«tibbiyot muassasalari yo'laklari 150 lk»"
+    },
+    {
+      "q": "Palatalarda tungi yoritish yoritgichi qayerda bo'lishi kerak?",
+      "c": "eshik oldida polidan 30 sm balandlikda",
+      "w": [
+        "har bir koyka oldida pol ustidan 1,7 m balandlikda",
+        "shifokorlar ko'rik xonalarida devorga o'rnatilgan holda",
+        "bolalar va ruhiy kasalliklar bo'limlarida pol ustidan 1,7 m balandlikda"
+      ],
+      "x": "«shuningdek har bir palatada eshik oldida polidan 30 sm balandlikdagi tungi yoritish yoritgichi bo'lishi kerak»"
+    },
+    {
+      "q": "Ifloslangan oynalar yorug'lik o'tkazuvchanlikni qancha kamaytirishi mumkin?",
+      "c": "25–50 foizgacha",
+      "w": [
+        "20–25 foizgacha",
+        "0,7–1,5 foizgacha",
+        "3–4 foizgacha"
+      ],
+      "x": "«Ifloslangan oynalar yorug'lik o'tkazuvchanlikni 25–50 foizgacha kamaytirishi»"
+    }
+  ],
+  "098": [
+    {
+      "q": "Shovqin nima?",
+      "c": "turli chastotali, turli jadallikdagi va balandlikdagi tovushlarning tartibsiz majmuasi",
+      "w": [
+        "tashqi kuch ta'sirida tebranma harakatga kelgan havoning tartibli majmuasi",
+        "turli chastotali va bir xil jadallikdagi tovushlarning diskret majmuasi",
+        "eshitish a'zosi qabul qiladigan tebranishlarning bir soniyadagi soni"
+      ],
+      "x": "«Shovqin — turli chastotali, turli jadallikdagi va balandlikdagi tovushlarning tartibsiz majmuasidir»"
+    },
+    {
+      "q": "Inson qulog'i bir soniyada qaysi chastotadagi tebranishlarni tovush sifatida qabul qiladi?",
+      "c": "16 dan 20 000 Gts gacha",
+      "w": [
+        "20 dan 16 000 Gts gacha",
+        "500 dan 4000 Gts gacha",
+        "250 dan 8000 Gts gacha"
+      ],
+      "x": "«Inson qulog'i bir soniyada 16 dan 20 000 Gts gacha bo'lgan tebranishlarni tovush sifatida qabul qiladi»"
+    },
+    {
+      "q": "Tovush kuchi 100 marta oshirilsa, eshitish a'zosi qabul qiladigan balandlik necha marta ortadi?",
+      "c": "2 marta",
+      "w": [
+        "100 marta",
+        "10 marta",
+        "14 marta"
+      ],
+      "x": "«Tajribada tovush kuchi 100 marta oshirilsa, eshitish a'zosi qabul qiladigan balandlik 2 marta ortishi aniqlangan»"
+    },
+    {
+      "q": "Logarifmik shkalada eshitish bo'sag'asidan og'riq bo'sag'asigacha butun tovush diapazoni nechaga bo'lingan?",
+      "c": "14 bel yoki 140 dB",
+      "w": [
+        "16 bel yoki 140 dB",
+        "14 bel yoki 100 dB",
+        "8 bel yoki 80 dB"
+      ],
+      "x": "«butun tovush diapazoni eshitish bo'sag'asidan og'riq bo'sag'asigacha 14 bel yoki 140 dB ga bo'lingan»"
+    },
+    {
+      "q": "Spektrning tavsifiga ko'ra shovqin qanday turlarga bo'linadi?",
+      "c": "keng yo'lli va tonli tor yo'lli",
+      "w": [
+        "doimiy va doimiy bo'lmagan",
+        "tebranuvchi va uzilib turuvchi",
+        "tebranuvchi va tonli tor yo'lli"
+      ],
+      "x": "«Spektrning tavsifiga ko'ra shovqin keng yo'lli (bir oktavadan keng uzluksiz spektrli) va tonli tor yo'lli (spektrida bir oktavadan kichik, uzuq-yuluq diskret tonlar bo'lgan) turlarga bo'linadi»"
+    },
+    {
+      "q": "Impulsli shovqin qanday tavsiflanadi?",
+      "c": "davomiyligi 1 soniyadan kam bo'lmagan bir yoki bir necha tovushdan iborat",
+      "w": [
+        "daraja vaqt davomida to'xtovsiz o'zgaradigan va 5 dBA dan ko'p farq qiladigan",
+        "daraja pog'onali bo'lib, doimiy daraja 1 soniya va undan ko'p saqlanadigan",
+        "spektrida bir oktavadan kichik, uzuq-yuluq diskret tonlari bo'lgan"
+      ],
+      "x": "«impulsli (davomiyligi 1 soniyadan kam bo'lmagan bir yoki bir necha tovushdan iborat)»"
+    },
+    {
+      "q": "Shovqin ish zonasining kamida nechta nuqtasida o'lchanadi?",
+      "c": "kamida 3 nuqtasida",
+      "w": [
+        "kamida 5 nuqtasida",
+        "kamida 1 nuqtasida",
+        "kamida 10 nuqtasida"
+      ],
+      "x": "«ish zonasining kamida 3 nuqtasida o'tkaziladi»"
+    },
+    {
+      "q": "Shovqin o'lchashda mikrofon qanday balandlikda o'rnatiladi?",
+      "c": "1,5 m balandlikda",
+      "w": [
+        "0,5 m balandlikda",
+        "1 m balandlikda",
+        "30 sm balandlikda"
+      ],
+      "x": "«Mikrofon 1,5 m balandlikda va mashinalardan 0,5–1 m masofada»"
+    },
+    {
+      "q": "Ishlab chiqarish korxonalarining doimiy ish joylarida shovqinning umumiy va ekvivalent darajasi qancha dan oshmasligi lozim?",
+      "c": "80 dBA dan oshmasligi lozim",
+      "w": [
+        "50 dBA dan oshmasligi lozim",
+        "90 dBA dan oshmasligi lozim",
+        "120 dBA dan oshmasligi lozim"
+      ],
+      "x": "«ishlab chiqarish korxonalarining doimiy ish joylarida va korxona ichki hududida 80 dBA dan oshmasligi lozim»"
+    },
+    {
+      "q": "Eshitish bo'sag'asi 15 dB dan oshmasa va shovqin to'xtagandan keyin 3 daqiqagacha tiklansa, bu qanday holat?",
+      "c": "adaptatsiya",
+      "w": [
+        "eshitish analizatorining charchashi",
+        "og'ir quloqlik",
+        "shovqin kasalligi"
+      ],
+      "x": "«Eshitish bo'sag'asi 15 dB dan oshmasa va shovqin to'xtagandan keyin 3 daqiqagacha tiklansa — adaptatsiya»"
+    }
+  ],
+  "099": [
+    {
+      "q": "Qo'rg'oshin bilan ishlaganda qo'l yuvish joylarida qanday eritma bo'lishi kerak?",
+      "c": "1 foizli xlorid kislota eritmasi",
+      "w": [
+        "5 foizli xlorid kislota eritmasi",
+        "temir (III) xlorid eritmasi",
+        "1 foizli marganetsovka eritmasi"
+      ],
+      "x": "«qo'l yuvish joylarida 1 foizli xlorid kislota eritmasi bo'lishi»"
+    },
+    {
+      "q": "Qo'rg'oshin bilan ishlaganda mahalliy havo so'ruvchi ventilyatsiya yuzasini qanday davriylikda tozalash kerak?",
+      "c": "oyiga bir marta",
+      "w": [
+        "yilda bir marta",
+        "ikki yilda bir marta",
+        "24 soat davomida"
+      ],
+      "x": "«mahalliy havo so'ruvchi ventilyatsiya yuzasini oyiga bir marta tozalash»"
+    },
+    {
+      "q": "Qo'rg'oshin bilan ishlovchilarni davriy tibbiy ko'rikdan o'tkazishda qaysi mutaxassislar ishtirok etadi?",
+      "c": "terapevt va nevropatolog",
+      "w": [
+        "stomatolog va ginekolog",
+        "psixiatr va dermatolog",
+        "stomatolog va psixiatr"
+      ],
+      "x": "«Qo'rg'oshin bilan ishlovchilarni davriy tibbiy ko'rikdan o'tkazishda terapevt va nevropatolog ishtirok etadi»"
+    },
+    {
+      "q": "Simob bilan ishlaydigan xonalarda ish joyi harorati qancha dan oshmasligi kerak?",
+      "c": "18 °C dan oshmasligi",
+      "w": [
+        "24 °C dan oshmasligi",
+        "28 °C dan oshmasligi",
+        "12 °C dan oshmasligi"
+      ],
+      "x": "«ish joyi harorati 18 °C dan oshmasligi, mahalliy so'rish shkafida havo tezligi kamida 1,5 m/s bo'lishi kerak»"
+    },
+    {
+      "q": "Simob tasodifan to'kilganda xonada qanday ishlov o'tkazish zarur?",
+      "c": "demerkurizatsiya qilish",
+      "w": [
+        "germetizatsiya qilish",
+        "mexanizatsiya qilish",
+        "ventilyatsiya qilish"
+      ],
+      "x": "«xonani demerkurizatsiya qilish zarur»"
+    },
+    {
+      "q": "Sanitariya maorifi nimaga qaratilgan?",
+      "c": "aholiga sanitariya bilimlarini singdirish va kasalliklarning oldini olishga o'rgatishga",
+      "w": [
+        "xodimlarni maxsus kiyim va shaxsiy himoya vositalari bilan ta'minlashga",
+        "havodagi zaharli moddalar miqdorini nazorat qilish va tahlil qilishga",
+        "xonalarni tozalash va maishiy xonalarning doimiy ishlashini ta'minlashga"
+      ],
+      "x": "«Sanitariya maorifi aholiga sanitariya bilimlarini singdirish, sog'liqni saqlash choralarini ko'rishga va kasalliklarning oldini olishga o'rgatish»"
+    },
+    {
+      "q": "Sanitariya maorifida qaysi uslublar farqlanadi?",
+      "c": "og'zaki, bosma, ko'rgazmali va aralash",
+      "w": [
+        "og'zaki, matbuot, plakat va statsionar",
+        "statsionar, ko'chma, bosma va aralash",
+        "ma'ruza, suhbat, munozara va konferensiya"
+      ],
+      "x": "«og'zaki, bosma, ko'rgazmali va aralash uslublar farqlanadi»"
+    },
+    {
+      "q": "Shifokor yoki tibbiyot hamshirasi o'tkazadigan suhbat odatda qancha davom etadi?",
+      "c": "20 daqiqagacha",
+      "w": [
+        "25 daqiqagacha",
+        "30 daqiqagacha",
+        "25–30 kishigacha"
+      ],
+      "x": "«odatda 20 daqiqagacha davom etadi»"
+    },
+    {
+      "q": "Shifokorlar va o'rta tibbiyot xodimlari sanitariya-oqartuv ishlari bilan qancha vaqt shug'ullanadi?",
+      "c": "oyiga 4 soat",
+      "w": [
+        "oyiga 20 soat",
+        "oyiga 25 soat",
+        "oyiga 30 soat"
+      ],
+      "x": "«Shifokorlar va o'rta tibbiyot xodimlari oyiga 4 soat sanitariya-oqartuv ishlari bilan shug'ullanadi»"
+    },
+    {
+      "q": "Ko'rgazmalar qanday turlarga bo'linadi?",
+      "c": "statsionar va ko'chma",
+      "w": [
+        "og'zaki va bosma",
+        "ilmiy va hammabop",
+        "guruhli va shaxsiy"
+      ],
+      "x": "«Ko'rgazmalar statsionar (sanitariya maorifi uylari, tibbiyot muassasalarida) yoki ko'chma (vagon-ko'rgazma, santarg'ibot avtomobili, yig'ma-ko'chma) bo'lishi mumkin»"
+    }
+  ],
+  "100": [
+    {
+      "q": "Ish beruvchi tibbiy ko'rikdan o'tishi shart bo'lgan xodimlarning lavozim bo'yicha kontingentini qachongacha aniqlaydi?",
+      "c": "har kalendar yilning 1-dekabrigacha",
+      "w": [
+        "mavsum boshlanishidan oldin",
+        "mehnat shartnomasi tuzilayotganda",
+        "ko'rik kalendar rejasi tuzilgandan keyin"
+      ],
+      "x": "«har kalendar yilning 1-dekabrigacha tashkilotdagi tibbiy ko'rikdan o'tkazilishi shart bo'lgan xodimlarning lavozim bo'yicha kontingentini aniqlaydi»"
+    },
+    {
+      "q": "Ish beruvchi kontingentni kim bilan birgalikda aniqlaydi?",
+      "c": "hududiy davlat sanitariya-epidemiologiya nazorati markazlari va kasaba uyushmasi qo'mitasi bilan birgalikda",
+      "w": [
+        "davolash-profilaktika muassasasi va tibbiy komissiya a'zolari bilan birgalikda ko'rik o'tkazuvchi",
+        "mehnat gigiyenasi shifokori va xodimlar bo'limi hamda pedagoglar bilan birgalikda",
+        "Sog'liqni saqlash vazirligi va ko'rikni o'tkazuvchi muassasa rahbari bilan birgalikda"
+      ],
+      "x": "«Ish beruvchi hududiy davlat sanitariya-epidemiologiya nazorati markazlari va tashkilotning kasaba uyushmasi qo'mitasi bilan birgalikda»"
+    },
+    {
+      "q": "Tibbiy ko'rikka taqdim etiladigan xodimlar ro'yxatida qaysi ma'lumotlar bo'ladi?",
+      "c": "tashkilot nomi, xodimning kasbi, sex yoki bo'linma nomi, xavfli va zararli omillar hamda ish staji",
+      "w": [
+        "xodimning pasporti, ambulator tibbiy karta shakli, sex yoki bo'linma nomi hamda ish haqi",
+        "tashkilot nomi, ko'rik muddatlari, laboratoriya tekshiruvlari, tibbiy monelliklar hamda ish haqi",
+        "xodimning kasbi, yo'llanma, kalendar reja, dalolatnoma hamda xodimlar bo'limi ro'yxati"
+      ],
+      "x": "«Ro'yxatda tashkilot nomi, xodimning kasbi, u ishlayotgan sex yoki bo'linma nomi, ishlab chiqarishning xavfli va zararli omillari hamda xodimning bu omillar ta'siridagi ish staji ko'rsatiladi»"
+    },
+    {
+      "q": "Azotning noorganik birikmalari (ammiak, azot kislotasi) bilan ishlovchilar qanday muddatda ko'rikdan o'tadi?",
+      "c": "2 yilda 1 marta",
+      "w": [
+        "1 yilda 1 marta",
+        "3 yilda 1 marta",
+        "4 yilda 1 marta"
+      ],
+      "x": "«azotning noorganik birikmalari (ammiak, azot kislotasi) bilan ishlovchilar 2 yilda 1 marta terapevt va otolaringolog ko'rigidan o'tadi»"
+    },
+    {
+      "q": "Oziq-ovqat sanoati korxonalari xodimlari ko'rikdan qanday davriylikda o'tadi?",
+      "c": "yilda 2 marta",
+      "w": [
+        "yilda 1 marta",
+        "yilda 3 marta",
+        "yilda 4 marta"
+      ],
+      "x": "«Oziq-ovqat sanoati korxonalari, sut fermalari va oshxonalari, oziq-ovqat mahsulotlarini tarqatish punktlari xodimlari hamda mahsulotlarni saqlash va tashishda ishlovchilar yilda 2 marta»"
+    },
+    {
+      "q": "Xodim qaysi holatda navbatdan tashqari tibbiy ko'rikdan o'tkazishni talab qilish huquqiga ega?",
+      "c": "sog'lig'i mehnat sharoiti bilan bog'liq holda yomonlashgan deb hisoblasa",
+      "w": [
+        "ishga qo'yishga to'sqinlik qiluvchi kasallik aniqlangan deb hisoblasa",
+        "o'rtacha ish haqi saqlanmagan deb hisoblasa",
+        "ish beruvchi ko'rikni kalendar rejasiga kiritmagan deb hisoblasa"
+      ],
+      "x": "«Xodim o'z sog'lig'ining holati mehnat sharoiti bilan bog'liq holda yomonlashgan deb hisoblasa, navbatdan tashqari tibbiy ko'rikdan o'tkazishni talab qilish huquqiga ega»"
+    },
+    {
+      "q": "Qushxonalarda ishlovchilar ko'rikda qaysi mutaxassislar ishtirok etadi?",
+      "c": "terapevt va dermatovenerolog",
+      "w": [
+        "terapevt va otolaringolog",
+        "psixiatr va ginekolog",
+        "stomatolog va nevropatolog"
+      ],
+      "x": "«Qushxonalarda ishlovchilar yilda 2 marta terapevt va dermatovenerolog ko'rigidan o'tadi»"
+    },
+    {
+      "q": "Qandolat sexlarida patogen stafilokokkni aniqlash uchun nima tekshiriladi?",
+      "c": "halqum va burundan olingan surtma",
+      "w": [
+        "najas tahlili va RW uchun qon",
+        "flyuorografiya va gelmintlarga najas tahlili",
+        "gonokokklarga tekshiruv va leykotsitar formula"
+      ],
+      "x": "«patogen stafilokokkni aniqlash uchun halqum va burundan olingan surtma tekshiriladi»"
+    },
+    {
+      "q": "Ish beruvchi qaysi holatda javobgar bo'ladi?",
+      "c": "ko'rikdan o'tmagan shaxslarni ishga qo'yish natijasida fuqarolar sog'lig'iga zarar yetkazilganda",
+      "w": [
+        "xodim navbatdan tashqari ko'rikni talab qilganda, o'rtacha ish haqi saqlanib qolganda",
+        "kontingent dalolatnomasi 1-dekabrgacha tuzilib, ro'yxat ko'rik muassasasiga taqdim etilganda",
+        "xodimlar yo'llanma bilan ko'rikka kelib, ambulator tibbiy karta yuritilganda"
+      ],
+      "x": "«ko'rikdan o'tmagan shaxslarni ishga qo'yish natijasida fuqarolar sog'lig'iga yetkazilgan zarar uchun ish beruvchi javobgar bo'ladi»"
+    },
+    {
+      "q": "Xodim ko'rikka qanday hujjat bilan keladi?",
+      "c": "pasporti yoki shaxsini tasdiqlovchi boshqa hujjat",
+      "w": [
+        "yo'llanma yoki ambulator tibbiy karta nusxasi",
+        "kasaba uyushmasi qo'mitasi dalolatnomasi yoki ish haqi hujjati",
+        "mehnat shartnomasi yoki lavozim bo'yicha kontingent ro'yxati"
+      ],
+      "x": "«xodim esa ko'rikka pasporti yoki shaxsini tasdiqlovchi boshqa hujjati bilan keladi»"
+    }
+  ]
+}

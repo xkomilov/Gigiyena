@@ -1,0 +1,512 @@
+{
+ "056": [
+  {
+   "q": "Zararli va xavfli ishlab chiqarish omillari tabiatiga ko'ra qaysi guruhlarga bo'linadi?",
+   "c": "Fizik, kimyoviy, biologik va psixofiziologik",
+   "w": [
+    "Fizik, kimyoviy, biologik va asab-ruhiy",
+    "Fizik, kimyoviy, mexanik va psixofiziologik",
+    "Kimyoviy, biologik, mexanik va elektrostatik"
+   ],
+   "x": "«Zararli va xavfli ishlab chiqarish omillari tabiatiga ko'ra to'rt guruhga bo'linadi: fizik, kimyoviy, biologik va psixofiziologik.»"
+  },
+  {
+   "q": "Qaysi omil psixofiziologik guruhga kiradi?",
+   "c": "Diqqatning uzoq muddat tarang bo'lishi",
+   "w": [
+    "Havo harorati va namligining o'zgarishi",
+    "Ultratovush va infratovush",
+    "Ish zonasi havosining changlanganligi"
+   ],
+   "x": "«Psixofiziologik omillar jismoniy zo'riqish, asab-ruhiy zo'riqish, diqqatning uzoq muddat tarang bo'lishi, ish ritmi va bir xil harakatlar bilan bog'liq.»"
+  },
+  {
+   "q": "Mehnat sharoitlarining 2-sinfi qanday nomlanadi?",
+   "c": "Ruxsat etilgan",
+   "w": [
+    "Optimal",
+    "Zararli",
+    "O'ta xavfli"
+   ],
+   "x": "«1-sinf — optimal, 2-sinf — ruxsat etilgan, 3-sinf — zararli»"
+  },
+  {
+   "q": "Og'ir ishlarni bajarish vaqtida qon tomir urishi daqiqasiga necha martaga yetadi?",
+   "c": "Daqiqasiga 160–180 martaga yetadi",
+   "w": [
+    "Daqiqasiga 12–30 martaga yetadi",
+    "Daqiqasiga 40–60 martaga yetadi",
+    "Daqiqasiga 6–8 martaga yetadi"
+   ],
+   "x": "«Og'ir ishlarni bajarish vaqtida yurak qisqarishi ancha tezlashadi va qon tomir urishi daqiqasiga 160–180 martaga yetadi»"
+  },
+  {
+   "q": "Ish jarayonida o'pkadagi havo almashinuvi daqiqasiga qancha litrga yetadi?",
+   "c": "40–60 litrga",
+   "w": [
+    "6–8 litrga",
+    "6–10 litrga",
+    "12–30 litrga"
+   ],
+   "x": "«ish jarayonida u 40–60 litrga, nafas soni esa daqiqasiga 12–30 martaga yetadi»"
+  },
+  {
+   "q": "Charchash holatida nafas harakatlari qanday o'zgaradi?",
+   "c": "Tezlashib yuzaki bo'lib qoladi",
+   "w": [
+    "Tinch holatdagi darajada qoladi",
+    "Daqiqasiga 6–8 litrni tashkil qiladi",
+    "Nafas soni 12–30 martaga kamayadi"
+   ],
+   "x": "«Charchash holatida nafas harakatlari tezlashib yuzaki bo'lib qoladi»"
+  },
+  {
+   "q": "Jismoniy ish natijasida qonda nima to'planadi?",
+   "c": "Qon kislotaliligini oshiruvchi sut kislotasi",
+   "w": [
+    "Ter bilan ajraladigan tuz va suyuqlik",
+    "Qon aylanishi va nafas olish mahsulotlari",
+    "Dinamik stereotip va modda almashinuvi"
+   ],
+   "x": "«Ish natijasida qonda sut kislotasi to'planib, qon kislotaliligi ortadi»"
+  },
+  {
+   "q": "Har qanday ish jarayonida avvalo qaysi tizimning funksional holati o'zgaradi?",
+   "c": "Asab tizimi",
+   "w": [
+    "Nafas tizimi",
+    "Qon aylanish organlari",
+    "Tayanch-harakat apparati"
+   ],
+   "x": "«Har qanday ish jarayonida avvalo asab tizimi va uning oliy bo'limi — bosh miya yarim sharlari po'stlog'ining funksional holati o'zgaradi.»"
+  },
+  {
+   "q": "Bir xil ritmda bajariladigan ishlar natijasida nima hosil bo'ladi?",
+   "c": "Dinamik stereotip",
+   "w": [
+    "Gipodinamiya",
+    "Ikkinchi signal tizimi",
+    "Yashirin davr"
+   ],
+   "x": "«Bir xil ritmda bajariladigan ishlar natijasida dinamik stereotip hosil bo'ladi»"
+  },
+  {
+   "q": "Ish kuni xronometrajining qancha qismini bir xil omil tashkil etsa, ish monoton hisoblanadi?",
+   "c": "60 foizini",
+   "w": [
+    "6–10 foizini",
+    "40–60 foizini",
+    "12–30 foizini"
+   ],
+   "x": "«Ish kuni xronometrajining 60 foizini bir xil omil tashkil etsa, bunday ish monoton ish hisoblanadi.»"
+  }
+ ],
+ "057": [
+  {
+   "q": "Karbonat angidridning atmosfera havosidagi konsentratsiyasi qancha?",
+   "c": "0,03–0,04 foiz",
+   "w": [
+    "0,07–0,1 foiz",
+    "10–12 foiz",
+    "0,06 foiz"
+   ],
+   "x": "«Karbonat angidridning atmosfera havosidagi konsentratsiyasi juda turg'un (0,03–0,04 foiz)»"
+  },
+  {
+   "q": "Odamlar nafas chiqargan havoda CO₂ qancha miqdorda bo'ladi?",
+   "c": "4,4 foiz",
+   "w": [
+    "0,1 foiz",
+    "21 foiz",
+    "78 foiz"
+   ],
+   "x": "«Odamlar nafas chiqargan havoda CO₂ 4,4 foiz miqdorida bo'ladi»"
+  },
+  {
+   "q": "Karbonat angidrid gazi odam organizmi uchun nima hisoblanadi?",
+   "c": "Nafas markazining fiziologik qo'zg'atuvchisi",
+   "w": [
+    "Narkotik ta'sir ko'rsatuvchi zaharli modda",
+    "Havoning ionizatsiya darajasi ko'rsatkichi",
+    "Yengil manfiy ionlar manbai"
+   ],
+   "x": "«Karbonat angidrid gazi nafas markazining fiziologik qo'zg'atuvchisidir.»"
+  },
+  {
+   "q": "Karbonat angidrid ko'p miqdorda (10–12 foiz) bo'lganda qanday ta'sir ko'rsatadi?",
+   "c": "Narkotik ta'sir ko'rsatib, o'limga olib kelishi mumkin",
+   "w": [
+    "Havoning yoqimsiz hidga ega bo'lishiga olib keladi",
+    "Faqat nafas markazini qo'zg'atadi",
+    "Yengil ionlar sonini oshiradi"
+   ],
+   "x": "«ko'p miqdorda (10–12 foiz) bo'lganda narkotik ta'sir ko'rsatib, o'limga olib kelishi mumkin»"
+  },
+  {
+   "q": "Xona havosidagi karbonat angidrid miqdori 0,07–0,1 foizdan ortiq bo'lsa nima sodir bo'ladi?",
+   "c": "Havo yoqimsiz hidga ega bo'ladi",
+   "w": [
+    "Havodagi yengil ionlar soni ortadi",
+    "Havo harorati va namligi pasayadi",
+    "Mikroorganizmlar miqdori kamayadi"
+   ],
+   "x": "«Xona havosidagi karbonat angidrid miqdori 0,07–0,1 foizdan ortiq bo'lsa, havo yoqimsiz hidga ega bo'ladi»"
+  },
+  {
+   "q": "Yashash va jamoat uylari, kasalxonalar havosida karbonat angidrid konsentratsiyasi qanchagacha bo'lishiga ruxsat etiladi?",
+   "c": "0,1 foizgacha",
+   "w": [
+    "0,04 foizgacha",
+    "1 foizgacha",
+    "4,4 foizgacha"
+   ],
+   "x": "«kasalxonalar havosi uchun karbonat angidrid konsentratsiyasi 0,1 foizgacha bo'lishiga ruxsat etiladi»"
+  },
+  {
+   "q": "Havo tozaligining ko'rsatkichlari sifatida nimalar qo'llanadi?",
+   "c": "Karbonat angidrid miqdori va mikroblar soni",
+   "w": [
+    "Havo harorati va changlar soni ko'rsatkichi",
+    "Kislorod miqdori va havo harakati tezligi",
+    "Atmosfera bosimi va nisbiy namlik"
+   ],
+   "x": "«havo tozaligining ko'rsatkichlari sifatida karbonat angidrid miqdori hamda 1 m³ havodagi mikroblar soni qo'llanadi»"
+  },
+  {
+   "q": "Xonadagi havo tozaligini saqlash uchun bir soat davomida bir odamga kamida qancha havo kirishi kerak?",
+   "c": "O'rtacha kamida 37 m³ havo",
+   "w": [
+    "O'rtacha kamida 350 m³ havo",
+    "O'rtacha kamida 44 m³ havo",
+    "O'rtacha kamida 15 m³ havo"
+   ],
+   "x": "«bir soat davomida bir odam uchun kamida o'rtacha 37 m³ havo kirishi kerak»"
+  },
+  {
+   "q": "Kasalxona palatalarining shamollatilishi qanday karralikda bo'lishi kerak?",
+   "c": "Soatiga ikki karralik",
+   "w": [
+    "Soatiga to'rt karralik",
+    "Soatiga bir karralik",
+    "Soatiga 37 karralik"
+   ],
+   "x": "«Kasalxona palatalarining shamollatilishi soatiga ikki karralik bo'lishi ta'minlanishi kerak»"
+  },
+  {
+   "q": "Bitta terak bir yilda qancha karbonat angidridni o'zlashtiradi?",
+   "c": "Bir yilda 44 kg karbonat angidridni",
+   "w": [
+    "Bir yilda 12–15 kg karbonat angidridni",
+    "Bir yilda 350 kg karbonat angidridni",
+    "Bir yilda 37 kg karbonat angidridni"
+   ],
+   "x": "«bitta terak bir yilda 44 kg karbonat angidridni o'zlashtiradi»"
+  }
+ ],
+ "058": [
+  {
+   "q": "CO₂ konsentratsiyasi qaysi tezkor usulda aniqlanadi?",
+   "c": "Shprits usulida",
+   "w": [
+    "Sedimentatsiya usulida",
+    "Filtrlash usulida",
+    "Krotov usulida"
+   ],
+   "x": "«CO₂ konsentratsiyasi tezkor usul — shprits usulida aniqlanadi.»"
+  },
+  {
+   "q": "Shprisga tortilgan rang berilgan kuchsiz ishqoriy eritma bilan havo necha marta chayqatiladi?",
+   "c": "10–15 marta kuchli chayqatiladi",
+   "w": [
+    "3 marta kuchli chayqatiladi",
+    "24 marta kuchli chayqatiladi",
+    "45 marta kuchli chayqatiladi"
+   ],
+   "x": "«10–15 marta kuchli chayqatiladi»"
+  },
+  {
+   "q": "X = (B / A) · 0,03 % formulasida 0,03 nimani bildiradi?",
+   "c": "Atmosfera havosidagi CO₂ konsentratsiyasini",
+   "w": [
+    "Xona havosi uchun olingan namunalar sonini",
+    "Tashqi atmosfera havosi namunalari sonini",
+    "Havo almashinish karraligini"
+   ],
+   "x": "«bunda 0,03 — atmosfera havosidagi CO₂ konsentratsiyasi»"
+  },
+  {
+   "q": "Kerakli havo hajmi qaysi formula bilan topiladi?",
+   "c": "V₁ = p · 37 m³/soat",
+   "w": [
+    "V = S · v · 3600 m³/soat",
+    "V₁ = p · 3600 m³/soat",
+    "V = S · v · 37 m³/soat"
+   ],
+   "x": "«kerakli havo hajmi V₁ = p · 37 m³/soat»"
+  },
+  {
+   "q": "Amaldagi shamollatish karraligi qaysi ko'rsatkichlar bo'yicha topiladi?",
+   "c": "Shamollatish tuynugi maydoni va havo tezligi bo'yicha",
+   "w": [
+    "Xona hajmi va palatadagi bemorlar soni bo'yicha",
+    "Namuna olish vaqti va ozuqa muhiti hajmi bo'yicha",
+    "Filtrlar soni va ta'mir muddati bo'yicha"
+   ],
+   "x": "«Amaldagi shamollatish karraligi shamollatish tuynugi maydoni (S, m²) va tuynuk orqali kiradigan havo tezligi (m/s) bo'yicha topiladi»"
+  },
+  {
+   "q": "Havodagi mikroblar sonini aniqlash uchun qaysi usullardan foydalaniladi?",
+   "c": "Sedimentatsiya, filtrlash va Krotov usuli",
+   "w": [
+    "Shprits, filtrlash va Krotov usuli",
+    "Sedimentatsiya, shprits va hisoblash usuli",
+    "Hisoblash, filtrlash va shprits usuli"
+   ],
+   "x": "«sedimentatsiya (cho'ktirish), filtrlash va havo oqimining urilishiga asoslangan usul (Krotov usuli)»"
+  },
+  {
+   "q": "Krotov apparati bilan namuna 3 daqiqa davomida, havoning o'rtacha tezligi 15 l/daqiqa bo'lganda necha litr havo so'riladi?",
+   "c": "45 litr havo so'riladi",
+   "w": [
+    "90 litr havo so'riladi",
+    "1000 litr havo so'riladi",
+    "2000 litr havo so'riladi"
+   ],
+   "x": "«namuna 3 daqiqa davomida, havoning o'rtacha tezligi 15 l/daqiqa bo'lganda 45 litr havo so'riladi»"
+  },
+  {
+   "q": "Tezkor shprits usuli nima uchun kundalik tekshiruvga qulay?",
+   "c": "Joyida va kam vaqt ichida natija beradi",
+   "w": [
+    "Xona havosining epidemiologik xavfini ko'rsatadi",
+    "Shamollatish yetarliligini miqdoriy baholaydi",
+    "Mikroblar sonini 1 m³ havoga qayta hisoblaydi"
+   ],
+   "x": "«Tezkor shprits usuli joyida va kam vaqt ichida natija beradi, shu sababli sanitariya amaliyotida kundalik tekshiruv uchun qulay»"
+  },
+  {
+   "q": "SanPiN talabiga ko'ra 1 nafar katta yoshli va 1 nafar kichik yoshli bemor uchun palataga havo oqimi qancha bo'ladi?",
+   "c": "Soatiga 80 m³",
+   "w": [
+    "Soatiga 37 m³",
+    "Soatiga 3600 m³",
+    "Soatiga 45 m³"
+   ],
+   "x": "«palataga havo oqimi 1 nafar katta yoshli va 1 nafar kichik yoshli bemor uchun soatiga 80 m³ ni tashkil qiladi»"
+  },
+  {
+   "q": "Shamollatish va konditsionerlash tizimlarining filtrlari qanday davriylikda ko'rikdan o'tkaziladi va tozalanadi?",
+   "c": "Oyda kamida bir marta",
+   "w": [
+    "Yilda kamida 2 marta",
+    "Yilda kamida bir marta",
+    "Kuniga kamida bir marta"
+   ],
+   "x": "«filtrlar oyda kamida bir marta ko'rikdan o'tkaziladi va tozalanadi»"
+  }
+ ],
+ "059": [
+  {
+   "q": "Havoning epidemiologik ahamiyati nimaga bog'liq?",
+   "c": "Uning mikroorganizmlar bilan ifloslanishiga",
+   "w": [
+    "Uning aerozollar dispersligiga",
+    "Uning zaharli gazlar konsentratsiyasiga",
+    "Uning bakteritsid lampalar quvvatiga"
+   ],
+   "x": "«Havoning epidemiologik ahamiyati uning mikroorganizmlar bilan ifloslanishi hamda infeksiyalarning havo-tomchi yo'li bilan yuqishi bilan bog'liq»"
+  },
+  {
+   "q": "Atmosfera havosi ifloslanishining asosiy manbalari qaysilar?",
+   "c": "Sanoat korxonalari, qozonxonalar, avtomobil transporti va tuproq",
+   "w": [
+    "Yashil o'simliklar, atmosfera yog'inlari va tutun pardasi",
+    "Bakteritsid lampalar, doka niqoblar va ventilyatsiya",
+    "Siklonlar, filtrlar va nam tozalash apparatlari"
+   ],
+   "x": "«Ifloslanishning asosiy manbalari sanoat korxonalari, issiqlik elektr stansiyalarining qozonxonalari, temiryo'l va avtomobil transporti hamda tuproq (chang, mikroorganizmlar) hisoblanadi»"
+  },
+  {
+   "q": "Uglerod (II) oksid organizmga qanday ta'sir qiladi?",
+   "c": "Qonda karboksigemoglobin hosil qilib, to'qimalarga kislorod yetkazilishini buzadi",
+   "w": [
+    "Ko'z va nafas yo'llari shilliq pardasiga ta'sir etadi",
+    "Bolalarda jismoniy rivojlanishdan orqada qolishni keltirib chiqaradi",
+    "Burun bo'shlig'ida ushlanib, surunkali yallig'lanish chaqiradi"
+   ],
+   "x": "«Uglerod (II) oksid qonda karboksigemoglobin hosil qilib, to'qimalarga kislorod yetkazilishini buzadi»"
+  },
+  {
+   "q": "Qanday o'lchamdagi zarrachalar burun bo'shlig'ida ushlanib, shilliq pardani ta'sirlantiradi?",
+   "c": "1–5 mkm o'lchamdagi zarrachalar",
+   "w": [
+    "0,3 mkm o'lchamdagi zarrachalar",
+    "30–40 mkm o'lchamdagi zarrachalar",
+    "10–12 mkm o'lchamdagi zarrachalar"
+   ],
+   "x": "«1–5 mkm o'lchamdagi zarrachalar esa burun bo'shlig'ida ushlanib, shilliq pardani ta'sirlantiradi»"
+  },
+  {
+   "q": "Zaharli bo'lmagan chang asosan qaysi a'zolarning zararlanishiga sabab bo'ladi?",
+   "c": "Nafas organlarining zararlanishiga",
+   "w": [
+    "Ko'z shilliq pardasining zararlanishiga",
+    "Burun bo'shlig'ining zararlanishiga",
+    "Qonda karboksigemoglobin hosil bo'lishiga"
+   ],
+   "x": "«Zaharli bo'lmagan chang asosan nafas organlarining o'tkir va surunkali rinit, laringit, faringit, traxeit va bronxit ko'rinishida zararlanishiga sabab bo'ladi»"
+  },
+  {
+   "q": "Yomg'irdan keyin havoning toza bo'lishi nima bilan izohlanadi?",
+   "c": "Yog'inlar havodagi ifloslantiruvchilarni yuvib ketadi",
+   "w": [
+    "Bakteritsid lampalar havoni zararsizlantiradi",
+    "Sanitariya-himoya zonalari kengayadi",
+    "Siklonlar chang zarrachalarini cho'ktiradi"
+   ],
+   "x": "«yog'inlar esa havodagi ifloslantiruvchilarni yuvib ketadi, yomg'irdan keyin havoning toza bo'lishi shu bilan izohlanadi»"
+  },
+  {
+   "q": "Bakterial aerozollarning atmosfera havosidagi turg'unligi qaysi meteorologik omillarga bog'liq?",
+   "c": "Temperatura, namlik va atmosfera bosimiga",
+   "w": [
+    "Zaharli gazlar va ammiak konsentratsiyasiga",
+    "Sanitariya-himoya zonasining kengligiga",
+    "Bakteritsid lampalar sonining ko'pligiga"
+   ],
+   "x": "«Bakterial aerozollarning atmosfera havosidagi turg'unligi meteorologik omillarga — temperatura, namlik, atmosfera bosimiga»"
+  },
+  {
+   "q": "Bakteritsid lampalar (BUV-30) yig'ishtirish va intensiv harakat bo'lgan paytlarda tanaffus bilan qancha vaqtga ishga tushiriladi?",
+   "c": "30–40 daqiqaga",
+   "w": [
+    "3–4 daqiqaga",
+    "10 daqiqaga",
+    "20–30 daqiqaga"
+   ],
+   "x": "«tanaffus bilan vaqt-vaqtida 30–40 daqiqaga ishga tushiriladi»"
+  },
+  {
+   "q": "Sanitariya-himoya zonasining kengligi I sinf uchun qancha?",
+   "c": "1000 m",
+   "w": [
+    "500 m",
+    "300 m",
+    "100 m"
+   ],
+   "x": "«Sanitariya-himoya zonasining kengligi I sinf uchun 1000 m, II sinf uchun 500 m, III sinf uchun 300 m, IV sinf uchun 100 m, V sinf uchun 50 m»"
+  },
+  {
+   "q": "Oddiy chang ushlovchi qurilma — siklonda chang zarrachalari qanday ajraladi?",
+   "c": "Markazdan qochma kuch ta'sirida kamera devorlariga uriladi",
+   "w": [
+    "Elektrostatik filtr yuzasida ushlanib qoladi",
+    "Nam usulda tozalash apparatida yuvilib ketadi",
+    "Havoda aylanma harakat qilib, yuqoriga ko'tariladi"
+   ],
+   "x": "«unda havo aylanma harakat qiladi va markazdan qochma kuch ta'sirida chang zarrachalari kamera devorlariga uriladi va cho'kadi»"
+  }
+ ],
+ "060": [
+  {
+   "q": "Umumiy ta'lim muassasalarida o'quvchilarning ruxsat etilgan maksimal o'quv yuklamasi haftasiga qancha?",
+   "c": "Haftasiga 42 soat",
+   "w": [
+    "Haftasiga 6–7 soat",
+    "Haftasiga 20–30 soat",
+    "Haftasiga 10–12 soat"
+   ],
+   "x": "«ruxsat etilgan maksimal o'quv yuklamasi haftasiga 42 soatdan oshmasligi kerak»"
+  },
+  {
+   "q": "Kundalik o'quv yuki necha soatdan oshmasligi lozim?",
+   "c": "Kundalik 6–7 soat",
+   "w": [
+    "Kundalik 10–12 soat",
+    "Kundalik 20–30 soat",
+    "Kundalik 42 soat"
+   ],
+   "x": "«Kundalik o'quv yuki 6–7 soatdan oshmasligi lozim.»"
+  },
+  {
+   "q": "Majburiy darslar orasida qanday davomiylikdagi kichik tanaffuslar beriladi?",
+   "c": "10 daqiqalik",
+   "w": [
+    "20 daqiqalik",
+    "30 daqiqalik",
+    "50 daqiqalik"
+   ],
+   "x": "«Barcha kurslar o'quvchilari uchun majburiy darslar orasida 10 daqiqalik kichik tanaffuslar beriladi.»"
+  },
+  {
+   "q": "Katta tanaffus qaysi darsdan keyin va qancha davom etadi?",
+   "c": "Ikkinchi darsdan keyin 30 daqiqa",
+   "w": [
+    "Uchinchi darsdan keyin 20 daqiqa",
+    "Birinchi darsdan keyin 10 daqiqa",
+    "Uchinchi darsdan keyin 10 daqiqa"
+   ],
+   "x": "«Katta tanaffus (ikkinchi darsdan keyin) 30 daqiqa davom etadi»"
+  },
+  {
+   "q": "O'quv dasturlari chuqurlashtirilgan mazmundagi umumta'lim muassasalarida ta'lim qaysi smenada tashkil etilishi kerak?",
+   "c": "Faqat birinchi smenada",
+   "w": [
+    "Ikkinchi smenada",
+    "Smenalar o'rtasida tanaffussiz",
+    "Har ikkala smenada navbatma-navbat"
+   ],
+   "x": "«ta'lim faqat birinchi smenada tashkil etilishi kerak»"
+  },
+  {
+   "q": "O'smir bolalarda aqliy faoliyatning bioritmologik optimalligi qaysi soatlar oralig'iga to'g'ri keladi?",
+   "c": "Soat 10–12 oralig'iga",
+   "w": [
+    "Soat 6–7 oralig'iga",
+    "Soat 2–4 oralig'iga",
+    "Soat 1–3 oralig'iga"
+   ],
+   "x": "«o'smir bolalarda aqliy faoliyatning bioritmologik optimalligi soat 10–12 oralig'iga to'g'ri kelishini ko'rsatgan»"
+  },
+  {
+   "q": "Hafta davomida o'quv yukini taqsimlashda eng katta yuk qaysi kunga to'g'ri kelishi kerak?",
+   "c": "Seshanba yoki chorshanba kuniga",
+   "w": [
+    "Dushanba yoki juma kuniga",
+    "Dushanba kuniga",
+    "Juma kuniga"
+   ],
+   "x": "«hafta davomida o'quv yukini taqsimlashda eng katta yuk seshanba yoki chorshanba kuniga to'g'ri kelishi kerak»"
+  },
+  {
+   "q": "Qiyinlik darajasi bo'yicha qaysi fanlar eng yuqori — 11 ball bilan baholanadi?",
+   "c": "Matematika va informatika fanlari",
+   "w": [
+    "Ona tili, adabiyot, o'zbek tili va chet tillari",
+    "Fizika, kimyo va astronomiya fanlari",
+    "Tarix, ijtimoiy huquq va iqtisodiyot asoslari"
+   ],
+   "x": "«matematika va informatika — 11 ball»"
+  },
+  {
+   "q": "Jismoniy tarbiya fani qiyinlik darajasi bo'yicha necha ball bilan baholanadi?",
+   "c": "5 ball",
+   "w": [
+    "4 ball",
+    "6 ball",
+    "3 ball"
+   ],
+   "x": "«jismoniy tarbiya — 5; mehnat — 4; chizmachilik — 3; tasviriy san'at — 2; qo'shiq (musiqa) — 1 ball»"
+  },
+  {
+   "q": "Kundalik kaloriyaning optimal taqsimotida nonushta qancha foizni tashkil etadi?",
+   "c": "25 foiz",
+   "w": [
+    "30–35 foiz",
+    "15–20 foiz",
+    "10 foiz"
+   ],
+   "x": "«nonushta — 25 foiz, tushlik — 30–35 foiz, tushlikdan keyingi ovqat — 15–20 foiz, kechki ovqat — kunlik kaloriyaning 25 foizi»"
+  }
+ ]
+}
