@@ -1,0 +1,308 @@
+{
+  "146": [
+    {
+      "q": "Organoleptik tekshirish qaysi ko'rsatkichlar bo'yicha o'tkaziladi?",
+      "c": "Tashqi ko'rinish va rang, konsistensiya, hid va ta'm",
+      "w": [
+        "Namlik, zichlik, kislotalilik va oqsil miqdori",
+        "Quruq moddalar, yog', shakar va mineral moddalar",
+        "Reduktaza sinamasi, zichlik va yog' miqdori"
+      ],
+      "x": "«Organoleptik tekshirish tashqi ko'rinish va rang, konsistensiya, hid va ta'm bo'yicha o'tkaziladi»"
+    },
+    {
+      "q": "Yangi go'shtda barmoq bilan bosib hosil qilingan chuqurcha qanday bo'ladi?",
+      "c": "Zich va elastik, chuqurcha darrov tekislanadi",
+      "w": [
+        "Chuqurcha taxminan bir daqiqada tekislanadi",
+        "Chuqurcha tekislanmaydi, hid nordon yoki chirigan",
+        "Biroz nam, filtr qog'ozida nam dog' qoldiradi"
+      ],
+      "x": "«yangi go'shtda zich, elastik, chuqurcha tez tekislanadi»"
+    },
+    {
+      "q": "Bulyon tayyorlash uchun qancha qiyma va suv olinadi?",
+      "c": "20 g qiyma va 60 sm3 distillangan suv",
+      "w": [
+        "20 g qiyma va 25 sm3 distillangan suv",
+        "60 g qiyma va 20 sm3 distillangan suv",
+        "25 g qiyma va 20 sm3 distillangan suv"
+      ],
+      "x": "«Bulyonni tayyorlash uchun 20 g qiyma 60 sm3 distillangan suv bilan konussimon kolbada qaynoq suv hammomida qizdiriladi.»"
+    },
+    {
+      "q": "Sut zichligi 1027 g/dm3 dan past bo'lsa, bu nimani bildirishi mumkin?",
+      "c": "Sut suv bilan suyultirilgan yoki kasal hayvondan olingan",
+      "w": [
+        "Sut achiy boshlagan va yangi emas",
+        "Sutda bakteriyalar ko'p, metilen ko'k rangsizlanadi",
+        "Sut sanoatda qayta ishlashga qabul qilinadi"
+      ],
+      "x": "«1027 g/dm3 dan past bo'lsa, sut suv bilan suyultirilgan yoki kasal hayvondan olingan bo'lishi mumkin.»"
+    },
+    {
+      "q": "Sut kislotaliligi 20 daraja Terner dan yuqori bo'lsa, bu nimani bildiradi?",
+      "c": "Sut achiy boshlagan",
+      "w": [
+        "Sut suv bilan suyultirilgan",
+        "Sutning tabiiyligiga shubha tug'iladi",
+        "Sut kasal hayvondan olingan"
+      ],
+      "x": "«20 daraja Terner dan yuqori bo'lsa, sut achiy boshlagan.»"
+    },
+    {
+      "q": "Reduktaza sinamasi nimani aniqlaydi?",
+      "c": "Bakterial ifloslanishning bilvosita ko'rsatkichini",
+      "w": [
+        "Sutning zichligi va tabiiyligi ko'rsatkichlarini",
+        "Sutning kislotaliligi va yangiligi ko'rsatkichlarini",
+        "Sutdagi oqsil, yog' va quruq qoldiq miqdorini"
+      ],
+      "x": "«Bakterial ifloslanishning bilvosita ko'rsatkichi sifatida reduktaza sinamasi qo'llanadi»"
+    },
+    {
+      "q": "Namlikni aniqlashda namuna qaysi haroratda quritiladi?",
+      "c": "102 ± 2 darajada",
+      "w": [
+        "80-85 darajada",
+        "60-65 darajada",
+        "20-30 darajada"
+      ],
+      "x": "«102 ± 2 darajada quritiladi.»"
+    },
+    {
+      "q": "Quritishda doimiy massaga qachon erishilgan hisoblanadi?",
+      "c": "Ketma-ket tortishlarda farq 0,002 g dan oshmasa",
+      "w": [
+        "Eksikatorda 20-30 daqiqa sovitilgandan keyin",
+        "Tortish aniqligi 0,002 g ga yetganda",
+        "Idish quritishdan oldin 5-6 g bo'lganda"
+      ],
+      "x": "«Ketma-ket tortishlarda farq 0,002 g dan oshmasa, doimiy massaga erishilgan hisoblanadi.»"
+    },
+    {
+      "q": "Oqsil miqdorini aniqlashda ajralgan ammiakni ushlash uchun qaysi eritma ishlatiladi?",
+      "c": "Sulfat kislotaning titrlangan eritmasi",
+      "w": [
+        "Metilen ko'kning titrlangan eritmasi",
+        "Distillangan suvning titrlangan eritmasi",
+        "Qaynoq suv hammomidagi eritma"
+      ],
+      "x": "«ajralgan ammiak sulfat kislotaning titrlangan eritmasi bilan ushlanadi»"
+    },
+    {
+      "q": "Xulosada mahsulot yaroqliligi bo'yicha qanday baholanadi?",
+      "c": "Cheklovsiz yaroqli, shartli yaroqli yoki yaroqsiz",
+      "w": [
+        "Yangi, shubhali yoki yangi emas",
+        "Tiniq, xushbo'y yoki shubhali",
+        "Hakamlik, tezlashtirilgan yoki aralash"
+      ],
+      "x": "«Xulosada mahsulot cheklovsiz iste'molga yaroqli, shartli yaroqli, ya'ni ma'lum sharoitda ishlatish mumkin bo'lgan, yoki yaroqsiz deb baholanadi.»"
+    }
+  ],
+  "147": [
+    {
+      "q": "Go'sht namunasi qaysi joylardan olinadi?",
+      "c": "So'yish joyidan, kurak sohasidan va sonning qalin mushaklaridan",
+      "w": [
+        "Jigar, miya, o'pka, taloq va buyrakdan",
+        "Yuqori va pastki qismlaridan, ochilgan joyidan",
+        "Suyakka tegib turgan mushakning chuqur qatlamidan"
+      ],
+      "x": "«bo'yin umurtqalarining 4-5-qismi qarshisidagi so'yish joyidan, kurak sohasidan va sonning qalin mushaklaridan.»"
+    },
+    {
+      "q": "Katta partiyalarda standart bo'lmasa, qadoqlarning qancha qismi ochiladi?",
+      "c": "Partiyaning 5-10 foizi ochiladi",
+      "w": [
+        "Partiyaning 2-5 foizi ochiladi",
+        "Partiyaning 20 foizi ochiladi",
+        "Partiyaning 1-2 foizi ochiladi"
+      ],
+      "x": "«u bo'lmasa partiyaning 5-10 foizi ochiladi.»"
+    },
+    {
+      "q": "Baliq namunalari qancha miqdorda olinadi?",
+      "c": "400 g dan 3 kg gacha",
+      "w": [
+        "200 g dan 5 kg gacha",
+        "400 g dan 1 dm3 gacha",
+        "1 kg dan 3 kg gacha"
+      ],
+      "x": "«namunalar 400 g dan 3 kg gacha miqdorda olinadi.»"
+    },
+    {
+      "q": "Tozalik darajasiga ko'ra baliq qanday guruhlarga bo'linadi?",
+      "c": "Yangi, shubhali va yaroqsiz",
+      "w": [
+        "Yangi, shubhali va yangi emas",
+        "Yaroqli, shartli yaroqli va yaroqsiz",
+        "Yuqori, pastki va birinchi navli"
+      ],
+      "x": "«Tozalik darajasiga ko'ra baliq yangi, shubhali va yaroqsizlarga bo'linadi.»"
+    },
+    {
+      "q": "Sisternadagi sut uchun nima alohida partiya hisoblanadi?",
+      "c": "Har bir sisterna yoki uning bo'limi",
+      "w": [
+        "Har bir transport qadog'i yoki uning qopqog'i",
+        "Har bir iste'mol qadog'i yoki uning smenasi",
+        "Har bir birlashtirilgan namuna yoki uning hajmi"
+      ],
+      "x": "«sisternadagi sut uchun har bir sisterna yoki uning bo'limi alohida partiya.»"
+    },
+    {
+      "q": "Smetana va tvorog uchun qadoqlarning qancha foizi olinadi?",
+      "c": "10 foiz olinadi",
+      "w": [
+        "5 foiz olinadi",
+        "2 foiz olinadi",
+        "20 foiz olinadi"
+      ],
+      "x": "«Smetana va tvorog uchun 10 foiz olinadi.»"
+    },
+    {
+      "q": "Konservada bombaj nima?",
+      "c": "Qopqoq va tubning shishishi",
+      "w": [
+        "Idishning qiyshayishi va zanglashi",
+        "Idishning haddan ortiq to'ldirilishi",
+        "Idishdagi raqamli-harfli tamg'aning o'chishi"
+      ],
+      "x": "«Bombaj, ya'ni qopqoq va tubning shishishi»"
+    },
+    {
+      "q": "Konservalar optimal sharoitda qanday saqlanadi?",
+      "c": "0 dan 20 darajagacha haroratda va 75 foizdan oshmaydigan nisbiy namlikda",
+      "w": [
+        "4-8 darajagacha haroratda va 75 foizdan oshmaydigan nisbiy namlikda",
+        "0 dan 20 darajagacha haroratda va 15 foizdan oshmaydigan nisbiy namlikda",
+        "60-65 darajagacha haroratda va 75 foizdan oshmaydigan nisbiy namlikda"
+      ],
+      "x": "«Konservalar optimal sharoitda 0 dan 20 darajagacha haroratda va 75 foizdan oshmaydigan nisbiy namlikda saqlanadi.»"
+    },
+    {
+      "q": "Alkogolsiz ichimliklar uchun namuna qanday olinadi?",
+      "c": "Zavod idishida, ochilmagan holda, bir partiyadan",
+      "w": [
+        "Tarqatish joyida, ochiq idishda, bir smenadan",
+        "Muhrlangan idishda, ochilgan holda, turli partiyadan",
+        "Steril asbobda, ochiq holda, bir qismidan"
+      ],
+      "x": "«namuna zavod idishida, ochilmagan holda, bir partiyadan olinadi»"
+    },
+    {
+      "q": "Kokteyl namunalari qancha vaqt ichida laboratoriyaga topshiriladi?",
+      "c": "2 soat ichida sut mahsulotli, 4 soat ichida alkogolli kokteyllar",
+      "w": [
+        "4 soat ichida sut mahsulotli, 2 soat ichida alkogolli kokteyllar",
+        "Sut mahsulotli va alkogolli kokteyllar 4-6 soat ichida",
+        "Barcha kokteyllar tayyorlanganidan keyin 4-8 soat ichida"
+      ],
+      "x": "«Sut mahsulotli kokteyllar 2 soat ichida, alkogolli kokteyllar 4 soat ichida topshiriladi.»"
+    }
+  ],
+  "148": [
+    {
+      "q": "Laboratoriyada to'liq tahlil qilish uchun namunalar qancha miqdorda olinadi?",
+      "c": "400 g dan 3 kg gacha miqdorda olinadi",
+      "w": [
+        "200 g dan 3 kg gacha miqdorda olinadi",
+        "400 g dan 1 dm3 gacha miqdorda olinadi",
+        "1 kg dan 5 kg gacha miqdorda olinadi"
+      ],
+      "x": "«namunalar 400 g dan 3 kg gacha miqdorda olinadi.»"
+    },
+    {
+      "q": "Quyma mahsulotlar namunasi qaysi qatlamlardan olinadi?",
+      "c": "Qadoqning yuqori, o'rta va pastki qatlamlaridan",
+      "w": [
+        "Faqat qadoqning yuqori qatlamidan",
+        "Qadoqning ochilgan joyidan",
+        "Qadoqning aralashtirilgan suyuq qismidan"
+      ],
+      "x": "«quyma mahsulotlar qadoqning yuqori, o'rta va pastki qatlamlaridan maxsus asbob bilan olinadi.»"
+    },
+    {
+      "q": "Kolbasa va go'sht mahsulotlariga nima uchun yuqori sanitariya talablari qo'yiladi?",
+      "c": "Ular ko'pincha issiqlik ishlovisiz iste'mol qilinadi",
+      "w": [
+        "Ular tarkibida salmonella va listeriya bo'ladi",
+        "Ular namlangan va mog'orlagan holda saqlanadi",
+        "Ular o'ramini buzmay yetkazilib, sovitilmaydi"
+      ],
+      "x": "«ular ko'pincha issiqlik ishlovisiz iste'mol qilinadi, shu sababli ularga yuqori sanitariya talablari qo'yiladi.»"
+    },
+    {
+      "q": "Non va nonli mahsulotlar namunasi qanday olinadi?",
+      "c": "Bir xil partiyadan bir necha dona, butun holda",
+      "w": [
+        "Bir xil partiyadan bitta bo'lak, kesilgan holda",
+        "Partiyaning 5 foizi, o'ramini buzmay",
+        "Qadoqning yuqori va pastki qismlaridan"
+      ],
+      "x": "«Non va nonli mahsulotlar namunasi bir xil partiyadan bir necha dona, butun holda olinadi»"
+    },
+    {
+      "q": "Qaysi non namuna sifatida olinmaydi va yo'q qilinadi?",
+      "c": "Namlangan, mog'orlagan yoki zararkunanda tushgan non",
+      "w": [
+        "Boyitilgan oliy va birinchi navli undan tayyorlangan non",
+        "Bir xil partiyadan olingan butun non",
+        "Yorlig'i va qadog'i butun bo'lgan non"
+      ],
+      "x": "«Namlangan, mog'orlagan yoki zararkunanda tushgan non namuna sifatida olinmaydi va yo'q qilinadi.»"
+    },
+    {
+      "q": "Quyultirilgan va quruq sut konservalaridan qadoqlarning qancha foizi tanlanadi?",
+      "c": "3 foizi tanlanadi",
+      "w": [
+        "5 foizi tanlanadi",
+        "10 foizi tanlanadi",
+        "20 foizi tanlanadi"
+      ],
+      "x": "«quyultirilgan va quruq sut konservalaridan 3 foizi tanlanadi.»"
+    },
+    {
+      "q": "Sterilizatsiyalangan quyultirilgan sutdan nechta iste'mol qadog'i olinadi?",
+      "c": "Beshta iste'mol qadog'i",
+      "w": [
+        "Bitta transport qadog'i",
+        "Bitta iste'mol qadog'i",
+        "Beshta transport qadog'i"
+      ],
+      "x": "«sterilizatsiyalangan quyultirilgan sutdan beshta iste'mol qadog'i olinadi.»"
+    },
+    {
+      "q": "Pasterizatsiyalangan sutning saqlash muddati qancha?",
+      "c": "4 darajada 36 soat",
+      "w": [
+        "0 dan 20 darajagacha 36 soat",
+        "4 darajada 4-6 soat",
+        "60-65 darajada 36 soat"
+      ],
+      "x": "«Pasterizatsiyalangan sutning saqlash muddati 4 darajada 36 soat.»"
+    },
+    {
+      "q": "Sovutilgan go'shtda salmonella va listeriya qancha mahsulotda bo'lmasligi lozim?",
+      "c": "25 g mahsulotda bo'lmasligi lozim",
+      "w": [
+        "200 g mahsulotda bo'lmasligi lozim",
+        "400 g mahsulotda bo'lmasligi lozim",
+        "3 kg mahsulotda bo'lmasligi lozim"
+      ],
+      "x": "«Sovutilgan go'shtda salmonella va listeriya 25 g mahsulotda bo'lmasligi lozim»"
+    },
+    {
+      "q": "Mikrobiologik tahlil uchun namuna qanday olinadi?",
+      "c": "Steril idishga, steril asbob bilan, boshqa namunalardan oldin",
+      "w": [
+        "Toza idishga, zanglamaydigan asbob bilan, boshqa namunalardan keyin",
+        "Steril idishga, qo'l bilan, boshqa namunalardan oldin",
+        "Qopqoqli idishga, kosa bilan, organoleptik baholashdan keyin"
+      ],
+      "x": "«Namuna steril idishga, steril asbob bilan, boshqa namunalardan oldin olinadi»"
+    }
+  ]
+}
