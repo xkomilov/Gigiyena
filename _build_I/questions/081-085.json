@@ -1,0 +1,512 @@
+{
+  "081": [
+    {
+      "q": "Havodan namuna olish qaysi asbob yordamida bajariladi?",
+      "c": "Aspirator yordamida",
+      "w": [
+        "Flyuger yordamida",
+        "Psixrometr yordamida",
+        "Kosachali anemometr yordamida"
+      ],
+      "x": "«Namuna olish aspirator yordamida bajariladi.»"
+    },
+    {
+      "q": "Filtr orqali necha litr havo o'tkaziladi?",
+      "c": "3000 litr",
+      "w": [
+        "50 litr",
+        "100 litr",
+        "150 litr"
+      ],
+      "x": "«Filtr orqali 3000 litr havo o'tkaziladi»"
+    },
+    {
+      "q": "Chang konsentratsiyasi qaysi usul bilan aniqlanadi?",
+      "c": "Og'irlik (vazn) usuli",
+      "w": [
+        "Filtr qog'ozining qorayishi usuli",
+        "Bariy sulfat loyqalanishi usuli",
+        "Indikator kukun rangining o'zgarishi usuli"
+      ],
+      "x": "«Chang og'irlik (vazn) usuli bilan aniqlanadi»"
+    },
+    {
+      "q": "Qurum aniqlash usuli nimaga asoslangan?",
+      "c": "Filtr qog'ozining qurum ta'sirida qorayishiga",
+      "w": [
+        "Nitrit ionining reaktiv bilan qizil azoqaror hosil qilishiga",
+        "Bariy xlorid bilan erimaydigan cho'kma hosil bo'lishiga",
+        "Indikator kukun rangining naychada o'zgarishiga"
+      ],
+      "x": "«Qurum aniqlash filtr qog'ozining qurum ta'sirida qorayishiga asoslangan.»"
+    },
+    {
+      "q": "Azot oksidini aniqlashda qaysi reaktiv ishlatiladi?",
+      "c": "Gris–Ilosvay reaktivi",
+      "w": [
+        "Kaliy xlorat eritmasi",
+        "Bariy xlorid eritmasi",
+        "Indikator kukun"
+      ],
+      "x": "«nitrit ionining Gris–Ilosvay reaktivi bilan aniqlanishiga asoslangan»"
+    },
+    {
+      "q": "Oltingugurt gazini aniqlashda qanday cho'kma hosil bo'ladi?",
+      "c": "Erimaydigan bariy sulfat cho'kmasi",
+      "w": [
+        "Nitrit ionidan hosil bo'lgan qizil azoqaror",
+        "Diazobirikma va naftilamin reaktivi",
+        "Natriy sulfit eritmasidagi nitrit ioni"
+      ],
+      "x": "«so'ng bariy xlorid bilan erimaydigan bariy sulfat cho'kmasi hosil bo'lishiga asoslangan»"
+    },
+    {
+      "q": "Uglerod oksidi qaysi asbobda ekspress aniqlanadi?",
+      "c": "UG-2 universal gazoanalizatorida",
+      "w": [
+        "Kosachali anemometr va psixrometrda",
+        "Analitik tarozi va fotonusxada",
+        "Fotoelektrokalorimetr va nefelometrda"
+      ],
+      "x": "«Uglerod oksidi UG-2 universal gazoanalizatorida aniqlanadi.»"
+    },
+    {
+      "q": "Namuna olish nuqtalari shamolga nisbatan qanday tanlanadi?",
+      "c": "Shamol manbadan tekshiruvchi tomonga esadigan qilib",
+      "w": [
+        "Shamol tekshiruvchidan manba tomonga esadigan qilib",
+        "Shamol tezligi o'lchanmaydigan qilib",
+        "Shamol yo'nalishi hisobga olinmaydigan qilib"
+      ],
+      "x": "«namuna olish nuqtalari shamol ifloslantiruvchi manbadan tekshiruvchi tomonga esadigan qilib tanlanadi»"
+    },
+    {
+      "q": "Namuna olingan filtr bilan nima qilinadi?",
+      "c": "Old tomoni bilan to'rtga buklanib, maxsus qog'oz xaltaga solinadi",
+      "w": [
+        "Old tomoni bilan ikkiga buklanib, shtativga mahkamlanadi",
+        "Qog'oz xaltaga solinib, aspiratorga ulanadi",
+        "Analitik tarozida tortilib, charm shlangga ulanadi"
+      ],
+      "x": "«filtr olinadi, old tomoni bilan to'rtga buklanadi va maxsus qog'oz xaltaga solinadi»"
+    },
+    {
+      "q": "Chang konsentratsiyasi formulasidagi 1000 koeffitsiyenti nimani bildiradi?",
+      "c": "Litrdan kub metrga o'tish koeffitsiyenti",
+      "w": [
+        "Filtrning namuna olishdan oldingi og'irligini",
+        "Atmosfera bosimini",
+        "So'rilgan havo hajmini"
+      ],
+      "x": "«1000 — litrdan kub metrga o'tish koeffitsiyenti»"
+    }
+  ],
+  "082": [
+    {
+      "q": "Hid va ta'm qaysi tizimda aniqlanadi?",
+      "c": "Besh ballik tizimda",
+      "w": [
+        "Platina-kobalt shkalasida",
+        "Beylis tizimida",
+        "Snellen silindrida"
+      ],
+      "x": "«Hid va ta'm besh ballik tizimda aniqlanadi»"
+    },
+    {
+      "q": "Ichimlik suvida hid va ta'm necha balldan oshmasligi kerak?",
+      "c": "2 balldan",
+      "w": [
+        "20 balldan",
+        "15 balldan",
+        "100 balldan"
+      ],
+      "x": "«Ichimlik suvida ikkalasi 2 balldan oshmasligi kerak»"
+    },
+    {
+      "q": "Suvning rangi nima bilan aniqlanadi?",
+      "c": "Platina-kobalt shkalasi, graduslarda",
+      "w": [
+        "Snellen silindri, santimetrda",
+        "Beylis tizimi va loyqalik me'yori",
+        "Lakmus qog'ozi yoki indikator"
+      ],
+      "x": "«Rang platina-kobalt shkalasi bilan graduslarda (me'yor 20° gacha) aniqlanadi»"
+    },
+    {
+      "q": "Ichimlik suvida pH necha bo'lishi kerak?",
+      "c": "pH 6–9 bo'lishi kerak",
+      "w": [
+        "pH 0,2–0,5 bo'lishi kerak",
+        "pH 1,5–2 bo'lishi kerak",
+        "pH 20–30 bo'lishi kerak"
+      ],
+      "x": "«ichimlik suvida 6–9 bo'lishi kerak»"
+    },
+    {
+      "q": "Quduq suvi qaysi hollarda zararsizlantiriladi?",
+      "c": "Ishlatishdan oldin, to'liq ta'mirdan keyin, epidemiologik xavf davrida",
+      "w": [
+        "Ta'm va hid 2 balldan oshganda, rang 20° dan oshganda va loyqalik 1,5 mg/l bo'lganda",
+        "Debit o'lchangandan keyin, keramik patron joylashtirilgach va qish faslida",
+        "Sinama olinganda, dalolatnoma yozilganda va aholi shikoyati bo'lmaganda"
+      ],
+      "x": "«Quduq suvi ishlatishdan oldin, to'liq ta'mirdan keyin va epidemiologik xavf davrida zararsizlantiriladi»"
+    },
+    {
+      "q": "Quduq debiti qanday birlikda topiladi?",
+      "c": "m³/soat hisobida",
+      "w": [
+        "mg/l hisobida",
+        "mg-ekv/dm³ hisobida",
+        "mg/dm³ hisobida"
+      ],
+      "x": "«Quduq debiti (m³/soat) quyidagicha topiladi»"
+    },
+    {
+      "q": "Quduqning suvli qismi qancha faol xlor hisobida dezinfeksiya qilinadi?",
+      "c": "1 litr suvga 100–150 mg",
+      "w": [
+        "1 litr suvga 0,5 mg",
+        "1 litr suvga 0,2–0,5 mg",
+        "1 m² yerga 0,5 litr"
+      ],
+      "x": "«Quduqning suvli qismi esa 1 litr suvga 100–150 mg faol xlor hisobida dezinfeksiya qilinadi»"
+    },
+    {
+      "q": "Xlor quduq suvi bilan necha soat aloqada bo'ladi?",
+      "c": "1,5–2 soat",
+      "w": [
+        "3–4 soat",
+        "3–5 soat",
+        "6 soat"
+      ],
+      "x": "«xlor suv bilan 1,5–2 soat aloqada bo'lgach»"
+    },
+    {
+      "q": "Quduqni doimiy zararsizlantirish uchun nima ishlatiladi?",
+      "c": "Keramik patron",
+      "w": [
+        "Xlorli ohak eritmasi",
+        "Kalsiy gipoxlorid eritmasi",
+        "Xromat indikatori"
+      ],
+      "x": "«Doimiy dezinfeksiya uchun keramik patron ishlatiladi»"
+    },
+    {
+      "q": "Xlorning optimal dozasida suv bilan 30 daqiqa aloqadan keyin erkin qoldiq xlor necha mg/l dan oshmasligi kerak?",
+      "c": "0,5 mg/l dan oshmasligi kerak",
+      "w": [
+        "0,3 mg/l dan oshmasligi kerak",
+        "1,5 mg/l dan oshmasligi kerak",
+        "3,0 mg/l dan oshmasligi kerak"
+      ],
+      "x": "«erkin qoldiq xlor 0,5 mg/l dan oshmasa»"
+    }
+  ],
+  "083": [
+    {
+      "q": "O'rtacha proporsional sinama qachon olinadi?",
+      "c": "Oqava suv hosil bo'lishi tartibsiz bo'lganda",
+      "w": [
+        "Oqava suv hosil bo'lishi bir tekis bo'lganda",
+        "Muallaq moddalar 10 mg/l dan oshganda",
+        "Erigan kislorod aniqlanganda"
+      ],
+      "x": "«Hosil bo'lish tartibsiz bo'lsa, o'rtacha proporsional sinama olinadi»"
+    },
+    {
+      "q": "Cho'kadigan moddalar qaysi asbobda aniqlanadi?",
+      "c": "Lisenko silindrida",
+      "w": [
+        "Bezzol filtrida",
+        "Rangsiz silindrda",
+        "Snellen shriftida"
+      ],
+      "x": "«Cho'kadigan moddalar Lisenko silindrida aniqlanadi»"
+    },
+    {
+      "q": "Muallaq moddalar miqdori 10 mg/l dan oshganda qaysi usul qo'llanadi?",
+      "c": "Bezzol filtri usuli",
+      "w": [
+        "Lisenko silindri usuli",
+        "Faol cho'kma usuli",
+        "O'rtacha arifmetik qiymat usuli"
+      ],
+      "x": "«Muallaq moddalar miqdori 10 mg/l dan oshganda Bezzol filtri usuli qo'llanadi»"
+    },
+    {
+      "q": "Bezzol filtri qanday haroratda va qancha vaqt quritiladi?",
+      "c": "105°C da 5 soat",
+      "w": [
+        "60°C da 2 soat",
+        "3°C da 20 soat",
+        "20°C da 10 daqiqa"
+      ],
+      "x": "«filtr 105°C da 5 soat quritilib tortiladi»"
+    },
+    {
+      "q": "Erigan kislorodni aniqlash uchun olingan namunada konservatsiya nima uchun kerak?",
+      "c": "Mikroorganizmlar kislorodni sarflashini to'xtatadi",
+      "w": [
+        "Faol cho'kma dozasi va cho'kish tezligi aniqlanadi",
+        "Muallaq moddalar cho'kadi va tiniqlik aniqlanadi",
+        "Gijja tuxumlari va patogen mikroorganizmlar aniqlanadi"
+      ],
+      "x": "«Bunday konservatsiya mikroorganizmlar kislorodni sarflashini to'xtatadi»"
+    },
+    {
+      "q": "Biokimyoviy kislorod ehtiyoji (BKE) nima?",
+      "c": "Organik moddalarni mikroorganizmlar oksidlashi uchun sarflanadigan kislorod miqdori",
+      "w": [
+        "Tozalangan oqava suvdagi erigan kislorodning stansiyadan chiqayotgan umumiy miqdori",
+        "Faol cho'kmaning kislorodga ehtiyoji va cho'kish tezligi bo'yicha ko'rsatkich",
+        "Suvdagi muallaq moddalarning cho'kma indeksi va mikroorganizmlar soni"
+      ],
+      "x": "«BKE suvdagi organik moddalarni mikroorganizmlar oksidlashi uchun sarflanadigan kislorod miqdori»"
+    },
+    {
+      "q": "Suv havzasiga tashlanayotgan maishiy oqova suvda BKE necha mg/l O₂ dan oshmasligi kerak?",
+      "c": "15–20 mg/l O₂ dan oshmasligi kerak",
+      "w": [
+        "10 mg/l O₂ dan oshmasligi kerak",
+        "80 mg/l O₂ dan oshmasligi kerak",
+        "0,1 mg/l O₂ dan oshmasligi kerak"
+      ],
+      "x": "«BKE 15–20 mg/l O₂ dan oshmasligi»"
+    },
+    {
+      "q": "Suv havzasiga tashlanayotgan maishiy oqovaning turg'unligi necha foizdan kam bo'lmasligi kerak?",
+      "c": "80 foizdan",
+      "w": [
+        "15 foizdan",
+        "20 foizdan",
+        "5 foizdan"
+      ],
+      "x": "«turg'unligi esa 80 foizdan kam bo'lmasligi kerak»"
+    },
+    {
+      "q": "Epidemiologik xavfsizlikning bilvosita ko'rsatkichi nima?",
+      "c": "Koli-titr",
+      "w": [
+        "Cho'kma indeksi",
+        "Erigan kislorod",
+        "Muallaq modda"
+      ],
+      "x": "«Epidemiologik xavfsizlikning bilvosita ko'rsatkichi koli-titr»"
+    },
+    {
+      "q": "Tozalash samarasini aniqlashda kirayotgan va tozalangan suv qanday olinadi?",
+      "c": "Suvning inshootdan o'tish vaqti hisobga olingan holda, bir vaqtda emas",
+      "w": [
+        "Bir vaqtda, har soatda bir xil hajmda va bir idishga aralashtirilib",
+        "Har soatda bir xil hajmda olinib, o'rtacha arifmetik qiymati hisoblanadi",
+        "Ertalab va kechqurun ikki marta, stansiyadan chiqayotgan suvdan"
+      ],
+      "x": "«ular bir vaqtda emas, suvning inshootdan o'tish vaqti hisobga olingan holda olinadi»"
+    }
+  ],
+  "084": [
+    {
+      "q": "Koli-indeks nima?",
+      "c": "1 litr suvdagi ichak tayoqchasi guruhi bakteriyalarining soni",
+      "w": [
+        "Ichak tayoqchasi topiladigan eng kam suv hajmi, ya'ni titr",
+        "1 cm³ suvdagi umumiy mikroblar soni",
+        "300 cm³ suvdagi esherixiyalar soni"
+      ],
+      "x": "«Koli-indeks 1 litr suvdagi ichak tayoqchasi guruhi bakteriyalarining soni»"
+    },
+    {
+      "q": "Koli-titr nima?",
+      "c": "Ichak tayoqchasi aniqlanadigan eng kam suv hajmi (ml)",
+      "w": [
+        "1 litr suvdagi umumiy mikroblar va kolifaglar soni",
+        "200 cm³ suvda bo'lmasligi kerak bo'lgan kolifaglar soni",
+        "Petri idishida 24 soat o'sgan koloniyalar soni"
+      ],
+      "x": "«Koli-titr esa ichak tayoqchasi aniqlanadigan eng kam suv hajmi (ml)»"
+    },
+    {
+      "q": "Ichimlik suvida koli-indeks necha dan oshmasligi kerak?",
+      "c": "3 dan oshmasligi kerak",
+      "w": [
+        "100 dan oshmasligi kerak",
+        "300 dan oshmasligi kerak",
+        "200 dan oshmasligi kerak"
+      ],
+      "x": "«Ichimlik suvida koli-indeks 3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Koli-indeks 3 bo'lsa, koli-titr nimaga teng bo'ladi?",
+      "c": "333 ml ga teng",
+      "w": [
+        "111 ml ga teng",
+        "0,4 ml ga teng",
+        "100 ml ga teng"
+      ],
+      "x": "«koli-indeks 3 bo'lsa, koli-titr 333 ml ga teng»"
+    },
+    {
+      "q": "Ichak tayoqchasi qaysi ikki usul bilan aniqlanadi?",
+      "c": "Membranali filtr va achitish usullari",
+      "w": [
+        "Gram bo'yash va oksidaza testi usullari",
+        "Endo muhiti va agar usullari",
+        "Loyqalanish va gaz usullari"
+      ],
+      "x": "«Ichak tayoqchasi ikki yo'l bilan aniqlanadi: membranali filtr usuli va achitish usuli»"
+    },
+    {
+      "q": "Umumiy mikroblar soni qanday aniqlanadi?",
+      "c": "1 ml suv Petri idishida agar bilan aralashtirilib, 37°C da 24 soat ushlanadi",
+      "w": [
+        "100 ml suv glyukoza-peptonli muhitga ekilib, 37°C da 24 soat ushlanadi",
+        "Endo muhitiga shtrix shaklida ekilib, 37°C da 16–18 soat ushlanadi",
+        "Yarim suyuq muhitga ekilib, 37°C da 4–5 soat ushlanadi"
+      ],
+      "x": "«1 ml suv Petri idishida agar bilan aralashtirilib, 37°C da 24 soat ushlanadi va o'sgan koloniyalar sanaladi»"
+    },
+    {
+      "q": "Gaz va loyqalik hosil bo'lgan ekmalar tasdiqlash uchun qaysi muhitga ekiladi?",
+      "c": "Endo muhitiga (fuksin-sulfat agariga)",
+      "w": [
+        "Glyukoza-peptonli muhitga",
+        "Konsentrlangan muhitli flakonga",
+        "Glyukozali yarim suyuq muhitga"
+      ],
+      "x": "«Gaz va loyqalik hosil bo'lgan ekmalardan Endo muhitiga (fuksin-sulfat agariga) ekiladi»"
+    },
+    {
+      "q": "Endo muhitida qanday koloniya ichak tayoqchasiga xos?",
+      "c": "To'q qizil metallsimon yaltiroq koloniya",
+      "w": [
+        "Oksidaza testida bir daqiqada ko'karadigan koloniya",
+        "Rangi o'zgarmagan filtr qog'ozdagi koloniya",
+        "Loyqa va gaz hosil qiluvchi koloniya"
+      ],
+      "x": "«To'q qizil metallsimon yaltiroq koloniya o'ssa»"
+    },
+    {
+      "q": "Ochiq suv havzasini sanitariya tekshirish dasturi necha banddan iborat?",
+      "c": "23 banddan",
+      "w": [
+        "10 banddan",
+        "4 banddan",
+        "16 banddan"
+      ],
+      "x": "«Ochiq suv havzasini sanitariya tekshirish dasturi 23 banddan iborat»"
+    },
+    {
+      "q": "Dalolatnomani kimlar imzolaydi?",
+      "c": "Sanitariya shifokori, bo'lim boshlig'i va mas'ul xodim",
+      "w": [
+        "Laboratoriya xodimi, ma'muriyat va tekshiruvda ishtirok etgan shaxslar",
+        "Bo'lim boshlig'i, aholi va tekshiruvda ishtirok etgan shaxslar",
+        "Sanitariya shifokori, laboratoriya xodimi va ma'muriyat"
+      ],
+      "x": "«Dalolatnomani sanitariya shifokori, bo'lim boshlig'i va mas'ul xodim imzolaydi»"
+    }
+  ],
+  "085": [
+    {
+      "q": "Fizik-kimyoviy tahlil uchun namuna olinadigan har bir uchastkaning maydoni qancha?",
+      "c": "25 m² maydon",
+      "w": [
+        "20×20 sm maydon",
+        "30 g namuna",
+        "1 kg namuna"
+      ],
+      "x": "«har birining maydoni 25 m² bo'lgan ikkita uchastka tanlanadi»"
+    },
+    {
+      "q": "Tuproqda 90 foiz qum va 10 foiz loy bo'lsa, u qanday tuproq deyiladi?",
+      "c": "Qumloq",
+      "w": [
+        "Soz tuproq",
+        "Loy tuproq",
+        "Chang va loy zarralari"
+      ],
+      "x": "«90 foiz qum va 10 foiz loy bo'lsa qumloq»"
+    },
+    {
+      "q": "G'ovaklik yuqori bo'lsa, tuproqning filtrlash xususiyati qanday bo'ladi?",
+      "c": "Past, ya'ni tuproq nosog'lom hisoblanadi",
+      "w": [
+        "Yuqori, ya'ni tuproq sog'lom hisoblanadi",
+        "O'z-o'zini tozalash yaxshi o'tadi",
+        "Qum tuproqning g'ovakligi 40 foiz bo'ladi"
+      ],
+      "x": "«u yuqori bo'lsa tuproqning filtrlash xususiyati past, ya'ni tuproq nosog'lom hisoblanadi»"
+    },
+    {
+      "q": "G'ovaklik necha foiz bo'lganda tuproqning o'z-o'zini tozalashi yaxshi o'tadi?",
+      "c": "60–65 foiz bo'lganda",
+      "w": [
+        "40 foiz bo'lganda",
+        "82 foiz bo'lganda",
+        "10 foiz bo'lganda"
+      ],
+      "x": "«g'ovaklik 60–65 foiz bo'lganda esa o'z-o'zini tozalash yaxshi o'tadi»"
+    },
+    {
+      "q": "Gelmintologik tekshiruv uchun namuna qanday chuqurlikdan olinadi?",
+      "c": "2–3 sm chuqurlikdan",
+      "w": [
+        "20 sm chuqurlikdan",
+        "0,75–2,0 m chuqurlikdan",
+        "1,75–2,0 m chuqurlikdan"
+      ],
+      "x": "«odamlar tez-tez keladigan joylardan 2–3 sm chuqurlikdan olinadi»"
+    },
+    {
+      "q": "Parazitologik ifloslanishning intensiv ko'rsatkichi nimani ifodalaydi?",
+      "c": "100 g yoki 1 kg tuproqdagi tuxum, lichinka, sista va oosista sonini",
+      "w": [
+        "Parazit aniqlangan namunalar sonining foizdagi nisbatini",
+        "Sanitariya-muhofaza hududlaridagi gijja tuxumlarining dona/kg miqdorini",
+        "Ifloslangan tuproqdagi ichak tayoqchalari sonini"
+      ],
+      "x": "«100 g yoki 1 kg tuproqdagi tuxum, lichinka, sista va oosista soni»"
+    },
+    {
+      "q": "Sanitariya-bakteriologik ko'rsatkichlarga qaysilar kiradi?",
+      "c": "Termofil bakteriyalar indeksi, ichak tayoqchasi titri, Clostridium perfringens titri va patogen mikroorganizmlar",
+      "w": [
+        "Oqsil azoti, ammoniy va nitrat azoti, xloridlar, pH, pestitsid qoldiqlari, fenollar va kanserogenlar",
+        "Benz(a)piren, simob, mishyak va qo'rg'oshin hamda neft uglevodorodlari va kanserogenlar",
+        "Sinantrop pashsha lichinka va g'umbaklari hamda gijja tuxumlari, sista va oosistalar"
+      ],
+      "x": "«termofil bakteriyalar indeksi, ichak tayoqchasi guruhi bakteriyalari titri (g), Clostridium perfringens titri va patogen mikroorganizmlar»"
+    },
+    {
+      "q": "Benz(a)piren uchun ruxsat etilgan konsentratsiya qancha?",
+      "c": "Benz(a)piren 0,02 mg/kg",
+      "w": [
+        "Benz(a)piren 2,1 mg/kg",
+        "Benz(a)piren 2,0 mg/kg",
+        "Benz(a)piren 32,0 mg/kg"
+      ],
+      "x": "«benz(a)piren 0,02 mg/kg, simob 2,1 mg/kg, mishyak 2,0 mg/kg, qo'rg'oshin 32,0 mg/kg»"
+    },
+    {
+      "q": "Tuproq ustidan joriy sanitariya nazorati qanday davriylikda o'tkaziladi?",
+      "c": "Yiliga ikki marta, bahor va kuzda",
+      "w": [
+        "Yiliga bir marta, yozda, ichimlik suvi manbalari zonalarida",
+        "Oyda bir marta, maktab va tibbiyot tashkilotlarida",
+        "Haftada bir marta, rekreatsiya va turar joy hududlarida"
+      ],
+      "x": "«yiliga ikki marta, bahor va kuzda o'tkaziladi»"
+    },
+    {
+      "q": "Entomologik holat qanday baholanadi?",
+      "c": "20×20 sm maydonda sinantrop pashsha lichinka va g'umbaklari bor-yo'qligi",
+      "w": [
+        "25 m² maydonda gijja tuxumlari va lichinkalar soni",
+        "Tuproqdagi ichak tayoqchasi titri va patogen mikroorganizmlar soni",
+        "Tuproq g'ovakligi va donadorligi ko'rsatkichi"
+      ],
+      "x": "«Entomologik holat 20×20 sm maydonda sinantrop pashsha lichinka va g'umbaklari bor-yo'qligi bilan baholanadi»"
+    }
+  ]
+}
