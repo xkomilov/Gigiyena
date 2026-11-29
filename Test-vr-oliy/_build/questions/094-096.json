@@ -1,0 +1,308 @@
+{
+ "094": [
+  {
+   "q": "Ko'rinadigan optik nurlanish qaysi to'lqin uzunligida bo'ladi?",
+   "c": "To'lqin uzunligi 380–760 nm",
+   "w": [
+    "To'lqin uzunligi 291 nm",
+    "To'lqin uzunligi 120–150 nm",
+    "To'lqin uzunligi 50–70 nm"
+   ],
+   "x": "«To'lqin uzunligi 380–760 nm bo'lgan optik nurlanish ko'zga ta'sir qilib yorug'lik sezgisini paydo qiladi»"
+  },
+  {
+   "q": "Ko'rish o'tkirligi nima?",
+   "c": "Ko'zning mayda qismlarni ajrata olish qobiliyati",
+   "w": [
+    "Buyumning ravshanligi va rangi bilan farqini ajrata olish qobiliyati",
+    "Ko'zning akkomodatsiya va konvergensiyaga zo'r kelishi",
+    "Ko'zning bir tekis yoritilmagan ish joyiga moslashishi"
+   ],
+   "x": "«Ko'rish o'tkirligi — ko'zning mayda qismlarni ajrata olish qobiliyati»"
+  },
+  {
+   "q": "Kontrast sezuvchanlik nima?",
+   "c": "Buyumning ravshanligi va rangi bilan boshqalardan farqini ajrata olish qobiliyati",
+   "w": [
+    "Ko'zning mayda qismlarni yuzaning yoritilganligiga qarab ajrata olish qobiliyati",
+    "Qora buyumni oq yuzadan 50–70 lk da ajratib olish qobiliyati",
+    "Ranglar kam farq qilganda yoritilganlikni oshirib ajratish qobiliyati"
+   ],
+   "x": "«Kontrast sezuvchanlik — buyumning ravshanligi va rangi bilan boshqalardan farqini ajrata olish qobiliyati»"
+  },
+  {
+   "q": "Ozon qanday uzunlikdagi to'lqinli nurlarni ushlab qoladi?",
+   "c": "291 nm dan qisqa to'lqinli nurlarni",
+   "w": [
+    "380–760 nm oralig'idagi to'lqinli nurlarni",
+    "760 nm dan uzun to'lqinli nurlarni",
+    "Atmosfera changidagi suv zarrachalari nurlarini"
+   ],
+   "x": "«Ozon 291 nm dan qisqa to'lqinli nurlarni ushlab qoladi»"
+  },
+  {
+   "q": "Sanoati rivojlangan shaharlarda yorug'lik toza joylardagi havoga nisbatan necha foiz kamayadi?",
+   "c": "40–50 foiz",
+   "w": [
+    "25 foiz",
+    "5–6 foiz",
+    "60–70 foiz"
+   ],
+   "x": "«yorug'lik toza joylardagi havoga nisbatan 40–50 foiz kamayadi»"
+  },
+  {
+   "q": "Yorug'lik koeffitsiyenti nima?",
+   "c": "Deraza oynalari yuzasining pol yuzasiga nisbati",
+   "w": [
+    "Ish joyi yoritilganligining tashqi yoritilganlikka nisbati",
+    "Ish joyidan deraza ramasining yuqori chetigacha burchak",
+    "Oynaga soya tushiradigan binolar borligi nisbati"
+   ],
+   "x": "«Yorug'lik koeffitsiyenti — deraza oynalari yuzasining pol yuzasiga nisbati»"
+  },
+  {
+   "q": "Yorug'lik tushish burchagi qanchadan kam bo'lmasligi kerak?",
+   "c": "27° dan kam bo'lmasligi kerak",
+   "w": [
+    "5° dan kam bo'lmasligi kerak",
+    "25° dan kam bo'lmasligi kerak",
+    "50° dan kam bo'lmasligi kerak"
+   ],
+   "x": "«u 27° dan kam bo'lmasligi kerak»"
+  },
+  {
+   "q": "Tuynuk burchagi qanchadan kam bo'lmasligi kerak?",
+   "c": "5° dan kam bo'lmasligi kerak",
+   "w": [
+    "27° dan kam bo'lmasligi kerak",
+    "25° dan kam bo'lmasligi kerak",
+    "50° dan kam bo'lmasligi kerak"
+   ],
+   "x": "«bu burchak 5° dan kam bo'lmasligi kerak»"
+  },
+  {
+   "q": "Tabiiy yorug'lik koeffitsiyenti (TYoK) qanday asbob bilan o'lchanadi?",
+   "c": "Lyuksmetr yordamida ichki va tashqi yoritilganlik o'lchanadi",
+   "w": [
+    "Rulet yordamida deraza va xona o'lchamlari o'lchanadi",
+    "Galvanometr yordamida pol yuzasi o'lchanadi",
+    "Fotoelement yordamida oyna yuzasi o'lchanadi"
+   ],
+   "x": "«Ichki va tashqi yoritilganlik lyuksmetr yordamida bir vaqtda o'lchanadi»"
+  },
+  {
+   "q": "Maktab sinflari uchun TYoK qancha bo'lishi kerak?",
+   "c": "1,5 foiz",
+   "w": [
+    "0,5–0,75 foiz",
+    "2,5 foiz",
+    "1,6–2,5 foiz"
+   ],
+   "x": "«Maktab sinflari, laboratoriya va ustaxonalar uchun TYoK 1,5 foiz»"
+  }
+ ],
+ "095": [
+  {
+   "q": "Sun'iy yoritishda yorug'lik spektri nimaga yaqinlashishi lozim?",
+   "c": "Tabiiy quyosh nuriga",
+   "w": [
+    "Cho'g'lanma lampalar spektriga",
+    "Oddiy oq lyuminessent lampalar spektriga",
+    "Shamlar va kerosin chiroqlari spektriga"
+   ],
+   "x": "«Yorug'lik spektri tabiiy quyosh nuriga yaqinlashishi lozim»"
+  },
+  {
+   "q": "Qaysi lyuminessent lampalarni qo'llash afzal?",
+   "c": "Iliq-oq (TBS) lampalarni",
+   "w": [
+    "Oddiy oq lyuminessent lampalarni",
+    "Cho'g'lanma lampalarni",
+    "Kunduzgi yorug'lik beruvchi lampalarni"
+   ],
+   "x": "«iliq-oq (TBS) lyuminessent lampalarni qo'llash afzal»"
+  },
+  {
+   "q": "Lyuminessent lampalar nega aniq mayda ishlar uchun tavsiya etilmaydi?",
+   "c": "Stroboskopik effekt beradi",
+   "w": [
+    "Spektri qizil-to'q sariq nurlardan iborat",
+    "Xona havosini ifloslantiradi",
+    "Ko'proq quvvat talab qiladi"
+   ],
+   "x": "«lyuminessent lampalar yuqori chastotali miltillashi tufayli stroboskopik effekt beradi»"
+  },
+  {
+   "q": "Sun'iy yoritish tizimlari qanday turlarga bo'linadi?",
+   "c": "Umumiy, mahalliy va aralash",
+   "w": [
+    "To'g'ri, qaytarilgan va tarqoq",
+    "Umumiy, tarqoq va aralash",
+    "Mahalliy, qaytarilgan va to'g'ri"
+   ],
+   "x": "«Sun'iy yoritish umumiy (shiftdagi yoritgichlar), mahalliy (ish joyida) va aralash»"
+  },
+  {
+   "q": "O'quv xonalarida qaysi yoritgichlar eng yaxshi hisoblanadi?",
+   "c": "Tarqoq yorug'lik yoritgichlari",
+   "w": [
+    "To'g'ri yorug'lik yoritgichlari",
+    "Qaytarilgan yorug'lik yoritgichlari",
+    "Shamlar va kerosin chiroqlari"
+   ],
+   "x": "«tarqoq yorug'lik yoritgichlari (sut rangli sharlar) yorug'likni bir tekis tarqatadi va o'quv xonalarida eng yaxshi hisoblanadi»"
+  },
+  {
+   "q": "O'quv xonalarida doska bilan yoritgichlar oralig'i qancha bo'lishi kerak?",
+   "c": "Oralig'i 1,2 m bo'lishi kerak",
+   "w": [
+    "Oralig'i 1 m bo'lishi kerak",
+    "Oralig'i 0,5 m bo'lishi kerak",
+    "Oralig'i 0,1 m bo'lishi kerak"
+   ],
+   "x": "«doska bilan yoritgichlar oralig'i 1,2 m bo'lishi kerak»"
+  },
+  {
+   "q": "Standartda xonalar yoritilganlik darajasi bo'yicha nechta toifaga bo'lingan?",
+   "c": "Sakkiz toifaga",
+   "w": [
+    "Besh toifaga",
+    "Uch toifaga",
+    "Ikki toifaga"
+   ],
+   "x": "«xonalar yoritilganlik darajasi bo'yicha sakkiz toifaga bo'lingan»"
+  },
+  {
+   "q": "Obyektiv luksmetr qanday qismlardan iborat?",
+   "c": "Fotoelement va strelkali galvanometr",
+   "w": [
+    "Selen fotoelementi va nasadka shkalasi",
+    "Strelkali galvanometr va ikkita klemma",
+    "Fotoelement va svetofiltr nasadka"
+   ],
+   "x": "«Obyektiv luksmetr yorug'likka sezgir fotoelement (selen fotoelementi) va unga ulangan strelkali galvanometrdan iborat»"
+  },
+  {
+   "q": "Yoritilganlikni o'lchashdan oldin qaysi nazorat nuqtalari belgilanadi?",
+   "c": "Xona o'rtasi, devor yonida, yoritgichlar tagida va ustida",
+   "w": [
+    "Xona o'rtasi, devor yonida, soya tushadigan joyda",
+    "Yoritgichlar ustida, ishchi va moslamalar yonida, qatorda",
+    "Devor yonida, fotoelement va galvanometr oldida"
+   ],
+   "x": "«xona o'rtasi, devor yonida, yoritgichlar tagida, yoritgichlar ustida»"
+  },
+  {
+   "q": "Hozirgi vaqtda amaldagi yoritish normasi qaysi?",
+   "c": "ShNQ 2.01.05-24",
+   "w": [
+    "QMQ 2.01.05-19",
+    "O'zDavST/GOST 24940-81",
+    "ARGUS-01"
+   ],
+   "x": "«hozirgi vaqtda amaldagi norma ShNQ 2.01.05-24 bo'lib»"
+  }
+ ],
+ "096": [
+  {
+   "q": "Kattalar tanasining o'rtacha necha foizi suvdan iborat?",
+   "c": "65 foizi",
+   "w": [
+    "80 foizi",
+    "20 foizi",
+    "45 foizi"
+   ],
+   "x": "«Odam tanasining o'rtacha 65 foizi (kattalarda)»"
+  },
+  {
+   "q": "Organizmdan necha foiz suv yo'qolganda chanqash paydo bo'ladi?",
+   "c": "5 foiz",
+   "w": [
+    "10 foiz",
+    "20 foiz",
+    "2 foiz"
+   ],
+   "x": "«Organizmdan 5 foiz suv yo'qolsa chanqash paydo bo'ladi»"
+  },
+  {
+   "q": "Suv yo'qotilishi qancha bo'lganda suvsizlanish tufayli o'lim bo'lishi mumkin?",
+   "c": "20 foizdan ortiq",
+   "w": [
+    "5 foizdan ortiq",
+    "10 foizdan ortiq",
+    "2 foizdan ortiq"
+   ],
+   "x": "«20 foizdan ortiq yo'qotilganda suvsizlanish tufayli o'lim bo'lishi mumkin»"
+  },
+  {
+   "q": "Qulay mikroiqlimda suvga fiziologik ehtiyoj sutkada taxminan qancha?",
+   "c": "Taxminan 2,2 litr",
+   "w": [
+    "Taxminan 1,5 litr",
+    "Taxminan 8–10 litr",
+    "Taxminan 10–12 litr"
+   ],
+   "x": "«suvga fiziologik ehtiyoj sutkada taxminan 2,2 litrni tashkil qiladi»"
+  },
+  {
+   "q": "Organizm suv ehtiyoji nimalar hisobiga qoplanadi?",
+   "c": "Suyuqlik ichish, oziq-ovqatdagi suv va oksidlanishda hosil bo'ladigan suv",
+   "w": [
+    "Suyuqlik ichish, kiyim-kechak va turar joyni toza tutish uchun sarflanadigan suv",
+    "Suyuqlik ichish, oziq-ovqat tarkibidagi suv va chiniqtirish uchun sarflanadigan suv",
+    "Suyuqlik ichish, tana tozaligini saqlash va idish-tovoq yuvish uchun sarflanadigan suv"
+   ],
+   "x": "«Organizm ehtiyoji suyuqlik ichish (1–1,5 l), oziq-ovqat tarkibidagi suv (1–1,5 l) va to'qimalarda oziq moddalar oksidlanganda hosil bo'ladigan suv (0,3–0,4 l) hisobiga qoplanadi»"
+  },
+  {
+   "q": "Suv orqali tarqaladigan epidemiyalarning o'ziga xos belgisi qaysi?",
+   "c": "Qisqa vaqt ichida bir xil kasallikka ko'p odam chalinadi",
+   "w": [
+    "Kasallik aniq bir yashash joyi bilan cheklanmaydi",
+    "Ifloslangan manba zararsizlantirilgach kasallanish ortadi",
+    "Mikroorganizmlar suv muhitida bir necha kunda yo'qoladi"
+   ],
+   "x": "«qisqa vaqt ichida bir xil kasallikka ko'p odam chalinadi (ommaviy kasallanish)»"
+  },
+  {
+   "q": "Vodoprovod va kanalizatsiyasi bor, lekin vannasi yo'q turar joyda bir kishiga sutkasiga qancha suv me'yorlanadi?",
+   "c": "Bir kishiga sutkasiga 95 l",
+   "w": [
+    "Bir kishiga sutkasiga 150 l",
+    "Bir kishiga sutkasiga 195 l",
+    "Bir kishiga sutkasiga 250 l"
+   ],
+   "x": "«bir kishiga sutkasiga: vodoprovod va kanalizatsiyasi bor, lekin vannasi yo'q bino — 95 l»"
+  },
+  {
+   "q": "Yuqumli kasalliklar shifoxonasida bir sutkada bitta o'rin uchun qancha suv sarflanadi?",
+   "c": "Bitta o'ringa 240 l",
+   "w": [
+    "Bitta o'ringa 115–200 l",
+    "Bitta o'ringa 13 l",
+    "Bitta o'ringa 360 l"
+   ],
+   "x": "«bir sutkada bitta o'rin uchun 115–200 l, yuqumli kasalliklar shifoxonasida 240 l»"
+  },
+  {
+   "q": "O'zMSt 133:2024 milliy standarti qaysi standart o'rniga ishlab chiqilgan?",
+   "c": "O'z DSt 950:2011 standarti",
+   "w": [
+    "Qurilish normasi 2.04.01-98 standarti",
+    "O'z DSt 133:2024 milliy standarti",
+    "O'zMSt 950:2011 milliy standarti"
+   ],
+   "x": "«u 2024-yil 9-iyundan amalga kiritilgan va avvalgi O'z DSt 950:2011 o'rniga ishlab chiqilgan»"
+  },
+  {
+   "q": "Suvda ichak tayoqchalari guruhi bakteriyalari (koli-indeks) 1 dm³ da ko'pi bilan qancha bo'lishi kerak?",
+   "c": "Ko'pi bilan 3",
+   "w": [
+    "Ko'pi bilan 100",
+    "Ko'pi bilan 45",
+    "Ko'pi bilan 20"
+   ],
+   "x": "«ichak tayoqchalari guruhi bakteriyalari (koli-indeks) ko'pi bilan 3»"
+  }
+ ]
+}
