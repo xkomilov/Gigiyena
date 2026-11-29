@@ -1,0 +1,308 @@
+{
+ "100": [
+  {
+   "q": "Ichimlik suvi qanday talablarga javob berishi kerak?",
+   "c": "Epidemiologik jihatdan xavfsiz, kimyoviy tarkibi bo'yicha zararsiz va organoleptik xususiyatlari qulay",
+   "w": [
+    "Epidemiologik jihatdan zararsiz, kimyoviy tarkibi bo'yicha xavfsiz va radiatsion jihatdan qulay",
+    "Organoleptik jihatdan xavfsiz, kimyoviy tarkibi bo'yicha qulay va epidemiologik jihatdan zararsiz",
+    "Radiatsion jihatdan zararsiz, kimyoviy tarkibi bo'yicha qulay va organoleptik jihatdan xavfsiz"
+   ],
+   "x": "«Ichimlik suvi epidemiologik jihatdan xavfsiz, kimyoviy tarkibi bo'yicha zararsiz, organoleptik xususiyatlari bo'yicha qulay»"
+  },
+  {
+   "q": "Suvda umumiy mikroblar soni 1 sm³ da ko'pi bilan qancha bo'lishi kerak?",
+   "c": "Ko'pi bilan 100",
+   "w": [
+    "Ko'pi bilan 3",
+    "Ko'pi bilan 20",
+    "Ko'pi bilan 1000"
+   ],
+   "x": "«umumiy mikroblar soni 1 sm³ da ko'pi bilan 100»"
+  },
+  {
+   "q": "Koli-indeks 1 dm³ suvda ko'pi bilan qancha bo'lishi kerak?",
+   "c": "Ko'pi bilan 3",
+   "w": [
+    "Ko'pi bilan 100",
+    "Ko'pi bilan 20",
+    "Ko'pi bilan 1000"
+   ],
+   "x": "«koli-indeks 1 dm³ da ko'pi bilan 3»"
+  },
+  {
+   "q": "Ichimlik suvida rangdorlik va pH qanday bo'lishi kerak?",
+   "c": "Rangdorlik 20°, pH 6–9",
+   "w": [
+    "Rangdorlik 25°, pH 3–5",
+    "Rangdorlik 30°, pH 7–10",
+    "Rangdorlik 50°, pH 1–5"
+   ],
+   "x": "«rangdorlik 20°, pH 6–9»"
+  },
+  {
+   "q": "Sanitariya jihatdan ishonchlilik tartibida qaysi suvlar birinchi tanlanadi?",
+   "c": "Qatlamlararo bosimli suvlar",
+   "w": [
+    "Qatlamlararo bosimsiz suvlar",
+    "Grunt suvlari",
+    "Ochiq suv manbalari"
+   ],
+   "x": "«sanitariya jihatdan ishonchlilik tartibida tanlanadi: qatlamlararo bosimli suvlar»"
+  },
+  {
+   "q": "Suv ta'minoti manbalari nechta sinfga bo'linadi?",
+   "c": "Uchta sinfga",
+   "w": [
+    "Beshta sinfga",
+    "Uch kamarga",
+    "Beshta guruhga"
+   ],
+   "x": "«Suv ta'minoti manbalari uchta sinfga bo'linadi»"
+  },
+  {
+   "q": "Sanitariya muhofaza zonasining 1-kamari qanday zona hisoblanadi?",
+   "c": "Qat'iy tartibli zona",
+   "w": [
+    "Cheklash zonasi",
+    "Kuzatuv zonasi",
+    "Suv olish zonasi"
+   ],
+   "x": "«1-kamar — qat'iy tartibli zona»"
+  },
+  {
+   "q": "Suvni zararsizlantirishda erkin qoldiq xlor qancha bo'lishi kerak?",
+   "c": "Erkin qoldiq xlor 0,2–0,5 mg/dm³",
+   "w": [
+    "Erkin qoldiq xlor 0,8–1,2 mg/dm³",
+    "Erkin qoldiq xlor 0,1–0,3 mg/dm³",
+    "Erkin qoldiq xlor 1,5 mg/dm³"
+   ],
+   "x": "«erkin qoldiq xlor 0,2–0,5 mg/dm³ (suv bilan aloqa vaqti kamida 30 daqiqa)»"
+  },
+  {
+   "q": "Bog'langan qoldiq xlor bilan suvning aloqa vaqti kamida qancha bo'lishi kerak?",
+   "c": "Kamida 60 daqiqa",
+   "w": [
+    "Kamida 30 daqiqa",
+    "Kamida 12 daqiqa",
+    "Kamida 10 daqiqa"
+   ],
+   "x": "«bog'langan qoldiq xlor 0,8–1,2 mg/dm³ (kamida 60 daqiqa)»"
+  },
+  {
+   "q": "Qoldiq xlor va ozon konsentratsiyasi qanchalik tez-tez aniqlanadi?",
+   "c": "Kamida soatiga bir marta",
+   "w": [
+    "Kamida 100 soatda bir marta",
+    "Kamida 10 soatda bir marta",
+    "Kamida 3 soatda bir marta"
+   ],
+   "x": "«qoldiq xlor va ozon konsentratsiyasi kamida soatiga bir marta aniqlanadi»"
+  }
+ ],
+ "101": [
+  {
+   "q": "Suvni tozalashning asosiy usullariga nimalar kiradi?",
+   "c": "Suvni tindirish va zararsizlantirish",
+   "w": [
+    "Suvni temirsizlantirish va yumshatish",
+    "Suvni chuchuklashtirish va dezaktivatsiya",
+    "Suvni dezodoratsiya va ftorsizlantirish"
+   ],
+   "x": "«Asosiy usullarga suvni tindirish va zararsizlantirish kiradi»"
+  },
+  {
+   "q": "Suvni tindirish deganda nima tushuniladi?",
+   "c": "Muallaq zarrachalarni cho'ktirish va suvni tiniqlashtirish",
+   "w": [
+    "Suvdan rang beruvchi moddalarni yo'qotish va zararsizlantirish",
+    "Kasallik qo'zg'atuvchilardan suvni tozalash",
+    "Suvga bakteritsid reagent qo'shish va filtrlash"
+   ],
+   "x": "«Suvni tindirish deganda suvda muallaq holda yuruvchi zarrachalarni cho'ktirish va suvni tiniqlashtirish tushuniladi»"
+  },
+  {
+   "q": "Tabiiy tindirishda suv tindirgichda qancha vaqt turadi?",
+   "c": "4–8 soat turadi",
+   "w": [
+    "8–12 soat turadi",
+    "30–60 soat turadi",
+    "1–2 soat turadi"
+   ],
+   "x": "«suv ular orqali juda sekin oqib o'tadi va 4–8 soat turadi»"
+  },
+  {
+   "q": "Koagulyantlar ichida eng ko'p qaysi biri qo'llanadi?",
+   "c": "Alyuminiy sulfat",
+   "w": [
+    "Poliakrilamid",
+    "Kremniy kislota",
+    "Kalsiy bikarbonat"
+   ],
+   "x": "«Eng ko'p alyuminiy sulfat qo'llanadi»"
+  },
+  {
+   "q": "Koagulyant miqdori 1 litr suvga qancha tanlanadi?",
+   "c": "30 mg dan 200 mg gacha",
+   "w": [
+    "0,5 mg dan 1 mg gacha",
+    "1 mg dan 10 mg gacha",
+    "3,5 mg dan 20 mg gacha"
+   ],
+   "x": "«1 litr suvga 30 mg dan 200 mg gacha»"
+  },
+  {
+   "q": "Sekin suzgichda qalinligi 1 m qum qatlamining donalari qancha?",
+   "c": "Qum donalari 0,25–0,5 mm",
+   "w": [
+    "Qum donalari 0,5–1 mm",
+    "Qum donalari 1–1,2 mm",
+    "Qum donalari 30–40 mm"
+   ],
+   "x": "«qalinligi 1 m, donalari 0,25–0,5 mm bo'lgan qum qatlami»"
+  },
+  {
+   "q": "Tez suzgichdan suvning o'tish tezligi soatiga qancha?",
+   "c": "Soatiga 5–8 m",
+   "w": [
+    "Soatiga 0,3 m",
+    "Soatiga 9–12 m",
+    "Soatiga 40–50 m"
+   ],
+   "x": "«o'tish tezligi soatiga 5–8 m»"
+  },
+  {
+   "q": "Markazlashgan tizimda qaysi zararsizlantirish ko'proq qo'llanadi?",
+   "c": "Kimyoviy zararsizlantirish",
+   "w": [
+    "Fizikaviy zararsizlantirish",
+    "Qaynatish orqali zararsizlantirish",
+    "Ultrabinafsha zararsizlantirish"
+   ],
+   "x": "«Markazlashgan tizimda kimyoviy zararsizlantirish ko'proq qo'llanadi»"
+  },
+  {
+   "q": "Temirsizlantirish qanday amalga oshiriladi?",
+   "c": "Aeratsiya, so'ng tindirish va filtrlash",
+   "w": [
+    "Aeratsiya yoki yuqori dozali xlorlash, so'ng dexlorlash",
+    "Ohak-soda, kationit orqali yoki qaynatish",
+    "Distillash va ion almashinuvchi suzgichlar"
+   ],
+   "x": "«temirsizlantirish (aeratsiya, so'ng tindirish va filtrlash)»"
+  },
+  {
+   "q": "Ftorsizlantirish qaysi usul bilan amalga oshiriladi?",
+   "c": "Alyuminiy oksidi orqali filtrlash",
+   "w": [
+    "Distillash va ion almashinuvchi suzgichlar",
+    "Koagulyatsiya, tindirish, filtrlash va distillash",
+    "Aeratsiya yoki yuqori dozali xlorlash"
+   ],
+   "x": "«ftorsizlantirish (alyuminiy oksidi orqali filtrlash)»"
+  }
+ ],
+ "102": [
+  {
+   "q": "Xlor suvda gidrolizga uchrab qaysi modda hosil qiladi?",
+   "c": "Xlorli kislota",
+   "w": [
+    "Gipoxlorit ioni",
+    "Monoxloramin",
+    "Dixloramin"
+   ],
+   "x": "«xlorli (gipoxlorit) kislota hosil qiladi»"
+  },
+  {
+   "q": "Yaxshi saqlangan xlorli ohakda faol xlor qancha bo'ladi?",
+   "c": "35 foizdan kam bo'lmaydi",
+   "w": [
+    "20 foizdan kam bo'lmaydi",
+    "50 foizdan kam bo'lmaydi",
+    "52 foizdan kam bo'lmaydi"
+   ],
+   "x": "«faol xlor 35 foizdan kam bo'lmaydi»"
+  },
+  {
+   "q": "Ammiakli xlorlashda suvga qaysi tartibda reagent qo'shiladi?",
+   "c": "Avval ammiak, so'ng xlor qo'shiladi",
+   "w": [
+    "Avval xlor, so'ng ammiak qo'shiladi",
+    "Avval ozon, so'ng xlor qo'shiladi",
+    "Avval natriy giposulfit, so'ng xlor qo'shiladi"
+   ],
+   "x": "«suvga avval ammiak, 1–2 daqiqadan so'ng xlor qo'shiladi»"
+  },
+  {
+   "q": "Xloramin bilan zararsizlantirishda aloqa muddati qancha bo'lishi kerak?",
+   "c": "2 soatdan kam bo'lmasligi",
+   "w": [
+    "30 daqiqadan kam bo'lmasligi",
+    "60 daqiqadan kam bo'lmasligi",
+    "12 daqiqadan kam bo'lmasligi"
+   ],
+   "x": "«aloqa muddati 2 soatdan kam bo'lmasligi kerak»"
+  },
+  {
+   "q": "Gipoxlorlash suvga qancha xlor qo'shishdan iborat?",
+   "c": "10–20 mg/l xlor",
+   "w": [
+    "0,5–1 mg/l xlor",
+    "3,5 mg/l xlor",
+    "0,2–0,5 mg/l xlor"
+   ],
+   "x": "«suvga 10–20 mg/l xlor qo'shishdan iborat»"
+  },
+  {
+   "q": "Gipoxlorlashdan keyin suv qanday dexlorlanadi?",
+   "c": "Faol ko'mir suzgichidan o'tkaziladi",
+   "w": [
+    "Ammiak qo'shib xlorlanadi",
+    "Kumush ioni qo'shiladi",
+    "Ultrabinafsha nur bilan nurlantiriladi"
+   ],
+   "x": "«faol ko'mir suzgichidan o'tkaziladi»"
+  },
+  {
+   "q": "Gipoxlorlashdan keyin qaysi mikroorganizmlar hayot faoliyatini saqlab qoladi?",
+   "c": "Sibir yarasi sporalari va gijja tuxumlari",
+   "w": [
+    "Bernet rikketsiyasi va dizenteriya amyobasi",
+    "Sil bakteriyalari va viruslar",
+    "Dizenteriya amyobasi va viruslar"
+   ],
+   "x": "«lekin sibir yarasi sporalari va gijja tuxumlari hayot faoliyatini saqlab qoladi»"
+  },
+  {
+   "q": "Ozonning oksidlovchi potensiali qancha?",
+   "c": "Oksidlovchi potensiali +1,9 V",
+   "w": [
+    "Oksidlovchi potensiali +1,36 V",
+    "Oksidlovchi potensiali +0,5 V",
+    "Oksidlovchi potensiali +3 V"
+   ],
+   "x": "«oksidlovchi potensiali (+1,9 V) xlornikidan (+1,36 V) katta»"
+  },
+  {
+   "q": "Kumush ioni bilan zararsizlantirishda 1 litr toza suvga qancha kumush yetarli?",
+   "c": "0,1–1,0 mg kumush",
+   "w": [
+    "0,05 mg kumush",
+    "10–20 mg kumush",
+    "0,5–0,6 mg kumush"
+   ],
+   "x": "«1 litr toza suvga 0,1–1,0 mg kumush yetarli»"
+  },
+  {
+   "q": "Qaynatilganda patogen mikroblarning vegetativ shakli 80 °C da qancha vaqtda o'ladi?",
+   "c": "20–40 soniyada",
+   "w": [
+    "1–2 daqiqada",
+    "3–5 daqiqada",
+    "30 daqiqada"
+   ],
+   "x": "«patogen mikroblarning vegetativ shakli 80 °C da 20–40 soniyada o'ladi»"
+  }
+ ]
+}
