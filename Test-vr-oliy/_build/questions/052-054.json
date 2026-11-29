@@ -1,0 +1,308 @@
+{
+ "052": [
+  {
+   "q": "Havodagi chang miqdorini aniqlashning asosiy usuli qaysi?",
+   "c": "Tortish (gravimetrik, vazn) usuli",
+   "w": [
+    "Sanash usuli, ya'ni zarralar sonini aniqlash",
+    "Instrumental usul va avtomatlashtirilgan tizimlar",
+    "Kimyoviy moddalar uchun yutish muhitlari usuli"
+   ],
+   "x": "«Havodagi chang miqdorini aniqlashning asosiy usuli tortish (gravimetrik, vazn) usuli bo'lib»"
+  },
+  {
+   "q": "Sanash usuli nimani aniqlaydi va nima uchun amalda kam ishlatiladi?",
+   "c": "1 sm³ havodagi chang zarralari sonini, chunki natijani baholash uchun tasdiqlangan me'yor yo'q",
+   "w": [
+    "Filtrda ushlangan chang vaznini aniqlaydi, chunki ish zonasi havosi uchun PDK mg/m³ birligida berilgan",
+    "Chang zarralarining kimyoviy tarkibini aniqlaydi, chunki zarralar kattaligi o'rganilmaydi",
+    "Havodagi gazlar miqdorini aniqlaydi, chunki yutish muhitlari orqali havo o'tkaziladi"
+   ],
+   "x": "«Sanash usuli 1 sm³ havodagi chang zarralari sonini aniqlaydi, lekin amalda juda kam ishlatiladi, chunki natijani baholash uchun tasdiqlangan me'yor yo'q»"
+  },
+  {
+   "q": "Tortish (aspiratsion) usulining mohiyati nimada?",
+   "c": "Changlangan havoning ma'lum hajmini vazni aniq bo'lgan filtrdan o'tkazib, ushlanib qolgan chang miqdorini aniqlash",
+   "w": [
+    "Chang zarralarini okulyar chizg'ich yordamida mikroskopda sanab, ularning sonini aniqlash",
+    "Havoni suyuq yutish muhitlaridan o'tkazib, kimyoviy moddalar miqdorini aniqlash",
+    "Filtrni qaynab turgan aseton bug'ida eritib, chang preparatini tayyorlash"
+   ],
+   "x": "«Tortish usuli changlangan havoning ma'lum hajmini avvaldan vazni aniq bo'lgan filtrdan (so'rg'ich qog'ozdan) o'tkazishga asoslangan»"
+  },
+  {
+   "q": "Filtrdan o'tgan havo hajmi qaysi asbob bilan o'lchanadi?",
+   "c": "Reometr yordamida",
+   "w": [
+    "Aspirator yordamida",
+    "Allonj yordamida",
+    "Analitik tarozi yordamida"
+   ],
+   "x": "«o'tgan havo hajmi esa reometr bilan o'lchanadi»"
+  },
+  {
+   "q": "Changni aniqlashda ishlatiladigan filtrni ushlab turuvchi moslama nima deb ataladi?",
+   "c": "Allonj",
+   "w": [
+    "Aspirator",
+    "Reometr",
+    "Polejayev moslamasi"
+   ],
+   "x": "«filtrni ushlab turuvchi moslama — allonj»"
+  },
+  {
+   "q": "Changni aniqlashda sanoatda ishlab chiqarilgan qaysi filtrlar keng ishlatiladi?",
+   "c": "Elektr zaryadlangan matodan tayyorlangan AFA filtrlari",
+   "w": [
+    "Petri, Polejayev, Drexsler va Zaytsev moslamalari filtrlari",
+    "Moysizlantirilgan paxta va buyum oynasidan tayyorlangan filtrlar",
+    "Reometr bilan o'lchanadigan va aspirator vazifasini bajaradigan filtrlar"
+   ],
+   "x": "«sanoatda ishlab chiqarilgan elektr zaryadlangan matodan tayyorlangan AFA filtrlari keng ishlatiladi»"
+  },
+  {
+   "q": "Tahlil ketma-ketligida filtrlar birinchi nima qilinadi?",
+   "c": "Analitik tarozida tortiladi (m1)",
+   "w": [
+    "Namuna olinadi va qayta tortiladi (m2)",
+    "Natija mg/m³ da hisoblanadi",
+    "Mikroskop stoliga qo'yiladi"
+   ],
+   "x": "«Tahlil quyidagi ketma-ketlikda bajariladi: filtrlar analitik tarozida tortiladi (m1)»"
+  },
+  {
+   "q": "Amaliy ish algoritmida havo filtr orqali qanday tezlikda va qancha vaqt o'tkaziladi?",
+   "c": "15–20 l/min tezlikda 3–5 daqiqa davomida",
+   "w": [
+    "10 l/min dan kam tezlikda 30 daqiqa davomida",
+    "15–20 l/min tezlikda 3 soat davomida",
+    "0,3–12 m/s tezlikda 15–20 daqiqa davomida"
+   ],
+   "x": "«tekshiriladigan havo filtr orqali 15–20 l/min tezlikda 3–5 daqiqa davomida o'tkaziladi»"
+  },
+  {
+   "q": "Chang konsentratsiyasi qaysi formula bilan hisoblanadi?",
+   "c": "X = (m2 − m1) · 1000 / V₂₀",
+   "w": [
+    "X = (m1 − m2) · 100 / V₂₀",
+    "X = (m2 + m1) · 1000 / V₂₀",
+    "X = (m2 − m1) / 1000 · V₂₀"
+   ],
+   "x": "«Changning konsentratsiyasi X = (m2 − m1) · 1000 / V₂₀ formulasi bilan mg/m³ da hisoblanadi»"
+  },
+  {
+   "q": "Chang preparatida zarralar kattaligi bo'yicha qaysi uch guruhga bo'linadi?",
+   "c": "5 mkm gacha, 5–10 mkm va 10 mkm dan yirik",
+   "w": [
+    "1 mkm gacha, 1–5 mkm va 5 mkm dan yirik",
+    "10 mkm gacha, 10–100 mkm va 100 mkm dan yirik",
+    "0,25 mkm gacha, 0,25–10 mkm va 10 mkm dan yirik"
+   ],
+   "x": "«Zarralar uch guruhga bo'linadi: 5 mkm gacha, 5–10 mkm va 10 mkm dan yirik, so'ng ularning ulushi foizda ifodalanadi»"
+  }
+ ],
+ "053": [
+  {
+   "q": "Inson qulog'i bir soniyada qancha tebranishni tovush sifatida qabul qiladi?",
+   "c": "16 dan 20 000 gacha",
+   "w": [
+    "20 dan 20 000 gacha",
+    "1 dan 16 gacha",
+    "20 000 dan yuqori"
+   ],
+   "x": "«Inson qulog'i bir soniyada 16 dan 20 000 gacha bo'lgan tebranishni tovush sifatida qabul qiladi»"
+  },
+  {
+   "q": "Sanitariya normalarida shovqin qanday ta'riflanadi?",
+   "c": "Turli chastotali tovush to'lqinlarining tartibsiz aralashmasidan hosil bo'lgan akustik tebranish",
+   "w": [
+    "Chastotasi 20 kHz dan yuqori, eshitilmaydigan va organizmga ta'sir qiladigan tovush to'lqinlari",
+    "Faqat odamni bezovta qiluvchi, subyektiv balandlikka bog'liq bo'lgan oddiy tovush",
+    "Chastotasi 20 Hz dan past, inson qulog'i eshita olmaydigan tovush to'lqinlari"
+   ],
+   "x": "«Sanitariya normalarida shovqin — turli chastotali va kuchli tovush to'lqinlarining tartibsiz aralashmasidan hosil bo'lgan, inson eshitish tizimi hamda organizmiga salbiy ta'sir ko'rsatadigan akustik tebranish deb ta'riflanadi»"
+  },
+  {
+   "q": "Shovqin chastotasi qanday birlikda ifodalanadi?",
+   "c": "Gerts (Hz)",
+   "w": [
+    "Detsibel (dB)",
+    "Paskal (Pa)",
+    "Vatt/m²"
+   ],
+   "x": "«Chastota bir soniyadagi tebranishlar soni bilan o'lchanadi va gerts (Hz) birligida ifodalanadi»"
+  },
+  {
+   "q": "Tovush kuchi 100 marta oshganda eshitish a'zosi qabul qiladigan balandlik necha marta ortadi?",
+   "c": "2 marta ortadi",
+   "w": [
+    "100 marta ortadi",
+    "10 marta ortadi",
+    "20 marta ortadi"
+   ],
+   "x": "«tovush kuchi 100 marta oshganda eshitish a'zosi qabul qiladigan balandlik 2 marta ortadi»"
+  },
+  {
+   "q": "Butun tovush diapazoni qancha belga yoki detsibelga bo'linadi?",
+   "c": "14 belga, ya'ni 140 dB",
+   "w": [
+    "10 belga, ya'ni 100 dB",
+    "10 belga, ya'ni 140 dB",
+    "14 belga, ya'ni 14 dB"
+   ],
+   "x": "«Butun tovush diapazoni 14 belga yoki 140 dB ga bo'linadi»"
+  },
+  {
+   "q": "Spektr tavsifiga ko'ra shovqin qanday turlarga bo'linadi?",
+   "c": "Keng yo'lli va tonli, tor yo'lli",
+   "w": [
+    "Doimiy va doimiy bo'lmagan",
+    "Tebranuvchi, uzilib turuvchi va impulsli",
+    "Ekvivalent va maksimal"
+   ],
+   "x": "«Spektr tavsifiga ko'ra shovqin keng yo'lli (bir oktavadan keng uzluksiz spektrli) va tonli, tor yo'lli»"
+  },
+  {
+   "q": "Doimiy shovqin darajasi 8 soatlik ish kuni davomida «sekin» rejimda o'lchaganda qancha dBA dan ortiq o'zgarmaydi?",
+   "c": "5 dBA dan ortiq o'zgarmaydi",
+   "w": [
+    "1 dBA dan ortiq o'zgarmaydi",
+    "10 dBA dan ortiq o'zgarmaydi",
+    "50 dBA dan ortiq o'zgarmaydi"
+   ],
+   "x": "«rejimda o'lchaganda 5 dBA dan ortiq o'zgarmaydi»"
+  },
+  {
+   "q": "Impulsli shovqin qanday shovqin?",
+   "c": "Davomiyligi 1 soniyadan kam bir yoki bir necha tovushdan iborat shovqin",
+   "w": [
+    "Daraja to'xtovsiz o'zgarib turadigan shovqin",
+    "Daraja bosqichli ravishda 5 dBA dan ko'p o'zgaradigan shovqin",
+    "Bir oktavadan kengroq oraliqda tarqalgan uzluksiz shovqin"
+   ],
+   "x": "«impulsli (davomiyligi 1 soniyadan kam bir yoki bir necha tovushdan iborat)»"
+  },
+  {
+   "q": "Korxonalarning doimiy ish joylarida (alohida turlardan tashqari) shovqinning ruxsat etilgan darajasi qancha?",
+   "c": "80 dBA",
+   "w": [
+    "50 dBA",
+    "60 dBA",
+    "75 dBA"
+   ],
+   "x": "«Korxonalarning ishlab chiqarish binolari va hududidagi doimiy ish joylarida (yuqoridagi turlardan tashqari) ruxsat etilgan darajalar 80 dBA»"
+  },
+  {
+   "q": "Ijodiy, ilmiy, o'qituvchilik, shifokorlik va rahbarlik ishlari uchun shovqinning ruxsat etilgan darajasi qancha?",
+   "c": "50 dBA",
+   "w": [
+    "60 dBA",
+    "65 dBA",
+    "80 dBA"
+   ],
+   "x": "«Ijodiy, ilmiy, o'qituvchilik, shifokorlik va rahbarlik ishlari uchun 50 dBA»"
+  }
+ ],
+ "054": [
+  {
+   "q": "Infratovush deb qanday tovush to'lqinlariga aytiladi?",
+   "c": "Chastotasi 20 Hz dan past, inson qulog'i eshita olmaydigan tovush to'lqinlariga",
+   "w": [
+    "Chastotasi 20 kHz dan yuqori tovush to'lqinlariga",
+    "Chastotasi 10⁹–10¹³ Hz oralig'idagi tovush to'lqinlariga",
+    "Chastotasi 16–20 000 Hz oralig'idagi eshitiladigan tovush to'lqinlariga"
+   ],
+   "x": "«infratovush deb chastotasi 20 Hz dan past, inson qulog'i eshita olmaydigan tovush to'lqinlari, ultratovush deb chastotasi 20 kHz dan yuqori tovush to'lqinlari aytiladi»"
+  },
+  {
+   "q": "Eshitish bo'sag'asi deb nimaga aytiladi?",
+   "c": "Ma'lum chastotadagi tovushni inson birinchi marta eshitadigan eng kichik tovush bosimi yoki intensivligi",
+   "w": [
+    "Eshitish hissi og'riq hissiga o'tadigan eng katta tovush bosimi yoki intensivligi",
+    "Tovush bosimi darajasining logarifmik shkaladagi 140 dB ga teng qiymati",
+    "Chastotasi 20 kHz dan yuqori bo'lgan tovushni qabul qilish chegarasi"
+   ],
+   "x": "«Eshitish bo'sag'asi deb ma'lum chastotadagi tovushni inson birinchi marta eshitadigan eng kichik tovush bosimi yoki intensivligi aytiladi»"
+  },
+  {
+   "q": "Qaysi chastotali tovush standart ton sifatida qabul qilingan?",
+   "c": "1000 Hz standart ton",
+   "w": [
+    "500 Hz standart ton",
+    "4000 Hz standart ton",
+    "8000 Hz standart ton"
+   ],
+   "x": "«shu sababli 1000 Hz standart ton sifatida qabul qilingan»"
+  },
+  {
+   "q": "Eng yaxshi eshitish zonasi qaysi oraliqda joylashgan?",
+   "c": "500–4000 Hz oralig'ida",
+   "w": [
+    "16–20 Hz oralig'ida",
+    "20–20 000 Hz oralig'ida",
+    "8000–20 000 Hz oralig'ida"
+   ],
+   "x": "«Eng yaxshi eshitish zonasi 500–4000 Hz oralig'ida bo'lib, so'zlashuv nutqi diapazoniga to'g'ri keladi»"
+  },
+  {
+   "q": "Logarifmik shkalada har 20 dB bosimning necha marta ortishiga mos keladi?",
+   "c": "10 marta ortishiga",
+   "w": [
+    "2 marta ortishiga",
+    "20 marta ortishiga",
+    "100 marta ortishiga"
+   ],
+   "x": "«Shu shkalada har 20 dB bosimning 10 marta ortishiga mos keladi»"
+  },
+  {
+   "q": "Eshitish bo'sag'asi yosh o'tishi bilan qanday o'zgaradi?",
+   "c": "Ko'tarilib boradi, ya'ni eshitish qobiliyati pasayadi",
+   "w": [
+    "Pasayib boradi, ya'ni eshitish qobiliyati kuchayadi",
+    "O'zgarmaydi, chunki bo'sag'a doimiy bo'ladi",
+    "Faqat zaharli moddalar ta'sirida ko'tariladi"
+   ],
+   "x": "«Eshitish bo'sag'asi yosh o'tishi bilan ko'tarilib boradi, ya'ni eshitish qobiliyati pasayadi»"
+  },
+  {
+   "q": "Tovush kuchi oshgani sari eshitish hissi qanday hissga o'tadi?",
+   "c": "Og'riq hissiga",
+   "w": [
+    "Adaptatsiya hissiga",
+    "Charchash hissiga",
+    "Karlik hissiga"
+   ],
+   "x": "«Tovush kuchi oshgani sari eshitish hissi og'riq hissiga o'tadi»"
+  },
+  {
+   "q": "Qaysi darajadagi tovush bosimi har qanday oktava polosasida ish o'rinlarida ishlashga yo'l qo'ymaydi?",
+   "c": "135 dB va undan yuqori",
+   "w": [
+    "80 dB va undan yuqori",
+    "110 dB va undan yuqori",
+    "137 dB va undan past"
+   ],
+   "x": "«Har qanday oktava polosasida tovush bosimi darajasi 135 dB va undan yuqori bo'lgan ish o'rinlarida ishlash yoki qisqa vaqt bo'lish ham mumkin emas»"
+  },
+  {
+   "q": "Eshitish bo'sag'asi qanday o'zgarsa va qancha vaqtda tiklansa, bu adaptatsiya hisoblanadi?",
+   "c": "15 dB dan oshmasa va 3 daqiqagacha qayta tiklansa",
+   "w": [
+    "15 dB dan ko'proq ko'tarilsa va 3 daqiqadan ko'p vaqt kerak bo'lsa",
+    "30 dB dan oshmasa va 15 daqiqagacha qayta tiklansa",
+    "Bo'sag'a 15 dB gacha ko'tarilib, 3 daqiqadan keyin tiklansa"
+   ],
+   "x": "«Agar eshitish bo'sag'asi 15 dB dan oshmasa va shovqin ta'siri to'xtagach 3 daqiqagacha qayta tiklansa, bu adaptatsiya hisoblanadi»"
+  },
+  {
+   "q": "Eshitish sezuvchanligining turg'un (o'zgarmas) pasayishi nimani ko'rsatadi?",
+   "c": "Og'ir quloqlik (karlik) rivojlanganini",
+   "w": [
+    "Eshitish analizatorining charchashini",
+    "Eshitish adaptatsiyasini",
+    "Oktava polosalaridagi ruxsat etilgan darajani"
+   ],
+   "x": "«Eshitish sezuvchanligining turg'un (o'zgarmas) pasayishi esa og'ir quloqlik (karlik) rivojlanganini ko'rsatadi»"
+  }
+ ]
+}

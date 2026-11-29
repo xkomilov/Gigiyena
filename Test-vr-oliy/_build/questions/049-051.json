@@ -1,0 +1,308 @@
+{
+ "049": [
+  {
+   "q": "Ishlab chiqarish changi deb nimaga aytiladi?",
+   "c": "Ishlab chiqarish jarayonida hosil bo'ladigan va ma'lum vaqt havoda muallaq holatda turadigan qattiq mayda zarrachalarga",
+   "w": [
+    "Ishlab chiqarish jarayonida hosil bo'ladigan va havoga qo'shilmasdan darhol cho'kadigan yirik zarrachalarga",
+    "Ishlab chiqarish xonasi havosida muallaq turadigan zaharli bug'lar va gazlar aralashmasiga",
+    "Dispersion muhitni qattiq zarrachalar, dispers fazani esa havo tashkil etadigan aerodinamik tizimga"
+   ],
+   "x": "«Ishlab chiqarish changi deb ishlab chiqarish jarayonida hosil bo'ladigan va ma'lum vaqt havoda muallaq holatda turadigan qattiq mayda zarrachalarga aytiladi»"
+  },
+  {
+   "q": "Changni aerozol deb atash nimaga asoslangan?",
+   "c": "Dispersion muhitni havo, dispers fazani esa qattiq zarrachalar tashkil etadi",
+   "w": [
+    "Dispersion muhitni qattiq zarrachalar, dispers fazani esa havo tashkil etadi",
+    "Dispersion muhitni suv bug'i, dispers fazani esa gazlar tashkil etadi",
+    "Dispersion muhitni metall bug'lari, dispers fazani esa organik moddalar tashkil etadi"
+   ],
+   "x": "«u aerodinamik tizim bo'lib, dispersion muhitni havo, dispers fazani esa qattiq zarrachalar tashkil etadi»"
+  },
+  {
+   "q": "Sanitariya normalarida ish zonasi deb nima tushuniladi?",
+   "c": "Pol yoki ishchi maydonchadan 2 m balandlikkacha bo'lgan, ishlovchining joylari joylashgan fazo",
+   "w": [
+    "Pol yoki ishchi maydonchadan 1,5 m balandlikkacha bo'lgan, ishlovchining joylari joylashgan fazo",
+    "Ishlovchi ish vaqtining yarmidan ko'pini o'tkazadigan joy",
+    "Ishlovchining doimiy bo'lmagan ish joylari joylashgan, 2 m balandlikdan yuqori fazo"
+   ],
+   "x": "«ish zonasi deb pol yoki ishchi maydonchadan 2 m balandlikkacha bo'lgan, ishlovchining doimiy yoki vaqtincha bo'ladigan joylari joylashgan fazo tushuniladi»"
+  },
+  {
+   "q": "Aerozollar uchun jami PDK qancha dan oshmasligi kerak?",
+   "c": "10 mg/m³ dan oshmasligi kerak",
+   "w": [
+    "1 mg/m³ dan oshmasligi kerak",
+    "2 mg/m³ dan oshmasligi kerak",
+    "4 mg/m³ dan oshmasligi kerak"
+   ],
+   "x": "«Aerozollar uchun PDK, jami ham, 10 mg/m³ dan oshmasligi kerak»"
+  },
+  {
+   "q": "Chang dispersligi bo'yicha qanday turlarga bo'linadi?",
+   "c": "Ko'rinadigan, mikroskopik va submikroskopik chang",
+   "w": [
+    "Dezintegratsiya va kondensatsiya aerozollari",
+    "Organik va noorganik changlar",
+    "Fibrogen, zaharli va allergen changlar"
+   ],
+   "x": "«Dispersligi bo'yicha ko'rinadigan chang (zarralar 10 mkm dan yirik), mikroskopik chang (10 dan 0,25 mkm gacha) va submikroskopik chang (0,25 mkm dan kichik) ajratiladi»"
+  },
+  {
+   "q": "Nafas olganda alveolalarga asosan qanday kattalikdagi zarralar yetib boradi?",
+   "c": "5 mkm gacha kattalikdagi zarralar",
+   "w": [
+    "10 mkm dan yirik zarralar",
+    "100 mkm dan yirik zarralar",
+    "0,25 mkm dan kichik zarralar"
+   ],
+   "x": "«Nafas olganda alveolalarga asosan 5 mkm gacha kattalikdagi zarralar yetib boradi»"
+  },
+  {
+   "q": "Qaysi kattalikdagi changlar fibrogenlik jihatidan eng xavfli hisoblanadi?",
+   "c": "1–2 mkm li changlar",
+   "w": [
+    "10 mkm dan yirik changlar",
+    "100 mkm dan yirik changlar",
+    "0,1 mkm li changlar"
+   ],
+   "x": "«1–2 mkm li changlar fibrogenlik jihatidan eng xavfli hisoblanadi»"
+  },
+  {
+   "q": "Eng agressiv fibrogen changlar qaysilar?",
+   "c": "Kvars, kristobalit va tridimit changlari",
+   "w": [
+    "Shakar, kraxmal va ba'zi tuzlar changlari",
+    "Simob, qo'rg'oshin, mis va kadmiy changlari",
+    "Olmos, un va ko'mir changlari"
+   ],
+   "x": "«kvars, kristobalit va tridimit changlari eng agressiv fibrogen changlar hisoblanadi»"
+  },
+  {
+   "q": "Tarkibida 70 foizdan ortiq kristall SiO₂ bo'lgan changlar uchun o'rtacha smenali PDK qancha?",
+   "c": "O'rtacha smenali 1 mg/m³",
+   "w": [
+    "O'rtacha smenali 2 mg/m³",
+    "O'rtacha smenali 4 mg/m³",
+    "O'rtacha smenali 6 mg/m³"
+   ],
+   "x": "«70 foizdan ortiq bo'lsa maksimal bir martalik 3 va o'rtacha smenali 1 mg/m³»"
+  },
+  {
+   "q": "Yaxshi eriydigan zaharli changlar organizmga qanday ta'sir qiladi?",
+   "c": "Qonga o'tib, organizmga zaharli ta'sir ko'rsatadi",
+   "w": [
+    "Organizmdan chiqib ketadi va zararsiz bo'ladi",
+    "O'pkada to'planib, tugunli fibroz chaqiradi",
+    "Nafas yo'llariga kirib, o'pkada ushlanadi va fibrogenlikni kuchaytiradi"
+   ],
+   "x": "«yaxshi eriydigan zaharli changlar (simob, qo'rg'oshin, mis, kadmiy) tez qonga o'tib, organizmga zaharli ta'sir ko'rsatadi»"
+  }
+ ],
+ "050": [
+  {
+   "q": "Chang organizmga ta'sirining xususiyatiga ko'ra qaysi turlarga bo'linadi?",
+   "c": "Fibrogen, zaharli, allergen, kanserogen, ta'sirlantiruvchi va ionlantiruvchi",
+   "w": [
+    "Silikoz, silikatoz, karbokonioz, metallokonioz, bissinoz va aralash changlar pnevmokoniozlari",
+    "Rinit, faringit, traxeit, bronxit, pnevmoniya, sil va saraton kasalliklari guruhlari",
+    "Teri, ko'z va nafas yo'llari shilliq qavatini yallig'lantiradigan changlar guruhlari"
+   ],
+   "x": "«Chang organizmga ta'sirining xususiyatiga ko'ra fibrogen, zaharli, allergen, kanserogen, ta'sirlantiruvchi va ionlantiruvchi turlarga bo'linadi»"
+  },
+  {
+   "q": "Pnevmokoniozlar nechta guruhga bo'linadi?",
+   "c": "6 ta guruhga bo'linadi",
+   "w": [
+    "4 ta guruhga bo'linadi",
+    "3 ta guruhga bo'linadi",
+    "2 ta guruhga bo'linadi"
+   ],
+   "x": "«Asosan oltita guruhga bo'linadi: silikoz, silikatoz, karbokonioz, metallokonioz, bissinoz va aralash changlar pnevmokoniozlari»"
+  },
+  {
+   "q": "Silikoz qaysi chang ta'siridan hosil bo'ladi?",
+   "c": "Erkin kremniy dioksidi (SiO₂) changi",
+   "w": [
+    "Kremniy kislotasi tuzlari changi",
+    "Ko'mir changi",
+    "Grafit changi"
+   ],
+   "x": "«Silikoz — erkin kremniy dioksidi (SiO₂) changi ta'siridan, silikatoz esa kremniy kislotasi tuzlari changi ta'siridan hosil bo'ladi»"
+  },
+  {
+   "q": "Antrakoz qaysi chang ta'siridan hosil bo'ladi?",
+   "c": "Ko'mir changi",
+   "w": [
+    "Grafit changi",
+    "Paxta changi",
+    "Tamaki changi"
+   ],
+   "x": "«antrakoz (ko'mir changi) va grafitoz (grafit changi)»"
+  },
+  {
+   "q": "Paxta changi ta'sirida qaysi pnevmokonioz rivojlanadi?",
+   "c": "Bissinoz",
+   "w": [
+    "Aminoz",
+    "Tabakoz",
+    "Berilliyoz"
+   ],
+   "x": "«un (aminoz), tamaki (tabakoz) va paxta (bissinoz)»"
+  },
+  {
+   "q": "Fibrogen changning ta'sir patogenezida makrofaglarga qanday ta'sir qiladi?",
+   "c": "Kremniy dioksidi zarralari makrofaglarni shikastlaydi, ular halok bo'lib, to'qimani shikastlovchi moddalar ajratadi",
+   "w": [
+    "Kremniy dioksidi zarralari makrofaglarni ko'paytirib, o'pkada kollagen to'planishini kamaytiradi",
+    "Makrofaglar zarralarni yutib, ularni qonga o'tkazadi va umumiy zaharlanish chaqiradi",
+    "Zarralar makrofaglarga ta'sir qilmaydi va nafas yo'llaridan o'z-o'zidan chiqib ketadi"
+   ],
+   "x": "«Kremniy dioksidi zarralari makrofaglarni shikastlaydi, ular halok bo'lib, to'qimani shikastlovchi moddalar ajratadi»"
+  },
+  {
+   "q": "Kremniy dioksidi shikastlagan makrofaglar oxir-oqibat o'pkada nimaga olib keladi?",
+   "c": "Fibroblastlar faollashib, kollagen to'planishi va tugunli fibroz rivojlanishiga",
+   "w": [
+    "Zarralarni alveolyar makrofaglar yutishi va fagotsitoz faolligi kuchayishiga",
+    "Zarralarning solishtirma yuzasi kamayishi va nafas yo'llarida ushlanmasligiga",
+    "Teri va ko'z shilliq qavatining yallig'lanishiga"
+   ],
+   "x": "«bu fibroblastlarni faollashtirib, kollagen to'planishi va o'pkada tugunli fibroz rivojlanishiga olib keladi»"
+  },
+  {
+   "q": "Fibrogen changning agressivligi eruvchanlikka qanday bog'liq?",
+   "c": "To'g'ri proporsional emas: amorf kremniy kvarsdan yaxshi eriydi, ammo kvarsning fibrogen faolligi katta",
+   "w": [
+    "To'g'ri proporsional: qanchalik yaxshi erisa, shunchalik fibrogen faol bo'ladi va o'pkada to'planadi",
+    "Teskari proporsional: yomon eriydigan changlar o'pkada to'planmaydi va fibrogen hisoblanmaydi",
+    "Qattiqlik belgilaydi: olmos changi kvars changidan ancha zararli va fibrogen faolroq"
+   ],
+   "x": "«Eruvchanlik fibrogenlik bilan to'g'ri proporsional emas: amorf kremniyning eruvchanligi kvarsnikidan yuqori, lekin kvarsning fibrogen faolligi ancha katta»"
+  },
+  {
+   "q": "Changli ishlarda davriy ko'rik changning turiga qarab qancha muddatda o'tkaziladi?",
+   "c": "12–24 oyda bir marta",
+   "w": [
+    "3 oyda bir marta",
+    "6 oyda bir marta",
+    "10 oyda bir marta"
+   ],
+   "x": "«Davriy ko'rik changning turiga qarab 12–24 oyda bir marta o'tkaziladi»"
+  },
+  {
+   "q": "Chang tortib olinadigan joyda havo tezligi qancha dan kam bo'lmasligi kerak?",
+   "c": "1,5–4 m/s dan kam bo'lmasligi kerak",
+   "w": [
+    "0,3 m/s dan kam bo'lmasligi kerak",
+    "10 m/s dan kam bo'lmasligi kerak",
+    "0,1–0,5 m/s dan kam bo'lmasligi kerak"
+   ],
+   "x": "«Chang tortib olinadigan joyda havo tezligi 1,5–4 m/s dan kam bo'lmasligi kerak»"
+  }
+ ],
+ "051": [
+  {
+   "q": "Chang kasalliklarining oldini olish choralari qaysi uch yo'nalishda olib boriladi?",
+   "c": "Texnologik, sanitar-texnologik va tibbiy-profilaktik",
+   "w": [
+    "Texnik va texnologik, sanitariya-texnik hamda tibbiy-profilaktik guruhlar",
+    "Mexanizatsiya, avtomatlashtirish va masofadan boshqarish choralari guruhlari",
+    "Suvli parmalash, namlash va granulyatsiyalash choralari guruhlari"
+   ],
+   "x": "«Chang kasalliklarining oldini olish choralari asosan uch yo'nalishda olib boriladi: texnologik, sanitar-texnologik va tibbiy-profilaktik»"
+  },
+  {
+   "q": "Qaysi chora changga qarshi kurashda eng samarali hisoblanadi?",
+   "c": "Texnologik choralar, chunki ular changni hosil bo'lish manbaida kamaytiradi yoki bartaraf etadi",
+   "w": [
+    "Shaxsiy himoya vositalari, chunki ular nafas yo'llarini himoya qiladigan respiratorlar",
+    "Ruxsat etilgan darajalarni normalash, chunki 100 dan ortiq aerozol me'yorlashtirilgan",
+    "Mahalliy ventilyatsiya, chunki u changni manbaning o'zida yo'qotadi va havoni tozalaydi"
+   ],
+   "x": "«Texnologik choralar eng samarali hisoblanadi, chunki ular changni hosil bo'lish manbaida kamaytiradi yoki butunlay bartaraf etadi»"
+  },
+  {
+   "q": "Tog' rudasi va ko'mir sanoatida qaysi usul ratsional hisoblanadi?",
+   "c": "Suvli parmalash joriy qilish",
+   "w": [
+    "Ko'mir qatlamlariga oldindan 3–4 atm bosimda suv urish",
+    "Chang hosil qiluvchi materiallarni granulyatsiyalash yoki briketlash",
+    "Materiallarni bunker va silos kabi yopiq joylarda saqlash"
+   ],
+   "x": "«Tog' rudasi va ko'mir sanoatida suvli parmalash joriy qilish ratsional usul»"
+  },
+  {
+   "q": "Mashinasozlikda quymani qum bilan tozalashni suv bilan tozalashga almashtirish nimani yo'qotadi?",
+   "c": "Silikoz xavfini",
+   "w": [
+    "Allergik kasallik xavfini",
+    "Metallokonioz xavfini",
+    "Pnevmoniya xavfini"
+   ],
+   "x": "«Mashinasozlikda quymani qum bilan tozalashni suv bilan tozalashga almashtirish silikoz xavfini yo'qotadi»"
+  },
+  {
+   "q": "Chang hosil qiluvchi mashinalar va apparatlar qanday bo'lishi lozim?",
+   "c": "Yopiq va zich holda, aspiratsion moslamalar bilan o'ralgan",
+   "w": [
+    "Ochiq holda, tabiiy shamollatish orqali havo almashadigan",
+    "Sanitariya-himoya zonasidan tashqarida joylashgan",
+    "Suv bilan namlanishi, bug'lanishi yoki briketlanishi lozim bo'lgan"
+   ],
+   "x": "«Chang hosil qiluvchi mashinalar, apparatlar yopiq va zich holda bo'lishi hamda aspiratsion moslamalar bilan o'ralishi lozim»"
+  },
+  {
+   "q": "Mahalliy so'ruvchi ventilyatsiya changga nisbatan qanday ishlaydi?",
+   "c": "Changni manbaning o'zida yo'qotadi va ish joyi havosida chang miqdorini kamaytiradi",
+   "w": [
+    "Umumiy kirituvchi ventilyatsiya orqali ish joyi havosining barqaror holatini ta'minlaydi",
+    "Chiqarilayotgan havoni ruxsat etilgan darajagacha tozalab, atmosferaga tushiradi",
+    "Ish joylarini changdan mexanizatsiyalashgan usulda tozalaydi"
+   ],
+   "x": "«Mahalliy so'ruvchi ventilyatsiya changni manbaning o'zida yo'qotadi va ish joyi havosida chang miqdorini kamaytiradi»"
+  },
+  {
+   "q": "Atrof muhit va aholini changdan himoya qilishda nimaga rioya qilish katta ahamiyatga ega?",
+   "c": "Korxonalarning sanitariya-himoya zonasiga rioya qilishi, shamol guli hisobga olinadi",
+   "w": [
+    "Ish joyidagi havo tezligi me'yoriga, chang tortib olinadigan joyda 1,5–4 m/s tezlikka",
+    "Respiratorlar, himoya ko'zoynagi, qo'lqop va changga qarshi kostyum kiyish qoidalariga",
+    "Ishchilar yoshi, davriy tibbiy ko'rik va ish vaqtini 6 soatgacha qisqartirish qoidalariga"
+   ],
+   "x": "«korxonalarning sanitariya-himoya zonasiga rioya qilishi katta ahamiyatga ega»"
+  },
+  {
+   "q": "Tarkibida 10–70 foiz kristall SiO₂ bo'lgan changlar uchun o'rtacha smenali PDK qancha?",
+   "c": "O'rtacha smenali 2 mg/m³",
+   "w": [
+    "O'rtacha smenali 1 mg/m³",
+    "O'rtacha smenali 4 mg/m³",
+    "O'rtacha smenali 10 mg/m³"
+   ],
+   "x": "«tarkibida kristall SiO₂ 70 foizdan ortiq changlar uchun o'rtacha smenali 1 mg/m³, 10–70 foizli changlar uchun 2 mg/m³, 2–10 foizli changlar uchun 4 mg/m³»"
+  },
+  {
+   "q": "Shaxsiy himoya vositalaridan foydalanish qachon qo'llanadi?",
+   "c": "Texnik va ventilyatsion choralar yetarli samara bermaganda, qo'shimcha tadbir sifatida",
+   "w": [
+    "Changni hosil bo'lish manbaida kamaytirishning asosiy usuli sifatida",
+    "Texnik va ventilyatsion choralar yetarli samara bergan hollarda",
+    "Ish joyi havosida chang miqdori ruxsat etilgan darajadan past bo'lgan hollarda"
+   ],
+   "x": "«Shaxsiy himoya vositalaridan foydalanish qo'shimcha tadbir bo'lib, yuqoridagi texnik va ventilyatsion choralar yetarli samara bermaganda ishlatiladi»"
+  },
+  {
+   "q": "Yer ostida chang hosil bo'ladigan ish joylariga qaysi yoshgacha shaxslar qo'yilmaydi?",
+   "c": "20 yoshgacha erkak va ayollar",
+   "w": [
+    "18 yoshgacha erkak va ayollar",
+    "25 yoshgacha erkak va ayollar",
+    "20 yoshdan katta erkak va ayollar"
+   ],
+   "x": "«Yer ostida chang hosil bo'ladigan ish joylariga 20 yoshgacha erkak va ayollar qo'yilmaydi»"
+  }
+ ]
+}

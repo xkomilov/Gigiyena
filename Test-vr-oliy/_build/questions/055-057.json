@@ -1,0 +1,308 @@
+{
+ "055": [
+  {
+   "q": "Shovqinning ishchilar organizmiga ta'siri nimalar bilan belgilanadi?",
+   "c": "Chastotasi, kuchi (jadalligi), vaqt ko'rsatkichlari va ta'sirning doimiyligiga qarab",
+   "w": [
+    "Shovqin chastotasi va eshitish sezgirligining yoshga bog'liqligiga qarab",
+    "Ish kuni davomida ta'sir etgan ekvivalent tovush darajasi va mehnat turiga qarab",
+    "Mehnat og'irligi va zo'riqishi hamda shaxsiy himoya vositalari samaradorligiga qarab"
+   ],
+   "x": "«Shovqinning ishchilar organizmiga ta'siri uning chastotasi, kuchi (jadalligi), vaqt ko'rsatkichlari va ta'sirning doimiyligi bilan belgilanadi»"
+  },
+  {
+   "q": "Spetsifik ta'sir deb shovqinning qaysi a'zoga ta'siriga aytiladi?",
+   "c": "Eshitish a'zosiga ta'siriga",
+   "w": [
+    "Markaziy asab tizimiga ta'siriga",
+    "Yurak urishi ritmi va qon bosimiga ta'siriga",
+    "Oshqozon va endokrin tizimiga ta'siriga"
+   ],
+   "x": "«Spetsifik ta'sir shovqinning eshitish a'zosiga ta'siridir»"
+  },
+  {
+   "q": "Eshitish analizatorining charchashi qachon aniqlanadi?",
+   "c": "Bo'sag'a 15 dB dan ortiq ko'tarilsa va tiklanishga 3 daqiqadan ko'p vaqt kerak bo'lsa",
+   "w": [
+    "Bo'sag'a 15 dB dan oshmasa va ta'sir to'xtagach 3 daqiqagacha tiklansa",
+    "Bo'sag'a turg'un, qaytmas pasayib, og'ir quloqlik rivojlansa",
+    "Kritik chastota pastdan yuqoriga siljisa va bo'sag'a o'zgarmasa"
+   ],
+   "x": "«eshitish analizatorining charchashi (bo'sag'a 15 dB dan ortiq ko'tariladi va tiklanishga 3 daqiqadan ko'p vaqt kerak)»"
+  },
+  {
+   "q": "Qaysi darajagacha shovqinda eshitish yo'qolmaydi?",
+   "c": "80 dBA gacha",
+   "w": [
+    "85 dBA gacha",
+    "95 dBA gacha",
+    "110 dBA gacha"
+   ],
+   "x": "«80 dBA gacha eshitish yo'qolmaydi»"
+  },
+  {
+   "q": "Shovqin jadal ta'sir qilganda birinchi navbatda qaysi tizimga ta'sir qiladi?",
+   "c": "Markaziy asab tizimiga",
+   "w": [
+    "Faqat eshitish a'zosiga",
+    "Yurak-qon tomir tizimiga, birinchi navbatda qon bosimiga",
+    "Nafas olish va oshqozon-ichak tizimiga"
+   ],
+   "x": "«Jadal shovqin eshitish analizatoridan tashqari butun organizmga, birinchi navbatda markaziy asab tizimiga ta'sir qiladi»"
+  },
+  {
+   "q": "Shovqin ta'sirida yuzaga keladigan barcha o'zgarishlar majmuasi qanday ataladi?",
+   "c": "Shovqin kasalligi",
+   "w": [
+    "Labirintopatiya",
+    "Astenovegetativ sindrom",
+    "Og'ir quloqlik"
+   ],
+   "x": "«deb ataladigan kasallik turiga birlashtirilgan»"
+  },
+  {
+   "q": "Eshitish analizatorining funksional holatini tekshirishning eng keng qo'llaniladigan usuli qaysi?",
+   "c": "Audiometriya",
+   "w": [
+    "Xronorefleksometriya",
+    "Kritik chastotani o'lchash",
+    "Ekvivalent daraja hisobi"
+   ],
+   "x": "«Eshitish analizatorining funksional holatini tekshirishning eng keng qo'llaniladigan usuli audiometriyadir»"
+  },
+  {
+   "q": "Tovush signallarining kritik chastotasi qaysi asbobda o'lchanadi?",
+   "c": "KChSZM-1 asbobida",
+   "w": [
+    "Audiometr asbobida",
+    "Xronorefleksometr asbobida",
+    "Shovqin o'lchagich asbobida"
+   ],
+   "x": "«tovush signallarining kritik chastotasi KChSZM-1 asbobida o'lchanadi»"
+  },
+  {
+   "q": "Impuls va tonal shovqinning ekvivalent darajalari hisoblashda qancha orttiriladi?",
+   "c": "5 dBA ga orttiriladi",
+   "w": [
+    "10 dBA ga orttiriladi",
+    "15 dB ga orttiriladi",
+    "1 dBA ga orttiriladi"
+   ],
+   "x": "«ularning ekvivalent darajalari hisoblashda 5 dBA ga orttiriladi»"
+  },
+  {
+   "q": "Shaxsiy himoya vositalariga nimalar kiradi?",
+   "c": "Quloqchinlar va shovqinga qarshi qistirmalar",
+   "w": [
+    "Himoya ekranlari va kam shovqinli asbob-uskunalar",
+    "Ogohlantiruvchi belgi va to'siqlar",
+    "Audiometr va xronorefleksometr asboblari"
+   ],
+   "x": "«shaxsiy himoya vositalari (quloqchinlar, shovqinga qarshi qistirmalar) qo'llanadi»"
+  }
+ ],
+ "056": [
+  {
+   "q": "Shovqin darajalarini o'lchash qanday shovqin o'lchagichlar orqali amalga oshirilishi lozim?",
+   "c": "1 yoki 2-sinf aniqlikdagi integrallovchi yoki integrallovchi-o'rtachalovchi shovqin o'lchagichlar",
+   "w": [
+    "Doimiy bo'lmagan shovqinning ekvivalent darajasi aniqlanadigan 00026-RFT va Byul-Kyer shovqin o'lchagichlar",
+    "Shovqinni magnitofonga yozib olib, ostsillograf va dozimetr yordamida tahlil qiladigan asboblar",
+    "Eshitishga ta'sirini baholaydigan audiometr AP-02 va kritik chastota o'lchovchi KChSZM-1 asboblari"
+   ],
+   "x": "«Shovqin darajalarini o'lchash 1 yoki 2-sinf aniqlikdagi integrallovchi yoki integrallovchi-o'rtachalovchi shovqin o'lchagichlar orqali amalga oshirilishi lozim»"
+  },
+  {
+   "q": "Shovqin o'lchagich bilan birga qaysi qurilma shovqinning spektr tarkibini aniqlashga imkon beradi?",
+   "c": "Tovush analizatori",
+   "w": [
+    "Audiometr AP-02 asbobi",
+    "Magnitofon va ostsillograf",
+    "Dozimetr va daraja yozuvchi asbob"
+   ],
+   "x": "«Shovqinning jadalligi va spektr tarkibini tekshirish shovqin o'lchagichlar va tovush analizatorlari yordamida o'tkaziladi»"
+  },
+  {
+   "q": "Doimiy bo'lmagan shovqinning ekvivalent darajasi qaysi shovqin o'lchagichda aniqlanadi?",
+   "c": "00026-RFT shovqin o'lchagichda",
+   "w": [
+    "00014-RFT shovqin o'lchagichda",
+    "Byul va Kyer shovqin o'lchagichda",
+    "AP-02 audiometrda"
+   ],
+   "x": "«Doimiy bo'lmagan shovqinning ekvivalent darajasi 00026-RFT shovqin o'lchagichda aniqlanadi»"
+  },
+  {
+   "q": "Shovqin o'lchashda ish zonasining kamida nechta nuqtasida o'lchash bajariladi?",
+   "c": "Kamida 3 ta nuqtasida",
+   "w": [
+    "Kamida 2 ta nuqtasida",
+    "Kamida 5 ta nuqtasida",
+    "Kamida 10 ta nuqtasida"
+   ],
+   "x": "«ish zonasining kamida uchta nuqtasida bajariladi»"
+  },
+  {
+   "q": "Mikrofon pol sathidan qanday balandlikda o'rnatiladi?",
+   "c": "1,5 m balandlikda",
+   "w": [
+    "1,0 m balandlikda",
+    "0,5 m balandlikda",
+    "2 m balandlikda"
+   ],
+   "x": "«Mikrofon pol sathidan 1,5 m balandlikda, mashinalardan 0,5–1 m masofada»"
+  },
+  {
+   "q": "Mikrofon o'lchayotgan shaxsdan kamida qancha uzoqda o'rnatiladi?",
+   "c": "Kamida 0,5 m uzoqda",
+   "w": [
+    "Kamida 1,5 m uzoqda",
+    "Kamida 5 m uzoqda",
+    "Kamida 10 m uzoqda"
+   ],
+   "x": "«o'lchayotgan shaxsdan kamida 0,5 m uzoqda o'rnatiladi»"
+  },
+  {
+   "q": "Ish kuni (smena) davomidagi ekvivalent tovush darajasi qanday hisoblanadi?",
+   "c": "Turli darajadagi shovqin ta'sir etgan vaqtlar bo'yicha energetik jamlanib, 8 soatga nisbatan keltiriladi",
+   "w": [
+    "Turli darajadagi shovqin ta'sir etgan vaqtlar bo'yicha oddiy arifmetik o'rtacha, 8 soatga keltirilmasdan",
+    "Oktava polosalaridagi tovush bosimi darajalari yig'indisi, ta'sir vaqtiga qarab tuzatmasiz",
+    "Fon shovqini tovush darajasi va ta'sir vaqtini energetik jamlab, maksimal daraja bilan taqqoslash"
+   ],
+   "x": "«Ish kuni (smena) davomidagi ekvivalent tovush darajasi turli darajadagi shovqin ta'sir etgan vaqtlar bo'yicha energetik jamlanadi: har bir daraja o'zining ta'sir vaqti bilan olinadi, so'ng ular 8 soatga nisbatan keltiriladi»"
+  },
+  {
+   "q": "Shovqin yuklamasining oshib ketish ko'rsatkichi qanday aniqlanadi?",
+   "c": "Ekvivalent daraja bilan haqiqiy ruxsat etilgan daraja orasidagi farq orqali",
+   "w": [
+    "Maksimal daraja bilan fon shovqini darajasi orasidagi farq orqali",
+    "Oktava polosalaridagi darajalar yig'indisi orqali",
+    "Shovqin o'lchagich va tovush analizatori ko'rsatkichlari yig'indisi orqali"
+   ],
+   "x": "«Shovqin yuklamasining oshib ketish ko'rsatkichi ekvivalent daraja bilan haqiqiy ruxsat etilgan daraja orasidagi farq bilan aniqlanadi»"
+  },
+  {
+   "q": "Doimiy ish joylarida tovush darajasi fon shovqinidan qancha dBA yoki undan ko'proq ortiq bo'lsa, ta'sir vaqtiga qarab tuzatma kiritiladi?",
+   "c": "10 dBA yoki undan ko'proq",
+   "w": [
+    "5 dBA yoki undan ko'proq",
+    "15 dBA yoki undan ko'proq",
+    "1 dBA yoki undan ko'proq"
+   ],
+   "x": "«Doimiy ish joylarida tovush darajasi fon shovqinidan 10 dBA yoki undan ko'proq ortiq bo'lsa, ta'sir vaqtiga qarab ruxsat etilgan darajaga tuzatma kiritiladi»"
+  },
+  {
+   "q": "Infratovushni o'lchashda havo tezligi qancha dan oshsa shamoldan himoya ekrani qo'llanadi?",
+   "c": "0,5 m/s dan oshsa",
+   "w": [
+    "5 m/s dan oshsa",
+    "1,5 m/s dan oshsa",
+    "0,3 m/s dan oshsa"
+   ],
+   "x": "«havo tezligi 0,5 m/s dan oshsa shamoldan himoya ekrani qo'llanadi»"
+  }
+ ],
+ "057": [
+  {
+   "q": "Sanitariya normalarida tebranish qanday ta'riflanadi?",
+   "c": "Jismlarning muvozanat holati atrofida ma'lum davriylik bilan takrorlanib turadigan mexanik harakati",
+   "w": [
+    "Tanaga tayanch yuzalar orqali uzatiladigan tebranma harakat",
+    "Umumiy tebranish, ya'ni o'tirgan yoki tik turgan odam tanasiga beriladigan harakat",
+    "Chastota, amplituda, tezlik va tezlanish bilan tavsiflanadigan fizik omil"
+   ],
+   "x": "«Sanitariya normalarida tebranish — jismlarning muvozanat holati atrofida ma'lum davriylik bilan takrorlanib turadigan mexanik harakati deb yuritiladi»"
+  },
+  {
+   "q": "Mahalliy tebranish qanday tebranish?",
+   "c": "Inson tanasining ayrim yuzalariga (qo'l, oyoq yoki bilak) bevosita o'tadigan tebranish",
+   "w": [
+    "Tanaga tayanch yuzalar orqali uzatiladigan tebranish",
+    "O'tirgan yoki tik turgan odam tanasiga beriladigan tebranish",
+    "Transport vositalarining haydovchilariga ta'sir qiladigan tebranish"
+   ],
+   "x": "«Mahalliy tebranish inson tanasining ayrim yuzalariga (qo'l, oyoq yoki bilak) bevosita o'tadigan tebranishdir»"
+  },
+  {
+   "q": "Tebranish tezligi qanday birlikda ifodalanadi?",
+   "c": "m/s (ko'chishning vaqt bo'yicha birinchi hosilasi)",
+   "w": [
+    "m/s² (ikkinchi hosila)",
+    "Hz (sekunddagi to'liq tebranishlar soni)",
+    "Tebranish amplitudasi, ya'ni muvozanat holatidan eng ko'p og'ishi"
+   ],
+   "x": "«tebranish tezligi (m/s, ko'chishning vaqt bo'yicha birinchi hosilasi)»"
+  },
+  {
+   "q": "Sanitariya normalarida tebranish me'yorlanadigan ko'rsatkich sifatida nima olinadi?",
+   "c": "Ish kuni uchun ekvivalent tuzatilgan tebranma tezlanishning qiymati",
+   "w": [
+    "Ish kuni (smena) uchun tebranish amplitudasining muvozanat holatidan eng ko'p og'ishi",
+    "Tebranish tezligining ko'chishdan vaqt bo'yicha birinchi hosilasi, ya'ni m/s",
+    "Sekunddagi to'liq tebranishlar soni, ya'ni chastota, Hz birligida"
+   ],
+   "x": "«tebranish me'yorlanadigan ko'rsatkich sifatida ish kuni (smena) uchun ekvivalent tuzatilgan tebranma tezlanishning qiymati A(8 soat), m/s² yoki L_A(8 soat), dB olinadi»"
+  },
+  {
+   "q": "Umumiy tebranish manbasiga qarab nechta toifaga ajratiladi?",
+   "c": "3 ta toifaga",
+   "w": [
+    "2 ta toifaga",
+    "4 ta toifaga",
+    "5 ta toifaga"
+   ],
+   "x": "«Umumiy tebranish manbasiga qarab uch toifaga ajratiladi»"
+  },
+  {
+   "q": "Qaysi toifa tebranish transport-texnologik tebranish hisoblanadi?",
+   "c": "Maxsus tayyorlangan yuzalar bo'ylab cheklangan harakatlanuvchi ekskavator, buldozer, traktor operatorlariga ta'sir qiladigan",
+   "w": [
+    "Harakatlanuvchi mashinalar va avtomobillar haydovchilariga ta'sir qiladigan tebranish, ya'ni transport tebranishi",
+    "Statsionar mashinalar operatorlariga ta'sir qiladigan tebranish, ya'ni texnologik tebranish",
+    "Asosan qo'l kafti orqali ta'sir qiladigan va qo'l bilan ushlanadigan asbob shakliga bog'liq tebranish"
+   ],
+   "x": "«transport-texnologik tebranish (maxsus tayyorlangan yuzalar bo'ylab cheklangan harakatlanuvchi ekskavator, avtokran, traktor, buldozer operatorlariga ta'sir qiladi)»"
+  },
+  {
+   "q": "Doimiy tebranishda bir daqiqada tebranish tezligi qancha dB gacha o'zgaradi?",
+   "c": "6 dB gacha o'zgaradi",
+   "w": [
+    "12 dB gacha o'zgaradi",
+    "24 dB gacha o'zgaradi",
+    "60 dB gacha o'zgaradi"
+   ],
+   "x": "«doimiy (bir daqiqada tebranish tezligi 6 dB gacha o'zgaradi, masalan, traktor boshqarishda)»"
+  },
+  {
+   "q": "Mahalliy tebranish uchun ekvivalent tuzatilgan tebranma tezlanishning ruxsat etilgan chegaraviy qiymati qancha?",
+   "c": "2,0 m/s² (126 dB)",
+   "w": [
+    "0,56 m/s² (115 dB)",
+    "0,28 m/s² (109 dB)",
+    "0,1 m/s² (100 dB)"
+   ],
+   "x": "«Mahalliy tebranish uchun ekvivalent tuzatilgan tebranma tezlanishning ruxsat etilgan chegaraviy qiymati 2,0 m/s² (126 dB)»"
+  },
+  {
+   "q": "Umumiy tebranish ta'sirida ishlashga yo'l qo'yilmaydigan holat qaysi?",
+   "c": "Tebranish darajasi me'yordan 24 dB (8 baravar) oshganda",
+   "w": [
+    "Tebranish darajasi me'yordan 12 dB (4 baravar) oshganda",
+    "Tebranish darajasi me'yordan 6 dB (2 baravar) oshganda",
+    "Tebranish darajasi me'yordan 2 dB oshganda"
+   ],
+   "x": "«umumiy tebranish ta'sirida esa 24 dB (8 baravar) oshganda ishlashga yo'l qo'yilmaydi»"
+  },
+  {
+   "q": "Umumiy tebranish qaysi oktava oraliqlarida vibrotezlanish bo'yicha o'lchanadi?",
+   "c": "1, 2, 4, 8, 16, 31,5 va 63 Hz oktava oraliqlarida",
+   "w": [
+    "8, 16, 31,5, 63, 125, 250, 500 va 1000 Hz oktava oraliqlarida",
+    "Umumiy tebranish uchun past chastotali 2 va 4 Hz, o'rta chastotali 8 va 16 Hz oraliqlarida",
+    "Uch o'q yo'nalishida vertikal (Z) va gorizontal (X, Y) tebranishlar oraliqlarida"
+   ],
+   "x": "«Umumiy tebranish 1, 2, 4, 8, 16, 31,5 va 63 Hz oktava oraliqlarida, mahalliy tebranish 8, 16, 31,5, 63, 125, 250, 500 va 1000 Hz oktava oraliqlarida vibrotezlanish bo'yicha o'lchanadi»"
+  }
+ ]
+}
