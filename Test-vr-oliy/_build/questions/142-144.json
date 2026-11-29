@@ -1,0 +1,308 @@
+{
+ "142": [
+  {
+   "q": "Ovqatlanish tartibi nimani anglatadi?",
+   "c": "Ovqat qabuli ma'lum davomiylik, son va intervalga ega bo'lishi",
+   "w": [
+    "Xonaning interyeri, stol servirovkasi va mikroiqlim",
+    "Nutriyentlar tarkibi va mutanosiblik",
+    "Sutkalik energiya sarfini hisobga olish"
+   ],
+   "x": "«ovqatlanish tartibi (ovqat qabuli ma'lum davomiylik, son va intervalga ega bo'lishi)»"
+  },
+  {
+   "q": "Aqliy mehnat guruhi uchun jismoniy faollik koeffitsiyenti qancha?",
+   "c": "Koeffitsiyent 1,4",
+   "w": [
+    "Koeffitsiyent 1,6",
+    "Koeffitsiyent 1,9",
+    "Koeffitsiyent 6"
+   ],
+   "x": "«jismoniy faollik koeffitsiyenti 1,4, sutkalik energiya sarfi 1800–2450 kkal»"
+  },
+  {
+   "q": "Yengil mehnat guruhi uchun sutkalik energiya sarfi qancha?",
+   "c": "Sarf 2100–2800 kkal",
+   "w": [
+    "Sarf 1800–2450 kkal",
+    "Sarf 2500–3300 kkal",
+    "Sarf 2800–3300 kkal"
+   ],
+   "x": "«koeffitsiyent 1,6, sarf 2100–2800 kkal»"
+  },
+  {
+   "q": "Harakat faolligining cheklanishi (gipokineziya) nimaga olib keladi?",
+   "c": "Harakat apparati va qon aylanishida yetishmovchiliklarga",
+   "w": [
+    "Barometrik bosimga chidamlilik oshishiga va yaxshilanishiga",
+    "Aqliy mehnat qobiliyati oshishiga va jismoniy faollik kuchayishiga",
+    "Zararli ta'sirlarga qarshilik kuchayishiga va oshishiga"
+   ],
+   "x": "«harakat apparati, vegetativ nerv tizimi va qon aylanishida umumiy morfologik va funksional yetishmovchiliklar yuzaga keladi»"
+  },
+  {
+   "q": "Ertalabki badantarbiya nechta mashqdan iborat bo'ladi?",
+   "c": "Ertalabki badantarbiya 6–10 ta mashq",
+   "w": [
+    "Ertalabki badantarbiya 15 ta mashq",
+    "Ertalabki badantarbiya 30 ta mashq",
+    "Ertalabki badantarbiya 200 ta mashq"
+   ],
+   "x": "«ertalabki badantarbiya (6–10 ta mashq)»"
+  },
+  {
+   "q": "Darslardan oldingi badantarbiya qancha davom etadi?",
+   "c": "Darslardan oldin 15 daqiqa",
+   "w": [
+    "Darslardan oldin 6 daqiqa",
+    "Darslardan oldin 30 daqiqa",
+    "Darslardan oldin 10 daqiqa"
+   ],
+   "x": "«darslardan oldingi badantarbiya (15 daqiqa)»"
+  },
+  {
+   "q": "Tamaki tutunida nechtadan ortiq kimyoviy modda bor?",
+   "c": "Tamaki tutunida 200 dan ortiq",
+   "w": [
+    "Tamaki tutunida 30 dan ortiq",
+    "Tamaki tutunida 80 dan ortiq",
+    "Tamaki tutunida 27 dan ortiq"
+   ],
+   "x": "«Tamaki tutunida 200 dan ortiq kimyoviy modda»"
+  },
+  {
+   "q": "Chekishga o'rgatib qo'yadigan kuchli zahar qaysi?",
+   "c": "Nikotin",
+   "w": [
+    "Benzpiren",
+    "Alkogol",
+    "Tutun"
+   ],
+   "x": "«nikotin chekishga o'rgatib qo'yadigan kuchli zahar»"
+  },
+  {
+   "q": "Alkogol birinchi navbatda qaysi tizimni zaharlaydi?",
+   "c": "Asab tizimini",
+   "w": [
+    "Yurak-qon tomir tizimini",
+    "Endokrin bezlarni",
+    "Me'da-ichak yo'lini"
+   ],
+   "x": "«birinchi navbatda asab tizimini zaharlaydi»"
+  },
+  {
+   "q": "Sanitariya maorifi nimaga qaratilgan?",
+   "c": "Sanitariya-gigiyena madaniyatini oshirishga",
+   "w": [
+    "Aholining jismoniy faolligini cheklashga",
+    "Tibbiyot xodimlari sonini oshirishga",
+    "Zararli odatlarni targ'ib qilishga"
+   ],
+   "x": "«aholining sanitariya-gigiyena madaniyatini oshirishga qaratilgan»"
+  }
+ ],
+ "143": [
+  {
+   "q": "Inson hayot sikli qaysi bosqichlarga bo'linadi?",
+   "c": "Yetilish, yetuk yosh va qarish",
+   "w": [
+    "Yetilish, yetuk yosh va o'smirlik",
+    "Ko'krak yoshi, yetuk yosh va qarish",
+    "Yetilish, mehnat yetukligi va qarish"
+   ],
+   "x": "«Inson hayot sikli shartli ravishda uch bosqichga bo'linadi: yetilish, yetuk yosh va qarish»"
+  },
+  {
+   "q": "Jinsiy yetilish qaysi yoshda boshlanadi?",
+   "c": "Jinsiy yetilish 13–15 yoshda",
+   "w": [
+    "Jinsiy yetilish 17–18 yoshda",
+    "Jinsiy yetilish 20–21 yoshda",
+    "Jinsiy yetilish 8–12 yoshda"
+   ],
+   "x": "«Jinsiy yetilish 13–15 yoshda boshlanadi»"
+  },
+  {
+   "q": "Mehnat yetukligi qaysi yoshda yuzaga keladi?",
+   "c": "Mehnat yetukligi 17–18 yoshda",
+   "w": [
+    "Mehnat yetukligi 13–15 yoshda",
+    "Mehnat yetukligi 20–21 yoshda",
+    "Mehnat yetukligi 16–20 yoshda"
+   ],
+   "x": "«Mehnat yetukligi ancha kech, odatda maktab yoki kasb-hunar bilimgohini tugatish davrida, ya'ni 17–18 yoshda yuzaga keladi»"
+  },
+  {
+   "q": "Organizmning to'liq yetilishining xronologik chegarasi qaysi yosh?",
+   "c": "Chegara 20–21 yosh",
+   "w": [
+    "Chegara 13–15 yosh",
+    "Chegara 17–18 yosh",
+    "Chegara 16–17 yosh"
+   ],
+   "x": "«xronologik chegarasi sifatida 20–21 yosh qabul qilinadi»"
+  },
+  {
+   "q": "Geteroxroniya nima?",
+   "c": "Ayrim a'zo va tizimlarning bir vaqtda o'smasligi",
+   "w": [
+    "O'sish va rivojlanishning jinsga bog'liqligi",
+    "O'sish sur'atining genetik belgilanganligi",
+    "Akseleratsiya va retardatsiya davrlari"
+   ],
+   "x": "«ayrim a'zo va tizimlarning bir vaqtda o'smasligi (geteroxroniya)»"
+  },
+  {
+   "q": "Jinsiy dimorfizm nima?",
+   "c": "O'sish va rivojlanishning jinsga bog'liqligi",
+   "w": [
+    "Ayrim a'zo va tizimlarning bir vaqtda o'smasligi",
+    "O'sish sur'atining genetik belgilanganligi",
+    "Akseleratsiya va retardatsiya davrlari"
+   ],
+   "x": "«o'sish va rivojlanishning jinsga bog'liqligi (jinsiy dimorfizm)»"
+  },
+  {
+   "q": "Hayotning birinchi yilida yangi tug'ilgan bolaning bo'yi necha foizga ortadi?",
+   "c": "Birinchi yilda bo'y 47 foizga ortadi",
+   "w": [
+    "Birinchi yilda bo'y 13 foizga ortadi",
+    "Birinchi yilda bo'y 9 foizga ortadi",
+    "Birinchi yilda bo'y 3 foizga ortadi"
+   ],
+   "x": "«hayotning birinchi yilida yangi tug'ilgan bolaning bo'yi 47 foizga, ikkinchi yilida 13 foizga, uchinchi yilida 9 foizga ortadi»"
+  },
+  {
+   "q": "Yangi tug'ilganlik davri qancha davom etadi?",
+   "c": "Yangi tug'ilganlik davri 1–10 kun",
+   "w": [
+    "Yangi tug'ilganlik davri 10 kundan 1 yoshgacha",
+    "Yangi tug'ilganlik davri 1–3 yosh",
+    "Yangi tug'ilganlik davri 4–7 yosh"
+   ],
+   "x": "«yangi tug'ilganlik davri — 1–10 kun»"
+  },
+  {
+   "q": "Ilk bolalik davri qaysi yoshni qamrab oladi?",
+   "c": "Ilk bolalik 1–3 yosh",
+   "w": [
+    "Ilk bolalik 4–7 yosh",
+    "Ilk bolalik 8–12 yosh",
+    "Ilk bolalik 13–16 yosh"
+   ],
+   "x": "«ilk bolalik — 1–3 yosh»"
+  },
+  {
+   "q": "O'smirlik yoshi o'g'il bolalar uchun qaysi yoshni qamrab oladi?",
+   "c": "O'smirlik: o'g'il bolalar 13–16 yosh",
+   "w": [
+    "O'smirlik: o'g'il bolalar 12–15 yosh",
+    "O'smirlik: o'g'il bolalar 8–12 yosh",
+    "O'smirlik: o'g'il bolalar 17–21 yosh"
+   ],
+   "x": "«o'smirlik yoshi — o'g'il bolalar 13–16 yosh»"
+  }
+ ],
+ "144": [
+  {
+   "q": "Xronologik (pasport) yosh nima?",
+   "c": "Bola tug'ilgandan tekshiruv kunigacha yashagan davr",
+   "w": [
+    "Organizmning individual o'sish sur'atiga bog'liq morfofunksional xususiyatlari majmuasi",
+    "Skeletning suyaklanish darajasi",
+    "Tishlarning chiqish va almashinish muddatlari"
+   ],
+   "x": "«Xronologik (pasport) yosh — bola tug'ilgandan tekshiruv kunigacha yashagan davr»"
+  },
+  {
+   "q": "Biologik yosh nima?",
+   "c": "Individual o'sish sur'atiga bog'liq xususiyatlar majmuasi",
+   "w": [
+    "Bola tug'ilgandan tekshiruv kunigacha yashagan davr",
+    "Tishlarning chiqish va almashinish muddatlari",
+    "Hayz ko'rishning boshlanishi va bo'y"
+   ],
+   "x": "«Biologik yosh esa organizmning individual o'sish va rivojlanish sur'atiga bog'liq morfofunksional xususiyatlari majmuasidir»"
+  },
+  {
+   "q": "Sut tishlaridan birinchi (kesuvchi) tishlar qachon chiqadi?",
+   "c": "Birinchi (kesuvchi) tishlar 6–8 oyda",
+   "w": [
+    "Birinchi (kesuvchi) tishlar 8–12 oyda",
+    "Birinchi (kesuvchi) tishlar 16–20 oyda",
+    "Birinchi (kesuvchi) tishlar 20–30 oyda"
+   ],
+   "x": "«birinchi (kesuvchi) tishlar 6–8 oyda»"
+  },
+  {
+   "q": "Aql tishlari qaysi yoshda chiqadi?",
+   "c": "Aql tishlari 17–21 yoshda",
+   "w": [
+    "Aql tishlari 6–7 yoshda",
+    "Aql tishlari 10–12 yoshda",
+    "Aql tishlari 11–13 yoshda"
+   ],
+   "x": "«aql tishlari 17–21 yoshda chiqadi»"
+  },
+  {
+   "q": "Birinchi katta oziq tish (6-tish) qaysi yoshda chiqadi?",
+   "c": "Birinchi katta oziq tish 6–7 yoshda",
+   "w": [
+    "Birinchi katta oziq tish 10–12 yoshda",
+    "Birinchi katta oziq tish 11–13 yoshda",
+    "Birinchi katta oziq tish 17–21 yoshda"
+   ],
+   "x": "«birinchi katta oziq tish (6-tish) 6–7 yoshda»"
+  },
+  {
+   "q": "Biologik yoshi keskin orqada qolgan bolalarda yosh farqi qancha?",
+   "c": "Farq 3 yil va undan ortiq",
+   "w": [
+    "Farq 1 yil va undan kam",
+    "Farq 10 yil va undan ortiq",
+    "Farq 2,5 yil va undan kam"
+   ],
+   "x": "«farq 3 yil va undan ortiq»"
+  },
+  {
+   "q": "Akseleratsiya nima?",
+   "c": "O'sish va rivojlanishning tezlashuvi",
+   "w": [
+    "Biologik yoshning orqada qolishi",
+    "Tishlar chiqish muddatining kechikishi",
+    "O'sish sur'atining sekinlashuvi"
+   ],
+   "x": "«O'sish va rivojlanishning avlodlararo tezlashuvi akseleratsiya»"
+  },
+  {
+   "q": "Akseleratsiya tushunchasini kim kiritgan?",
+   "c": "1935-yilda nemis mutaxassisi Koch",
+   "w": [
+    "1965-yilda Moskvadagi mutaxassislar",
+    "1960-yillarda Moskva mutaxassislari",
+    "XX asr o'rtasida AQSh mutaxassislari"
+   ],
+   "x": "«Akseleratsiya tushunchasi 1935-yilda nemis maktab gigiyenasi mutaxassisi Koch tomonidan kiritilgan»"
+  },
+  {
+   "q": "XX asr o'rtasida 13–15 yoshdagi bolalar bo'yi o'n yilda qancha ortgan?",
+   "c": "O'rtacha 2,5 sm ga ortgan",
+   "w": [
+    "O'rtacha 13 sm ga ortgan",
+    "O'rtacha 5 sm ga ortgan",
+    "O'rtacha 47 sm ga ortgan"
+   ],
+   "x": "«13–15 yoshdagi bolalar bo'yi o'n yilda o'rtacha 2,5 sm ga ortgan»"
+  },
+  {
+   "q": "Quyosh faolligi minimumi yillarida tug'ilganlarda jinsiy yetilish qachon boshlanadi?",
+   "c": "Minimumda 10–12 yoshda",
+   "w": [
+    "Minimumda 15–16 yoshda",
+    "Minimumda 13–15 yoshda",
+    "Minimumda 17–18 yoshda"
+   ],
+   "x": "«Quyosh faolligi minimumi yillarida tug'ilganlarda jinsiy yetilish ko'pincha 10–12 yoshda»"
+  }
+ ]
+}
