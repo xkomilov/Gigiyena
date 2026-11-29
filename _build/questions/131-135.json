@@ -1,0 +1,512 @@
+{
+  "131": [
+    {
+      "q": "Karbonat angidrid havodan necha baravar og'ir?",
+      "c": "1,5 baravar og'ir",
+      "w": [
+        "4 baravar og'ir",
+        "3 baravar og'ir",
+        "12 baravar og'ir"
+      ],
+      "x": "«Karbonat angidrid, ya'ni uglerod (IV)-oksid, rangsiz va hidsiz gaz bo'lib, havodan 1,5 baravar og'ir, shu sababli yopiq bo'shliqlarning pastki qismida to'planadi.»"
+    },
+    {
+      "q": "Atmosfera havosida CO2 miqdori taxminan qancha foizni tashkil etadi?",
+      "c": "0,03-0,04 foiz",
+      "w": [
+        "0,07-0,1 foiz",
+        "3,4-4,7 foiz",
+        "0,15 foiz"
+      ],
+      "x": "«Atmosfera havosida CO2 miqdori taxminan 0,03-0,04 foiz.»"
+    },
+    {
+      "q": "Odamlar chiqargan havoda CO2 miqdori qancha foizgacha yetadi?",
+      "c": "3,4-4,7 foizgacha yetadi",
+      "w": [
+        "0,07-0,1 foizgacha yetadi",
+        "0,03-0,04 foizgacha yetadi",
+        "0,15 foizgacha yetadi"
+      ],
+      "x": "«chiqarilgan havoda CO2 3,4-4,7 foizgacha yetadi.»"
+    },
+    {
+      "q": "CO2 ko'payishi bilan organizmdan ajraladigan qaysi zararli gazlar to'planadi?",
+      "c": "ammiak, indol, skatol, merkaptan",
+      "w": [
+        "ammiak, fenolftalein, skatol, merkaptan",
+        "indol, novshadil, spirti, merkaptan",
+        "ammiak, indol, skatol, ishqor"
+      ],
+      "x": "«organizmdan ajraladigan ammiak, indol, skatol, merkaptan kabi zararli gazlar to'planadi.»"
+    },
+    {
+      "q": "Xona havosida CO2 miqdori 0,07-0,1 foizdan oshsa, havo qanday bo'ladi?",
+      "c": "havo yoqimsiz hidga ega bo'ladi",
+      "w": [
+        "havo yoqimsiz rangga ega bo'ladi",
+        "havo toza hisoblanadi",
+        "bakteriyalar soni kamayadi"
+      ],
+      "x": "«Xona havosida CO2 miqdori 0,07-0,1 foizdan oshsa, havo yoqimsiz hidga ega bo'ladi»"
+    },
+    {
+      "q": "Turar joy xonalari havosida CO2 miqdori qancha foizdan oshmasa, havo buzilmagan hisoblanadi?",
+      "c": "0,07 foizdan",
+      "w": [
+        "0,1 foizdan",
+        "0,15 foizdan",
+        "0,04 foizdan"
+      ],
+      "x": "«Turar joy xonalari, kasalxonalar, sinflar va odamlar to'planadigan boshqa joylar havosida CO2 miqdori 0,07 foizdan oshmasa, havo odatda buzilmagan hisoblanadi.»"
+    },
+    {
+      "q": "Havo tozaligi darajasi bo'yicha toza havoda CO2 miqdori qancha bo'ladi?",
+      "c": "0,07 foizgacha",
+      "w": [
+        "0,1 foizgacha",
+        "0,15 foizgacha",
+        "0,15 foizdan ortiq"
+      ],
+      "x": "«toza havoda 0,07 foizgacha, qoniqarli toza havoda 0,1 foizgacha, o'rtacha ifloslangan havoda 0,15 foizgacha, juda ifloslangan havoda 0,15 foizdan ortiq.»"
+    },
+    {
+      "q": "CO2 ni aniqlashning ekspress usulini kim tavsiya qilgan?",
+      "c": "Kalmikov usuli",
+      "w": [
+        "Nagorniy usuli",
+        "Subotin usuli",
+        "Reberg usuli"
+      ],
+      "x": "«Nagorniy, Subotin va Reberg usullari hamda Kalmikov tavsiya qilgan ekspress usul.»"
+    },
+    {
+      "q": "Ekspress usulda CO2 ishqor bilan birikganda eritma rangi qanday o'zgaradi?",
+      "c": "pushti rangdan oqarib boradi",
+      "w": [
+        "pushti rangdan qorayib boradi",
+        "pushti rangdan qizarib boradi",
+        "ko'k rangdan oqarib boradi"
+      ],
+      "x": "«CO2 ishqor bilan birikib, eritma rangi pushti rangdan oqarib boradi.»"
+    },
+    {
+      "q": "Havoda CO2 ko'p bo'lsa, ekspress usulda havo olishlar soni qanday bo'ladi?",
+      "c": "kam bo'ladi",
+      "w": [
+        "ko'p bo'ladi",
+        "ikki baravar ko'p bo'ladi",
+        "o'zgarmaydi"
+      ],
+      "x": "«havoda CO2 qancha ko'p bo'lsa, rang shuncha tez yo'qoladi va havo olishlar soni kam bo'ladi.»"
+    }
+  ],
+  "132": [
+    {
+      "q": "Havoni bakteriologik tekshirishda cho'ktirish usuli yana qanday ataladi?",
+      "c": "sedimentatsion Kox usuli",
+      "w": [
+        "aspiratsion Krotov usuli",
+        "lesitovitellaza reaksiyasi usuli",
+        "koloniya hosil qiluvchi usul"
+      ],
+      "x": "«Havo namunalari asosan ikki usul bilan olinadi: cho'ktirish, ya'ni sedimentatsion Kox usuli, va aspiratsion usul.»"
+    },
+    {
+      "q": "Cho'ktirish usulida mikroorganizmlar muhit yuzasiga nima ta'sirida cho'kadi?",
+      "c": "og'irlik kuchi ta'sirida",
+      "w": [
+        "mikrob soni ta'sirida",
+        "bakteritsid nurlatgichlar ta'sirida",
+        "shamollatish tizimi ta'sirida"
+      ],
+      "x": "«mikroorganizmlar og'irlik kuchi ta'sirida muhit yuzasiga cho'kadi.»"
+    },
+    {
+      "q": "Cho'ktirish usuli aspiratsion usulga nisbatan qanday?",
+      "c": "oddiy, lekin kamroq aniq",
+      "w": [
+        "murakkab, lekin ancha aniq",
+        "oddiy va ancha aniq",
+        "oddiy va kamroq ifloslangan"
+      ],
+      "x": "«Bu usul oddiy, lekin aspiratsion usulga nisbatan kamroq aniq.»"
+    },
+    {
+      "q": "Aspiratsion usulda havo qaysi asbob orqali o'tkaziladi?",
+      "c": "Krotov apparati",
+      "w": [
+        "Kox apparati",
+        "Petri apparati",
+        "termostat apparati"
+      ],
+      "x": "«Aspiratsion usulda havo ma'lum tezlikda maxsus asbob, masalan, Krotov apparati yoki namuna oluvchi qurilma, orqali o'tkaziladi»"
+    },
+    {
+      "q": "Umumiy mikrob soni uchun qaysi oziq muhit ishlatiladi?",
+      "c": "go'shtpeptonli agar muhiti",
+      "w": [
+        "sarig'li-tuzli agar muhiti",
+        "qon agari muhiti",
+        "lesitovitellaza muhiti"
+      ],
+      "x": "«Umumiy mikrob soni uchun go'shtpeptonli agar muhiti, tilla rang stafilokokk uchun sarig'li-tuzli agar, qon agari kabi muhitlar ishlatiladi.»"
+    },
+    {
+      "q": "Sarig'li-tuzli agarda stafilokokklar qanday aniqlanadi?",
+      "c": "lesitovitellaza reaksiyasi",
+      "w": [
+        "koloniya morfologiyasi reaksiyasi",
+        "biokimyoviy sinama reaksiyasi",
+        "mikroskopiya reaksiyasi"
+      ],
+      "x": "«Sarig'li-tuzli agarda stafilokokklar lesitovitellaza reaksiyasi bilan aniqlanadi.»"
+    },
+    {
+      "q": "Toza havoda umumiy mikrob soni 1 kub metrda qancha bo'ladi?",
+      "c": "3000 gacha",
+      "w": [
+        "4000 gacha",
+        "7000 gacha",
+        "7000 dan ortiq"
+      ],
+      "x": "«toza havoda umumiy mikrob soni 1 kub metrda 3000 gacha, qoniqarli tozada 4000 gacha, o'rtacha ifloslangan havoda 7000 gacha, juda ifloslangan havoda 7000 dan ortiq.»"
+    },
+    {
+      "q": "Qaysi xonalar A sinfiga, ya'ni juda toza xonalarga kiradi?",
+      "c": "operatsiya va tug'ruq zallari",
+      "w": [
+        "muolaja va bog'lov xonalari",
+        "jarrohlik palatalari",
+        "yuqumli kasalliklar bo'limi palatalari"
+      ],
+      "x": "«A sinfi, ya'ni juda toza xonalar: operatsiya va tug'ruq zallari, gematologik bemorlar va kuygan bemorlar uchun aseptik boks, chala tug'ilgan chaqaloqlar palatasi.»"
+    },
+    {
+      "q": "A sinfi xonalarida ish boshlanishidan oldin umumiy mikrob soni qancha bo'lishi kerak?",
+      "c": "200 dan oshmasligi kerak",
+      "w": [
+        "500 dan oshmasligi kerak",
+        "750 dan oshmasligi kerak",
+        "1000 dan oshmasligi kerak"
+      ],
+      "x": "«Ularda umumiy mikrob soni ish boshlanishidan oldin 200 dan, ish vaqtida 500 dan oshmasligi, tilla rang stafilokokk bo'lmasligi kerak.»"
+    },
+    {
+      "q": "Operatsiya, tug'ruq va reanimatsiya xonalarida havo muhiti holati qancha vaqtda tekshiriladi?",
+      "c": "kamida uch oyda bir marta",
+      "w": [
+        "kamida bir oyda bir marta",
+        "kamida ikki oyda bir marta",
+        "kamida uch kunda bir marta"
+      ],
+      "x": "«bunday xonalarda havo muhiti holati kamida uch oyda bir marta tekshiriladi.»"
+    }
+  ],
+  "133": [
+    {
+      "q": "Taomnoma bo'limida kamida necha kunlik namunaviy taomnoma mavjudligi tekshiriladi?",
+      "c": "10 kunlik",
+      "w": [
+        "5 kunlik",
+        "1 kunlik",
+        "20 kunlik"
+      ],
+      "x": "«Taomnoma bo'limida kamida 10 kunlik namunaviy taomnoma»"
+    },
+    {
+      "q": "Har bir ovqat uchun kaloriya qiymatidan qancha foizgacha farq yo'l qo'yiladi?",
+      "c": "5 foizgacha",
+      "w": [
+        "10 foizgacha",
+        "20 foizgacha",
+        "1 foizgacha"
+      ],
+      "x": "«Har bir ovqat uchun kaloriya qiymatidan 5 foizgacha farq yo'l qo'yiladi, hafta davomida o'rtacha oziqaviy qiymat mos bo'lishi kerak.»"
+    },
+    {
+      "q": "Issiq sho'rva, sous va ichimliklar harorati qanday bo'lishi kerak?",
+      "c": "kamida 75 daraja",
+      "w": [
+        "kamida 65 daraja",
+        "kamida 20 daraja",
+        "14 darajadan oshmaydi"
+      ],
+      "x": "«Taom harorati: issiq sho'rva, sous va ichimliklar kamida 75 daraja, ikkinchi taom va garnir kamida 65 daraja, sovuq sho'rva va ichimlik 14 darajadan oshmaydi.»"
+    },
+    {
+      "q": "Sutkalik namuna qayerda saqlanishi tekshiriladi?",
+      "c": "muzlatkichda",
+      "w": [
+        "saqlash omborlarida",
+        "yuvish vannalarida",
+        "sovutgich termometrida"
+      ],
+      "x": "«Har kuni taomdan 1 porsiya sutkalik namuna olinib, muzlatkichda saqlanishi tekshiriladi.»"
+    },
+    {
+      "q": "O'quvchilarga katta tanaffuslarda necha daqiqalik issiq ovqat beriladi?",
+      "c": "20 daqiqalik",
+      "w": [
+        "10 daqiqalik",
+        "5 daqiqalik",
+        "14 daqiqalik"
+      ],
+      "x": "«O'quvchilarga katta tanaffuslarda, 20 daqiqalik, issiq ovqat beriladi»"
+    },
+    {
+      "q": "Oshxona bir o'ringa kamida nechta jamlanma idish bilan ta'minlanishi kerak?",
+      "c": "kamida ikki jamlanma idish",
+      "w": [
+        "kamida bitta jamlanma idish",
+        "kamida uch jamlanma idish",
+        "kamida o'n jamlanma idish"
+      ],
+      "x": "«Oshxona bir o'ringa kamida ikki jamlanma idish bilan ta'minlanishi kerak.»"
+    },
+    {
+      "q": "Har hafta yoki 10 kunlik oxirida dalolatnomaga qaysi hisoblash natijasi qo'shiladi?",
+      "c": "o'rtacha sutkalik ovqatlanish ko'rsatkichlarini hisoblash",
+      "w": [
+        "o'rtacha sutkalik taomnoma harorati hisobi",
+        "bir kunlik ovqatlanish ratsioni narxini hisoblash",
+        "sutkalik namunalar sonini hisoblash"
+      ],
+      "x": "«Har hafta yoki 10 kunlik oxirida o'rtacha sutkalik ovqatlanish ko'rsatkichlarini hisoblash va solishtirish o'tkazilgani aniqlanadi.»"
+    },
+    {
+      "q": "Qaysi kamchiliklar darhol bartaraf etilishi talab etiladi?",
+      "c": "ovqatdan zaharlanish xavfi bor kamchiliklar",
+      "w": [
+        "porsiya vazni bo'yicha kamchiliklar",
+        "yoritilganlik va isitish kamchiliklari",
+        "taomnomani ilib qo'yish kamchiliklari"
+      ],
+      "x": "«Ovqatdan zaharlanish xavfi bor kamchiliklar, masalan, muzlatkich nosozligi, noto'g'ri saqlash yoki kasal xodim, darhol bartaraf etilishi talab qilinadi.»"
+    },
+    {
+      "q": "Har bir tadbir uchun dalolatnomada nima ko'rsatiladi?",
+      "c": "javobgar shaxs va bartaraf etish muddati",
+      "w": [
+        "tekshiruvchi shaxs va namuna olish muddati",
+        "mas'ul tibbiy xodim va saqlash muddati",
+        "javobgar oshpaz va ishlab chiqarilgan sana"
+      ],
+      "x": "«Har bir tadbir uchun javobgar shaxs va bartaraf etish muddati ko'rsatiladi.»"
+    },
+    {
+      "q": "Laboratoriya natijasi talabdan chiqsa, nima qilinadi?",
+      "c": "sababi aniqlanadi va takroriy tahlil uchun namuna olinadi",
+      "w": [
+        "taomnoma o'zgartiriladi va mahsulotlar sifati tekshiriladi",
+        "xodimlar ko'rikka yuboriladi va oshxona ta'mirlanadi",
+        "tayyor taom tarqatiladi va natija dalolatnomaga yoziladi"
+      ],
+      "x": "«Natija talabdan chiqsa, sababi aniqlanadi va takroriy tahlil uchun namuna olinadi.»"
+    }
+  ],
+  "134": [
+    {
+      "q": "Shifokor yillik hisobotni qachongacha tayyorlaydi?",
+      "c": "har yilning 20 dekabriga qadar",
+      "w": [
+        "har yilning 5 dekabriga qadar",
+        "har yilning 20 noyabriga qadar",
+        "har yilning 5 noyabriga qadar"
+      ],
+      "x": "«Yillik hisobotni har yilning 20 dekabriga qadar tayyorlaydi.»"
+    },
+    {
+      "q": "Shifokor pedagogik kengashning qanday a'zosi hisoblanadi?",
+      "c": "hal qiluvchi ovozga ega a'zosi",
+      "w": [
+        "maslahat ovoziga ega a'zosi",
+        "ovozga ega bo'lmagan a'zosi",
+        "tarbiyachi ovoziga ega a'zosi"
+      ],
+      "x": "«Shifokor pedagogik kengashning hal qiluvchi ovozga ega a'zosi hisoblanadi.»"
+    },
+    {
+      "q": "O'rta tibbiyot xodimi kimning rahbarligida ishlaydi?",
+      "c": "shifokor rahbarligida",
+      "w": [
+        "pedagog rahbarligida",
+        "muassasa rahbarligida",
+        "epidemiolog rahbarligida"
+      ],
+      "x": "«O'rta tibbiyot xodimi shifokor rahbarligida ishlaydi.»"
+    },
+    {
+      "q": "4-5 yoshli tarbiyalanuvchilar shifokor ko'rigidan qanchalik tez-tez o'tadi?",
+      "c": "yilda ikki marta",
+      "w": [
+        "yilda bir marta",
+        "yilda ikki guruh",
+        "har kuni bir marta"
+      ],
+      "x": "«4-5 yoshlilar yilda ikki marta shifokor ko'rigidan o'tadi.»"
+    },
+    {
+      "q": "Ko'rik natijalari bo'yicha bolaning tibbiy kartasi to'ldirilib, nima aniqlanadi?",
+      "c": "salomatlik guruhi",
+      "w": [
+        "antropometriya jurnali",
+        "dispanserizatsiya jurnali",
+        "yillik ish rejasi"
+      ],
+      "x": "«Ko'rik natijalari bo'yicha bolaning tibbiy kartasi to'ldiriladi va salomatlik guruhi aniqlanadi.»"
+    },
+    {
+      "q": "Yuqumli kasalliklarni qayd qilish jurnali qaysi shaklda yuritiladi?",
+      "c": "60/u shakl",
+      "w": [
+        "026/u shakl",
+        "063/u shakl",
+        "4-ilova shakli"
+      ],
+      "x": "«yuqumli kasalliklarni qayd qilish jurnali (60/u shakl)»"
+    },
+    {
+      "q": "Aniqlangan bemor bolalar qanday nazoratga olinadi?",
+      "c": "dispanser nazoratiga",
+      "w": [
+        "ertalabki filtr nazoratiga",
+        "emlash nazoratiga",
+        "ovqatlanish nazoratiga"
+      ],
+      "x": "«Aniqlangan bemor bolalar dispanser nazoratiga olinadi.»"
+    },
+    {
+      "q": "Guruhlarda ertalabki filtr o'tkazilishini o'rta tibbiyot xodimi kim tomonidan tashkil etadi?",
+      "c": "pedagoglar tomonidan",
+      "w": [
+        "tarbiyachilar tomonidan",
+        "shifokorlar tomonidan",
+        "ota-onalar tomonidan"
+      ],
+      "x": "«pedagoglar tomonidan guruhlarda ertalabki filtr o'tkazilishini tashkil etadi»"
+    },
+    {
+      "q": "Muassasa dori va jihozlarsiz bo'lsa, tibbiy xizmat qanday hisoblanadi?",
+      "c": "tibbiy xizmat to'liq tashkil etilgan hisoblanmaydi",
+      "w": [
+        "tibbiy xizmat to'liq tashkil etilgan hisoblanadi",
+        "tibbiy xizmat yillik smetaga kiritiladi",
+        "tibbiy xizmat shifokorsiz tashkil etilgan hisoblanadi"
+      ],
+      "x": "«Muassasa dori va jihozlarsiz bo'lsa, tibbiy xizmat to'liq tashkil etilgan hisoblanmaydi.»"
+    },
+    {
+      "q": "Hisobotlardagi ma'lumotlarning haqqoniyligi uchun kim javobgar?",
+      "c": "poliklinika va muassasa rahbarlari",
+      "w": [
+        "sanitariya vrachi va vrach yordamchisi",
+        "o'rta tibbiyot xodimi va oshpaz",
+        "shifokor va tarbiyachilar"
+      ],
+      "x": "«hisobotlardagi ma'lumotlarning haqqoniyligi uchun poliklinika va muassasa rahbarlari javobgar.»"
+    }
+  ],
+  "135": [
+    {
+      "q": "Umumta'lim maktablarining pedagoglari qanday davriylikda tibbiy ko'rikdan o'tadi?",
+      "c": "yilda bir marta tibbiy ko'rikdan o'tadi",
+      "w": [
+        "yilda ikki marta tibbiy ko'rikdan o'tadi",
+        "oyda bir marta tibbiy ko'rikdan o'tadi",
+        "yilda uch marta tibbiy ko'rikdan o'tadi"
+      ],
+      "x": "«Umumta'lim maktablarining pedagoglari yilda bir marta tibbiy ko'rikdan o'tadi»"
+    },
+    {
+      "q": "Oshxona, bufet va boshqa umumiy ovqatlanish xodimlari qanday davriylikda ko'rikdan o'tadi?",
+      "c": "yilda ikki marta ko'rikdan o'tadi",
+      "w": [
+        "yilda bir marta ko'rikdan o'tadi",
+        "oyda ikki marta ko'rikdan o'tadi",
+        "yilda uch marta ko'rikdan o'tadi"
+      ],
+      "x": "«Umumiy ovqatlanish tashkilotlarida ishlovchilar, ya'ni oshxona, bufet va boshqa umumiy ovqatlanish shoxobchalari xodimlari, yilda ikki marta ko'rikdan o'tadi»"
+    },
+    {
+      "q": "Pedagoglar ko'rigida gelmintlarni aniqlash uchun nima o'tkaziladi?",
+      "c": "najas tahlili",
+      "w": [
+        "qon tekshiruvi",
+        "halqum surtmasi",
+        "flyuorografiya natijasi"
+      ],
+      "x": "«gelmintlarni aniqlash uchun najas tahlili»"
+    },
+    {
+      "q": "Qandolat mahsulotlarini ishlab chiqaruvchi xodimlarda patogen stafilokokkni aniqlash uchun nima olinadi?",
+      "c": "halqum va burun surtmasi",
+      "w": [
+        "najas va qon tahlili",
+        "qon va halqum tekshiruvi",
+        "flyuorografiya va najas tahlili"
+      ],
+      "x": "«Qandolat mahsulotlarini ishlab chiqaruvchi xodimlar uchun otolaringolog ko'rigi va patogen stafilokokkni aniqlash uchun halqum va burun surtmasi ham qo'shiladi.»"
+    },
+    {
+      "q": "Qaysi kasalliklar teri yuqumli kasalliklariga kiradi?",
+      "c": "qo'tir, trixofitiya, mikrosporiya",
+      "w": [
+        "qorin tifi, paratiflar, dizenteriya",
+        "gimenolepidoz, enterobioz, salmonellyoz",
+        "sifilisning yuqumli davri, gonoreya"
+      ],
+      "x": "«teri yuqumli kasalliklari, ya'ni qo'tir, trixofitiya, mikrosporiya, yiringli yaralar»"
+    },
+    {
+      "q": "Davolangan xodimga ishlashga ruxsat nimaga asosan beriladi?",
+      "c": "shifokor xulosasi asosida",
+      "w": [
+        "muassasa rahbari asosida",
+        "najas tahlili asosida",
+        "flyuorografiya natijasi asosida"
+      ],
+      "x": "«Davolangandan keyin shifokor xulosasi asosida ruxsat beriladi.»"
+    },
+    {
+      "q": "Muddatida ko'rikdan o'tmagan xodim nima qilinishi lozim?",
+      "c": "to'liq ko'rik tugaguncha bolalar bilan ishlashdan chetlatilishi lozim",
+      "w": [
+        "bolalar bilan ishlashda davom etishi va keyin ko'rikka yuborilishi lozim",
+        "tibbiy kitobchasiz bolalar bilan ishlashda qoldirilishi lozim",
+        "muassasa rahbari tomonidan ishga qabul qilinishi lozim"
+      ],
+      "x": "«Ko'rikdan o'tmagan xodim to'liq ko'rik tugaguncha bolalar bilan ishlashdan chetlatilishi lozim, chunki u infeksiya manbai bo'lishi mumkin.»"
+    },
+    {
+      "q": "Maktabgacha muassasada o'rta tibbiyot xodimi oshxona xodimlari bo'yicha qanday vazifani bajaradi?",
+      "c": "oshxona xodimlarini ko'rikka yo'naltiradi",
+      "w": [
+        "tarbiyachilarni ko'rikka yo'naltiradi",
+        "o'quvchilarni ko'rikka yo'naltiradi",
+        "sanitariya vrachini ko'rikka yo'naltiradi"
+      ],
+      "x": "«va oshxona xodimlarini ko'rikka yo'naltiradi.»"
+    },
+    {
+      "q": "Qon bilan ishlovchi xodimlar qaysi kasallikka qon tekshiruvidan o'tadi?",
+      "c": "odam immunitet tanqisligi virusiga",
+      "w": [
+        "qorin tifi va paratiflarga",
+        "gonokokklar va sifilisga",
+        "gelmintlar va gimenolepidozga"
+      ],
+      "x": "«qon bilan ishlovchi xodimlar esa odam immunitet tanqisligi virusiga qon tekshiruvidan o'tadi.»"
+    },
+    {
+      "q": "Ko'rikdan o'tish ro'yxati va grafigini tuzish kimning zimmasida?",
+      "c": "muassasa rahbari va tibbiy xodim",
+      "w": [
+        "sanitariya vrachi va vrach yordamchisi",
+        "o'qituvchilar va tarbiyachilar",
+        "pedagoglar va tarbiyachilar"
+      ],
+      "x": "«Ko'rikdan o'tish ro'yxati va grafigini tuzish hamda ularning bajarilishini nazorat qilish muassasa rahbari va tibbiy xodim zimmasida.»"
+    }
+  ]
+}

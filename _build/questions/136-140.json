@@ -1,0 +1,512 @@
+{
+  "136": [
+    {
+      "q": "Kimyoviy tekshirish uchun suv namunasi qancha hajmda olinadi?",
+      "c": "2-5 litr",
+      "w": [
+        "1-2 litr",
+        "0,5 litr",
+        "10-15 litr"
+      ],
+      "x": "«Kimyoviy tekshirish uchun 2-5 litr, bakteriologik tekshirish uchun 1-2 litr hajm kerak.»"
+    },
+    {
+      "q": "Namuna olishdan oldin idish necha marta o'sha suv bilan chayiladi?",
+      "c": "kamida uch marta chayiladi",
+      "w": [
+        "kamida bir marta chayiladi",
+        "kamida ikki marta chayiladi",
+        "kamida besh marta chayiladi"
+      ],
+      "x": "«Namuna olishdan oldin idish kamida uch marta o'sha suv bilan chayiladi.»"
+    },
+    {
+      "q": "Vodoprovod jo'mragidan namuna olishda suv necha daqiqa oqizib turiladi?",
+      "c": "10-15 daqiqa",
+      "w": [
+        "2-5 daqiqa",
+        "1-2 daqiqa",
+        "30 daqiqa"
+      ],
+      "x": "«suv 10-15 daqiqa oqizib turiladi»"
+    },
+    {
+      "q": "Konservatsiya qilinmagan bakteriologik namuna necha soat ichida tekshirilishi zarur?",
+      "c": "2 soat ichida",
+      "w": [
+        "6 soat ichida",
+        "20 soat ichida",
+        "30 soat ichida"
+      ],
+      "x": "«Bakteriologik tahlil uchun namuna 2 soat ichida, konservatsiya qilinganda 6 soat ichida tekshirilishi zarur.»"
+    },
+    {
+      "q": "Ichimlik suvida tiniqlik qancha bo'lishi kerak?",
+      "c": "30 sm dan kam bo'lmasligi",
+      "w": [
+        "20 sm dan kam bo'lmasligi",
+        "2 sm dan kam bo'lmasligi",
+        "30 sm dan oshmasligi"
+      ],
+      "x": "«Ichimlik suvida tiniqlik 30 sm dan kam bo'lmasligi, rang 20 gradusdan, hid va ta'm 2 balldan oshmasligi kerak.»"
+    },
+    {
+      "q": "O'zMSt 133:2024 bo'yicha koli-indeks 1 dm3 da qancha bo'lishi mumkin?",
+      "c": "ko'pi bilan 3",
+      "w": [
+        "ko'pi bilan 100",
+        "ko'pi bilan 20",
+        "ko'pi bilan 300"
+      ],
+      "x": "«koli-indeks 1 dm3 da ko'pi bilan 3»"
+    },
+    {
+      "q": "Koli-indeks 20 dan ko'p bo'lsa, nima talab etiladi?",
+      "c": "takroriy suv namunalari olinishi talab etiladi",
+      "w": [
+        "suv zararsizlantirilmasdan ishlatiladi",
+        "namunalar yo'llanmasiz tahlil qilinadi",
+        "ichimlik suvi tiniqligi o'lchanadi"
+      ],
+      "x": "«Koli-indeks 20 dan ko'p bo'lsa, takroriy suv namunalari olinishi talab etiladi.»"
+    },
+    {
+      "q": "Yo'llanma kimning imzosi bilan tasdiqlanadi?",
+      "c": "namuna olgan mutaxassis",
+      "w": [
+        "muassasa rahbari",
+        "laboratoriya xodimi",
+        "sanitariya vrachi"
+      ],
+      "x": "«Yo'llanma namuna olgan mutaxassis imzosi bilan tasdiqlanadi.»"
+    },
+    {
+      "q": "Muassasa suvni markazlashtirilgan tarmoqdan olsa, qaysi jo'mrak sinash uchun muhim?",
+      "c": "tarmoqning oxirgi nuqtasidagi jo'mrak",
+      "w": [
+        "tarmoqning birinchi nuqtasidagi jo'mrak",
+        "suv saqlanadigan idishdagi jo'mrak",
+        "suv olish joyidagi jo'mrak"
+      ],
+      "x": "«tarmoqning oxirgi nuqtasidagi jo'mrak sinash uchun muhim»"
+    },
+    {
+      "q": "Daryo va ochiq havzada namuna suv sathidan qancha chuqurlikdan olinadi?",
+      "c": "0,5-1 metr chuqurlikdan",
+      "w": [
+        "10-15 metr chuqurlikdan",
+        "1-2 metr chuqurlikdan",
+        "30 metr chuqurlikdan"
+      ],
+      "x": "«suv sathidan 0,5-1 metr chuqurlikdan olinadi.»"
+    }
+  ],
+  "137": [
+    {
+      "q": "Sanitariya-epidemiologik tekshirish nima asosida o'tkaziladi?",
+      "c": "tuzilgan savolnoma asosida",
+      "w": [
+        "xodimlarning tibbiy kitobchalari asosida",
+        "laboratoriya namunalari asosida",
+        "muassasa rahbarining tavsiyalari asosida"
+      ],
+      "x": "«Tekshirish tadbirkorlik subyektlari faoliyatini sohaga oid tekshirish uchun tuzilgan savolnoma asosida o'tkaziladi.»"
+    },
+    {
+      "q": "Umumta'lim muassasalarining oshxonalari qaysi sonli qoidalar bo'yicha o'rganiladi?",
+      "c": "0288-10 sonli qoidalar",
+      "w": [
+        "0355-18 sonli qoidalar",
+        "0341-16 sonli qoidalar",
+        "0145-03 sonli qoidalar"
+      ],
+      "x": "«umumta'lim muassasalarining oshxonalari esa 0288-10 sonli qoidalar bo'yicha o'rganiladi.»"
+    },
+    {
+      "q": "Muassasa quvvatining oshib ketishi qanday baholanadi?",
+      "c": "alohida kamchilik sifatida",
+      "w": [
+        "umumiy ko'rsatkich sifatida",
+        "loyihaviy quvvat sifatida",
+        "tavsiya sifatida"
+      ],
+      "x": "«Muassasa quvvatining oshib ketishi alohida kamchilik sifatida qayd etiladi.»"
+    },
+    {
+      "q": "Dalolatnomada aniqlangan kamchiliklar qanday asosda guruhlanadi?",
+      "c": "xavf darajasi bo'yicha",
+      "w": [
+        "muddati bo'yicha",
+        "mas'ul shaxs bo'yicha",
+        "bino qavatlari bo'yicha"
+      ],
+      "x": "«Dalolatnoma aniqlangan kamchiliklarni ularning xavf darajasi bo'yicha guruhlab bayon qiladi»"
+    },
+    {
+      "q": "Dalolatnomaga necha tomon imzo qo'yadi?",
+      "c": "ikki tomon imzo qo'yadi",
+      "w": [
+        "bir tomon imzo qo'yadi",
+        "rahbar tomon imzo qo'yadi",
+        "ikki xodim imzo qo'yadi"
+      ],
+      "x": "«Dalolatnomaga ikki tomon imzo qo'yadi.»"
+    },
+    {
+      "q": "Dalolatnomaning xulosa qismida nima ko'rsatiladi?",
+      "c": "muassasaning sanitariya holati qoniqarli yoki qoniqarsiz ekanligi",
+      "w": [
+        "muassasaning isitish tizimi markazlashgan yoki mahalliy ekanligi",
+        "muassasaning hududi o'ralgan yoki o'ralmagan ekanligi",
+        "oshxonaning loyiha asosida qurilgan yoki moslashtirilgan ekanligi"
+      ],
+      "x": "«Xulosa qismida muassasaning sanitariya holati qoniqarli yoki qoniqarsiz ekanligi ko'rsatiladi.»"
+    },
+    {
+      "q": "Tavsiyalarda har bir kamchilikka nima ko'rsatiladi?",
+      "c": "aniq chora, mas'ul shaxs va bajarish muddati",
+      "w": [
+        "aniq chora, laboratoriya natijasi va dalolatnoma sanasi",
+        "xavf darajasi, tekshiruvchi shaxs va bajarish sanasi",
+        "aniq chora, namuna olish joyi va yorliq raqami"
+      ],
+      "x": "«har bir kamchilikka aniq chora, mas'ul shaxs va bajarish muddati ko'rsatiladi.»"
+    },
+    {
+      "q": "Tavsiyalarning bajarilishi qanday nazorat qilinadi?",
+      "c": "belgilangan muddatdan keyin qayta tekshirish orqali",
+      "w": [
+        "belgilangan muddatdan oldin namuna olish orqali",
+        "aholidan tushgan murojaatlarni ko'rib chiqish orqali",
+        "yuqori turuvchi tashkilotga ma'lumot berish orqali"
+      ],
+      "x": "«Tavsiyalar bajarilishi belgilangan muddatdan keyin qayta tekshirish orqali nazorat qilinadi.»"
+    },
+    {
+      "q": "Namuna olinganligi haqida nima tuziladi?",
+      "c": "alohida dalolatnoma",
+      "w": [
+        "alohida savolnoma",
+        "alohida xulosa",
+        "alohida tavsiya"
+      ],
+      "x": "«Namuna olinganligi haqida alohida dalolatnoma tuziladi, namunalar yorliq bilan laboratoriyaga yuboriladi.»"
+    },
+    {
+      "q": "Qaysi bo'linma bolalar muassasalaridagi sharoitlar ustidan davlat sanitariya-epidemiologik nazoratini tashkil etadi?",
+      "c": "bolalar va o'smirlar gigiyenasi bo'linmasi",
+      "w": [
+        "yuqori turuvchi tashkilot bo'linmasi",
+        "laboratoriya-instrumental bo'linma",
+        "sanitariya-epidemiologik markaz bo'linmasi"
+      ],
+      "x": "«Bolalar va o'smirlar gigiyenasi bo'linmasining vazifalaridan biri bolalar va o'smirlar muassasalaridagi sharoitlar sanitariya qoidalari, normalari va gigiyenik normativlarga mosligi ustidan davlat sanitariya-epidemiologik nazoratini tashkil etish.»"
+    }
+  ],
+  "138": [
+    {
+      "q": "Mebelning o'lchamlari va shakllari qanday tanlanishi kerak?",
+      "c": "o'quvchi tanasining o'lchami va nisbatlariga mos",
+      "w": [
+        "o'quv doskasi o'lchami va nisbatlariga mos",
+        "stol usti balandligi va ranglariga mos",
+        "guruh xonalari maydoni va jihozlariga mos"
+      ],
+      "x": "«Mebelning o'lchamlari va shakllari o'quvchi tanasining o'lchami va nisbatlariga mos tanlanishi, to'g'ri holatni saqlashga yordam berishi kerak.»"
+    },
+    {
+      "q": "Maktab mebelida stul stol chetiga necha sm kirib turishi kerak?",
+      "c": "4 sm kirib turishi kerak",
+      "w": [
+        "5 sm kirib turishi kerak",
+        "6 sm kirib turishi kerak",
+        "10 sm kirib turishi kerak"
+      ],
+      "x": "«Maktab mebelida stul stol chetiga 4 sm kirib turishi kerak.»"
+    },
+    {
+      "q": "Stol usti balandligi o'tirgan bolaning tirsagidan qancha baland bo'ladi?",
+      "c": "tirsagidan 5-6 sm baland",
+      "w": [
+        "tirsagidan 10 sm baland",
+        "tirsagidan 15 sm baland",
+        "tirsagidan 30 sm baland"
+      ],
+      "x": "«Stol usti balandligi qo'llarini pastga tushirib o'tirgan bolaning tirsagidan 5-6 sm baland bo'ladi.»"
+    },
+    {
+      "q": "Ko'zdan ish yuzasigacha masofa o'rtacha qancha bo'lishi kerak?",
+      "c": "o'rtacha 30 sm",
+      "w": [
+        "o'rtacha 50 sm",
+        "o'rtacha 60 sm",
+        "o'rtacha 100 sm"
+      ],
+      "x": "«Ko'zdan ish yuzasigacha masofa o'rtacha 30 sm»"
+    },
+    {
+      "q": "Bo'y ko'rsatkichiga poyabzalning tagcharmi va poshnasi hisobidan qancha qo'shiladi?",
+      "c": "2 sm qo'shiladi",
+      "w": [
+        "4 sm qo'shiladi",
+        "6 sm qo'shiladi",
+        "15 sm qo'shiladi"
+      ],
+      "x": "«Bo'y ko'rsatkichiga poyabzalning tagcharmi va poshnasi hisobidan 2 sm qo'shiladi.»"
+    },
+    {
+      "q": "To'q sariq rangli mebel guruhi qaysi bo'y oralig'iga to'g'ri keladi?",
+      "c": "100-115 sm",
+      "w": [
+        "115-130 sm",
+        "130-145 sm",
+        "145-160 sm"
+      ],
+      "x": "«to'q sariq 100-115 sm, binafsha 115-130, sariq 130-145, qizil 145-160, yashil 160-175, havo rang 175-185, qora 185 sm dan yuqori.»"
+    },
+    {
+      "q": "Sinf doskasi pastki qirrasining balandligi qancha bo'lishi kerak?",
+      "c": "balandligi 80-90 sm",
+      "w": [
+        "balandligi 50-70 sm",
+        "balandligi 100-120 sm",
+        "balandligi 60 sm"
+      ],
+      "x": "«Doska pastki qirrasining balandligi 80-90 sm»"
+    },
+    {
+      "q": "Revmatizm va tez-tez angina bo'ladigan o'quvchilarga qanday joy beriladi?",
+      "c": "derazadan uzoqroq joy",
+      "w": [
+        "yoritilishi yaxshiroq deraza yoni stoli",
+        "birinchi va ikkinchi stollar",
+        "oxirgi qatordagi stol"
+      ],
+      "x": "«revmatizm va tez-tez angina bo'ladigan o'quvchilarga derazadan uzoqroq joy beriladi.»"
+    },
+    {
+      "q": "Ikki o'rinli stol qatorlari orasi qancha bo'lishi kerak?",
+      "c": "kamida 60 sm",
+      "w": [
+        "kamida 50-70 sm",
+        "kamida 70 sm",
+        "kamida 100-120 sm"
+      ],
+      "x": "«ikki o'rinli stol qatorlari orasi kamida 60 sm»"
+    },
+    {
+      "q": "Kimyo kabinetida qanday ventilyatsiya talab etiladi?",
+      "c": "mahalliy ventilyatsiya",
+      "w": [
+        "proyektor qurilmasi",
+        "suv va kanalizatsiya",
+        "ko'rgazma stolini podiumga o'rnatish"
+      ],
+      "x": "«Kimyo kabinetida mahalliy ventilyatsiya talab etiladi.»"
+    }
+  ],
+  "139": [
+    {
+      "q": "Kompyuter sinfida nisbiy namlik qaysi asbob bilan o'lchanadi?",
+      "c": "psixrometr yoki gigrometr",
+      "w": [
+        "anemometr yoki katatermometr",
+        "barometr yoki termometr",
+        "lyuksmetr yoki galvanometr"
+      ],
+      "x": "«nisbiy namlik psixrometr yoki gigrometr bilan»"
+    },
+    {
+      "q": "Harorat xona havosining o'rtacha ko'rsatkichini olish uchun qaysi nuqtalarda o'lchanadi?",
+      "c": "xonaning to'rt burchagida va o'rtasida",
+      "w": [
+        "xonaning to'rt burchagida va shiftida",
+        "xonaning o'rtasida va deraza oldida",
+        "devor va isitish moslamasi yonida"
+      ],
+      "x": "«beshta nuqtada, xonaning to'rt burchagida va o'rtasida»"
+    },
+    {
+      "q": "Harorat o'lchanganda asbob devor va isitish moslamasidan qancha nariroqda bo'ladi?",
+      "c": "10 sm nariroqda",
+      "w": [
+        "15 sm nariroqda",
+        "20 sm nariroqda",
+        "1,5 m nariroqda"
+      ],
+      "x": "«devor va isitish moslamasidan 10 sm nariroqda.»"
+    },
+    {
+      "q": "Maktab xonalarida havo harakati tezligi qancha dan oshmasligi lozim?",
+      "c": "0,1 m/s dan oshmasligi",
+      "w": [
+        "1,5 m/s dan oshmasligi",
+        "2 m/s dan oshmasligi",
+        "10 m/s dan oshmasligi"
+      ],
+      "x": "«Maktab xonalarida nisbiy namlik 40-60 foiz, havo harakati tezligi 0,1 m/s dan oshmasligi lozim.»"
+    },
+    {
+      "q": "Sanitariya qoidalari bo'yicha o'quv xonalarida havo harorati qancha bo'lishi kerak?",
+      "c": "18-20 daraja",
+      "w": [
+        "17-18 daraja",
+        "1,5-2,0 daraja",
+        "40-60 daraja"
+      ],
+      "x": "«havo harorati iqlim sharoitlariga qarab 18-20 daraja bo'lishi kerak.»"
+    },
+    {
+      "q": "Informatika kabinetlarida stollardagi yoritilganlik qancha bo'lishi kerak?",
+      "c": "300-500 lyuks",
+      "w": [
+        "40-60 lyuks",
+        "18-20 lyuks",
+        "1,2-1,5 lyuks"
+      ],
+      "x": "«Informatika kabinetlarida stollarda yoritilganlik 300-500 lyuks bo'lishi kerak»"
+    },
+    {
+      "q": "Lyuksmetr nimadan iborat?",
+      "c": "fotoelement va galvanometrdan iborat",
+      "w": [
+        "fotoelement va anemometrdan iborat",
+        "psixrometr va galvanometrdan iborat",
+        "termometr va barometrdan iborat"
+      ],
+      "x": "«u fotoelement va galvanometrdan iborat»"
+    },
+    {
+      "q": "8-9-sinflarda monitor oldida uzluksiz ishlash davomiyligi qancha bo'lishi kerak?",
+      "c": "25 daqiqadan oshmasligi kerak",
+      "w": [
+        "15 daqiqadan oshmasligi kerak",
+        "20 daqiqadan oshmasligi kerak",
+        "10 daqiqadan oshmasligi kerak"
+      ],
+      "x": "«8-9-sinflarda 25 daqiqadan oshmasligi kerak.»"
+    },
+    {
+      "q": "Yoritilganlik 300 lyuksdan past bo'lsa, nimalar tekshiriladi?",
+      "c": "lampalar quvvati, yoritgichlarning sozligi",
+      "w": [
+        "termometr, psixrometr va anemometr",
+        "fotoelement, galvanometr va lyuksmetr",
+        "stollar sathi, doska va ekran"
+      ],
+      "x": "«Yoritilganlik 300 lyuksdan past bo'lsa, lampalar quvvati, yoritgichlarning toza va sozligi, kuygan lampalar tekshiriladi.»"
+    },
+    {
+      "q": "Harorat, namlik yoki havo tezligi talabdan chiqsa, nimalar tekshiriladi?",
+      "c": "isitish, shamollatish va deraza pardalari",
+      "w": [
+        "yoritgichlarning toza va sozligi",
+        "kuygan lampalar va ekran aks ettirishi",
+        "fotoelement va galvanometr sozligi"
+      ],
+      "x": "«Harorat, namlik yoki havo tezligi talabdan chiqsa, isitish, shamollatish va deraza pardalari tekshiriladi.»"
+    }
+  ],
+  "140": [
+    {
+      "q": "Xizmat ko'rsatuvchi xodimlarning turar-joy binolari qanday joylashtirilishi kerak?",
+      "c": "oromgohning asosiy maydonidan ajratilgan",
+      "w": [
+        "oromgohning yotoqxonalaridan 25 metr uzoqlikda",
+        "oromgohning tibbiy punkti yonida joylashgan",
+        "oromgohning sport maydonchasi yonida joylashgan"
+      ],
+      "x": "«Xizmat ko'rsatuvchi xodimlarning turar-joy binolari oromgohning asosiy maydonidan ajratilgan bo'lishi kerak.»"
+    },
+    {
+      "q": "Suvni yig'ish joyi, ya'ni kaptaj, ifloslanishdan holi joyda kamida necha metrda tanlanishi kerak?",
+      "c": "kamida 50 metr",
+      "w": [
+        "kamida 75 metr",
+        "kamida 20 metr",
+        "kamida 100 metr"
+      ],
+      "x": "«yuqori balandlikdagi, kamida 50 metr, joyda tanlanishi kerak.»"
+    },
+    {
+      "q": "Oromgoh hududida har necha o'ringa kamida bitta ichimlik suvi favvorasi o'rnatiladi?",
+      "c": "har 100 o'ringa",
+      "w": [
+        "har 20 o'ringa",
+        "har 50 o'ringa",
+        "har 75 o'ringa"
+      ],
+      "x": "«Oromgoh hududida har 100 o'ringa kamida bitta ichimlik suvi favvorasi o'rnatiladi.»"
+    },
+    {
+      "q": "Bolalar o'yin maydonchalari tuprog'idan namuna qaysi qatlamdan olinadi?",
+      "c": "0-10 sm qatlamdan steril idishga",
+      "w": [
+        "5-10 sm qatlamdan steril idishga",
+        "15-20 sm qatlamdan steril idishga",
+        "0-10 sm qatlamdan ochiq idishga"
+      ],
+      "x": "«namuna 0-10 sm qatlamdan steril idishga olinadi»"
+    },
+    {
+      "q": "Tuproq qachon entomologik jihatdan qoniqarsiz hisoblanadi?",
+      "c": "sinantrop pashsha lichinkalari yoki g'umbaklari topilsa",
+      "w": [
+        "ichak tayoqchasi yoki gijja tuxumlari topilsa",
+        "qo'rg'oshin yoki boshqa zararli moddalar topilsa",
+        "tikanli butalar yoki zaharli mevalar topilsa"
+      ],
+      "x": "«sinantrop pashsha lichinkalari yoki g'umbaklari topilsa, tuproq entomologik jihatdan qoniqarsiz hisoblanadi.»"
+    },
+    {
+      "q": "Tibbiy punkt yotoqxonalardan kamida qancha uzoqlikda joylashtiriladi?",
+      "c": "kamida 25 metr uzoqlikda",
+      "w": [
+        "kamida 50 metr uzoqlikda",
+        "kamida 75 metr uzoqlikda",
+        "kamida 20 metr uzoqlikda"
+      ],
+      "x": "«Tibbiy punkt alohida binoda, yotoqxonalardan kamida 25 metr uzoqlikda joylashtiriladi.»"
+    },
+    {
+      "q": "Kanalizatsiya bo'lmagan oromgohlarda o'ra hojatxonalar qachon tozalanadi?",
+      "c": "uchdan ikki qismi to'lganda",
+      "w": [
+        "uchdan bir qismi to'lganda",
+        "to'rtdan bir qismi to'lganda",
+        "to'liq to'lganda"
+      ],
+      "x": "«ular uchdan ikki qismi to'lganda tozalanadi.»"
+    },
+    {
+      "q": "Oromgoh hududi har kuni bolalar sayridan necha soat oldin tozalanadi?",
+      "c": "1-2 soat oldin",
+      "w": [
+        "5-10 soat oldin",
+        "20 soat oldin",
+        "75 soat oldin"
+      ],
+      "x": "«Hudud har kuni, bolalar sayridan 1-2 soat oldin, tozalanadi.»"
+    },
+    {
+      "q": "Yer ifloslanish manbalariga yaqin bo'lib, ularni bartaraf etish mumkin bo'lmasa, nima talab qilinadi?",
+      "c": "boshqa yer tanlash",
+      "w": [
+        "suv manbasini muhofaza qilish",
+        "tuproqni tozalash",
+        "ifloslanish manbasini olib tashlash"
+      ],
+      "x": "«Agar yer ifloslanish manbalariga yaqin bo'lsa va ularni bartaraf etish mumkin bo'lmasa, boshqa yer tanlash talab qilinadi.»"
+    },
+    {
+      "q": "Yerga baho berish qaysi bosqichda o'tkaziladi?",
+      "c": "qurilishdan oldin o'tkaziladi",
+      "w": [
+        "qurilishdan keyin o'tkaziladi",
+        "oromgoh ochilgandan keyin o'tkaziladi",
+        "foydalanishga topshirilgandan keyin o'tkaziladi"
+      ],
+      "x": "«Shuning uchun baholash qurilishdan oldin o'tkaziladi.»"
+    }
+  ]
+}

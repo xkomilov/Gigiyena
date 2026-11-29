@@ -1,0 +1,512 @@
+{
+  "056": [
+    {
+      "q": "Suvda yaxshi eriydigan moddalar nafas yo'llarining qaysi qismini zararlaydi?",
+      "c": "Yuqori nafas yo'llarini",
+      "w": [
+        "Chuqur bo'limlar va alveolalarni",
+        "Bronxiolalar va kapillyarlarni",
+        "Ko'z va terini"
+      ],
+      "x": "«Suvda yaxshi eriydigan moddalar, masalan, ammiak, xlorovodorod, yuqori nafas yo'llarini zararlaydi»"
+    },
+    {
+      "q": "Fosgen nima bilan xavfli?",
+      "c": "O'pka shishini kechikib chaqirishi",
+      "w": [
+        "Yuqori nafas yo'llarini darhol zararlashi",
+        "Xlorid kislota hosil qilishi",
+        "Yuqori konsentratsiyada bir necha nafasdan keyin o'ldirishi"
+      ],
+      "x": "«Fosgen kuchli o'pka ta'sirlovchisi bo'lib, o'pka shishini kechikib, bir sutkagacha va undan keyin ham, chaqirishi bilan xavfli.»"
+    },
+    {
+      "q": "Xlor shilliq qavatdagi suv bilan reaksiyaga kirishib nima hosil qiladi?",
+      "c": "Xlorid kislota",
+      "w": [
+        "Azot dioksidi",
+        "Sirka kislotasi",
+        "Oltingugurt dioksidi"
+      ],
+      "x": "«Xlor shilliq qavatdagi suv bilan reaksiyaga kirishib xlorid kislota hosil qiladi»"
+    },
+    {
+      "q": "Toksik o'pka shishi qanday mexanizm bilan rivojlanadi?",
+      "c": "Kapillyar o'tkazuvchanligi oshishi natijasida alveolalarga suyuqlik to'planadi",
+      "w": [
+        "Bronxiolalar shikastlanishi natijasida alveolalarda havo to'planadi",
+        "Zaharning chuqur nafasdan keyin qonga so'rilishi natijasida suyuqlik to'planadi",
+        "Suvda yomon eriydigan moddalar yuqori nafas yo'llarida to'planadi"
+      ],
+      "x": "«Toksik o'pka shishi yuqori darajada xavfli asorat: kapillyar o'tkazuvchanligi oshishi natijasida alveolalarga suyuqlik to'planadi»"
+    },
+    {
+      "q": "RADS qanday sindrom?",
+      "c": "Bir martalik yuqori konsentratsiyali ta'sirdan keyin astmaga o'xshash sindrom",
+      "w": [
+        "Takroriy sensibilizatsiya natijasida rivojlanadigan kasbiy allergik astma",
+        "Surunkali ta'sirda yo'tal va balg'am bilan kechadigan toksik bronxit",
+        "Bronxiolalarning shikastlanishi natijasida kelib chiqadigan obliterans"
+      ],
+      "x": "«yuqori konsentratsiyali ta'sirlovchi bug', tutun yoki gazning bir martalik ta'siridan keyin astmaga o'xshash sindrom rivojlanadi.»"
+    },
+    {
+      "q": "RADS kasbiy allergik astmadan nimasi bilan farqlanadi?",
+      "c": "Oldindan sensibilizatsiya bo'lmasligi",
+      "w": [
+        "Oldindan sensibilizatsiya bo'lishi",
+        "Takroriy ta'sirdan rivojlanishi",
+        "Metaxolinga giperreaktivlik bo'lmasligi"
+      ],
+      "x": "«Oldindan sensibilizatsiya bo'lmasligi uni kasbiy allergik astmadan farqlaydi»"
+    },
+    {
+      "q": "Bronxiolit obliterans qaysi moddalar ta'siridan kelib chiqadi?",
+      "c": "Azot oksidlari, sulfat iprit, diatsetil, shisha tolasi",
+      "w": [
+        "Xlor, ammiak, xlorovodorod, fosgen",
+        "Izosiyanatlar, lateks va tozalash vositalari",
+        "Organik erituvchilar, metall tuzlari, uksus kislotasi bug'lari"
+      ],
+      "x": "«Bronxiolit obliterans azot oksidlari, sulfat iprit, diatsetil, shisha tolasi kabi moddalar ta'siridan bronxiolalarning shikastlanishi natijasida kelib chiqadi.»"
+    },
+    {
+      "q": "O'tkir kasb kasalligi shakllari uchun shifokor xabarnomani qancha vaqt ichida yuboradi?",
+      "c": "12 soat ichida",
+      "w": [
+        "24 soat ichida",
+        "12 soatdan keyin",
+        "Kasb kasalligi tasdiqlangandan keyin"
+      ],
+      "x": "«o'tkir shakllar uchun shifokor 12 soat ichida shoshilinch xabarnoma yuboradi.»"
+    },
+    {
+      "q": "Kasbiy astmada davolashning asosiy sharti nima?",
+      "c": "Sensibilizatsiya qiluvchi omil bilan aloqadan butunlay chetlashtirish",
+      "w": [
+        "Antibiotiklarni ikkilamchi infeksiyadan oldin tayinlash",
+        "Kortikosteroidlarni chandiqlanishdan keyin berish",
+        "Respirator va protivogazni asosiy chora sifatida qo'llash"
+      ],
+      "x": "«Kasbiy astmada bemor sensibilizatsiya qiluvchi omil bilan aloqadan butunlay chetlashtiriladi.»"
+    },
+    {
+      "q": "Profilaktikada shaxsiy himoya vositalari qanday o'rin tutadi?",
+      "c": "Oxirgi chora hisoblanadi",
+      "w": [
+        "Asosiy chora hisoblanadi",
+        "Ventilyatsiyadan oldingi chora hisoblanadi",
+        "Ishchilarni evakuatsiya qilish bilan almashtiriladi"
+      ],
+      "x": "«Shaxsiy himoya vositalari, respirator va protivogaz, oxirgi chora hisoblanadi.»"
+    }
+  ],
+  "057": [
+    {
+      "q": "Suvning tiniqligi nimani ko'rsatadi?",
+      "c": "Suv ustunining yorug'likni qanchalik o'tkazishini",
+      "w": [
+        "Rangi teng hajmdagi distillangan suv bilan solishtirilishini",
+        "Ta'mi 15-20 daraja issiqlikkacha isitilganda aniqlanishini",
+        "Namuna olish varaqasiga yozilgan ma'lumotlarni"
+      ],
+      "x": "«Suvning tiniqligi uning organoleptik xossalaridan biri bo'lib, suv ustunining yorug'likni qanchalik o'tkazishini ko'rsatadi.»"
+    },
+    {
+      "q": "Tiniqlikni aniqlash uchun qanday jihozlar kerak?",
+      "c": "Tubi yassi, rangsiz va jo'mrakli silindr, 1 raqamli Snellen harflari",
+      "w": [
+        "Distillangan suv, oq qog'oz va rang shkalasi",
+        "Toza shisha idish, namuna olish varaqasi va santimetrli lenta",
+        "Rangsiz silindr, oq qog'oz va santimetrli lenta"
+      ],
+      "x": "«Tiniqlikni aniqlash uchun tubi yassi, rangsiz va jo'mrakli silindr, 1 raqamli bosmadan chiqqan Snellen harflari, santimetrli lenta yoki o'lchov chizg'ichi»"
+    },
+    {
+      "q": "Tiniqlikni aniqlashda silindrdagi suv qanday chiqariladi?",
+      "c": "Harflar yaqqol ko'rinmaguncha jo'mrak orqali oqizib turiladi",
+      "w": [
+        "Harflar yaqqol ko'ringunicha silindrga yangi suv qo'shib turiladi",
+        "Suv namunasi 10-15 daqiqa jo'mrakdan oqizib turiladi",
+        "Silindrdagi suv distillangan suv bilan teng hajmda aralashtiriladi"
+      ],
+      "x": "«Keyin yuqoridan qaralganda harflar yaqqol ko'rinmaguncha suv jo'mrak orqali oqizib turiladi»"
+    },
+    {
+      "q": "Ichimlik suvining tiniqligi qancha bo'lishi kerak?",
+      "c": "30 sm dan kam bo'lmasligi kerak",
+      "w": [
+        "20 sm dan kam bo'lmasligi kerak",
+        "10 sm dan kam bo'lmasligi kerak",
+        "5 sm dan kam bo'lmasligi kerak"
+      ],
+      "x": "«Ichimlik suvining tiniqligi 30 sm dan kam bo'lmasligi kerak.»"
+    },
+    {
+      "q": "Tiniqlik 20-30 sm bo'lsa, suv qanday baholanadi?",
+      "c": "Kuchsiz loyqa",
+      "w": [
+        "Juda loyqa",
+        "Tiniq",
+        "Iflos"
+      ],
+      "x": "«Tiniqlik 20-30 sm bo'lsa, suv kuchsiz loyqa, 10-20 sm bo'lsa, juda loyqa hisoblanadi.»"
+    },
+    {
+      "q": "Fizik-kimyoviy tekshirish muddati odatda qancha vaqt bilan cheklanadi?",
+      "c": "2 soat",
+      "w": [
+        "10-15 daqiqa",
+        "0,5-1 soat",
+        "3-5 daqiqa"
+      ],
+      "x": "«Fizik-kimyoviy tekshirish muddati odatda 2 soat bilan cheklanadi.»"
+    },
+    {
+      "q": "Suvning rangi qanday aniqlanadi?",
+      "c": "Teng hajmdagi distillangan suv bilan solishtirib",
+      "w": [
+        "Silindrdagi suv ustunini santimetrlarda o'lchab",
+        "Suvni 15-20 darajagacha isitib, og'izga olib",
+        "Hid va ta'mni besh balli tizimda baholab"
+      ],
+      "x": "«Rang teng hajmdagi distillangan suv bilan oq qog'oz ustida solishtirilib aniqlanadi va gradusda ifodalanadi»"
+    },
+    {
+      "q": "Suvning ta'mi qachon aniqlanadi?",
+      "c": "Xavfsizligiga ishonch hosil qilingandan keyin",
+      "w": [
+        "Tiniqlik, rang va hid aniqlanishidan oldin",
+        "Silindrdagi suv ustuni o'lchangandan keyin",
+        "Namuna olish varaqasi to'ldirilishidan oldin"
+      ],
+      "x": "«Suv ta'mi faqat uning xavfsizligiga ishonch hosil qilingandan keyin, ya'ni kimyoviy va bakteriologik tekshirishdan so'ng, aniqlanadi.»"
+    },
+    {
+      "q": "Suv tiniq bo'lsa, bu nimani anglatadi?",
+      "c": "Bakteriologik jihatdan xavfsiz degani emas",
+      "w": [
+        "Tozalash va zararsizlantirishni talab etadi",
+        "Ko'k-yashil suv o'tlari bilan ifloslanmagan bo'ladi",
+        "Rangi va hidi albatta yaxshi bo'ladi"
+      ],
+      "x": "«Suv tiniq bo'lsa ham, u bakteriologik jihatdan xavfsiz degani emas»"
+    },
+    {
+      "q": "Shrift usulining boshqa shkalasida harflar 20 sm dan baland suv ustuni orqali o'qilsa, suv qanday baholanadi?",
+      "c": "Suv tiniq deb baholanadi",
+      "w": [
+        "Suv loyqa deb baholanadi",
+        "Suv iflos deb baholanadi",
+        "Suv kuchsiz loyqa deb baholanadi"
+      ],
+      "x": "«harflar 20 sm dan baland suv ustuni orqali o'qilsa suv tiniq, 5-20 sm bo'lsa loyqa, 5 sm dan kam bo'lsa iflos deb baholanadi.»"
+    }
+  ],
+  "058": [
+    {
+      "q": "Xorijiy tasnifda gavda vaziyati bilan bog'liq holatlar qanday ataladi?",
+      "c": "Mehnat bilan bog'liq tayanch-harakat tizimi kasalliklari",
+      "w": [
+        "Umurtqa pog'onasi va ildizlar kasalliklari",
+        "Tendon va yumshoq to'qima kasalliklari",
+        "Periferik nervlarning siqilishi kasalliklari"
+      ],
+      "x": "«Xorijiy tasnifda bunday holatlar mehnat bilan bog'liq tayanch-harakat tizimi kasalliklari, ya'ni takroriy zo'riqish shikastlanishlari, yig'ilib boruvchi shikastlanishlar, deb ataladi.»"
+    },
+    {
+      "q": "Belning, dumg'azaning va bo'yinning radikulopatiyalari nima natijasida rivojlanadi?",
+      "c": "Jismoniy ortiqcha yuklanish va zo'riqish natijasida",
+      "w": [
+        "Takroriy harakatlar va qo'lning noqulay vaziyati natijasida",
+        "Bir xil harakatning ko'p takrorlanishi natijasida",
+        "Tebranish va sovuq ta'siri natijasida"
+      ],
+      "x": "«Belning, dumg'azaning va bo'yinning radikulopatiyalari jismoniy ortiqcha yuklanish va zo'riqish natijasida rivojlanadi.»"
+    },
+    {
+      "q": "Bilak kanali sindromi qaysi kasalliklar guruhiga kiradi?",
+      "c": "Periferik nervlarning siqilishi",
+      "w": [
+        "Umurtqa pog'onasi radikulopatiyalari",
+        "Tendon va yumshoq to'qima kasalliklari",
+        "Bo'g'imlarning deformatsiyalovchi osteoartrozi"
+      ],
+      "x": "«Takroriy harakatlar va qo'lning noqulay vaziyati periferik nervlar siqilishiga, masalan, bilak kanali sindromiga, olib keladi.»"
+    },
+    {
+      "q": "Tendon va yumshoq to'qima kasalliklari guruhiga qaysilar kiradi?",
+      "c": "Tendinit, tenosinovit, bursit, periartrit",
+      "w": [
+        "Radikulit, osteoxondroz, mono- va polinevropatiya",
+        "Osteoartroz, bilak kanali sindromi, radikulopatiya",
+        "Elektroneyromiografiya, nevrologik ko'rik, tasvir tekshiruvlari"
+      ],
+      "x": "«Bu guruhga tendinit, tenosinovit, bursit, periartrit va yumshoq to'qimalarning boshqa kasalliklari kiradi.»"
+    },
+    {
+      "q": "Xavf guruhidagi kasblarda nimalar alohida baholanadi?",
+      "c": "Gavda holati, takroriy harakatlar soni va ish tempi",
+      "w": [
+        "Yosh, jins va individual xususiyatlar",
+        "O'rindiq balandligi, stol yuzasi va qo'l tayanchi",
+        "Tebranish, sovuq va dam olish yo'qligi"
+      ],
+      "x": "«Ularning ish joyi va vaziyati o'rganilganda gavda holati, takroriy harakatlar soni va ish tempi alohida baholanadi.»"
+    },
+    {
+      "q": "Surunkali kasb kasalligi haqida xabarnoma necha kun ichida yuboriladi?",
+      "c": "3 kun ichida",
+      "w": [
+        "7 kun ichida",
+        "3 kun davomida",
+        "7 kun davomida"
+      ],
+      "x": "«3 kun ichida xabarnoma korxonaga xizmat ko'rsatuvchi sanitariya-epidemiologiya markaziga yuboriladi.»"
+    },
+    {
+      "q": "Profilaktika nimadan boshlanadi?",
+      "c": "Ish joyini ergonomik jihozlashdan",
+      "w": [
+        "Davriy tibbiy ko'riklarni o'tkazishdan",
+        "Shaxsiy himoya vositalarini berishdan",
+        "Xodimlarni yengilroq ishga o'tkazishdan"
+      ],
+      "x": "«Profilaktika ish joyini ergonomik jihozlashdan boshlanadi»"
+    },
+    {
+      "q": "Bo'g'imlarning deformatsiyalovchi osteoartrozida qanday belgilar kuzatiladi?",
+      "c": "Bo'g'imda og'riq, qattiqlik, harakat cheklanishi",
+      "w": [
+        "Bel va oyoqda og'riq, mushak kuchsizligi, sezuvchanlik buzilishi",
+        "Qo'l va barmoqlarda uvishish, og'riq, kuchsizlik",
+        "Tendon, bursit va periartrit belgilari"
+      ],
+      "x": "«Belgilar bo'g'imda og'riq, qattiqlik, harakat cheklanishi.»"
+    },
+    {
+      "q": "Bel-dumg'aza radikulitida og'riq dastlab qanday bo'ladi?",
+      "c": "Zo'riqishdan keyin paydo bo'lib, dam olganda kamayadi",
+      "w": [
+        "Doimiy bo'lib, mehnat qobiliyatini kamaytiradi",
+        "Tunda kuchayib, qo'l va barmoqlarda uvishish beradi",
+        "Dam olganda kuchayib, zo'riqishdan keyin kamayadi"
+      ],
+      "x": "«Dastlab og'riq zo'riqishdan keyin paydo bo'ladi va dam olganda kamayadi, keyinchalik doimiy bo'lib, mehnat qobiliyatini kamaytiradi.»"
+    },
+    {
+      "q": "Ish joyini ergonomik jihozlashda nimalar hisobga olinadi?",
+      "c": "O'rindiq va stol balandligi, ish yuzasi holati, qo'l uchun tayanch",
+      "w": [
+        "Gigiyenik normativlar, texnik tadbirlar, davriy va dastlabki ko'riklar",
+        "Qisqa tanaffuslar, yengillashtiruvchi mashqlar, ishning turini o'zgartirish",
+        "Kasbiy anamnez, ish joyi tavsifi, nevrologik va ortopedik ko'rik"
+      ],
+      "x": "«Profilaktika ish joyini ergonomik jihozlashdan boshlanadi: o'rindiq va stol balandligi, ish yuzasi holati, qo'l uchun tayanch, jihozlarning xodimning bo'yiga mosligi.»"
+    }
+  ],
+  "059": [
+    {
+      "q": "Ozon qanday modda?",
+      "c": "Uch atomli kislorod",
+      "w": [
+        "Atomar kislorod",
+        "Xlorga o'xshash kimyoviy birikma",
+        "Suvda parchalanmaydigan oksidlovchi"
+      ],
+      "x": "«Ozon uch atomli kislorod bo'lib, suvda parchalanib atomar kislorod hosil qiladi»"
+    },
+    {
+      "q": "Ozon mikroorganizmlarni qanday qirib tashlaydi?",
+      "c": "Hujayra qobig'ini va fermentlarini oksidlaydi",
+      "w": [
+        "Suvdagi organik va mikrob moddalarni xlor bilan parchalaydi",
+        "Suvdagi mikroblarni qaynatib cho'ktiradi",
+        "Ultrabinafsha nur bilan suv tiniqligini oshiradi"
+      ],
+      "x": "«Ozon suvga aralashtirish kamerasida kiritiladi va mikroorganizm hujayra qobig'ini hamda fermentlarini oksidlab, uni qirib tashlaydi.»"
+    },
+    {
+      "q": "Ozonning bakteritsid ta'siri xlornikidan nima sababdan kuchliroq?",
+      "c": "Oksidlovchi potensiali yuqori bo'lgani sababli",
+      "w": [
+        "Suvda uzoq muddat qoldiq himoya saqlagani sababli",
+        "Elektr energiyasini kam sarflagani sababli",
+        "Viruslarga yetarlicha ta'sir qilmagani sababli"
+      ],
+      "x": "«Ozonning oksidlovchi potensiali taxminan 1,9 V bo'lib, xlornikidan, ya'ni 1,36 V dan yuqori. Shuning uchun uning bakteritsid ta'siri xlornikidan kuchliroq.»"
+    },
+    {
+      "q": "Ozon bilan zararsizlantirish muddati va dozasi qancha?",
+      "c": "3-5 daqiqa, 0,5-0,6 mg/l",
+      "w": [
+        "Kamida 12 daqiqa, 0,1-0,3 mg/l",
+        "2-3 daqiqa, 1,9 mg/l",
+        "12 daqiqa, 1,36 mg/l"
+      ],
+      "x": "«zararsizlantirish muddati 3-5 daqiqa, ozon dozasi esa taxminan 0,5-0,6 mg/l bo'lishi yetarli.»"
+    },
+    {
+      "q": "Ozon suvda zararli qoldiq nima sababdan qoldirmaydi?",
+      "c": "Beqaror modda bo'lgani va oson parchalangani sababli",
+      "w": [
+        "Qimmat ozonator talab etgani sababli",
+        "Ko'p elektr energiyasini sarflagani sababli",
+        "Tarmoq bo'ylab qoldiq himoya saqlagani sababli"
+      ],
+      "x": "«Ozon beqaror modda, oson parchalanadi va shu sababli u suvda zararli qoldiq qoldirmaydi, bu usulning asosiy afzalliklaridan biridir.»"
+    },
+    {
+      "q": "Ozonlashda xlorlashdagidek qaysi birikmalar hosil bo'lmaydi?",
+      "c": "Kanserogen xususiyatli xlororganik birikmalar",
+      "w": [
+        "Atomar kislorod va oddiy kislorod",
+        "Rang va hid beruvchi birikmalar",
+        "Mikroorganizmlarni oksidlovchi birikmalar"
+      ],
+      "x": "«Xlorlashdagidek xlororganik birikmalar hosil bo'lmaydi, ular esa ortiqcha xlor ta'sirida organik moddalar ko'p suvda kanserogen xususiyatli moddalarni keltirib chiqarishi mumkin.»"
+    },
+    {
+      "q": "Ozonlashning asosiy kamchiliklari qaysilar?",
+      "c": "Ko'p elektr energiyasi sarflanadi va ozonator talab etiladi",
+      "w": [
+        "Zararli qoldiq qoldiradi va organoleptik xususiyatni o'zgartiradi",
+        "Viruslarga yetarlicha ta'sir ko'rsatmaydi va bakteritsid ta'siri qisqa",
+        "Suv tiniq bo'lishini talab qiladi va qaynatish kerak bo'ladi"
+      ],
+      "x": "«Ozonlash ko'p elektr energiyasini sarflaydi, shuning uchun u xlorlashga qaraganda qimmat va kam qo'llanadi. Ozon ishlab chiqarish maxsus qurilma, ya'ni ozonator, talab etadi»"
+    },
+    {
+      "q": "Ozonlangan suv tarmoqqa uzatilishidan oldin ayrim hollarda nima sababdan qo'shimcha xlorlanadi?",
+      "c": "Tarmoq bo'ylab xlor kabi qoldiq himoya saqlanmagani sababli",
+      "w": [
+        "Ozon suvda kanserogen moddalar hosil qilgani sababli",
+        "Ozon mikroorganizmlarga ta'sir qilmagani sababli",
+        "Suv rangsizlanib, ta'mi yomonlashgani sababli"
+      ],
+      "x": "«Ozonning tez parchalanishi uning uzoq muddatli ta'sirini cheklaydi: tarmoq bo'ylab suv uzatilganda xlor kabi qoldiq himoya saqlanmaydi. Shu sababli ozonlangan suv tarmoqqa uzatilishidan oldin ayrim hollarda qo'shimcha xlorlanadi.»"
+    },
+    {
+      "q": "Ichimlik suvi uchun qoldiq ozon va aloqa vaqti qancha bo'lishi kerak?",
+      "c": "0,1-0,3 mg/dm3, aloqa vaqti kamida 12 daqiqa",
+      "w": [
+        "0,5-0,6 mg/l, aloqa vaqti 3-5 daqiqa",
+        "1,9 V, aloqa vaqti kamida 3 daqiqa",
+        "0,1-0,3 mg/l, aloqa vaqti 100 daqiqa"
+      ],
+      "x": "«Ichimlik suvi uchun qoldiq ozon 0,1-0,3 mg/dm3 bo'lishi kerak, bunda ozon bilan aloqa vaqti kamida 12 daqiqa.»"
+    },
+    {
+      "q": "Ultrabinafsha nur bilan zararsizlantirish suvdan nimani talab qiladi?",
+      "c": "Suv tiniq bo'lishini",
+      "w": [
+        "Qoldiq ozon bo'lishini",
+        "Kumush ionlari bo'lishini",
+        "Qaynatilgan bo'lishini"
+      ],
+      "x": "«Ultrabinafsha nur bilan zararsizlantirish suvning organoleptik xususiyatini o'zgartirmaydi, ammo suv tiniq bo'lishini talab qiladi.»"
+    }
+  ],
+  "060": [
+    {
+      "q": "Oqavani mexanik tozalashdan maqsad nima?",
+      "c": "Suv tarkibidagi muallaq ifloslarni ajratish",
+      "w": [
+        "Kolloid va erigan organik birikmalarni minerallashtirish",
+        "Patogen mikroorganizmlarni xlor bilan zararsizlantirish",
+        "Oqavani suv havzasiga tashlash uchun xavfsiz holatga keltirish"
+      ],
+      "x": "«Birinchisi mexanik tozalash bo'lib, u suv tarkibidagi muallaq ifloslarni ajratadi.»"
+    },
+    {
+      "q": "Mexanik tozalash qurilmalariga qaysilar kiradi?",
+      "c": "To'r, qumtutgich, tinitgich va septik-tenk",
+      "w": [
+        "To'r, biosuzgich, aerotenk va septik-tenk",
+        "Qumtutgich, aerotenk, sochqich va tinitgich",
+        "To'r, tinitgich, biosuzgich va xlorlash qurilmasi"
+      ],
+      "x": "«Bu bosqichda to'r, qumtutgich, tinitgich va qishloq sharoitida septik-tenk qo'llanadi.»"
+    },
+    {
+      "q": "Oqava suvlar qanday uch turga bo'linadi?",
+      "c": "Xo'jalik, ishlab chiqarish va qor-yomg'ir suvlari",
+      "w": [
+        "Birlamchi, ikkilamchi va qor-yomg'ir suvlari",
+        "Mexanik, biologik va xo'jalik oqavalari",
+        "Ishlab chiqarish, septik va korxona oqavalari"
+      ],
+      "x": "«Oqava suvlar uch turga bo'linadi: xo'jalik yoki uy-ro'zg'ordan chiqadigan oqava, ishlab chiqarishdan, ya'ni korxonalardan, chiqadigan oqava hamda qor-yomg'ir suvlari.»"
+    },
+    {
+      "q": "To'rning vazifasi nima?",
+      "c": "Suzib yurgan yirik aralashmalarni tutib qoladi",
+      "w": [
+        "Og'ir mineral zarrachalarni, qumni ajratib oladi",
+        "Muallaq zarrachalarni sekin oqimda tubiga cho'ktiradi",
+        "Erigan organik moddalarni minerallashtiradi"
+      ],
+      "x": "«Suzib yurgan yirik aralashmalar to'rda tutilib qoladi.»"
+    },
+    {
+      "q": "Qumtutgich oqava tarkibidan nimani ajratib oladi?",
+      "c": "Og'ir mineral zarrachalarni, masalan qumni",
+      "w": [
+        "Suzib yurgan yirik aralashmalarni",
+        "Muallaq zarrachalarning ko'p qismini",
+        "Erigan organik moddalar va patogen mikroorganizmlarni"
+      ],
+      "x": "«Qumtutgich oqava tarkibidagi og'ir mineral zarrachalarni, masalan qum va shunga o'xshash cho'kadigan jinslarni, ajratib oladi.»"
+    },
+    {
+      "q": "Tinitgichda nima sodir bo'ladi?",
+      "c": "Suv sekin oqib o'tadi va muallaq zarrachalar tubiga cho'kadi",
+      "w": [
+        "Suv biologik parda orqali oqib, erigan moddalar minerallashadi",
+        "Yirik aralashmalar tutilib, suv tiniqlashmaydi",
+        "Suv xlor bilan aralashtirilib zararsizlantiriladi"
+      ],
+      "x": "«Tinitgichda suv sekin oqib o'tadi va unda muallaq zarrachalar tubiga cho'kadi, suv esa tinigan holda chiqib ketadi.»"
+    },
+    {
+      "q": "Septik qanday qurilma?",
+      "c": "Chuqurligi 2-3 metr bo'lgan gorizontal tinitgich",
+      "w": [
+        "Toshqol yoki shag'al bilan to'ldirilgan rezervuar",
+        "Katta stansiyalarda qo'llanadigan aerotenk",
+        "Ventilyatsiya trubasi bilan jihozlangan qumtutgich"
+      ],
+      "x": "«U chuqurligi 2-3 metr bo'lgan gorizontal tinitgich bo'lib»"
+    },
+    {
+      "q": "Oqava suyuqlik septikda qancha tursa, ichak kasalliklari qo'zg'atuvchilari nobud bo'ladi?",
+      "c": "Taxminan 3 sutka",
+      "w": [
+        "Taxminan 1 soat",
+        "Taxminan 6-12 oy",
+        "Taxminan 2-3 sutka"
+      ],
+      "x": "«Oqava suyuqlik septikda taxminan 3 sutka tursa, undagi ichak kasalliklari qo'zg'atuvchilari nobud bo'ladi.»"
+    },
+    {
+      "q": "Biosuzgich qanday qurilma?",
+      "c": "Toshqol yoki shag'al bilan to'ldirilgan rezervuar",
+      "w": [
+        "Chuqurligi 2-3 metr bo'lgan gorizontal rezervuar",
+        "Suzib yurgan yirik jismlar tutiladigan to'r",
+        "Xlor bilan aralashtiriladigan kamera"
+      ],
+      "x": "«Biosuzgich toshqol yoki shag'al bilan to'ldirilgan rezervuar bo'lib»"
+    },
+    {
+      "q": "Biologik tozalangan oqava suv havzasiga tashlashdan oldin nima sababdan xlorlanadi?",
+      "c": "Patogen mikroorganizmlar saqlangani sababli",
+      "w": [
+        "Cho'kmada organik moddalar to'planib, chirishga moyil bo'lgani sababli",
+        "Qumtutgichda og'ir mineral zarrachalar qolgani sababli",
+        "To'r yirik aralashmalar bilan tiqilib qolgani sababli"
+      ],
+      "x": "«Biroq unda patogen mikroorganizmlar saqlangani uchun suv havzasiga tashlashdan oldin xlorlanadi»"
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "051": [
+    {
+      "q": "Karsinomatoz deganda nima tushuniladi?",
+      "c": "Xavfli o'sma natijasida seroz pardalar yoki a'zo parenximasida ko'plab metastazlar paydo bo'lishi",
+      "w": [
+        "Seroz pardalarning yallig'lanishi natijasida alveolalarda ko'plab ekssudat to'planishi",
+        "O'pka limfa tomirlarida yallig'lanish natijasida ko'plab to'siqlar paydo bo'lishi",
+        "Birlamchi o'pka saratonidan keyin interstitsiysda ko'plab fibroz paydo bo'lishi"
+      ],
+      "x": "«Karsinomatoz deganda xavfli o'sma natijasida seroz pardalar yoki a'zo parenximasida ko'plab metastazlar paydo bo'lishi tushuniladi.»"
+    },
+    {
+      "q": "Limfangitik karsinomatozda o'sma hujayralari qaysi tuzilmalar bo'ylab tarqaladi?",
+      "c": "Peribronxial limfa tomirlari va interlobulyar to'siqlar bo'ylab",
+      "w": [
+        "Plevra bo'shlig'i va o'pka arteriyasi bo'ylab",
+        "Alveolalar devori va peribronxial limfa tugunlari bo'ylab",
+        "Mayda bronxiolalar va o'pka ildizi limfa tugunlari bo'ylab"
+      ],
+      "x": "«Limfangitik karsinomatozda o'sma hujayralari peribronxial limfa tomirlari va interlobulyar to'siqlar bo'ylab tarqaladi.»"
+    },
+    {
+      "q": "Karsinomatozni aniqlashda qaysi tasvir usuli asosiy hisoblanadi?",
+      "c": "Yuqori aniqlikdagi kompyuter tomografiyasi",
+      "w": [
+        "Perfuziya-ventilyatsiya skanirovkasi",
+        "Ko'krak qafasi rentgenografiyasi",
+        "Pozitron emission tomografiya"
+      ],
+      "x": "«Yuqori aniqlikdagi kompyuter tomografiyasi, YuAKT, periferik va markaziy o'zgarishlarni mukammal ko'rsatadi va asosiy tasvir usuli hisoblanadi.»"
+    },
+    {
+      "q": "Perfuziya-ventilyatsiya skanirovkasi karsinomatozni tasdiqlash uchun nima sababdan tanlanmaydi?",
+      "c": "Uning natijalari ko'pincha me'yorda bo'lishi sababli",
+      "w": [
+        "Uning natijalari ko'pincha o'pka shishini ko'rsatishi sababli",
+        "Biopsiya uchun qulay uchastkani tanlashga xalaqit berishi sababli",
+        "Bemor jarrohlikni ko'tara olmasligi sababli"
+      ],
+      "x": "«Perfuziya-ventilyatsiya skanirovkasi tashxis uchun cheklangan yordam beradi, chunki natijalari ko'pincha me'yorda bo'ladi.»"
+    },
+    {
+      "q": "Transbronxial biopsiya karsinomatozda nima sababdan ko'pincha tashxisni tasdiqlaydi?",
+      "c": "Peribronxial limfa tomirlari zararlangani sababli",
+      "w": [
+        "Plevra suyuqligida o'sma hujayralari topilgani sababli",
+        "Interlobulyar to'siqlar qalinlashmagani sababli",
+        "Nafas funksiyasi restriktiv o'zgargani sababli"
+      ],
+      "x": "«Peribronxial limfa tomirlari zararlangani uchun bronxoskopiya vaqtida transbronxial biopsiya ko'pincha tashxisni tasdiqlaydi.»"
+    },
+    {
+      "q": "Karsinomatoz tashxisini qat'iy tasdiqlash uchun nima talab etiladi?",
+      "c": "Sitologiya yoki biopsiya va gistopatologiya natijalari",
+      "w": [
+        "Rentgenogrammaning normal bo'lish natijalari",
+        "Umumiy qon tahlili va o'sma markerlari natijalari",
+        "Nafas funksiyasi va qon gazlari natijalari"
+      ],
+      "x": "«Tashxisni qat'iy tasdiqlash uchun sitologiya yoki biopsiya va gistopatologiya talab etiladi.»"
+    },
+    {
+      "q": "Rentgenogrammaning normal bo'lishi karsinomatozga nisbatan nimani bildiradi?",
+      "c": "Karsinomatozni inkor etmaydi",
+      "w": [
+        "Karsinomatoz borligini to'liq tasdiqlaydi",
+        "Ko'krak qafasi o'zgarishlari yo'qligini tasdiqlaydi",
+        "Kasallik boshlang'ich bosqichda emasligini bildiradi"
+      ],
+      "x": "«Biroq usul sezgirligi cheklangan, shuning uchun rentgenogrammaning normal bo'lishi karsinomatozni inkor etmaydi.»"
+    },
+    {
+      "q": "Limfangitik karsinomatoz qaysi kasallik bilan eng yaqin differensial tashxis qilinadi?",
+      "c": "O'pka o'sma emboliyasi",
+      "w": [
+        "Yurak yetishmovchiligi tufayli o'pka shishi",
+        "Pnevmokonioz",
+        "Allergik alveolit"
+      ],
+      "x": "«Eng yaqin differensial tashxis o'pka o'sma emboliyasi bilan o'tkaziladi»"
+    },
+    {
+      "q": "Birlamchi o'sma topilmasa, qaysi a'zolar tekshiriladi?",
+      "c": "Bemorning yoshi va jinsiga qarab ko'krak bezi, oshqozon, ichak, prostata kabi a'zolar",
+      "w": [
+        "O'pka ildizi limfa tugunlari va plevra bo'shlig'idagi a'zolar",
+        "Sarkoidoz, interstitsial fibroz va pnevmokonioz bilan bog'liq a'zolar",
+        "Peribronxial limfa tomirlari va interlobulyar to'siqlar joylashgan a'zolar"
+      ],
+      "x": "«Birlamchi o'sma topilmasa, bemorning yoshi va jinsiga qarab ko'krak bezi, oshqozon, ichak, o'pka, prostata kabi a'zolar tekshiriladi»"
+    },
+    {
+      "q": "Karsinomatozda davo asosan qanday bo'ladi?",
+      "c": "Asosan o'smaga qarshi va simptomatik",
+      "w": [
+        "Videotorakoskopik biopsiya va plevra punksiyasi",
+        "Nafas funksiyasi va qon gazlarini tekshirish",
+        "Mammografiya, endoskopiya va kompyuter tomografiya"
+      ],
+      "x": "«shu sababli davo asosan o'smaga qarshi va simptomatik, ya'ni kislorod, yo'talga qarshi vositalar, og'riqsizlantirish, bo'ladi.»"
+    }
+  ],
+  "052": [
+    {
+      "q": "Ko'rish ishi razryadi nimani belgilaydigan ko'rsatkich?",
+      "c": "Ish joyida talab etiladigan eng kam yoritilganlik darajasini",
+      "w": [
+        "Ish joyida ruxsat etilgan eng yuqori yoritilganlik darajasini",
+        "Ishchining ko'zi charchashi bilan bog'liq ish vaqtini",
+        "Yoritish tizimining energiya sarfi darajasini"
+      ],
+      "x": "«Ko'rish ishi razryadi ish joyida talab etiladigan eng kam yoritilganlik darajasini belgilaydigan ko'rsatkichdir.»"
+    },
+    {
+      "q": "Birinchi razryadga qanday aniqlikdagi ish kiradi?",
+      "c": "Ultra yuqori aniqlikdagi ish",
+      "w": [
+        "Juda kichik aniqlikdagi ish",
+        "O'rtacha aniqlikdagi ish",
+        "Kichik aniqlikdagi ish"
+      ],
+      "x": "«Ko'rish ishining tavsifiga qarab olti razryad ajratiladi: ultra yuqori aniqlikdagi ish birinchi, juda yuqori aniqlikdagi ish ikkinchi»"
+    },
+    {
+      "q": "Ko'rish ishi razryadi qaysi omillar bo'yicha aniqlanadi?",
+      "c": "Obyektning eng kichik o'lchami, fon rangi, fon bilan kontrast va ish tavsifi",
+      "w": [
+        "Yoritish turi, yoritish tizimi, obyekt o'lchami va fon rangi",
+        "Fon rangi, yoritish tizimi, kontrast va ishchi ko'zi zo'riqishi",
+        "Yoritilganlik darajasi, lyuksmetr o'lchovi, fon rangi va kontrast"
+      ],
+      "x": "«Ko'rish ishi razryadi to'rt omil: obyektning eng kichik o'lchami, fon rangi, fon bilan kontrast va ish tavsifi bo'yicha aniqlanadi.»"
+    },
+    {
+      "q": "Fon qachon och hisoblanadi?",
+      "c": "Qaytarish koeffitsienti 0,4 dan katta bo'lsa",
+      "w": [
+        "Qaytarish koeffitsienti 0,2 dan kichik bo'lsa",
+        "Qaytarish koeffitsienti 0,2 dan 0,4 gacha bo'lsa",
+        "Qaytarish koeffitsienti 0,5 dan katta bo'lsa"
+      ],
+      "x": "«Fon rangi uning yorug'likni qaytarish koeffitsienti bo'yicha baholanadi: koeffitsient 0,4 dan katta bo'lsa fon och»"
+    },
+    {
+      "q": "Obyektning fon bilan kontrasti qachon katta hisoblanadi?",
+      "c": "Kontrast 0,5 dan katta bo'lsa",
+      "w": [
+        "Kontrast 0,2 dan kichik bo'lsa",
+        "Kontrast 0,2 dan 0,5 gacha bo'lsa",
+        "Kontrast 0,4 dan katta bo'lsa"
+      ],
+      "x": "«Kontrast 0,5 dan katta bo'lsa katta hisoblanadi»"
+    },
+    {
+      "q": "Ish joyida bir necha turdagi ish bajarilsa, razryad qanday belgilanadi?",
+      "c": "Eng qiyin ko'rish vazifasi bo'yicha",
+      "w": [
+        "Eng yirik obyekt o'lchami bo'yicha",
+        "Fon rangi eng och ish bo'yicha",
+        "Eng ko'p bajariladigan ish turi bo'yicha"
+      ],
+      "x": "«Agar ish joyida bir necha turdagi ish bajarilsa, razryad eng qiyin ko'rish vazifasi bo'yicha belgilanadi.»"
+    },
+    {
+      "q": "Obyektning o'lchami 0,15 mm dan kichik bo'lsa, ish qaysi aniqlikka kiradi?",
+      "c": "Eng yuqori aniqlikka kiradi",
+      "w": [
+        "Eng kichik aniqlikka kiradi",
+        "O'rtacha aniqlikka kiradi",
+        "Oltinchi razryadga kiradi"
+      ],
+      "x": "«O'lcham 0,15 mm dan kichik bo'lsa, ish eng yuqori aniqlikka, 5 mm dan katta bo'lsa, eng kichik aniqlikka kiradi.»"
+    },
+    {
+      "q": "Ishlab chiqarish jarayonini umumiy kuzatish nima sababdan oltinchi razryadga kiritiladi?",
+      "c": "Mayda detalni ajratish talab etilmagani sababli",
+      "w": [
+        "Fon rangi juda to'q bo'lgani sababli",
+        "Obyekt kontrasti katta bo'lgani sababli",
+        "Yoritilganlik darajasi yuqori bo'lgani sababli"
+      ],
+      "x": "«Bu ishlarda mayda detalni ajratish talab etilmaydi, chunki asosiy maqsad jarayonning umumiy holatini kuzatishdir.»"
+    },
+    {
+      "q": "Razryad belgilangach, unga mos eng kam yoritilganlik qiymati qayerdan olinadi?",
+      "c": "Yoritish bo'yicha shaharsozlik normalaridan",
+      "w": [
+        "Lyuksmetr bilan o'lchangan qiymatdan",
+        "Ish joyidagi haqiqiy yoritilganlikdan",
+        "Ish joyidagi eng qiyin ko'rish vazifasidan"
+      ],
+      "x": "«Razryad belgilangach, unga mos eng kam yoritilganlik qiymati yoritish bo'yicha shaharsozlik normalaridan olinadi.»"
+    },
+    {
+      "q": "Razryad yuqori bo'lgan sari ruxsat etilgan yoritilganlik qanday o'zgaradi?",
+      "c": "Ruxsat etilgan eng kam yoritilganlik ham ortadi",
+      "w": [
+        "Ruxsat etilgan eng kam yoritilganlik kamayadi",
+        "Yoritilganlik talabi razryadga bog'liq bo'lmaydi",
+        "Ishchi ko'zining zo'riqishi kamayadi"
+      ],
+      "x": "«Razryad yuqori bo'lgan sari ruxsat etilgan eng kam yoritilganlik ham ortadi.»"
+    }
+  ],
+  "053": [
+    {
+      "q": "Bevosita kalorimetriya nimani o'lchash usuli?",
+      "c": "Organizmning atrof-muhitga ajratadigan issiqlik energiyasini",
+      "w": [
+        "Iste'mol qilingan kislorod va ajratilgan karbonat angidrid miqdorini",
+        "Tana massasi, bo'y va yoshga qarab asosiy almashinuvni",
+        "Aholining tug'ilish va o'lim bo'yicha tabiiy harakatini"
+      ],
+      "x": "«To'g'ri, ya'ni bevosita, kalorimetriya organizmning atrof-muhitga ajratadigan issiqlik energiyasini o'lchash usuli bo'lib, energiya sarfini aniqlashda qo'llanadi.»"
+    },
+    {
+      "q": "Bevosita kalorimetriyada ajralgan energiya miqdori qanday aniqlanadi?",
+      "c": "Kalorimetr devorlarini yuvuvchi suvning isishiga qarab",
+      "w": [
+        "Duglas qopi va gaz soatlari ko'rsatkichiga qarab",
+        "Xolden gaz analizatori orqali nafas koeffitsientiga qarab",
+        "Tana harorati ko'tarilishi darajasiga qarab"
+      ],
+      "x": "«Kalorimetr devorlarini suv yuvib turadi, ajralgan energiya miqdori shu suvning isishiga qarab aniqlanadi.»"
+    },
+    {
+      "q": "Bilvosita biokalorimetriya nimaga asoslanadi?",
+      "c": "Iste'mol qilingan kislorod va ajratilgan karbonat angidrid",
+      "w": [
+        "Atrof-muhitga ajratilgan issiqlik energiyasi oqimi",
+        "Kalorimetr devorlarini yuvib turgan suvning isishi",
+        "Tana massasi, bo'y va yosh"
+      ],
+      "x": "«Bilvosita biokalorimetriya iste'mol qilingan kislorod miqdori va ajratilgan karbonat angidrid miqdoriga, nafas koeffitsientini hisoblashga va kislorodning kalorik ekvivalenti ma'lumotlariga asoslanadi.»"
+    },
+    {
+      "q": "Jahon sog'liqni saqlash tashkiloti ta'rifiga ko'ra salomatlik nima?",
+      "c": "To'liq jismoniy, ruhiy va ijtimoiy barkamollik",
+      "w": [
+        "Kasallik yoki jismoniy nuqsonlarning yo'qligi",
+        "Demografik va kasallanish ko'rsatkichlarining me'yorda bo'lishi",
+        "Jismoniy rivojlanish va ish qobiliyatining saqlanishi"
+      ],
+      "x": "«Jahon sog'liqni saqlash tashkiloti ta'rifiga ko'ra salomatlik faqat kasallik yoki jismoniy nuqsonlarning yo'qligi emas, to'liq jismoniy, ruhiy va ijtimoiy barkamollik.»"
+    },
+    {
+      "q": "Jismoniy rivojlanishni baholashda qaysi uch guruh belgilar o'rganiladi?",
+      "c": "Antropometrik, fiziometrik va somatoskopik",
+      "w": [
+        "Demografik, kasallanish va nogironlik",
+        "Tabiiy, ijtimoiy va kasb",
+        "Optimal, yo'l qo'yiladigan va zararli"
+      ],
+      "x": "«Uni baholashda uch guruh belgilar o'rganiladi: antropometrik, ya'ni bo'y, tana vazni, ko'krak qafasi aylanasi; fiziometrik, ya'ni o'pkaning tiriklik sig'imi, mushak kuchi; somatoskopik, ya'ni gavda tuzilishi, mushaklar rivoji, ko'krak qafasi tuzilishi.»"
+    },
+    {
+      "q": "Ishlovchilar salomatligini baholashning asosiy usuli qaysi?",
+      "c": "Kasallanish ko'rsatkichlari",
+      "w": [
+        "Demografik ko'rsatkichlar",
+        "Jismoniy rivojlanish ko'rsatkichlari",
+        "Nogironlik ko'rsatkichlari"
+      ],
+      "x": "«Kasallanish ko'rsatkichlari ishlovchilar salomatligini baholashning asosiy usuli.»"
+    },
+    {
+      "q": "Kasallanish ma'lumotlari qaysi uch manbadan olinadi?",
+      "c": "Tibbiy yordamga murojaat sabablari, tibbiy ko'riklar natijalari, o'lim sabablari",
+      "w": [
+        "Davlat statistika hisobotlari, perinatal o'lim guvohnomasi, o'lim haqidagi dalolatnoma",
+        "Ijtimoiy ta'minot ma'lumotnomasi, antropometrik o'lchovlar, mikroiqlim ko'rsatkichlari",
+        "Kalorimetr o'lchovlari, gaz analizatori natijalari, nafas koeffitsienti hisobi"
+      ],
+      "x": "«Ma'lumot uch manbadan olinadi: tibbiy yordamga murojaat sabablari, tibbiy ko'riklar natijalari, o'lim sabablari.»"
+    },
+    {
+      "q": "Salomatlikka ta'sir etuvchi omillar qaysi ikki guruhga bo'linadi?",
+      "c": "Tabiiy va ijtimoiy",
+      "w": [
+        "Demografik va jismoniy",
+        "Optimal va zararli",
+        "Bevosita va bilvosita"
+      ],
+      "x": "«Salomatlikka ta'sir etuvchi omillar ikki guruhga bo'linadi: tabiiy va ijtimoiy.»"
+    },
+    {
+      "q": "Issiqlik balansi musbat bo'lsa, bu nimani bildiradi?",
+      "c": "Issiqlik organizmda to'planayotganini",
+      "w": [
+        "Issiqlik yo'qolishi ko'proq ekanini",
+        "Issiqlik hosil bo'lishi va berilishi muvozanatda ekanini",
+        "Asosiy almashinuv 10-15 foizga oshganini"
+      ],
+      "x": "«Mikroiqlim sharoitida issiqlik balansi musbat bo'lsa, issiqlik organizmda to'planayotganini, manfiy bo'lsa, issiqlik hosil bo'lishiga nisbatan ko'proq yo'qolayotganini, nolga teng bo'lsa muvozanatni bildiradi.»"
+    },
+    {
+      "q": "Bevosita kalorimetriya kundalik amaliyotda nima sababdan kam qo'llanadi?",
+      "c": "Uskunasi murakkab va o'lchash uzoq vaqt talab etadi",
+      "w": [
+        "Natijasi aniq emas va odam kamerada erkin bo'ladi",
+        "Duglas qopi va gaz soatlari juda kam topiladi",
+        "Kislorod va karbonat angidrid miqdorini o'lchab bo'lmaydi"
+      ],
+      "x": "«Usul juda aniq, ammo foydalanish uchun noqulay: uskunasi murakkab, o'lchash uzoq vaqt talab etadi va odam kamerada cheklangan sharoitda bo'ladi.»"
+    }
+  ],
+  "054": [
+    {
+      "q": "Infeksion allergik astmada rivojlanishda yetakchi omil nima?",
+      "c": "Nafas yo'llarining takroriy infeksiyasi",
+      "w": [
+        "Oilaviy moyillik va teri sinamalarining ijobiy bo'lishi",
+        "Jismoniy zo'riqish va hissiy omillar ta'siri",
+        "Kasb allergenlari va ta'sirlovchilar inhalyatsiyasi"
+      ],
+      "x": "«bunda nafas yo'llarining takroriy infeksiyasi astma rivojlanishida yetakchi omil hisoblanadi.»"
+    },
+    {
+      "q": "Mikrob antigenlariga sensibilizatsiya nimani anglatadi?",
+      "c": "Oshgan sezuvchanlikni",
+      "w": [
+        "Bronxlar reaktivligining pasayishini",
+        "Silliq mushaklar qalinlashuvini",
+        "Shilliq ajralma kamayishini"
+      ],
+      "x": "«bemor mikrob antigenlariga sensibilizatsiya, ya'ni oshgan sezuvchanlik, rivojlantiradi.»"
+    },
+    {
+      "q": "Infeksiyaga bog'liq astma varianti qanday boshlanadi va kechadi?",
+      "c": "Asta-sekin boshlanadi va uzoq davom etadi",
+      "w": [
+        "To'satdan boshlanadi va oilaviy bo'ladi",
+        "Teri sinamalari ijobiy bo'lib, qisqa kechadi",
+        "Qon va balg'amda eozinofiliya past bo'ladi"
+      ],
+      "x": "«Infeksiyaga bog'liq variant asta-sekin boshlanishi, uzoq davom etishi, ko'pincha og'ir kechishi, surunkali bronxit yoki zotiljam bilan birga kelishi, qon va balg'amda eozinofiliyaning yuqoriligi bilan tavsiflanadi.»"
+    },
+    {
+      "q": "Remodellanish nima?",
+      "c": "Nafas yo'llari shikastlanishi takrorlanishi natijasida bronx devorining qayta qurilishi",
+      "w": [
+        "Bronx silliq mushaklarining qisqa muddatli spazmi natijasida shilliq pardaning shishishi",
+        "Mast hujayralar yuzasida IgE bilan antigen birikishi natijasida gistamin ajralishi",
+        "Shilliq pardaning vaqtincha shishishi natijasida bronxlar reaktivligining pasayishi"
+      ],
+      "x": "«Nafas yo'llari shikastlanishi takrorlanishi natijasida bronx devori qayta quriladi, bu remodellanish deyiladi»"
+    },
+    {
+      "q": "Leykotrienlar qanday bronxospazm beradi?",
+      "c": "Kechki va uzoq bronxospazm",
+      "w": [
+        "Erta va qisqa bronxospazm",
+        "Faqat tunda bo'ladigan bronxospazm",
+        "Jismoniy yuklamadan keyingi bronxospazm"
+      ],
+      "x": "«gistamin erta va qisqa bronxospazm, leykotrienlar kechki va uzoq bronxospazm beradi.»"
+    },
+    {
+      "q": "Neytrofil yallig'lanish qaysi hollarda ko'proq kuzatiladi?",
+      "c": "Infeksiya va ba'zi og'ir turlarda",
+      "w": [
+        "Eozinofil va allergik turlarda",
+        "Atopik variantda",
+        "Mast hujayralar ko'p bo'lganda"
+      ],
+      "x": "«Eozinofil yallig'lanish allergik turga xos, neytrofil yallig'lanish esa infeksiya va ba'zi og'ir turlarda ko'proq kuzatiladi.»"
+    },
+    {
+      "q": "Infeksion shaklda davolashda nima muhim?",
+      "c": "Infeksiya o'choqlarini davolash, mavsumiy emlash va bemorni sovuqdan saqlash",
+      "w": [
+        "Maxsus allergen immunoterapiyasi va allergenlardan saqlanish choralari",
+        "Qisqa ta'sirli beta-agonistni doimiy nazorat vositasi sifatida berish",
+        "Bemorni ingalyatorni to'g'ri ishlatishga o'rgatish"
+      ],
+      "x": "«Infeksion shaklda infeksiya o'choqlarini davolash, mavsumiy emlash va bemorni sovuqdan saqlash muhim.»"
+    },
+    {
+      "q": "Spirometriyada bronxolitikdan keyin FEV1 qancha oshishi astma foydasiga gapiradi?",
+      "c": "12 foiz va undan ko'p",
+      "w": [
+        "10 foizdan oshishi",
+        "10 kundan oshishi",
+        "12 foiz va undan ko'p kamayishi"
+      ],
+      "x": "«bronxolitikdan oldin va keyin spirometriya, bunda FEV1 12 foiz va undan ko'p oshishi astma foydasiga»"
+    },
+    {
+      "q": "Kasbiy astma qanday rivojlanadi?",
+      "c": "Sensibilizatsiya yoki ta'sirlovchi inhalyatsiyasi natijasida",
+      "w": [
+        "Takroriy infeksiya va qon eozinofiliyasi natijasida",
+        "IgE va mast hujayralar yo'qligi natijasida",
+        "Oilaviy moyillik va teri sinamalari natijasida"
+      ],
+      "x": "«kasbiy astma sensibilizatsiya yoki ta'sirlovchi inhalyatsiya natijasida rivojlanadi»"
+    },
+    {
+      "q": "Ish kuni davomida xurujlar kuchayib, dam olish kunlarida kamaysa, nima ehtimoli ortadi?",
+      "c": "Kasbiy omil ehtimoli ortadi",
+      "w": [
+        "Infeksion shakl ehtimoli ortadi",
+        "Atopik variant ehtimoli ortadi",
+        "Remodellanish ehtimoli ortadi"
+      ],
+      "x": "«Ish kuni davomida xurujlar kuchayib, dam olish kunlarida kamaysa, kasbiy omil ehtimoli ortadi.»"
+    }
+  ],
+  "055": [
+    {
+      "q": "Ekzogen allergik alveolitning hozirgi atamasi qaysi?",
+      "c": "Gipersezuvchanlik pnevmoniti",
+      "w": [
+        "Interstitsial o'pka fibrozi",
+        "Dehqon o'pkasi",
+        "Idiopatik o'pka fibrozi"
+      ],
+      "x": "«Ekzogen allergik alveolit, hozirgi atamada gipersezuvchanlik pnevmoniti, tashqi muhitdagi organik changlarni qayta-qayta nafas olish natijasida rivojlanadigan allergik yallig'lanish kasalligi bo'lib»"
+    },
+    {
+      "q": "Dehqon o'pkasi qaysi antigenlar tufayli paydo bo'ladi?",
+      "c": "Mog'orlangan pichan changidagi aspergillyus va termofil aktinomitsetlar",
+      "w": [
+        "Kaptar, tovuq, to'ti patlari va axlatidagi oqsillar",
+        "Suv turgan namlagichlardagi mikroorganizmlar va kompostdagi aktinomitsetlar",
+        "Mog'orlangan arpa va shakar qamish qoldig'i changidagi zamburug'lar"
+      ],
+      "x": "«Dehqon o'pkasi mog'orlangan pichan changidagi aspergillyus va termofil aktinomitsetlar tufayli»"
+    },
+    {
+      "q": "O'tkir shakl qaysi patogenetik mexanizm bilan bog'liq deb hisoblanadi?",
+      "c": "III tur gipersezuvchanlik, ya'ni immun komplekslarining to'planishi",
+      "w": [
+        "IV tur reaksiya, ya'ni T hujayralar infiltratsiyasi va granulemalar",
+        "Genetik omillar va tamaki chekish ta'siri",
+        "Antigenning kichik dozasi uzoq vaqt ta'sir etishi"
+      ],
+      "x": "«O'tkir shakl III tur gipersezuvchanlik, ya'ni immun komplekslarining alveola, mayda bronxiola va kapillyar devorlarida to'planib yallig'lanish chaqirishi, bilan bog'liq deb hisoblanadi.»"
+    },
+    {
+      "q": "Surunkali shakl qachon rivojlanadi?",
+      "c": "Antigenning kichik dozasi uzoq vaqt ta'sir etganda",
+      "w": [
+        "Antigenning juda katta dozasi qisqa vaqt ta'sir etganda",
+        "Antigen bilan keskin aloqadan 4-6 soat o'tganda",
+        "Antigen bilan aloqa to'xtatilib, belgilar yo'qolganda"
+      ],
+      "x": "«Surunkali shakl antigenning kichik dozasi uzoq vaqt ta'sir etganda rivojlanadi»"
+    },
+    {
+      "q": "O'tkir shaklda belgilar qachon paydo bo'ladi?",
+      "c": "Antigen bilan keskin aloqadan 4-6 soat o'tgach",
+      "w": [
+        "Antigen bilan aloqadan 12 soatdan bir necha kungacha o'tgach",
+        "Antigenning kichik dozasi uzoq ta'sir etgach",
+        "Antigen bilan aloqa to'xtatilgandan keyin"
+      ],
+      "x": "«belgilar antigen bilan keskin aloqadan 4-6 soat o'tgach paydo bo'ladi»"
+    },
+    {
+      "q": "Tashxisda eng muhim bosqich qaysi?",
+      "c": "Ekspozitsiya anamnezi",
+      "w": [
+        "Cho'ktirish reaksiyalari",
+        "IgG antitanalarini aniqlash",
+        "Bronxoalveolyar yuvindi tekshiruvi"
+      ],
+      "x": "«Eng muhim bosqich ekspozitsiya anamnezi: kasbi, uy sharoiti, mog'or, qushlar, namlagich.»"
+    },
+    {
+      "q": "Yuqori aniqlikdagi kompyuter tomografiyada qanday belgilar kuzatiladi?",
+      "c": "Shisha ko'rinishidagi xiralashuv, mozaik zichlik va markazlobulyar tugunchalar",
+      "w": [
+        "Cho'ktirish reaksiyalari va IgG antitanalarining ko'payishi",
+        "Nog'ora tayoqchasiga o'xshash barmoqlar va inspirator xirillashlar",
+        "Bronxoalveolyar yuvindida limfotsitlarning kamayishi va diffuziya kuchayishi"
+      ],
+      "x": "«Yuqori aniqlikdagi kompyuter tomografiyasi asosiy usul: shisha ko'rinishidagi xiralashuv, mozaik zichlik, markazlobulyar tugunchalar va havo tutilishi»"
+    },
+    {
+      "q": "Ekzogen allergik alveolitni davolashning asosi nima?",
+      "c": "Antigen bilan aloqani to'xtatish",
+      "w": [
+        "Fibroz bosqichida o'pka transplantatsiyasi",
+        "Kortikosteroidlarni uzoq vaqt ingalyatsion berish",
+        "Azatioprin va nintedanib qo'llash"
+      ],
+      "x": "«Davolashning asosi antigen bilan aloqani to'xtatish, bu qaytalanishning oldini oladi.»"
+    },
+    {
+      "q": "Rus tilidagi eski nom nima sababdan yangi atama bilan almashtirilgan?",
+      "c": "Kasallik doim ham klassik allergik tarzda kechmagani sababli",
+      "w": [
+        "Kasallik faqat kasb bilan bog'liq bo'lgani sababli",
+        "Kasallik xalqaro tasnifda J67 kodiga kirgani sababli",
+        "Alveolalar va mayda nafas yo'llari yallig'langani sababli"
+      ],
+      "x": "«Rus tilidagi eski nom, ekzogen allergik alveolit, yangi atama bilan almashtirilgan, chunki kasallik doim ham klassik allergik tarzda kechmaydi.»"
+    },
+    {
+      "q": "Kasallik umumiy shamollashdan qanday farq qiladi?",
+      "c": "Ish kunlarida yomonlashib, dam olish kunlarida yaxshilanadi",
+      "w": [
+        "Ish kunlarida yaxshilanib, dam olish kunlarida yomonlashadi",
+        "Antigen bilan aloqadan keyin belgilar bir necha oygacha davom etadi",
+        "Antigen bilan aloqadan keyin ham o'zgarishsiz saqlanadi"
+      ],
+      "x": "«bemor ish kunlarida yomonlashib, dam olish kunlarida yaxshilanadi.»"
+    }
+  ]
+}
