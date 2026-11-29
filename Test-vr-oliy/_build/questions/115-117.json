@@ -1,0 +1,308 @@
+{
+ "115": [
+  {
+   "q": "Ovqatlanishdagi eng tanqis aminokislotalar qaysilar?",
+   "c": "Triptofan, lizin va metionin + sistein",
+   "w": [
+    "Valin, izoleysin va leysin",
+    "Treonin, fenilalanin va tirozin",
+    "Gistidin, valin va treonin"
+   ],
+   "x": "«ovqatlanishdagi eng tanqis aminokislotalar — triptofan, lizin va metionin + sistein»"
+  },
+  {
+   "q": "Optimal darajada 1000 kkal ga qancha aralash protein to'g'ri keladi?",
+   "c": "30 g aralash protein",
+   "w": [
+    "12 g aralash protein",
+    "55 g aralash protein",
+    "0,6 g aralash protein"
+   ],
+   "x": "«1000 kkal ga 30 g aralash protein»"
+  },
+  {
+   "q": "Hayvon oqsillarining haqiqiy biologik qiymati amalda qancha foizga yetadi?",
+   "c": "95–98 foizga yetadi",
+   "w": [
+    "44–86 foizga yetadi",
+    "85 foizga yetadi",
+    "50–70 foizga yetadi"
+   ],
+   "x": "«amalda 95–98 foizga yetadi»"
+  },
+  {
+   "q": "Tuxum va sut oqsillarining hazmlanish va singish darajasi qancha?",
+   "c": "Tuxum va sut — 96 foiz",
+   "w": [
+    "Tuxum va sut — 85 foiz",
+    "Tuxum va sut — 70 foiz",
+    "Tuxum va sut — 80 foiz"
+   ],
+   "x": "«tuxum va sut — 96 foiz»"
+  },
+  {
+   "q": "Boshoqlilar oqsili qaysi aminokislotalar bo'yicha cheklangan?",
+   "c": "Lizin va treonin",
+   "w": [
+    "Triptofan va metionin",
+    "Leysin va valin",
+    "Izoleysin va fenilalanin"
+   ],
+   "x": "«boshoqlilar oqsili lizin va treonin bo'yicha cheklangan»"
+  },
+  {
+   "q": "Soyadagi proteaza ingibitorlari issiqlik ishlovida qanday o'zgaradi?",
+   "c": "Uzoq issiqlik ishlovida faolligini yo'qotadi",
+   "w": [
+    "Uzoq issiqlik ishlovida faolligini oshiradi",
+    "Lizin va oltingugurtli aminokislotalarning hammabopligini oshiradi",
+    "Oqsil hazmlanish tezligini oshiradi"
+   ],
+   "x": "«ular uzoq issiqlik ishlovida faolligini yo'qotadi»"
+  },
+  {
+   "q": "Yuqori issiqlikda ishlov berilganda lizin qaysi reaksiyaga kirishadi?",
+   "c": "Mayer reaksiyasi",
+   "w": [
+    "Biologik reaksiya",
+    "Karbonil reaksiyasi",
+    "Aminokislotali reaksiya"
+   ],
+   "x": "«uglevodlarning karbonil guruhlari bilan reaksiyaga kirishib (Mayer reaksiyasi)»"
+  },
+  {
+   "q": "Sut oqsilida qaysi aminokislotalar tanqis?",
+   "c": "Oltingugurtli aminokislotalar",
+   "w": [
+    "Lizin va treonin",
+    "Triptofan va fenilalanin",
+    "Valin va leysin"
+   ],
+   "x": "«sut oqsili (oltingugurtli aminokislotalar tanqis)»"
+  },
+  {
+   "q": "Go'sht va marjumak yormasining optimal nisbati qancha?",
+   "c": "Go'sht va marjumak yormasi 1 : 1",
+   "w": [
+    "Go'sht va marjumak yormasi 2,5 : 1",
+    "Go'sht va marjumak yormasi 1 : 2",
+    "Go'sht va marjumak yormasi 5 : 1"
+   ],
+   "x": "«go'sht va marjumak yormasi 1 : 1»"
+  },
+  {
+   "q": "Har bir ortiqcha gramm oqsil qancha kalsiy yo'qotilishiga olib keladi?",
+   "c": "2–20 mg kalsiy",
+   "w": [
+    "0,6 mg kalsiy",
+    "12 mg kalsiy",
+    "30 mg kalsiy"
+   ],
+   "x": "«har bir ortiqcha gramm oqsil 2–20 mg kalsiy»"
+  }
+ ],
+ "116": [
+  {
+   "q": "Ovqat yog'lari tarkibidagi yog' kislotalari qaysi guruhlarga bo'linadi?",
+   "c": "To'yingan, mono- va polito'yinmagan",
+   "w": [
+    "Qisqa, o'rtacha va uzun zanjirli",
+    "Linol, linolen va araxidon",
+    "To'yingan, olein va polito'yinmagan"
+   ],
+   "x": "«yog' kislotalari uch guruhga bo'linadi: to'yingan, mono- va polito'yinmagan»"
+  },
+  {
+   "q": "Normal tushayotgan yog'larning necha foizi oshqozon-ichak yo'lida so'riladi?",
+   "c": "Umumiy miqdorning 95 foizi",
+   "w": [
+    "Umumiy miqdorning 50 foizi",
+    "Umumiy miqdorning 30 foizi",
+    "Umumiy miqdorning 85 foizi"
+   ],
+   "x": "«yog'larning umumiy miqdoridan 95 foizi oshqozon-ichak yo'lida so'riladi»"
+  },
+  {
+   "q": "Qisqa zanjirli to'yingan yog' kislotalarida uglerod atomlari soni qancha?",
+   "c": "4–10 uglerod atomi",
+   "w": [
+    "12–16 uglerod atomi",
+    "18 uglerod atomi",
+    "20–22 uglerod atomi"
+   ],
+   "x": "«qisqa zanjirli (4–10 uglerod atomi»"
+  },
+  {
+   "q": "Qaysi kislotalar ateroskleroz rivojlanishida eng katta xavf tug'diradi?",
+   "c": "Laurin va miristin kislotalari",
+   "w": [
+    "Stearin va araxidin kislotalari",
+    "Olein va linol kislotalari",
+    "Linolen va eykozapentaen kislotalari"
+   ],
+   "x": "«Laurin va miristin kislotalari ko'p hollarda qon zardobidagi xolesterin darajasini oshiradi va ateroskleroz rivojlanishida eng katta xavf tug'diradi»"
+  },
+  {
+   "q": "Olein kislotasi qaysi yog' kislotalari guruhiga kiradi?",
+   "c": "Monoto'yinmagan yog' kislotalari",
+   "w": [
+    "To'yingan yog' kislotalari",
+    "Polito'yinmagan yog' kislotalari",
+    "Qisqa zanjirli yog' kislotalari"
+   ],
+   "x": "«Monoto'yinmagan yog' kislotalari (MTYoK) bitta qo'shaloq bog'ga ega; asosiy vakili olein kislotasi»"
+  },
+  {
+   "q": "Dokozageksaen kislotasi qaysi ko'rish pigmentining tiklanishida muhim?",
+   "c": "Rodopsin",
+   "w": [
+    "Kefalin",
+    "Sfingomielin",
+    "Leykotriyen"
+   ],
+   "x": "«ko'rish pigmenti rodopsinning tiklanishida muhim»"
+  },
+  {
+   "q": "PTYoK ning TYoK ga nisbati qanchadan kam bo'lmasligi lozim?",
+   "c": "0,5 dan kam bo'lmasligi lozim",
+   "w": [
+    "3–7 dan kam bo'lmasligi lozim",
+    "10 dan kam bo'lmasligi lozim",
+    "30 dan kam bo'lmasligi lozim"
+   ],
+   "x": "«PTYoK ning TYoK ga nisbati 0,5 dan kam bo'lmasligi lozim»"
+  },
+  {
+   "q": "Jigarda yog'lar to'planishiga to'sqinlik qiluvchi lipotrop omil qaysi?",
+   "c": "Lesitin",
+   "w": [
+    "Fitosterin",
+    "Xolesterin",
+    "Eykozanoid"
+   ],
+   "x": "«Lesitin jigarda yog'lar to'planishiga to'sqinlik qiluvchi lipotrop omil»"
+  },
+  {
+   "q": "O'simlik yog'larida qaysi sterin bo'ladi?",
+   "c": "Fitosterin",
+   "w": [
+    "Xolesterin",
+    "Lesitin",
+    "Prostaglandin"
+   ],
+   "x": "«hayvon yog'larida — xolesterin, o'simlik yog'larida — fitosterin»"
+  },
+  {
+   "q": "Ratsionda yog'lar ulushi quvvatning necha foizidan oshmasligi kerak?",
+   "c": "30 foizidan oshmasligi",
+   "w": [
+    "10 foizidan oshmasligi",
+    "3–7 foizidan oshmasligi",
+    "50 foizidan oshmasligi"
+   ],
+   "x": "«Ratsionda yog'lar ulushi quvvatning 30 foizidan oshmasligi»"
+  }
+ ],
+ "117": [
+  {
+   "q": "Uglevodlar polimerlanish darajasiga ko'ra qanday bo'linadi?",
+   "c": "Oddiy va murakkab",
+   "w": [
+    "Kraxmalli va kraxmalsiz",
+    "Eriydigan va erimaydigan",
+    "Hazmlanadigan va hazmlanmaydigan"
+   ],
+   "x": "«Uglevodlar polimerlanish darajasiga ko'ra oddiy va murakkablarga bo'linadi»"
+  },
+  {
+   "q": "Disaxaridlarga qaysi uglevodlar kiradi?",
+   "c": "Laktoza, maltoza, saxaroza",
+   "w": [
+    "Glyukoza, fruktoza, galaktoza",
+    "Ksiloza, riboza, dezoksiriboza",
+    "Rafinoza, staxioza, laktuloza"
+   ],
+   "x": "«disaxaridlar (laktoza, maltoza, saxaroza)»"
+  },
+  {
+   "q": "Saxarozaning shirinligi 100 foiz deb olinsa, glyukozaning shirinligi qancha?",
+   "c": "Glyukozaniki 81 foiz",
+   "w": [
+    "Glyukozaniki 32 foiz",
+    "Glyukozaniki 23 foiz",
+    "Glyukozaniki 16 foiz"
+   ],
+   "x": "«glyukozaniki 81, maltoza va galaktozaniki 32»"
+  },
+  {
+   "q": "Qand lavlagi qancha foiz shakar saqlaydi?",
+   "c": "Qand lavlagi 14–25 foiz",
+   "w": [
+    "Qand lavlagi 10–15 foiz",
+    "Qand lavlagi 4–17 foiz",
+    "Qand lavlagi 30–35 foiz"
+   ],
+   "x": "«qand lavlagi 14–25 foiz, shakarqamish 10–15 foiz shakar saqlaydi»"
+  },
+  {
+   "q": "Fruktoza ichakda glyukozadan qanday so'riladi?",
+   "c": "Taxminan ikki marta sekin so'riladi",
+   "w": [
+    "Taxminan ikki marta ko'p so'riladi",
+    "Taxminan 10 marta sekin so'riladi",
+    "Taxminan 30 marta kam so'riladi"
+   ],
+   "x": "«ichakda glyukozadan taxminan ikki marta sekin so'riladi»"
+  },
+  {
+   "q": "Kattalarda sutni ko'tara olmaslik Afrikada qancha foizda uchraydi?",
+   "c": "Afrikada 75 foizdan ortig'ida",
+   "w": [
+    "Yevropada 30–35 foizida",
+    "Qariyb 16 foizida",
+    "Taxminan 50 foizida"
+   ],
+   "x": "«Afrikada 75 foizdan ortig'ida uchraydi»"
+  },
+  {
+   "q": "Inson organizmida glikogenning umumiy miqdori qancha?",
+   "c": "Taxminan 500 g",
+   "w": [
+    "Taxminan 300 g",
+    "Taxminan 1000 g",
+    "Taxminan 50 g"
+   ],
+   "x": "«inson organizmida umumiy miqdori taxminan 500 g»"
+  },
+  {
+   "q": "Ovqat tolalari qaysi moddalardan iborat?",
+   "c": "Nokraxmal polisaxaridlar, lignin, xitin, oligosaxaridlar va hazmlanmaydigan kraxmal",
+   "w": [
+    "Monosaxaridlar, disaxaridlar, oligosaxaridlar va glikogen hamda hazmlanuvchi kraxmal",
+    "Glyukoza, fruktoza, galaktoza, laktoza va saxaroza hamda hazmlanuvchi kraxmal",
+    "Amiloza, amilopektin, maltoza, saxaroza va glikogen hamda hazmlanuvchi kraxmal"
+   ],
+   "x": "«lignin, xitin, oligosaxaridlar va hazmlanmaydigan kraxmal birgalikda ovqat tolalari deb ataladi»"
+  },
+  {
+   "q": "Ratsiondagi 1000 kkal ga ovqat tolalari qancha bo'lishi kerak?",
+   "c": "Ovqat tolalari 11–14 g",
+   "w": [
+    "Ovqat tolalari 1,9 g",
+    "Ovqat tolalari 50 g",
+    "Ovqat tolalari 0,6 g"
+   ],
+   "x": "«1000 kkal ga ovqat tolalari 11–14 g bo'lishi kerak»"
+  },
+  {
+   "q": "Uglevodlarning optimal darajasi ratsion quvvatining necha foizi?",
+   "c": "Ratsion quvvatining 55–65 foizi",
+   "w": [
+    "Ratsion quvvatining 20 foizi",
+    "Ratsion quvvatining 10 foizi",
+    "Ratsion quvvatining 50 foizi"
+   ],
+   "x": "«Uglevodlarning optimal darajasi ratsion quvvatining 55–65 foizi»"
+  }
+ ]
+}
