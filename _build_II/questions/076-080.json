@@ -1,0 +1,512 @@
+{
+  "076": [
+    {
+      "q": "Havoning umumiy radioaktivligini aniqlash uchun namuna tanlashning qaysi usullari ishlatiladi?",
+      "c": "Sedimentatsion yoki aspiratsion usul",
+      "w": [
+        "Sintillyatsion yoki sedimentatsion usul",
+        "Aspiratsion yoki sintillyatsion usul",
+        "Radiometrik yoki spektrometrik usul"
+      ],
+      "x": "«Havoning umumiy radioaktivligini aniqlash maqsadida namuna tanlash uchun sedimentatsion yoki aspiratsion usul ishlatiladi»"
+    },
+    {
+      "q": "Sedimentatsion usul nimani nazorat qilish uchun ishlatiladi?",
+      "c": "Yerning birlik yuzasiga radioaktiv tushishlarni",
+      "w": [
+        "Havo aerozollarining radioaktivligini",
+        "Radon konsentratsiyasini",
+        "Radon yemirilish mahsulotlarini"
+      ],
+      "x": "«Sedimentatsion usul yerning birlik yuzasiga radioaktiv tushishlarni nazorat qilish uchun ishlatiladi»"
+    },
+    {
+      "q": "Sedimentatsion usulda atmosferadan tushadigan moddalarni yig'ish uchun nimalar ishlatiladi?",
+      "c": "Oldindan glitserinning yupqa qatlami surtilgan kyuvetalar yoki idishlar",
+      "w": [
+        "Ammiakli doka-tamponlar surtilgan chinni tigellar",
+        "Analitik atsetilsellyuloza filtrlari o'rnatilgan allonjlar",
+        "Ichki sirti sintillyator bilan qoplangan kameralar"
+      ],
+      "x": "«Atmosferadan tushadigan moddalarni yig'ish uchun oldindan glitserinning yupqa qatlami surtilgan kyuvetalar yoki idishlar (bankalar) ishlatiladi»"
+    },
+    {
+      "q": "Sedimentatsion usulda kyuvetalar qancha muddatga qoldiriladi?",
+      "c": "24 soatdan 30 kungacha",
+      "w": [
+        "24 soatdan 4 sutkagacha",
+        "30 daqiqadan 4 sutkagacha",
+        "5 daqiqadan 30 kungacha"
+      ],
+      "x": "«Kyuvetalar gorizontal yuzaga 3–3,5 m balandlikda o'rnatiladi va 24 soatdan 30 kungacha muddatga qoldiriladi»"
+    },
+    {
+      "q": "Aspiratsion usul nimaga asoslangan?",
+      "c": "Aerozollar filtri havo haydalganda radioaktiv zarrachalarni ushlab qolishiga",
+      "w": [
+        "Kyuveta yuzasiga tushgan radioaktiv moddalarni glitserin ushlab qolishiga",
+        "Sintillyator alfa zarrachalar ta'sirida chaqnash hosil qilishiga",
+        "Radon turg'unlashishi uchun kamera 3 soat ushlab turilishiga"
+      ],
+      "x": "«U aerozollar filtri tekshirilayotgan havo haydalganda radioaktiv zarrachalarni ushlab qolishiga asoslangan»"
+    },
+    {
+      "q": "Aspiratsion usulda ko'proq qaysi filtrlar qo'llanadi?",
+      "c": "Analitik atsetilsellyuloza filtrlari hamda Petryanov filtrlari",
+      "w": [
+        "Sintillyator bilan qoplangan almashinuvchi kameralar",
+        "Glitserin surtilgan kyuvetalar va idishlar",
+        "Reometrli changyutgich va chinni tigellar"
+      ],
+      "x": "«ko'proq analitik atsetilsellyuloza filtrlari (AFA) hamda Petryanov gazlamasidan filtrlar (FPP) qo'llanadi»"
+    },
+    {
+      "q": "Aspiratsion usulda namuna 30 daqiqa davomida olinganda qancha havo filtrlanishi kerak?",
+      "c": "4000–5000 l havo",
+      "w": [
+        "10–15 l havo",
+        "400–500 l havo",
+        "0,58 l havo"
+      ],
+      "x": "«Namuna 30 daqiqa davomida olinadi, havo shunday tezlikda haydalishi kerakki, shu vaqtda 4000–5000 l havo filtrlansin»"
+    },
+    {
+      "q": "Chopib o'tish koeffitsienti qanday aniqlanadi?",
+      "c": "Allonjga ikkita filtr o'rnatilib, har biridan sanash tezligi o'lchanadi",
+      "w": [
+        "Toza filtrdan namuna olishdan oldin sanash tezligi sanalib, fon aniqlanadi",
+        "Kamera fon kattaligi o'lchanib, vakuum nasos bilan havo so'rib olinadi",
+        "Kyuvetalar yuzasi avval quruq, keyin ammiakli doka-tamponlar bilan artiladi"
+      ],
+      "x": "«allonjga ikkita filtr o'rnatiladi va havo haydalgach, ularning har biridan sanash tezligi o'lchanadi»"
+    },
+    {
+      "q": "Radon konsentratsiyasini o'lchash uchun qaysi usul yaxshi samara beradi?",
+      "c": "Sintillyatsion usul",
+      "w": [
+        "Sedimentatsion usul",
+        "Aspiratsion usul",
+        "Spektrometrik usul"
+      ],
+      "x": "«Radon konsentratsiyasini o'lchash uchun sintillyatsion usul yaxshi samara beradi»"
+    },
+    {
+      "q": "Radon yemirilish mahsulotlari bo'yicha yashirin energiya ko'rsatkichi nimani baholash uchun hisoblanadi?",
+      "c": "Radon qisqa yashovchi mahsulotlari alfa-nurlantirgichlarining jami energiyasi ajralishini",
+      "w": [
+        "Atmosferaga tushadigan radioaktiv moddalarning solishtirma aktivligi va tushish darajasini",
+        "Aerozollarni filtrda ushlab qolish effektivligi va chopib o'tish koeffitsientini",
+        "Filtr orqali o'tgan havo hajmi va namuna aktivligini"
+      ],
+      "x": "«nafas olish a'zolarida radon yemirilishining qisqa yashovchi mahsulotlari alfa-nurlantirgichlarining jami energiyasi ajralishini baholash uchun hisoblanadi»"
+    }
+  ],
+  "077": [
+    {
+      "q": "Ionlovchi nurlanish manbalari bilan ishlovchilar uchun vaqti-vaqti bilan tibbiy ko'rik qanday o'tkaziladi?",
+      "c": "Yilda bir marta o'tkaziladi",
+      "w": [
+        "Dastlabki ko'rikda majburiy o'tkaziladi",
+        "Xodim talabi bilan navbatdan tashqari o'tkaziladi",
+        "Komissiya ko'rsatmasi bo'yicha qisman o'tkaziladi"
+      ],
+      "x": "«Radioaktiv moddalar va ionlovchi nurlanish manbalari bilan ishlovchilar uchun vaqti-vaqti bilan tibbiy ko'rik yilda bir marta o'tkaziladi»"
+    },
+    {
+      "q": "Ionlovchi nurlanish manbalari bilan ishlovchilar ko'rigida birinchi navbatda qaysi mutaxassislar ishtirok etadi?",
+      "c": "Terapevt, nevropatolog, oftalmolog, otolaringolog va dermatovenerolog",
+      "w": [
+        "Terapevt, psixiatr, akusher-ginekolog va jarroh",
+        "Nevropatolog, psixiatr, jarroh va otolaringolog",
+        "Oftalmolog, dermatovenerolog, jarroh va akusher-ginekolog"
+      ],
+      "x": "«Ko'rikda birinchi navbatda terapevt, nevropatolog, oftalmolog, otolaringolog va dermatovenerolog ishtirok etadi»"
+    },
+    {
+      "q": "Qon tizimini tekshirish uchun qaysi laboratoriya ko'rsatkichlari o'tkaziladi?",
+      "c": "Gemoglobin, eritrotsitlar, trombotsitlar va leykotsitar formula",
+      "w": [
+        "Elektrokardiografiya va o'pka rentgenografiyasi",
+        "Teri, ko'z xrustali va quloq-burun-tomoq tekshiruvi",
+        "Ambulator tibbiy karta va ma'lumotnoma"
+      ],
+      "x": "«gemoglobin, eritrotsitlar, trombotsitlar va leykotsitar formula (qon tizimi)»"
+    },
+    {
+      "q": "O'pkani tekshirish uchun qaysi funksional tekshiruv o'tkaziladi?",
+      "c": "O'pka rentgenografiyasi",
+      "w": [
+        "Elektrokardiografiya",
+        "Leykotsitar formula tahlili",
+        "Ko'z xrustali tekshiruvi"
+      ],
+      "x": "«elektrokardiografiya (yurak), o'pka rentgenografiyasi (o'pka) o'tkaziladi»"
+    },
+    {
+      "q": "Tibbiy komissiya raisi qanday vrach bo'lishi shart?",
+      "c": "Profpatologiya bo'yicha kasbiy tayyorgarlikdan o'tgan vrach",
+      "w": [
+        "Hududiy markaz rahbari bo'lgan, kasbiy tayyorgarlikdan o'tgan vrach",
+        "Kasaba uyushmasi qo'mitasi a'zosi bo'lgan, tayyorgarlikdan o'tgan vrach",
+        "Akusher-ginekolog bo'lgan, kasbiy tayyorgarlikdan o'tgan vrach"
+      ],
+      "x": "«Komissiya raisi profpatologiya yoki kasb kasalliklari bo'yicha kasbiy tayyorgarlikdan o'tgan vrach bo'lishi shart»"
+    },
+    {
+      "q": "Dermatovenerolog ko'rigi qachon o'tkaziladi?",
+      "c": "Dastlabki ko'rikda majburiy, davriy ko'rikda terapevt ko'rsatmasi bo'lganda",
+      "w": [
+        "Dastlabki ko'rikda terapevt ko'rsatmasi bo'lganda, davriy ko'rikda majburiy",
+        "Har ikkala ko'rikda ham majburiy tarzda",
+        "Navbatdan tashqari ko'rikda majburiy tarzda"
+      ],
+      "x": "«Dastlabki ko'rikda dermatovenerolog ko'rigi majburiy, vaqti-vaqti bilan ko'rikda esa faqat vrach-terapevt ko'rsatmasi bo'lganda o'tkaziladi»"
+    },
+    {
+      "q": "Trombotsitlar miqdori qancha bo'lsa, ionlovchi nurlanishlar bilan ishlashga monelik hisoblanadi?",
+      "c": "180 000 dan kam bo'lsa",
+      "w": [
+        "130 g/l dan kam bo'lsa",
+        "120 g/l dan kam bo'lsa",
+        "Nur kasalligi bo'lishi"
+      ],
+      "x": "«leykotsitlar miqdorining 4,5·10⁹/l dan va trombotsitlarning 180 000 dan kam bo'lishi»"
+    },
+    {
+      "q": "Psixik kasalliklar (shizofreniya, epilepsiya, oligofreniya) mavjudligini kim tekshiradi?",
+      "c": "Yashash joyidagi davolash-profilaktika muassasasi vrach-psixiatri",
+      "w": [
+        "Komissiya raisi bo'lgan profpatolog vrach",
+        "Tashkilotga xizmat ko'rsatuvchi vrach-terapevt",
+        "Hududiy sanitariya-epidemiologiya nazorati markazi"
+      ],
+      "x": "«Psixik kasalliklar (shizofreniya, epilepsiya, oligofreniya) mavjudligi xodimning yashash joyidagi davolash-profilaktika muassasasi vrach-psixiatri tomonidan tekshiriladi»"
+    },
+    {
+      "q": "Tibbiy ko'rik davomida xodimning nimasi saqlanadi?",
+      "c": "Ish joyi (lavozimi) va o'rtacha ish haqi",
+      "w": [
+        "Ambulator tibbiy karta va ma'lumotnoma",
+        "Yo'llanma va shaxsini tasdiqlovchi hujjat",
+        "Dalolatnoma va lavozim bo'yicha kontingent"
+      ],
+      "x": "«Ko'rik davomida xodimning ish joyi (lavozimi) va o'rtacha ish haqi saqlanadi»"
+    },
+    {
+      "q": "Xodim qachon navbatdan tashqari ko'rik talab qilish huquqiga ega?",
+      "c": "Sog'lig'i mehnat sharoitidan yomonlashgan deb hisoblasa",
+      "w": [
+        "Ish haqi va lavozimi saqlanmagan bo'lsa",
+        "Ayollar yilda kamida bir marta ko'rikdan o'tgan bo'lsa",
+        "Ish beruvchi yo'llanma bergan bo'lsa"
+      ],
+      "x": "«Xodim sog'lig'i mehnat sharoitidan yomonlashgan deb hisoblasa, navbatdan tashqari ko'rik talab qilish huquqiga ega»"
+    }
+  ],
+  "078": [
+    {
+      "q": "Rentgen bo'limini qayerda joylashtirish taqiqlanadi?",
+      "c": "Aholi yashash binolarida yoki bolalar muassasalarida",
+      "w": [
+        "Davolash-profilaktika muassasasining alohida qurilgan xonasida",
+        "Sanitariya-epidemiologiya nazorati roziligi bilan alohida xonada",
+        "Kasalxona korpuslari tomonga qaramaydigan binoda"
+      ],
+      "x": "«Rentgen bo'limini aholi yashash binolarida yoki bolalar muassasalarida joylashtirish taqiqlanadi»"
+    },
+    {
+      "q": "Rentgen muolaja xonasini qaysi xonalar ustiga joylashtirishga ruxsat etilmaydi?",
+      "c": "Homilador ayollar va bolalar palatasi ustiga",
+      "w": [
+        "Boshqaruv va fotolaboratoriya xonalari ustiga",
+        "Kutish zali va yechinish xonasi ustiga",
+        "Vrach xonasi va kserolaboratoriya ustiga"
+      ],
+      "x": "«rentgen muolaja xonasini homilador ayollar va bolalar palatasi ustiga joylashtirishga ruxsat etilmaydi»"
+    },
+    {
+      "q": "Moslashtirilmagan rentgen xonasi qaysi xonalardan iborat?",
+      "c": "Muolaja xonasi, pultli xona va fotolaboratoriya",
+      "w": [
+        "Muolaja xonasi, yechinish xonasi va kutish zali",
+        "Pultli xona, bariy tayyorlash xonasi va hojatxona",
+        "Fotolaboratoriya, kserolaboratoriya va yechinish xonasi"
+      ],
+      "x": "«Moslashtirilmagan rentgen xonasi uch xonadan iborat: muolaja xonasi (34 m²), pultli xona (10 m²) va fotolaboratoriya (10 m²)»"
+    },
+    {
+      "q": "Flyurografiya xonasida muolaja xonasining maydoni qancha bo'lishi kerak?",
+      "c": "Muolaja xonasi 20 m²",
+      "w": [
+        "Muolaja xonasi 34 m²",
+        "Muolaja xonasi 15 m²",
+        "Muolaja xonasi 10 m²"
+      ],
+      "x": "«flyurografiya xonasida muolaja xonasi 20 m²»"
+    },
+    {
+      "q": "Muolaja xonasi eshigi yonida qanday tablo o'rnatiladi?",
+      "c": "Apparat ishga tushganda avtomatik yonadigan tablo",
+      "w": [
+        "Boshqaruv xonasida joylashgan gaplashish qurilmasi",
+        "Ko'ruv oynasi orqali bog'langan pultli xona",
+        "Yorug'likdan himoyalovchi qurilma va tablo"
+      ],
+      "x": "«rentgen apparati ishga tushganda avtomatik yonadigan tablo o'rnatiladi»"
+    },
+    {
+      "q": "Rentgen muolaja xonasining poli qanday materialdan bo'lishi kerak?",
+      "c": "Ajratuvchi material: yog'och yoki linoleum",
+      "w": [
+        "Qo'rg'oshinli shisha yoki metall",
+        "Qo'rg'oshinli devor va shift",
+        "Rentgen suratlari uchun metall quti"
+      ],
+      "x": "«pol ajratuvchi materialdan (yog'och yoki linoleum) bo'lishi kerak»"
+    },
+    {
+      "q": "Deraza aholi yashaydigan tomonda bo'lsa, uning oynasi qanday bo'lishi kerak?",
+      "c": "Qo'rg'oshinli shishadan bo'lishi kerak",
+      "w": [
+        "Yorug'lik koeffitsienti 1:10 bo'lishi kerak",
+        "Sun'iy yoritishga mo'ljallangan bo'lishi kerak",
+        "Kasalxona korpuslari tomonga qaragan bo'lishi kerak"
+      ],
+      "x": "«deraza aholi yashaydigan tomonda bo'lsa oynasi qo'rg'oshinli shishadan bo'lishi»"
+    },
+    {
+      "q": "Quvvatli qurilmalar ishlaganda qanday umumtoksik birikmalar hosil bo'ladi?",
+      "c": "Ozon va azot oksidi",
+      "w": [
+        "Qo'rg'oshin va bariy birikmalari",
+        "Yorib kiruvchi radiatsiya va sun'iy radioaktivlik",
+        "Qadoq germetikligi buzilishi va radon"
+      ],
+      "x": "«quvvatli manbalar ishlaganda hosil bo'ladigan umumtoksik birikmalar (ozon, azot oksidi)»"
+    },
+    {
+      "q": "Statsionar himoyani loyihalashda ish joyidagi doza quvvati qancha deb olinadi?",
+      "c": "1,4 mR/soat ga teng deb olinadi",
+      "w": [
+        "1,6 mR/soat ga teng deb olinadi",
+        "3 mR/soat ga teng deb olinadi",
+        "10 mR/soat ga teng deb olinadi"
+      ],
+      "x": "«Statsionar himoyani loyihalashda ish joyidagi doza quvvati 1,4 mR/soat ga teng deb olinadi»"
+    },
+    {
+      "q": "Rentgen uskunalari ekspluatatsiyasida radiatsion nazorat qanday davriylikda o'tkaziladi?",
+      "c": "Rentgen tashxislash uskunasida har chorakda, rentgen terapiya uskunasida yilda 2 marta",
+      "w": [
+        "Rentgen tashxislash uskunasida yilda 2 marta, rentgen terapiya uskunasida har chorakda",
+        "Rentgen tashxislash va terapiya uskunasida yilda bir marta",
+        "Rentgen tashxislash uskunasida yilda 2 marta, rentgen terapiya uskunasida yilda bir marta"
+      ],
+      "x": "«Rentgen tashxislash uskunasi ekspluatatsiyasida radiatsion nazorat har chorakda, rentgen terapiya uskunasida yilda 2 marta o'tkaziladi»"
+    }
+  ],
+  "079": [
+    {
+      "q": "Tabiiy nurlanishning asosiy manbai nima?",
+      "c": "Radon — tog' jinslari va tuproqdan chiqadigan tabiiy gaz",
+      "w": [
+        "Kosmik nurlar ta'sirida baland tog'larda hosil bo'lgan nurlanish",
+        "Oziq-ovqat va ichimlik suvidagi tabiiy radionuklidlar",
+        "Texnogen ravishda o'zgartirilgan radiatsiyaviy fon"
+      ],
+      "x": "«Radon — tog' jinslari va tuproqdan chiqadigan tabiiy gaz bo'lib, tabiiy nurlanishning asosiy manbai hisoblanadi»"
+    },
+    {
+      "q": "Tabiiy radiatsiyaviy fon nima?",
+      "c": "Kosmik nurlanish va radionuklidlar nurlanishi orqali hosil bo'ladigan doza",
+      "w": [
+        "Inson faoliyati natijasida o'zgargan tabiiy fon nurlanish dozasi",
+        "Tashqi havodagi radonning o'rtacha darajasidan hosil bo'ladigan doza",
+        "Radonning suvdan xona havosiga chiqishidan hosil bo'ladigan doza"
+      ],
+      "x": "«Tabiiy radiatsiyaviy fon — kosmik nurlanish orqali hamda yerda, suvda, havoda, biosferaning boshqa elementlarida, oziq-ovqat mahsulotlarida va inson organizmida tabiiy ravishda taqsimlangan radionuklidlar nurlanishi orqali hosil bo'ladigan nurlanish dozasi»"
+    },
+    {
+      "q": "Texnogen ravishda o'zgartirilgan radiatsiyaviy fon nima?",
+      "c": "Inson faoliyati natijasida o'zgargan tabiiy fon",
+      "w": [
+        "Kosmik nurlanish orqali hosil bo'ladigan doza",
+        "Geologik farqlar tufayli o'zgargan fon",
+        "Tuproqdagi uran parchalanishidan hosil bo'lgan fon"
+      ],
+      "x": "«Texnogen ravishda o'zgartirilgan radiatsiyaviy fon esa inson faoliyati natijasida o'zgargan tabiiy fondir»"
+    },
+    {
+      "q": "Radon nimaning parchalanishidan hosil bo'ladi?",
+      "c": "Tog' jinsi va tuproqda uchraydigan uranning tabiiy radioaktiv parchalanishidan",
+      "w": [
+        "Suvdagi kislorodning tabiiy radioaktiv parchalanishidan",
+        "Kosmik nurlar ta'sirida havodagi gazlarning parchalanishidan",
+        "Ichimlik suvidagi radionuklidlar yig'ilishidan"
+      ],
+      "x": "«hidsiz, rangsiz va ta'msiz radioaktiv gaz bo'lib, har qanday tog' jinsi va tuproqda uchraydigan uranning tabiiy radioaktiv parchalanishidan hosil bo'ladi»"
+    },
+    {
+      "q": "Radon yemirilishidan hosil bo'lgan zarrachalar nafas olganda qanday ta'sir qiladi?",
+      "c": "Nafas yo'llari hujayralariga o'tirib, DNKni zararlaydi",
+      "w": [
+        "Oshqozon-ichak yo'liga o'tirib, oshqozon saratonini keltirib chiqaradi",
+        "Ichimlik suvida erigan radon xona havosiga chiqadi",
+        "Suv omborlaridagi yer usti suvida konsentratsiyani oshiradi"
+      ],
+      "x": "«Nafas olganda bu zarrachalar nafas yo'llari qoplamasi hujayralariga o'tirib, DNKni zararlashi va o'pka saratonini keltirib chiqarishi mumkin»"
+    },
+    {
+      "q": "Tashqi havodagi radonning o'rtacha darajasi qancha?",
+      "c": "5 dan 15 Bq/m³ gacha",
+      "w": [
+        "10 dan 10 000 Bq/m³ gacha",
+        "100 dan 300 Bq/m³ gacha",
+        "3 dan 14 Bq/m³ gacha"
+      ],
+      "x": "«tashqi havodagi o'rtacha daraja 5 dan 15 Bq/m³ gacha»"
+    },
+    {
+      "q": "Binodagi radon konsentratsiyasi nimaga bog'liq?",
+      "c": "Ostidagi tog' jinsi va tuproqning uran miqdori va o'tkazuvchanligiga",
+      "w": [
+        "Ichimlik suvining oshqozon saratoni xavfiga",
+        "Qurilish me'yorlariga kiritilgan oldini olish choralariga",
+        "Tashqi havodagi radonning o'rtacha darajasiga"
+      ],
+      "x": "«ostidagi tog' jinsi va tuproqning uran miqdori va o'tkazuvchanligiga»"
+    },
+    {
+      "q": "Radon bino ichiga qaysi yo'llar orqali kiradi?",
+      "c": "Pol yoriqlari, quvur va kabellar atrofidagi tirqishlar, drenajlar orqali",
+      "w": [
+        "Aeratsiya va donador faollashtirilgan ko'mir filtrlari orqali",
+        "Passiv tizimlar va pol ostini shamollatish orqali",
+        "Ichimlik suvi va qurilish me'yorlari orqali"
+      ],
+      "x": "«Radon bino ichiga pol yoriqlari, pol va devor tutashgan joylar, quvur va kabellar atrofidagi tirqishlar, bo'shliqli blok devor teshiklari, chuqurliklar va drenajlar orqali kiradi»"
+    },
+    {
+      "q": "Radonli suvda radon miqdorini kamaytirishning qaysi usullari samarali?",
+      "c": "Aeratsiya yoki donador faollashtirilgan ko'mir filtrlari",
+      "w": [
+        "Pol va devorlarni germetiklash, binoni shamollatishni yaxshilash",
+        "Pol ostini shamollatish yoki radon quduq tizimini o'rnatish",
+        "Suvdagi radon uchun skrining darajalarini belgilash"
+      ],
+      "x": "«Radonli suvda radon miqdorini kamaytirishning oddiy va samarali usullari mavjud: aeratsiya yoki donador faollashtirilgan ko'mir filtrlari»"
+    },
+    {
+      "q": "Turar joylarda radonning yillik o'rtacha konsentratsiyasi uchun milliy mos yozuv darajasi qancha bo'lishi kerak?",
+      "c": "100 Bq/m³ bo'lishi kerak",
+      "w": [
+        "300 Bq/m³ bo'lishi kerak",
+        "50 Bq/m³ bo'lishi kerak",
+        "10 000 Bq/m³ bo'lishi kerak"
+      ],
+      "x": "«Turar joylarda radonning yillik o'rtacha konsentratsiyasi uchun milliy mos yozuv darajasi 100 Bq/m³ bo'lishi kerak»"
+    }
+  ],
+  "080": [
+    {
+      "q": "Dinamometriya nima?",
+      "c": "Mushaklar kuchini maxsus asbob yordamida o'lchash usuli",
+      "w": [
+        "Mushak chidamliligini aniqlash uchun ergograf ishlatish usuli",
+        "O'pkaning tiriklik sig'imini o'lchash usuli",
+        "Energiya sarfini soatiga kkal hisobida aniqlash usuli"
+      ],
+      "x": "«Dinamometriya — mushaklar kuchini maxsus asbob (dinamometr) yordamida o'lchash usuli»"
+    },
+    {
+      "q": "Mushak kuchi qaysi birlikda o'lchanadi?",
+      "c": "Kilogrammlarda o'lchanadi",
+      "w": [
+        "Sekundlarda o'lchanadi",
+        "Vt hisobida o'lchanadi",
+        "Soatiga kkal hisobida o'lchanadi"
+      ],
+      "x": "«Birinchisi — mushak kuchi bo'lib, u qo'l dinamometri yoki boshqa dinamometrlar yordamida aniqlanadi va kilogrammlarda o'lchanadi»"
+    },
+    {
+      "q": "Mushak chidamliligi nima?",
+      "c": "Maksimal kuchning yarmiga teng kuchni qancha vaqt ushlab tura olish qobiliyati",
+      "w": [
+        "Qo'l dinamometri yordamida aniqlanadigan maksimal kuch",
+        "Dinamometrni bor kuchi bilan ikki marta siqish natijasi",
+        "Tekshiriluvchining ish boshlanishidan oldingi dastlabki holati"
+      ],
+      "x": "«Ikkinchisi — mushak chidamliligi, ya'ni ma'lum kuchni (dinamometrda aniqlangan mushak maksimal kuchining yarmiga teng kuchni) qancha vaqt ushlab tura olish qobiliyati, u sekundlarda ifodalanadi»"
+    },
+    {
+      "q": "Mushak chidamliligini aniqlash uchun qaysi asboblardan foydalaniladi?",
+      "c": "Ergograf, dinamograf yoki dinamorefleksometr",
+      "w": [
+        "Qo'l dinamometri, oyoq dinamometri yoki sekundomer",
+        "Pulsotaxometr, velosiped-ergometr yoki klinik asboblar",
+        "Pulsotaxometr, qo'l dinamometri yoki velosiped-ergometr"
+      ],
+      "x": "«Chidamlilikni aniqlash uchun ergograf, dinamograf yoki dinamorefleksometrlardan foydalaniladi»"
+    },
+    {
+      "q": "Oyoq dinamometri qaysi mushaklar kuchini aniqlaydi?",
+      "c": "Orqa kurak atrofi va umurtqa pog'onasi mushaklari kuchini",
+      "w": [
+        "Qo'l panjasining yetakchi siqish kuchi ko'rsatkichlarini",
+        "Yurak-qon tomir tizimi va nafas tizimi ko'rsatkichlarini",
+        "O'pkaning tiriklik sig'imi va arterial bosim ko'rsatkichlarini"
+      ],
+      "x": "«Mushaklar kuchi qo'l dinamometri (qo'l mushaklari kuchi) yoki oyoq dinamometri (orqa kurak atrofi va umurtqa pog'onasi yonidagi mushaklar kuchi) yordamida aniqlanadi»"
+    },
+    {
+      "q": "Panja dinamometri bilan mushak kuchi qanday aniqlanadi?",
+      "c": "Qo'lini yelka tekisligida cho'zib, bor kuchi bilan ikki marta siqadi, kattasi qayd qilinadi",
+      "w": [
+        "Dinamometrni bir marta siqadi, kuchning kattaligi asbob shkalasidan aniqlanadi",
+        "Qo'lini yelka tekisligida cho'zib, maksimal kuchning yarmini ushlab turadi",
+        "Dinamometrni ikki marta siqib, ikkala natijaning o'rtachasi qayd qilinadi"
+      ],
+      "x": "«tekshiriluvchi panja dinamometrini qo'lini yelka tekisligida yon tomonga cho'zgan holda bor kuchi bilan ikki marta siqadi va bu ikkala natijadan kattasi mushak kuchi sifatida qayd qilinadi»"
+    },
+    {
+      "q": "Dinamorefleksometr bilan chidamlilik aniqlanganda sekundomer qachon to'xtatiladi?",
+      "c": "Strelka orqaga qaytib, siqish kuchining dastlabki kamayishini ko'rsatgan paytda",
+      "w": [
+        "Dinamometr maksimal kuch bilan ikki marta siqilgan paytda",
+        "Maksimal kuchning yarmi ushlab turilgach, shkaladan kuch aniqlangan paytda",
+        "Tiklanish davrida puls aniqlangan paytda"
+      ],
+      "x": "«dinamorefleksometr strelkasi orqaga qaytib, siqish kuchining dastlabki kamayishini ko'rsatgan paytda sekundomer to'xtatiladi»"
+    },
+    {
+      "q": "Fiziometrik ko'rsatkichlarga qaysilar kiradi?",
+      "c": "Mushaklar kuchi, o'pkaning tiriklik sig'imi, arterial bosim",
+      "w": [
+        "Bo'y, vazn, ko'krak qafasi aylanasi va doimiy tishlar soni",
+        "Doimiy tishlar soni, jinsiy rivojlanish formulasi, ko'krak qafasi aylanasi",
+        "Bo'y, vazn, doimiy tishlar soni, jinsiy rivojlanish formulasi"
+      ],
+      "x": "«fiziometrik (mushaklar kuchi, o'pkaning tiriklik sig'imi, arterial bosim, puls tezligi, teri osti yog' qatlami qalinligi)»"
+    },
+    {
+      "q": "Qo'l va bel mushaklari kuchini aniqlash qaysi yoshda zarur emas?",
+      "c": "Maktabgacha yoshdagi bolalarda",
+      "w": [
+        "Maktab yoshidagi bolalarda",
+        "Ishchilarda ish kuni davomida",
+        "O'smirlarda jismoniy rivojlanishni baholashda"
+      ],
+      "x": "«Maktabgacha yoshdagi bolalarda qo'l va bel mushaklari kuchini aniqlash zarur emas»"
+    },
+    {
+      "q": "Bolalarda dinamometriya natijasi nimalar bilan taqqoslanadi?",
+      "c": "Yosh, jins, millat va yashash joyiga mos standartlar yoki sentil shkalasi",
+      "w": [
+        "Ishchilarning ish staji va xavfli omillari ko'rsatkichlari",
+        "Mehnat toifasi bo'yicha energiya sarfi va ish quvvati",
+        "Ish kunining boshlanishidagi dastlabki holat ko'rsatkichlari"
+      ],
+      "x": "«Bolalarda natija yosh, jins, millat va yashash joyiga mos standartlar yoki sentil shkalasi bilan taqqoslanadi»"
+    }
+  ]
+}
