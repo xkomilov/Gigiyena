@@ -1,0 +1,512 @@
+{
+  "016": [
+    {
+      "q": "Radiatsiya gigiyenasi bo'limi va laboratoriyasi funksional vazifalari bo'yicha kimga bo'ysunadi?",
+      "c": "Boshqarma boshlig'ining o'rinbosariga",
+      "w": [
+        "Milliy referens laboratoriyasi mudiriga",
+        "Hududiy markaz bosh vrachiga",
+        "Boshqarma mudiriga"
+      ],
+      "x": "«funksional vazifalari bo'yicha boshqarma boshlig'ining o'rinbosariga bo'ysunadi hamda unga hisob beradi»"
+    },
+    {
+      "q": "Bo'lim va laboratoriyaning asosiy vazifasi nima?",
+      "c": "Aholining ionlashtiruvchi nurlanishning zararli ta'sirini oldini olishga qaratilgan chora-tadbirlar majmuasini tashkil etish",
+      "w": [
+        "Radioaktiv moddalar va manbalarni vaqtincha saqlash omborxonalarini loyihalash va qurish ishlarini tashkil etish",
+        "Ionlashtiruvchi nurlanish manbalaridan foydalanuvchi korxonalar xodimlarini tibbiy ko'rikdan o'tkazishni tashkil etish",
+        "Rentgenologik tekshiruv o'tkazadigan obyektlarning faoliyatini litsenziyalash tadbirlarini tashkil etish"
+      ],
+      "x": "«Bo'lim va laboratoriyaning asosiy vazifasi aholining ionlashtiruvchi nurlanishning zararli ta'sirini oldini olishga qaratilgan chora-tadbirlar majmuasini tashkil etishdir.»"
+    },
+    {
+      "q": "A toifa xodimlari uchun qaysi nazorat va ko'rik majburiy hisoblanadi?",
+      "c": "Doimiy individual dozimetrik nazorat va yillik tibbiy ko'rik",
+      "w": [
+        "Radiatsion nazorat bayonnomalarini va tekshiruv dalolatnomalarini yuritish",
+        "Uch yilda bir marta xulosani qayta rasmiylashtirish va muddatini uzaytirish",
+        "Yillik radiatsiya-gigiyena pasportini to'ldirish va hududiy markazga topshirish"
+      ],
+      "x": "«Ular uchun doimiy individual dozimetrik nazorat o'tkaziladi, dastlabki va yillik tibbiy ko'rik hamda o'qitish va instruktaj majburiy hisoblanadi.»"
+    },
+    {
+      "q": "Individual doza natijalari necha yil saqlanadi?",
+      "c": "50 yil",
+      "w": [
+        "Uch yil",
+        "Bir yil",
+        "20 yil"
+      ],
+      "x": "«Individual doza natijalari 50 yil saqlanadi, ular doza kartochkasiga yoziladi.»"
+    },
+    {
+      "q": "Individual doza natijalari qayerga yoziladi?",
+      "c": "Doza kartochkasiga",
+      "w": [
+        "Radiatsiya-gigiyena pasportiga",
+        "Radiatsion nazorat bayonnomalariga",
+        "Tekshiruv dalolatnomalariga"
+      ],
+      "x": "«ular doza kartochkasiga yoziladi»"
+    },
+    {
+      "q": "Rentgenologik tekshiruv va rentgenoterapiya qanday hujjatlar bo'lganda o'tkaziladi?",
+      "c": "Sanitariya-epidemiologik xulosa va ionlashtiruvchi nurlanish manbalari bilan faoliyat yuritish litsenziyasi",
+      "w": [
+        "Radiatsiya-gigiyena pasporti va ionlashtiruvchi nurlanish manbalari hisobi bo'yicha doza kartochkasi",
+        "Reja-topshiriq va ionlashtiruvchi nurlanish manbalari bilan ishlovchi xodimlar ro'yxati",
+        "Radiatsion nazorat bayonnomasi va ionlashtiruvchi nurlanish manbalari bilan faoliyat yuritish rejasi"
+      ],
+      "x": "«rentgenologik tekshiruv va rentgenoterapiya faqat sanitariya-epidemiologik xulosa va ionlashtiruvchi nurlanish manbalari bilan faoliyat yuritish litsenziyasi bo'lganda o'tkaziladi»"
+    },
+    {
+      "q": "Qurilish xomashyosi, aholi punktlari va jamoat binolarida nimani aniqlashda tizimli radiatsion nazorat olib boriladi?",
+      "c": "Radon konsentratsiyasini",
+      "w": [
+        "Atmosfera havosini va tuproqni",
+        "Ichimlik suvi manbalarini",
+        "Mineral o'g'itlarni"
+      ],
+      "x": "«Qurilish xomashyosi, aholi punktlari va jamoat binolarida radon konsentratsiyasini aniqlashda tizimli radiatsion nazorat olib boradi.»"
+    },
+    {
+      "q": "Korxonalar radiatsiya-gigiyena pasportini qanday muddatda topshiradi?",
+      "c": "Yillik belgilangan muddatlarda to'ldirib topshiradi",
+      "w": [
+        "Har oyda belgilangan muddatlarda to'ldirib topshiradi",
+        "Uch yilda bir marta to'ldirib topshiradi",
+        "Xulosa muddati o'tgandan keyin to'ldirib topshiradi"
+      ],
+      "x": "«Korxonalar radiatsiya-gigiyena pasportini yillik belgilangan muddatlarda to'ldirib topshiradi»"
+    },
+    {
+      "q": "Bo'lim mudirini kim ishga qabul qiladi?",
+      "c": "Boshqarma boshlig'i ishga qabul qiladi",
+      "w": [
+        "Hududiy markaz boshlig'i ishga qabul qiladi",
+        "Boshqarma boshlig'ining o'rinbosari ishga qabul qiladi",
+        "Milliy referens laboratoriyasi ishga qabul qiladi"
+      ],
+      "x": "«Mudirni boshqarma boshlig'i ishga qabul qiladi»"
+    },
+    {
+      "q": "Qaysi holat jiddiy kamchilik hisoblanadi?",
+      "c": "Muddat o'tgan xulosa, yo'qolgan doza yozuvi yoki dozimetrsiz ishlash",
+      "w": [
+        "Hujjatlarning sanalar bilan yuritilishi va yangilanib turishi",
+        "Xodimlarning tibbiy ko'rikdan o'tkazilishi va o'qitilishi",
+        "Xulosaning uch yildan oshmagan muddatga berilishi"
+      ],
+      "x": "«Muddat o'tgan xulosa, yo'qolgan doza yozuvi yoki dozimetrsiz ishlash jiddiy kamchilik hisoblanadi.»"
+    }
+  ],
+  "017": [
+    {
+      "q": "Rentgen kabineti qaysi asosiy xonalardan iborat bo'ladi?",
+      "c": "Muolaja xonasi, boshqaruv pulti xonasi va fotolaboratoriya",
+      "w": [
+        "Muolaja xonasi, signal xonasi va kasalxona sliv xonasi",
+        "Boshqaruv pulti xonasi, ventilyatsiya xonasi va fotolaboratoriya",
+        "Fotolaboratoriya, muolaja xonasi va dozimetrik o'lchov xonasi"
+      ],
+      "x": "«Rentgen kabineti uchta asosiy xonadan iborat bo'ladi: muolaja xonasi, boshqaruv pulti xonasi va fotolaboratoriya.»"
+    },
+    {
+      "q": "Rentgen kabinetlari potensial xavfi bo'yicha qaysi toifadagi radiatsion obyektlarga kiritiladi?",
+      "c": "To'rtinchi toifadagi radiatsion obyektlarga",
+      "w": [
+        "Birinchi toifadagi radiatsion obyektlarga",
+        "Ikkinchi toifadagi radiatsion obyektlarga",
+        "Uchinchi toifadagi radiatsion obyektlarga"
+      ],
+      "x": "«Rentgenodiagnostika va rentgenoterapiya kabinetlari potensial xavfi bo'yicha to'rtinchi toifadagi radiatsion obyektlarga kiritiladi.»"
+    },
+    {
+      "q": "Muolaja xonasi eshigi yonidagi «Kirilmasin!» signali qachon yonadi?",
+      "c": "Anod kuchlanishi ulanganda avtomatik yonadi",
+      "w": [
+        "Muolaja xonasiga bemor kirganda avtomatik yonadi",
+        "Boshqaruv pulti ulanganda avtomatik yonadi",
+        "Fotolaboratoriyada yoritilganlik pasayganda yonadi"
+      ],
+      "x": "«anod kuchlanishi ulanganda avtomatik yonadigan»"
+    },
+    {
+      "q": "Ko'chma va individual himoya vositalarining texnik holati va himoya samaradorligi qancha muddatda tekshiriladi?",
+      "c": "Kamida ikki yilda bir marta",
+      "w": [
+        "Kamida chorakda bir marta",
+        "Kamida besh yilda bir marta",
+        "Kamida uch yilda bir marta"
+      ],
+      "x": "«Ko'chma va individual himoya vositalarining texnik holati va himoya samaradorligi kamida ikki yilda bir marta tekshiriladi.»"
+    },
+    {
+      "q": "Dozimetrik o'lchovlar anod toki qancha bo'lganda o'tkaziladi?",
+      "c": "Kamida 2 mA bo'lganda",
+      "w": [
+        "Kamida 20 mA bo'lganda",
+        "Kamida 50 mA bo'lganda",
+        "Kamida 150 mA bo'lganda"
+      ],
+      "x": "«anod toki kamida 2 mA bo'lganda»"
+    },
+    {
+      "q": "A toifa xodimlari uchun individual dozimetrik nazorat natijalari qancha muddatda bir marta qayd etiladi?",
+      "c": "Chorakda bir marta",
+      "w": [
+        "Oyiga bir marta",
+        "Yilda bir marta",
+        "Besh yilda bir marta"
+      ],
+      "x": "«o'lchov natijalari chorakda bir marta qayd etiladi»"
+    },
+    {
+      "q": "Xodimlar uchun yillik doza o'rtacha qancha bo'ladi?",
+      "c": "20 millizivert",
+      "w": [
+        "50 millizivert",
+        "1 millizivert",
+        "250 millizivert"
+      ],
+      "x": "«Xodimlar uchun yillik doza o'rtacha 20 millizivert»"
+    },
+    {
+      "q": "Sog'lom shaxslar uchun profilaktik nurlanish yiliga qanchadan oshmaydi?",
+      "c": "1 millizivertdan",
+      "w": [
+        "20 millizivertdan",
+        "50 millizivertdan",
+        "2 millizivertdan"
+      ],
+      "x": "«Sog'lom shaxslar uchun profilaktik nurlanish yiliga 1 millizivertdan oshmaydi»"
+    },
+    {
+      "q": "So'rib oluvchi shkaflar havoni qanday tezlikda almashtirishi kerak?",
+      "c": "Soatiga uch marta",
+      "w": [
+        "Soatiga ikki marta",
+        "Soatiga besh marta",
+        "Soatiga bir marta"
+      ],
+      "x": "«so'rib oluvchi shkaflar soatiga havoni uch marta almashtirishi»"
+    },
+    {
+      "q": "Rentgen kabinetini ishga qabul qilishni kim amalga oshiradi?",
+      "c": "Tegishli komissiya",
+      "w": [
+        "Hududiy markaz",
+        "Dozimetrik laboratoriya",
+        "Radiatsion laboratoriya"
+      ],
+      "x": "«Kabinetni tegishli komissiya qabul qiladi.»"
+    }
+  ],
+  "018": [
+    {
+      "q": "In vivo usulida nima qilinadi?",
+      "c": "Radionuklid bemor organizmiga kiritiladi va uning yurish, to'planish hamda chiqarilishi kuzatiladi",
+      "w": [
+        "Qon, qon zardobi va oshqozon shirasi radioimmun tahlil usullari bilan tekshiriladi",
+        "Radioaktiv zarralar havo va yuzadan radiometr bilan o'lchanib, chiqindi saqlanadi",
+        "Radionuklid yopiq manbadan rentgen trubkasi orqali bemor organizmiga yuboriladi"
+      ],
+      "x": "«in vivo usulida radionuklid bemor organizmiga kiritiladi va uning yurish, to'planish hamda chiqarilishi kuzatiladi»"
+    },
+    {
+      "q": "Ochiq manba yopiq manbadan nimasi bilan farq qiladi?",
+      "c": "Atrof-muhitga ionlashtiruvchi nurlanish ham, radioaktiv zarralar ham tushishi mumkin",
+      "w": [
+        "Atrof-muhitga faqat ionlashtiruvchi nurlanish tushishi mumkin, zarralar tushmaydi",
+        "Radioaktiv zarralar tushishi uchun germetik boks yoki so'rib oluvchi shkaf talab qilinadi",
+        "Ichki nurlanish xavfi tashqi nurlanishdan oldin alohida baholanadi"
+      ],
+      "x": "«Ochiq manbadan atrof-muhitga ionlashtiruvchi nurlanish ham, radioaktiv zarralar ham tushishi mumkin»"
+    },
+    {
+      "q": "Radionuklidlar minimal ahamiyatli faolligiga ko'ra qaysi guruhlarga ajratiladi?",
+      "c": "A, B, V va G guruhlarga",
+      "w": [
+        "A, B va V guruhlarga",
+        "A va B guruhlarga",
+        "B, V va G guruhlarga"
+      ],
+      "x": "«Radionuklidlar minimal ahamiyatli faolligiga ko'ra A, B, V va G guruhlarga ajratiladi.»"
+    },
+    {
+      "q": "Radiometrik nazorat posti qayerda joylashadi?",
+      "c": "Sanitariya o'tkazgichning tarkibida, dush va uy kiyimi garderobi oralig'ida",
+      "w": [
+        "Ishlash xonasi va yuvinish xonasi oralig'ida, binoning alohida qismida",
+        "Binoning ajratilgan qismidagi so'rib oluvchi shkaf yonida",
+        "Radioaktiv chiqindilar vaqtincha saqlanadigan xona yonida"
+      ],
+      "x": "«u sanitariya o'tkazgichning tarkibida, dush va uy kiyimi garderobi oralig'ida joylashadi»"
+    },
+    {
+      "q": "Radioaktiv suyuqlik chiqindilarining kunlik hajmi qancha dan oshsa, maxsus kanalizatsiya zarur bo'ladi?",
+      "c": "200 litrdan oshsa",
+      "w": [
+        "20 litrdan oshsa",
+        "100 litrdan oshsa",
+        "50 litrdan oshsa"
+      ],
+      "x": "«Radioaktiv suyuqlik chiqindilari kunlik hajmi 200 litrdan oshsa, maxsus kanalizatsiya zarur bo'ladi»"
+    },
+    {
+      "q": "Aholi uchun chiqindidan olinadigan doza qancha dan oshmasligi kerak?",
+      "c": "Yiliga 0,2 millizivertdan",
+      "w": [
+        "Yiliga 20 millizivertdan",
+        "Yiliga 50 millizivertdan",
+        "Yiliga 10 millizivertdan"
+      ],
+      "x": "«Aholi uchun chiqindidan olinadigan doza yiliga 0,2 millizivertdan oshmasligi kerak.»"
+    },
+    {
+      "q": "A toifa xodimlari ishga necha yoshdan qabul qilinadi?",
+      "c": "18 yoshdan",
+      "w": [
+        "20 yoshdan",
+        "50 yoshdan",
+        "10 yoshdan"
+      ],
+      "x": "«ishga 18 yoshdan qabul qilinadi»"
+    },
+    {
+      "q": "Ventilyatsiyada havo oqimi qanday yo'naltiriladi?",
+      "c": "Kamroq ifloslangan joydan ko'proq ifloslangan joyga",
+      "w": [
+        "Ko'proq ifloslangan joydan kamroq ifloslangan joyga",
+        "Ishlash xonasidan sanitariya o'tkazgichga",
+        "Radiometrik nazorat postidan so'rib oluvchi shkafga"
+      ],
+      "x": "«havo oqimi kamroq ifloslangan joydan ko'proq ifloslangan joyga yo'naltiriladi»"
+    },
+    {
+      "q": "Xodimda ifloslanish aniqlansa, nima qilinadi?",
+      "c": "U dezaktivatsiya qilinadi",
+      "w": [
+        "U radiometr bilan qayta tekshiriladi",
+        "U dezaktivatsiya qilinmaydi",
+        "Uning kiyimi alohida kirxonada yuviladi"
+      ],
+      "x": "«Ifloslanish aniqlansa, u dezaktivatsiya qilinadi»"
+    },
+    {
+      "q": "Radiodiagnostik laboratoriyada ishlashga ruxsat beruvchi xulosa qancha muddatga amal qiladi?",
+      "c": "Uch yildan oshmagan muddatga",
+      "w": [
+        "Bir yildan oshmagan muddatga",
+        "Besh yildan oshmagan muddatga",
+        "Ikki yildan oshmagan muddatga"
+      ],
+      "x": "«xulosa uch yildan oshmagan muddatga amal qiladi»"
+    }
+  ],
+  "019": [
+    {
+      "q": "Tashqi nurlanish dozasini pasaytirish qaysi tamoyillarga asoslanadi?",
+      "c": "Faollik, vaqt, masofa va ekran bilan himoya tamoyillariga",
+      "w": [
+        "Faollik, vaqt, anod kuchlanishi va filtr bilan himoya tamoyillariga",
+        "Vaqt, masofa, diafragma va dozimetr bilan himoya tamoyillariga",
+        "Faollik, masofa, ventilyatsiya va ekran bilan himoya tamoyillariga"
+      ],
+      "x": "«Tashqi nurlanish dozasini pasaytirish faollik, vaqt, masofa va ekran bilan himoya tamoyillariga asoslanadi»"
+    },
+    {
+      "q": "Manbadan ishchigacha masofa ikki baravar ko'paysa, nurlanish miqdori qanday o'zgaradi?",
+      "c": "Nurlanish miqdori to'rt marta kamayadi",
+      "w": [
+        "Nurlanish miqdori ikki marta kamayadi",
+        "Nurlanish miqdori to'rt marta ortadi",
+        "Nurlanish miqdori o'zgarmaydi"
+      ],
+      "x": "«manbadan ishchigacha masofa ikki baravar ko'paysa, nurlanish miqdori to'rt marta kamayadi»"
+    },
+    {
+      "q": "Statsionar rentgenoskopiyada fokus-teri masofasi necha santimetrdan kam bo'lmasligi kerak?",
+      "c": "30 santimetrdan",
+      "w": [
+        "20 santimetrdan",
+        "45 santimetrdan",
+        "100 santimetrdan"
+      ],
+      "x": "«statsionar rentgenoskopiyada 30, statsionar snimka joylarida 45 santimetrdan kam bo'lmaydi»"
+    },
+    {
+      "q": "Himoya blokidan 1 metr masofada doza quvvati qancha dan oshmasligi kerak?",
+      "c": "20 mikrogreyga soatdan",
+      "w": [
+        "2 mikrogreyga soatdan",
+        "10 mikrogreyga soatdan",
+        "45 mikrogreyga soatdan"
+      ],
+      "x": "«Himoya blokidan 1 metr masofada doza quvvati 20 mikrogreyga soatdan»"
+    },
+    {
+      "q": "Beta nurlaridan himoya uchun qanday materiallar qo'llanadi?",
+      "c": "Alyuminiy, plastmassa, organik shisha",
+      "w": [
+        "Qo'rg'oshin, qo'rg'oshinli shisha yoki rezina",
+        "Temir, g'isht, beton va suv",
+        "Ko'p qavatli himoya materiallari"
+      ],
+      "x": "«alyuminiy, plastmassa, organik shisha kabi yengil materiallar»"
+    },
+    {
+      "q": "A toifa xodimlari uchun yillik effektiv doza bitta yilda qanchadan oshmasligi kerak?",
+      "c": "50 millizivertdan",
+      "w": [
+        "30 millizivertdan",
+        "1 millizivertdan",
+        "45 millizivertdan"
+      ],
+      "x": "«bitta yilda 50 millizivertdan oshmasligi kerak»"
+    },
+    {
+      "q": "Faollik bilan himoyalanish nimani bildiradi?",
+      "c": "Ishni ish joyida eng kichik faollik bilan olib borishni",
+      "w": [
+        "Ishlash vaqtini qisqartirishni",
+        "Ish joyidagi manbagacha masofani ko'paytirishni",
+        "Turli qalinlik va materialdan yasalgan ekranlarni qo'llashni"
+      ],
+      "x": "«Faollik bilan himoyalanish ishni ish joyida eng kichik faollik bilan olib borishni bildiradi.»"
+    },
+    {
+      "q": "Masofa bilan himoya nimani o'z ichiga oladi?",
+      "c": "Masofaviy boshqaruv va manipulyatorlarni qo'llashni",
+      "w": [
+        "Nurlanish maydonini eng kichik qilishni",
+        "Nurlanish manbalarini nofaol holatda saqlashni",
+        "Qo'rg'oshinli fartuk va qo'lqop kiyishni"
+      ],
+      "x": "«Masofa bilan himoya masofaviy boshqaruv va manipulyatorlarni qo'llashni o'z ichiga oladi.»"
+    },
+    {
+      "q": "Sog'lom shaxslar uchun profilaktik tekshiruvlarning yillik chegarasi qancha?",
+      "c": "1 millizivert",
+      "w": [
+        "2 millizivert",
+        "10 millizivert",
+        "25 millizivert"
+      ],
+      "x": "«Sog'lom shaxslar uchun profilaktik tekshiruvlarning yillik chegarasi 1 millizivert»"
+    },
+    {
+      "q": "Chegaradan oshgan doza holatlari kimga xabar qilinadi?",
+      "c": "Hududiy markazga",
+      "w": [
+        "Yuqori tashkilotga",
+        "Tashkilot rahbariga",
+        "Rentgenlaborantga"
+      ],
+      "x": "«Chegaradan oshgan holatlar hududiy markazga xabar qilinadi.»"
+    }
+  ],
+  "020": [
+    {
+      "q": "Himoya vositalari qanday turlarga bo'linadi?",
+      "c": "Statsionar, ko'chma va individual turlarga",
+      "w": [
+        "Statsionar, ko'chma va dozimetrik turlarga",
+        "Individual, signalizatsion va statsionar turlarga",
+        "Ko'chma, radiometrik va individual turlarga"
+      ],
+      "x": "«Himoya vositalari statsionar, ko'chma va individual turlarga bo'linadi.»"
+    },
+    {
+      "q": "Individual himoya vositalariga nimalar kiradi?",
+      "c": "Fartuk, qo'lqop, ko'zoynak, yoqa va boshqa shaxsiy himoya buyumlari",
+      "w": [
+        "Devor, shift, pol, himoya eshigi, to'siq va ekranlar",
+        "Ekran, pardalar va himoya ekranlari",
+        "Qurilish konstruksiyalari, konteyner, eshik, deraza va pol"
+      ],
+      "x": "«individual vositalarga fartuk, qo'lqop, ko'zoynak, yoqa va boshqa shaxsiy himoya buyumlari kiradi»"
+    },
+    {
+      "q": "Yopiq manba nofaol holatda qayerda turishi kerak?",
+      "c": "Himoya qurilmalarida turishi kerak",
+      "w": [
+        "Omborxonaning xarita-sxemasida turishi kerak",
+        "Xulosada nomi bor xonada turishi kerak",
+        "Himoya bloki sirtida turishi kerak"
+      ],
+      "x": "«nofaol holatda himoya qurilmalarida turishi kerak»"
+    },
+    {
+      "q": "Ko'chma va individual himoya vositalarining texnik holati qanday davriylikda tekshiriladi?",
+      "c": "Ikki yilda kamida bir marta",
+      "w": [
+        "Besh yilda kamida bir marta",
+        "Uch yilda kamida bir marta",
+        "Yiliga kamida bir marta"
+      ],
+      "x": "«kamida ikki yilda bir marta tekshiriladi»"
+    },
+    {
+      "q": "Bolani yoki og'ir bemorni ushlab turishga kimlar jalb etilmaydi?",
+      "c": "18 yoshdan kichik va homilador shaxslar",
+      "w": [
+        "18 yoshdan katta va homilador shaxslar",
+        "Instruktaj o'tgan qarindoshlar",
+        "Himoya vositalari bilan ta'minlangan qarindoshlar"
+      ],
+      "x": "«Bolani yoki og'ir bemorni ushlab turishga 18 yoshdan kichik va homilador shaxslar jalb etilmaydi.»"
+    },
+    {
+      "q": "Qanday fartuk va qo'lqop yaroqsiz deb topiladi?",
+      "c": "Nuqsonli, yirtilgan yoki himoya qatlami buzilgan",
+      "w": [
+        "Sinov natijasi bayonnomada aniq ko'rsatiladi",
+        "Ikki yilda bir marta tekshirilgan va sozligi aniqlangan",
+        "Himoya qatlami butun va muddati o'tmagan"
+      ],
+      "x": "«Nuqsonli, yirtilgan yoki himoya qatlami buzilgan fartuk va qo'lqop yaroqsiz deb topiladi.»"
+    },
+    {
+      "q": "Signal yoki blokirovkaning ishlamasligi tekshiruvda qanday baholanadi?",
+      "c": "Jiddiy kamchilik sanaladi",
+      "w": [
+        "Yaroqsiz vosita deb topiladi",
+        "Rejadan tashqari nazorat sababi hisoblanadi",
+        "Bayonnomada alohida bandda yoziladi"
+      ],
+      "x": "«Signal yoki blokirovkaning ishlamasligi tekshiruvda jiddiy kamchilik sanaladi»"
+    },
+    {
+      "q": "Hisob bo'yicha yillik inventarizatsiyani kim o'tkazadi?",
+      "c": "Komissiya tomonidan o'tkaziladi",
+      "w": [
+        "Mas'ul shaxs tomonidan o'tkaziladi",
+        "Boshqarma boshlig'i tomonidan o'tkaziladi",
+        "Sanitariya vrachi tomonidan o'tkaziladi"
+      ],
+      "x": "«yillik inventarizatsiya komissiya tomonidan o'tkaziladi»"
+    },
+    {
+      "q": "Radiatsion xavfsizlik bo'yicha o'qish qanday davriylikda o'tkaziladi?",
+      "c": "Besh yilda bir marta",
+      "w": [
+        "Ikki yilda bir marta",
+        "Uch yilda bir marta",
+        "Yiliga kamida bir marta"
+      ],
+      "x": "«Radiatsion xavfsizlik bo'yicha o'qish besh yilda bir marta o'tkaziladi»"
+    },
+    {
+      "q": "Aniqlangan kamchiliklar bo'yicha nima rasmiylashtiriladi?",
+      "c": "Reja-topshiriq rasmiylashtiriladi va sog'lomlashtirish choralari ishlab chiqiladi",
+      "w": [
+        "Yangi xulosa rasmiylashtiriladi va foydalanish muddati tugagan vositalar ko'mishga topshiriladi",
+        "Radiometrik bayonnoma rasmiylashtiriladi va ekranlar texnik pasportga kiritiladi",
+        "Dalolatnoma rasmiylashtiriladi va xodimlar qayta o'qitiladi"
+      ],
+      "x": "«Aniqlangan kamchiliklar bo'yicha reja-topshiriq rasmiylashtiriladi va sog'lomlashtirish choralari ishlab chiqiladi»"
+    }
+  ]
+}

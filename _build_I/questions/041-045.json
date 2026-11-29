@@ -1,0 +1,512 @@
+{
+  "041": [
+    {
+      "q": "Shahar va qishloq aholisi uchun huquqiy tizim haqida qaysi gap to'g'ri?",
+      "c": "Alohida huquqiy tizim yo'q, farq tibbiy yordam ko'rsatish shartlarida",
+      "w": [
+        "Qishloq aholisi uchun alohida huquqiy tizim joriy etilgan",
+        "Shahar aholisi uchun alohida huquqiy tizim tasdiqlangan",
+        "Farq tibbiy yordam tamoyillarida, shartlarida emas"
+      ],
+      "x": "«Shahar va qishloq aholisi uchun alohida huquqiy tizim yo'q: farq tibbiy yordam ko'rsatish shartlarida, ya'ni masofa, aholi soni va chekka hudud holatida namoyon bo'ladi.»"
+    },
+    {
+      "q": "Bir tibbiyot brigadasiga odatda necha kishi biriktiriladi?",
+      "c": "3000 kishi",
+      "w": [
+        "1700 kishi",
+        "12000 kishi",
+        "51000 kishi"
+      ],
+      "x": "«Bir tibbiyot brigadasiga odatda 3000 kishi biriktiriladi, zarur bo'lsa ko'proq, 2030-yilgacha strategik maqsad esa brigadaga ko'pi bilan 1700 kishi.»"
+    },
+    {
+      "q": "Biriktirilgan aholi 3001-12000 kishi bo'lsa, qanday muassasa tashkil etiladi?",
+      "c": "1-tipdagi oilaviy poliklinika",
+      "w": [
+        "2-tipdagi oilaviy poliklinika",
+        "Oilaviy poliklinikaning filiali",
+        "Tuman markaziy ko'p tarmoqli poliklinikasi"
+      ],
+      "x": "«Biriktirilgan aholiga qarab 3000 kishigacha bo'lsa oilaviy poliklinikaning filiali, 3001-12000 kishi bo'lsa 1-tipdagi, 12001-51000 kishi bo'lsa 2-tipdagi oilaviy poliklinika tashkil etiladi.»"
+    },
+    {
+      "q": "Sayyor tibbiy xizmat qaysi aholi uchun yo'lga qo'yiladi?",
+      "c": "Birlamchi yordam muassasasidan 10 kilometrdan uzoq yashovchi aholi",
+      "w": [
+        "Brigadaga normadan 10 foizdan ortiq biriktirilgan aholi",
+        "18-40 yoshdagi profilaktik ko'rikdan o'tuvchi aholi",
+        "Chekka hududda biriktirilgan 3000 dan kam aholi"
+      ],
+      "x": "«Birlamchi yordam muassasasidan 10 kilometrdan uzoq mahalla fuqarolar yig'inlarida yashovchi aholi uchun sayyor tibbiy xizmat yo'lga qo'yiladi.»"
+    },
+    {
+      "q": "Sayyor xizmatdagi xodimlarga qancha miqdorda ustama beriladi?",
+      "c": "Oylik maoshning yoki bazaviy stavkaning 50 foizi miqdorida",
+      "w": [
+        "Eng kam mehnat haqining 0,3 foizi miqdorida",
+        "Eng kam mehnat haqining 0,5 foizi miqdorida",
+        "Oylik maoshning yoki bazaviy stavkaning 85 foizi miqdorida"
+      ],
+      "x": "«Sayyor xizmatdagi xodimlarga oylik maoshning yoki bazaviy stavkaning 50 foizi miqdorida ustama beriladi, shu tariqa uzoq joylardagi aholi ham tibbiy ko'rikdan o'ta oladi.»"
+    },
+    {
+      "q": "Tuman markaziy ko'p tarmoqli poliklinikalari nimaga aylanadi?",
+      "c": "Markaziy shifoxonalarning maslahat-diagnostika bo'linmalariga",
+      "w": [
+        "2-tipdagi oilaviy poliklinikalarning filiallariga",
+        "Mahalla tibbiyot punktlarining maslahat bo'linmalariga",
+        "Sayyor tibbiy xizmatning diagnostika bo'linmalariga"
+      ],
+      "x": "«Tuman markaziy ko'p tarmoqli poliklinikalari esa markaziy shifoxonalarning maslahat-diagnostika bo'linmalariga aylanadi va ularga aholi biriktirilmaydi.»"
+    },
+    {
+      "q": "Yangi modelda oilaviy shifokorning tibbiy yordamdagi ulushi necha foizga yetkaziladi?",
+      "c": "70 foizga",
+      "w": [
+        "85 foizga",
+        "50 foizga",
+        "30 foizga"
+      ],
+      "x": "«oilaviy shifokorning tibbiy yordamdagi ulushini 70 foizga yetkazish, xodimlar ish yukini kamaytirish, aholining qoniqish darajasini 85 foizdan oshirish va rag'batlantirish tizimini joriy etishdir.»"
+    },
+    {
+      "q": "Qishloq shifokori dasturi qaysi sanadan joriy etilgan?",
+      "c": "2022-yil 1-iyuldan",
+      "w": [
+        "2025-yil 1-iyuldan",
+        "2030-yil 1-iyuldan",
+        "2022-yil 25-iyuldan"
+      ],
+      "x": "«Qaror 2022-yil 1-iyuldan Qishloq shifokori dasturini joriy etdi, unga ko'ra olis va chekka hududlar shifokorlari oylik ish haqiga qo'shimcha ustama oladi.»"
+    },
+    {
+      "q": "Olis va chekka hududlarda uzluksiz uch yil ishlagan shifokorlarga qanday imtiyoz beriladi?",
+      "c": "Klinik ordinaturaga test sinovisiz qabul qilinadi",
+      "w": [
+        "Sayyor xizmatga test sinovisiz o'tkaziladi",
+        "Eng kam mehnat haqining 0,5 foizi miqdorida ustama oladi",
+        "Uy-joy qiymatining barcha qismi mahalliy byudjetdan qoplanadi"
+      ],
+      "x": "«Bu hududlarda uzluksiz uch yil ishlagan shifokorlar klinik ordinaturaga test sinovisiz qabul qilinadi, shifokorlar ipoteka bilan uy sotib olganda uy-joy qiymatining bir qismi mahalliy byudjetdan qoplanadi.»"
+    },
+    {
+      "q": "Yangi modelda stomatologiya qanday yo'lga qo'yiladi?",
+      "c": "Autsorsing asosida",
+      "w": [
+        "Mahalla tibbiyot punktlari tarkibida",
+        "Shoshilinch yordam tarkibida",
+        "Sayyor xizmat tarkibida"
+      ],
+      "x": "«Oilaviy poliklinika tarkibiga oilaviy shifokor, pediatr, akusher-ginekolog va tashxis xizmati mutaxassislari kiradi, stomatologiya autsorsing asosida yo'lga qo'yiladi.»"
+    }
+  ],
+  "042": [
+    {
+      "q": "Ishga kirishda va ish davomida ko'rikdan o'tuvchi kasblar ro'yxatini kim tasdiqlaydi?",
+      "c": "Sog'liqni saqlash vazirligi",
+      "w": [
+        "Ish beruvchi",
+        "Kasaba uyushmasi qo'mitasi",
+        "Hududiy markaz"
+      ],
+      "x": "«keyinchalik vaqti-vaqti bilan ko'rikdan o'tadi, ularning ro'yxatini Sog'liqni saqlash vazirligi tasdiqlaydi.»"
+    },
+    {
+      "q": "Ko'rikdan o'tmaganlarni ishga qo'yish oqibatlari uchun kim javobgar bo'ladi?",
+      "c": "Ish beruvchi",
+      "w": [
+        "Tibbiy komissiya raisi",
+        "Hududiy markaz rahbari",
+        "Ko'rikni o'tkazuvchi muassasa rahbari"
+      ],
+      "x": "«Ish beruvchi xodimlarning o'z vaqtida ko'rikdan o'tishi uchun va ko'rikdan o'tmaganlarni ishga qo'yish oqibatlari uchun javobgar bo'ladi.»"
+    },
+    {
+      "q": "Ish beruvchi shart xodimlarning lavozim bo'yicha kontingentini qachongacha aniqlaydi?",
+      "c": "Har yili 1-dekabrgacha",
+      "w": [
+        "Har yili ko'rikdan keyin",
+        "Har yili tibbiy komissiya tuzilgach",
+        "Har yili xodimlar ro'yxati tuzilgach"
+      ],
+      "x": "«Ish beruvchi har yili 1-dekabrgacha hududiy markaz va kasaba uyushmasi qo'mitasi bilan ko'rikdan o'tishi shart xodimlarning lavozim bo'yicha kontingentini aniqlaydi va dalolatnoma tuzadi.»"
+    },
+    {
+      "q": "Tibbiy komissiya raisi kim bo'ladi?",
+      "c": "Kasb kasalliklari bo'yicha tayyorgarlikdan o'tgan vrach",
+      "w": [
+        "Dermatovenerolog tayyorgarligidan o'tgan vrach",
+        "Psixiatr tayyorgarligidan o'tgan vrach",
+        "Akusher-ginekolog tayyorgarligidan o'tgan vrach"
+      ],
+      "x": "«raisi esa kasb kasalliklari yoki profpatologiya bo'yicha tayyorgarlikdan o'tgan vrach bo'ladi.»"
+    },
+    {
+      "q": "Jarrohlik profilidagi statsionarlar xodimlari ko'rikdan qanday davriylikda o'tadi?",
+      "c": "Yilda ikki marta",
+      "w": [
+        "Yilda bir marta",
+        "Yilda uch marta",
+        "Yilda to'rt marta"
+      ],
+      "x": "«Jarrohlik profilidagi statsionarlar, jarrohlik, travmatologik va bog'lash kabinetlari xodimlari, stomatologlar va markaziy zararsizlantirish bo'linmalari xodimlari yilda ikki marta ginekolog, terapevt, stomatolog va otolaringolog ko'rigidan o'tadi.»"
+    },
+    {
+      "q": "Davriy ko'rikda dermatovenerolog ko'rigi qachon o'tkaziladi?",
+      "c": "Terapevt ko'rsatma bergandagina",
+      "w": [
+        "Akusher-ginekolog ko'rsatma bergandagina",
+        "Infeksionist ko'rsatma bergandagina",
+        "Hududiy markaz ko'rsatma bergandagina"
+      ],
+      "x": "«Dermatovenerolog ko'rigi dastlabki ko'rikda majburiy, davriy ko'rikda faqat terapevt ko'rsatma bergandagina o'tkaziladi.»"
+    },
+    {
+      "q": "Oshxona xodimlariga qaysi tekshiruvlar tayinlanadi?",
+      "c": "Ichak infeksiyalari uchun najas tahlili, RW va gonokokkka tekshiruv",
+      "w": [
+        "Flyuorografiya, gepatit B yuzaki antigeni va OIV uchun qon tekshiruvi",
+        "Stafilokokk tashuvchiligiga tekshiruv va tishlar holatini ko'rish",
+        "Gelmintlar tahlili, gepatit C uchun qon tekshiruvi va flyuorografiya"
+      ],
+      "x": "«Ularga ichak infeksiyalari uchun najas tahlili, RW va gonokokkka tekshiruv ham tayinlanadi.»"
+    },
+    {
+      "q": "Tug'ruq xodimlari epidemiologik ko'rsatma bo'lsa nimaga tekshiriladi?",
+      "c": "Stafilokokk tashuvchiligiga",
+      "w": [
+        "Gonokokk tashuvchiligiga",
+        "Gepatit B yuzaki antigeniga",
+        "Ichak infeksiyalariga"
+      ],
+      "x": "«Epidemiologik ko'rsatma bo'lsa stafilokokk tashuvchiligiga tekshirish o'tkaziladi, chunki bu xodimlar chaqaloqlar va operatsiya bemorlari bilan yaqin aloqada bo'ladi.»"
+    },
+    {
+      "q": "Davriy ko'rikda D2 guruhiga kimlar ajratiladi?",
+      "c": "Kasb kasalligi xavfi yuqori bo'lganlar",
+      "w": [
+        "Zararli ta'sir belgilari bo'lmaganlar",
+        "Kasb kasalligi aniqlanganlar",
+        "Ko'rikdan bosh tortgan xodimlar"
+      ],
+      "x": "«Davriy ko'rikda xodimlar D1, D2 va D3 guruhlariga ajratiladi: zararli ta'sir belgilari bo'lmaganlar, kasb kasalligi xavfi yuqori bo'lganlar va kasb kasalligi aniqlanganlar.»"
+    },
+    {
+      "q": "Ishga yaroqsiz deb topilgan xodim xulosasining nusxasi necha kun ichida tashkilotga yuboriladi?",
+      "c": "Uch kun ichida",
+      "w": [
+        "To'rt kun ichida",
+        "Ikki kun ichida",
+        "Bir kun ichida"
+      ],
+      "x": "«unga tibbiy-maslahat komissiyasining xulosasi beriladi va uning nusxasi uch kun ichida tashkilotga yuboriladi.»"
+    }
+  ],
+  "043": [
+    {
+      "q": "Kommunal gigiyena nimani o'rganadi?",
+      "c": "Aholi yashaydigan muhitning inson salomatligiga ta'sirini",
+      "w": [
+        "Ishlab chiqarish sharoitining xodim salomatligiga ta'sirini",
+        "Oziq-ovqatning inson salomatligiga ta'sirini",
+        "O'sayotgan organizmning muhit omillariga moslashuvini"
+      ],
+      "x": "«Kommunal gigiyena aholi yashaydigan muhitning, ya'ni ichimlik suvi, atmosfera havosi, tuproq, turar joylar, aholi punktlari va davolash-profilaktika muassasalarining inson salomatligiga ta'sirini o'rganadigan gigiyena bo'limi.»"
+    },
+    {
+      "q": "Gigiyena qaysi masalani o'rganadigan fan?",
+      "c": "Tashqi muhit omillarining inson salomatligiga ta'sirini",
+      "w": [
+        "Tirik organizmning atrof-muhit bilan o'zaro munosabatini",
+        "Aholi punktlarini rejalashtirish va qurishning gigiyenik talablarini",
+        "Ishlab chiqarish sharoitining xodim salomatligiga ta'sirini"
+      ],
+      "x": "«Gigiyena tashqi muhit omillarining inson salomatligiga ta'sirini o'rganadigan fan bo'lib»"
+    },
+    {
+      "q": "Mehnat gigiyenasi nimani tekshiradi?",
+      "c": "Ishlab chiqarish sharoitini",
+      "w": [
+        "Oziq-ovqatni",
+        "O'sayotgan organizmni",
+        "Nurlanishni"
+      ],
+      "x": "«Mehnat gigiyenasi ishlab chiqarish sharoitini, ovqatlanish gigiyenasi oziq-ovqatni, bolalar va o'smirlar gigiyenasi o'sayotgan organizmni, radiatsion gigiyena nurlanishni tekshiradi.»"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri kommunal gigiyena bo'limlariga kiradi?",
+      "c": "Atmosfera havosi gigiyenasi",
+      "w": [
+        "Mehnat gigiyenasi",
+        "Radiatsion gigiyena",
+        "Ovqatlanish gigiyenasi"
+      ],
+      "x": "«tuproq gigiyenasi va aholi yashash joylarini sanitariya tozalash, atmosfera havosi gigiyenasi, turar joy va jamoat binolari»"
+    },
+    {
+      "q": "Kommunal gigiyenaning asosiy maqsadi nima?",
+      "c": "Aholining yashash muhitini inson salomatligi uchun xavfsiz va qulay qilish",
+      "w": [
+        "Muhit omillarining foydali ta'sirini kamaytirib, salbiy ta'sirini kuchaytirish",
+        "Tashqi muhitni ifloslanishdan muhofaza qilish bo'yicha dalolatnoma tuzish",
+        "Gigiyenik me'yorlarni laboratoriya usuli bilan asoslab berish"
+      ],
+      "x": "«Kommunal gigiyenaning asosiy maqsadi aholining yashash muhitini inson salomatligi uchun xavfsiz va qulay qilish, ya'ni muhit omillarining salbiy ta'sirini bartaraf etish yoki kamaytirish, foydali ta'sirini esa kuchaytirishdir.»"
+    },
+    {
+      "q": "Gigiyenik me'yorlash nima?",
+      "c": "Muhit omillarining inson salomatligi uchun xavfsiz chegarasini aniqlash",
+      "w": [
+        "Sanitariya qoidalarini tasdiqlash va ularni xodimlarga yetkazish",
+        "Zararli moddalar miqdorini laboratoriyada o'lchab dalolatnoma tuzish",
+        "Suv, havo va tuproq namunalarini olib, ularni saqlash"
+      ],
+      "x": "«Gigiyenik me'yorlash muhit omillarining, masalan havo, suv va tuproqdagi zararli moddalar miqdorining, inson salomatligi uchun xavfsiz chegarasini aniqlash demak.»"
+    },
+    {
+      "q": "Sanitariya qoidalari va normalarini kim tasdiqlaydi?",
+      "c": "Bosh davlat sanitariya vrachi",
+      "w": [
+        "Sanitariya-epidemiologiya xizmati organlari",
+        "Davlat organlari va korxonalar rahbarlari",
+        "Sanitariya vrachi yordamchisi"
+      ],
+      "x": "«Sanitariya qoidalari va normalarini Bosh davlat sanitariya vrachi tasdiqlaydi, ular barcha davlat organlari, korxonalar va fuqarolar uchun majburiy.»"
+    },
+    {
+      "q": "Tajriba usuli nimaga imkon beradi?",
+      "c": "Omillarning ehtimol tutilgan zararli ta'sirini laboratoriyada baholashga",
+      "w": [
+        "A'zo va tizimlarning vazifaviy holatini tekshirishga",
+        "Profilaktik tibbiy ko'riklar o'tkazishga",
+        "Tashqi muhitning salomatlikka ta'sirini statistik aniqlashga"
+      ],
+      "x": "«Tajriba usuli omillarning organizmga ehtimol tutilgan zararli ta'sirini laboratoriyada baholashga, fiziologik usul a'zo va tizimlarning vazifaviy holatini tekshirishga, klinik usul profilaktik tibbiy ko'riklar o'tkazishga imkon beradi.»"
+    },
+    {
+      "q": "Ogohlantiruvchi sanitariya nazorati nima bilan yakunlanadi?",
+      "c": "Muassasalarni qabul qilib olish",
+      "w": [
+        "Muassasalarning ishlab turgan vaqtidagi holatini tekshirish",
+        "Laboratoriya natijalarini me'yorlar bilan solishtirish",
+        "Aholini sanitariya jihatdan o'qitish"
+      ],
+      "x": "«Ogohlantiruvchi nazorat muassasalarni loyihalash va qurish jarayonida gigiyena me'yorlariga rioya qilinishini tekshirib, ularni qabul qilib olish bilan yakunlanadi»"
+    },
+    {
+      "q": "Joriy sanitariya nazorati nimadan iborat?",
+      "c": "Muassasalarning ishlab turgan vaqtidagi sanitariya holatini muntazam tekshirishdan",
+      "w": [
+        "Muassasalarni loyihalash va qurish jarayonida me'yorlarga rioya qilinishini tekshirishdan",
+        "Muhit omillarining gigiyenik me'yorlarini asoslab berishdan",
+        "Aholi salomatligi bilan muhit holati o'rtasidagi bog'liqlikni tahlil qilishdan"
+      ],
+      "x": "«joriy nazorat esa muassasalarning ishlab turgan vaqtidagi sanitariya holatini muntazam tekshirishdan iborat.»"
+    }
+  ],
+  "044": [
+    {
+      "q": "Aholi guruhlarining o'rtacha umri, o'limi va kasallanishini yillar bo'yicha solishtirish qaysi usulda o'rganiladi?",
+      "c": "Dinamik qatorlar usulida",
+      "w": [
+        "Standartlash usulida",
+        "Grafik tasvir usulida",
+        "Qatorni tekislash usulida"
+      ],
+      "x": "«Aholining alohida guruhlarida o'rtacha umr, o'lim, kasallanish va jismoniy rivojlanishni yillar bo'yicha solishtirish uchun asosan dinamik qatorlar usuli qo'llanadi.»"
+    },
+    {
+      "q": "Standartlash usuli nima uchun qo'llanadi?",
+      "c": "Ko'rsatkichlarning tarkib jihatidan farqini bartaraf etish",
+      "w": [
+        "Natijani ko'rgazmali qilib, grafikda tasvirlash",
+        "Tasodifiy tebranishlarni kamaytirib, asosiy qonuniyatni ko'rsatish",
+        "Dinamik qatorning darajasini hisoblab, yiriklashish tempini aniqlash"
+      ],
+      "x": "«Ko'rsatkichlarning tarkib jihatidan farqini bartaraf etish uchun esa standartlash usulidan, natijani ko'rgazmali qilish uchun grafik tasvirdan foydalaniladi.»"
+    },
+    {
+      "q": "Dinamik qator deb nimaga aytiladi?",
+      "c": "Bir turdagi, solishtiriladigan va hodisaning vaqt davomida o'zgarishini ifodalovchi qiymatlar qatori",
+      "w": [
+        "Hodisani aniq sanada, masalan 1-yanvarda, ifodalovchi qiymatlardan iborat qator",
+        "Tarkibi bir xil bo'lgan guruhlarning standart ko'rsatkichlaridan iborat qator",
+        "Bir necha yonma-yon davr yig'indisidan hisoblangan o'rtacha arifmetik qiymatlardan iborat qator"
+      ],
+      "x": "«Bir turdagi, bir-biriga solishtiriladigan va hodisaning ma'lum vaqt davomida o'zgarishini ifodalovchi qiymatlardan iborat qator dinamik qator deyiladi, qatorning har bir qiymati uning darajasi deb ataladi.»"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri lahzalik qatorga misol bo'ladi?",
+      "c": "Shifoxonalardagi o'rinlar soni",
+      "w": [
+        "Tug'ilish soni yil davomida",
+        "Chorak davomida kasallanish soni",
+        "Oy mobaynida shikastlanish soni"
+      ],
+      "x": "«Lahzalik qator hodisani aniq sanada, masalan 1-yanvarda, ko'rsatadi: shifoxonalardagi o'rinlar soni, vrachlar va hamshiralar soni shunday qatorga misol bo'ladi.»"
+    },
+    {
+      "q": "Yiriklashish tempi nima?",
+      "c": "Kelgusi yil ko'rsatkichining o'tgan yilga foizdagi nisbati",
+      "w": [
+        "Joriy yil bilan o'tgan yil ko'rsatkichlari ayirmasi",
+        "Mutlaq o'sishning o'tgan yilga foizdagi nisbati",
+        "Bir qiymat 100 deb olinib, boshqalarining unga nisbati"
+      ],
+      "x": "«Mutlaq o'sish joriy yil bilan o'tgan yil ko'rsatkichlari ayirmasi, yiriklashish tempi kelgusi yil ko'rsatkichining o'tgan yilga foizdagi nisbati, o'sish tempi esa mutlaq o'sishning o'tgan yilga foizdagi nisbatidir.»"
+    },
+    {
+      "q": "Yaqqollik ko'rsatkichida bir qiymat nechaga teng deb olinadi?",
+      "c": "100 deb olinadi",
+      "w": [
+        "1000 deb olinadi",
+        "10000 deb olinadi",
+        "50 deb olinadi"
+      ],
+      "x": "«Yaqqollik ko'rsatkichida bir qiymat 100 deb olinadi, boshqalari unga nisbatan hisoblanadi.»"
+    },
+    {
+      "q": "O'zgaruvchan o'rtacha usulida qatorni tekislash qanday bajariladi?",
+      "c": "Har bir qiymat o'zi va qo'shni ikki qiymatning o'rtacha arifmetik qiymati bilan almashtiriladi",
+      "w": [
+        "Yonma-yon davrlar yig'indisiga asosan har bir yiriklashgan davr uchun o'rtacha hisoblanadi",
+        "Angina holatlarining oylik soni choraklar bo'yicha yonma-yon qo'shiladi",
+        "Har bir guruh bo'yicha intensiv ko'rsatkichlar hisoblanib, standart tanlanadi"
+      ],
+      "x": "«O'zgaruvchan o'rtacha usulida har bir qiymat o'zi va unga qo'shni ikki qiymatning o'rtacha arifmetik qiymati bilan almashtiriladi, shu tariqa tasodifiy tebranishlar kamayadi va asosiy qonuniyat ko'rinadi.»"
+    },
+    {
+      "q": "Standartlashning to'g'ri usuli necha bosqichdan iborat?",
+      "c": "To'rt bosqichdan",
+      "w": [
+        "Uch bosqichdan",
+        "Besh bosqichdan",
+        "Ikki bosqichdan"
+      ],
+      "x": "«To'g'ri usul to'rt bosqichdan iborat: har bir guruh bo'yicha intensiv ko'rsatkichlarni hisoblash, standartni tanlash, standartga nisbatan kutilgan holatlar sonini topish va standart ko'rsatkichlarni hisoblash.»"
+    },
+    {
+      "q": "Bir yoshgacha bolalar o'limi oddiy usulda qanday hisoblanadi?",
+      "c": "Joriy yilda bir yoshgacha o'lganlar sonini 1000 ga ko'paytirib, tirik tug'ilganlar soniga bo'lish",
+      "w": [
+        "Joriy yilda o'lganlar sonini 1000 ga ko'paytirib, joriy yilda tug'ilganlarning 2/3 qismi va o'tgan yilda tug'ilganlarning 1/3 qismi yig'indisiga bo'lish",
+        "Joriy yilda tirik tug'ilganlar sonini 1000 ga ko'paytirib, bir yoshgacha o'lganlar soniga bo'lish",
+        "Bir yoshgacha o'lganlar sonini tirik tug'ilganlar soniga bo'lib, 100 ga ko'paytirish"
+      ],
+      "x": "«U joriy yilda bir yoshgacha o'lgan bolalar sonini 1000 ga ko'paytirib, joriy yilda tirik tug'ilganlar soniga bo'lish bilan hisoblanadi.»"
+    },
+    {
+      "q": "Chiziqli diagramma nimani ifodalaydi?",
+      "c": "Ko'rsatkichning vaqt bo'yicha dinamikasini",
+      "w": [
+        "Turli davr yoki hududlardagi qiymatlar farqini",
+        "Tarkibni ifodalashni",
+        "Mavsumiy o'zgarishni tasvirlashni"
+      ],
+      "x": "«chiziqli diagramma ko'rsatkichning vaqt bo'yicha o'zgarishini, ya'ni dinamikasini, ko'rsatadi, ustunli diagramma turli davr yoki hududlardagi qiymatlarni solishtiradi»"
+    }
+  ],
+  "045": [
+    {
+      "q": "Profilaktika nima?",
+      "c": "Odamlar salomatligini saqlash va mustahkamlashga yo'naltirilgan davlat, jamoat va tibbiy tadbirlarning keng tizimi",
+      "w": [
+        "Bemorlarni davolash va qaytalanishini nazorat qilishga yo'naltirilgan davlat va tibbiy tadbirlar tizimi",
+        "Tashqi muhit omillarining ta'sirini o'lchashga yo'naltirilgan tibbiy va gigiyenik tadbirlar tizimi",
+        "Moslashuvchanlik chegarasini aniqlashga yo'naltirilgan davlat va jamoat tadbirlarining tizimi"
+      ],
+      "x": "«Profilaktika odamlar salomatligini saqlash va mustahkamlash, sog'lom yosh avlodni tarbiyalash, mehnat qobiliyati va faol umr davomiyligini oshirishga yo'naltirilgan davlat, jamoat va tibbiy tadbirlarning keng tizimidir.»"
+    },
+    {
+      "q": "Birlamchi profilaktika nimaning oldini oladi?",
+      "c": "Kasallik paydo bo'lishini",
+      "w": [
+        "Kasallikning qaytalanishini",
+        "Rivojlanish yoki zo'ravonlashishni",
+        "Sabablar saqlanib qolishini nazorat qilishni"
+      ],
+      "x": "«Birlamchi profilaktika kasallik paydo bo'lishining oldini oladi va uning kelib chiqish mexanizmlariga, ya'ni xavf omillariga ta'sir ko'rsatadi»"
+    },
+    {
+      "q": "Uchlamchi profilaktika kimlar bilan ishlaydi?",
+      "c": "Ilgari kasal bo'lgan yoki surunkali kasallikka chalingan odamlar",
+      "w": [
+        "Sog'lom odamlar va aholi guruhlari",
+        "Zararli omillar ta'sirida bo'lgan sog'lom xodimlar",
+        "Kasallik xavfi yuqori bo'lgan aholi guruhlari"
+      ],
+      "x": "«Uchlamchi profilaktika esa kasallikning qaytalanishining oldini oladi, bunda ilgari kasal bo'lgan yoki surunkali kasallikka chalingan odam bilan ishlanadi»"
+    },
+    {
+      "q": "Jamoat profilaktikasi nimani kafolatlaydi?",
+      "c": "Odamning mehnat, uy-joy, dam olish, o'qish va davolanish huquqini",
+      "w": [
+        "Gipodinamiya, spirtli ichimlik va chekishga qarshi kurashni",
+        "Asab va boshqa tizimlarning ortiqcha zo'riqishiga qarshi kurashni",
+        "Mehnat, dam olish va ovqatlanish tartibining buzilmasligini"
+      ],
+      "x": "«Jamoat profilaktikasi davlat chora-tadbirlari bilan ta'minlanadi va odamning mehnat, uy-joy, dam olish, o'qish va davolanish huquqini kafolatlaydi.»"
+    },
+    {
+      "q": "Jahon sog'liqni saqlash tashkiloti tadqiqotiga ko'ra, aholi salomatligi eng ko'p nimaga bog'liq?",
+      "c": "Ijtimoiy-iqtisodiy sharoit va turmush tarziga",
+      "w": [
+        "Genetik omillarga va atrof-muhit sifatiga",
+        "Atrof-muhit sifati va genetik omillarga",
+        "Tibbiy yordam darajasi va sifatiga"
+      ],
+      "x": "«aholi salomatligi 48-53 foiz ijtimoiy-iqtisodiy sharoit va turmush tarziga, 18-20 foiz genetik omillarga, 17-20 foiz atrof-muhit sifatiga va 8-10 foiz tibbiy yordam darajasi va sifatiga bog'liq ekani aniqlangan.»"
+    },
+    {
+      "q": "Kasb kasalliklarining oldini olishda qaysi tadbirlar eng yuqori samara beradi?",
+      "c": "Texnik-texnologik chora-tadbirlar",
+      "w": [
+        "Sanitariya-texnik tadbirlar",
+        "Dastlabki va davriy tibbiy ko'riklar",
+        "Sanitariya-maorif ishlari"
+      ],
+      "x": "«Texnik-texnologik chora-tadbirlar zararli omilni manbada yo'qotgani uchun eng yuqori samara beradi»"
+    },
+    {
+      "q": "Kasallikka sabab bo'ladigan tashqi muhit omillari qaysilar?",
+      "c": "Kimyoviy, fizikaviy, biologik, ruhiy va ijtimoiy omillar",
+      "w": [
+        "Kimyoviy, genetik, biologik, ruhiy va ijtimoiy omillar",
+        "Fizikaviy, biologik, genetik, texnologik va ruhiy omillar",
+        "Kimyoviy, fizikaviy, biologik, texnik va tibbiy omillar"
+      ],
+      "x": "«Kasallikka sabab bo'ladigan omillar tashqi muhit omillari, ya'ni kimyoviy, fizikaviy, biologik, ruhiy va ijtimoiy omillar.»"
+    },
+    {
+      "q": "Biologik omillarga nimalar kiradi?",
+      "c": "Patogen mikroblar, viruslar, eng sodda jonivorlar, gijjalar va zamburug'lar",
+      "w": [
+        "Havo harorati, namligi, harakati va atmosfera bosimi",
+        "Shovqin, tebranish, quyosh radiatsiyasi va ionlashtiruvchi nurlar",
+        "Havo, suv va tuproq tarkibidagi kimyoviy moddalar"
+      ],
+      "x": "«biologik omillarga patogen mikroblar, viruslar, eng sodda jonivorlar, gijjalar va zamburug'lar kiradi.»"
+    },
+    {
+      "q": "Bosh davlat sanitariya vrachi nimani belgilaydi?",
+      "c": "Profilaktik emlashlarning milliy taqvimini",
+      "w": [
+        "Kasb kasalliklari xavfi yuqori xodimlar ro'yxatini",
+        "Texnologik jarayonni mexanizatsiyalash tartibini",
+        "Davriy ko'rik natijasiga ko'ra guruhlar sonini"
+      ],
+      "x": "«Bosh davlat sanitariya vrachi sanitariya qoidalari, normalari va gigiyena normativlarini tasdiqlaydi, profilaktik emlashlarning milliy taqvimini belgilaydi»"
+    },
+    {
+      "q": "Kasallik qachon kelib chiqadi?",
+      "c": "Organizm bilan muhit orasidagi muvozanat buzilganda",
+      "w": [
+        "Organizm sog'lom turmush tarziga e'tibor berganda",
+        "Himoya kuchlari ko'p va moslashuvchanligi yuqori bo'lganda",
+        "Kimyoviy moddalar miqdori me'yorda bo'lganda"
+      ],
+      "x": "«Kasallik odam tashqi muhitning kuchi yoki holatiga ko'ra odatdan tashqari omillari ta'siriga duch kelganda, organizm bilan muhit orasidagi muvozanat buzilganda, kelib chiqadi.»"
+    }
+  ]
+}

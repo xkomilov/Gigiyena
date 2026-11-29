@@ -1,0 +1,512 @@
+{
+  "046": [
+    {
+      "q": "Ekologiya nima?",
+      "c": "Tirik organizmning atrof-muhit bilan o'zaro munosabatini o'rganadigan biologik fan",
+      "w": [
+        "Kasallikning oldini olish tadbirlarini o'rganadigan biologik fan",
+        "Aholi salomatligini o'rganadigan tibbiy-ijtimoiy fan",
+        "Jamiyatda uchraydigan hodisalarni o'rganadigan ijtimoiy fan"
+      ],
+      "x": "«Tirik organizmning atrof-muhit bilan o'zaro munosabatini o'rganadigan biologik fan ekologiya deyiladi.»"
+    },
+    {
+      "q": "Odamzod tabiatni ongli boshqara boshlagan bosqich nima deyiladi?",
+      "c": "Noosfera",
+      "w": [
+        "Biosfera",
+        "Biogeotsenoz",
+        "Ekosistema"
+      ],
+      "x": "«Odamzod tabiatni ongli boshqara boshlagan bosqich noosfera deyiladi.»"
+    },
+    {
+      "q": "Umumiy ekologiya nimani o'rganadi?",
+      "c": "Populyatsiya, guruh va ekosistemalarning tuzilishi va vazifaviy jarayonlarini",
+      "w": [
+        "O'simliklar va hayvonlarning aniq ekologik guruhlarini o'rganishni",
+        "Radioaktiv izotoplarning biosferada tarqalish yo'llarini",
+        "Tabiiy muhitning kishilik jamiyatiga ta'sirini"
+      ],
+      "x": "«umumiy ekologiya turli tizimlarning, ya'ni populyatsiya, guruh va ekosistemalarning tuzilishi va vazifaviy jarayonlarini, xususiy ekologiya esa o'simliklar va hayvonlarning aniq ekologik guruhlarini o'rganadi.»"
+    },
+    {
+      "q": "Radioekologiya nimani tekshiradi?",
+      "c": "Biosferada radioaktiv izotoplarning tarqalish yo'llarini va radioaktivlikning ekosistemaga ta'sirini",
+      "w": [
+        "Tabiiy muhitning kishilik jamiyatiga ta'sirini va odam ekologiyasining qonuniyatlarini",
+        "Muhit omillarining o'simlik va hayvon organizmiga ta'sirini va ekosistemalar harakatini",
+        "Moddalar almashinuvi va energiya oqimini ekosistema doirasida"
+      ],
+      "x": "«radioekologiya fani paydo bo'lgan, u biosferada radioaktiv izotoplarning tarqalish yo'llarini va radioaktivlikning ekosistemaga ta'sirini tekshiradi.»"
+    },
+    {
+      "q": "Biogeotsenoz nimani bildiradi?",
+      "c": "Muayyan hududda yashaydigan o'simlik, hayvon va mikroorganizmlarning hudud sharoitlari bilan birligi",
+      "w": [
+        "Biosferaning elementar tuzilma birligini, uning doirasida moddalar almashinuvi o'rganiladi",
+        "Yer yuzasining hayot yoki uning ko'rinishlari aks etgan joylarini",
+        "Odamzod tabiatni ongli boshqara boshlagan bosqichni"
+      ],
+      "x": "«Biogeotsenoz yer yuzining muayyan hududida yashaydigan o'simlik, hayvon va mikroorganizmlarning shu hudud landshafti, iqlimi, tuprog'i va gidrologik sharoitlari bilan birligini bildiradi.»"
+    },
+    {
+      "q": "Shaxsiy profilaktika nimalarni o'z ichiga oladi?",
+      "c": "Mehnat, dam olish va ovqatlanish tartibi, gipodinamiya, spirtli ichimlik va chekishga qarshi kurash",
+      "w": [
+        "Mehnat, uy-joy, dam olish, o'qish va davolanish huquqining davlat kafolati",
+        "Kasallikning qaytalanishini nazorat qilish va bemorni muntazam davolash",
+        "Jamoat profilaktikasi bilan kafolatlanadigan mehnat, uy-joy va dam olish huquqlari"
+      ],
+      "x": "«shaxsiy profilaktika esa mehnat, dam olish va ovqatlanish tartibi, gipodinamiya, spirtli ichimlik va chekishga qarshi kurashni o'z ichiga oladi.»"
+    },
+    {
+      "q": "Statistika nimani o'rganadi?",
+      "c": "Jamiyatda uchraydigan hodisalarning miqdoriy o'zgarishlarini sifat o'zgarishlari bilan bog'lab",
+      "w": [
+        "Tirik organizmlarning atrof-muhitga moslashuvini miqdoriy o'zgarishlar bilan bog'lab",
+        "Kasalliklar tarqalishini kasallik sabablari va xavf omillari bilan bog'lab",
+        "Atrof-muhit ifloslanishini inson salomatligi o'zgarishlari bilan bog'lab"
+      ],
+      "x": "«Statistika jamiyat fanlaridan biri bo'lib, jamiyatda uchraydigan hodisalarning miqdoriy o'zgarishlarini sifat o'zgarishlari bilan bog'lab o'rganadi.»"
+    },
+    {
+      "q": "Tibbiyot statistikasi nimalarni o'rganadi?",
+      "c": "Aholining soni, tarkibi, tabiiy harakati va jismoniy rivojlanishini",
+      "w": [
+        "Atrof-muhit omillarining o'simlik va hayvon organizmiga ta'sirini",
+        "Tabiiy muhitning kishilik jamiyatiga ta'sirini",
+        "Tabiiy guruhlarning biologik mahsulotlarini"
+      ],
+      "x": "«tibbiyot statistikasi aholi salomatligini o'rganadi: aholining soni, tarkibi, tabiiy harakati, jismoniy rivojlanishi, kasalliklar tarqalishi va ularning kechishi hamda o'rtacha umrni.»"
+    },
+    {
+      "q": "Statistik tahlilda nisbiy qiymatlarga qaysi ko'rsatkichlar kiradi?",
+      "c": "Intensiv, ekstensiv, aloqadorlik va yaqqollik ko'rsatkichlari",
+      "w": [
+        "Chiziqli, ustunli, sektorli va radial ko'rsatkichlar",
+        "Absolyut, nisbiy va o'rtacha ko'rsatkichlar",
+        "Birlamchi, ikkilamchi va uchlamchi ko'rsatkichlar"
+      ],
+      "x": "«Statistik tahlilda nisbiy qiymatlar (intensiv, ekstensiv, aloqadorlik va yaqqollik ko'rsatkichlari), o'rtacha qiymatlar, dinamik qatorlar va ko'rsatkichlarning ishonchliligi qo'llanadi.»"
+    },
+    {
+      "q": "Statistika ekologiya ko'rsatgan muhit va organizm munosabatiga nisbatan nima qiladi?",
+      "c": "Bu munosabatni miqdoriy ifodalaydi",
+      "w": [
+        "Olingan ma'lumotlar asosida tadbirlar belgilaydi",
+        "Bu munosabatni gigiyenik me'yorlar bilan solishtiradi",
+        "Bu munosabatni kasallik sabablari bilan bog'laydi"
+      ],
+      "x": "«Ekologiya muhit va organizm munosabatini ko'rsatadi, statistika bu munosabatni miqdoriy ifodalaydi, profilaktika esa olingan ma'lumotlar asosida tadbirlar belgilaydi.»"
+    }
+  ],
+  "047": [
+    {
+      "q": "Atmosfera havosi nimaning hisobiga isiydi?",
+      "c": "Tuproq issiqligining qaytishi hisobiga",
+      "w": [
+        "Quyosh nurining atmosferadan o'tishi hisobiga",
+        "Havo harakati va shamol tezligi hisobiga",
+        "Dengiz oqimi va o'simlik dunyosi hisobiga"
+      ],
+      "x": "«havo quyosh radiatsiyasini yutuvchi va boshqa shaklga aylantiruvchi tuproq issiqligining qaytishi hisobiga isiydi.»"
+    },
+    {
+      "q": "Odam organizmida issiqlik qanday hosil bo'ladi?",
+      "c": "Hujayra va to'qimalardagi oksidlanish jarayonlari hisobiga",
+      "w": [
+        "Teri orqali o'tkazish va nurlanish hisobiga",
+        "Ter bug'lanishi va o'pkada suv bug'lanishi hisobiga",
+        "Ovqat, suv va havoni isitish hisobiga"
+      ],
+      "x": "«Odam organizmida issiqlik hujayra va to'qimalardagi oksidlanish jarayonlari hisobiga hosil bo'ladi»"
+    },
+    {
+      "q": "O'tkazish yo'li bilan issiqlik yo'qotish qachon butunlay to'xtaydi?",
+      "c": "Havo harorati 35-36 darajaga yetganda",
+      "w": [
+        "Havo harorati 18 darajaga tushganda",
+        "Havo harorati 17-18 darajada bo'lganda",
+        "Havo harorati 50 darajaga yetganda"
+      ],
+      "x": "«O'tkazish yo'li bilan, ya'ni konveksiya orqali, issiqlik yo'qotish muhit harorati bilan teri harorati orasidagi farqqa to'g'ri proporsional va havo harorati oshgan sari kamayib, 35-36 darajada butunlay to'xtaydi.»"
+    },
+    {
+      "q": "Nisbiy namlik nima?",
+      "c": "Absolyut va maksimal namlikning foizdagi nisbati",
+      "w": [
+        "Bir kub metr havodagi suv bug'ining grammlardagi miqdori",
+        "Ma'lum haroratda to'liq to'yinish uchun zarur bug' miqdori",
+        "Havo harorati ko'tarilgan sari oshib boradigan bug' miqdori"
+      ],
+      "x": "«Bir kub metr havodagi suv bug'ining grammlardagi miqdori absolyut namlik, ma'lum haroratda to'liq to'yinish uchun zarur bug' miqdori maksimal namlik, ularning foizdagi nisbati esa nisbiy namlik deyiladi.»"
+    },
+    {
+      "q": "Odatdagi sharoitda qanday nisbiy namlik eng qulay hisoblanadi?",
+      "c": "40-60 foiz nisbiy namlik",
+      "w": [
+        "30 foiz nisbiy namlik",
+        "85 foiz nisbiy namlik",
+        "37 foiz nisbiy namlik"
+      ],
+      "x": "«odatdagi sharoitda 40-60 foiz nisbiy namlik eng qulay.»"
+    },
+    {
+      "q": "Turar joy xonalarida havo harakati tezligi qancha bo'lishi kerak?",
+      "c": "0,1-0,3 metr soniya",
+      "w": [
+        "0,5 metr soniyagacha",
+        "1-1,5 metr soniyagacha",
+        "0,6 metr soniya"
+      ],
+      "x": "«Havo harakati tezligi asosan haroratga qarab belgilanadi: turar joy xonalarida 0,1-0,3 metr soniya, sport zallarida 0,5 metr soniyagacha, ishlab chiqarishda va issiq sexlarda 1-1,5 metr soniyagacha.»"
+    },
+    {
+      "q": "Siklonlar qanday havo keltiradi?",
+      "c": "Bulut va yog'ingarchilik",
+      "w": [
+        "Quruq ochiq havo",
+        "Havo bosimining sutkalik o'zgarishi",
+        "Quyosh nurining bir xil tarqalishi"
+      ],
+      "x": "«siklonlar bulut va yog'ingarchilik, antitsiklonlar esa quruq ochiq havo keltiradi.»"
+    },
+    {
+      "q": "Toza havo ifloslangan havodan nimasi bilan farqlanadi?",
+      "c": "Yengil manfiy ionlarning ko'pligi",
+      "w": [
+        "Og'ir ionlarning ko'pligi",
+        "Karbonat angidrid va changning ko'pligi",
+        "Harorat va namlikning yuqoriligi"
+      ],
+      "x": "«Toza havo ifloslangan havodan yengil manfiy ionlarning ko'pligi bilan farqlanadi»"
+    },
+    {
+      "q": "Komfort zonada kattalar uchun mikroiqlim ko'rsatkichlari qanday bo'lishi kerak?",
+      "c": "Harorat 17-18 daraja, nisbiy namlik 40-60 foiz va havo harakati tezligi 0,1 metr soniya",
+      "w": [
+        "Harorat 35-36 daraja, nisbiy namlik 40-60 foiz va havo harakati tezligi 0,1 metr soniya",
+        "Harorat 17-18 daraja, nisbiy namlik 85 foiz va havo harakati tezligi 0,1 metr soniya",
+        "Harorat 17-18 daraja, nisbiy namlik 40-60 foiz va havo harakati tezligi 1-1,5 metr soniya"
+      ],
+      "x": "«Komfort zonada kattalar uchun havo harorati 17-18 daraja, nisbiy namlik 40-60 foiz va havo harakati tezligi 0,1 metr soniya bo'lishi kerak.»"
+    },
+    {
+      "q": "Mikroiqlim deganda nima tushuniladi?",
+      "c": "Harorat, namlik, havo harakati tezligi bilan belgilanadigan binolar ichki muhitining iqlimi",
+      "w": [
+        "Joyning geografik kengligi, relef va o'simlik qoplami bilan belgilanadigan ob-havo holati",
+        "Issiqlik almashinuvi me'yorida kechadigan harorat, namlik va havo tezligi holati",
+        "Havoning sutkalik va yillik haroratining tebranish amplitudasi"
+      ],
+      "x": "«Mikroiqlim deganda harorat, namlik, havo harakati tezligi va atrofdagi, shu jumladan ishlab chiqarish jihozlarining, harorati bilan belgilanadigan binolar ichki muhitining iqlimi tushuniladi.»"
+    }
+  ],
+  "048": [
+    {
+      "q": "Tashqi muhit deganda nima tushuniladi?",
+      "c": "Tabiiy va ijtimoiy sharoitlar belgilagan maishiy va ishlab chiqarish omillarining majmuasi",
+      "w": [
+        "Havo, suv, tuproq va oziq-ovqat tarkibidagi kimyoviy moddalarning majmuasi",
+        "Fizik, kimyoviy, biologik, ruhiy va ijtimoiy omillarning tasnifi",
+        "Organizm va uning muhit bilan modda almashinuvi jarayonlarining majmuasi"
+      ],
+      "x": "«Tashqi muhit deganda tabiiy va ijtimoiy sharoitlar belgilagan maishiy va ishlab chiqarish omillarining majmuasi tushuniladi.»"
+    },
+    {
+      "q": "Organizm va muhit birligi nima bilan isbotlanadi?",
+      "c": "Kimyoviy tarkibi umumiyligi hamda modda va energiya almashinuvi jarayonlarining tinimsizligi orqali",
+      "w": [
+        "Havo harorati, namligi va harakati tezligining doimiyligi hamda bosimning sekin o'zgarishi orqali",
+        "Sanoat chiqindilari va pestitsidlar hamda boshqa kimyoviy birikmalar ta'sirining ortishi orqali",
+        "Moslashuvchanlik chegarasi hamda asab va gumoral boshqaruv holatining doimiyligi orqali"
+      ],
+      "x": "«Organizm bilan muhitning birligi ularning kimyoviy tarkibi umumiyligi bilan hamda ular o'rtasida modda va energiya almashinuvi jarayonlarining tinimsiz bo'lib turishi orqali isbotlanadi.»"
+    },
+    {
+      "q": "Tashqi muhit omillari tabiatiga ko'ra qanday guruhlarga bo'linadi?",
+      "c": "Fizik, kimyoviy, biologik, ruhiy va ijtimoiy",
+      "w": [
+        "Fizik, kimyoviy, biologik, akustik va gravitatsion",
+        "Tabiiy, maishiy, ishlab chiqarish, ruhiy va ijtimoiy",
+        "Tabiiy, kimyoviy, biologik, ruhiy va maishiy"
+      ],
+      "x": "«Tashqi muhit omillari tabiatiga ko'ra fizik, kimyoviy, biologik, ruhiy va ijtimoiy guruhlarga bo'linadi.»"
+    },
+    {
+      "q": "Akklimatizatsiya nima?",
+      "c": "Yangi iqlimga moslashish",
+      "w": [
+        "Asta-sekin sovuqqa o'rganish",
+        "Organizmning tabiiy moslashuvchanligi chegarasi",
+        "Muhit bilan organizm orasidagi muvozanat"
+      ],
+      "x": "«Yangi iqlimga moslashish akklimatizatsiya deyiladi va uning davomida organizmda vaqtincha ish qobiliyati pasayishi mumkin.»"
+    },
+    {
+      "q": "Shahar havosidagi gazlarning asosiy qismi qaysi manbadan hosil bo'ladi?",
+      "c": "Avtomobil chiqindilaridan",
+      "w": [
+        "Elektrostansiya chiqindilaridan",
+        "Neft sanoati korxonalaridan",
+        "Metallurgiya korxonalaridan"
+      ],
+      "x": "«Shahar havosidagi gazlarning deyarli 60 foizi avtomobil chiqindilaridan hosil bo'ladi»"
+    },
+    {
+      "q": "Havo ifloslanishidan saqlanish uchun korxonalarda qanday inshootlar o'rnatiladi?",
+      "c": "Siklon va elektr suzgichlar kabi tozalash inshootlari",
+      "w": [
+        "Obodonlashtirilgan va ko'kalamzorlashtirilgan tozalash maydonlari",
+        "Chiqindilarni qabul qiluvchi sanoat tozalash inshootlari",
+        "Sanoat chiqindilari qabul qiluvchi tozalash inshootlari"
+      ],
+      "x": "«korxonalarda siklon va elektr suzgichlar kabi tozalash inshootlari o'rnatiladi.»"
+    },
+    {
+      "q": "Kimyoviy omillar qachon kasallik sababchisi bo'lishi mumkin?",
+      "c": "Miqdori ortganda yoki begona modda aralashganda",
+      "w": [
+        "Miqdori me'yordagi hayot faoliyati uchun zarur bo'lganda",
+        "Asta-sekin o'rganish natijasida organizm ko'nikkanda",
+        "Organizm bilan muhit muvozanatda bo'lganda"
+      ],
+      "x": "«biroq miqdori ortganda yoki begona modda aralashganda kasallik sababchisi bo'lishi ham mumkin.»"
+    },
+    {
+      "q": "Fizik omillarga nimalar kiradi?",
+      "c": "Havoning harorati, namligi va harakati, atmosfera bosimi, quyosh radiatsiyasi",
+      "w": [
+        "Patogen mikroblar, viruslar, gijjalar, makro va mikroskopik zamburug'lar",
+        "Mehnat va yashash sharoiti, turmush tarzi, moddiy ta'minlanganlik",
+        "Havo, suv, tuproq va oziq-ovqat tarkibidagi kimyoviy moddalar"
+      ],
+      "x": "«Fizik omillarga havoning harorati, namligi va harakati, atmosfera bosimi, quyosh radiatsiyasi, shovqin, tebranish, ionlashtiruvchi nurlar»"
+    },
+    {
+      "q": "Ruhiy omillar nimalardan iborat?",
+      "c": "So'z, nutq, o'zaro munosabat va shunga o'xshash ta'sirlar",
+      "w": [
+        "Patogen mikroblar, viruslar, eng sodda jonivorlar va gijjalar",
+        "Sanoat, qishloq xo'jaligi va turmushda ishlatiladigan kimyoviy moddalar",
+        "Mehnat va yashash sharoiti hamda jamiyatning ijtimoiy tuzumi"
+      ],
+      "x": "«Odam jamiyatda yashagani uchun unga ruhiy omillar, ya'ni so'z, nutq, o'zaro munosabat va shunga o'xshash ta'sirlar, ham ta'sir qiladi.»"
+    },
+    {
+      "q": "Gigiyenik tekshirishda statistika usuli nimani aniqlaydi?",
+      "c": "Tashqi muhitning salomatlikka ijobiy yoki salbiy ta'sirini",
+      "w": [
+        "Tashqi muhit omillarining organizm vazifaviy holatiga ta'sirini",
+        "Havo, suv va tuproqning kimyoviy tarkibini",
+        "Korxona va maktabdagi profilaktik ko'riklar natijasini"
+      ],
+      "x": "«Statistika usuli tashqi muhitning salomatlikka ijobiy yoki salbiy ta'sirini aniqlaydi»"
+    }
+  ],
+  "049": [
+    {
+      "q": "Davlat sanitariya nazorati nima?",
+      "c": "Qonunchilik buzilishlarining oldini olish, ularni aniqlash va ularga chek qo'yishga qaratilgan faoliyat",
+      "w": [
+        "Ishlab turgan obyektlarning sanitariya holatini muntazam tekshirishga qaratilgan xizmat faoliyati",
+        "Sanitariya qoidalari va normalarini ishlab chiqish va tasdiqlashga qaratilgan faoliyat",
+        "Loyihalash va qurish jarayonida me'yorlarga rioya qilinishini tekshirishga qaratilgan faoliyat"
+      ],
+      "x": "«Davlat sanitariya nazorati, qisqacha DSN, qonunchilik buzilishlarining oldini olish, ularni aniqlash va ularga chek qo'yishga qaratilgan sanitariya-epidemiologiya xizmatining faoliyatidir.»"
+    },
+    {
+      "q": "Hozirgi vaqtda sanitariya-epidemiologik osoyishtalik sohasi qaysi qonun bilan tartibga solinadi?",
+      "c": "2015-yil 26-avgustdagi O'RQ-393-son Qonun",
+      "w": [
+        "2015-yil 3-iyuldagi O'RQ-393-son Qonun",
+        "1992-yil 26-avgustdagi O'RQ-393-son Qonun",
+        "1992-yil 3-iyuldagi 6 bo'lim va 32 moddali Qonun"
+      ],
+      "x": "«Hozirda bu soha Aholining sanitariya-epidemiologik osoyishtaligi to'g'risidagi 2015-yil 26-avgustdagi O'RQ-393-son Qonun bilan tartibga solinadi.»"
+    },
+    {
+      "q": "1992-yilda qabul qilingan qonun nechta bo'lim va moddadan iborat?",
+      "c": "6 bo'lim va 32 moddadan",
+      "w": [
+        "32 bo'lim va 6 moddadan",
+        "6 bo'lim va 393 moddadan",
+        "3 bo'lim va 32 moddadan"
+      ],
+      "x": "«Davlat sanitariya nazorati to'g'risidagi qonun 1992-yil 3-iyulda qabul qilingan, u 6 bo'lim va 32 moddadan iborat bo'lib»"
+    },
+    {
+      "q": "Bosh davlat sanitariya vrachini kim tayinlaydi?",
+      "c": "O'zbekiston Prezidenti",
+      "w": [
+        "Sog'liqni saqlash vazirligi",
+        "Hududiy bosh davlat sanitariya vrachi",
+        "Mudofaa vazirligi"
+      ],
+      "x": "«Bosh davlat sanitariya vrachi O'zbekiston Prezidenti tomonidan tayinlanadi va xizmatga rahbarlik qiladi.»"
+    },
+    {
+      "q": "Nazorat obyekti xizmat qarorlari ustidan kimga shikoyat qilishi mumkin?",
+      "c": "Yuqori organga, mansabdor shaxsga yoki sudga",
+      "w": [
+        "Sog'liqni saqlash vazirligi huzuridagi qo'mitaga va tuman bo'limiga",
+        "Xizmat laboratoriyasi mudiriga yoki hududiy boshqarmaga",
+        "Bosh davlat sanitariya vrachining o'rinbosariga"
+      ],
+      "x": "«Obyekt tomoni xizmat qarorlari ustidan yuqori organga, mansabdor shaxsga yoki sudga shikoyat qilishi mumkin.»"
+    },
+    {
+      "q": "Tibbiy majburlov choralari kimlarga nisbatan qo'llanadi?",
+      "c": "Epidemiyaga qarshi qoidalarni buzgan shaxslarga",
+      "w": [
+        "Qurilish loyihalarini tayyorlagan mansabdor shaxslarga",
+        "Sanitariya qoidalariga rioya qilgan obyekt xodimlariga",
+        "Mol-mulk zarari qoplanishini talab qilgan tadbirkorlarga"
+      ],
+      "x": "«Epidemiyaga qarshi qoidalarni buzgan shaxslarga nisbatan tibbiy majburlov choralari, ya'ni karantinda saqlash yoki davolash, qo'llanishi ham mumkin.»"
+    },
+    {
+      "q": "Tekshiruv natijalari nima bilan rasmiylashtiriladi?",
+      "c": "Dalolatnoma",
+      "w": [
+        "Taqdimnoma",
+        "Majburiy ko'rsatma",
+        "Xizmat guvohnomasi"
+      ],
+      "x": "«Tekshiruv natijalari dalolatnoma bilan rasmiylashtiriladi»"
+    },
+    {
+      "q": "Qonunbuzarliklar hayot va sog'liqqa zarar yetkazsa, faoliyatni to'xtatish haqida qaror kim chiqaradi?",
+      "c": "Bosh vrach yoki uning o'rinbosari",
+      "w": [
+        "Obyekt rahbari yoki uning o'rinbosari",
+        "Sanitariya vrachi yordamchisi yoki laboratoriya mudiri",
+        "Sud yoki yuqori organ"
+      ],
+      "x": "«bosh vrach yoki uning o'rinbosari faoliyatni to'xtatish haqida qaror chiqaradi.»"
+    },
+    {
+      "q": "Obyektga kirishda nima ko'rsatiladi?",
+      "c": "Xizmat guvohnomasi",
+      "w": [
+        "Dalolatnoma",
+        "Majburiy ko'rsatma",
+        "Sanitariya holatini yozib borish dalolatnomasi"
+      ],
+      "x": "«Obyektga kirishda xizmat guvohnomasi ko'rsatiladi»"
+    },
+    {
+      "q": "Yuridik shaxslar va yakka tartibdagi tadbirkorlar qaysi huquqqa ega?",
+      "c": "Sanitariya-epidemiologik vaziyat haqida axborot olishga",
+      "w": [
+        "Mansabdor shaxslarning talablarini bajarishga",
+        "Avariya haqida ishonchli axborot berishga",
+        "Yuqumli kasallik paydo bo'lganda tadbirlarni o'tkazishga"
+      ],
+      "x": "«sanitariya-epidemiologik vaziyat haqida axborot olish, sanitariya-gigiyena tadbirlarini ishlab chiqishda ishtirok etish»"
+    }
+  ],
+  "050": [
+    {
+      "q": "Ogohlantiruvchi sanitariya nazorati qachon o'tkaziladi?",
+      "c": "Obyekt ishga tushishidan oldin",
+      "w": [
+        "Obyekt ishlab turgan davrda",
+        "Takliflar bajarilgandan keyin",
+        "Murojaat yoki xavf paydo bo'lganda"
+      ],
+      "x": "«ogohlantiruvchi nazorat obyekt ishga tushishidan oldin, joriy nazorat esa obyekt ishlab turgan davrda amalga oshiriladi.»"
+    },
+    {
+      "q": "Rejadan tashqari tekshiruv qaysi asosda o'tkaziladi?",
+      "c": "Qonunchilik buzilishi haqidagi murojaatlar asosida",
+      "w": [
+        "Yillik reja-jadvalga muvofiq har chorakda",
+        "Takliflar ijrosini tekshirish zarurati bo'lganda",
+        "Obyekt qurilishi tugagach foydalanishga qabul qilishda"
+      ],
+      "x": "«Rejadan tashqari tekshiruv sanitariya qonunchiligi buzilishi holatlari haqidagi murojaatlar asosida, ommaviy axborot vositalari yoki internetda qonunchilik buzilishi to'g'risida ma'lumot e'lon qilinganda o'tkaziladi.»"
+    },
+    {
+      "q": "Nazorat tartibidagi tekshiruv nimani aniqlaydi?",
+      "c": "Kamchiliklar o'z vaqtida bartaraf etilganini",
+      "w": [
+        "Yillik reja-jadval o'z vaqtida topshirilganini",
+        "Obyekt toifasi o'zgarmaganini",
+        "Xodimlar tibbiy ko'rikdan o'tganini"
+      ],
+      "x": "«U kamchiliklar o'z vaqtida bartaraf etilganini aniqlaydi.»"
+    },
+    {
+      "q": "Tekshiruvlarning yillik reja-jadvali qachongacha topshiriladi?",
+      "c": "Rejalashtirilayotgan yildan oldingi yilning 25-noyabrigacha",
+      "w": [
+        "Chorakdan oldingi oyning 25-sanasigacha",
+        "Rejalashtirilayotgan yilning 25-noyabrigacha",
+        "Rejalashtirilayotgan yildan oldingi yilning 25-sanasigacha"
+      ],
+      "x": "«rejalashtirilayotgan yildan oldingi yilning 25-noyabrigacha nazoratlarni muvofiqlashtirish va ma'muriy amaliyot bo'limiga topshiriladi.»"
+    },
+    {
+      "q": "Yillik reja-jadval kim bilan kelishiladi?",
+      "c": "Bo'limga xizmat ko'rsatuvchi laboratoriya mudiri",
+      "w": [
+        "Tadbirkorlar huquqlarini himoya qilish bo'yicha vakil",
+        "Mudofaa vazirligi bo'linmasi rahbari",
+        "Tuman bosh vrachi o'rinbosari"
+      ],
+      "x": "«Reja-jadval bo'limga xizmat ko'rsatuvchi laboratoriya mudiri bilan kelishiladi»"
+    },
+    {
+      "q": "Tadbirkorlik subyektlari chorak rejasi qayerga topshiriladi?",
+      "c": "Tadbirkorlar huquqlarini himoya qilish bo'yicha vakil devoniga",
+      "w": [
+        "Nazoratlarni muvofiqlashtirish va ma'muriy amaliyot bo'limiga",
+        "Sanitariya-gigiyena bo'limiga",
+        "Bosh davlat sanitariya vrachiga"
+      ],
+      "x": "«chorak reja esa chorakdan oldingi oyning 25-sanasigacha tadbirkorlar huquqlarini himoya qilish bo'yicha vakil devoniga xabardor qilish uchun topshiriladi.»"
+    },
+    {
+      "q": "Maktab va maktabgacha ta'lim tashkilotlarida tekshiruv qaysi tartibda o'tkaziladi?",
+      "c": "Vazirlar Mahkamasi qarorida belgilangan tartibda",
+      "w": [
+        "Hududiy boshqarmalar tasdiqlagan reja-jadval bo'yicha",
+        "Farmon bilan tasdiqlangan ro'yxatlar bo'yicha",
+        "Tekshiruvlarni elektron ro'yxatga olish yagona tizimida"
+      ],
+      "x": "«Maktab va maktabgacha ta'lim tashkilotlarida tekshiruv Vazirlar Mahkamasi qarorida belgilangan tartibda, davlat davolash-profilaktika muassasalarida esa hududiy boshqarmalar tasdiqlagan reja-jadval bo'yicha o'tkaziladi.»"
+    },
+    {
+      "q": "Mehnat gigiyenasi bo'limi joriy nazoratda qaysi obyektlarni tekshiradi?",
+      "c": "Sanoat va ishlab chiqarish korxonalari, qurilish tashkilotlari, elektrostansiyalar",
+      "w": [
+        "Ovqatlanish va savdo obyektlari, bolalar va davolash-profilaktika muassasalari",
+        "Maktab va maktabgacha ta'lim tashkilotlari hamda davlat davolash-profilaktika muassasalari",
+        "Suv ta'minoti obyektlari va ovqatlanish gigiyenasi muassasalari"
+      ],
+      "x": "«Mehnat gigiyenasi bo'limi joriy nazoratda sanoat va ishlab chiqarish korxonalari, qurilish tashkilotlari, elektrostansiyalar, avtotransport korxonalari va qishloq xo'jaligi obyektlarida sanitariya qoidalariga rioya qilinishini tekshiradi»"
+    },
+    {
+      "q": "Dalolatnomalar ro'yxatga olish jurnalini kim yuritadi?",
+      "c": "Sanitariya-gigiyena bo'limi",
+      "w": [
+        "Laboratoriya mudiri va vakil",
+        "Boshqarma boshlig'i yoki o'rinbosari",
+        "Vakil devoni boshlig'i"
+      ],
+      "x": "«Sanitariya-epidemiologik tekshiruv o'tkazilganligi haqidagi dalolatnomalar ro'yxatga olish jurnalida qayd qilinadi, jurnalni sanitariya-gigiyena bo'limi yuritadi.»"
+    },
+    {
+      "q": "Ogohlantiruvchi nazoratning maqsadi nima?",
+      "c": "Sanitariya talablarini obyekt ishga tushishidan avval bartaraf etish",
+      "w": [
+        "Ishlayotgan obyektlarda sanitariya qoidalariga rioya qilinishini muntazam tekshirish",
+        "Kamchiliklar bartaraf etilganini nazorat tartibida tekshirish",
+        "Murojaat asosida qonunchilik buzilishini aniqlash"
+      ],
+      "x": "«Uning maqsadi sanitariya talablarini buzilishdan oldin, ya'ni obyekt ishga tushishidan avval, bartaraf etish.»"
+    }
+  ]
+}
