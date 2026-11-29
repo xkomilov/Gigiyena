@@ -1,0 +1,308 @@
+{
+ "160": [
+  {
+   "q": "Kichik guruhda (to'rtinchi yosh) haftalik ta'lim yuklamasining eng ko'p hajmi qancha?",
+   "c": "2 soat 45 daqiqa",
+   "w": [
+    "4 soat",
+    "6 soat 15 daqiqa",
+    "8 soat 30 daqiqa"
+   ],
+   "x": "«kichik guruhda (to'rtinchi yosh) 2 soat 45 daqiqa»"
+  },
+  {
+   "q": "Tayyorlov guruhida (yettinchi yosh) haftalik ta'lim yuklamasi qancha?",
+   "c": "8 soat 30 daqiqa",
+   "w": [
+    "2 soat 45 daqiqa",
+    "4 soat",
+    "6 soat 15 daqiqa"
+   ],
+   "x": "«tayyorlov guruhida (yettinchi yosh) 8 soat 30 daqiqa»"
+  },
+  {
+   "q": "7-yoshdagi bolalar uchun uzluksiz ta'lim faoliyati qancha daqiqadan oshmaydi?",
+   "c": "30 daqiqadan",
+   "w": [
+    "10 daqiqadan",
+    "15 daqiqadan",
+    "25 daqiqadan"
+   ],
+   "x": "«7-yosh uchun 30 daqiqadan oshmaydi»"
+  },
+  {
+   "q": "Uzluksiz ta'lim faoliyati davrlari orasidagi tanaffus kamida qancha?",
+   "c": "Kamida 10 daqiqa",
+   "w": [
+    "Kamida 5 daqiqa",
+    "Kamida 15 daqiqa",
+    "Kamida 30 daqiqa"
+   ],
+   "x": "«uzluksiz ta'lim faoliyati davrlari orasidagi tanaffus kamida 10 daqiqa»"
+  },
+  {
+   "q": "Jismoniy-sog'lomlashtirish va estetik sikllardagi faoliyat umumiy ta'lim vaqtining kamida necha foizini egallaydi?",
+   "c": "Kamida 50 foizini",
+   "w": [
+    "Kamida 10 foizini",
+    "Kamida 25 foizini",
+    "Kamida 80 foizini"
+   ],
+   "x": "«umumiy ta'lim faoliyati vaqtining kamida 50 foizini egallaydi»"
+  },
+  {
+   "q": "Katta guruhda teleko'rsatuvni uzluksiz ko'rsatish qancha daqiqadan oshmaydi?",
+   "c": "30 daqiqadan",
+   "w": [
+    "20 daqiqadan",
+    "10 daqiqadan",
+    "45 daqiqadan"
+   ],
+   "x": "«katta va tayyorlov guruhlarida 30 daqiqadan oshmaydi»"
+  },
+  {
+   "q": "Teleko'rsatuv ekrani bolalar ko'zi balandligida qancha masofada turishi kerak?",
+   "c": "3–4 m masofada",
+   "w": [
+    "1–2 m masofada",
+    "50 sm masofada",
+    "10 m masofada"
+   ],
+   "x": "«ekran bolalar ko'zi balandligida 3–4 m masofada turishi kerak»"
+  },
+  {
+   "q": "Kompyuter ekrani bolalardan kamida qancha masofada joylashtiriladi?",
+   "c": "50 sm dan yaqin bo'lmagan masofada",
+   "w": [
+    "10 sm dan yaqin bo'lmagan masofada",
+    "20 sm dan yaqin bo'lmagan masofada",
+    "3–4 m dan yaqin bo'lmagan masofada"
+   ],
+   "x": "«50 sm dan yaqin bo'lmagan masofada joylashtiriladi»"
+  },
+  {
+   "q": "5–7 yoshdagi bolalarning harakat faolligi haftasiga kamida qancha bo'lishi kerak?",
+   "c": "Kamida 6 soat",
+   "w": [
+    "Kamida 3 soat",
+    "Kamida 1,5 soat",
+    "Kamida 12 soat"
+   ],
+   "x": "«harakat faolligi haftasiga kamida 6 soat»"
+  },
+  {
+   "q": "2 yoshdan bolalar tishlarini nima bilan tozalaydi?",
+   "c": "Namlangan cho'tka",
+   "w": [
+    "Tish kukuni",
+    "Bolalar tish pastasi",
+    "Salqin suv"
+   ],
+   "x": "«2 yoshdan namlangan cho'tka bilan, 3 yoshdan tish kukuni yoki bolalar tish pastasi bilan tish tozalanadi»"
+  }
+ ],
+ "161": [
+  {
+   "q": "Maktabga yetilmaganlik nima bilan ifodalanadi?",
+   "c": "Funksiya va tizimlarning yetarli yetilmaganligi",
+   "w": [
+    "Umumiy rivojlanishdan orqada qolish",
+    "Maktabga tayyor deb baholanish",
+    "Birinchi va ikkinchi salomatlik guruhi"
+   ],
+   "x": "«organizmning umumiy rivojlanishdan orqada qolgani bilan emas, balki funksiya va tizimlarning yetarli darajada yetilmaganligi»"
+  },
+  {
+   "q": "Assotsiativ bosh miya po'stlog'i bo'limlari qaysi yoshga kelib yetiladi?",
+   "c": "6–7 yoshga kelib",
+   "w": [
+    "3–4 yoshga kelib",
+    "16–17 yoshga kelib",
+    "10 yoshga kelib"
+   ],
+   "x": "«asta-sekin 6–7 yoshga kelib yetiladi»"
+  },
+  {
+   "q": "Kislorodni to'qimalarga tashishni ta'minlovchi tizim qaysi yoshga kelib yetiladi?",
+   "c": "16–17 yoshga kelib",
+   "w": [
+    "6–7 yoshga kelib",
+    "10–12 yoshga kelib",
+    "3–4 yoshga kelib"
+   ],
+   "x": "«asta-sekin rivojlanib, 16–17 yoshga kelib yetiladi»"
+  },
+  {
+   "q": "Sinf to'ldirilishi nechta o'quvchidan oshmaydi?",
+   "c": "25 o'quvchidan",
+   "w": [
+    "20 o'quvchidan",
+    "30 o'quvchidan",
+    "15 o'quvchidan"
+   ],
+   "x": "«Sinf to'ldirilishi 25 o'quvchidan oshmaydi»"
+  },
+  {
+   "q": "Birinchi sinfda haftalik o'quv yuklamasining eng ko'p hajmi qancha?",
+   "c": "22 akademik soat",
+   "w": [
+    "24 akademik soat",
+    "26 akademik soat",
+    "32 akademik soat"
+   ],
+   "x": "«Haftalik o'quv yuklamasining eng ko'p hajmi 1-sinfda 22 akademik soat»"
+  },
+  {
+   "q": "Birinchi sinfda kuniga nechta darsdan oshmaydi?",
+   "c": "4 darsdan",
+   "w": [
+    "3 darsdan",
+    "6 darsdan",
+    "7 darsdan"
+   ],
+   "x": "«kuniga 4 darsdan oshmaydi»"
+  },
+  {
+   "q": "Birinchi sinfda eng qiyin fanlar nechanchi darsda o'tkaziladi?",
+   "c": "2-darsda",
+   "w": [
+    "1-darsda",
+    "3-darsda",
+    "4-darsda"
+   ],
+   "x": "«eng qiyin fanlar 2-darsda o'tkaziladi»"
+  },
+  {
+   "q": "Birinchi sinfda ko'zdan o'qish materialigacha masofa qancha bo'lishi kerak?",
+   "c": "Masofa 25–35 sm",
+   "w": [
+    "Masofa 10–15 sm",
+    "Masofa 4–5 sm",
+    "Masofa 35–40 sm"
+   ],
+   "x": "«ko'zdan kitob yoki daftargacha masofa 25–35 sm bo'lishi talab etiladi»"
+  },
+  {
+   "q": "Yozish va o'qish vaqtida parta ish yuzasining qiyaligi qancha bo'lishi kerak?",
+   "c": "Qiyalik 7–15°",
+   "w": [
+    "Qiyalik 5–6°",
+    "Qiyalik 35–45°",
+    "Qiyalik 25–35°"
+   ],
+   "x": "«yozish va o'qish vaqtida ish yuzasining qiyaligi 7–15° bo'lishi kerak»"
+  },
+  {
+   "q": "Eshitishi buzilgan bolalar qayerda o'tiradi?",
+   "c": "Birinchi qatorda",
+   "w": [
+    "Tashqi devordan uzoqroqda",
+    "Kattalari doskaga yaqin partalarda",
+    "Kichiklari doskadan uzoq partalarda"
+   ],
+   "x": "«eshitishi buzilgan bolalar birinchi qatorda»"
+  }
+ ],
+ "162": [
+  {
+   "q": "Progressiv differensirovka qonunini kim bergan?",
+   "c": "I. I. Shmalgauzen",
+   "w": [
+    "P. K. Anoxin",
+    "I. P. Pavlov",
+    "N. I. Krasnogorodskiy"
+   ],
+   "x": "«Bu o'zaro bog'liqlik I. I. Shmalgauzenning progressiv differensirovka qonuni bilan belgilanadi»"
+  },
+  {
+   "q": "Bola hayotining dastlabki yillarida asosan nimaning massasi ortadi?",
+   "c": "Bosh va orqa miya massasi",
+   "w": [
+    "Mushak massasi va tayanch-harakat apparati",
+    "Tayanch-harakat apparati massasi",
+    "Jinsiy bezlar massasi"
+   ],
+   "x": "«Bola hayotining dastlabki yillarida asosan bosh va orqa miya massasi ortadi»"
+  },
+  {
+   "q": "Bosh miya po'stlog'ining differensirovkasi qaysi yoshga kelib tugaydi?",
+   "c": "7 yoshga kelib",
+   "w": [
+    "3 yoshga kelib",
+    "12 yoshga kelib",
+    "16–17 yoshga kelib"
+   ],
+   "x": "«Bosh miya po'stlog'ining differensirovkasi asosan 7 yoshga kelib tugaydi»"
+  },
+  {
+   "q": "Miya jadal rivojlanayotgan davrda qaysi omilga sezgirlik ortadi?",
+   "c": "Ovqatdagi oqsil yetishmasligiga",
+   "w": [
+    "Nutqiy muloqotga",
+    "Harakat faolligiga",
+    "Qalqonsimon bez faoliyatiga"
+   ],
+   "x": "«miya jadal rivojlanayotgan davrda — ovqatdagi oqsil yetishmasligiga»"
+  },
+  {
+   "q": "Bolalarga, ayniqsa kichik yoshdagilarga qaysi asab jarayoni ustunligi xos?",
+   "c": "Qo'zg'alishning ustunligi",
+   "w": [
+    "Tormozlanishning ustunligi",
+    "Asab jarayonlarining muvozanati",
+    "Faol ichki tormozlanishning kuchi"
+   ],
+   "x": "«zaif faol ichki tormozlanishda qo'zg'alishning ustunligi xos»"
+  },
+  {
+   "q": "Faol diqqatni 11–12 yoshda qancha saqlay oladi?",
+   "c": "25 daqiqa",
+   "w": [
+    "15 daqiqa",
+    "20 daqiqa",
+    "30 daqiqa"
+   ],
+   "x": "«11–12 yoshda 25 daqiqa»"
+  },
+  {
+   "q": "Krasnogorodskiy bolalar asab tizimini nechta guruhga ajratgan?",
+   "c": "4 guruhga",
+   "w": [
+    "2 guruhga",
+    "3 guruhga",
+    "7 guruhga"
+   ],
+   "x": "«bolalar asab tizimini asab jarayonlarining kuchi, bosh miya po'stlog'i bilan undan pastdagi bo'limlarning dinamik o'zaro ta'siri, birinchi va ikkinchi signal tizimlari o'rtasidagi o'zaro bog'lanishiga qarab 4 guruhga ajratgan»"
+  },
+  {
+   "q": "Xolerik tur qanday ta'riflanadi?",
+   "c": "Kuchli, ortiqcha qo'zg'aluvchan, jonsarak tur",
+   "w": [
+    "Kuchsiz, sust qo'zg'aluvchan tur",
+    "Me'yorida qo'zg'aluvchan, kuchli, muvozanatlashgan tur",
+    "Kuchli, muvozanatlashgan sustkash tur"
+   ],
+   "x": "«kuchli, ortiqcha qo'zg'aluvchan, jonsarak tur (xolerik)»"
+  },
+  {
+   "q": "Melanxolik tur qanday ta'riflanadi?",
+   "c": "Kuchsiz, sust qo'zg'aluvchan tur",
+   "w": [
+    "Kuchli, ortiqcha qo'zg'aluvchan tur",
+    "Kuchli, muvozanatlashgan tur",
+    "Sustkash tur"
+   ],
+   "x": "«kuchsiz, sust qo'zg'aluvchan tur (melanxolik)»"
+  },
+  {
+   "q": "Shifokorlar va fiziologlar qaysi yoshni oraliq yosh deb hisoblaydi?",
+   "c": "14–17 yoshni",
+   "w": [
+    "7–10 yoshni",
+    "3–6 yoshni",
+    "18–21 yoshni"
+   ],
+   "x": "«14–17 yoshni shifokorlar va fiziologlar oraliq yosh deb hisoblaydi»"
+  }
+ ]
+}
