@@ -1,0 +1,512 @@
+{
+  "131": [
+    {
+      "q": "Sanitariya soni (Xlebnikov soni) nimaning nisbati?",
+      "c": "Gumus azotining umumiy organik azotga nisbati",
+      "w": [
+        "Ammiakli azotning nitratli azotga nisbati",
+        "Xloridlar miqdorining organik azotga nisbati",
+        "Organik azotning gumus azotiga nisbati"
+      ],
+      "x": "«U tuproqdagi gumus (oqsil) azotining umumiy organik azotga nisbatidir»"
+    },
+    {
+      "q": "Sanitariya soni qanday qiymatda tuproq amalda toza hisoblanadi?",
+      "c": "0,98 va undan yuqori qiymatda",
+      "w": [
+        "0,85 dan 0,98 gacha qiymatda",
+        "0,70 dan 0,85 gacha qiymatda",
+        "0,70 dan past qiymatda"
+      ],
+      "x": "«Amalda toza tuproqda ko'rsatkich 0,98 va undan yuqori bo'ladi»"
+    },
+    {
+      "q": "Sanitariya soni 0,70 dan 0,85 gacha bo'lsa, tuproq qaysi guruhga kiradi?",
+      "c": "Ifloslangan tuproq",
+      "w": [
+        "Amalda toza tuproq",
+        "Kam ifloslangan tuproq",
+        "Kuchli ifloslangan tuproq"
+      ],
+      "x": "«0,85 dan 0,98 gacha bo'lsa tuproq kam ifloslangan, 0,70 dan 0,85 gacha bo'lsa ifloslangan hisoblanadi»"
+    },
+    {
+      "q": "Sanitariya soni birga qancha yaqin bo'lsa, bu nimani bildiradi?",
+      "c": "Tuproq shuncha toza ekanini",
+      "w": [
+        "Organik ifloslanish ko'pligini",
+        "O'z-o'zini tozalash tugamaganini",
+        "Foydali mikroflora halok bo'lganini"
+      ],
+      "x": "«Demak, sanitariya soni birga qancha yaqin bo'lsa, tuproq shuncha toza, kichik qiymat esa organik ifloslanish ko'pligini va o'z-o'zini tozalash hali tugamaganini bildiradi»"
+    },
+    {
+      "q": "Tuproqning sanitariya-kimyoviy ko'rsatkichlariga sanitariya sonidan tashqari qaysilar kiradi?",
+      "c": "Ammiakli azot, nitratli azot va xloridlar",
+      "w": [
+        "Koli-indeks, fekal streptokokklar va enterokokk indeksi",
+        "Gijja tuxumlari va ichak sodda hayvonlarining kistalari",
+        "Tuproq nafasi, kislotalilik va ferment tizimlari faolligi"
+      ],
+      "x": "«Tuproqning sanitariya-kimyoviy ko'rsatkichlariga sanitariya sonidan tashqari ammiakli azot, nitratli azot va xloridlar kiradi»"
+    },
+    {
+      "q": "Sanitariya-bakteriologik baholashda bilvosita ko'rsatkichlar nimani bildiradi?",
+      "c": "Biologik yukning intensivligini",
+      "w": [
+        "Tuproqning epidemik xavfini",
+        "Gijja tuxumlari miqdorini",
+        "Kimyoviy ifloslanish koeffitsiyentini"
+      ],
+      "x": "«bilvosita ko'rsatkichlar (ichak tayoqchasi guruhi, koli-indeks, fekal streptokokklar, enterokokk indeksi) biologik yukning intensivligini, bevosita ko'rsatkichlar (ichak infeksiyalari qo'zg'atuvchilari, patogen enterobakteriyalar, enteroviruslar) esa tuproqning epidemik xavfini bildiradi»"
+    },
+    {
+      "q": "Parazitologik baholashda tuproqdan nimalar aniqlanadi?",
+      "c": "Gijja tuxumlari va ichak patogen sodda hayvonlarining kistalari",
+      "w": [
+        "Ichak tayoqchasi guruhi va fekal streptokokklar indeksi",
+        "Ammiakli azot va nitratli azot miqdorining dinamikasi",
+        "Koli-faglar va enteroviruslar konsentratsiyasi ko'rsatkichi"
+      ],
+      "x": "«Parazitologik baholashda gijja tuxumlari va ichak patogen sodda hayvonlarining kistalari aniqlanadi»"
+    },
+    {
+      "q": "Tuproqning kimyoviy ifloslanish xavfi qanday baholanadi?",
+      "c": "Moddaning ruxsat etilgan konsentratsiyaga nisbati",
+      "w": [
+        "Gumus azotining organik azotga nisbati",
+        "Koli-titr va gijja tuxumlari miqdorining nisbati",
+        "Tuproq nafasining umumiy mikrob soniga nisbati"
+      ],
+      "x": "«Tuproqning kimyoviy ifloslanish xavfi moddaning ruxsat etilgan konsentratsiyaga (RUK) nisbati bilan baholanadi: Ko = C/RUK»"
+    },
+    {
+      "q": "Sanitariya-himoya zonalarida tuproq gijja tuxumlari bo'yicha qancha bo'lsa toza hisoblanadi?",
+      "c": "1 kg tuproqda 5 tagacha",
+      "w": [
+        "1 kg tuproqda 100 tagacha",
+        "1 g tuproqda 10 tagacha",
+        "20×20 sm maydonda 5 tagacha"
+      ],
+      "x": "«sanitariya-himoya zonalarida esa 1 kg tuproqda 5 tagacha toza, 5 dan ko'p ifloslangan hisoblanadi»"
+    },
+    {
+      "q": "Kimyoviy moddalar bilan ifloslanish tuproqning qanday xususiyatida eng xavfli bo'ladi?",
+      "c": "Gumus va pH kam, mexanik tarkibi yengil bo'lganda",
+      "w": [
+        "Gumus va pH ko'p, mexanik tarkibi og'ir bo'lganda",
+        "Moddaning xavflilik sinfi past bo'lganda",
+        "Modda tuproqda kam barqaror bo'lganda"
+      ],
+      "x": "«Tuproqning bufer qobiliyati qancha past bo'lsa, ya'ni gumus va pH qancha kam, mexanik tarkibi qancha yengil bo'lsa, kimyoviy moddalar bilan ifloslanish shuncha xavfli bo'ladi»"
+    }
+  ],
+  "132": [
+    {
+      "q": "Me'yoriy hujjatda o'yinchoq deb nima tushuniladi?",
+      "c": "18 yoshgacha bo'lgan bola o'ynashi uchun mo'ljallangan buyum yoki material",
+      "w": [
+        "Bola og'ziga olib o'ynaydigan yumshoq buyum yoki material",
+        "3 yoshgacha bo'lgan bola ishlatadigan konstruktor to'plami",
+        "Kattalar ishlatadigan qurilmaning nusxa-modeli yoki buyumi"
+      ],
+      "x": "«Me'yoriy hujjatda o'yinchoq deb 18 yoshgacha bo'lgan bola (bolalar) o'ynashi uchun mo'ljallangan buyum yoki material tushuniladi»"
+    },
+    {
+      "q": "Elektr o'yinchoqning hech bir qismida nominal kuchlanish qancha bo'lishi kerak?",
+      "c": "24 V dan oshmasligi kerak",
+      "w": [
+        "25 V/m dan oshmasligi kerak",
+        "370 Bk/kg dan oshmasligi kerak",
+        "100 Vt/m² dan oshmasligi kerak"
+      ],
+      "x": "«Elektr o'yinchoqning hech bir qismida nominal kuchlanish 24 V dan oshmasligi kerak»"
+    },
+    {
+      "q": "Uch yoshgacha bolalar uchun ovozli o'yinchoqlarning ekvivalent tovush darajasi qancha bo'lishi kerak?",
+      "c": "60 dBA dan oshmasligi kerak",
+      "w": [
+        "65 dBA dan oshmasligi kerak",
+        "70 dBA dan oshmasligi kerak",
+        "75 dBA dan oshmasligi kerak"
+      ],
+      "x": "«Ovozli o'yinchoqlarning ekvivalent tovush darajasi uch yoshgacha bolalar uchun 60 dBA dan, 3–6 yoshdagilar uchun 65 dBA dan, 6 yoshdan kattalar uchun 70 dBA dan oshmasligi kerak»"
+    },
+    {
+      "q": "Himoya-bezak qoplamasi qanday bo'lishi kerak?",
+      "c": "Nam ishlov, so'lak va terga chidamli",
+      "w": [
+        "Havo o'tkazmaydigan va fonga nisbatan kontrastli",
+        "Yong'indan xavfsiz va portlamaydigan",
+        "Izolyatsiyalangan va mexanik himoyalangan"
+      ],
+      "x": "«Himoya-bezak qoplamasi nam ishlov, so'lak va terga chidamli bo'lishi kerak»"
+    },
+    {
+      "q": "Uch yoshgacha bolalar uchun o'yinchoq va uning ajraladigan qismlari qanday o'lchamda bo'lishi shart?",
+      "c": "Yuqori nafas yo'llariga tushib ketmaydigan o'lchamda",
+      "w": [
+        "Bolaning qo'li yetmaydigan o'lchamda",
+        "Ichidan oson ochiladigan o'lchamda",
+        "Suvda bolaning tanasini ushlab turadigan o'lchamda"
+      ],
+      "x": "«Uch yoshgacha bo'lgan bolalar uchun o'yinchoq va uning ajraladigan qismlari, shuningdek oziq-ovqatga biriktiriladigan o'yinchoqlar yuqori nafas yo'llariga tushib ketmaydigan o'lchamda bo'lishi shart»"
+    },
+    {
+      "q": "Suvda bolaning tanasini ushlab turadigan o'yinchoq qanday bo'lishi shart?",
+      "c": "Germetik va mustahkam",
+      "w": [
+        "Ichkaridan oson ochiladigan",
+        "Yetarli shamollatiladigan",
+        "Ag'darilishga barqaror"
+      ],
+      "x": "«suvda bolaning tanasini ushlab turadigan o'yinchoq esa germetik va mustahkam bo'lishi shart»"
+    },
+    {
+      "q": "O'yinchoqdan zararli kimyoviy moddalar ajralishi nima bilan baholanadi?",
+      "c": "Modelli muhitga (suvli yoki havoli) o'tish darajasi",
+      "w": [
+        "Toksiklik indeksining yuqori qiymati",
+        "Materialning solishtirma effektiv faolligi",
+        "Mezofil aerob mikroorganizmlar soni"
+      ],
+      "x": "«O'yinchoqdan zararli kimyoviy moddalar ajralishi modelli muhitga (suvli yoki havoli) o'tish darajasi bilan baholanadi»"
+    },
+    {
+      "q": "Normalar qaysi buyumlarga tatbiq etilmaydi?",
+      "c": "Musiqa asboblari, sport jihozlari va o'yin avtomatlari",
+      "w": [
+        "Yumshoq to'ldirilgan, bosma va suvda o'ynaladigan o'yinchoqlar",
+        "Konstruktor to'plamlari va nusxa-modellar",
+        "Optik, elektr va funksional o'yinchoqlar"
+      ],
+      "x": "«Normalar musiqa asboblari, sport jihozlari, bolalar o'yin maydonchalari uskunalari, o'yin avtomatlari»"
+    },
+    {
+      "q": "Qaysi bolalar uchun ta'm, hid, bo'yash va kichik qismlar bo'yicha eng qattiq talablar qo'yiladi?",
+      "c": "Uch yoshgacha bolalar va og'ziga oladigan o'yinchoqlar",
+      "w": [
+        "6 yoshdan kattalar uchun o'yinchoqlar",
+        "Ochiq havoda o'ynaladigan o'yinchoqlar",
+        "10 yoshgacha bo'lgan bolalar konstruktorlari"
+      ],
+      "x": "«uch yoshgacha bolalar va og'ziga oladigan o'yinchoqlar uchun ta'm, hid, bo'yash va kichik qismlar bo'yicha eng qattiq talablar qo'yiladi»"
+    },
+    {
+      "q": "Emaklay boshlagan bola uchun qaysi o'yinchoqlar foydali?",
+      "c": "Yirik ayiqcha va yaltiroq koptok",
+      "w": [
+        "Piramidalar, ochiladigan sharlar va matryoshkalar",
+        "Yorqin shiqildoq",
+        "Rezina va yog'ochdan yasalgan ovozli o'yinchoqlar"
+      ],
+      "x": "«Bola emaklay boshlaganda uni harakatga undaydigan yirik ayiqcha, yaltiroq koptok kabi o'yinchoqlar foydali»"
+    }
+  ],
+  "133": [
+    {
+      "q": "Septik qanday tozalash inshooti hisoblanadi?",
+      "c": "Oqava suvlarni mexanik tozalash inshooti",
+      "w": [
+        "Oqava suvlarni fizik-kimyoviy tozalash inshooti",
+        "Oqava suvlarni sun'iy biologik tozalash inshooti",
+        "Oqava suvlarni tabiiy biologik tozalash inshooti"
+      ],
+      "x": "«Septik oqava suvlarni mexanik tozalash uchun ishlatiladi»"
+    },
+    {
+      "q": "Markazlashgan kanalizatsiya tizimlarida sun'iy biologik tozalash uchun qaysi inshootlar qo'llanadi?",
+      "c": "Aerotenklar, biosizgichlar va aylanma tursh ariqlari",
+      "w": [
+        "Sizuvchi handaqlar va yer osti sizgich maydonlari",
+        "Fizik-kimyoviy tozalash inshootlari",
+        "Septiklar va sizuvchi quduqlar"
+      ],
+      "x": "«sun'iy biologik tozalash (aerotenklar, har xil turdagi biosizgichlar, aylanma tursh ariqlari)»"
+    },
+    {
+      "q": "Kanalizatsiya tizimlari markazlashtirilmagan joylarda qaysi inshootlar qo'llanadi?",
+      "c": "Sizuvchi quduqlar va qum-shag'alli sizgichlar",
+      "w": [
+        "Aylanma tursh ariqlari va biosizgichlar",
+        "Sizish maydonlari va biologik hovuzlar",
+        "Yomg'ir kanalizatsiyasi va tutashuv bo'lmalari"
+      ],
+      "x": "«oqava suvlarni tozalash uchun sizuvchi quduqlar, yer osti sizgich maydonlari, qum-shag'alli sizgichlar, sizuvchi handaqlar, to'liq tursh uchun aerotenklar qo'llanadi»"
+    },
+    {
+      "q": "Oqava suv sarfi sutkasiga 5 m³ gacha bo'lganda septikning to'liq hisobiy hajmi qancha olinadi?",
+      "c": "Sutkalik quyilishning kamida 3 baravari",
+      "w": [
+        "Sutkalik quyilishning kamida 2,5 baravari",
+        "Oqava suv sarfining 5 foizi miqdorida",
+        "Yo'l qoplamalarini yuvish oqimining 25 foizi"
+      ],
+      "x": "«Septikning to'liq hisobiy hajmi oqava suv sarfi sutkasiga 5 m³ gacha bo'lganda sutkalik quyilishning kamida 3 baravari, 5 m³/sutkadan yuqori sarflarda kamida 2,5 baravari qilib olinadi»"
+    },
+    {
+      "q": "Yer osti sizish dalalari sug'orish quvurlari sizot suvlari sathidan qancha yuqorida joylashgan sharoitda qo'llanadi?",
+      "c": "Kamida 1 m yuqorida",
+      "w": [
+        "0,5 m yuqorida",
+        "20–50 sm yuqorida",
+        "25 m yuqorida"
+      ],
+      "x": "«sug'orish quvurlari sizot suvlari sathidan kamida 1 m yuqorida joylashgan sharoitda qo'llanadi»"
+    },
+    {
+      "q": "Sanitariya shifokori tozalash stansiyasi bo'yicha qanday tekshiruvlar o'tkazadi?",
+      "c": "Sanitariya-topografik, sanitariya-texnik va sanitariya-epidemiologik",
+      "w": [
+        "Sanitariya-topografik, sanitariya-texnik va fizik-kimyoviy",
+        "Mexanik, biologik va fizik-kimyoviy",
+        "Sanitariya-epidemiologik, mexanik va biologik"
+      ],
+      "x": "«Sanitariya shifokori tozalash stansiyasi bo'yicha uch xil tekshiruv o'tkazadi: sanitariya-topografik, sanitariya-texnik va sanitariya-epidemiologik»"
+    },
+    {
+      "q": "Tozalangan oqava suvdan olingan namunalarda nimalar aniqlanadi?",
+      "c": "BKE, koli-titr va qoldiq xlor",
+      "w": [
+        "BKE, zararsizlantirish va tursh",
+        "Koli-titr, sutkalik notekislik va qoldiq xlor",
+        "Qoldiq xlor, septik hajmi va BKE"
+      ],
+      "x": "«Tekshiruvda tozalangan oqava suvdan olingan namunalarda BKE, koli-titr va qoldiq xlor aniqlanadi»"
+    },
+    {
+      "q": "Zararsizlantirish natijasi qanday baholanadi?",
+      "c": "Koli-titr 0,000001 dan 1 gacha ko'tarilishi",
+      "w": [
+        "BKE 0,000001 dan 1 gacha kamayishi",
+        "BKE 15–20 mg/l dan oshmasligi",
+        "Koli-titr 15–20 mg/l gacha kamayishi"
+      ],
+      "x": "«Zararsizlantirish natijasi koli-titr 0,000001 dan 1 gacha ko'tarilishi bilan baholanadi»"
+    },
+    {
+      "q": "Yomg'ir kanalizatsiyasida eng ifloslangan sirt oqimining qancha qismi tozalanishi kerak?",
+      "c": "Yillik oqimning kamida 70 foizi",
+      "w": [
+        "Sutkalik o'rtacha sarfning 5 foizi",
+        "Yo'l qoplamalarini yuvish oqimining 25 foizi",
+        "Oqava suv sarfining kamida 3 baravari"
+      ],
+      "x": "«yillik oqimning kamida 70 foizi miqdorida tozalanishi kerak»"
+    },
+    {
+      "q": "Quvvati 15 m³/sutkadan kam yer osti sizish maydonlaridan sanitariya-himoya zonasi qancha olinadi?",
+      "c": "15 m olinadi",
+      "w": [
+        "25 m olinadi",
+        "5 va 8 m olinadi",
+        "20 m olinadi"
+      ],
+      "x": "«quvvati 15 m³/sutkadan kam yer osti sizish maydonlaridan 15 m olinadi»"
+    }
+  ],
+  "134": [
+    {
+      "q": "Xonadonda bir kishiga to'g'ri keladigan maydon qancha bo'lishi kerak?",
+      "c": "Kamida 16 m²",
+      "w": [
+        "Kamida 23 m²",
+        "6 m² gacha",
+        "8 m² gacha"
+      ],
+      "x": "«bir kishiga to'g'ri keladigan maydon kamida 16 m², kreslo-aravachada harakatlanadigan nogironligi bo'lgan shaxs uchun 23 m² bo'lishi kerak»"
+    },
+    {
+      "q": "Yashash xonasida sovuq davrda harorat qancha bo'lishi kerak?",
+      "c": "20–23 °C bo'lishi kerak",
+      "w": [
+        "26–28 °C bo'lishi kerak",
+        "18 °C bo'lishi kerak",
+        "25 °C bo'lishi kerak"
+      ],
+      "x": "«Yashash xonasida sovuq davrda harorat 20–23 °C, iliq davrda 26–28 °C, oshxonada sovuq davrda 18 °C, vannada 25 °C, hojatxonada 18 °C, zinapoya maydonchasida 12 °C bo'lishi kerak»"
+    },
+    {
+      "q": "Iliq davrda nisbiy namlik qancha bo'lishi kerak?",
+      "c": "30–65 foiz",
+      "w": [
+        "30–45 foiz",
+        "20–23 foiz",
+        "26–28 foiz"
+      ],
+      "x": "«Nisbiy namlik iliq davrda 30–65 foiz, sovuq davrda 30–45 foiz»"
+    },
+    {
+      "q": "Kvartiralarning yashash xonalarida kunduzi shovqinning ruxsat etilgan ekvivalent darajasi qancha?",
+      "c": "40 dBA",
+      "w": [
+        "30 dBA",
+        "55 dBA",
+        "45 dBA"
+      ],
+      "x": "«Kvartiralarning yashash xonalarida shovqinning ruxsat etilgan ekvivalent darajasi kunduzi (soat 7–23) 40 dBA, kechasi 30 dBA»"
+    },
+    {
+      "q": "Tabiiy yoritilganlik koeffitsienti (TYoK) nimaning nisbati sifatida hisoblanadi?",
+      "c": "Ichki va tashqi tabiiy yoritilganlikning foizdagi nisbati",
+      "w": [
+        "Deraza maydonining pol maydoniga nisbati",
+        "Sun'iy yoritilganlikning pol maydoniga nisbati",
+        "Ichki yoritilganlikning sun'iy yoritilganlikka nisbati"
+      ],
+      "x": "«Tabiiy yoritilganlik koeffitsienti (TYoK) ichki va tashqi tabiiy yoritilganlikning foizdagi nisbati sifatida hisoblanadi»"
+    },
+    {
+      "q": "Turar joy obyektlari qanday yo'nalishda joylashishi kerak?",
+      "c": "G'arb-sharq yo'nalishida 45° burchak ostida",
+      "w": [
+        "Dunyo tomonlariga nisbatan 200–290° oralig'ida",
+        "Sanitariya-muhofaza zonalariga nisbatan 45° oralig'ida",
+        "Hududning obodonlashtirilgan tomoniga qarab 45° burchak ostida"
+      ],
+      "x": "«Turar joy obyektlari g'arb-sharq yo'nalishida 45° burchak ostida joylashishi, derazalar g'arb tomonga 200–290° oralig'ida yo'naltirilmasligi kerak»"
+    },
+    {
+      "q": "Yordamchi xonalardan birlashtirilgan hojatxonaning maydoni qancha bo'lishi kerak?",
+      "c": "Birlashtirilgan hojatxona 4 m²",
+      "w": [
+        "Qo'l yuvgichli hojatxona 3,5 m²",
+        "Oshxona 6 m²",
+        "Dahliz va yo'lak 8 m²"
+      ],
+      "x": "«birlashtirilgan hojatxona 4 m², qo'l yuvgichli hojatxona 3,5 m²»"
+    },
+    {
+      "q": "Isitish jihozlari yuzasi harorati qancha bo'lishi kerak?",
+      "c": "90 °C dan oshmasligi kerak",
+      "w": [
+        "35 °C dan oshmasligi kerak",
+        "24 °C dan oshmasligi kerak",
+        "28–30 °C dan oshmasligi kerak"
+      ],
+      "x": "«pol yuzasi 35 °C, isitish jihozlari yuzasi 90 °C dan oshmasligi kerak»"
+    },
+    {
+      "q": "Yer osti suv manbalari hojatxonalardan qancha masofada joylashishi kerak?",
+      "c": "10–20 m dan kam bo'lmagan masofada",
+      "w": [
+        "5–15 m dan ko'p bo'lmagan masofada",
+        "1,5 m dan kam bo'lmagan masofada",
+        "20 m dan ko'p bo'lmagan masofada"
+      ],
+      "x": "«yer osti suv manbalari binodan 5–15 m, hojatxonalardan 10–20 m dan kam bo'lmagan masofada joylashadi»"
+    },
+    {
+      "q": "Jadvalning oxirgi bo'limida har bir ko'rsatkich bo'yicha nima qilinadi?",
+      "c": "O'lchangan qiymat ruxsat etilgan qiymat bilan solishtiriladi",
+      "w": [
+        "Tekshiruv sanasi va tekshirish sababi jadvalga yoziladi",
+        "Xonadonlar soni va yashovchilar soni jadvalga yoziladi",
+        "Obyekt turi, manzili va qavatliligi jadvalga yoziladi"
+      ],
+      "x": "«Jadvalning oxirgi bo'limida har bir ko'rsatkich bo'yicha o'lchangan qiymat ruxsat etilgan qiymat bilan solishtiriladi»"
+    }
+  ],
+  "135": [
+    {
+      "q": "Ekologiya deb nimaga aytiladi?",
+      "c": "Tirik organizmning atrof-muhit bilan o'zaro munosabatini o'rganadigan biologik fan",
+      "w": [
+        "Tabiiy muhitning kishilik jamiyatiga ta'sirini o'rganadigan fan",
+        "Biosferada radioaktiv izotoplarning tarqalishini o'rganadigan fan",
+        "Tur yoki jinsning muhit bilan munosabatini o'rganadigan fan"
+      ],
+      "x": "«Tirik organizmning atrof-muhit bilan o'zaro munosabatini o'rganadigan biologik fan ekologiya deb ataladi»"
+    },
+    {
+      "q": "Ekologiya atamasini fanga kim va qachon kiritgan?",
+      "c": "1866-yilda nemis zoologi E. Gekkel",
+      "w": [
+        "1859-yilda nemis tabiatshunosi Ch. Darvin",
+        "1920–1930-yillarda V.I. Vernadskiy",
+        "1964-yildan Xalqaro biologik dastur"
+      ],
+      "x": "«atamasini fanga 1866-yilda nemis zoologi E. Gekkel kiritgan»"
+    },
+    {
+      "q": "Biogeotsenoz tushunchasi nimani bildiradi?",
+      "c": "O'simliklar, hayvonlar va mikroorganizmlarning hudud sharoitlari bilan birligi",
+      "w": [
+        "Barcha turdagi jonivorlar populyatsiyasining ma'lum geografik hududdagi yig'indisi",
+        "Tirik mavjudotlar bilan mineral unsurlarning dinamik muvozanatdagi birligi",
+        "Bir tur individlarining umumiy hudud va genofondda to'planishi"
+      ],
+      "x": "«biogeotsenoz tushunchasi yer yuzining muayyan hududida yashaydigan o'simliklar, hayvonlar va mikroorganizmlarning shu hudud landshafti, iqlimi, tuprog'i va gidrologik sharoitlari bilan birligini bildiradi»"
+    },
+    {
+      "q": "Biosferaga qaysi qismlar kiradi?",
+      "c": "Atmosfera, litosfera va gidrosfera",
+      "w": [
+        "Biotsenoz, noosfera va litosfera",
+        "Atmosfera, biotsenoz va noosfera",
+        "Biogeotsenoz, gidrosfera va ekosistema"
+      ],
+      "x": "«Biosferaga atmosfera (20–30 km balandlikkacha), litosfera (7–10 km chuqurlikkacha) va gidrosfera (suvli muhit) kiradi»"
+    },
+    {
+      "q": "Noosfera nima?",
+      "c": "Odam tabiatni ongli ravishda boshqaradigan biosfera bosqichi",
+      "w": [
+        "Hayot mavjud joylar yig'indisi",
+        "Ma'lum geografik hududda yashovchi populyatsiyalar yig'indisi",
+        "Organizmning atrof-muhit omillariga reaksiyasi"
+      ],
+      "x": "«noosfera biosfera rivojlanishining shunday bosqichidir, unda odam tabiatni ongli ravishda boshqaradi»"
+    },
+    {
+      "q": "Odam muhitga nisbatan boshqa tirik organizmlardan nimasi bilan farq qiladi?",
+      "c": "Muhitni o'zining fiziologik va ijtimoiy talablariga ongli ravishda bo'ysundiradi",
+      "w": [
+        "Boshqa tirik organizmlar kabi muhitga passiv moslashib yashaydi",
+        "Tabiatning o'zini-o'zi tozalash xususiyatiga to'liq tayanib yashaydi",
+        "Muhit omillarining organizmlarga ta'siriga ko'ra bo'ysunadi"
+      ],
+      "x": "«Boshqa tirik organizmlardan farqli o'laroq, odam muhitga passiv moslashmaydi, uni o'zining fiziologik va ijtimoiy talablariga ongli ravishda bo'ysundiradi»"
+    },
+    {
+      "q": "Atmosfera havosini ifloslaydigan zaharli moddalarning 40 foizi qaysi manbadan chiqadi?",
+      "c": "Transportdan chiqadi",
+      "w": [
+        "Turli yoqilg'ilardan chiqadi",
+        "Ishlab chiqarish jarayonidan chiqadi",
+        "Boshqa manbalardan chiqadi"
+      ],
+      "x": "«Atmosfera havosini ifloslaydigan zaharli moddalarning 40 foizi transportdan, 20 foizi turli yoqilg'ilardan, 15 foizi ishlab chiqarish jarayonidan, 25 foizi boshqa manbalardan chiqadi»"
+    },
+    {
+      "q": "Xalqaro biologik dasturning asosiy maqsadi nima?",
+      "c": "Yer kurrasining turli joylaridagi ekosistemalar mahsuldorligini o'rganish",
+      "w": [
+        "Tabiiy boyliklarni qo'riqlash tadbirlariga ilmiy asos berish",
+        "Radioaktiv izotoplarning tarqalish yo'llarini o'rganish",
+        "Falokatlarning oldini olish yo'llarini topish"
+      ],
+      "x": "«1964-yildan Xalqaro biologik dastur doirasida ishlar boshlangan, uning asosiy maqsadi yer kurrasining turli joylaridagi ekosistemalar mahsuldorligini o'rganishdir»"
+    },
+    {
+      "q": "Ekologiyaning asosiy vazifasi nima?",
+      "c": "Inson yaratgan va tabiiy tizimlarni miqdoriy usullar yordamida o'rganish",
+      "w": [
+        "Biosferada radioaktiv izotoplarning tarqalish yo'llarini aniqlash",
+        "Odamni tabiat ustidan hukmron qilib qo'yish yo'llarini topish",
+        "Biotsenozni inson ma'qul tomonga o'zgartirish yo'llarini topish"
+      ],
+      "x": "«Ekologiyaning asosiy vazifasi inson yaratgan va tabiiy tizimlarning tuzilishi hamda vazifaviy asoslarini miqdoriy usullar yordamida batafsil o'rganishdir»"
+    },
+    {
+      "q": "Radioekologiya nimani tekshiradi?",
+      "c": "Biosferada radioaktiv izotoplarning tarqalish yo'llarini va ekosistemaga ta'sirini",
+      "w": [
+        "Tabiiy muhitning kishilik jamiyatiga ta'sirini va kasalliklar tarqalishini",
+        "Muhit omillarining o'simlik va hayvon organizmlariga ta'sirini va reaksiyasini",
+        "Turlarning o'rab turgan muhit bilan o'zaro munosabatini va fiziologiyasini"
+      ],
+      "x": "«u biosferada radioaktiv izotoplarning tarqalish yo'llarini va radioaktivlikning ekosistemaga ta'sirini tekshiradi»"
+    }
+  ]
+}
