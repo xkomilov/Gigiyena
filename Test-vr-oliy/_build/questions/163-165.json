@@ -1,0 +1,308 @@
+{
+ "163": [
+  {
+   "q": "Dars (akademik soat) davomiyligi barcha sinflarda qancha daqiqadan oshmaydi?",
+   "c": "45 daqiqadan",
+   "w": [
+    "35 daqiqadan",
+    "40 daqiqadan",
+    "60 daqiqadan"
+   ],
+   "x": "«Dars (akademik soat) davomiyligi barcha sinflarda 45 daqiqadan oshmaydi»"
+  },
+  {
+   "q": "Kompensatsiyalovchi sinflarda dars qancha daqiqadan oshmaydi?",
+   "c": "40 daqiqadan",
+   "w": [
+    "45 daqiqadan",
+    "35 daqiqadan",
+    "30 daqiqadan"
+   ],
+   "x": "«kompensatsiyalovchi sinflarda dars 40 daqiqadan oshmaydi»"
+  },
+  {
+   "q": "Asosiy fanlar bo'yicha darsda o'quv ishining zichligi qancha bo'lishi kerak?",
+   "c": "Zichlik 60–80 foiz",
+   "w": [
+    "Zichlik 10–15 foiz",
+    "Zichlik 30–45 foiz",
+    "Zichlik 25–35 foiz"
+   ],
+   "x": "«o'quv ishining zichligi 60–80 foizni tashkil etishi kerak»"
+  },
+  {
+   "q": "Dars qaysi qismlarga bo'linadi?",
+   "c": "Kirish, asosiy va yakuniy qismlarga",
+   "w": [
+    "Tashkiliy, nazorat va yakuniy qismlarga",
+    "Kirish va yakuniy qismlarga",
+    "So'rov, mashq va nazorat qismlariga"
+   ],
+   "x": "«kirish (tashkiliy tadbirlar va so'rov), asosiy (yangi materialni bayon etish) va yakuniy (mashq qilib mustahkamlash)»"
+  },
+  {
+   "q": "1–4-sinflarda faoliyat turlarining o'rtacha uzluksiz davomiyligi qancha?",
+   "c": "7–10 daqiqadan oshmaydi",
+   "w": [
+    "10–15 daqiqadan oshmaydi",
+    "20 daqiqadan oshmaydi",
+    "3–4 daqiqadan oshmaydi"
+   ],
+   "x": "«o'rtacha uzluksiz davomiyligi 1–4-sinflarda 7–10 daqiqadan»"
+  },
+  {
+   "q": "O'quv xonalarida havo harorati iqlim sharoitiga qarab qancha bo'lishi kerak?",
+   "c": "Havo harorati 18–20 °C",
+   "w": [
+    "Havo harorati 15–17 °C",
+    "Havo harorati 22–25 °C",
+    "Havo harorati 10–12 °C"
+   ],
+   "x": "«havo harorati iqlim sharoitiga qarab 18–20 °C»"
+  },
+  {
+   "q": "Bolalar yo'qligida xonalar harorati qanchadan past bo'lmasligi lozim?",
+   "c": "Harorat 15 °C dan past bo'lmasligi",
+   "w": [
+    "Harorat 18 °C dan past bo'lmasligi",
+    "Harorat 10 °C dan past bo'lmasligi",
+    "Harorat 20 °C dan past bo'lmasligi"
+   ],
+   "x": "«xonalar harorati 15 °C dan past bo'lmasligi lozim»"
+  },
+  {
+   "q": "O'quv xonalarida tabiiy yoritilganlik koeffitsiyenti kamida qancha bo'lishi kerak?",
+   "c": "Kamida 1,5 foiz",
+   "w": [
+    "Kamida 1:6",
+    "Kamida 0,5 foiz",
+    "Kamida 3 foiz"
+   ],
+   "x": "«tabiiy yoritilganlik koeffitsiyenti kamida 1,5 foiz»"
+  },
+  {
+   "q": "Ish stollarida sun'iy yoritilganlik qancha bo'lishi kerak?",
+   "c": "300–500 lk",
+   "w": [
+    "150–200 lk",
+    "500–1000 lk",
+    "200 lk"
+   ],
+   "x": "«Sun'iy yoritilganlik ish stollarida 300–500 lk»"
+  },
+  {
+   "q": "O'quv xonasida qatorlar orasi kamida qancha bo'ladi?",
+   "c": "Kamida 60 sm",
+   "w": [
+    "Kamida 240 sm",
+    "Kamida 30 sm",
+    "Kamida 70 sm"
+   ],
+   "x": "«qatorlar orasi kamida 60 sm»"
+  }
+ ],
+ "164": [
+  {
+   "q": "Gigiyenik tamoyillardan birinchisi nima?",
+   "c": "Yuklamaning yosh va individual xususiyatlarga mosligi",
+   "w": [
+    "O'qitishning optimal sharoitlarini ta'minlash",
+    "O'quv jarayonining ilmiy tashkil etilishi",
+    "Ovqatlanish va tibbiy xizmatni tashkil etish"
+   ],
+   "x": "«Birinchi tamoyil — yuklamaning yosh va individual xususiyatlarga mosligi»"
+  },
+  {
+   "q": "Ikkinchi gigiyenik tamoyil nima?",
+   "c": "O'quv jarayonining ilmiy tashkil etilishi",
+   "w": [
+    "Yuklamaning yosh xususiyatlarga mosligi",
+    "Mikroiqlim va yoritilganlikni ta'minlash",
+    "Ovqatlanish va tibbiy xizmat"
+   ],
+   "x": "«Ikkinchi tamoyil — maktabda o'quv jarayonining ilmiy tashkil etilishi»"
+  },
+  {
+   "q": "Uchinchi gigiyenik tamoyil nima?",
+   "c": "O'qitishning optimal sharoitlarini ta'minlash",
+   "w": [
+    "Yuklamaning yosh xususiyatlarga mosligi",
+    "Ish qobiliyati dinamikasini hisobga olish",
+    "Dars jadvalini gigiyenik tuzish"
+   ],
+   "x": "«Uchinchi tamoyil — o'qitishning optimal sharoitlarini ta'minlash»"
+  },
+  {
+   "q": "Zamonaviy maktabda yetakchi tamoyil qaysi?",
+   "c": "Rivojlantiruvchi ta'lim",
+   "w": [
+    "Majburlab o'qitish",
+    "Yengillashtirilgan ta'lim",
+    "Individual o'qitish"
+   ],
+   "x": "«Zamonaviy maktabda yetakchi tamoyil — aqliy rivojlanishni rag'batlantiruvchi rivojlantiruvchi ta'lim»"
+  },
+  {
+   "q": "Kunning boshida qaysi fanlar qo'yiladi?",
+   "c": "Ona tili, adabiyot, matematika",
+   "w": [
+    "Rasm va chizmachilik",
+    "Mehnat va jismoniy tarbiya",
+    "Applikatsiya va loy bilan ishlash"
+   ],
+   "x": "«Kunning boshida, ish qobiliyati yuqori bo'lganda, asosan ikkinchi signal tizimiga yuklama beradigan fanlar (ona tili, adabiyot, matematika va boshqalar)»"
+  },
+  {
+   "q": "Mehnat va jismoniy tarbiya darslari qaysi darslarda o'tkaziladi?",
+   "c": "3–4-darslarda",
+   "w": [
+    "1-darsda",
+    "Oxirgi darsda",
+    "2-darsda"
+   ],
+   "x": "«Mehnat va jismoniy tarbiya darslari kun o'rtasida — 3–4-darslarda»"
+  },
+  {
+   "q": "Maktabda jismoniy tarbiya haftasiga kamida qancha o'tkaziladi?",
+   "c": "Kamida 3 soat",
+   "w": [
+    "Kamida 1 soat",
+    "Kamida 6 soat",
+    "Kamida 2 soat"
+   ],
+   "x": "«Maktabda jismoniy tarbiya haftasiga kamida 3 soat o'tkaziladi»"
+  },
+  {
+   "q": "AKT o'quv xonasida har bir foydalanuvchi ish joyi maydoni qancha?",
+   "c": "Kamida 4–6 m²",
+   "w": [
+    "Kamida 18 m²",
+    "Kamida 2,8 m²",
+    "Kamida 1 m²"
+   ],
+   "x": "«har bir foydalanuvchining ish joyi maydoni kamida 4–6 m²»"
+  },
+  {
+   "q": "AKT darslari bir kunda necha martadan ko'p bo'lmaydi?",
+   "c": "Bir kunda bir martadan",
+   "w": [
+    "Bir kunda uch martadan",
+    "Bir kunda to'rt martadan",
+    "Bir kunda ikki martadan"
+   ],
+   "x": "«AKT darslari bir kunda bir martadan va haftada uchtadan ko'p bo'lmagan»"
+  },
+  {
+   "q": "AKT bilan mashg'ulotlar soat nechagacha tugaydi?",
+   "c": "Soat 18.00 gacha",
+   "w": [
+    "Soat 15.00 gacha",
+    "Soat 20.00 gacha",
+    "Soat 12.00 gacha"
+   ],
+   "x": "«mashg'ulotlar soat 18.00 gacha tugaydi»"
+  }
+ ],
+ "165": [
+  {
+   "q": "Ta'lim muassasalarida tibbiy ta'minotning asosiy maqsadi nima?",
+   "c": "Jismoniy va ruhiy salomatlikni saqlash",
+   "w": [
+    "O'quv yuklamasini oshirish va ko'paytirish",
+    "Katta o'quv yuklamasi xavfini oshirish",
+    "Past harakat faolligini shakllantirish"
+   ],
+   "x": "«asosiy maqsadi — jismoniy va ruhiy salomatlikni saqlash va mustahkamlash»"
+  },
+  {
+   "q": "Bolalar 3 yoshdan 18 yoshgacha mutaxassislar ko'rigidan necha marta o'tishi kerak?",
+   "c": "10 marta",
+   "w": [
+    "3 marta",
+    "5 marta",
+    "18 marta"
+   ],
+   "x": "«Har bir bola 3 yoshdan 18 yoshgacha mutaxassislar tomonidan profilaktik ko'riklarda 10 marta ko'rikdan o'tishi kerak»"
+  },
+  {
+   "q": "Maktabda salomatlik varag'iga nimalar kiritiladi?",
+   "c": "Antropometrik ma'lumotlar, salomatlik guruhi, tibbiy tavsiyalar",
+   "w": [
+    "Sinf to'ldirilishi, uy vazifasi va ovqatlanish tartibi",
+    "O'quv yuklamasi, tanaffus davomiyligi va yoritilganlik",
+    "Dars jadvali va ovqat bloki ishi ustidan nazorat"
+   ],
+   "x": "«antropometrik ma'lumotlar, salomatlik guruhi, jismoniy tarbiya mashg'ulotlari guruhi, salomatlik holati, tavsiya etilgan mebel o'lchami va tibbiy tavsiyalar kiritiladigan salomatlik varag'i»"
+  },
+  {
+   "q": "Pedikulyozni aniqlash uchun ko'rik yilda kamida necha marta o'tkaziladi?",
+   "c": "Kamida 4 marta",
+   "w": [
+    "Kamida 1 marta",
+    "Kamida 12 marta",
+    "Kamida 2 marta"
+   ],
+   "x": "«har ta'tildan keyin yilda kamida 4 marta»"
+  },
+  {
+   "q": "Pedikulyoz ko'rigidan keyin taroq nima bilan ishlanadi?",
+   "c": "Qaynoq suv yoki spirt eritmasi",
+   "w": [
+    "Qaynoq suv va sovun eritmasi",
+    "Xlorli eritma yoki dezinfeksiya vositasi",
+    "Tibbiy asboblar uchun sterilizatsiya eritmasi"
+   ],
+   "x": "«har ko'rikdan keyin taroq qaynoq suv bilan ishlanadi yoki 70° li spirt eritmasi bilan artiladi»"
+  },
+  {
+   "q": "Qo'tir bilan aloqada bo'lgan sinflarda o'quvchilar terisi qanday ko'rikdan o'tkaziladi?",
+   "c": "10 kun oralig'ida uch marta",
+   "w": [
+    "10 kun oralig'ida bir marta",
+    "5 kun oralig'ida uch marta",
+    "10 kun oralig'ida to'rt marta"
+   ],
+   "x": "«o'quvchilar terisi 10 kun oralig'ida uch marta ko'rikdan o'tkaziladi»"
+  },
+  {
+   "q": "Maktabda umumiy tozalash qanchalik tez-tez o'tkaziladi?",
+   "c": "Kamida oyiga bir marta",
+   "w": [
+    "Har kuni",
+    "Yilda bir marta",
+    "Kamida oyiga ikki marta"
+   ],
+   "x": "«Kamida oyiga bir marta barcha xonalarda texnik xodimlar tomonidan»"
+  },
+  {
+   "q": "Oshxonada qaysi materialdan tayyorlangan jihozlardan foydalanish taqiqlanadi?",
+   "c": "Alyuminiydan",
+   "w": [
+    "Zanglamaydigan po'latdan",
+    "Chinnidan",
+    "Shishadan"
+   ],
+   "x": "«alyuminiydan tayyorlangan oshxona jihozlaridan foydalanish taqiqlanadi»"
+  },
+  {
+   "q": "Oshxona har bir o'ringa kamida nechta to'plam idish-tovoq bilan ta'minlanadi?",
+   "c": "Kamida ikki to'plam",
+   "w": [
+    "Kamida bir to'plam",
+    "Kamida ikki to'plam va ikkita idish",
+    "Kamida uch to'plam"
+   ],
+   "x": "«har bir o'ringa kamida ikki to'plam oshxona idish-tovoqlari bilan ta'minlanadi»"
+  },
+  {
+   "q": "Kompleks profilaktik ko'riklar o'tkazilmaydigan yillarda nima o'tkaziladi?",
+   "c": "Yilda bir marta skrining-testlash va pediatr ko'rigi",
+   "w": [
+    "Yilda ikki marta skrining-testlash va mutaxassis ko'rigi",
+    "Oyiga bir marta pediatr ko'rigi va laborator tekshiruv",
+    "Kompleks ko'riklar o'tkaziladigan yillarda stomatolog ko'rigi"
+   ],
+   "x": "«Kompleks ko'riklar o'tkazilmaydigan yosh davrlarida yilda bir marta shifokorgacha skrining-testlash dasturi va maktabdagi pediatr shifokorning majburiy profilaktik ko'rigi o'tkaziladi»"
+  }
+ ]
+}
