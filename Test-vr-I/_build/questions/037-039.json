@@ -1,0 +1,318 @@
+{
+ "037": [
+  {
+   "q": "Jismoniy termoregulyatsiya nimani bildiradi?",
+   "c": "Issiqlik berilishini",
+   "w": [
+    "Issiqlik hosil bo'lishini",
+    "Issiqlik to'planishini",
+    "Issiqlik muvozanatining buzilishini"
+   ],
+   "x": "«issiqlik hosil bo'lishi (kimyoviy termoregulyatsiya) va issiqlik berilishi (jismoniy termoregulyatsiya)»"
+  },
+  {
+   "q": "Qaysi harorat oralig'i befarqlik zonasi hisoblanadi?",
+   "c": "15-25 daraja",
+   "w": [
+    "5-10 daraja",
+    "30-35 daraja",
+    "40-45 daraja"
+   ],
+   "x": "«15-25 daraja befarqlik zonasi hisoblanadi»"
+  },
+  {
+   "q": "Issiqlik berishning qancha qismi nurlanishga to'g'ri keladi?",
+   "c": "Issiqlik berishning 40-45 foizi",
+   "w": [
+    "Issiqlik berishning 30-40 foizi",
+    "Issiqlik berishning 10-15 foizi",
+    "Issiqlik berishning 85 foizi"
+   ],
+   "x": "«Issiqlik berishning taxminan 30-40 foizi o'tkazish va konveksiyaga, 40-45 foizi nurlanishga, 10-15 foizi bug'lanishga to'g'ri keladi»"
+  },
+  {
+   "q": "Konveksiya qaysi harorat atrofida butunlay to'xtaydi?",
+   "c": "+35-36 daraja atrofida",
+   "w": [
+    "+15-25 daraja atrofida",
+    "+10-12 daraja atrofida",
+    "+45 daraja atrofida"
+   ],
+   "x": "«konveksiya keskin kamayadi va +35-36 daraja atrofida butunlay to'xtaydi»"
+  },
+  {
+   "q": "1 g ter bug'langanda organizm qancha issiqlik yo'qotadi?",
+   "c": "1 g ter bug'langanda taxminan 0,6 kkal",
+   "w": [
+    "1 g ter bug'langanda taxminan 0,06 kkal",
+    "1 g ter bug'langanda taxminan 6 kkal",
+    "1 g ter bug'langanda taxminan 60 kkal"
+   ],
+   "x": "«1 g ter bug'langanda organizm taxminan 0,6 kkal issiqlik yo'qotadi»"
+  },
+  {
+   "q": "Ia toifadagi ishlarda umumiy energiya sarfi qancha?",
+   "c": "Soatiga 120 kkal gacha",
+   "w": [
+    "Soatiga 150-200 kkal",
+    "Soatiga 200-250 kkal",
+    "Soatiga 250 kkaldan ortiq"
+   ],
+   "x": "«Ia toifada sarf soatiga 120 kkal gacha, Ib toifada 120-150, IIa toifada 150-200, IIb toifada 200-250 kkal, III toifada esa 250 kkaldan ortiq»"
+  },
+  {
+   "q": "III toifadagi ishlarda umumiy energiya sarfi qancha?",
+   "c": "250 kkaldan ortiq",
+   "w": [
+    "120 kkal gacha",
+    "120-150 kkal",
+    "200-250 kkal"
+   ],
+   "x": "«III toifada esa 250 kkaldan ortiq»"
+  },
+  {
+   "q": "Suv yo'qotish tana vaznining qancha qismigacha bo'lsa holsizlik va uyquchanlik kuzatiladi?",
+   "c": "Tana vaznining 5 foizigacha",
+   "w": [
+    "Tana vaznining 6-10 foizigacha",
+    "Tana vaznining 10 foizidan ko'p",
+    "Tana vaznining 15 foizidan ko'p"
+   ],
+   "x": "«Suv yo'qotish tana vaznining 5 foizigacha bo'lsa holsizlik va uyquchanlik»"
+  },
+  {
+   "q": "Kuyishning oldini olish uchun o'rab turuvchi sirtlar harorati qanchadan oshmasligi kerak?",
+   "c": "45 darajadan oshmasligi kerak",
+   "w": [
+    "25 darajadan oshmasligi kerak",
+    "90 darajadan oshmasligi kerak",
+    "15 darajadan oshmasligi kerak"
+   ],
+   "x": "«o'rab turuvchi sirtlar harorati 45 darajadan oshmasligi kerak»"
+  },
+  {
+   "q": "Akklimatizatsiyaning birinchi bosqichi (qisman moslashish) qancha davom etadi?",
+   "c": "Dastlabki soatlardan 14 sutkagacha",
+   "w": [
+    "Dastlabki soatlardan 2 sutkagacha",
+    "Dastlabki soatlardan 30 sutkagacha",
+    "Dastlabki soatlardan 1 yilgacha"
+   ],
+   "x": "«Birinchi bosqich (qisman moslashish) dastlabki soatlardan 14 sutkagacha»"
+  }
+ ],
+ "038": [
+  {
+   "q": "Jahon meteorologiya tashkiloti iqlim normalarini hisoblash uchun qancha yillik davrlar bo'yicha o'rtacha qiymatlardan foydalanadi?",
+   "c": "30 yillik davrlar bo'yicha",
+   "w": [
+    "5 yillik davrlar bo'yicha",
+    "10 yillik davrlar bo'yicha",
+    "100 yillik davrlar bo'yicha"
+   ],
+   "x": "«Jahon meteorologiya tashkiloti iqlim normalarini hisoblash uchun 30 yillik davrlar bo'yicha o'rtacha qiymatlardan foydalanadi»"
+  },
+  {
+   "q": "Yanvar va iyul oylaridagi o'rtacha haroratga qarab hududlar qaysi iqlim turlariga bo'linadi?",
+   "c": "Sovuq, mo'tadil, iliq va issiq",
+   "w": [
+    "Dengiz, kontinental, cho'l va tog'",
+    "Maqbul, bezovta qiluvchi, o'tkir va og'ir",
+    "Yengil, o'rtacha, og'ir va o'ta og'ir"
+   ],
+   "x": "«hududlar to'rt iqlim turiga bo'linadi: sovuq, mo'tadil, iliq va issiq»"
+  },
+  {
+   "q": "Xona harorati 18 °C bo'lganda teri orqali issiqlikning qancha qismi yo'qoladi?",
+   "c": "85 foizga yaqini",
+   "w": [
+    "15 foizga yaqini",
+    "30 foizga yaqini",
+    "50 foizga yaqini"
+   ],
+   "x": "«Xona harorati 18 °C bo'lganda teri orqali issiqlikning 85 foizga yaqini yo'qoladi»"
+  },
+  {
+   "q": "Og'ir ishda bir sutkada ajraladigan ter miqdori qancha?",
+   "c": "6-10 litrgacha",
+   "w": [
+    "1-2 litrgacha",
+    "12 litrgacha",
+    "30 litrgacha"
+   ],
+   "x": "«Og'ir ishda bir sutkada ajraladigan ter miqdori 6-10 litrgacha yetadi»"
+  },
+  {
+   "q": "Turar joy yashash xonalarida sovuq davrda havo harorati qancha bo'lishi kerak?",
+   "c": "Issiqlikning 85 foizga yaqini yo'qoladi",
+   "w": [
+    "Issiqlikning 15 foizga yaqini yo'qoladi",
+    "Issiqlikning 30 foizga yaqini yo'qoladi",
+    "Issiqlikning 50 foizga yaqini yo'qoladi"
+   ],
+   "x": "«teri orqali issiqlikning 85 foizga yaqini yo'qoladi»"
+  },
+  {
+   "q": "Davriy yoqiladigan xonalarda sutka davomida havo harorati qanchadan ortiq o'zgarmasligi lozim?",
+   "c": "±3 °C dan ortiq o'zgarmasligi lozim",
+   "w": [
+    "±1 °C dan ortiq o'zgarmasligi lozim",
+    "±5 °C dan ortiq o'zgarmasligi lozim",
+    "±10 °C dan ortiq o'zgarmasligi lozim"
+   ],
+   "x": "«sutka davomida havo harorati ±3 °C dan ortiq o'zgarmasligi lozim»"
+  },
+  {
+   "q": "Fedorov tasnifida qaysi uch ob-havo turi ajratiladi?",
+   "c": "Maqbul, bezovta qiluvchi va o'tkir ob-havo",
+   "w": [
+    "Sovuq, mo'tadil va issiq ob-havo",
+    "Siklon, antitsiklon va biotrop ob-havo",
+    "Past, o'rta va yuqori kuchli ob-havo"
+   ],
+   "x": "«Fedorov tasnifida uch tur ajratiladi: maqbul, bezovta qiluvchi va o'tkir ob-havo»"
+  },
+  {
+   "q": "Meteosezgir odamlar aholining qancha qismini tashkil etadi?",
+   "c": "30-70 foizini",
+   "w": [
+    "5-10 foizini",
+    "90-99 foizini",
+    "10-20 foizini"
+   ],
+   "x": "«Meteosezgir odamlar aholining 30-70 foizini tashkil etadi»"
+  },
+  {
+   "q": "Katatermometriyada normal qiymat qancha?",
+   "c": "5,5-7 mkal/sm² soniyada",
+   "w": [
+    "1,5-2 mkal/sm² soniyada",
+    "15-17 mkal/sm² soniyada",
+    "0,5-1 mkal/sm² soniyada"
+   ],
+   "x": "«normal qiymat 5,5-7 mkal/sm² soniyada»"
+  },
+  {
+   "q": "Standart iqlim normalari qaysi yillar uchun to'planadi?",
+   "c": "Standart normalar 1991-2020 yillar uchun to'planadi",
+   "w": [
+    "Standart normalar 1961-1990 yillar uchun to'planadi",
+    "Standart normalar 2001-2030 yillar uchun to'planadi",
+    "Standart normalar 1900-1930 yillar uchun to'planadi"
+   ],
+   "x": "«standart normalar 1991-2020 yillar uchun to'planadi»"
+  }
+ ],
+ "039": [
+  {
+   "q": "Akklimatizatsiya qanday yuzaga keladi?",
+   "c": "Katta miya yarim sharlari po'stlog'ida yangi dinamik stereotip hosil bo'lishi",
+   "w": [
+    "Jigar va buyrak to'qimalarida yangi dinamik stereotip hosil bo'lishi",
+    "Yurak-tomir tizimida yangi bog'lanishlar hosil bo'lishi",
+    "Periferik qon tomirlarda yangi bog'lanishlar hosil bo'lishi"
+   ],
+   "x": "«Akklimatizatsiya katta miya yarim sharlari po'stlog'ida vaqt bilan belgilanadigan yangi bog'lanishlar va yangi dinamik stereotip hosil bo'lishi bilan yuzaga keladigan murakkab fiziologik jarayondir»"
+  },
+  {
+   "q": "Moslashishda moddalar almashinuvining nasldan o'tmaydigan o'zgarishi qanday nomlanadi?",
+   "c": "Modifikatsiya",
+   "w": [
+    "Tabiiy tanlanish",
+    "Dekompensatsiya",
+    "Kompensatsiya"
+   ],
+   "x": "«moddalar almashinuvining o'zgarishi, ya'ni modifikatsiya, nasldan o'tmaydi»"
+  },
+  {
+   "q": "Organizmga qo'yiladigan talab kompensator imkoniyatdan oshsa nima rivojlanadi?",
+   "c": "Dekompensatsiya rivojlanadi",
+   "w": [
+    "Akklimatizatsiya yuz beradi",
+    "Tabiiy tanlanish yuz beradi",
+    "Modifikatsiya yuz beradi"
+   ],
+   "x": "«yaqqol patologik jarayonlar bilan dekompensatsiya rivojlanadi»"
+  },
+  {
+   "q": "Sovuq iqlimga akklimatizatsiyada vitaminlar balansi qanday buziladi?",
+   "c": "Askorbin kislota sarfi ortadi va D vitamini sintezi buziladi",
+   "w": [
+    "Askorbin kislota sarfi kamayadi va D vitamini sintezi kuchayadi",
+    "Vitaminlar balansi o'zgarmaydi va sarfi kamayadi",
+    "Askorbin kislota sintezi ortadi va D vitamini sarfi kamayadi"
+   ],
+   "x": "«askorbin kislota sarfi ortadi va D vitamini sintezi buziladi»"
+  },
+  {
+   "q": "Markaziy Antarktidada yangi kelganlar og'ir ishda ochiq havoda qancha tura oladi?",
+   "c": "Bir soatdan ortiq tura olmaydi",
+   "w": [
+    "Ikki soatdan ortiq tura olmaydi",
+    "Besh soatdan ortiq tura olmaydi",
+    "Sutkadan ortiq tura olmaydi"
+   ],
+   "x": "«yangi kelganlar og'ir ishda ochiq havoda bir soatdan ortiq tura olmaydi»"
+  },
+  {
+   "q": "Cho'l va yarim cho'llarda havo harorati 50 °C va undan yuqori bo'lib, qancha davom etadi?",
+   "c": "5-7 oy davom etadi",
+   "w": [
+    "1-2 oy davom etadi",
+    "10-12 oy davom etadi",
+    "3-4 oy davom etadi"
+   ],
+   "x": "«havo harorati 50 °C va undan yuqori bo'lib, 5-7 oy davom etadi»"
+  },
+  {
+   "q": "Terlash tufayli tana vaznining qancha qismidan ortig'i yo'qolsa, qaytmas o'zgarishlar boshlanadi?",
+   "c": "15 foizdan ortig'i",
+   "w": [
+    "5 foizdan ortig'i",
+    "1 foizdan ortig'i",
+    "50 foizdan ortig'i"
+   ],
+   "x": "«tana vaznining 15 foizdan ortig'i yo'qolsa yurak-tomir va asab tizimida qaytmas o'zgarishlar boshlanadi»"
+  },
+  {
+   "q": "Xona derazalarini g'arbga qaysi oraliqda yo'naltirib bo'lmaydi?",
+   "c": "200-290° oralig'ida",
+   "w": [
+    "90-290° oralig'ida",
+    "20-90° oralig'ida",
+    "50-90° oralig'ida"
+   ],
+   "x": "«Xona derazalarini g'arbga 200-290° oralig'ida yo'naltirib bo'lmaydi»"
+  },
+  {
+   "q": "Ortiqcha qizishni kamaytirish uchun devor qalinligi qancha bo'lishi kerak?",
+   "c": "Kamida 55-60 sm",
+   "w": [
+    "Kamida 10-15 sm",
+    "Kamida 25-30 sm",
+    "Kamida 5-6 sm"
+   ],
+   "x": "«Qalinligi kamida 55-60 sm bo'lgan devor, soyabon, panjara, ko'kalamzorlashtirish va erkin qurilish ortiqcha qizishni kamaytiradi»"
+  },
+  {
+   "q": "Bolalar poyabzali o'lchamida barmoqlar oldida qancha zaxira qoldiriladi?",
+   "c": "Barmoqlar oldida 10 mm",
+   "w": [
+    "Barmoqlar oldida 5 mm",
+    "Barmoqlar oldida 20 mm",
+    "Barmoqlar oldida 30 mm"
+   ],
+   "x": "«raqamlar orasidagi farq 5 mm, barmoqlar oldida 10 mm zaxira qoldiriladi»"
+  },
+  {
+   "q": "3-7 yoshdagi bolalar kiyimida sintetik tola ulushi qanchagacha bo'lishi mumkin?",
+   "c": "Sintetik tola ulushi 50 foizgacha",
+   "w": [
+    "Sintetik tola ulushi 10 foizgacha",
+    "Sintetik tola ulushi 25 foizgacha",
+    "Sintetik tola ulushi 100 foizgacha"
+   ],
+   "x": "«3-7 yoshda sintetik tola ulushi 50 foizgacha bo'lishi mumkin»"
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "040": [
+  {
+   "q": "Yengil ionlar qanday tezlikda harakatlanadi?",
+   "c": "Yengil ionlar 1-2 sm/s tezlikda harakatlanadi",
+   "w": [
+    "Yengil ionlar 10-20 sm/s tezlikda harakatlanadi",
+    "Yengil ionlar 1-2 m/s tezlikda harakatlanadi",
+    "Yengil ionlar 5-7 sm/s tezlikda harakatlanadi"
+   ],
+   "x": "«Yengil ionlar 1-2 sm/s tezlikda harakatlanadi, 1-2 daqiqa yashaydi va tez rekombinatsiyalanadi»"
+  },
+  {
+   "q": "Og'ir ionlar qanday hosil bo'ladi?",
+   "c": "Yengil ionlarning chang va mikrob tanachalariga birikishidan",
+   "w": [
+    "Neytral atomdan elektronning ajralishidan",
+    "Musbat va manfiy ionlarning bir-biriga birikishidan",
+    "Yengil ionlarning chang va xlorofill zarralariga birikishidan"
+   ],
+   "x": "«Og'ir ionlar yengil ionlarning chang va mikrob tanachalariga birikishidan hosil bo'ladi»"
+  },
+  {
+   "q": "Sanoat shaharlarida 1 sm³ havoda yengil ionlar qancha bo'ladi?",
+   "c": "200-300 va undan kam",
+   "w": [
+    "2-3 ming va undan ko'p",
+    "1 mln gacha bo'ladi",
+    "50 000 gacha bo'ladi"
+   ],
+   "x": "«Kurort joylarida 1 sm³ havoda 2-3 ming yengil ion bo'lsa, sanoat shaharlarida 200-300 va undan kam bo'ladi»"
+  },
+  {
+   "q": "Binolar havosida minimal zarur daraja manfiy ionlar uchun qancha?",
+   "c": "Manfiy ionlar uchun 600",
+   "w": [
+    "Manfiy ionlar uchun 400",
+    "Manfiy ionlar uchun 3000-5000",
+    "Manfiy ionlar uchun 50 000"
+   ],
+   "x": "«Minimal zarur daraja musbat ionlar uchun 400, manfiy ionlar uchun 600»"
+  },
+  {
+   "q": "Binolar havosida maqbul daraja manfiy ionlar uchun qancha?",
+   "c": "Manfiy ionlar uchun 3000-5000",
+   "w": [
+    "Manfiy ionlar uchun 1500-3000",
+    "Manfiy ionlar uchun 1 mln",
+    "Manfiy ionlar uchun 225"
+   ],
+   "x": "«Maqbul daraja musbat ionlar uchun 1500-3000, manfiy ionlar uchun 3000-5000»"
+  },
+  {
+   "q": "Ionlar soni ion hisoblagichi bilan qanchalik tez-tez o'lchanadi?",
+   "c": "Chorakda kamida bir marta",
+   "w": [
+    "Oyda kamida bir marta",
+    "Yiliga kamida bir marta",
+    "Haftada kamida bir marta"
+   ],
+   "x": "«Ionlar soni ion hisoblagichi bilan chorakda kamida bir marta o'lchanadi»"
+  },
+  {
+   "q": "Ionizator metall buyumdan qancha masofada o'rnatiladi?",
+   "c": "Metall buyumdan kamida 1 m masofada",
+   "w": [
+    "Metall buyumdan kamida 10 m masofada",
+    "Metall buyumdan kamida 5 m masofada",
+    "Metall buyumdan kamida 20 m masofada"
+   ],
+   "x": "«Ionizator metall buyumdan kamida 1 m masofada o'rnatiladi»"
+  },
+  {
+   "q": "Katta odamning bosh va oyoqlari orasidagi potensiallar farqi qancha?",
+   "c": "Potensiallar farqi 225 V",
+   "w": [
+    "Potensiallar farqi 22 V",
+    "Potensiallar farqi 225 mV",
+    "Potensiallar farqi 100 V"
+   ],
+   "x": "«Katta odamning bosh va oyoqlari orasidagi potensiallar farqi 225 V ni tashkil etadi»"
+  },
+  {
+   "q": "Sinoptik front o'tishi qancha davom etadi?",
+   "c": "Front o'tishi 1-6 soat davom etadi",
+   "w": [
+    "Front o'tishi 1-2 kun davom etadi",
+    "Front o'tishi 10-12 kun davom etadi",
+    "Front o'tishi 3-4 sutka davom etadi"
+   ],
+   "x": "«Front o'tishi 1-6 soat davom etadi, ko'rsatkichlar taxminan bir sutkada tiklanadi»"
+  },
+  {
+   "q": "Turar joy obyektlarida 30 MGts gacha radiochastota nurlanishining ruxsat etilgan darajasi qancha?",
+   "c": "30 MGts gacha 1 V/m",
+   "w": [
+    "30 MGts gacha 3 V/m",
+    "30 MGts gacha 0,5 V/m",
+    "30 MGts gacha 10 V/m"
+   ],
+   "x": "«radiochastota diapazonidagi elektromagnit nurlanishning ruxsat etilgan darajasi 30 MGts gacha 1 V/m, 30-300 MGts oralig'ida 3 V/m»"
+  }
+ ],
+ "041": [
+  {
+   "q": "Troposfera yer sathidan qanday balandlikkacha cho'zilgan?",
+   "c": "Troposfera yer sathidan 10-12 km balandlikkacha cho'zilgan",
+   "w": [
+    "Troposfera yer sathidan 20-25 km balandlikkacha cho'zilgan",
+    "Troposfera yer sathidan 50-80 km balandlikkacha cho'zilgan",
+    "Troposfera yer sathidan 700 km balandlikkacha cho'zilgan"
+   ],
+   "x": "«Troposfera yer sathidan 10-12 km balandlikkacha cho'zilib»"
+  },
+  {
+   "q": "Atmosfera havosida hajm bo'yicha azot qancha foizni tashkil etadi?",
+   "c": "Azot 78,08 foiz",
+   "w": [
+    "Azot 20,94 foiz",
+    "Azot 0,94 foiz",
+    "Azot 0,04 foiz"
+   ],
+   "x": "«Atmosfera havosi hajm bo'yicha 78,08 foiz azot, 20,94 foiz kislorod, 0,04 foiz uglerod (IV)-oksid»"
+  },
+  {
+   "q": "Dengiz sathida kislorodning parsial bosimi qancha?",
+   "c": "Parsial bosim 213 gPa",
+   "w": [
+    "Parsial bosim 21 gPa",
+    "Parsial bosim 760 gPa",
+    "Parsial bosim 1013 gPa"
+   ],
+   "x": "«Dengiz sathida u 213 gPa, ya'ni simob ustunining taxminan 160 mm iga teng»"
+  },
+  {
+   "q": "Havoda kislorod qancha bo'lganda o'lim yuz berishi mumkin?",
+   "c": "Kislorod 7-8 foizda",
+   "w": [
+    "Kislorod 16-17 foizda",
+    "Kislorod 11-13 foizda",
+    "Kislorod 20,94 foizda"
+   ],
+   "x": "«7-8 foizda esa o'lim yuz berishi mumkin»"
+  },
+  {
+   "q": "O'simliklar atmosferaga qancha erkin kislorod ajratadi?",
+   "c": "145 mlrd t erkin kislorodni",
+   "w": [
+    "200 mlrd t erkin kislorodni",
+    "4 mlrd t erkin kislorodni",
+    "14 mlrd t erkin kislorodni"
+   ],
+   "x": "«va 145 mlrd t erkin kislorodni atmosferaga ajratadi»"
+  },
+  {
+   "q": "Bitta avtomobil yiliga qancha kislorod yutadi?",
+   "c": "Taxminan 4 t kislorod",
+   "w": [
+    "Taxminan 40 t kislorod",
+    "Taxminan 2 t kislorod",
+    "Taxminan 700 kg kislorod"
+   ],
+   "x": "«bitta avtomobil yiliga taxminan 4 t kislorod yutadi»"
+  },
+  {
+   "q": "Uglerod (IV)-oksid havodan necha marta og'ir?",
+   "c": "Havodan 1,5 marta og'ir",
+   "w": [
+    "Havodan 10 marta og'ir",
+    "Havodan 1,5 marta kam",
+    "Havodan 15 marta og'ir"
+   ],
+   "x": "«havodan 1,5 marta og'ir bo'lgani uchun berk bo'shliqlarning pastki qismida to'planadi»"
+  },
+  {
+   "q": "Binolarda uglerod (IV)-oksidning qanday miqdori ventilyatsiya yetarli emasligini ko'rsatadi?",
+   "c": "0,1-0,15 foizdan ortiq miqdor",
+   "w": [
+    "0,04 foizdan ortiq miqdor",
+    "1,5-3 foizdan ortiq miqdor",
+    "10-12 foizdan ortiq miqdor"
+   ],
+   "x": "«Binolarda 0,1-0,15 foizdan ortiq miqdor ventilyatsiya yetarli emasligini ko'rsatuvchi bilvosita sanitariya belgisidir»"
+  },
+  {
+   "q": "Ozon darajasining to'liq tiklanishi qaysi yilgacha kutilmaydi?",
+   "c": "Ozon to'liq tiklanishi 2050-yilgacha kutilmaydi",
+   "w": [
+    "Ozon to'liq tiklanishi 2005-yilgacha kutilmaydi",
+    "Ozon to'liq tiklanishi 1987-yilgacha kutilmaydi",
+    "Ozon to'liq tiklanishi 2020-yilgacha kutilmaydi"
+   ],
+   "x": "«ozon darajasining to'liq tiklanishi 2050-yilgacha kutilmaydi»"
+  },
+  {
+   "q": "Ozon uchun xalqaro tavsiyada faol mavsumdagi sakkiz soatlik o'rtacha miqdor qancha?",
+   "c": "Sakkiz soatlik o'rtacha 60 mkg/m3",
+   "w": [
+    "Sakkiz soatlik o'rtacha 0,1 mkg/m3",
+    "Sakkiz soatlik o'rtacha 160 mkg/m3",
+    "Sakkiz soatlik o'rtacha 6 mkg/m3"
+   ],
+   "x": "«faol mavsumdagi sakkiz soatlik o'rtacha miqdor 60 mkg/m3 dan oshmasligi lozim»"
+  }
+ ],
+ "042": [
+  {
+   "q": "Sanoat aerozollarining taxminan qancha qismi ko'mir yoqishdan chiqqan qattiq zarrachalardir?",
+   "c": "Taxminan 60 foizi",
+   "w": [
+    "Taxminan 20 foizi",
+    "Taxminan 6 foizi",
+    "Taxminan 88 foizi"
+   ],
+   "x": "«Sanoat aerozollarining taxminan 60 foizi ko'mir yoqishdan chiqqan qattiq zarrachalardir»"
+  },
+  {
+   "q": "Oltingugurt miqdori 1 foizgacha bo'lgan ko'mir qanday hisoblanadi?",
+   "c": "Kam oltingugurtli ko'mir",
+   "w": [
+    "Yuqori oltingugurtli ko'mir",
+    "Oltingugurtsiz ko'mir",
+    "O'rtacha oltingugurtli ko'mir"
+   ],
+   "x": "«oltingugurt miqdori 1 foizgacha bo'lgan ko'mir kam oltingugurtli, 3 foizdan oshgani yuqori oltingugurtli hisoblanadi»"
+  },
+  {
+   "q": "Kiev issiqlik stansiyalarida tabiiy gazga o'tilgach oltingugurt dioksidi qancha kamaygan?",
+   "c": "5 baravar kamaygan",
+   "w": [
+    "3 baravar kamaygan",
+    "50 baravar kamaygan",
+    "2 baravar kamaygan"
+   ],
+   "x": "«kul chiqindisi 3 baravar, oltingugurt dioksidi 5 baravar kamaygan»"
+  },
+  {
+   "q": "Chorvachilik komplekslari 1 m3 havoga qancha mikroorganizm chiqaradi?",
+   "c": "1-2 mln mikroorganizm",
+   "w": [
+    "1-2 ming mikroorganizm",
+    "100-200 mln mikroorganizm",
+    "100-200 ming mikroorganizm"
+   ],
+   "x": "«1 m3 havoga 1-2 mln mikroorganizm chiqaradi»"
+  },
+  {
+   "q": "Chiqindi 8 dan 102 g/kg gacha oshganda oltingugurt dioksidi konsentratsiyasi qanday o'zgargan?",
+   "c": "31 marta ortgan",
+   "w": [
+    "3 marta ortgan",
+    "5 marta ortgan",
+    "159 marta ortgan"
+   ],
+   "x": "«Chiqindi 8 dan 102 g/kg gacha oshganda oltingugurt dioksidi konsentratsiyasi 31 marta ortgan»"
+  },
+  {
+   "q": "Shamol tezligi 0 dan 5 m/s gacha oshganda oltingugurt dioksidi qanday o'zgargan?",
+   "c": "0,32 dan 0,10 mg/m3 gacha kamaygan",
+   "w": [
+    "1,5 dan 0,14 mg/m3 gacha kamaygan",
+    "0,14 dan 1,5 mg/m3 gacha ortgan",
+    "0,10 dan 0,32 mg/m3 gacha ortgan"
+   ],
+   "x": "«shamol tezligi 0 dan 5 m/s gacha oshganda oltingugurt dioksidi 0,32 dan 0,10 mg/m3 gacha kamaygan»"
+  },
+  {
+   "q": "Ko'cha harakatini boshqaruvchilarda karboksigemoglobin ulushi qanchadan qanchagacha ko'tariladi?",
+   "c": "0,5 foizdan 3-4 foizgacha",
+   "w": [
+    "0,5 foizdan 10-12 foizgacha",
+    "3-4 foizdan 0,5 foizgacha",
+    "0,5 foizdan 1,5 foizgacha"
+   ],
+   "x": "«uning ulushi normadagi 0,5 foizdan 3-4 foizgacha ko'tariladi»"
+  },
+  {
+   "q": "Muallaq moddalar uchun sutkalik REM qancha?",
+   "c": "Sutkalik REM 0,15 mg/m3",
+   "w": [
+    "Sutkalik REM 0,5 mg/m3",
+    "Sutkalik REM 0,075 mg/m3",
+    "Sutkalik REM 0,3 mg/m3"
+   ],
+   "x": "«Muallaq moddalar uchun bir martalik REM 0,5, sutkalik 0,15 va yillik 0,075 mg/m3»"
+  },
+  {
+   "q": "London turidagi smog ko'rinishni qanchagacha pasaytiradi?",
+   "c": "Ko'rinishni 30 m gacha pasaytiradi",
+   "w": [
+    "Ko'rinishni 3 m gacha pasaytiradi",
+    "Ko'rinishni 300 m gacha pasaytiradi",
+    "Ko'rinishni 85 m gacha pasaytiradi"
+   ],
+   "x": "«va ko'rinishni 30 m gacha pasaytiradi»"
+  },
+  {
+   "q": "1952-yilda Londonda ikki hafta ichida qancha kishi vafot etdi?",
+   "c": "2,5 ming kishi vafot etdi",
+   "w": [
+    "60 kishi vafot etdi",
+    "25 ming kishi vafot etdi",
+    "250 ming kishi vafot etdi"
+   ],
+   "x": "«1952-yilda Londonda ikki hafta ichida 2,5 ming kishi vafot etdi»"
+  },
+  {
+   "q": "2019-yilda tashqi va uy havosining ifloslanishi barcha o'limlarning qancha qismiga to'g'ri kelgan?",
+   "c": "Taxminan 12 foiziga",
+   "w": [
+    "Taxminan 2 foiziga",
+    "Taxminan 50 foiziga",
+    "Taxminan 99 foiziga"
+   ],
+   "x": "«barcha o'limlarning taxminan 12 foiziga to'g'ri kelgan»"
+  }
+ ]
+}
