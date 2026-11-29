@@ -1,0 +1,512 @@
+{
+  "006": [
+    {
+      "q": "Kattalarda va bolalarda organizmdagi suv molekulalari qancha muddatda yangilanadi?",
+      "c": "kattalarda taxminan 15 kun, bolalarda 3-5 kun ichida",
+      "w": [
+        "kattalarda 3-5 kun, bolalarda taxminan 15 kun ichida",
+        "kattalarda taxminan 8 kun, bolalarda 3-5 kun ichida",
+        "kattalarda taxminan 30 kun, bolalarda 15 kun ichida"
+      ],
+      "x": "«Organizmdagi suv doimo yangilanib turadi: katta yoshli odamda barcha suv molekulalari taxminan 15 kun ichida, bolalarda esa 3-5 kun ichida yangilanadi.»"
+    },
+    {
+      "q": "Katta yoshli odam tanasidagi suv miqdori tana vaznining qancha qismini tashkil qiladi?",
+      "c": "tana vaznining taxminan 65-70 foizini",
+      "w": [
+        "tana vaznining 18-20 foizini",
+        "tana vaznining taxminan 48 foizini",
+        "tana vaznining taxminan 47 foizini"
+      ],
+      "x": "«Katta yoshli odam tanasidagi suv miqdori tana vaznining taxminan 65-70 foizini tashkil qiladi.»"
+    },
+    {
+      "q": "Me'da-ichak yo'li bir kecha-kunduzda taxminan qancha shira ajratadi?",
+      "c": "taxminan 8 litr shira",
+      "w": [
+        "taxminan 2,5 litr shira",
+        "taxminan 4 litr shira",
+        "taxminan 15 litr shira"
+      ],
+      "x": "«Suv-tuz almashinuvida me'da-ichak yo'li ayniqsa faol bo'lib, u bir kecha-kunduzda taxminan 8 litr shira ajratadi.»"
+    },
+    {
+      "q": "Buyraklar orqali bir kecha-kunduzda qancha suv ajraladi?",
+      "c": "0,5 litrdan 2,5 litrgacha",
+      "w": [
+        "2,5 litrdan 4 litrgacha",
+        "4 litrdan 5 litrgacha",
+        "1 litrdan 8 litrgacha"
+      ],
+      "x": "«Buyraklar orqali bir kecha-kunduzda tashqi muhit sharoiti va ichilgan suyuqlik miqdoriga qarab 0,5 litrdan 2,5 litrgacha suv ajraladi.»"
+    },
+    {
+      "q": "Oddiy haroratda teri orqali qancha suv ajraladi?",
+      "c": "300-400 ml",
+      "w": [
+        "1200-1300 ml",
+        "1000-1100 ml",
+        "0,25 litr"
+      ],
+      "x": "«Oddiy haroratda teri orqali 300-400 ml suv ajraladi, atrofdagi havo harorati yuqori bo'lganda esa ter bilan birga teri orqali 4-5 litrgacha suv chiqib ketadi.»"
+    },
+    {
+      "q": "Organizm tarkibidan qancha suv yo'qotilishi modda almashinuviga jiddiy ta'sir qiladi?",
+      "c": "10 foiz",
+      "w": [
+        "25 foiz",
+        "48 foiz",
+        "75 foiz"
+      ],
+      "x": "«Organizm tarkibidan 10 foiz suv yo'qotilishi modda almashinuviga jiddiy ta'sir qiladi.»"
+    },
+    {
+      "q": "Havo harorati 30 darajadan yuqori bo'lganda qancha suvning chiqib ketishi o'limga olib kelishi mumkin?",
+      "c": "15-20 foiz suv",
+      "w": [
+        "25 foizgacha suv",
+        "10 foizgacha suv",
+        "47 foizgacha suv"
+      ],
+      "x": "«Havo harorati 30 darajadan yuqori bo'lganda 15-20 foiz suvning chiqib ketishi esa o'limga olib kelishi mumkin.»"
+    },
+    {
+      "q": "Chanqoqlik belgisi nimaning qo'zg'alishidan kelib chiqadi?",
+      "c": "markaziy asab tizimidagi chanqov markazining qo'zg'alishidan",
+      "w": [
+        "buyraklar orqali suv ajralishining kuchayishidan",
+        "teri orqali ter chiqishining ortishidan",
+        "o'pka orqali bug' chiqishining kuchayishidan"
+      ],
+      "x": "«Organizmning suvga bo'lgan ehtiyoji chanqoqlik orqali namoyon bo'ladi va bu belgi markaziy asab tizimidagi chanqov markazining qo'zg'alishidan kelib chiqadi.»"
+    },
+    {
+      "q": "Suv yetishmasligi organizmda nimalarga olib kelishi mumkin?",
+      "c": "azot chiqindilarining to'planishiga va modda almashinuvi izdan chiqishiga",
+      "w": [
+        "tana harorati pasayishiga va bug' chiqishining to'xtashiga",
+        "oziq moddalarning to'qimalarga tashilishi tezlashishiga",
+        "suvda eriydigan vitaminlar to'planishiga va shira ko'payishiga"
+      ],
+      "x": "«Suv yetishmasligi to'qimalararo suyuqliklardagi osmotik bosim muvozanatini buzadi, organizmda azot chiqindilarining to'planishiga va modda almashinuvi izdan chiqishiga olib kelishi mumkin.»"
+    },
+    {
+      "q": "Kolonkadan suv oladigan qishloq aholisi uchun kishi boshiga sutkalik suv sarfi qancha?",
+      "c": "40-60 litr",
+      "w": [
+        "125-160 litr",
+        "160-230 litr",
+        "230-350 litr"
+      ],
+      "x": "«Kolonkadan suv oladigan qishloq aholisi uchun kishi boshiga sutkalik sarf 40-60 litr, vodoprovod va kanalizatsiyali, ammo vannasiz binolarda 125-160 litr, vannali binolarda 160-230 litr, issiq suvli markazlashtirilgan tizimli binolarda 230-350 litrni tashkil qiladi.»"
+    }
+  ],
+  "007": [
+    {
+      "q": "Zararli ishlab chiqarish omili deb qanday omilga aytiladi?",
+      "c": "ta'siri xodimning kasb kasalligiga chalinishiga olib kelishi mumkin bo'lgan omilga",
+      "w": [
+        "xodimning jarohat olishiga sabab bo'lishi mumkin bo'lgan omilga",
+        "ta'siri ruxsat etilgan darajadan oshmaydigan va salomatlikka zarar yetkazmaydigan omilga",
+        "ta'siri faqat mehnat jarayonining og'irligi bilan bog'liq bo'lgan omilga"
+      ],
+      "x": "«Zararli ishlab chiqarish omili deb ta'siri xodimning kasb kasalligiga chalinishiga olib kelishi mumkin bo'lgan omilga aytiladi.»"
+    },
+    {
+      "q": "Zararli va xavfli ishlab chiqarish omillari kelib chiqishiga ko'ra qaysi to'rt asosiy guruhga bo'linadi?",
+      "c": "fizik omillar, kimyoviy omillar, biologik omillar va mehnat jarayonining omillari",
+      "w": [
+        "fizik omillar, kimyoviy omillar, biologik omillar va ishlab chiqarish jarohatlanishi xavfi",
+        "fizik omillar, kimyoviy omillar, psixofiziologik omillar va jarohat xavfi",
+        "kimyoviy omillar, biologik omillar, mikroiqlim omillari va mehnatning tig'izligi"
+      ],
+      "x": "«Zararli va xavfli ishlab chiqarish omillari kelib chiqishiga ko'ra to'rt asosiy guruhga bo'linadi: fizik omillar, kimyoviy omillar, biologik omillar va mehnat jarayonining omillari, ya'ni mehnatning og'irligi va tig'izligi.»"
+    },
+    {
+      "q": "Ishlab chiqarish jarohatlanishi xavfi guruhida qanday jarohatlar ko'zda tutiladi?",
+      "c": "mexanik, termik va elektr jarohatlar",
+      "w": [
+        "kimyoviy, biologik va fizik jarohatlar",
+        "ionlovchi va ionlanmagan nurlanish jarohatlari",
+        "tayanch-harakat apparati jarohatlari"
+      ],
+      "x": "«Unda mexanik, termik va elektr jarohatlar ko'zda tutiladi.»"
+    },
+    {
+      "q": "Noqulay mikroiqlim qaysi ko'rsatkichlardan iborat?",
+      "c": "havo harorati, namligi, harakat tezligi va issiqlik nurlanishi",
+      "w": [
+        "shovqin, tebranish, infratovush va ultratovush",
+        "ionlovchi va ionlanmagan nurlanishlar hamda elektromagnit maydonlar",
+        "atmosfera bosimi va yoritilganlik darajasi"
+      ],
+      "x": "«Fizik omillarga noqulay mikroiqlim, ya'ni havo harorati, namligi, harakat tezligi va issiqlik nurlanishi, shovqin, tebranish, infratovush va ultratovush, ionlovchi va ionlanmagan nurlanishlar, elektromagnit maydonlar, atmosfera bosimi hamda yoritilganlik kiradi.»"
+    },
+    {
+      "q": "Ionlanuvchi nurlanishda zararlilikni baholashda nima asos bo'ladi?",
+      "c": "kalendar yilida olinishi mumkin bo'lgan potensial doza",
+      "w": [
+        "shovqin uchun o'lchanadigan ekvivalent daraja",
+        "harorat, namlik va tezlik ko'rsatkichlari",
+        "ish kuni davomida o'tkaziladigan xronometraj kuzatuvlari"
+      ],
+      "x": "«Ionlanuvchi nurlanishda esa kalendar yilida olinishi mumkin bo'lgan potensial doza asos bo'ladi.»"
+    },
+    {
+      "q": "Chang qaysi ta'siri bilan pnevmokoniozlarni keltirib chiqaradi?",
+      "c": "fibrogen ta'siri",
+      "w": [
+        "kanserogen ta'siri",
+        "mutagen ta'siri",
+        "allergen ta'siri"
+      ],
+      "x": "«Chang kimyoviy omillar ichida alohida o'rin tutadi: uning fibrogen ta'siri pnevmokoniozlarni, ya'ni silikoz, silikatoz, karbokonioz, metallokonioz, bissinoz va aralash changlar ta'siridan kelib chiqqan o'pka kasalliklarini keltirib chiqaradi.»"
+    },
+    {
+      "q": "Modda kanserogen, mutagen, allergen, qo'zg'atuvchi yoki fibrogen ta'sirga ega bo'lsa, mehnat sharoitining sinfi qanday baholanadi?",
+      "c": "bir pog'ona yuqori baholanadi",
+      "w": [
+        "ruxsat etilgan sinf deb baholanadi",
+        "maqbul sinf deb baholanadi",
+        "o'ta xavfli sinf deb baholanadi"
+      ],
+      "x": "«Agar modda kanserogen, mutagen, allergen, qo'zg'atuvchi yoki fibrogen ta'sirga ega bo'lsa, mehnat sharoitining sinfi bir pog'ona yuqori baholanadi.»"
+    },
+    {
+      "q": "Biologik omillarga nimalar kiradi?",
+      "c": "patogen mikroorganizmlar, ya'ni bakteriyalar, viruslar va zamburug'lar",
+      "w": [
+        "sanoat zaharlari, ya'ni qo'rg'oshin, simob, marganes, xrom va pestitsidlar",
+        "mexanik, termik va elektr jarohatlar hamda ishlab chiqarish halokatlari",
+        "shovqin, tebranish, infratovush, ultratovush va elektromagnit maydonlar"
+      ],
+      "x": "«Biologik omillarga patogen mikroorganizmlar, ya'ni bakteriyalar, viruslar, zamburug'lar, ular hosil qiladigan oqsilli moddalar va allergenlar kiradi.»"
+    },
+    {
+      "q": "Uchinchi sinf mehnat sharoitlari qanday ataladi?",
+      "c": "zararli sharoitlar",
+      "w": [
+        "maqbul sharoitlar",
+        "ruxsat etilgan sharoitlar",
+        "o'ta xavfli sharoitlar"
+      ],
+      "x": "«Zararlilik va xavflilik darajasi bo'yicha mehnat sharoitlari to'rt sinfga bo'linadi: birinchi sinf, ya'ni maqbul, ikkinchi sinf, ya'ni ruxsat etilgan, uchinchi sinf, ya'ni zararli va to'rtinchi sinf, ya'ni o'ta xavfli sharoitlar.»"
+    },
+    {
+      "q": "Uchinchi sinfning 3.3 darajasi nimani bildiradi?",
+      "c": "kasb kasalliklari rivojlanishini",
+      "w": [
+        "funksional o'zgarishlarni",
+        "og'ir kasb kasalliklarini",
+        "kasalliklar ko'payishi va kasb kasalligi dastlabki belgilarini"
+      ],
+      "x": "«Uchinchi sinf zararlilik darajasiga qarab to'rt kichik darajaga bo'linadi: 3.1 funksional o'zgarishlar, 3.2 kasalliklar ko'payishi va kasb kasalligi dastlabki belgilari, 3.3 kasb kasalliklari rivojlanishi, 3.4 og'ir kasb kasalliklari.»"
+    }
+  ],
+  "008": [
+    {
+      "q": "Koli-titr nima?",
+      "c": "suvda bitta ichak tayoqchasi aniqlanadigan eng kam suv hajmi",
+      "w": [
+        "1 litr suvdagi esherixiyalar va kolifaglarning umumiy soni",
+        "1 sm3 suvda ko'pi bilan 100 bo'lgan umumiy mikroblar soni",
+        "100 ml suvda aniqlanmaydigan koliform bakteriyalar soni"
+      ],
+      "x": "«Koli-titr suvda bitta ichak tayoqchasi aniqlanadigan eng kam suv hajmi, ya'ni millilitrdagi miqdoridir.»"
+    },
+    {
+      "q": "Koli-indeks nima?",
+      "c": "1 litr suvdagi ichak tayoqchasi guruhi bakteriyalarining soni",
+      "w": [
+        "suvda bitta ichak tayoqchasi aniqlanadigan eng ko'p suv hajmi",
+        "300 ml suvda aniqlanmaydigan esherixiyalar soni",
+        "1 ml suvdagi koloniyalar soni"
+      ],
+      "x": "«Koli-indeks esa 1 litr suvdagi ichak tayoqchasi guruhi bakteriyalarining soni hisoblanadi.»"
+    },
+    {
+      "q": "Koli-titr past bo'lsa, suv haqida nima deyish mumkin?",
+      "c": "suv axlat bilan shuncha ko'p ifloslangan bo'ladi",
+      "w": [
+        "suv axlat bilan shuncha kam ifloslangan bo'ladi",
+        "suv zararsizlantirilgan va epidemik xavfsiz bo'ladi",
+        "indeks past bo'ladi va suv toza bo'ladi"
+      ],
+      "x": "«Koli-titr qancha past bo'lsa, suv axlat bilan shuncha ko'p ifloslangan bo'ladi, chunki bitta bakteriyani topish uchun kam suv yetarli bo'lib qoladi.»"
+    },
+    {
+      "q": "Koli-indeks koli-titr bilan qanday bog'liq?",
+      "c": "teskari mutanosib",
+      "w": [
+        "to'g'ri mutanosib",
+        "o'zaro bog'liq emas",
+        "bir xil qiymatga teng"
+      ],
+      "x": "«U koli-titrga teskari mutanosib: indeks qancha katta bo'lsa, titr shuncha past bo'ladi.»"
+    },
+    {
+      "q": "Ichimlik suvining koli-indeksi 1 litrda qancha bo'lishi kerak?",
+      "c": "1 litrda ko'pi bilan 3",
+      "w": [
+        "1 litrda ko'pi bilan 20",
+        "1 litrda ko'pi bilan 100",
+        "1 litrda ko'pi bilan 300"
+      ],
+      "x": "«Ichimlik suvining koli-indeksi 1 litrda ko'pi bilan 3 bo'lishi kerak»"
+    },
+    {
+      "q": "Amalda koli-titr qanchadan kam bo'lmasligi lozim deb hisoblanadi?",
+      "c": "300 ml dan kam bo'lmasligi",
+      "w": [
+        "1000 ml dan oshmasligi",
+        "100 ml dan kam bo'lmasligi",
+        "0,001 dan past bo'lmasligi"
+      ],
+      "x": "«Amalda koli-titr 300 ml dan kam bo'lmasligi lozim deb hisoblanadi.»"
+    },
+    {
+      "q": "Zararsizlantirilgandan keyin koli-indeks uchgacha kamaysa, qaysi mikroblar yo'qolgan bo'ladi?",
+      "c": "tif va paratif guruhiga kiruvchi patogen mikroblar, leptospiralar hamda tulyaremiya qo'zg'atuvchilari",
+      "w": [
+        "glyukoza va laktozani 37 daraja haroratda bijg'itadigan umumiy koliform bakteriyalar",
+        "patogen enterobakteriyalar, enteroviruslar hamda esherixiyalar va kolifaglar",
+        "termotolerant koliform bakteriyalar, kolifaglar va umumiy mikroblar soni"
+      ],
+      "x": "«Suv zararsizlantirilgandan keyin koli-indeks uchgacha kamaysa, tif va paratif guruhiga kiruvchi patogen mikroblar, leptospiralar hamda tulyaremiya qo'zg'atuvchilari yo'qolgan bo'ladi.»"
+    },
+    {
+      "q": "Juda ifloslangan tuproqning koli-titri qancha bo'ladi?",
+      "c": "0,001 va undan past",
+      "w": [
+        "1,0 va undan past",
+        "0,001 va undan yuqori",
+        "300 va undan yuqori"
+      ],
+      "x": "«Juda ifloslangan tuproqning koli-titri 0,001 va undan past, toza, ifloslanmagan tuproqda esa 1,0 va undan yuqori bo'ladi.»"
+    },
+    {
+      "q": "Nomarkazlashtirilgan suv ta'minotida koliform bakteriyalar va kolifaglar qancha suvda bo'lmasligi kerak?",
+      "c": "100 ml suvda bo'lmasligi",
+      "w": [
+        "300 ml suvda bo'lmasligi",
+        "1 ml suvda bo'lmasligi",
+        "1000 ml suvda bo'lmasligi"
+      ],
+      "x": "«Quduq, buloq va quvurli quduqlardan foydalaniladigan nomarkazlashtirilgan suv ta'minotida mikrobiologik talablar yanada qat'iy: koliform bakteriyalar, termotolerant koliform bakteriyalar va kolifaglar 100 ml suvda bo'lmasligi, umumiy mikroblar soni esa 1 ml da 100 koloniyadan oshmasligi kerak.»"
+    },
+    {
+      "q": "Toshqin va noxush tabiiy hodisalar vaqtida koli-indeks bo'yicha qancha namunada og'ishga yo'l qo'yiladi?",
+      "c": "yiliga ko'pi bilan 5 foiz namunada",
+      "w": [
+        "yiliga ko'pi bilan 20 foiz namunada",
+        "yiliga ko'pi bilan 100 foiz namunada",
+        "yiliga ko'pi bilan 3 foiz namunada"
+      ],
+      "x": "«Toshqin va noxush tabiiy hodisalar vaqtida umumiy mikroblar soni va koli-indeks bo'yicha yiliga ko'pi bilan 5 foiz namunada og'ishga yo'l qo'yiladi.»"
+    }
+  ],
+  "009": [
+    {
+      "q": "Ish holatini tashkil etishda optimal holat qaysi?",
+      "c": "o'tirib va turib ishlashning almashinib turishi",
+      "w": [
+        "uzoq vaqt bir joyda turib ishlash va majburiy holat",
+        "uzoq vaqt bir xil holatda qolish va statik zo'riqish",
+        "oyoqni qisib turadigan rezina bog'ichlar bilan ishlash"
+      ],
+      "x": "«Optimal holat o'tirib va turib ishlashning almashinib turishi hisoblanadi, uzoq vaqt bir xil holatda qolish esa qon aylanishiga salbiy ta'sir ko'rsatadi.»"
+    },
+    {
+      "q": "Kichik tosning qon bilan to'yinishini oshiradigan eng noqulay holat qaysi?",
+      "c": "o'tirib va bukilgan holatda ish bajarish",
+      "w": [
+        "uzoq vaqt oyoqda turib bemorlarni ko'chirish",
+        "yukni 2-10 metrga tashish",
+        "issiq mikroiqlim sharoitida ishlash"
+      ],
+      "x": "«Kichik tosning qon bilan to'yinishini oshiradigan eng noqulay holat o'tirib va bukilgan holatda ish bajarishdir.»"
+    },
+    {
+      "q": "Hamshira va sanitarlarning mehnati qanday mehnatga kiradi?",
+      "c": "yuqori statik zo'riqishga ega o'rtacha og'ir mehnatga",
+      "w": [
+        "tebranish va yuk ko'tarish bilan bog'liq og'ir mehnatga",
+        "uzoq vaqt turib ishlaydigan to'quvchilar mehnatiga",
+        "o'tirib va turib almashinadigan optimal mehnatga"
+      ],
+      "x": "«Hamshira va sanitarlarning mehnati yuqori statik zo'riqishga ega o'rtacha og'irlikdagi mehnatga kiradi.»"
+    },
+    {
+      "q": "Xalqaro mehnat tashkiloti ko'tarish mumkin bo'lgan eng katta yukni qancha deb tavsiya qiladi?",
+      "c": "erkaklar uchun 55 kg, ayollar uchun uning 50 foizini",
+      "w": [
+        "erkaklar uchun 15 kg, ayollar uchun uning 50 foizini",
+        "erkaklar uchun 55 kg, ayollar uchun uning 15 foizini",
+        "erkaklar uchun 50 kg, ayollar uchun uning 55 foizini"
+      ],
+      "x": "«Xalqaro mehnat tashkiloti erkaklar uchun ko'tarish mumkin bo'lgan eng katta yukni 55 kg, ayollar uchun esa uning 50 foizini tavsiya qiladi.»"
+    },
+    {
+      "q": "Yukni 2-10 metrga tashishda uning og'irligi qanchadan oshmasligi lozim?",
+      "c": "15 kg dan oshmasligi lozim",
+      "w": [
+        "55 kg dan oshmasligi lozim",
+        "50 kg dan oshmasligi lozim",
+        "10 kg dan oshmasligi lozim"
+      ],
+      "x": "«Yukni 2-10 metrga tashishda uning og'irligi 15 kg dan oshmasligi lozim.»"
+    },
+    {
+      "q": "Past harorat sharoitidagi ishlar uchun qaysi kasalliklar tibbiy monelliklar qatoriga kiritilgan?",
+      "c": "venalarning varikoz kengayishi va tromboflebit",
+      "w": [
+        "yurak-qon tomir tizimi va markaziy asab tizimi buzilishlari",
+        "kichik tos a'zolari va umurtqa pog'onasi kasalliklari",
+        "ovqat hazm qilish tizimi va umurtqa pog'onasi kasalliklari"
+      ],
+      "x": "«Past harorat sharoitida, ya'ni umumiy va mahalliy muzlash xavfi bor ishlarda, venalarning varikoz kengayishi va tromboflebit tibbiy monelliklar qatoriga kiritilgan.»"
+    },
+    {
+      "q": "Kiyimning qaysi turi oyoq venalarining varikoz kengayishiga sabab bo'ladi?",
+      "c": "oyoqni qisib turadigan rezina bog'ichlar",
+      "w": [
+        "tananing qon aylanishiga xalaqit bermaydigan oyoq kiyimi",
+        "issiq mikroiqlimdagi ish kiyimi",
+        "ayollar uchun tor ish kiyimi"
+      ],
+      "x": "«Oyoqni qisib turadigan rezina bog'ichlar qon aylanishini buzadi va oyoq venalarining varikoz kengayishiga sabab bo'ladi.»"
+    },
+    {
+      "q": "Kasb kasalliklari ro'yxatidagi bandda venalarning qaysi shakli nazarda tutiladi?",
+      "c": "oddiy kengayish emas, balki uning asoratlangan shakli",
+      "w": [
+        "kasbga bog'liqligi isbotlanishi talab etilmaydigan oddiy kengayish",
+        "faqat ayollarda uchraydigan reproduktiv buzilishlar bilan kengayish",
+        "ish stajiga bog'liq bo'lmagan oddiy kengayish"
+      ],
+      "x": "«Bunday bandda oddiy kengayish emas, balki uning asoratlangan shakli nazarda tutiladi va kasbga bog'liqlik isbotlanishi talab etiladi.»"
+    },
+    {
+      "q": "Tibbiy ko'rikda ko'rsatma bo'lsa qaysi tekshiruv o'tkaziladi?",
+      "c": "periferik tomirlarning reovazografiyasi",
+      "w": [
+        "tayanch-harakat apparatining funksional tekshiruvi",
+        "qon aylanishining statik yuklama bilan tekshiruvi",
+        "oyoq venalarining tromboflebit tekshiruvi"
+      ],
+      "x": "«Ko'rik jarayonida terapevt, nevropatolog, jarroh va otolaringolog ishtirok etadi, ko'rsatma bo'lsa periferik tomirlarning reovazografiyasi o'tkaziladi.»"
+    },
+    {
+      "q": "Varikoz profilaktikasida asosiy o'rin tutadigan tadbirlar qaysilar?",
+      "c": "ish holatini o'zgartirish va o'tirib-turib ishlash tartibini joriy etish",
+      "w": [
+        "oyoqni qisib turadigan bog'ichlardan foydalanish va yuk ko'tarishni ko'paytirish",
+        "uzoq vaqt bir xil holatda turib ishlash va dam olishni cheklash",
+        "ayollar mehnatini og'irlashtirish va issiq mikroiqlimda ishlash"
+      ],
+      "x": "«Profilaktikada ish holatini tez-tez o'zgartirish, o'tirib-turib ishlash tartibini joriy etish va ishlab chiqarish hamda turmushda gimnastika bilan shug'ullanish asosiy o'rin tutadi.»"
+    }
+  ],
+  "010": [
+    {
+      "q": "Pnevmokonioz nima?",
+      "c": "fibrogen changni uzoq vaqt qabul qilish natijasida o'pkada rivojlanadigan fibroz kasalligi",
+      "w": [
+        "mikobakteriyalarni aniqlashga asoslangan va yuqumli jarayon bilan kechadigan o'pka kasalligi",
+        "chap qorincha gipertrofiyasi va elektrokardiogrammadagi belgilar bilan kechadigan o'pka yuragi",
+        "balg'amda asbest tanachalari topiladigan, interstitsial shaklda kechadigan o'pka kasalligi"
+      ],
+      "x": "«Pnevmokonioz fibrogen changni uzoq vaqt nafas yo'llari orqali organizmga qabul qilish natijasida o'pkada rivojlanadigan fibroz kasalligi bo'lib, eng ko'p tarqalgan kasb kasalliklaridan biri hisoblanadi.»"
+    },
+    {
+      "q": "Silikoz qaysi chang ta'siridan kelib chiqadi?",
+      "c": "erkin kremniy dioksidi",
+      "w": [
+        "kremniy kislotasi tuzlari changi",
+        "uglerodli chang",
+        "organik chang"
+      ],
+      "x": "«silikoz erkin kremniy dioksidi ta'siridan, silikatoz kremniy kislotasi tuzlari changidan, karbokonioz uglerodli changdan»"
+    },
+    {
+      "q": "Bissinoz qaysi changdan kelib chiqadi?",
+      "c": "paxta changidan",
+      "w": [
+        "un changidan",
+        "tamaki changidan",
+        "uglerodli changdan"
+      ],
+      "x": "«un changidan aminoz, tamaki changidan tabakoz va paxta changidan bissinoz kiradi»"
+    },
+    {
+      "q": "Chang zarrasi o'pka to'qimasiga tushgan joyda dastlab nima rivojlanadi?",
+      "c": "kataral bronxit va bronxospazm",
+      "w": [
+        "kollagen tolalari va biriktiruvchi to'qima ko'payishi",
+        "massiv fibroz va bronxial daraxt deformatsiyasi",
+        "o'pka yuragi va chap qorincha gipertrofiyasi"
+      ],
+      "x": "«Chang zarrasi o'pka to'qimasiga tushgan joyda dastlab kataral bronxit va bronxospazm rivojlanadi»"
+    },
+    {
+      "q": "Qaysi chang eng xavfli hisoblanadi?",
+      "c": "kremniy dioksidi",
+      "w": [
+        "aralash changlar",
+        "metall changlari",
+        "organik chang"
+      ],
+      "x": "«Kremniy dioksidi eng xavfli hisoblanadi, aralash changlar esa odatda kamroq xavfli.»"
+    },
+    {
+      "q": "Silikoz odatda qancha ish stajidan keyin rivojlanadi?",
+      "c": "3-10 yillik ish stajidan keyin",
+      "w": [
+        "15-20 yillik ish stajidan keyin",
+        "18-20 yillik ish stajidan keyin",
+        "3-11 yillik ish stajidan keyin"
+      ],
+      "x": "«Silikoz odatda 3-10 yillik ish stajidan keyin rivojlanadi va asosan tugunchali shaklda kechadi.»"
+    },
+    {
+      "q": "Rentgenda pnevmokoniozning ikkinchi bosqichida qanday belgi paydo bo'ladi?",
+      "c": "atelektaz joylari fonida 2-4 mm li ko'plab tugunchalar, ya'ni qor bo'roni belgisi",
+      "w": [
+        "interstitsial fibroz fonida bronxlar bo'ylab 1 mm kattalikdagi kam sonli tugunchalar",
+        "o'pkaning massiv fibrozi va qo'shiluvchi biriktiruvchi to'qima tugunlari",
+        "bronxial daraxtning keskin deformatsiyasi va bronxlar o'tkazuvchanligining buzilishi"
+      ],
+      "x": "«Ikkinchi bosqichda interstitsial va tugunchali fibroz kuchayadi: atelektaz joylari fonida 2-4 mm li ko'plab tugunchalar, ya'ni qor bo'roni belgisi paydo bo'ladi.»"
+    },
+    {
+      "q": "Asbestozda balg'amda qanday o'zgarish topiladi?",
+      "c": "balg'amda asbest tanachalari topiladi",
+      "w": [
+        "balg'am qora rangda bo'ladi",
+        "bronxospastik sindrom ustun turadi",
+        "balg'amda mikobakteriyalar topiladi"
+      ],
+      "x": "«Ayrim turlarning o'ziga xos belgilari bor: asbestozda balg'amda asbest tanachalari topiladi, antrakozda balg'am qora rangda bo'ladi, bissinozda bronxospastik sindrom ustun turadi.»"
+    },
+    {
+      "q": "Koniotuberkulyoz nima?",
+      "c": "silikozning o'pka sili bilan asoratlanishidan hosil bo'ladigan aralash shakl",
+      "w": [
+        "metall changlaridan kelib chiqqan pnevmokonioz turi",
+        "kremniy kislotasi tuzlari changidan rivojlanadigan kasallik",
+        "qo'shilgan silga shubhada o'tkaziladigan ftiziatr ko'rigi"
+      ],
+      "x": "«Silikoz ko'pincha o'pka sili bilan asoratlanadi va koniotuberkulyoz deb ataladigan aralash shakl hosil bo'ladi.»"
+    },
+    {
+      "q": "Sil pnevmokoniozdan nimasi bilan farqlanadi?",
+      "c": "yuqumli kasallik bo'lib, tashxisi mikobakteriyalarni aniqlashga asoslanadi",
+      "w": [
+        "sanoat changi manbalari bilan bog'liq bo'lib, sekin kechadi",
+        "kasbiy chang ta'siri va ish stajiga tayanib tashxis qo'yiladi",
+        "o'pkadagi diffuz tugunchali fibroz rentgen manzarasi bilan tavsiflanadi"
+      ],
+      "x": "«Pnevmokonioz sekin kechadi va sanoat changi manbalari bilan bog'liq bo'ladi, sil esa yuqumli kasallik bo'lib, uning tashxisi mikobakteriyalarni aniqlashga asoslanadi.»"
+    }
+  ]
+}

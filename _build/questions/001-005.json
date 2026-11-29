@@ -1,0 +1,512 @@
+{
+  "001": [
+    {
+      "q": "O'tkir kasb kasalligi zararli omilning qanday ta'siridan paydo bo'ladi?",
+      "c": "zararli omilning bir marta, ya'ni bitta ish kuni davomidagi ta'siridan",
+      "w": [
+        "zararli omilning ko'p marta va uzoq muddatli ta'siridan",
+        "korxonadagi jami xodimlar soniga nisbatan ta'siridan",
+        "yil ichida birinchi marta takrorlangan ta'siridan"
+      ],
+      "x": "«O'tkir kasb kasalligi zararli omilning bir marta, ya'ni bitta ish kuni davomidagi ta'siridan, surunkali kasallik esa omilning ko'p marta va uzoq muddatli ta'siridan rivojlanadi.»"
+    },
+    {
+      "q": "Ishlovchilar orasidagi kasb kasalliklari ko'rsatkichi qanday hisoblanadi?",
+      "c": "yil ichida birinchi marta kasallanganlar sonining jami xodimlar soniga nisbati",
+      "w": [
+        "korxonadagi jami xodimlar sonining kasallanganlar soniga nisbati",
+        "ikki va undan ortiq zararlangan kishilar sonining jami xodimlarga nisbati",
+        "yil ichida kasallangan xodimlarning ish kunlari soniga nisbati"
+      ],
+      "x": "«Ishlovchilar orasidagi kasb kasalliklari ko'rsatkichi shu yil ichida birinchi marta kasallanganlar sonining korxonadagi jami xodimlar soniga nisbati bilan hisoblanadi.»"
+    },
+    {
+      "q": "Shoshilinch xabarnoma qaysi shaklda to'ldiriladi?",
+      "c": "058/u shaklidagi xabarnoma",
+      "w": [
+        "151/u shaklidagi xabarnoma",
+        "362/u shaklidagi xabarnoma",
+        "363/u shaklidagi xabarnoma"
+      ],
+      "x": "«Har bir o'tkir kasb kasalligi yoki zaharlanish aniqlanganda yoki shubha tug'ilganda, kasallikni aniqlagan shifokor 058/u shaklidagi shoshilinch xabarnomani to'ldiradi.»"
+    },
+    {
+      "q": "Shoshilinch xabarnoma sanitariya-epidemiologik osoyishtalik markaziga qancha vaqt ichida yuboriladi?",
+      "c": "12 soat ichida",
+      "w": [
+        "24 soat ichida",
+        "3 kun ichida",
+        "yetti kun ichida"
+      ],
+      "x": "«Xabarnoma 12 soat ichida bemor ishlaydigan obyekt ustidan davlat sanitariya nazoratini olib boruvchi sanitariya-epidemiologik osoyishtalik markaziga yuboriladi.»"
+    },
+    {
+      "q": "Surunkali kasb kasalliklarida sabablarni aniqlash qancha vaqt ichida tugallanadi?",
+      "c": "xabarnoma olingandan keyin yetti kun ichida",
+      "w": [
+        "xabarnoma olingandan keyin 24 soat ichida",
+        "xabarnoma olingan zahoti kechiktirmasdan",
+        "yakuniy tashxis qo'yilgandan so'ng 3 kun ichida"
+      ],
+      "x": "«Surunkali kasb kasalliklarida sabablarni aniqlash xabarnoma olingandan keyin yetti kun ichida tugallanadi.»"
+    },
+    {
+      "q": "Surunkali kasb kasalligi tashxisini qo'yish huquqi kimlarga beriladi?",
+      "c": "faqat maxsus tibbiyot muassasalariga",
+      "w": [
+        "poliklinika va ambulatoriyalarga",
+        "tuman va shahar markazlariga",
+        "korxonadagi tibbiy xizmatga"
+      ],
+      "x": "«Surunkali kasb kasalligi tashxisini qo'yish huquqi faqat maxsus tibbiyot muassasalariga beriladi.»"
+    },
+    {
+      "q": "Qaysi holatda markazga telefon yoki telegraf orqali darhol xabar beriladi?",
+      "c": "ikki va undan ortiq kishining zaharlanishi",
+      "w": [
+        "tashxis aniqlashtirilgani",
+        "davolash natijasi va oqibati",
+        "surunkali kasallik tashxisi qo'yilishi"
+      ],
+      "x": "«Bunga ikki va undan ortiq kishining zaharlanishi, zaharlanish natijasida o'lim holati hamda kasbga bog'liq kuydirgi, ot toshmasi, qoqshol va quturish kasalliklari kiradi.»"
+    },
+    {
+      "q": "362/u shaklidagi hujjat nima deb ataladi?",
+      "c": "kasb kasalliklari tekshiruv qaydnomasi",
+      "w": [
+        "kasb kasalliklarini hisobga olish jurnali",
+        "kasb kasalliklarini hisobga olish kartasi",
+        "surunkali kasb kasalligi xabarnomasi"
+      ],
+      "x": "«Natijalar asosida 362/u shaklidagi kasb kasalliklari (zaharlanishlari) tekshiruv qaydnomasi to'ldiriladi.»"
+    },
+    {
+      "q": "Tekshiruv qaydnomasi nechta nusxada tuziladi?",
+      "c": "to'rt nusxada tuziladi",
+      "w": [
+        "ikki nusxada tuziladi",
+        "bir nusxada tuziladi",
+        "olti nusxada tuziladi"
+      ],
+      "x": "«Bu qaydnoma to'rt nusxada tuziladi va to'rt tomonga topshiriladi.»"
+    },
+    {
+      "q": "Kasb kasalliklari bo'yicha hisobot yuqori turuvchi markazga qanday muddatda topshiriladi?",
+      "c": "har olti oyda bir marta",
+      "w": [
+        "har oyda bir marta",
+        "yiliga bir marta",
+        "har yetti kunda bir marta"
+      ],
+      "x": "«Kasb kasalliklari bo'yicha hisobot yuqori turuvchi markazga yiliga ikki marta, har olti oyda bir marta, hisobot muddati tugagandan keyingi oyning 5-kunigacha topshiriladi.»"
+    }
+  ],
+  "002": [
+    {
+      "q": "Ish qobiliyati nimani tavsiflaydi?",
+      "c": "talab etilgan vaqt oralig'ida topshirilgan ishning aniq miqdorini sifatli bajarish qobiliyatini",
+      "w": [
+        "organizmning fiziologik va psixologik funksiyalarini ish sharoitiga moslashtirishni",
+        "bemorni ishdan vaqtincha ozod qilish va doimiy mehnat qobiliyatini baholashni",
+        "mehnat sharoitlarining zararliligini gigiyenik tasniflash darajasini"
+      ],
+      "x": "«Ish qobiliyati insonning talab etilgan vaqt oralig'ida topshirilgan ishning aniq miqdorini sifatli bajarish qobiliyatini tavsiflaydi.»"
+    },
+    {
+      "q": "Vrachlik mehnat ekspertizasi qanday faoliyat turi hisoblanadi?",
+      "c": "kasallik yoki jarohat tufayli ishlash qobiliyatining qanchalik buzilganini tibbiy asosda aniqlaydigan faoliyat",
+      "w": [
+        "mehnat sharoitlarining zararlilik sinflarini gigiyenik asosda tasniflaydigan faoliyat",
+        "kasb kasalliklarini hisobga olish jurnaliga yozib boradigan faoliyat",
+        "kasbiy kasallanishni tahlil qilib davriy ko'riklarni o'tkazadigan faoliyat"
+      ],
+      "x": "«Vrachlik mehnat ekspertizasi kasallik yoki jarohat tufayli ishlash qobiliyatining qanchalik buzilganini tibbiy asosda aniqlaydigan faoliyat turi hisoblanadi.»"
+    },
+    {
+      "q": "Vaqtinchalik mehnatga layoqatsizlik ekspertizasini kim o'tkazadi?",
+      "c": "davolovchi shifokor",
+      "w": [
+        "mehnat gigiyenasi vrachi",
+        "sanitariya vrachi",
+        "ekspert komissiyasi"
+      ],
+      "x": "«Vaqtinchalik mehnatga layoqatsizlik ekspertizasi davolovchi shifokor tomonidan o'tkaziladi va bemorning kasalligi davrida ishlay olmasligini tasdiqlaydi.»"
+    },
+    {
+      "q": "Tibbiy mehnat ekspertizasi qaysi hollarda o'tkaziladi?",
+      "c": "mehnat qobiliyati doimiy yoki uzoq muddatga buzilgan hollarda",
+      "w": [
+        "bemor kasalligi davrida ishlay olmagan hollarda",
+        "yuqumli kasallik xavfi sababli karantinga olingan hollarda",
+        "xodimning sog'lig'i ish sharoitiga mos kelmagan hollarda"
+      ],
+      "x": "«Tibbiy mehnat ekspertizasi bemorning mehnat qobiliyati doimiy yoki uzoq muddatga buzilgan hollarda o'tkaziladi.»"
+    },
+    {
+      "q": "Tibbiy mehnat ekspertizasining asosiy vazifasi nima?",
+      "c": "mehnat qobiliyatini yo'qotish darajasini aniqlash va mos ijtimoiy himoya choralarini belgilash",
+      "w": [
+        "kasb kasalliklari xabarnomalarini ro'yxatga olish va hisobotlarni tuzish",
+        "bemorni ishdan vaqtincha ozod qilish va varaqani ish beruvchiga yuborish",
+        "ishlab chiqarish omillarini o'lchash va ish joyining sanitariya-gigiyenik holatini tekshirish"
+      ],
+      "x": "«Uning vazifasi mehnat qobiliyatini yo'qotish darajasini aniqlash va shunga mos ijtimoiy himoya choralarini belgilashdir.»"
+    },
+    {
+      "q": "Karantinga olingan shaxslarga mehnatga layoqatsizlik varaqasi qaysi kunlarga beriladi?",
+      "c": "karantindagi to'liq kunlarga beriladi",
+      "w": [
+        "o'tkazib yuborilgan kunlarga beriladi",
+        "karantin tugagandan keyingi kunlarga beriladi",
+        "ishdan chetlashtirilgan kunlarga beriladi"
+      ],
+      "x": "«Shuningdek, yuqumli va parazitar kasallik xavfi sababli karantinga olingan shaxslarga varaqa karantindagi to'liq kunlarga beriladi.»"
+    },
+    {
+      "q": "Mehnatga layoqatsizlik varaqasi berilishi nimani ta'minlaydi?",
+      "c": "bemorning ishdan chetlashtirilishini rasmiy tasdiqlaydi va ijtimoiy kafolatlarini ta'minlaydi",
+      "w": [
+        "korxonada kasallikning takrorlanishini oldini oladi va xavf darajasini baholaydi",
+        "mehnat sharoitlarining zararlilik sinfini aniqlaydi va tashxisni tasdiqlaydi",
+        "kasb kasalliklarini hisobga oladi va hisobotni yuqori markazga topshiradi"
+      ],
+      "x": "«Varaqa berilishi bemorning ishdan chetlashtirilishini rasmiy tasdiqlaydi va uning ijtimoiy kafolatlarini ta'minlaydi.»"
+    },
+    {
+      "q": "Kasallikning kasbga bog'liqligini isbotlash uchun qaysi hujjatlar zarur?",
+      "c": "sanitariya-gigiyenik tavsifnoma va sabablarni aniqlash qaydnomasi",
+      "w": [
+        "hisobga olish jurnali va davriy ko'rik natijalari",
+        "mehnatga layoqatsizlik varaqasi va nogironlik pensiyasi",
+        "tibbiy monelliklar ro'yxati va karantin varaqasi"
+      ],
+      "x": "«Kasallikning kasbga bog'liqligini isbotlash uchun sanitariya-gigiyenik tavsifnoma va sabablarni aniqlash qaydnomasi zarur bo'ladi.»"
+    },
+    {
+      "q": "Uchinchi sinfning 3.4 darajasida nimalar kuzatilishi mumkin?",
+      "c": "kasbiy kasalliklarning og'ir shakllari va umumiy ish qobiliyatini yo'qotish bilan kechishi",
+      "w": [
+        "ish qobiliyatini vaqtincha yo'qotish bilan bog'liq kasalliklarning o'sishi",
+        "kasb kasalliklarining yengil va o'rtacha og'irlikda rivojlanishi",
+        "smena davomida o'limga olib kelishi mumkin bo'lgan omillar"
+      ],
+      "x": "«Uchinchi sinfning 3.4 darajasida kasbiy kasalliklarning og'ir shakllari, umumiy ish qobiliyatini yo'qotish bilan kechadigan holatlar kuzatilishi mumkin.»"
+    },
+    {
+      "q": "Xodimlarni tibbiy ko'rikdan o'tkazish tartibi har bir zararli omil uchun nimani beradi?",
+      "c": "tibbiy monelliklar ro'yxatini",
+      "w": [
+        "kasb kasalliklarini hisobga olish jurnalini",
+        "mehnat sharoitlarining gigiyenik tasnifini",
+        "ish qobiliyatini yo'qotish darajalari ro'yxatini"
+      ],
+      "x": "«Xodimlarni tibbiy ko'rikdan o'tkazish tartibi har bir zararli omil uchun tibbiy monelliklar ro'yxatini beradi.»"
+    }
+  ],
+  "003": [
+    {
+      "q": "Simob bug'i havodan necha marta og'ir?",
+      "c": "taxminan yetti marta og'ir",
+      "w": [
+        "taxminan ikki marta og'ir",
+        "taxminan uch marta og'ir",
+        "taxminan 357 marta og'ir"
+      ],
+      "x": "«Simob bug'i havodan taxminan yetti marta og'ir, hidsiz va uchuvchan moddadir.»"
+    },
+    {
+      "q": "Simob ishlab chiqarishda organizmga asosan qaysi yo'l bilan kiradi?",
+      "c": "nafas yo'llari orqali bug' yoki dezintegratsion aerozol ko'rinishida",
+      "w": [
+        "oshqozon-ichak yo'li orqali shaxsiy gigiyena qoidalariga rioya qilinmaganda",
+        "terini ishqalaganda teri orqali ko'rinishida",
+        "ichak va siydik yo'li orqali ko'rinishida"
+      ],
+      "x": "«Simob organizmga asosan nafas yo'llari orqali bug' yoki dezintegratsion aerozol ko'rinishida kiradi.»"
+    },
+    {
+      "q": "Siydikda qancha simob bo'lsa, zaharlanishning dastlabki belgilari haqida gapirish mumkin?",
+      "c": "0,01 mg/l va undan ko'p",
+      "w": [
+        "0,005 mg/m3 va undan ko'p",
+        "0,2 mg/m3 va undan ko'p",
+        "0,05 mg/m3 va undan ko'p"
+      ],
+      "x": "«Siydikda 0,01 mg/l va undan ko'p simob bo'lsa, zaharlanishning dastlabki belgilari haqida gapirish mumkin.»"
+    },
+    {
+      "q": "O'tkir simob zaharlanishida bemorlarda dastlab qanday belgilar paydo bo'ladi?",
+      "c": "oshqozon-ichak yo'lining shikastlanishi, ya'ni gingivit, stomatit va enterokolit",
+      "w": [
+        "astenovegetativ sindrom, ensefalopatiya, polinevrit, qo'l va qovoq tremori",
+        "qalqonsimon bez faoliyatining buzilishi va hayz tsiklining buzilishi",
+        "buyrakda nekroz va sulemali buyrak nefrozi, siydik ajralishining izdan chiqishi"
+      ],
+      "x": "«Bunda bemorlarda dastlab oshqozon-ichak yo'lining shikastlanishi, ya'ni gingivit, stomatit va enterokolit belgilari paydo bo'ladi.»"
+    },
+    {
+      "q": "Merkurializm nima?",
+      "c": "zaharlanishning to'liq rivojlangan holati",
+      "w": [
+        "simobning nerv hujayralariga bevosita ta'siri",
+        "simob bilan zaharlanishning o'tkir avariya shakli",
+        "organik simob birikmalaridan kelib chiqqan kasallik"
+      ],
+      "x": "«Zaharlanishning to'liq rivojlangan holati merkurializm deb ataladi.»"
+    },
+    {
+      "q": "Simobli eretizm nimada namoyon bo'ladi?",
+      "c": "bemorning ortiqcha hayajonlanishi, tortinchoqligi va emotsional beqarorligida",
+      "w": [
+        "xotira va diqqatning susayishi, umumiy holsizlik hamda ishtaha yo'qolishida",
+        "barmoqlarda paydo bo'lib, keyin butun qo'lga tarqaladigan tremorda",
+        "ishtaha yo'qolishi, ozib ketish va ovqatlanish buzilishida"
+      ],
+      "x": "«Eretizm bemorning ortiqcha hayajonlanishi, tortinchoqligi va emotsional beqarorligi bilan namoyon bo'ladi.»"
+    },
+    {
+      "q": "Minamata kasalligi simobning qaysi shakli ta'siridan kelib chiqqan?",
+      "c": "metilsimob ta'siridan",
+      "w": [
+        "noorganik simob birikmalari ta'siridan",
+        "simob aerozoli ta'siridan",
+        "temir (III) xlorid ta'siridan"
+      ],
+      "x": "«Bu kasallik metilsimob ta'siridan kelib chiqqan.»"
+    },
+    {
+      "q": "Ish joyi havosida metall simob uchun smena davomidagi o'rtacha ruxsat etilgan konsentratsiya qancha?",
+      "c": "0,005 mg/m3 etib belgilangan",
+      "w": [
+        "0,01 mg/m3 etib belgilangan",
+        "0,2 mg/m3 etib belgilangan",
+        "0,05 mg/m3 etib belgilangan"
+      ],
+      "x": "«Ish joyi havosida metall simob uchun ruxsat etilgan chegaraviy konsentratsiya bir martalik namunada 0,01 mg/m3, smena davomidagi o'rtacha qiymat bo'yicha esa 0,005 mg/m3 etib belgilangan.»"
+    },
+    {
+      "q": "Ochiq simob bilan ishlashda kimlarning mehnati taqiqlanadi?",
+      "c": "ayollar va o'smirlar",
+      "w": [
+        "terapevt va nevropatolog",
+        "mehnat gigiyenasi vrachi",
+        "simob zavodi ishchilari"
+      ],
+      "x": "«Ochiq simob bilan ishlashda ayollar va o'smirlar mehnati taqiqlanadi.»"
+    },
+    {
+      "q": "Simob bilan ishlovchilarning davriy tibbiy ko'rigida qaysi mutaxassislar ishtirok etishi talab etiladi?",
+      "c": "stomatolog, ginekolog va dermatolog",
+      "w": [
+        "mehnat gigiyenasi vrachi va sanitariya vrachi",
+        "terapevt va simob zavodi vrachi",
+        "bemor va kasb kasalliklari klinikasi vrachi"
+      ],
+      "x": "«Davriy tibbiy ko'rikda stomatolog, ginekolog va dermatolog ishtirok etishi talab etiladi, chunki simob avvalo og'iz bo'shlig'i, jinsiy tizim va terida o'zgarishlar chaqiradi.»"
+    }
+  ],
+  "004": [
+    {
+      "q": "Sanitariya tekshirish usulining mohiyati nimada?",
+      "c": "obyektning joylashishini yoki obyektning o'zini joyida ko'zdan kechirish",
+      "w": [
+        "havo, suv va tuproq namunalarini laboratoriyada tadqiq qilish",
+        "kasallanish va jismoniy rivojlanish ko'rsatkichlarini tahlil qilish",
+        "ma'ruza va suhbat orqali aholiga gigiyenik bilim berish"
+      ],
+      "x": "«Unda sanitariya vrachi obyektning joylashishini yoki obyektning o'zini, masalan, oshxona, do'kon, maktab yoki zavodni joyida ko'zdan kechiradi.»"
+    },
+    {
+      "q": "Sanitariya tekshiruvi yakunida qaysi hujjat tuziladi?",
+      "c": "obyektni sanitariya jihatdan tekshirish dalolatnomasi",
+      "w": [
+        "ichimlik suvi namunasining tahlil jadvali",
+        "ekspertiza xulosasi va mahsulotni sotish ruxsatnomasi",
+        "aholi uchun sanitariya-ma'rifat ishlari rejasi"
+      ],
+      "x": "«Tekshiruv yakunida obyektni sanitariya jihatdan tekshirish dalolatnomasi tuziladi.»"
+    },
+    {
+      "q": "Laboratoriya usuli nimani tadqiq qilishdan iborat?",
+      "c": "tashqi muhit omillarini fizikaviy, kimyoviy, bakteriologik va toksikologik jihatdan",
+      "w": [
+        "ish smenasi davomida yurak urishi va qon bosimini turli sharoitlarda",
+        "kasallanish va demografik ko'rsatkichlarni statsionar sharoitda",
+        "qurilish loyihalarini sanitariya qoidalariga mosligi nuqtai nazaridan"
+      ],
+      "x": "«Laboratoriya usuli gigiyena fanida va sanitariya amaliyotida havo, suv, tuproq, oziq-ovqat mahsulotlari hamda boshqa tashqi muhit omillarini fizikaviy, kimyoviy, bakteriologik va toksikologik jihatdan tadqiq qilishdir.»"
+    },
+    {
+      "q": "Gigienik eksperiment qaysi maqsadda o'tkaziladi?",
+      "c": "real sharoitni modellashtirib, zararlanadigan a'zo va tizimlarni aniqlash",
+      "w": [
+        "obyektni joyida ko'zdan kechirib, kamchiliklarni aniqlash",
+        "aholi o'rtasida gigiyenik madaniyatni oshirish",
+        "mahsulotni sotishga ruxsat berish yoki taqiqlashni hal qilish"
+      ],
+      "x": "«Gigienik eksperiment hayvonlarda o'tkazilib, real sharoitni modellashtiradi hamda zararlanadigan a'zo va tizimlarni aniqlaydi.»"
+    },
+    {
+      "q": "Eksperiment orqali nimalar aniqlanadi?",
+      "c": "ta'sir qiluvchi va ta'sir qilmaydigan chegaraviy darajalar",
+      "w": [
+        "organizmning moslashuv va charchash holatidagi o'zgarishlar",
+        "kasallanish va nogironlik ko'rsatkichlari o'rtasidagi bog'liqlik",
+        "obyektning sanitariya-gigiyenik holati va aniqlangan kamchiliklar"
+      ],
+      "x": "«Eksperiment orqali ta'sir qiluvchi va ta'sir qilmaydigan chegaraviy darajalar aniqlanadi, shu qiymatlar gigiyenik normalash va ruxsat etilgan konsentratsiyalarni asoslashning poydevori hisoblanadi.»"
+    },
+    {
+      "q": "Fiziologik kuzatish usuli nimani tekshiradi?",
+      "c": "odam organizmining a'zolari va tizimlari faoliyat holatini turli sharoitlarda",
+      "w": [
+        "aholi salomatligini muhit sifatining yig'ma mezoni sifatida",
+        "tashqi muhitning salomatlikka ijobiy yoki salbiy ta'sirini",
+        "obyektning asosiy ko'rsatkichlarini normativ qiymatlar bilan solishtirib"
+      ],
+      "x": "«Fiziologik kuzatish usuli odam organizmining a'zolari va tizimlari faoliyat holatini turli sharoitlarda tekshiradi.»"
+    },
+    {
+      "q": "Klinik kuzatish usuli qayerda qo'llanadi?",
+      "c": "klinika, korxona va maktabdagi profilaktik tibbiy ko'riklarda",
+      "w": [
+        "ish smenasi davomida yurak urishi va qon bosimini o'lchashda",
+        "qurilish loyihalari sanitariya qoidalariga mosligini ko'rishda",
+        "ichimlik suvi namunasini bakteriologik tahlil qilishda"
+      ],
+      "x": "«Klinik kuzatish usuli klinika, korxona, maktab va boshqa joylarda o'tkaziladigan profilaktik tibbiy ko'riklarda qo'llanadi.»"
+    },
+    {
+      "q": "Epidemiologik usul aholi salomatligini nima sifatida o'rganadi?",
+      "c": "muhit sifatining yig'ma mezoni sifatida",
+      "w": [
+        "ekspertiza xulosasining asosiy dalili sifatida",
+        "tashqi muhit omillarining sub'ektiv ko'rsatkichi sifatida",
+        "aholi gigiyenik madaniyatining yagona ko'rsatkichi sifatida"
+      ],
+      "x": "«Epidemiologik usul aholi salomatligini muhit sifatining yig'ma mezoni sifatida o'rganadi»"
+    },
+    {
+      "q": "Sanitariya ekspertizasi nimadan iborat?",
+      "c": "obyektning asosiy ko'rsatkichlarini normativ qiymatlar bilan solishtirib, asosli xulosa chiqarish",
+      "w": [
+        "tashqi muhit omillarining ehtimol tutilgan zararli ta'sirini laboratoriyada o'rganish",
+        "kasallanish va demografik ko'rsatkichlarni tahlil qilib, chora-tadbirlarni asoslash",
+        "obyektning joylashishini joyida ko'zdan kechirib, dalolatnoma tuzish"
+      ],
+      "x": "«Sanitariya ekspertizasi obyektning asosiy ko'rsatkichlarini normativ qiymatlar bilan solishtirish va uni inson xavfsiz foydalanishi mumkinligi haqida asosli xulosa chiqarishdan iborat.»"
+    },
+    {
+      "q": "Sanitariya-ma'rifat usuli nimani nazarda tutadi?",
+      "c": "aholi, o'quvchilar va rahbarlarni gigiyenik bilimlar bilan tanishtirishni",
+      "w": [
+        "obyektni joyida ko'zdan kechirib, kamchiliklar bo'yicha dalolatnoma tuzishni",
+        "hayvonlarda real sharoitni modellashtirib, laboratoriyada tajriba o'tkazishni",
+        "mahsulotni sotishga ruxsat berish yoki loyihani tasdiqlashni"
+      ],
+      "x": "«Sanitariya-ma'rifat usuli aholi, o'quvchilar, mutaxassislar va rahbarlarni gigiyenik bilimlar bilan tanishtirishni nazarda tutadi.»"
+    }
+  ],
+  "005": [
+    {
+      "q": "Ichimlik suvidagi umumiy mikroblar soni qancha bo'lishi kerak?",
+      "c": "1 sm3 hajmda ko'pi bilan 100",
+      "w": [
+        "1 dm3 hajmda ko'pi bilan 100",
+        "1 sm3 hajmda ko'pi bilan 3",
+        "1 sm3 hajmda ko'pi bilan 20"
+      ],
+      "x": "«Suvdagi umumiy mikroblar soni 1 sm3 hajmda ko'pi bilan 100 bo'lishi kerak.»"
+    },
+    {
+      "q": "Koli-indeks 1 dm3 suvda qanchadan oshmasligi lozim?",
+      "c": "3 dan oshmasligi",
+      "w": [
+        "20 dan oshmasligi",
+        "100 dan oshmasligi",
+        "25 dan oshmasligi"
+      ],
+      "x": "«Ichak tayoqchalari guruhidagi bakteriyalar soni, ya'ni koli-indeks, 1 dm3 suvda ko'pi bilan 3 dan oshmasligi lozim.»"
+    },
+    {
+      "q": "Esherixiyalar suvda qanday ko'rsatkich hisoblanadi?",
+      "c": "yangi najasli ifloslanish ko'rsatkichi",
+      "w": [
+        "umumiy mikroblar soni ko'rsatkichi",
+        "ichak protozoylari ko'rsatkichi",
+        "suvning organoleptik ko'rsatkichi"
+      ],
+      "x": "«Esherixiyalar, ya'ni yangi najasli ifloslanish ko'rsatkichi, 300 sm3 suvda bo'lmasligi, kolifaglar esa 200 sm3 suvda aniqlanmasligi kerak.»"
+    },
+    {
+      "q": "Lyambliya sistalari, dizenteriya amyobalari va balantidiylarning sistalari qancha suvda bo'lmasligi shart?",
+      "c": "25 dm3 suvda",
+      "w": [
+        "1 dm3 suvda",
+        "300 sm3 suvda",
+        "200 sm3 suvda"
+      ],
+      "x": "«Ichakning patogen protozoylari, ya'ni lyambliya sistalari, dizenteriya amyobalari va balantidiylarning sistalari 25 dm3 suvda bo'lmasligi shart.»"
+    },
+    {
+      "q": "Suvda ftorning ruxsat etilgan miqdori qancha?",
+      "c": "0,7 mg/dm3",
+      "w": [
+        "0,05 mg/dm3",
+        "0,035 mg/dm3",
+        "0,5 mg/dm3"
+      ],
+      "x": "«Ftorning ruxsat etilgan miqdori 0,7 mg/dm3, xromniki 0,05, sianidlarniki 0,035 va formaldegidniki 0,05 mg/dm3.»"
+    },
+    {
+      "q": "Suvda ftor miqdori me'yordan past va yuqori bo'lganda qanday xavf paydo bo'ladi?",
+      "c": "me'yordan past bo'lganda tish kariesi, yuqori bo'lganda tish fluorozi xavfi",
+      "w": [
+        "me'yordan past bo'lganda tish fluorozi, yuqori bo'lganda tish kariesi xavfi",
+        "me'yordan past bo'lganda ham, yuqori bo'lganda ham tish kariesi xavfi",
+        "me'yordan past bo'lganda ham, yuqori bo'lganda ham tish fluorozi xavfi"
+      ],
+      "x": "«Ftor miqdori me'yordan past bo'lganda tish kariesi, yuqori bo'lganda esa tish fluorozi xavfi paydo bo'ladi.»"
+    },
+    {
+      "q": "Ichimlik suvining ta'mi va hidi necha balldan oshmasligi kerak?",
+      "c": "2 balldan",
+      "w": [
+        "20 balldan",
+        "25 balldan",
+        "5 balldan"
+      ],
+      "x": "«Suvning ta'mi va hidi 2 balldan oshmasligi, loyqaligi 1,5 (2,0) mg/dm3 dan, rangdorligi 20 (25) darajadan oshmasligi hamda vodorod ko'rsatkichi pH 6-9 oralig'ida bo'lishi kerak.»"
+    },
+    {
+      "q": "Organoleptik ko'rsatkichlarda qavs ichidagi qiymatlar qachon ruxsat etiladi?",
+      "c": "suv zararsizlantirilishining kafolatlangan ishonchliligida va yuqori rangli suvlarni qayta ishlashda",
+      "w": [
+        "toshqin va noxush tabiiy hodisalar vaqtida vaqtincha og'ishga yo'l qo'yilganda",
+        "suvni maxsus tozalamasdan yetkazib beradigan suv quvurlari uchun ruxsat etiladi",
+        "suv manbai jadvalda keltirilmagan moddalar bilan ifloslanishi ehtimoli bo'lganda"
+      ],
+      "x": "«Qavs ichidagi qiymatlar suv zararsizlantirilishining kafolatlangan ishonchliligida va yuqori rangli suvlarni qayta ishlashda ruxsat etiladi.»"
+    },
+    {
+      "q": "Ichimlik suvida umumiy alfa-radioaktivlik qanchadan oshmasligi kerak?",
+      "c": "0,1 Bk/dm3 dan oshmasligi",
+      "w": [
+        "1,0 Bk/dm3 dan oshmasligi",
+        "0,5 Bk/dm3 dan oshmasligi",
+        "0,01 Bk/dm3 dan oshmasligi"
+      ],
+      "x": "«Umumiy alfa-radioaktivlik 0,1 Bk/dm3 dan, umumiy beta-radioaktivlik 1,0 Bk/dm3 dan oshmasligi kerak.»"
+    },
+    {
+      "q": "Infuzoriya yoki dafniyalar bilan biosinovda toksiklik indeksi qanchadan oshmasligi lozim?",
+      "c": "50 foizdan oshmasligi",
+      "w": [
+        "5 foizdan oshmasligi",
+        "100 foizdan oshmasligi",
+        "20 foizdan oshmasligi"
+      ],
+      "x": "«Integral ko'rsatkich sifatida infuzoriya yoki dafniyalar bilan biosinov o'tkaziladi, toksiklik indeksi 50 foizdan oshmasligi lozim.»"
+    }
+  ]
+}
