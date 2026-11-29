@@ -1,0 +1,512 @@
+{
+  "066": [
+    {
+      "q": "Sanitariya-himoya mintaqasida nima bo'lmasligi shart?",
+      "c": "Turar joy, oziq-ovqat korxonasi va ta'lim muassasasi",
+      "w": [
+        "Chang tutuvchi qurilma, ventilyatsiya va ekranlar",
+        "Quvur, ventilyatsiya shaxtasi va tuynuklar",
+        "Tibbiy ko'rik o'tkaziladigan sanitariya xonasi"
+      ],
+      "x": "«Mintaqada turar joy, oziq-ovqat korxonasi, ta'lim va sog'liqni saqlash muassasasi bo'lmasligi shart.»"
+    },
+    {
+      "q": "Ish joyi havosidagi chang qaysi usulda aniqlanadi?",
+      "c": "Tortish usulida",
+      "w": [
+        "Mikroskop usulida",
+        "Ventilyatsiya usulida",
+        "Namlash usulida"
+      ],
+      "x": "«ish joyi havosidagi chang tortish usuli bilan aniqlanadi»"
+    },
+    {
+      "q": "Chang dispersligi qanday aniqlanadi?",
+      "c": "Mikroskopda",
+      "w": [
+        "Aspirator bilan filtr orqali",
+        "Filtrni tortish orqali",
+        "Shamol gulini o'lchash orqali"
+      ],
+      "x": "«Chang dispersligi ham mikroskopda aniqlanadi.»"
+    },
+    {
+      "q": "Chang tarkibida 2-10 foiz SiO2 bo'lsa, ruxsat etilgan qiymat qancha?",
+      "c": "Chegara 4 mg/m3",
+      "w": [
+        "Chegara 1 mg/m3",
+        "Chegara 2 mg/m3",
+        "Chegara 6 mg/m3"
+      ],
+      "x": "«70 foizdan yuqori bo'lsa 1 mg/m3, 10-70 foiz bo'lsa 2 mg/m3, 2-10 foiz bo'lsa 4 mg/m3, 2 foizgacha bo'lsa 6 mg/m3 chegaraga rioya qilinishi kerak.»"
+    },
+    {
+      "q": "Qaysi holda shikoyat asosli hisoblanadi?",
+      "c": "Zavod atrofida changlanish ruxsat etilgan qiymatdan oshgan bo'lsa",
+      "w": [
+        "Zavod atrofida changlanish ruxsat etilgan qiymatgacha kamaygan bo'lsa",
+        "Shikoyatchilarning salomatlik holati yaxshi bo'lsa",
+        "Ish joyida chang tutuvchi qurilmalar ishlab turgan bo'lsa"
+      ],
+      "x": "«Agar zavod atrofida changlanish ruxsat etilgan qiymatdan oshgan bo'lsa, shikoyat asosli hisoblanadi.»"
+    },
+    {
+      "q": "Changlanishni kamaytirishda qaysi chora texnik-texnologik hisoblanadi?",
+      "c": "Jarayonni avtomatlashtirish, mexanizatsiyalash va jihozlarni germetiklash",
+      "w": [
+        "Mahalliy havo olib ketuvchi ventilyatsiyani o'rnatish va sozlash",
+        "Dastlabki va davriy tibbiy ko'riklar, ingalyatoriylar tashkil etish",
+        "Mintaqani ko'kalamzorlashtirish va changni namlash"
+      ],
+      "x": "«Texnik-texnologik choralar: jarayonni avtomatlashtirish, mexanizatsiyalash, masofadan boshqarish, jihozlarni germetiklash.»"
+    },
+    {
+      "q": "2-sinf obyektlar uchun sanitariya-himoya mintaqasining qancha qismi ko'kalamzorlashtirilishi kerak?",
+      "c": "Mintaqaning 50 foizi",
+      "w": [
+        "Mintaqaning 70 foizi",
+        "Mintaqaning 10 foizi",
+        "Mintaqaning 2 foizi"
+      ],
+      "x": "«Sanitariya-himoya mintaqasi ko'kalamzorlashtirilishi kerak, 2-sinf obyektlar uchun mintaqaning 50 foizi.»"
+    },
+    {
+      "q": "Zavodda changlanish ko'pincha nima natijasida kuchayadi?",
+      "c": "Jihozlarning zichligi buzilishi va vositalarning samarasi pasayishi",
+      "w": [
+        "Namlash, mexanizatsiyalash va avtomatlashtirish choralari ko'payishi",
+        "Chang tutuvchi qurilmalar germetik va samarali ishlashi",
+        "Shamol yo'nalishi va aholi turar joylarigacha masofa oshishi"
+      ],
+      "x": "«Changlanish ko'pincha jihozlarning zichligi buzilishi va sanitariya-texnik vositalarning samarasi pasayishi natijasida kuchayadi.»"
+    },
+    {
+      "q": "Chang qanday kasalliklarni keltirib chiqarishi mumkin?",
+      "c": "Pnevmokoniozlar va boshqa nafas a'zolari kasalliklarini",
+      "w": [
+        "Shikoyatchilarning salomatlik holati",
+        "Aholining atrof-muhit sanitariya holatidan ishonchini",
+        "Ishchilarning ko'rish o'tkirligi pasayishini"
+      ],
+      "x": "«Chang pnevmokoniozlar va boshqa nafas a'zolari kasalliklarini keltirib chiqarishi mumkin, shuning uchun bu ish muhim profilaktik tadbir hisoblanadi.»"
+    },
+    {
+      "q": "Choralar bajarilgandan keyin vrach nima qiladi?",
+      "c": "Takroriy tekshirish o'tkazadi",
+      "w": [
+        "Shikoyatni yangidan qayd etadi",
+        "Zavodni mintaqadan chiqarishni talab qiladi",
+        "Texnologik jarayonni qayta ishlab chiqadi"
+      ],
+      "x": "«Choralar bajarilgandan keyin vrach takroriy tekshirish o'tkazadi.»"
+    }
+  ],
+  "067": [
+    {
+      "q": "Yer ajratishda sanitariya-epidemiologiya markazidan qaysi mutaxassislar ishtirok etadi?",
+      "c": "Mehnat gigiyenasi va kommunal gigiyena mutaxassislari",
+      "w": [
+        "Hokimiyat va buyurtmachi vakillari",
+        "Gidrogeologik va geodeziya xizmatlari mutaxassislari",
+        "Loyihalash va tabiatni muhofaza qilish vakillari"
+      ],
+      "x": "«Markaz tomonidan komissiyada mehnat gigiyenasi va kommunal gigiyena mutaxassislari ishtirok etadi.»"
+    },
+    {
+      "q": "Yer ajratish davlat sanitariya nazoratining nechanchi bosqichi hisoblanadi?",
+      "c": "Birinchi bosqich hisoblanadi",
+      "w": [
+        "Ikkinchi bosqich hisoblanadi",
+        "Uchinchi bosqich hisoblanadi",
+        "To'rtinchi bosqich hisoblanadi"
+      ],
+      "x": "«Qurilish obyekti uchun yer ajratilishi davlat sanitariya nazoratining birinchi bosqichi hisoblanadi.»"
+    },
+    {
+      "q": "Mehnat gigiyenasi vrachi qanday xulosa beradi?",
+      "c": "Obyektni ajratilgan yerga joylashtirish mumkinligi haqida xulosa",
+      "w": [
+        "Suv ta'minoti va oqava suvlarni tozalash masalalari haqida xulosa",
+        "Ochiq va yer osti suv havzalarining ifloslanish xavfi haqida xulosa",
+        "Yer relyefi va yer osti suvlari balandligi haqida xulosa"
+      ],
+      "x": "«Mehnat gigiyenasi vrachi gigiyenik nuqtai nazardan obyektni ajratilgan yer maydoniga joylashtirish mumkinligi haqida xulosa beradi.»"
+    },
+    {
+      "q": "Kommunal gigiyena vrachi qaysi masalalarni ko'rib chiqadi?",
+      "c": "Suv ta'minoti, oqava suv va atmosfera havosini muhofaza qilish",
+      "w": [
+        "Ishlab chiqarish omillari va ishchilar mehnat sharoitini",
+        "Sanoat chiqindilarining tarkibi va ularni tozalash imkoniyatini",
+        "Sanitariya-himoya mintaqasining o'lchami va joylashuvini"
+      ],
+      "x": "«Mehnat gigiyenasi vrachi ishlab chiqarish omillari va ishchilar mehnat sharoitini, kommunal gigiyena vrachi esa suv ta'minoti, oqava suv va atmosfera havosini muhofaza qilish masalalarini ko'rib chiqadi.»"
+    },
+    {
+      "q": "Vrach obyektni shamol guli bo'yicha joylashtirishga nega e'tibor beradi?",
+      "c": "Zararli moddalar shamol bilan aholi punktiga tarqalishi mumkin",
+      "w": [
+        "Yog'in suvlari shamol bilan chiqarib tashlanadi",
+        "Ishchilar mehnat sharoiti shamol yo'nalishiga bog'liq",
+        "Suv havzalari shamol bilan ifloslanishi mumkin"
+      ],
+      "x": "«Vrach obyektni shamol guli bo'yicha to'g'ri joylashtirish masalasiga e'tibor beradi, chunki zararli moddalar shamol bilan aholi punktiga tarqalishi mumkin.»"
+    },
+    {
+      "q": "Yer maydonini ajratish bo'yicha xulosa qaysi shaklda yoziladi?",
+      "c": "301-shakldagi xulosa",
+      "w": [
+        "302-shakldagi xulosa",
+        "283-shakldagi xulosa",
+        "Hokimiyat tomonidan berilgan xulosa"
+      ],
+      "x": "«yer maydonini ajratish bo'yicha 301-shakldagi xulosa, Sog'liqni saqlash vazirligining 283-sonli buyrug'idagi ilova bo'yicha»"
+    },
+    {
+      "q": "Xulosa natijalari qaysi daftarga kiritiladi?",
+      "c": "302-shakldagi maxsus qayd daftari",
+      "w": [
+        "301-shakldagi maxsus qayd daftari",
+        "283-shakldagi maxsus qayd daftari",
+        "Hokimiyatdagi maxsus qayd daftari"
+      ],
+      "x": "«Xulosa natijalari 302-shakldagi maxsus qayd daftariga kiritiladi.»"
+    },
+    {
+      "q": "Ajratilgan yerda avval qanday obyektlar joylashganligi ma'lumoti qayerdan olinadi?",
+      "c": "Hokimiyat bo'limlaridan",
+      "w": [
+        "Gidrogeologik xizmatlardan",
+        "Geodeziya xizmatlaridan",
+        "Tabiatni muhofaza qilish qo'mitasidan"
+      ],
+      "x": "«ajratilgan yerda avval qanday obyektlar joylashgan va yer qanday maqsadlarda ishlatilgani, hokimiyat bo'limlaridan olinadi»"
+    },
+    {
+      "q": "Ikkinchi bosqichda nima o'tkaziladi?",
+      "c": "Qurilish loyihalarining sanitariya ekspertizasi",
+      "w": [
+        "Qurilish jarayoni nazorati",
+        "Obyektni foydalanishga qabul qilish nazorati",
+        "Yer ajratish komissiyasi tuzilishi"
+      ],
+      "x": "«Ikkinchi bosqichda qurilish loyihalarining sanitariya ekspertizasi o'tkaziladi, uchinchi bosqichda qurilish jarayoni, to'rtinchi bosqichda esa obyektni foydalanishga qabul qilish nazorat qilinadi.»"
+    },
+    {
+      "q": "Yer ajratish xulosasida nimalar ko'rsatiladi?",
+      "c": "Joylashtirish mumkin yoki mumkin emasligi, asoslari va shartlari",
+      "w": [
+        "Suv havzalarining ifloslanish xavfi va yog'in suvlari miqdori",
+        "Shamol guli, yer relyefi va suv manbalari tavsifi",
+        "Mutaxassislarning ish staji va komissiya tarkibi"
+      ],
+      "x": "«Xulosada obyektni ajratilgan yerga joylashtirish mumkin yoki mumkin emasligi, asoslari va shartlari ko'rsatiladi.»"
+    }
+  ],
+  "068": [
+    {
+      "q": "Uyqu buzilishi, gipotoniya, bradikardiya va ko'rish pasayishi qanday o'zgarishlarga to'g'ri keladi?",
+      "c": "Asteno-vegetativ o'zgarishlarga",
+      "w": [
+        "Aniqlangan kasb kasalligiga",
+        "Kasb kasalligi xavfi yuqori guruhlariga",
+        "Faqat ko'z kasalliklariga"
+      ],
+      "x": "«Belgilar asteno-vegetativ o'zgarishlarga, ya'ni asab tizimi va yurak-qon tomir tizimi vegetativ boshqaruvi buzilishiga, to'g'ri keladi.»"
+    },
+    {
+      "q": "Radiochastotali nurlanish quvvat zichligi qancha bo'lganda to'qimalarni isitishi mumkin?",
+      "c": "1-10 mW/sm2 va undan yuqori",
+      "w": [
+        "1-10 mW/sm2 va undan past",
+        "1-2 mW/sm2 va undan past",
+        "10-70 mW/sm2 va undan past"
+      ],
+      "x": "«Radiochastotali nurlanish quvvat zichligi 1-10 mW/sm2 va undan yuqori bo'lganda to'qimalarni o'lchanadigan darajada isitishi mumkin.»"
+    },
+    {
+      "q": "Ko'z va urug'donlar isitishga nega ayniqsa sezgir?",
+      "c": "Qon bilan kam ta'minlangani",
+      "w": [
+        "Qon bilan ko'p ta'minlangani",
+        "Asab tizimiga bog'liqligi",
+        "Kimyoviy moddalar ta'siriga uchrashi"
+      ],
+      "x": "«Ko'z va urug'donlar qon bilan kam ta'minlangani uchun isitishga ayniqsa sezgir.»"
+    },
+    {
+      "q": "Xalqaro saraton tadqiqot agentligi radiochastotani qanday tasnifladi?",
+      "c": "Ehtimoliy kanserogen, 2B guruh",
+      "w": [
+        "Isbotlangan kanserogen, 2B guruh",
+        "Ehtimoliy kanserogen emas, 2 guruh",
+        "Ehtimoliy kanserogen, sababiy bog'liqlik isbotlangan"
+      ],
+      "x": "«Xalqaro saraton tadqiqot agentligi radiochastotani ehtimoliy kanserogen, 2B guruh, deb tasnifladi, sababiy bog'liqlik isbotlanmagan.»"
+    },
+    {
+      "q": "Belgilarni nurlanishga bog'lash uchun nima zarur?",
+      "c": "Ish joyida aniq gigienik o'lchash",
+      "w": [
+        "Faqat ishlab chiqaruvchi ma'lumotlari",
+        "Ishchilarning ish staji haqida taxmin",
+        "Ish joyida shaxsiy himoya vositalari"
+      ],
+      "x": "«Shu bois bu belgilarni nurlanishga bog'lash uchun ish joyida aniq gigienik o'lchash zarur, taxmin yetarli emas.»"
+    },
+    {
+      "q": "O'lchash ish joyida nimani aniqlaydi?",
+      "c": "Radiochastota maydon kuchi va quvvat oqimi zichligini",
+      "w": [
+        "Ish joyidagi shovqin va titrash darajasini",
+        "Qondagi qo'rg'oshin miqdorini",
+        "Ko'rish o'tkirligi va ko'z tubini"
+      ],
+      "x": "«O'lchash radiochastota maydon kuchi va quvvat oqimi zichligini aniqlaydi, ularni belgilangan chegara bilan solishtiradi.»"
+    },
+    {
+      "q": "Yoritilganlik yetishmasligi nimaga olib keladi?",
+      "c": "Ko'rishning pasayishiga",
+      "w": [
+        "Uyqu buzilishiga",
+        "Qon bosimi pasayishiga",
+        "Yurak urishi sekinlashuviga"
+      ],
+      "x": "«Yoritilganlik yetishmasligi ko'rishning pasayishiga olib keladi.»"
+    },
+    {
+      "q": "Ish sharoiti sinfi qaysi darajalarga ajratiladi?",
+      "c": "Optimal, yo'l qo'yiladigan, zararli va xavfli",
+      "w": [
+        "Zararli ta'sir belgisi yo'q, kasb kasalligi xavfi yuqori va aniqlangan kasb kasalligi",
+        "Dinamik kuzatuv, dispanser va sanatoriy darajalari",
+        "Texnik-texnologik, sanitariya-texnik va tashkiliy darajalar"
+      ],
+      "x": "«ish sharoiti sinfi, ya'ni optimal, yo'l qo'yiladigan, zararli, xavfli, aniqlanadi»"
+    },
+    {
+      "q": "Kasallik belgilari bor ishchilar qanday ishga o'tkaziladi?",
+      "c": "Yengilroq yoki zararli omil ta'siridan holi ishga",
+      "w": [
+        "Ekran oldida uzoq ishlaydigan ishga",
+        "Qo'rg'oshinli kavsharlash joyidagi ishga",
+        "Nurlanish manbalariga yaqin ishga"
+      ],
+      "x": "«Kasallik belgilari bor ishchilar vaqtincha yengilroq yoki zararli omil ta'siridan holi ishga o'tkaziladi»"
+    },
+    {
+      "q": "Shaxsiy himoya vositalari qanday chora hisoblanadi?",
+      "c": "Oxirgi chora",
+      "w": [
+        "Birinchi chora",
+        "Dastlabki chora",
+        "Doimiy chora"
+      ],
+      "x": "«Sanitariya-texnik tadbirlar ta'sir miqdorini kamaytiradi, shaxsiy himoya vositalari esa oxirgi chora hisoblanadi.»"
+    }
+  ],
+  "069": [
+    {
+      "q": "Elektroofthalmiya nimaning ta'sirida kelib chiqadi?",
+      "c": "Payvandlash yoyining ultrabinafsha nurlanishi",
+      "w": [
+        "Payvandlash joyining ish yoritilishi",
+        "Ishchilarning ish staji va ishlash joylari",
+        "Payvandlash joyidagi ekranlar va to'siqlar"
+      ],
+      "x": "«Elektroofthalmiya payvandlash yoyi chiqaradigan ultrabinafsha nurlanishi, ya'ni UVB va UVC, ko'z shox pardasi va kon'yunktivasi uchun juda qisqa muddatli, ortiqcha ta'sir qilganda rivojlanadi.»"
+    },
+    {
+      "q": "Elektroofthalmiyaning eng ko'p uchraydigan sababi nima?",
+      "c": "Himoya vositasi yo'qligi",
+      "w": [
+        "Ekranlar yo'qligi",
+        "Himoya niqobi yaroqsizligi",
+        "Ish joylarining joylashuvi"
+      ],
+      "x": "«Himoya vositasi yo'qligi eng ko'p uchraydigan sabab.»"
+    },
+    {
+      "q": "Fotokeratitda belgilar ta'sirdan qancha vaqt o'tgach paydo bo'ladi?",
+      "c": "6-12 soat",
+      "w": [
+        "24-72 soat",
+        "1-3 kun",
+        "12-24 soat"
+      ],
+      "x": "«Fotokeratitda belgilar ta'sirdan 6-12 soat o'tgach paydo bo'ladi»"
+    },
+    {
+      "q": "Elektroofthalmiya tashxisini kim va qanday qo'yadi?",
+      "c": "Oftalmolog chiroqli mikroskopda",
+      "w": [
+        "Mehnat gigiyenasi vrachi",
+        "Mehnat muhofazasi muhandisi",
+        "Komissiya tibbiy xodimi"
+      ],
+      "x": "«Tashxis oftalmolog tomonidan chiroqli mikroskopda shox parda tekshirilib, flyuorestsein bilan bo'yalganda ultrabinafsha nurda shox parda shikastlanishi aniqlanib qo'yiladi.»"
+    },
+    {
+      "q": "Elektroofthalmiyada tashxisning asosiy qismi nima?",
+      "c": "Anamnez, ya'ni payvandlash bilan aloqa",
+      "w": [
+        "Ko'z tubini tekshirish natijasi",
+        "Ish joyidagi ekranlar soni",
+        "Xabarnoma yuborish muddati"
+      ],
+      "x": "«Anamnez, ya'ni payvandlash bilan aloqa, tashxisning asosiy qismi.»"
+    },
+    {
+      "q": "Elektr payvandlashdagi elektroofthalmiya qanday kasallik hisoblanadi?",
+      "c": "O'tkir kasb kasalligi",
+      "w": [
+        "Kasb zaharlanishi",
+        "Kasb kasalligi emas",
+        "Boshqa ishchilarning kasalligi"
+      ],
+      "x": "«Elektr payvandlashdagi elektroofthalmiya o'tkir kasb kasalligi hisoblanadi»"
+    },
+    {
+      "q": "Shifokor shoshilinch xabarnomani necha soat ichida yuboradi?",
+      "c": "12 soat ichida",
+      "w": [
+        "6-12 soat ichida",
+        "24-72 soat ichida",
+        "1-3 kun ichida"
+      ],
+      "x": "«har bir bemor haqida 058/u shaklidagi shoshilinch xabarnomani 12 soat ichida sanitariya-epidemiologik osoyishtalik markaziga yuboradi»"
+    },
+    {
+      "q": "Mehnat gigiyenasi vrachi xabarnomani olgach, qancha vaqt ichida korxonaga boradi?",
+      "c": "24 soat ichida",
+      "w": [
+        "72 soat ichida",
+        "6 soat ichida",
+        "3 kun ichida"
+      ],
+      "x": "«Mehnat gigiyenasi vrachi xabarnomani olgach, 24 soat ichida korxonaga borib sababni aniqlaydi.»"
+    },
+    {
+      "q": "Komissiya natijalari qaysi qaydnomada rasmiylashtiriladi?",
+      "c": "362/u qaydnomada",
+      "w": [
+        "058/u qaydnomada",
+        "Shoshilinch xabarnomada",
+        "Kasb kasalliklarini hisobga olish tartibi"
+      ],
+      "x": "«Natijalar 362/u qaydnomada rasmiylashtiriladi.»"
+    },
+    {
+      "q": "Elektroofthalmiyani davolashda nima qilinadi?",
+      "c": "Qorong'i xonada dam olish, sovuq kompress va yog'lovchi tomchilar",
+      "w": [
+        "Anesteziya tomchilarini takroriy qo'llash va kontakt linza taqish",
+        "Ko'zni ishqalash va payvandlashni davom ettirish",
+        "Mustaqil dori ishlatish va dori dozasi tanlash"
+      ],
+      "x": "«davolash simptomatik: ko'zni yopib qorong'i xonada dam olish, sovuq kompress, yog'lovchi tomchilar, oddiy og'riq qoldiruvchilar»"
+    }
+  ],
+  "070": [
+    {
+      "q": "Ish smenasida shovqin darajasi 5 dBA gacha o'zgarib tursa, qanday shovqin deyiladi?",
+      "c": "Doimiy shovqin",
+      "w": [
+        "Tebranuvchi shovqin",
+        "Uzilib turuvchi shovqin",
+        "Impulsli shovqin"
+      ],
+      "x": "«Ish smenasi davomida shovqin darajasi 5 dBA dan ortiq o'zgarmasa, bunday shovqin doimiy shovqin deyiladi.»"
+    },
+    {
+      "q": "Doimiy bo'lmagan shovqin qaysi turlarga bo'linadi?",
+      "c": "Tebranuvchi, uzilib turuvchi yoki impulsli",
+      "w": [
+        "Keng polosali, tonli yoki impulsli",
+        "Doimiy, tebranuvchi yoki tonli",
+        "Ekvivalent, uzilib turuvchi yoki keng polosali"
+      ],
+      "x": "«5 dBA dan ortiq o'zgarsa, u doimiy bo'lmagan: tebranuvchi, uzilib turuvchi yoki impulsli shovqin hisoblanadi.»"
+    },
+    {
+      "q": "Tebranuvchi shovqin qanday shovqin?",
+      "c": "Tovush darajasi vaqt davomida to'xtovsiz o'zgarib turadi",
+      "w": [
+        "Daraja bosqichli ravishda 5 dBA dan ko'p o'zgaradi",
+        "Davomiyligi 1 sekunddan kam bo'lmagan tovushlardan iborat",
+        "Spektrida bir oktavadan tor diskret tonlar mavjud"
+      ],
+      "x": "«Tebranuvchi shovqinda tovush darajasi vaqt davomida to'xtovsiz o'zgarib turadi.»"
+    },
+    {
+      "q": "Uzilib turuvchi shovqinda daraja doimiy turadigan vaqt oralig'i qancha bo'ladi?",
+      "c": "1 sekund va undan ko'p",
+      "w": [
+        "1 sekunddan kam",
+        "5 sekund va undan kam",
+        "7 sekund va undan ko'p"
+      ],
+      "x": "«Uzilib turuvchi shovqinda daraja bosqichli ravishda, ya'ni 5 dBA dan ko'p, o'zgaradi va daraja doimiy turadigan vaqt oralig'i 1 sekund va undan ko'p bo'ladi.»"
+    },
+    {
+      "q": "Impulsli shovqinda impuls va sekin rejimdagi o'lchashlar o'rtasidagi farq qancha bo'lishi kerak?",
+      "c": "Kamida 7 dB",
+      "w": [
+        "Kamida 5 dB",
+        "Kamida 10 dB",
+        "Kamida 1 dB"
+      ],
+      "x": "«bunda impuls va sekin rejimdagi o'lchashlar o'rtasidagi farq kamida 7 dB bo'lishi kerak»"
+    },
+    {
+      "q": "Shovqin qachon tonli hisoblanadi?",
+      "c": "Qo'shni polosalarda daraja 10 dB dan ortiq farq qilsa",
+      "w": [
+        "Spektri bir oktavadan keng uzluksiz bo'lsa",
+        "Impuls va sekin rejimdagi farq 7 dB bo'lsa",
+        "Daraja 5 dBA dan ortiq o'zgarsa"
+      ],
+      "x": "«qo'shni polosalarda daraja 10 dB dan ortiq farq qilsa, shovqin tonli hisoblanadi»"
+    },
+    {
+      "q": "Keng polosali shovqinning spektri qanday bo'ladi?",
+      "c": "Bir oktavadan keng uzluksiz spektr",
+      "w": [
+        "Bir oktavadan tor uzuq-yuluq spektr",
+        "Spektrida diskret tonlar mavjud",
+        "Uchinchi oktavali tor polosali spektr"
+      ],
+      "x": "«Keng polosali shovqin bir oktavadan keng uzluksiz spektrga ega.»"
+    },
+    {
+      "q": "Tonli va impulsli shovqin uchun ruxsat etilgan darajadan qanday qiymat qo'llanadi?",
+      "c": "5 dB past qiymat",
+      "w": [
+        "5 dB yuqori qiymat",
+        "10 dB past qiymat",
+        "7 dB yuqori qiymat"
+      ],
+      "x": "«shu sababli ularda ruxsat etilgan darajadan 5 dB past qiymat qo'llanadi»"
+    },
+    {
+      "q": "Korxonalarning doimiy ish joylarida shovqinning umumiy va ekvivalent darajasi qancha dan oshmasligi lozim?",
+      "c": "80 dBA dan oshmasligi",
+      "w": [
+        "90 dBA dan oshmasligi",
+        "100 dBA dan oshmasligi",
+        "110 dBA dan oshmasligi"
+      ],
+      "x": "«Korxonalarning doimiy ish joylarida va ichki hududida shovqinning umumiy va ekvivalent darajasi 80 dBA dan oshmasligi lozim.»"
+    },
+    {
+      "q": "Inson qulog'i qaysi chastota oralig'ida eng yaxshi eshitadi?",
+      "c": "500-4000 Gs oralig'ida",
+      "w": [
+        "16-20000 Gs oralig'ida",
+        "16-500 Gs oralig'ida",
+        "500-1000 Gs oralig'ida"
+      ],
+      "x": "«Inson qulog'i 500-4000 Gs oralig'ida, ya'ni nutq diapazonida, eng yaxshi eshitadi»"
+    }
+  ]
+}

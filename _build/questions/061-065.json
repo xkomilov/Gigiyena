@@ -1,0 +1,512 @@
+{
+  "061": [
+    {
+      "q": "Vannaning birinchi bo'limida yog'ni yuvish uchun qaysi eritma ishlatiladi?",
+      "c": "1 foizli xantal yoki 1-2 foizli ichimlik sodasi",
+      "w": [
+        "1 foizli tindirilgan xlorli ohak eritmasi",
+        "0,2 foizli xloramin qo'shilgan qaynoq suv",
+        "Kalsiylangan ishqorli issiq suv va toza suv"
+      ],
+      "x": "«Vannaning birinchi bo'limida yog'ni yuvish uchun idishlar 1 foizli xantal eritmasida yoki 1-2 foizli ichimlik sodasi eritmasida yuviladi.»"
+    },
+    {
+      "q": "Ikkinchi bo'limda zararsizlantirish uchun suvga qaysi eritma qo'shiladi?",
+      "c": "1 foizli xlorli ohak yoki 0,2 foizli xloramin eritmasi",
+      "w": [
+        "1-2 foizli ichimlik sodasi yoki 1 foizli xantal eritmasi",
+        "Kalsiylangan ishqorli issiq suv yoki xantal eritmasi",
+        "0,2 foizli xloramin yoki 1 foizli xantal eritmasi"
+      ],
+      "x": "«Vannaning ikkinchi bo'limida mikroblarni yo'qotish maqsadida idishlar qaynoq suvda yuviladi, suvga 1 foizli xlorli ohak eritmasi yoki 0,2 foizli xloramin qo'shiladi.»"
+    },
+    {
+      "q": "Uchinchi bo'limda idishlar qanday suvda chayiladi?",
+      "c": "Qaynoq, ya'ni 75 gradusli suvda",
+      "w": [
+        "45 gradusli xantalli issiq suvda",
+        "1 foizli xlorli ohak qo'shilgan suvda",
+        "0,2 foizli xloramin qo'shilgan suvda"
+      ],
+      "x": "«Uchinchi bo'limda idishlar qaynoq, ya'ni 75 gradusli, suvda chayiladi.»"
+    },
+    {
+      "q": "Chayilgan idishlar qayerda quritiladi?",
+      "c": "Sim to'rdan to'qilgan javonlarda",
+      "w": [
+        "Zanglamaydigan yaxlit po'lat stolda",
+        "Qopqoqli chiqindi idishlarida",
+        "Uchta uyali vannada"
+      ],
+      "x": "«Shundan so'ng idishlar sim to'rdan to'qilgan javonlarda quritiladi.»"
+    },
+    {
+      "q": "Xantalli yoki sodali issiq suvda yuvish idishga qanday ta'sir qiladi?",
+      "c": "Idish yuzasidagi yog' qatlamini yo'qotadi",
+      "w": [
+        "Idish yuzasidagi mikroorganizmlarni nobud qiladi",
+        "Eritmalarning qoldig'ini olib tashlaydi",
+        "Suvning to'liq oqib ketishiga imkon beradi"
+      ],
+      "x": "«Xantalli yoki sodali issiq suvda yuvish idish yuzasidagi yog' qatlamini yo'qotadi.»"
+    },
+    {
+      "q": "Ikki bosqichli soddalashtirilgan usulda ikkinchi vannada idishlar bilan nima qilinadi?",
+      "c": "Issiq suv bilan chayiladi",
+      "w": [
+        "Xlorli ohak bilan zararsizlantiriladi",
+        "Soda eritmasida yog'sizlantiriladi",
+        "Xloramin eritmasida yuviladi"
+      ],
+      "x": "«birinchi vannada xantalli issiq suvda yuviladi, ikkinchisida issiq suv bilan chayiladi, so'ng sim to'rli javonlarda quritiladi.»"
+    },
+    {
+      "q": "Go'dak bolalar muassasalarida idish-tovoqlar uchun nima tavsiya etiladi?",
+      "c": "Idish-tovoqlarni sterillash yoki qaynatish",
+      "w": [
+        "Faqat sim to'rli javonda quritish",
+        "Nam latta bilan artib qo'yish",
+        "1 foizli soda eritmasida yuvish"
+      ],
+      "x": "«Go'dak bolalar muassasalarida idish-tovoqlarni sterillash yoki qaynatish tavsiya etiladi.»"
+    },
+    {
+      "q": "Idish yuviladigan xonadagi qopqoqli chiqindi idishlari qanchada to'kiladi?",
+      "c": "Kuniga ikki marta",
+      "w": [
+        "Haftada bir marta",
+        "Ish tugagach har kuni",
+        "Har bir idishdan keyin"
+      ],
+      "x": "«Idish yuviladigan xonada chiqindi uchun qopqoqli idishlar bo'lib, ular kuniga ikki marta to'kiladi.»"
+    },
+    {
+      "q": "Idish vannaga solinishidan oldin qoldiqdan tozalansa, qanday natija beradi?",
+      "c": "Birinchi bo'limdagi eritma ovqat qoldig'i bilan ifloslanmaydi",
+      "w": [
+        "Ikkinchi bo'limdagi qaynoq suv yog' bilan ifloslanmaydi",
+        "Uchinchi bo'limdagi suv eritma qoldig'i bilan ifloslanmaydi",
+        "Sim to'rli javon ovqat qoldig'i bilan ifloslanmaydi"
+      ],
+      "x": "«Shu tariqa vannaning birinchi bo'limidagi eritma ovqat qoldig'i bilan ifloslanmaydi.»"
+    },
+    {
+      "q": "Eshik va dastgohlar haftada bir marta qaysi eritma bilan yuviladi?",
+      "c": "Bir foizli tindirilgan xlorli ohak eritmasi",
+      "w": [
+        "Kalsiylangan ishqorli toza suv",
+        "0,2 foizli xloramin qo'shilgan issiq suv",
+        "1 foizli xantalli qaynoq suv"
+      ],
+      "x": "«Eshik va dastgohlar nam latta bilan har kuni artiladi, haftada bir marta bir foizli tindirilgan xlorli ohak eritmasi bilan yuviladi.»"
+    }
+  ],
+  "062": [
+    {
+      "q": "Tayyor ovqat tarqatuvchi xodimlar ishga kirishda va keyinchalik qanchada tibbiy ko'rikdan o'tadi?",
+      "c": "Yilda ikki marta",
+      "w": [
+        "Har ikki yilda bir marta",
+        "Har kuni ish boshlanishidan oldin",
+        "Haftada bir marta"
+      ],
+      "x": "«ishlovchilar ishga kirishda va keyinchalik yilda ikki marta tibbiy ko'rikdan o'tadi»"
+    },
+    {
+      "q": "Oziq-ovqat tarmog'ining xodimlari sanitariya minimumini qanchada topshiradi?",
+      "c": "Har ikki yilda",
+      "w": [
+        "Ishga kirishda bir marta",
+        "Haftaning ma'lum kunlarida",
+        "Har kuni tibbiyot xodimi ko'rigidan keyin"
+      ],
+      "x": "«Oziq-ovqat tarmog'ining barcha xodimlari har ikki yilda maxsus yo'nalish bo'yicha sanitariya minimumini topshiradilar.»"
+    },
+    {
+      "q": "Har kuni ish boshlanishidan oldin tibbiyot xodimi oshxona ishchilarida nimani tekshiradi?",
+      "c": "Qo'llarida yiringli kasalliklar bor-yo'qligini",
+      "w": [
+        "Qo'llari sovunlab yuvilganini",
+        "Korjomasi maxsus shkafda saqlanganini",
+        "Najas tahlili natijalarini"
+      ],
+      "x": "«har kuni ish boshlanishidan oldin tibbiyot xodimi oshxona ishchilarining qo'llarida yiringli kasalliklar bor-yo'qligini tekshiradi»"
+    },
+    {
+      "q": "Ish vaqtida qo'lga nima taqish mumkin emas?",
+      "c": "Uzuk va halqa",
+      "w": [
+        "Ro'molcha va qalpoq",
+        "Kurtka va xalat",
+        "Poyabzal va shim"
+      ],
+      "x": "«Ish vaqtida qo'lga uzuk va halqa taqish mumkin emas.»"
+    },
+    {
+      "q": "Korjomada nima qilish man etiladi?",
+      "c": "Hojatxonaga kirish",
+      "w": [
+        "Ishlab chiqarish qismida ishlash",
+        "Xom mahsulot bilan ishlash",
+        "Tayyor ovqat tarqatish"
+      ],
+      "x": "«Korjomada hojatxonaga kirish man etiladi.»"
+    },
+    {
+      "q": "Korjoma qayerda yuviladi?",
+      "c": "Maxsus korxonalarda",
+      "w": [
+        "Oshxonadagi dushda",
+        "Ishlab chiqarish qismida",
+        "Alohida shkaflarda"
+      ],
+      "x": "«Korjoma alohida maxsus shkaflarda saqlanadi va maxsus korxonalarda yuviladi.»"
+    },
+    {
+      "q": "Teri doimo toza bo'lishi uchun xodim ish boshlashdan oldin nima qiladi?",
+      "c": "Oshxonadagi dushda yaxshilab cho'miladi",
+      "w": [
+        "Ishlab chiqarish manikyuri bajariladi",
+        "Qo'l xlorli ohak eritmasi bilan yuviladi",
+        "Tibbiy ko'rikdan o'tadi"
+      ],
+      "x": "«Teri doimo toza bo'lishi uchun ish boshlashdan oldin oshxonadagi dushda yaxshilab cho'milish lozim.»"
+    },
+    {
+      "q": "Go'sht, baliq va pishgan ovqatlar uchun nima bo'lishi kerak?",
+      "c": "Alohida-alohida taxtalar va idishlar",
+      "w": [
+        "Umumiy taxta va zanglamaydigan idish",
+        "Korjoma va kundalik kiyim shkaflari",
+        "Alohida ish xonasi va dush"
+      ],
+      "x": "«Masalliqlar, ya'ni go'sht va baliq, hamda pishgan ovqatlar uchun alohida-alohida taxtalar va idishlar bo'lishi kerak.»"
+    },
+    {
+      "q": "Xodimlar faqat qayerda ovqatlanishlari kerak?",
+      "c": "Maxsus ajratilgan xonada",
+      "w": [
+        "Ovqat tayyorlanadigan joyda",
+        "Ishlab chiqarish qismida",
+        "Dam olish xonasi"
+      ],
+      "x": "«Xodimlar faqat maxsus ajratilgan xonada ovqatlanishlari kerak.»"
+    },
+    {
+      "q": "Tirnoqlarni olib turish va tirnoq ostlarini tozalash nima deb ataladi?",
+      "c": "Ishlab chiqarish manikyuri",
+      "w": [
+        "Sanitariya minimumi",
+        "Sanitariya daftarchasi",
+        "Shaxsiy gigiyena ko'rigi"
+      ],
+      "x": "«Tirnoqlar tez-tez olib turiladi, tirnoq ostlari tozalanadi, ya'ni ishlab chiqarish manikyuri bajariladi.»"
+    }
+  ],
+  "063": [
+    {
+      "q": "Tuproqning o'z-o'zidan tozalanishining birinchi bosqichi nima?",
+      "c": "Organik birikmalarning minerallashuvi",
+      "w": [
+        "Mineral tuzlarning nitrifikatsiyasi",
+        "Patogen mikroblarning nobud bo'lishi",
+        "Gijja tuxumlarining parchalanishi"
+      ],
+      "x": "«Birinchi bosqichda organik birikmalarning minerallashuvi sodir bo'ladi.»"
+    },
+    {
+      "q": "Nitrifikatsiya jarayoni qanday sharoitda kechadi?",
+      "c": "Kislorod ishtirokida",
+      "w": [
+        "Kislorodsiz anaerob sharoitda",
+        "Mayda donador loyli tuproqda",
+        "Juda ifloslangan tuproqda"
+      ],
+      "x": "«Ikkinchi bosqichda nitrifikatsiya jarayoni kislorod ishtirokida kechadi»"
+    },
+    {
+      "q": "Kislorod yetarli bo'lganda organik moddalar nimaga aylanadi?",
+      "c": "Hidsiz gumusga",
+      "w": [
+        "Sassiq gazlarga",
+        "Zaharli birikmalarga",
+        "Gijja tuxumlariga"
+      ],
+      "x": "«Kislorod yetarli bo'lganda organik moddalar to'liq parchalanib, hidsiz gumusga aylanadi.»"
+    },
+    {
+      "q": "Kislorodsiz sharoitda organik moddalar bilan nima sodir bo'ladi?",
+      "c": "Organik moddalar chirib, sassiq hid chiqaradi",
+      "w": [
+        "Organik moddalar hidsiz gumusga aylanadi",
+        "Mineral tuzlar o'simliklar uchun oziq bo'ladi",
+        "Gijja tuxumlari yashash qobiliyatini yo'qotadi"
+      ],
+      "x": "«Anaerob sharoitda esa to'liq parchalanmagan organik moddalar chirib, sassiq hid chiqaradi.»"
+    },
+    {
+      "q": "Qaysi tuproq o'z-o'zidan tez tozalanadi?",
+      "c": "Yirik donador, ya'ni qumli va qumloq tuproq",
+      "w": [
+        "Mayda donador loy tuproq",
+        "Torfli g'ovaklari tor tuproq",
+        "Organik chiqindi ko'p solingan tuproq"
+      ],
+      "x": "«Yirik donador tuproqda, ya'ni qumli va qumloqda, suv va havo yaxshi singadi, shuning uchun ular quruq bo'lib, yaxshi aeratsiyalanadi va tez o'z-o'zidan tozalanadi.»"
+    },
+    {
+      "q": "Xlebnikov tavsiya etgan sanitariya soni nima?",
+      "c": "Tuproq gumusidagi oqsil azotining tuproqdagi organik azotga nisbati",
+      "w": [
+        "Ichak tayoqchasi titrining bakteriyalar soniga nisbati",
+        "Gumusdagi oqsil azotining mineral tuzlarga nisbati",
+        "Tuproqdagi organik azotning mineral tuzlarga nisbati"
+      ],
+      "x": "«Kimyoviy usulda Xlebnikov tavsiya etgan sanitariya sonidan foydalaniladi, ya'ni tuproq gumusidagi oqsil azotining tuproqdagi organik azotga nisbati.»"
+    },
+    {
+      "q": "Juda ifloslangan tuproqda sanitariya soni qancha bo'ladi?",
+      "c": "Sanitariya soni 0,70 dan kam",
+      "w": [
+        "Sanitariya soni 0,85-0,86 bo'ladi",
+        "Sanitariya soni 0,98 bo'ladi",
+        "Sanitariya soni 1,0 va undan yuqori"
+      ],
+      "x": "«Juda ifloslangan tuproqda u 0,70 dan kam, o'rtacha ifloslanganda 0,85-0,86, deyarli toza tuproqda 0,98 bo'ladi.»"
+    },
+    {
+      "q": "Toza tuproqda koli-titr qancha bo'ladi?",
+      "c": "1,0 va undan yuqori",
+      "w": [
+        "0,001 va undan past",
+        "0,70 dan past",
+        "0,85 dan past"
+      ],
+      "x": "«Juda ifloslangan tuproqning koli-titri 0,001 va undan past, toza tuproqda 1,0 va undan yuqori bo'ladi.»"
+    },
+    {
+      "q": "Tuproqning patogen mikroflorasi qaysi yo'llar bilan tarqalishi mumkin?",
+      "c": "Yer osti suvlari, kemiruvchilar va chang orqali",
+      "w": [
+        "Gumus, mineral tuzlar va nitrifikatsiya orqali",
+        "Aeratsiya, g'ovaklik, namlik va suv orqali",
+        "Pestitsidlar, radioizotoplar va oziq-ovqat orqali"
+      ],
+      "x": "«Tuproqning patogen mikroflorasi yer yuzasi va yer osti suvlari, kemiruvchilar va chang orqali tarqalishi mumkin.»"
+    },
+    {
+      "q": "Gumusning qanday xususiyatlari bor?",
+      "c": "Chirimaydi va unga pashshalar qo'nmaydi",
+      "w": [
+        "Anaerob chirish mikroflorasi rivojlanadi",
+        "Patogen mikroblar uchun ozuqa muhiti bo'ladi",
+        "Mayda donador tuproqda tozalanish sekin kechadi"
+      ],
+      "x": "«U chirimaydi, sassiq hid chiqarmaydi va unga pashshalar qo'nmaydi.»"
+    }
+  ],
+  "064": [
+    {
+      "q": "Kanalizatsiya bo'lmagan joylarda suyuq chiqindilar qanday tozalanadi?",
+      "c": "Transport vositalari bilan olib ketib, zararsizlantiriladi",
+      "w": [
+        "Maxsus quvurlar bilan maxsus joyga yig'iladi",
+        "Yuvindi o'rasi ustiga to'rli quti qo'yiladi",
+        "Hojatxona o'rasi suv o'tkazmaydigan materialdan ishlanadi"
+      ],
+      "x": "«Ikkinchisi suyuq chiqindilarni transport vositalari bilan aholi yashaydigan joydan olib ketib, ajratilgan joyga to'kish va u yerda zararsizlantirishdir.»"
+    },
+    {
+      "q": "Hovlidagi hojatxona turar joy binolaridan kamida qancha narida joylashadi?",
+      "c": "Kamida 20 metr narida",
+      "w": [
+        "Kamida 10 metr narida",
+        "Kamida 100 metr narida",
+        "Kamida 2 metr narida"
+      ],
+      "x": "«Hovlidagi hojatxona turar joy binolaridan kamida 20 metr narida joylashadi va doimo ozoda saqlanadi.»"
+    },
+    {
+      "q": "Hojatxona o'rasining hajmi har bir odamga sutkada taxminan qancha hisobida belgilanadi?",
+      "c": "Taxminan 1,5 litr",
+      "w": [
+        "Taxminan 10 litr",
+        "Taxminan 2 litr",
+        "Taxminan 50 litr"
+      ],
+      "x": "«Hojatxona o'rasining hajmi har bir odamga sutkada taxminan 1,5 litr hisobida, kiradigan odamlar soniga va tozalash muddatiga qarab belgilanadi.»"
+    },
+    {
+      "q": "Hojatxona o'rasining devori qanday materialdan ishlanadi?",
+      "c": "Suv o'tkazmaydigan g'isht, tosh yoki beton",
+      "w": [
+        "Suv o'tkazadigan g'ovak tuproqdan",
+        "Shibbalangan quyuq loy qatlamidan",
+        "Tuproq va xas-cho'p aralashmasidan"
+      ],
+      "x": "«O'ra devori suv o'tkazmaydigan materialdan, g'isht, tosh yoki betondan, ishlanadi, tagiga 30-40 santimetr qalinlikda shibbalangan quyuq loy solinadi.»"
+    },
+    {
+      "q": "Tashnovning ustki qismi qanday shaklda ishlanadi?",
+      "c": "G'isht bilan gumbaz shaklida",
+      "w": [
+        "Qopqoq bilan yopilgan xumsimon shaklda",
+        "Zovur bilan ajratilgan otiz shaklida",
+        "Suv o'tkazmaydigan beton quti shaklida"
+      ],
+      "x": "«Tashnovning ustki qismi g'isht bilan gumbaz shaklida ishlanadi, o'ra xumsimon shaklda bo'lib, og'zi qopqoq bilan yopiladi.»"
+    },
+    {
+      "q": "Tashnovda chiqindilar qanday usulda tozalanadi?",
+      "c": "Tuproq usulida",
+      "w": [
+        "Sharbat usulida",
+        "Assenizatsiya usulida",
+        "Kanalizatsiya usulida"
+      ],
+      "x": "«Tashnovda chiqindilar va iflos suvlar tuproq usulida tozalanadi.»"
+    },
+    {
+      "q": "Hozirgi vaqtda suyuq chiqindilar qaysi joylarda zararsizlantiriladi?",
+      "c": "Assenizatsiya dalalarida va haydaladigan dalalarda",
+      "w": [
+        "Tashnovda va sharbat usulida",
+        "Lyuftklozetlarda va yuvindi o'ralarida",
+        "Kanalizatsiyada va hojatxona o'ralarida"
+      ],
+      "x": "«Hozirgi vaqtda suyuq chiqindilar ikki usulda zararsizlantiriladi: assenizatsiya dalalarida va haydaladigan dalalarda.»"
+    },
+    {
+      "q": "Sharbat usuli qanday amalga oshiriladi?",
+      "c": "Suyuq chiqindiga suv qo'shilib, ekinlarni sug'orish paytida solinadi",
+      "w": [
+        "Axlat tuproqqa aralashtirib yuborish yo'li bilan zararsizlantiriladi",
+        "Yozlik va qishlik qismlarga bo'lingan dalaga galma-galdan quyiladi",
+        "Chiqindi transport bilan otizlarga galma-galdan quyiladi"
+      ],
+      "x": "«Sharbat usuli ham qadimdan qo'llangan: suyuq iflos chiqindiga ma'lum miqdorda suv qo'shilib, suspenziya holatida ekinlarni sug'orish paytida solinadi.»"
+    },
+    {
+      "q": "Assenizatsiya yerlarida hosildorlik qancha oshishi mumkin?",
+      "c": "50-60 foizga",
+      "w": [
+        "30-40 foizga",
+        "10 foizga",
+        "100 foizga"
+      ],
+      "x": "«Bunday yerlarda hosildorlik 50-60 foizga, ayrim mahsulotlarda, masalan karam va baqlajonda, 2-3 marta oshishi mumkin.»"
+    },
+    {
+      "q": "Yuvindi to'kish uchun kovlangan o'ra ustiga nima qo'yiladi?",
+      "c": "To'rli quti",
+      "w": [
+        "Qopqoqli mo'rkon",
+        "Shibbalangan quyuq loy qatlami",
+        "G'isht gumbaz"
+      ],
+      "x": "«Yuvindi to'kish uchun kir o'ra kovlanadi va uning ustiga to'rli quti qo'yiladi.»"
+    }
+  ],
+  "065": [
+    {
+      "q": "Bir kishi boshiga bir yilda yig'iladigan qattiq axlat o'rtacha qancha bo'ladi?",
+      "c": "0,5 m3 ga yaqin, ya'ni 200 kg atrofida",
+      "w": [
+        "1,5 m3 ga yaqin, ya'ni 100 kg atrofida",
+        "0,5 m3 ga yaqin, ya'ni 25 kg atrofida",
+        "200 m3 ga yaqin, ya'ni 0,5 kg atrofida"
+      ],
+      "x": "«Bir kishi boshiga bir yilda yig'iladigan qattiq axlat o'rtacha 0,5 m3 ga yaqin, ya'ni 200 kg atrofida bo'ladi.»"
+    },
+    {
+      "q": "Qattiq axlat tarkibida organik modda necha foizgacha bo'ladi?",
+      "c": "25 foizgacha",
+      "w": [
+        "50 foizgacha",
+        "70 foizgacha",
+        "10 foizgacha"
+      ],
+      "x": "«Qattiq axlat tarkibida 25 foizgacha organik modda, azot va fosfor bor, shu sababli undan mahalliy o'g'it sifatida foydalanish mumkin.»"
+    },
+    {
+      "q": "Qattiq axlat qaysi ikki usulda yig'iladi?",
+      "c": "Uylardan va mavzelardan",
+      "w": [
+        "Konteynerlardan va quvurlardan",
+        "Hovlilardan va zovurlardan",
+        "Axlatxonalardan va kompostlardan"
+      ],
+      "x": "«Qattiq axlat ikki usulda yig'iladi: uylardan va mavzelardan.»"
+    },
+    {
+      "q": "Biotermik usulda qaysi mikroorganizmlar ishtirok etadi?",
+      "c": "Yuqori haroratga chidamli mikroorganizmlar",
+      "w": [
+        "Patogen mikroblar va gijja tuxumlari",
+        "Kemiruvchilar va gelmint tuxumlari",
+        "Ichak infeksiyasi qo'zg'atuvchilari"
+      ],
+      "x": "«Biotermik usul qattiq chiqindilarda yuqori haroratga chidamli mikroorganizmlar hosil bo'lishiga asoslanadi.»"
+    },
+    {
+      "q": "Biotermik kameralarda minerallashuv qancha vaqtda o'tadi?",
+      "c": "Biotermik kameralarda 20-60 kunda",
+      "w": [
+        "Biotermik kameralarda 5-7 kunda",
+        "Biotermik kameralarda 3-12 kunda",
+        "Biotermik kameralarda 1-2 kunda"
+      ],
+      "x": "«Biotermik kameralarda minerallashuv tez, 20-60 kunda, o'tadi.»"
+    },
+    {
+      "q": "Kompost qiziganda nimalar nobud bo'ladi?",
+      "c": "Patogen mikroblar, gijja tuxumlari va pashsha g'umbaklari",
+      "w": [
+        "Termofil mikroorganizmlar va qimmatli o'g'it",
+        "Torf, go'ng, kul va maydalangan poxol",
+        "Zararsiz gumus va qimmatli o'g'it"
+      ],
+      "x": "«Termofil mikroorganizmlar hayot faoliyati tufayli kompost 50-70 gradusgacha qiziydi, shunda patogen mikroblar, gijja tuxumlari va pashsha g'umbaklari nobud bo'ladi.»"
+    },
+    {
+      "q": "Kompost iqlimga qarab necha oyda yetiladi?",
+      "c": "Iqlimga qarab 3-12 oyda",
+      "w": [
+        "Iqlimga qarab 1-2 oyda",
+        "Iqlimga qarab 5-7 kunda",
+        "Iqlimga qarab 20-60 kunda"
+      ],
+      "x": "«Kompost iqlimga qarab 3-12 oyda, mo'tadil joylarda odatda 5-7 oyda yetiladi»"
+    },
+    {
+      "q": "Axlat yoqish pechlarida qanday haroratda yoqiladi?",
+      "c": "650-1200 gradus",
+      "w": [
+        "50-70 gradus",
+        "20-60 gradus",
+        "75 gradus"
+      ],
+      "x": "«Yoqish maxsus pechlarda 650-1200 gradus haroratda bajariladi va bir necha daqiqada hamma mikroblar nobud bo'ladi.»"
+    },
+    {
+      "q": "Nazorat qilinadigan axlatxona aholi yashaydigan joylardan kamida qancha narida quriladi?",
+      "c": "Kamida 0,5 km narida",
+      "w": [
+        "Kamida 300 metr narida",
+        "Kamida 1 km narida",
+        "Kamida 1,5 km narida"
+      ],
+      "x": "«Ular aholi yashaydigan joylardan kamida 0,5 km narida eski karyer, chuqurlik yoki maxsus kovlangan zovurda quriladi.»"
+    },
+    {
+      "q": "Nazorat qilinadigan axlatxonada axlat o'sha kuni qancha qalinlikda tuproq bilan ko'miladi?",
+      "c": "O'sha kuni 25-30 sm qalinlikda",
+      "w": [
+        "O'sha kuni 10-15 sm qalinlikda",
+        "O'sha kuni 1,5 metr qalinlikda",
+        "O'sha kuni 15 sm qalinlikda"
+      ],
+      "x": "«Axlat 1,5 metr qalinlikda to'kiladi va o'sha kuni 25-30 sm qalinlikda sog' tuproq, qumtuproq yoki qurilish axlati bilan ko'miladi.»"
+    }
+  ]
+}
