@@ -1,0 +1,430 @@
+{
+ "004": [
+  {
+   "q": "Ob-havo nima?",
+   "c": "Yer yuzasining muayyan qismida ma'lum fursatda mavjud bo'ladigan atmosfera meteorologik komponentlarining yig'indisi",
+   "w": [
+    "Ob-havoning ko'p yillik rejimi bo'lib, joyning geografik kengligi va relyefi ta'sirida shakllanadigan tushuncha",
+    "Yil fasllari bo'yicha meteorologik omillarning o'rtacha oylik va yillik qiymatlari yig'indisi",
+    "Yer yuzasining cheklangan qismi, masalan shahar, mavze yoki xona iqlimi bo'lgan tushuncha"
+   ],
+   "x": "«Ob-havo yer yuzasining muayyan qismida ma'lum fursatda mavjud bo'ladigan atmosfera meteorologik komponentlarining yig'indisi»"
+  },
+  {
+   "q": "Iqlim nima?",
+   "c": "Ob-havoning ko'p yillik rejimi",
+   "w": [
+    "Ob-havoning soatlar va sutkalar davomidagi o'zgarishi",
+    "Atmosfera meteorologik komponentlarining soatlik yig'indisi",
+    "Yer yuzasining cheklangan qismidagi mikroiqlim"
+   ],
+   "x": "«Iqlim esa ob-havoning ko'p yillik rejimi bo'lib»"
+  },
+  {
+   "q": "Hududlar to'rt iqlim zonasiga qaysi ko'rsatkichga qarab bo'linadi?",
+   "c": "Yanvar va iyul oylari o'rtacha haroratining kattaligiga qarab",
+   "w": [
+    "Dengiz sathidan balandligi va relyefiga qarab",
+    "Quyosh nurlanishi miqdori va geografik kenglikka qarab",
+    "Shamol yo'nalishlarining takrorlanishi va ochiq kunlar soniga qarab"
+   ],
+   "x": "«Yanvar va iyul oylari o'rtacha haroratining kattaligiga qarab hududlar to'rt iqlim zonasiga bo'linadi»"
+  },
+  {
+   "q": "Mikroiqlim nima?",
+   "c": "Yer yuzasining cheklangan qismi, masalan shahar, mavze yoki xona iqlimi",
+   "w": [
+    "Ob-havoning ko'p yillik rejimi bo'lib, geografik kenglik ta'sirida shakllanadigan zonal iqlim",
+    "Yil fasllari bo'yicha meteorologik omillarning o'rtacha oylik qiymatlari yig'indisi",
+    "Yer yuzasining muayyan qismida ma'lum fursatda mavjud bo'ladigan atmosfera holati"
+   ],
+   "x": "«Mikroiqlim iqlimdan farqli ravishda yer yuzasining cheklangan qismi, masalan shahar, mavze yoki xona iqlimidir»"
+  },
+  {
+   "q": "Meteotrop kasalliklar deb qanday kasalliklarga aytiladi?",
+   "c": "Kechishi va oqibati yil fasli va ob-havo holatiga bog'liq kasalliklar",
+   "w": [
+    "Kechishi tashuvchi kanalar rivojlanishi uchun qulay harorat bilan bog'liq kasalliklar",
+    "Yilning faqat sovuq davrida uchraydigan shamollash kasalliklari",
+    "Dizenteriya, gripp va meningokokk meningiti kabi infeksion kasalliklar guruhi"
+   ],
+   "x": "«Kechishi va oqibati yil fasli va ob-havo holatiga bog'liq kasalliklar meteotrop kasalliklar deyiladi»"
+  },
+  {
+   "q": "Akklimatizatsiya nima?",
+   "c": "Organizmning yangi iqlim sharoitiga moslashishini ta'minlovchi funksional va morfologik o'zgarishlarning murakkab majmuasi",
+   "w": [
+    "Organizmning avvalgi iqlim sharoitiga qaytganda ko'rsatkichlari normallashishini ta'minlovchi fiziologik jarayon",
+    "Yangi iqlim sharoitida moddalar almashinuvining oshishi va issiqlik hosil bo'lishining kuchayishi bilan ifodalanadigan holat",
+    "Salbiy iqlim ta'sirini oldini olish uchun organizmning umumiy qarshiligini oshiruvchi tadbirlar majmuasi"
+   ],
+   "x": "«Akklimatizatsiya organizmning yangi iqlim sharoitiga moslashishini ta'minlovchi funksional va morfologik o'zgarishlarning murakkab majmuasidir»"
+  },
+  {
+   "q": "Qisman akklimatizatsiya qancha davom etadi?",
+   "c": "Yangi iqlimda birinchi soatlardan 14 sutkagacha",
+   "w": [
+    "14 sutkadan keyin boshlanib, bir necha oy davom etadi",
+    "Uzoq Shimol sharoitida bir yarim yilgacha davom etadi",
+    "Yangi iqlimda birinchi soatlardan bir necha oygacha"
+   ],
+   "x": "«Qisman akklimatizatsiya yangi iqlimda birinchi soatlardan 14 sutkagacha davom etadi»"
+  },
+  {
+   "q": "Issiq iqlimga moslashishda organizmda qanday o'zgarishlar kuzatiladi?",
+   "c": "Metabolik jarayonlar, arterial bosim va tana harorati pasayadi, puls siyraklashadi",
+   "w": [
+    "Moddalar almashinuvi oshadi, issiqlik hosil bo'lishi kuchayadi va aylanuvchi qon hajmi ko'payadi",
+    "Eritrotsitlar soni, o'pka ventilyatsiyasi va yurak minutlik hajmi kompensator ravishda oshadi",
+    "Askorbin kislota sarfi oshadi, D vitamini sintezi buziladi va puls tezlashadi"
+   ],
+   "x": "«Issiq iqlimga moslashishda aksincha, metabolik jarayonlar, arterial bosim va tana harorati pasayadi, puls siyraklashadi»"
+  },
+  {
+   "q": "Baland tog'li joylarda akklimatizatsiya qanday o'zgarishlar bilan kechadi?",
+   "c": "Eritrotsitlar soni, o'pka ventilyatsiyasi va yurak minutlik hajmi kompensator ravishda oshadi",
+   "w": [
+    "Metabolik jarayonlar, arterial bosim va tana harorati pasayadi, puls siyraklashadi",
+    "Moddalar almashinuvi oshadi, issiqlik hosil bo'lishi kuchayadi, aylanuvchi qon hajmi ko'payadi",
+    "Askorbin kislota sarfi oshadi, D vitamini sintezi buziladi, vitaminlar balansi o'zgaradi"
+   ],
+   "x": "«Baland tog'li joylarda esa eritrotsitlar soni, o'pka ventilyatsiyasi va yurak minutlik hajmi kompensator ravishda oshadi»"
+  },
+  {
+   "q": "Salbiy akklimatizatsiya oqibatlarini profilaktika qilishning birinchi yo'li nima?",
+   "c": "Uning sababini bartaraf etish, ya'ni zaruratsiz keskin iqlim almashishidan qochish",
+   "w": [
+    "Organizmning umumiy qarshiligini oshirish, ya'ni chiniqish va ratsional ovqatlanish",
+    "Janubiy kurortlarda iqlimiy muolajalarni avaylovchi tartibda o'tkazish",
+    "Yashash joyi mikroiqlimini yaxshilash, ya'ni mavze hududini ko'kalamzorlashtirish"
+   ],
+   "x": "«birinchi yo'li uning sababini bartaraf etish, ya'ni zaruratsiz keskin iqlim almashishidan, ayniqsa kasallar, keksalar va bolalar uchun qochishdir»"
+  }
+ ],
+ "005": [
+  {
+   "q": "Ob-havo nima?",
+   "c": "Yerga yaqin havo qatlami fizik xususiyatlarining soat, sutka yoki hafta davomidagi dinamik majmuasi",
+   "w": [
+    "Quyosh nurlanishi va faolligi hamda Yerning elektr va magnit maydoni holatining majmuasi",
+    "Harorat, namlik, shamol tezligi va yo'nalishi, atmosfera bosimi va yog'inlarning yig'indisi",
+    "Katta issiq va sovuq havo massalarining harakati hamda atmosfera frontlarining majmuasi"
+   ],
+   "x": "«Ob-havo yerga yaqin havo qatlami (troposfera) fizik xususiyatlarining qisqa vaqt, ya'ni soat, sutka yoki hafta davomidagi dinamik majmuasidir»"
+  },
+  {
+   "q": "Ob-havoni shakllantiruvchi omillar qaysi guruhlarga bo'linadi?",
+   "c": "Geliofizik, geofizik, atmosferaning elektr holati, meteorologik, sinoptik va havoning kimyoviy tarkibi",
+   "w": [
+    "Meteorologik omillar: harorat, namlik, shamol tezligi, atmosfera bosimi va yog'inlar",
+    "Siklon, antisiklon, issiq front, sovuq front va okklyuziya fronti hamda havo massalari omillari",
+    "Volf indeksi, dog'larning umumiy maydoni, radionurlanish va quyosh shamoli ko'rsatkichlari"
+   ],
+   "x": "«Ob-havoni shakllantiruvchi omillar oltita guruhga bo'linadi: geliofizik (quyosh nurlanishi va faolligi), geofizik (Yerning elektr va magnit maydoni, magnit bo'ronlari), atmosferaning elektr holati, meteorologik, sinoptik hamda yerga yaqin havo qatlamining kimyoviy tarkibi»"
+  },
+  {
+   "q": "Siklon qanday atmosfera hodisasi?",
+   "c": "Markazida bosim past bo'lgan atmosfera girdobi, beqaror, bulutli, yog'inli ob-havo bilan xarakterlanadi",
+   "w": [
+    "Markazida bosim yuqori bo'lgan, ob-havo ochiq va yog'insiz bo'ladigan atmosfera hodisasi",
+    "Katta issiq va sovuq havo massalari chegarasida hosil bo'ladigan atmosfera fronti",
+    "Havo massalari odatda 5–6 kunda almashishi bilan xarakterlanadigan sinoptik jarayon"
+   ],
+   "x": "«Siklon markazida bosim past bo'lgan atmosfera girdobi bo'lib, beqaror, bulutli, yog'inli ob-havo bilan xarakterlanadi»"
+  },
+  {
+   "q": "Nima uchun antisiklonli ob-havo qulayroq hisoblanadi?",
+   "c": "Meteorologik omillarning keskin sakrashlari odatda bo'lmaydi",
+   "w": [
+    "Bosim, harorat va kislorod miqdorida katta o'zgarishlar kuzatiladi",
+    "Atmosfera frontlari hosil bo'lib, havo massalari 5–6 kunda almashadi",
+    "Markazda bosim past bo'lib, ob-havo bulutli va yog'inli bo'ladi"
+   ],
+   "x": "«Meteorologik omillarning keskin sakrashlari odatda bo'lmaydi, shu sababli bu ob-havo qulayroq hisoblanadi»"
+  },
+  {
+   "q": "Geliobiologiya asoschisi kim?",
+   "c": "Chijevskiy",
+   "w": [
+    "Fyodorov",
+    "Gippokrat",
+    "Volf"
+   ],
+   "x": "«Geliobiologiya asoschisi Chijevskiy quyosh faolligi o'zgarishlarining tirik organizmlarga, shu jumladan odamga ta'sirini isbotlagan»"
+  },
+  {
+   "q": "Meteosezgir odamlar aholining qancha foizini tashkil qiladi?",
+   "c": "Taxminan 30–70 foizini",
+   "w": [
+    "Taxminan 90 foizini",
+    "Taxminan 25–45 foizini",
+    "Taxminan 3–4 foizini"
+   ],
+   "x": "«Meteosezgir odamlar aholining taxminan 30–70 foizini tashkil qiladi»"
+  },
+  {
+   "q": "Tonizatsiyalovchi effekt qaysi ob-havoda kuzatiladi?",
+   "c": "Antisiklonli ochiq ob-havoda",
+   "w": [
+    "Siklonli ob-havoda, bosim keskin tushganda",
+    "Kuchli shamolli antisiklonda",
+    "Bosim pasayishi va keskin isish bilan kechadigan ob-havoda"
+   ],
+   "x": "«Antisiklonli ochiq ob-havoda tonizatsiyalovchi effekt kuzatilib, o'zini yaxshi his qilish»"
+  },
+  {
+   "q": "Kuchli shamolli antisiklonda spastik effekt qanday namoyon bo'ladi?",
+   "c": "Tomirlar spazmi, bosh va yurak og'rig'i ko'rinishida",
+   "w": [
+    "Qon bosimining pasayishi va markaziy asab tizimi faolligining susayishi ko'rinishida",
+    "O'zini yaxshi his qilish, gipertonik bemorlarda esa bosimning ko'tarilishi ko'rinishida",
+    "Yurak-qon tomir va o'pka kasalliklari kechishining yomonlashishi ko'rinishida"
+   ],
+   "x": "«Kuchli shamolli antisiklonda spastik effekt tomirlar spazmi, bosh va yurak og'rig'i bilan namoyon bo'ladi»"
+  },
+  {
+   "q": "Fyodorov tasnifida qanday uch xil ob-havo ajratiladi?",
+   "c": "Optimal, g'azablantiruvchi va o'tkir",
+   "w": [
+    "Siklonli, antisiklonli va frontal ob-havo",
+    "Yengil, o'rta va og'ir ob-havo",
+    "Tonizatsiyalovchi, spastik va gipoksik ob-havo"
+   ],
+   "x": "«Fyodorov tasnifida uch xil ob-havo ajratiladi: optimal, g'azablantiruvchi va o'tkir»"
+  },
+  {
+   "q": "Klinik patogenlik indeksiga ko'ra ob-havo qanday baholanadi?",
+   "c": "0–19 optimal, 20–49 g'azablantiruvchi, 50 dan yuqori o'tkir ob-havo",
+   "w": [
+    "0–19 o'tkir, 20–49 g'azablantiruvchi, 50 dan yuqori optimal ob-havo",
+    "0–19 g'azablantiruvchi, 20–49 optimal, 50 dan yuqori o'tkir ob-havo",
+    "0–29 optimal, 30–59 g'azablantiruvchi, 60 dan yuqori o'tkir ob-havo"
+   ],
+   "x": "«0–19 optimal, 20–49 g'azablantiruvchi (bemorlar ustidan kuchaytirilgan tibbiy nazorat), 50 dan yuqori o'tkir ob-havo (qat'iy nazorat va dori profilaktikasi)»"
+  }
+ ],
+ "006": [
+  {
+   "q": "Nima uchun faqat bitta meteorologik ko'rsatkichni o'lchash organizmning issiqlik holati haqida to'liq tasavvur bermaydi?",
+   "c": "Meteorologik omillar organizmga alohida emas, majmua sifatida ta'sir qiladi",
+   "w": [
+    "Atmosfera bosimi xonada kam o'zgargani sababli odatda hisobga olinmaydi",
+    "Organizm issiqlikni nurlanish va bug'lanish yo'llari bilan berishi o'zgarmaydi",
+    "Mikroiqlim asosan termoregulyatsiyaga ta'sir qiladi va ko'rsatkichlar o'zaro bog'liq emas"
+   ],
+   "x": "«Meteorologik omillar, ya'ni havo harorati, namligi, harakat tezligi va issiqlik nurlanishi organizmga alohida emas, majmua sifatida ta'sir qiladi»"
+  },
+  {
+   "q": "Organizm issiqlikni qaysi yo'llar bilan beradi?",
+   "c": "Konveksiya, nurlanish va bug'lanish",
+   "w": [
+    "Konveksiya, terlash va katatermometriya",
+    "Bug'lanish, terlash va havo harakati",
+    "Konveksiya, nurlanish va komfort zonasi"
+   ],
+   "x": "«Organizm issiqlikni konduktiv (konveksiya), nurlanish va bug'lanish yo'llari bilan beradi»"
+  },
+  {
+   "q": "Alohida ko'rsatkichlarni me'yor bilan solishtirish usulining afzalligi nimada?",
+   "c": "Soddaligi, rasmiyligi va qonuniy kuchga egaligi",
+   "w": [
+    "Omillarning o'zaro ta'sirini to'liq hisobga olishi va fiziologik aniqligi",
+    "Odamning murakkab termoregulyatsiya tizimini aks ettirishi",
+    "Individual tebranishlarga sezgir bo'lmasligi va haqiqiy reaksiyani baholashi"
+   ],
+   "x": "«Bu usulning afzalligi soddaligi, rasmiyligi va qonuniy kuchga egaligidadir»"
+  },
+  {
+   "q": "Katatermometr yordamida sovish vaqti bo'yicha nima aniqlanadi?",
+   "c": "Havoning sovutish qobiliyati",
+   "w": [
+    "Havo harakati tezligi va nisbiy namligi",
+    "Teri harorati va terlash miqdori",
+    "Havoning nisbiy namligi va harorati"
+   ],
+   "x": "«Uning 38 dan 35 °C gacha sovish vaqti bo'yicha havoning sovutish qobiliyati (HSQ) aniqlanadi»"
+  },
+  {
+   "q": "Havoning sovutish qobiliyatining (HSQ) me'yori qancha?",
+   "c": "5,5–7 mkal/sm²·s",
+   "w": [
+    "3,5–5 mkal/sm²·s",
+    "7–9 mkal/sm²·s",
+    "1,5–2 mkal/sm²·s"
+   ],
+   "x": "«HSQ ning me'yori 5,5–7 mkal/sm²·s»"
+  },
+  {
+   "q": "Nima uchun katatermometriya endi mikroiqlimni kompleks baholashda ishlatilmaydi?",
+   "c": "Katatermometr odamning murakkab termoregulyatsiya tizimiga ega emas",
+   "w": [
+    "Katatermometr 1 m/s dan yuqori tezliklarni o'lchay olmaydi",
+    "Usul 100 % namlik va 0 m/s tezlik shartlarini talab qiladi",
+    "Katatermometr odam tanasini 38 °C gacha qizdirishni talab qiladi"
+   ],
+   "x": "«Uzoq amaliyot katatermometr odamning murakkab termoregulyatsiya tizimiga ega emasligini va uning me'yoriy ko'rsatkichlari har doim issiqlik sezgisidagi komfortga mos kelmasligini ko'rsatdi»"
+  },
+  {
+   "q": "Katatermometr hozirgi paytda asosan nima uchun qo'llaniladi?",
+   "c": "Xonalarda havoning 1 m/s dan kam kichik tezliklarini o'lchashda",
+   "w": [
+    "Mikroiqlimni kompleks baholashda, odamning termoregulyatsiyasini aniqlashda",
+    "Xonalarda teri harorati va terlashni o'lchashda",
+    "Xonalarda komfort zonasi va samarali haroratni aniqlashda"
+   ],
+   "x": "«Katatermometr hozir asosan xonalarda havoning kichik tezliklarini (1 m/s dan kam) Xill formulalari bilan o'lchash uchun qo'llaniladi»"
+  },
+  {
+   "q": "Samarali haroratlar usulida kamerada qanday sharoit yaratilgan?",
+   "c": "Nisbiy namlik 100 %, havo tezligi 0 m/s qilib o'zgarmas saqlanib, faqat harorat o'zgartirilgan",
+   "w": [
+    "Havo harorati o'zgarmas saqlanib, faqat nisbiy namlik va havo tezligi o'zgartirilgan",
+    "Nisbiy namlik 50 %, havo tezligi 1 m/s qilib o'zgarmas saqlanib, faqat harorat o'zgartirilgan",
+    "Namlik yoki tezlik o'zgartirilgan qo'shimcha bo'limlar qurilgan, harorat esa o'zgarmagan"
+   ],
+   "x": "«Maxsus kamerada nisbiy namlik 100 %, havo tezligi 0 m/s qilib o'zgarmas saqlanib, faqat harorat o'zgartirilgan»"
+  },
+  {
+   "q": "Samarali haroratlar usulida komfort zonasi qancha deb aniqlangan?",
+   "c": "17,2–21,7 °SH (samarali harorat)",
+   "w": [
+    "18,1–18,9 °SH (samarali harorat)",
+    "29,5–36,5 °SH (samarali harorat)",
+    "38–35 °SH (samarali harorat)"
+   ],
+   "x": "«komfort zonasi (kishilarning 50 foizidan ko'pi me'yoriy his qiladigan diapazon) 17,2–21,7 °SH (samarali harorat)»"
+  },
+  {
+   "q": "Teri harorati qaysi uch nuqtada o'lchanadi?",
+   "c": "Peshonada, qo'l kafti orqasida va qo'ltiqda",
+   "w": [
+    "Peshonada, qo'l kafti orqasida va yelkada",
+    "Peshonada, qo'ltiqda va qo'l barmoqlarida",
+    "Qo'l kafti orqasida, qo'ltiqda va tana haroratida"
+   ],
+   "x": "«teri harorati uch nuqtada: peshonada, qo'l kafti orqasida va qo'ltiqda o'lchanadi»"
+  },
+  {
+   "q": "Peshona va qo'l orqasi harorati farqi 5–6 °C bo'lsa, bu nimani bildiradi?",
+   "c": "Organizm sovuqqa uchragan",
+   "w": [
+    "Organizm qizib ketgan",
+    "Issiqlik sezgisi me'yoriy",
+    "Organizm juda issiq sharoitda"
+   ],
+   "x": "«Peshona va qo'l orqasi harorati farqi 5–6 °C bo'lsa, organizm sovuqqa uchragan»"
+  }
+ ],
+ "007": [
+  {
+   "q": "Ifloslanish manbalari kelib chiqishiga qarab qanday turlarga bo'linadi?",
+   "c": "Tabiiy va antropogen turlarga",
+   "w": [
+    "Doimiy (statsionar) va ko'chma turlarga",
+    "Reflektor va rezorbtiv turlarga",
+    "Bir martalik va o'rtacha yillik turlarga"
+   ],
+   "x": "«Ifloslanish manbalari kelib chiqishiga qarab tabiiy va antropogen turlarga bo'linadi»"
+  },
+  {
+   "q": "Yoqilg'i yonganda havoga qaysi moddalar chiqadi?",
+   "c": "Oltingugurt va azot oksidlari, uglerod oksidi, kul va qurum",
+   "w": [
+    "Vodorod ftorid, oltingugurt dioksidi va qo'rg'oshin oksidi, nikel va kobalt",
+    "Tetraetil qo'rg'oshin, benzin bug'lari, uglevodorodlar va og'ir metallar",
+    "Zaharli ximikatlar va mineral o'g'itlar, azot va oltingugurt dioksidi"
+   ],
+   "x": "«Yoqilg'i yonganda oltingugurt va azot oksidlari, uglerod oksidi, kul va qurum havoga chiqadi»"
+  },
+  {
+   "q": "Qaysi transport turlari atmosfera havosini ifloslantirmaydi?",
+   "c": "Tramvay, trolleybus va metro",
+   "w": [
+    "Tetraetil qo'rg'oshinli benzinda ishlovchi avtomobillar",
+    "Qozonxonalar va uylarni isitish tizimlari",
+    "Ko'chma manba hisoblangan avtomototransport vositalari"
+   ],
+   "x": "«Elektr transport, ya'ni tramvay, trolleybus va metro atmosfera havosini ifloslantirmaydi va kam shovqinli»"
+  },
+  {
+   "q": "Qishloq xo'jaligida havoni qaysi moddalar ifloslantiradi?",
+   "c": "Zaharli ximikatlar va mineral o'g'itlar",
+   "w": [
+    "Qozonxonalar va sanoat korxonalari chiqindilari",
+    "Avtomototransport dvigatellaridan chiqadigan gazlar",
+    "Uglerod oksidi, kul va qurum"
+   ],
+   "x": "«Qishloq xo'jaligida havoni zaharli ximikatlar va mineral o'g'itlar ifloslantiradi»"
+  },
+  {
+   "q": "Uglerod oksidi organizmga qanday ta'sir qiladi?",
+   "c": "Qondagi gemoglobin bilan birikib, to'qimalarning kislorod bilan ta'minlanishini buzadi",
+   "w": [
+    "Nafas yo'llari shilliq qavatini ta'sirlaydi va reflektor-rezorbtiv ta'sir ko'rsatadi",
+    "Organizmda to'planib, to'qimalarda uzoq muddatli zaharli ta'sir ko'rsatadi",
+    "Qonga so'rilib, nafas yo'llari shilliq qavatini ta'sirlab, reflektor ta'sir ko'rsatadi"
+   ],
+   "x": "«uglerod oksidi esa qondagi gemoglobin bilan birikib to'qimalarning kislorod bilan ta'minlanishini buzadi»"
+  },
+  {
+   "q": "Azot dioksidi qaysi xavf sinfiga kiritilgan?",
+   "c": "2-sinf",
+   "w": [
+    "3-sinf",
+    "4-sinf",
+    "1-sinf"
+   ],
+   "x": "«Azot dioksidi va nitrat kislota 2-sinf, oltingugurt dioksidi va azot oksidi 3-sinf, uglerod oksidi 4-sinf moddalar sifatida belgilangan»"
+  },
+  {
+   "q": "Bir martalik ruxsat etilgan me'yor nimani bildiradi?",
+   "c": "20–30 daqiqalik tahlildagi eng yuqori konsentratsiyani",
+   "w": [
+    "Kun davomidagi bir martalik qiymatlarning o'rtacha arifmetigini",
+    "Sutkalik qiymatlarning o'rtachasini",
+    "Oylik qiymatlarning o'rtachasini"
+   ],
+   "x": "«Bir martalik me'yor 20–30 daqiqalik tahlildagi eng yuqori konsentratsiyani bildiradi»"
+  },
+  {
+   "q": "Azot dioksidi uchun bir martalik ruxsat etilgan me'yor qancha?",
+   "c": "0,085 mg/m³ ga teng",
+   "w": [
+    "0,06 mg/m³ ga teng",
+    "0,04 mg/m³ ga teng",
+    "0,5 mg/m³ ga teng"
+   ],
+   "x": "«Azot dioksidi uchun bir martalik me'yor 0,085, o'rtacha sutkalik 0,06 va o'rtacha yillik 0,04 mg/m³ ga teng»"
+  },
+  {
+   "q": "Qisman yig'iladigan azot dioksidi va oltingugurt dioksidi uchun nisbatlar yig'indisi qancha qiymatdan oshmasligi kerak?",
+   "c": "1,6 dan oshmasligi kerak",
+   "w": [
+    "1,8 dan oshmasligi kerak",
+    "1 dan oshmasligi kerak",
+    "0,6 dan oshmasligi kerak"
+   ],
+   "x": "«Qisman yig'iladigan azot dioksidi va oltingugurt dioksidi uchun bu yig'indi 1,6 dan, vodorod ftorid va oltingugurt dioksidi uchun 1,8 dan oshmasligi talab etiladi»"
+  },
+  {
+   "q": "Unipolyarlik koeffitsienti nima?",
+   "c": "Musbat aeroionlar sonining manfiylar soniga nisbati",
+   "w": [
+    "Manfiy aeroionlar sonining musbatlar soniga nisbati",
+    "Yengil aeroionlar sonining ifloslangan havodagi miqdoriga nisbati",
+    "Musbat va manfiy aeroionlarning minimal va maksimal me'yorlari yig'indisi"
+   ],
+   "x": "«Unipolyarlik koeffitsienti musbat aeroionlar sonining manfiylar soniga nisbati bo'lib»"
+  },
+  {
+   "q": "Shahar ko'chalari bo'ylab daraxt va butalarni ekish yoz oylarida havoni qancha foiz tozalashga yordam beradi?",
+   "c": "40–60 foiz",
+   "w": [
+    "20–30 foiz",
+    "10–15 foiz",
+    "70–90 foiz"
+   ],
+   "x": "«yoz oylarida havoni 40–60 foiz tozalashga yordam beradi»"
+  }
+ ]
+}

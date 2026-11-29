@@ -1,0 +1,308 @@
+{
+ "023": [
+  {
+   "q": "Ratsional ovqatlanish normalari nimalar asosida tuzilgan?",
+   "c": "Mehnatning og'irligi va kasb guruhlari asosida, mamlakat iqlimi va milliy xususiyatlarni hisobga olgan holda",
+   "w": [
+    "Faqat bolalar va keksalarning yosh guruhlari, tana vazni indeksi va bioflavonoidlar ehtiyoji asosida",
+    "Oziq moddalarning issiqlik ishlovida kamayishi va mahsulotlarning kimyoviy tarkibi ko'rsatkichlariga qarab",
+    "Ayollar va erkaklarning asosiy modda almashinuvi hamda jismoniy faollik o'lchamlari asosida"
+   ],
+   "x": "«Ratsional ovqatlanish normalari insoniy mehnatning og'irligi va kasb guruhlari asosida, mamlakat iqlimi va ovqatlanishdagi milliy xususiyatlarni hisobga olgan holda»"
+  },
+  {
+   "q": "Ayollar uchun ovqatlanish normalari erkaklarnikidan nima sababdan farq qiladi?",
+   "c": "Ayollarda asosiy modda almashinuvi past va jismoniy faollik kamroq",
+   "w": [
+    "Ayollarda asosiy modda almashinuvi yuqori va jismoniy faollik ko'proq",
+    "Ayollar mehnatga layoqatsiz aholi guruhiga kiradi va alohida norma talab qiladi",
+    "Ayollarda tana vazni indeksi doim yuqori bo'ladi va quvvat ehtiyoji ortiq"
+   ],
+   "x": "«Ayollarda asosiy modda almashinuvi erkaklarga nisbatan past va jismoniy faollik o'lchamlari kamroq bo'lgani buning sababidir»"
+  },
+  {
+   "q": "Mehnat qiluvchi aholi nechta guruhga va qanday ko'rsatkichga ko'ra bo'lingan?",
+   "c": "Jismoniy faollik koeffitsientiga (JFK) ko'ra beshta guruhga",
+   "w": [
+    "Tana vazni indeksiga (BMI) ko'ra beshta guruhga",
+    "Quvvat sarfiga ko'ra yosh va jins bo'yicha beshta guruhga",
+    "Asosiy modda almashinuviga (JFK) ko'ra beshta guruhga"
+   ],
+   "x": "«Mehnat qiluvchi aholi jismoniy faollik koeffitsientiga (JFK) ko'ra beshta guruhga bo'lingan»"
+  },
+  {
+   "q": "Beshinchi (o'ta og'ir mehnat) guruhga qaysi kasb egalari kiradi?",
+   "c": "Yig'im-terimdagi paxtakorlar, kesuvchilar, beton ishchilari va konchilar",
+   "w": [
+    "Asosan aqliy mehnat bilan shug'ullanuvchilar va yengil mehnat qiluvchilar",
+    "O'rta og'irlikdagi mehnat qiluvchilar va og'ir jismoniy mehnat bilan shug'ullanuvchilar",
+    "Homilador va emizikli ayollar hamda 60 yoshdan oshgan erkaklar"
+   ],
+   "x": "«beshinchisiga o'ta og'ir mehnat qiluvchilar, ya'ni yig'im-terimdagi paxtakorlar, kesuvchilar, beton ishchilari va konchilar (2,4) mansub»"
+  },
+  {
+   "q": "Bir kecha-kunduzlik quvvat sarfi uchinchi guruhda qancha bo'ladi?",
+   "c": "2500–3300 kkal",
+   "w": [
+    "1800–2450 kkal",
+    "2850–3850 kkal",
+    "3750–4200 kkal"
+   ],
+   "x": "«Bir kecha-kunduzlik quvvat sarfi birinchi guruhda 1800–2450 kkal, ikkinchisida 2100–2800, uchinchisida 2500–3300, to'rtinchisida 2850–3850 va beshinchisida 3750–4200 kkal»"
+  },
+  {
+   "q": "Oziq-ovqat normalari qanday ko'rsatkichlarda berilgan?",
+   "c": "Oziq moddalar emas, kunlik iste'mol qilinadigan mahsulotlar miqdori (gramm) bilan berilgan",
+   "w": [
+    "Oqsil, yog' va uglevod miqdori (gramm) bilan, mahsulotlar ro'yxatisiz berilgan",
+    "Kunlik quvvat sarfi (kkal) bilan, mahsulotlar miqdoriga bog'lanmagan holda berilgan",
+    "Vitamin va mineral moddalar miqdori (milligramm) bilan, mahsulotlarsiz berilgan"
+   ],
+   "x": "«Normalar oziq moddalar emas, kunlik iste'mol qilinadigan mahsulotlar miqdori (gramm) bilan berilgan»"
+  },
+  {
+   "q": "1-guruh erkaklari (18–59 yosh) uchun kuniga bug'doy noni normasi qancha?",
+   "c": "Bug'doy noni 250 g",
+   "w": [
+    "Bug'doy noni 220 g",
+    "Bug'doy noni 400 g",
+    "Bug'doy noni 60 g"
+   ],
+   "x": "«1-guruh erkaklari (18–59 yosh) uchun kuniga bug'doy noni 250 g»"
+  },
+  {
+   "q": "Homilador va emizikli ayollar uchun sut normasi qancha qilib belgilangan?",
+   "c": "Sut normasi 500–550 g",
+   "w": [
+    "Sut normasi 400 g",
+    "Sut normasi 250 g",
+    "Sut normasi 60 g"
+   ],
+   "x": "«Homilador va emizikli ayollar uchun sut, go'sht, tvorog va boshqa mahsulotlar normasi oshirilgan: masalan, sut 500–550 g»"
+  },
+  {
+   "q": "Keksalarda quvvat normasi nima sababdan past bo'ladi?",
+   "c": "Asosiy almashinuv va jismoniy faollik kamayadi",
+   "w": [
+    "Oqsil, vitamin va mineral moddalarga ehtiyoj to'liq yo'qoladi",
+    "Homiladorlik va emizikli davr tufayli qo'shimcha oqsil kerak bo'ladi",
+    "Ularning mehnatga layoqati yuqori bo'lib, asosiy almashinuvi oshadi"
+   ],
+   "x": "«Keksalarda asosiy almashinuv va jismoniy faollik kamayadi, shu sababli quvvat normasi past»"
+  },
+  {
+   "q": "Oddiy sharoitdagi katta yoshli odamga kuniga bioflavonoidlar qancha kerak?",
+   "c": "Kuniga 50–70 mg kerak",
+   "w": [
+    "Kuniga 500–550 mg kerak",
+    "Kuniga 1800–2450 mg kerak",
+    "Kuniga 250 mg kerak"
+   ],
+   "x": "«oddiy sharoitdagi katta yoshli odamga kuniga bioflavonoidlar 50–70 mg kerak»"
+  }
+ ],
+ "024": [
+  {
+   "q": "Haqiqiy ovqatlanishni o'rganish usullari qaysi ikki guruhga bo'linadi?",
+   "c": "Ijtimoiy-iqtisodiy va ijtimoiy-gigiyenik usullarga",
+   "w": [
+    "Anketa va yozib olish usullariga",
+    "Statistik va laboratoriya usullariga",
+    "Individual va guruh darajasidagi usullarga"
+   ],
+   "x": "«Haqiqiy ovqatlanishni o'rganish usullari ikki guruhga bo'linadi: ijtimoiy-iqtisodiy va ijtimoiy-gigiyenik usullar»"
+  },
+  {
+   "q": "Byudjet usuli nimadan iborat?",
+   "c": "Oziq-ovqat sotib olishga sarflanadigan mablag'ni aholi jon boshiga hisoblashdan",
+   "w": [
+    "Asosiy mahsulotlarni o'lchov birliklarida (kilogramm, litr) aholi jon boshiga hisoblashdan",
+    "Shifokor tuzgan savollar bo'yicha ovqatlanish tartibi va sharoitlarini yig'ishdan",
+    "Oylik, mavsumiy va yillik yoyma-taomnomalar asosida kompyuter dasturlari bilan hisoblashdan"
+   ],
+   "x": "«Byudjet usuli oziq-ovqat sotib olishga sarflanadigan mablag'ni aholi jon boshiga hisoblashdan»"
+  },
+  {
+   "q": "Tashkil etilgan jamoalarda ovqatlanishni baholashning asosiy usuli qaysi?",
+   "c": "Statistik usul, ya'ni yoyma-taomnomalar asosida hisoblash",
+   "w": [
+    "Yozib olish usuli, ya'ni ovqatlanish kundaligini yuritish",
+    "24 soatlik tasvirlash usuli, ya'ni so'nggi sutkadagi ovqatni so'rash",
+    "Laboratoriya usuli, ya'ni tayyor ovqatning tarkibini tahlil qilish"
+   ],
+   "x": "«Tashkil etilgan ovqatlanishni baholashning asosiy usuli statistik usul, ya'ni yoyma-taomnomalar asosida»"
+  },
+  {
+   "q": "So'rovnoma (anketa) usulining kamchiligi nima?",
+   "c": "Natija aniqligining pastligi, javoblar xotira va subyektiv baholashga bog'liq",
+   "w": [
+    "Uzoq muddatli odatlarni xotiradan qayta tiklashi va kichik tanlovlarga mosligi",
+    "Murakkab laboratoriya tekshiruvlari va ko'p sarflanadigan mablag' talab qilishi",
+    "Faqat tashkil etilgan jamoalarda qo'llanishi va ish vaqtining uzoqligi"
+   ],
+   "x": "«Uning kamchiligi natija aniqligining pastligi: so'rovnoma javoblari xotira va subyektiv baholashga bog'liq»"
+  },
+  {
+   "q": "Yozib olish usulining kamchiligi nimada?",
+   "c": "Tekshiriluvchining faol ishtirokini talab qilishi va kichik tanlovlarga mosligi",
+   "w": [
+    "Natija aniqligining pastligi, javoblar xotira va subyektiv baholashga bog'liqligi",
+    "Laboratoriya tekshiruvlari talab qilishi va tayyor ovqat tarkibini bevosita tahlil qilishi",
+    "Faqat so'nggi 24 soat ichidagi ovqatlanishni xotiradan tiklashi"
+   ],
+   "x": "«kamchiligi esa tekshiriluvchining faol ishtirokini talab qilishi va kichik tanlovlarga mosligidir»"
+  },
+  {
+   "q": "24 soatlik tasvirlash usulining afzalligi nima?",
+   "c": "Nisbatan osonligi va arzonligi, natijalarning aniqligi hamda ishonchliligi",
+   "w": [
+    "Tekshiriluvchining ovqatlanish kundaligini har bir ovqatdan keyin yozib borishi talab etilishi",
+    "Natija aniqligining pastligi hamda xotiraga va subyektiv baholashga bog'liqligi",
+    "Mahsulot tarkibining tabiiy tebranishlarini va retseptura buzilishini aniqlashi"
+   ],
+   "x": "«Usulning afzalligi nisbatan osonligi va arzonligi, natijalarning aniqligi hamda ishonchliligidir»"
+  },
+  {
+   "q": "Laboratoriya usulida har bir mavsumning necha kuni davomida sutkalik ratsion tekshiriladi?",
+   "c": "7–10 kuni davomida tekshiriladi",
+   "w": [
+    "1–3 kuni davomida tekshiriladi",
+    "24 kuni davomida tekshiriladi",
+    "4–6 kuni davomida tekshiriladi"
+   ],
+   "x": "«Bunda har bir mavsumning 7–10 kuni davomida kunlik sutkalik ratsionning laboratoriya tekshiruvlari o'tkaziladi»"
+  },
+  {
+   "q": "Laboratoriya tahlili nimalarni aniqlaydi?",
+   "c": "Mahsulotlar tarkibining tabiiy tebranishlarini, ozuqaviy qiymatning pasayishini va retseptura buzilishini",
+   "w": [
+    "Tekshiriluvchining ovqatlanish odati o'zgarishini hamda xotiraga bog'liq subyektiv baholash natijalarini",
+    "Oziq-ovqat sotib olishga sarflanadigan mablag'ni va aholi jon boshiga mahsulotlar miqdorini",
+    "Ovqatlanish tartibi, sharoitlari, kasbi va antropometrik ma'lumotlarni"
+   ],
+   "x": "«Laboratoriya tahlili mahsulotlar tarkibining tabiiy tebranishlarini, saqlash va issiqlik ishlovida ozuqaviy qiymatning pasayishini, retseptura buzilishini aniqlaydi»"
+  },
+  {
+   "q": "Issiqlik ishlovida parchalanadigan qaysi nutrientlar bo'yicha natijalar qo'shimcha tuzatiladi?",
+   "c": "C, B1, B2, B6, PP, A vitaminlari, beta-karotin va ko'p to'yinmagan yog' kislotalari",
+   "w": [
+    "Oqsil, yog' va uglevodlar hamda mahsulotlarning kimyoviy tarkibi va quvvat qiymati",
+    "Mahsulot guruhlari: non, go'sht, sut, sabzavot, meva va yog' miqdori",
+    "Ovqatlanish tartibi, sharoitlari, kasbi, faoliyat turlari va antropometrik ma'lumotlar"
+   ],
+   "x": "«Hisoblangan natijalar issiqlik ishlovida parchalanadigan nutrientlar, ya'ni C, B1, B2, B6, PP, A vitaminlari, beta-karotin va ko'p to'yinmagan yog' kislotalari bo'yicha qo'shimcha tuzatiladi»"
+  },
+  {
+   "q": "Kichik tanlovlar uchun qaysi usullar mos keladi?",
+   "c": "Laboratoriya, yozib olish va tasvirlash usullari",
+   "w": [
+    "Anketa va 24 soatlik tasvirlash usullari",
+    "Byudjet va balans usullari",
+    "Statistik usul va yoyma-taomnomalar tahlili"
+   ],
+   "x": "«Kichik tanlovlar uchun laboratoriya, yozib olish va tasvirlash, katta tanlovlar uchun anketa va tasvirlash mos»"
+  }
+ ],
+ "025": [
+  {
+   "q": "Ovqatlanish holati deganda nima tushuniladi?",
+   "c": "Haqiqiy ovqatlanishning organizmning haqiqiy ehtiyojlariga mos kelish darajasi va uning salomatlikdagi aksi",
+   "w": [
+    "Ovqat mahsulotlari to'plami, nutrient tarkibi, ovqatlanish tartibi va ovqat qabul qilish sharoitlari majmuasi",
+    "Optimal, ortiqcha va yetishmaydigan turlarga bo'linadigan ko'rsatkichlar majmuasi va ularning buzilishi",
+    "Ekologik xavf manbalari, yo'llari va organizmga begona ta'sir mexanizmlari haqidagi ma'lumotlar majmuasi"
+   ],
+   "x": "«Ovqatlanish holati deganda haqiqiy ovqatlanishning organizmning haqiqiy ehtiyojlariga yashash sharoitlarini hisobga olgan holda mos kelish darajasi va uning salomatlikdagi aksi tushuniladi»"
+  },
+  {
+   "q": "Ovqatlanish holatini o'rganish qaysi uch qismni baholashga asoslanadi?",
+   "c": "Haqiqiy ovqatlanish, salomatlik holati va ekologik status",
+   "w": [
+    "Ovqat statusi, jismoniy rivojlanish va laboratoriya tekshiruvi",
+    "Optimal, ortiqcha va yetishmaydigan ovqat statuslari",
+    "Quvvat sarfi, mikronutrient muvozanati va tana vazni indeksi"
+   ],
+   "x": "«Ovqatlanish holatini o'rganish va tahlil qilish uch qismni baholashga asoslanadi: haqiqiy ovqatlanish, salomatlik holati va ekologik status»"
+  },
+  {
+   "q": "Ovqat statusi qanday turlarga bo'linadi?",
+   "c": "Optimal, ortiqcha va yetishmaydigan",
+   "w": [
+    "Jismoniy, klinik va laboratoriya",
+    "Haqiqiy, ekologik va salomatlik",
+    "Miqdoriy, sifat va ekologik"
+   ],
+   "x": "«U optimal, ortiqcha va yetishmaydigan turlarga bo'linadi»"
+  },
+  {
+   "q": "Optimal ovqat statusida inson qanday ovqatlanadi?",
+   "c": "Yashashning haqiqiy sharoitlari uchun yetarli normalar bo'yicha",
+   "w": [
+    "Miqdoriy va sifat ko'rsatkichlarida buzilish bo'lgan normalar bo'yicha",
+    "Ortiqcha quvvat, yog' va oddiy uglevodlar ko'p bo'lgan ratsion bo'yicha",
+    "Faqat vitamin va mineral moddalar yetishmaydigan ratsion bo'yicha"
+   ],
+   "x": "«Optimal ovqat statusida inson yashashning haqiqiy sharoitlari uchun yetarli normalar bo'yicha ovqatlanadi»"
+  },
+  {
+   "q": "Ovqat statusini o'rganishda qaysi uch guruh ko'rsatkichlar baholanadi?",
+   "c": "Jismoniy rivojlanish, mikronutrient muvozanati belgilari va qon hamda peshobning laboratoriya tekshiruvi",
+   "w": [
+    "Haqiqiy ovqatlanish, salomatlik holati va ekologik status ko'rsatkichlari, tana vazni indeksi",
+    "Ortiqcha, optimal va yetishmaydigan statuslar hamda alimentar bog'liq kasallanish tuzilmasi",
+    "Bo'y va tana vazni, teri osti yog' qatlami hamda bel va son aylanasi nisbati"
+   ],
+   "x": "«Ovqat statusini o'rganishda uch guruh ko'rsatkichlar baholanadi: jismoniy rivojlanish ma'lumotlari (ovqatlanishning quvvat va plastik tomonlari mos kelishi), mikronutrient muvozanati buzilishining belgilari (asosan vitamin va mineral moddalar) va qon hamda peshobning laboratoriya tekshiruvi ma'lumotlari»"
+  },
+  {
+   "q": "Tana vazni indeksi (Ketle indeksi) qaysi formula bilan hisoblanadi?",
+   "c": "BMI = M / H² formulasi bilan hisoblanadi",
+   "w": [
+    "BMI = H / M² formulasi bilan hisoblanadi",
+    "BMI = M × H² formulasi bilan hisoblanadi",
+    "BMI = M / H formulasi bilan hisoblanadi"
+   ],
+   "x": "«Tana vazni indeksi (Ketle indeksi) BMI = M / H² formulasi bilan hisoblanadi»"
+  },
+  {
+   "q": "BMI qiymati 30,1 va undan yuqori bo'lsa, bu nimani bildiradi?",
+   "c": "Semizlikni",
+   "w": [
+    "Ortiqcha tana vazni",
+    "Maqbul diapazon",
+    "Kam tana vazni"
+   ],
+   "x": "«BMI qiymati bo'yicha maqbul diapazon 18,5–25, ortiqcha tana vazni 25,1–30, semizlik 30,1 va undan yuqori»"
+  },
+  {
+   "q": "Nima uchun tana vazniga yolg'iz tayanish yetarli emas?",
+   "c": "Tana vazni mushak to'qimalarining yaxshi rivojlanishi hisobiga ham oshgan bo'lishi mumkin",
+   "w": [
+    "Tana vazni faqat teri osti yog' qatlami kaliper bilan o'lchanganda aniqlanadi",
+    "Tana vazni faqat yog' qatlami hisobiga oshgan bo'ladi, mushak to'qimalari rivojlanishiga bog'liq emas",
+    "Bel va son aylanasi nisbati 0,85 dan oshganda tana vazni o'z-o'zidan pasayadi"
+   ],
+   "x": "«chunki u yog' qatlami emas, mushak to'qimalarining yaxshi rivojlanishi hisobiga ham oshgan bo'lishi mumkin»"
+  },
+  {
+   "q": "Avitaminozlarga qaysi kasalliklar kiradi?",
+   "c": "Singa, pellagra, beri-beri va raxit",
+   "w": [
+    "Semizlik, ateroskleroz, gipertoniya va o'sma kasalliklari",
+    "Qandli diabet, yurak-qon tomir kasalliklari va semizlik",
+    "Gipovitaminoz, gipervitaminoz va alimentar disbalans"
+   ],
+   "x": "«Ayrim vitaminlarning chuqur tanqisligi avitaminozlarga (singa, pellagra, beri-beri, raxit) olib keladi»"
+  },
+  {
+   "q": "Ovqatlanish holatining ikkinchi bo'g'ini nima?",
+   "c": "Alimentar bog'liq kasalliklar tuzilmasi",
+   "w": [
+    "Haqiqiy ovqatlanishni o'rganish va tuzatish",
+    "Ekologik xavf manbalari va yo'llari tahlili",
+    "Ovqat statusi ko'rsatkichlarini laboratoriyada baholash"
+   ],
+   "x": "«Ovqatlanish holatining ikkinchi bo'g'ini alimentar bog'liq kasalliklar tuzilmasidir»"
+  }
+ ]
+}

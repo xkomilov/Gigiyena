@@ -1,0 +1,308 @@
+{
+ "014": [
+  {
+   "q": "Suvni zararsizlantirishning fizik usullariga qaysilar kiradi?",
+   "c": "Suvni qaynatish, sterilizatsiya, ultrabinafsha, gamma nurlari va ultratovush",
+   "w": [
+    "Xlor ohagi, xlorlash, ozonlash va kumushning oligodinamik ta'siri",
+    "Aeratsiya, filtratsiya, koagulyatsiya va tindirish orqali zararsizlantirish",
+    "Tindirish, koagulyatsiya, filtrlash va aeratsiya orqali tozalash usullari"
+   ],
+   "x": "«Fizik usullar suvni qaynatish, sterilizatsiya, ultrabinafsha, gamma nurlari va ultratovush bilan mikroblardan xoli qilishni o'z ichiga oladi»"
+  },
+  {
+   "q": "Fizik usullarning umumiy xususiyati nima?",
+   "c": "Suvga begona kimyoviy modda qo'shilmaydi",
+   "w": [
+    "Suvga qoldiq xlor qo'shilib, taqsimlash tarmog'ida himoya qiladi",
+    "Suvga ortiqcha xlor qo'shilib, suvning ta'mi yomonlashadi",
+    "Suvning kimyoviy tarkibi o'zgarib, xlorfenol hosil bo'ladi"
+   ],
+   "x": "«Fizik usullarning umumiy xususiyati suvga begona kimyoviy modda qo'shilmasligidir»"
+  },
+  {
+   "q": "Qaynatish usulining afzalligi nimada?",
+   "c": "Vositasizligi va ishonchliligida",
+   "w": [
+    "Katta hajmdagi suvni zararsizlantirishga yaroqliligida",
+    "Qoldiq zararsizlantiruvchi ta'sir mavjudligi va suv sovigach himoyalanishida",
+    "Sporalarni ham yo'q qilishi va murakkab uskunasiz bo'lishida"
+   ],
+   "x": "«Usulning afzalligi vositasizligi va ishonchliligidir»"
+  },
+  {
+   "q": "Sterilizatsiya suvdagi qaysi mikroorganizmlarni yo'q qiladi?",
+   "c": "Mikroorganizmlar va ularning sporalarini",
+   "w": [
+    "Faqat vegetativ mikroblarni, sporalarni yo'q qilmaydi",
+    "Ichak tayoqchalari guruhi bakteriyalarini va eshirixiyalarni",
+    "Ichak patogen protozoyalarining sistalarini va gelmint tuxumlarini"
+   ],
+   "x": "«Sterilizatsiya suvni yuqori haroratda yoki bosim ostida ishlashni nazarda tutadi va mikroorganizmlar, shu jumladan sporalarni yo'q qiladi»"
+  },
+  {
+   "q": "Ultrabinafsha nurlar bilan zararsizlantirishning afzalligi nimada?",
+   "c": "Suvning ta'mi va hidini o'zgartirmaydi va zaharli qoldiq qoldirmaydi",
+   "w": [
+    "Qoldiq ta'sir mavjud bo'lib, taqsimlash tarmog'ida suvni himoya qiladi",
+    "Loyqa yoki rangli suvda ham nur to'liq o'tadi va ta'sir kuchayadi",
+    "Lampa quvvati va tozaligiga bog'liq bo'lmaydi hamda katta hajmlar uchun yaroqli bo'ladi"
+   ],
+   "x": "«Usul suvning ta'mi va hidini o'zgartirmaydi va zaharli qoldiq qoldirmaydi, bu uning afzalligi»"
+  },
+  {
+   "q": "Ultrabinafsha nurlar bilan zararsizlantirishning kamchiligi nimada?",
+   "c": "Suv loyqa yoki rangli bo'lsa nur o'tmaydi va qoldiq ta'sir yo'q",
+   "w": [
+    "Suvning ta'mi va hidini o'zgartiradi va zaharli qoldiq qoldiradi",
+    "Murakkab uskuna talab qiladi va katta hajmli ichimlik suvi uchun ishlatib bo'lmaydi",
+    "Ortiqcha dozalanganda suvga xlorfenol kabi kanserogen birikmalar qo'shiladi"
+   ],
+   "x": "«Kamchiligi suv loyqa yoki rangli bo'lsa nur o'tmasligi, lampa quvvati va tozaligiga bog'liqligi hamda qoldiq ta'sir yo'qligidir»"
+  },
+  {
+   "q": "Krotov apparatida nima amalga oshiriladi?",
+   "c": "Havo namunasi olinadi va lampaning bakteritsid ta'siri baholanadi",
+   "w": [
+    "Ichak tayoqchalari guruhi bakteriyalari soni suv namunasida aniqlanadi",
+    "Qaynatilgan suvda vegetativ mikroblarning halok bo'lishi baholanadi",
+    "Sterilizatsiya qilingan suvda sporalarning yo'q bo'lishi baholanadi"
+   ],
+   "x": "«Lampaning bakteritsid ta'siri bakteriologik usul bilan baholanadi: Krotov apparatida havo namunasi olinadi»"
+  },
+  {
+   "q": "Fizik usullarning asosiy kamchiligi nima?",
+   "c": "Katta hajmli suvni tozalashda ishlatilmasligi va qoldiq zararsizlantiruvchi ta'sir yo'qligi",
+   "w": [
+    "Suvning organoleptik xususiyatlari o'zgarishi va xlorfenol kabi xavfli birikmalar paydo bo'lishi",
+    "Ortiqcha dozalash xavfi mavjudligi va suvning kimyoviy tarkibi o'zgarishi",
+    "Qoldiq xlor taqsimlash tarmog'ida suvni qayta ifloslanishdan himoya qilishi"
+   ],
+   "x": "«Asosiy kamchilik katta hajmli suvni tozalashda ishlatilmasligi va qoldiq zararsizlantiruvchi ta'sir yo'qligidir»"
+  },
+  {
+   "q": "Xlorlashda ortiqcha xlor suvga qanday ta'sir qiladi?",
+   "c": "Suvning ta'mini yomonlashtirib, kanserogen xususiyat berishi mumkin",
+   "w": [
+    "Suvning organoleptik xususiyatlarini o'zgartirmaydi va xavfli birikmalar hosil qilmaydi",
+    "Suvning ta'mini yomonlashtirib, ichak tayoqchalarini ko'paytirishi mumkin",
+    "Mikroblarni nobud qilib, taqsimlash tarmog'ida qoldiq ta'sirni yo'qotadi"
+   ],
+   "x": "«Xlorlashda ortiqcha xlor suvning ta'mini yomonlashtirib, kanserogen xususiyat berishi mumkin»"
+  },
+  {
+   "q": "Ichimlik suvining 1 sm³ da umumiy mikroblar soni qancha bo'lishi kerak?",
+   "c": "Ko'pi bilan 100 ta",
+   "w": [
+    "Ko'pi bilan 3 ta",
+    "Ko'pi bilan 25 ta",
+    "Ko'pi bilan 300 ta"
+   ],
+   "x": "«1 sm³ suvda umumiy mikroblar soni ko'pi bilan 100»"
+  }
+ ],
+ "015": [
+  {
+   "q": "Suvga ishlov berishning asosiy usullari nimalarni o'z ichiga oladi?",
+   "c": "Suvni tindirish hamda zararsizlantirishni",
+   "w": [
+    "Temirsizlantirish, dezodoratsiya va yumshatishni",
+    "Ftorsizlantirish va dezaktivatsiyani",
+    "Suvni chuchuklashtirish va ion almashtiruvchi filtrlarni"
+   ],
+   "x": "«Asosiy usullar har qanday sharoitda qo'llanadi va suvni tindirish hamda zararsizlantirishni o'z ichiga oladi»"
+  },
+  {
+   "q": "Koagulyant sifatida qaysi moddalar ishlatiladi?",
+   "c": "Alyuminiy va temirning yuqori valentli tuzlari",
+   "w": [
+    "Xlor ohagi va gazsimon xlorning yuqori dozadagi tuzlari",
+    "Kalsiy va magniy bikarbonatlari hamda ularning tuzlari",
+    "Natriy giposulfit va faol ko'mir filtrlari"
+   ],
+   "x": "«koagulyant sifatida alyuminiy va temirning yuqori valentli tuzlari ishlatiladi»"
+  },
+  {
+   "q": "Koagulyatsiyada koagulyant sarfi 1 litr suv uchun qancha bo'ladi?",
+   "c": "Koagulyant sarfi 20–100 mg bo'ladi",
+   "w": [
+    "Koagulyant sarfi 10–20 mg bo'ladi",
+    "Koagulyant sarfi 0,2–0,5 mg bo'ladi",
+    "Koagulyant sarfi 0,8–1,2 mg bo'ladi"
+   ],
+   "x": "«koagulyant sarfi 1 litr suv uchun 20–100 mg»"
+  },
+  {
+   "q": "Xlor bilan zararsizlantirilgan suvda toza suv rezervuaridan keyin erkin qoldiq xlor qancha bo'lishi kerak?",
+   "c": "0,2–0,5 mg/dm³ bo'lishi kerak",
+   "w": [
+    "0,8–1,2 mg/dm³ bo'lishi kerak",
+    "0,1–0,3 mg/dm³ bo'lishi kerak",
+    "10–20 mg/dm³ bo'lishi kerak"
+   ],
+   "x": "«erkin qoldiq xlor toza suv rezervuaridan keyin 0,2–0,5 mg/dm³ bo'lishi, kontakt vaqti kamida 30 daqiqa bo'lishi kerak»"
+  },
+  {
+   "q": "Ammiakli xlorlashda qaysi bakteritsid modda hosil bo'ladi?",
+   "c": "Xloramin",
+   "w": [
+    "Xlorfenol",
+    "Alyuminiy gidroksidi",
+    "Trigalometan"
+   ],
+   "x": "«Ammiakli xlorlashda bakteritsid xloramin hosil bo'ladi»"
+  },
+  {
+   "q": "Xlorlashning kamchiligi nimada?",
+   "c": "Xlor yetarli bo'lmasa zararsizlantirish samarasiz bo'ladi, ortiqcha bo'lsa suvning organoleptik xususiyatlari yomonlashadi",
+   "w": [
+    "Qoldiq xlor taqsimlash tarmog'ida suvni qayta ifloslanishdan himoya qilmaydi va juda qimmat turadi",
+    "Ancha qimmat va qoldiq ta'sirning kamligi, asosan yirik suv tozalash inshootlarida qo'llanadi",
+    "Sibir yarasi sporalari va gijja tuxumlari saqlanib qoladi, qoldiq xlor ko'p bo'lgani uchun ta'm yomonlashadi"
+   ],
+   "x": "«Kamchiligi shundaki, xlor yetarli bo'lmasa zararsizlantirish samarasiz bo'ladi, ortiqcha bo'lsa suvning organoleptik xususiyatlari yomonlashadi»"
+  },
+  {
+   "q": "Giperxlorlash qanday dozada o'tkaziladi?",
+   "c": "10–20 mg/l xlor dozasi bilan, epidemiya xavfi bo'lgan holatda",
+   "w": [
+    "0,2–0,5 mg/l xlor dozasi bilan, har qanday sharoitda me'yoriy xlorlashda",
+    "0,8–1,2 mg/dm³ bog'langan xlor dozasi bilan, xloraminli suvda",
+    "0,1–0,3 mg/dm³ ozon dozasi bilan, yirik suv tozalash inshootlarida"
+   ],
+   "x": "«Giperxlorlash esa epidemiya xavfi bo'lgan holatda 10–20 mg/l xlor dozasi bilan o'tkaziladi»"
+  },
+  {
+   "q": "Dexlorlash nima?",
+   "c": "Ortiqcha xlorni faol ko'mir filtri yoki natriy giposulfit bilan olib tashlash",
+   "w": [
+    "Suvdagi kolloid va muallaq moddalarni alyuminiy tuzlari bilan cho'ktirish",
+    "Xlorga ammiak qo'shib, bakteritsid xloramin hosil qilish",
+    "Temirsizlantirish uchun suvni aeratsiya, tindirish va filtrlashdan o'tkazish"
+   ],
+   "x": "«ortiqcha xlor faol ko'mir filtri yoki natriy giposulfit bilan olib tashlanadi, bu dexlorlash deyiladi»"
+  },
+  {
+   "q": "Ozonlashning afzalligi nimada?",
+   "c": "Suvning ta'mi va hidini yaxshilaydi va xlorfenol hosil qilmaydi",
+   "w": [
+    "Xlorlashga nisbatan arzon va qoldiq ta'siri uzoq davom etadi",
+    "Sibir yarasi sporalari va gijja tuxumlarini ham yo'q qiladi",
+    "Kontakt vaqti kamida 60 daqiqa bo'lib, bog'langan qoldiq hosil qiladi"
+   ],
+   "x": "«Ozonning afzalligi suvning ta'mi va hidini yaxshilashi hamda xlorfenol hosil qilmasligi»"
+  },
+  {
+   "q": "Kumush mikroblarga qanday ta'sir ko'rsatadi?",
+   "c": "Oligodinamik ta'sir, ya'ni juda kichik konsentratsiyada ham ularni o'ldiradi",
+   "w": [
+    "Bakteritsid ta'sir, ya'ni dissotsiatsiyalanmagan xlorli kislota protoplazmaga ta'sir qiladi",
+    "Koagulyatsiya ta'siri, ya'ni kolloid va muallaq moddalarni cho'ktiradi",
+    "Sorbsiyalovchi ta'sir, ya'ni mikroblarni faol ko'mir yordamida ushlab qoladi"
+   ],
+   "x": "«Kumush mikroblarga oligodinamik ta'sir ko'rsatadi, ya'ni juda kichik konsentratsiyada ham ularni o'ldiradi»"
+  }
+ ],
+ "016": [
+  {
+   "q": "Suvni tindirish deganda nima tushuniladi?",
+   "c": "Suvdagi muallaq zarrachalarni cho'ktirish va suvni tiniqlashtirish",
+   "w": [
+    "Suvdagi mikroblarni xlor va ozon yordamida nobud qilish",
+    "Suvga koagulyant qo'shib, uning karbonat qattiqligini oshirish",
+    "Suvni maxsus filtrlar orqali o'tkazib, fitoplanktonlardan tozalash"
+   ],
+   "x": "«Suvni tindirish deganda suvdagi muallaq zarrachalarni cho'ktirish va suvni tiniqlashtirish tushuniladi»"
+  },
+  {
+   "q": "Tindirish ochiq suv havzalari uchun nima sababdan ayniqsa ahamiyatli?",
+   "c": "Bahor va qishda yomg'ir va qorning erishidan hosil bo'ladigan suvda tuproq zarrachalari ko'p bo'ladi",
+   "w": [
+    "Ochiq suv havzalarida mikroblar soni doim 100 dan ko'p bo'lib, xlor sarfi kamayadi",
+    "Yer osti suvlarida karbonat qattiqligi 4° dan past bo'lgani uchun koagulyant ko'p sarflanadi",
+    "Qishda suvning haroratiga bog'liq holda koagulyatsiya sekin boradi va fitoplanktonlar ko'payadi"
+   ],
+   "x": "«chunki bahor va qishda yomg'ir va qorning erishidan hosil bo'ladigan suvda tuproq zarrachalari ko'p bo'ladi»"
+  },
+  {
+   "q": "Alyuminiy sulfat suvdagi kalsiy bikarbonati bilan birikib, nimaga aylanadi?",
+   "c": "Suvda erimaydigan alyuminiy gidroksidiga",
+   "w": [
+    "Suvda eriydigan alyuminiy xloridga",
+    "Karbonat angidrid gazi hosil qiluvchi temir xloridga",
+    "Kolloid zarrachalarni o'ziga yig'uvchi polimer flokulyantga"
+   ],
+   "x": "«alyuminiy sulfat suvdagi kalsiy bikarbonati bilan birikib, suvda erimaydigan alyuminiy gidroksidiga aylanadi»"
+  },
+  {
+   "q": "Qanday suvda koagulyatsiya tezroq boradi?",
+   "c": "Karbonat qattiqligi 4° dan past bo'lgan yumshoq suvda",
+   "w": [
+    "Karbonat qattiqligi 4° dan yuqori bo'lgan qattiq suvda",
+    "Loyqaligi 1,5 mg/dm³ dan oshgan rangli suvda",
+    "Fitoplanktonlar ko'p bo'lgan va mikrofiltrlash talab etiladigan suvda"
+   ],
+   "x": "«Karbonat qattiqligi 4° dan past bo'lgan yumshoq suvda koagulyatsiya tezroq boradi»"
+  },
+  {
+   "q": "Koagulyant dozasi qanday aniqlanadi?",
+   "c": "Hisoblash bilan emas, tajriba yo'li bilan, laboratoriya sinovi orqali",
+   "w": [
+    "Faqat hisoblash yo'li bilan, suvning karbonat qattiqligiga qarab",
+    "Reagent import qilinganda, yangi korxona qurilganda qayta tekshirish orqali",
+    "Suvning loyqaligi va rangdorligini o'lchab, jadvaldagi qiymat bo'yicha"
+   ],
+   "x": "«Aniq doza hisoblash bilan emas, tajriba yo'li bilan aniqlanadi, shu sababli har bir manba uchun laboratoriya sinovi o'tkaziladi»"
+  },
+  {
+   "q": "Koagulyant dozasini aniqlash uchun nechta stakanga va qancha hajmda sinov suvi olinadi?",
+   "c": "Uchta stakanga 20 ml dan sinov suvi olinadi",
+   "w": [
+    "Uchta stakanga 200 ml dan sinov suvi olinadi",
+    "Uchta stakanga 10 ml dan sinov suvi olinadi",
+    "Uchta stakanga 100 ml dan sinov suvi olinadi"
+   ],
+   "x": "«Dozani aniqlash uchun uchta stakanga 20 ml dan sinov suvi olinadi»"
+  },
+  {
+   "q": "Cho'kma eng tez hosil bo'lgan stakandagi koagulyant miqdori nima sifatida qabul qilinadi?",
+   "c": "Kerakli doza sifatida",
+   "w": [
+    "Eng kam doza sifatida",
+    "Nazorat namunasi sifatida",
+    "Ruxsat etilgan konsentratsiya sifatida"
+   ],
+   "x": "«Cho'kma eng tez hosil bo'lgan stakandagi koagulyant miqdori kerakli doza sifatida qabul qilinadi»"
+  },
+  {
+   "q": "Filtrlovchi materiallar sifatida qaysilar ishlatiladi?",
+   "c": "Tabiiy donador materiallar (seolitlar, ko'mir, qum, shag'al) yoki sun'iy materiallar",
+   "w": [
+    "Alyuminiy sulfat va temir xlorid kabi yuqori valentli tuzlar hamda koagulyantlar",
+    "Koagulyantlar va flokulyantlar, ishchi dozada ruxsat etilgan konsentratsiyaga mos",
+    "Xlor yoki ozon bilan zararsizlantiruvchi oksidlovchi va sorbsiyalovchi vositalar"
+   ],
+   "x": "«Filtrlovchi materiallar sifatida tabiiy donador materiallar (seolitlar, ko'mir, qum, shag'al) yoki sun'iy materiallar ishlatiladi»"
+  },
+  {
+   "q": "Zararsizlantirishdan oldin suv tiniqlashtirilsa, qanday natija beradi?",
+   "c": "Mikroblar loyqa zarrachalar ichida yashirinmaydi va xlor sarfi kamayadi",
+   "w": [
+    "Mikroblar loyqa zarrachalar ichida ko'payadi va xlor sarfi ortadi",
+    "Suvning karbonat qattiqligi ortadi va koagulyant dozasi kamayadi",
+    "Suvda qoldiq xlor yo'qolib, rangdorlik 20° dan oshib ketadi"
+   ],
+   "x": "«Zararsizlantirishdan oldin suv tiniqlashtirilsa, mikroblar loyqa zarrachalar ichida yashirinmaydi va xlor sarfi kamayadi»"
+  },
+  {
+   "q": "Koagulyatsiyadan keyin suvning loyqaligi qancha dan oshmasligi kerak?",
+   "c": "1,5 mg/dm³ dan oshmasligi kerak",
+   "w": [
+    "0,2 mg/dm³ dan oshmasligi kerak",
+    "20 mg/dm³ dan oshmasligi kerak",
+    "0,5 mg/dm³ dan oshmasligi kerak"
+   ],
+   "x": "«Koagulyatsiyadan keyin suvning loyqaligi 1,5 mg/dm³ dan (ayrim hollarda 2,0 gacha), rangdorligi 20° dan (ayrim hollarda 25° gacha) oshmasligi kerak»"
+  }
+ ]
+}

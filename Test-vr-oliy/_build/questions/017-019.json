@@ -1,0 +1,308 @@
+{
+ "017": [
+  {
+   "q": "Suvning xlorga bo'lgan talabi deb nimaga aytiladi?",
+   "c": "1 litr suvni xona haroratida 30 daqiqa ichida zararsizlantirish uchun sarflanadigan faol xlorga",
+   "w": [
+    "1 litr suvdagi organik va noorganik moddalar tomonidan yutilgan xlor va qoldiq xlorning yig'indisiga",
+    "Suvni 30 daqiqadan 2 soatgacha aralashtirib turish uchun sarflanadigan kaliy yodid va kraxmal miqdoriga",
+    "Toza suv rezervuaridan keyin suvda qolishi kerak bo'lgan erkin qoldiq xlor miqdoriga"
+   ],
+   "x": "«Suvning xlorga bo'lgan talabi deb 1 litr suvni xona haroratida 30 daqiqa ichida zararsizlantirish uchun sarflanadigan faol xlorga aytiladi»"
+  },
+  {
+   "q": "Xlor ehtiyoji qaysi ikki qismdan iborat?",
+   "c": "Suvdagi moddalar yutgan xlor va mikroblarni o'ldirgandan keyin qoladigan qoldiq xlor",
+   "w": [
+    "Koagulyatsiyada sarflangan xlor va giperxlorlashdan keyin dexlorlangan xlor",
+    "Xlorli ohakdagi kalsiy gipoxlorit va kalsiy xlorid orqali hosil bo'lgan xlor",
+    "Faol xloramin hosil qiluvchi xlor va ammiak bilan bog'langan qoldiq xlor"
+   ],
+   "x": "«xlor ehtiyoji ikki qismdan iborat: suvdagi moddalar tomonidan yutilgan xlor va mikroblarni o'ldirgandan keyin suvda qoladigan qoldiq xlor»"
+  },
+  {
+   "q": "Qaysi suvlar xlorni ko'proq yutadi?",
+   "c": "Loyqa, ifloslangan suvlar",
+   "w": [
+    "Toza artezian va tog' suvlari",
+    "Faol ko'mir filtridan o'tgan suvlar",
+    "Dexlorlangan va kraxmal qo'shilgan suvlar"
+   ],
+   "x": "«Loyqa, ifloslangan suvlar xlorni ko'proq yutadi, toza artezian suvi esa kamroq»"
+  },
+  {
+   "q": "Katta daryo va ko'l suvlari uchun xlor dozasi qancha tavsiya etiladi?",
+   "c": "2–3 mg/l faol xlor tavsiya etiladi",
+   "w": [
+    "1–1,5 mg/l faol xlor tavsiya etiladi",
+    "3–5 mg/l faol xlor tavsiya etiladi",
+    "5–10 mg/l faol xlor tavsiya etiladi"
+   ],
+   "x": "«katta daryo va ko'l suvlari uchun 2–3 mg/l, loyqa quduq suvi va ariq suvi uchun 3–5 mg/l, juda ifloslangan suvlar uchun 5–10 mg/l va undan ko'p faol xlor tavsiya etiladi»"
+  },
+  {
+   "q": "Xlorli ohakning faol qismi qaysi modda hisoblanadi?",
+   "c": "Kalsiy gipoxlorit",
+   "w": [
+    "Kalsiy xlorid",
+    "Kalsiy gidroksid",
+    "Natriy giposulfit"
+   ],
+   "x": "«Xlorli ohak tarkibida kalsiy gipoxlorit, kalsiy xlorid va kalsiy gidroksid bor, faol qismi gipoxlorit hisoblanadi»"
+  },
+  {
+   "q": "Xlorli ohakning faol xlori qaysi omillar ta'sirida keskin kamayadi?",
+   "c": "Yorug'lik, yuqori harorat, havodagi karbonat angidrid va namlik ta'sirida",
+   "w": [
+    "Kraxmal, kaliy yodid va xlorid kislota ta'sirida kuchli suyultirilganda",
+    "Faol ko'mir filtri va natriy giposulfit qo'shilishi ta'sirida",
+    "Ammiak va temir birikmalari ta'sirida suv bilan aralashganda"
+   ],
+   "x": "«Yorug'lik, yuqori harorat, havodagi karbonat angidrid va namlik ta'sirida undagi faol xlor miqdori keskin kamayadi»"
+  },
+  {
+   "q": "Yaxshi saqlangan xlorli ohakda faol xlor qancha dan kam bo'lmaydi?",
+   "c": "35 % dan kam bo'lmaydi",
+   "w": [
+    "20 % dan kam bo'lmaydi",
+    "10 % dan kam bo'lmaydi",
+    "50 % dan kam bo'lmaydi"
+   ],
+   "x": "«Yaxshi saqlangan xlorli ohakda faol xlor 35 % dan kam bo'lmaydi»"
+  },
+  {
+   "q": "Faol xlor miqdorini aniqlashda eritma qaysi modda bilan titrlanadi?",
+   "c": "0,01 n natriy giposulfit bilan ko'k rang yo'qolguncha",
+   "w": [
+    "5 % kaliy yodid bilan ko'k rang yo'qolguncha",
+    "10 % sulfat kislota bilan ko'k rang yo'qolguncha",
+    "1 % xlorli ohak eritmasi bilan ko'k rang yo'qolguncha"
+   ],
+   "x": "«Eritma 0,01 n natriy giposulfit bilan ko'k rang yo'qolguncha titrlanadi»"
+  },
+  {
+   "q": "Ichimlik suvida erkin qoldiq xlor toza suv rezervuaridan keyin qancha bo'lishi kerak?",
+   "c": "0,2–0,5 mg/dm³ bo'lishi kerak",
+   "w": [
+    "0,8–1,2 mg/dm³ bo'lishi kerak",
+    "10–20 mg/l bo'lishi kerak",
+    "1–1,5 mg/l bo'lishi kerak"
+   ],
+   "x": "«Ichimlik suvida erkin qoldiq xlor toza suv rezervuaridan keyin 0,2–0,5 mg/dm³ bo'lishi va suv bilan aloqa vaqti kamida 30 daqiqa bo'lishi kerak»"
+  },
+  {
+   "q": "Giperxlorlashdan keyin har 1 mg qoldiq xlorga qancha natriy giposulfit qo'shiladi?",
+   "c": "3,5 mg natriy giposulfit qo'shiladi",
+   "w": [
+    "0,355 mg natriy giposulfit qo'shiladi",
+    "1,5 mg natriy giposulfit qo'shiladi",
+    "12,44 mg natriy giposulfit qo'shiladi"
+   ],
+   "x": "«har 1 mg qoldiq xlorga 3,5 mg natriy giposulfit qo'shiladi»"
+  }
+ ],
+ "018": [
+  {
+   "q": "Mexanik tarkibiga qarab 50 % dan ortiq loy bo'lgan tuproq nima deyiladi?",
+   "c": "Loy tuproq",
+   "w": [
+    "Qumloq tuproq",
+    "Soz tuproq",
+    "Qumtuproq"
+   ],
+   "x": "«50 % dan ortiq loy bo'lsa loy tuproq deyiladi»"
+  },
+  {
+   "q": "Tuproqning g'ovakligi uning donadorligiga qanday bog'liq?",
+   "c": "Tuproq qanchalik mayda bo'lsa, g'ovakligi shunchalik kam bo'ladi",
+   "w": [
+    "Tuproq qanchalik mayda bo'lsa, g'ovakligi shunchalik ko'p bo'ladi",
+    "Tuproq qanchalik yirik bo'lsa, suv va havoni shunchalik yomon singdiradi",
+    "Tuproq qanchalik g'ovak bo'lsa, mikroblar soni shunchalik kam bo'ladi"
+   ],
+   "x": "«tuproq qanchalik mayda bo'lsa, g'ovakligi shunchalik kam bo'ladi»"
+  },
+  {
+   "q": "Qaysi tuproqlar suv va havoni yaxshi singdiradi va yaxshi aeratsiyalanadi?",
+   "c": "Yirik donador, ya'ni qumli va qumloq tuproqlar",
+   "w": [
+    "Mayda donador loy va torfli tuproqlar",
+    "Zarrachalari mikrongacha bo'lgan soz tuproqlar",
+    "Ifloslangan va organik chiqindilar ko'p solingan tuproqlar"
+   ],
+   "x": "«Yirik donador tuproqlar, ya'ni qumli va qumloq tuproqlar suv va havoni yaxshi singdiradi, quruq bo'ladi va yaxshi aeratsiyalanadi»"
+  },
+  {
+   "q": "Ifloslangan tuproqda kislorod yetishmasligi natijasida qaysi gazlar yig'iladi?",
+   "c": "Ammiak, vodorod va boshqa gazlar",
+   "w": [
+    "Karbonat angidrid, suv bug'i va kislorod",
+    "Kislorod va karbonat angidrid gazlari",
+    "Suv bug'i, namlik va issiqlik"
+   ],
+   "x": "«Ifloslangan tuproqda kislorod yetishmasligi natijasida ammiak, vodorod va boshqa gazlar yig'iladi»"
+  },
+  {
+   "q": "Noqulay harorat va kam namlik tuproqdagi patogen mikroblarga qanday ta'sir qiladi?",
+   "c": "Patogen mikroblarning qirilishiga sabab bo'ladi",
+   "w": [
+    "Patogen mikroblarning ko'payishiga sabab bo'ladi",
+    "Gijja tuxumlarining tarqalishiga sabab bo'ladi",
+    "Tuproq saprofitlarining ko'payishiga sabab bo'ladi"
+   ],
+   "x": "«noqulay harorat va kam namlik patogen mikroblarning qirilishiga sabab bo'ladi»"
+  },
+  {
+   "q": "Tuproqning o'z-o'zidan tozalanishi nimaga bog'liq?",
+   "c": "Aeratsiyaga bog'liq",
+   "w": [
+    "Qo'rg'oshin miqdoriga bog'liq",
+    "Mikrob qatlami qalinligiga bog'liq",
+    "Hojatxona o'rasi chuqurligiga bog'liq"
+   ],
+   "x": "«Tuproqning o'z-o'zidan tozalanishi aeratsiyaga bog'liq»"
+  },
+  {
+   "q": "Yerning yuza qismida mikroblar eng ko'p bo'lgan qatlam qanday chuqurlikda joylashgan?",
+   "c": "1 sm dan 10 sm gacha",
+   "w": [
+    "10 sm dan 30 sm gacha",
+    "30 sm dan 40 sm gacha",
+    "1 m dan 1,5 m gacha"
+   ],
+   "x": "«Yerning yuza qismida 1 sm dan 10 sm gacha mikroblar eng ko'p bo'lgan qatlam bo'ladi»"
+  },
+  {
+   "q": "Qo'rg'oshin miqdori tuproqda qancha va undan yuqori bo'lganda uning atmosferadagi ruxsat etilgan konsentratsiyadan oshib ketishiga yo'l qo'yilmaydi?",
+   "c": "250 mg/kg va undan yuqori",
+   "w": [
+    "1500 mg/kg va undan yuqori",
+    "30 mg/kg va undan yuqori",
+    "40 mg/kg va undan yuqori"
+   ],
+   "x": "«Qo'rg'oshin miqdori tuproqda 250 mg/kg va undan yuqori, mis esa 1500 mg/kg va undan yuqori bo'lganda»"
+  },
+  {
+   "q": "Epidemik xavf qaysi ko'rsatkichlarga qarab aniqlanadi?",
+   "c": "Patogen va sanitariya-ko'rsatkich mikroorganizmlar, geogelmint tuxumlari hamda lichinkalarining miqdori va yashovchanligiga qarab",
+   "w": [
+    "Kimyoviy ifloslanish darajasi, qo'rg'oshin va mis miqdorining ruxsat etilgan konsentratsiyaga nisbatiga qarab",
+    "Tuproqning g'ovakligi, donadorligi, suv va havo o'tkazish xususiyatlari hamda mexanik tarkibiga qarab",
+    "Tuproq mikrobiotsenozi, biologik faolligi va yer osti suvlariga o'tish xususiyatlariga qarab"
+   ],
+   "x": "«Epidemik xavf patogen va sanitariya-ko'rsatkich mikroorganizmlar, geogelmint tuxumlari hamda lichinkalarining miqdori va yashovchanligi bilan aniqlanadi»"
+  },
+  {
+   "q": "Hojatxona turar joydan kamida qancha uzoqlikda joylashishi kerak?",
+   "c": "Kamida 20 m uzoqlikda",
+   "w": [
+    "Kamida 1,5 m uzoqlikda",
+    "Kamida 250 m uzoqlikda",
+    "Kamida 50 m uzoqlikda"
+   ],
+   "x": "«hojatxona turar joydan kamida 20 m uzoqlikda joylashishi kerak»"
+  }
+ ],
+ "019": [
+  {
+   "q": "Biogeokimyoviy o'lkalar deb nimaga aytiladi?",
+   "c": "Tashqi muhit kimyoviy tarkibining o'zgarishi endemik kasalliklar ko'payishiga olib keladigan geografik hududlarga",
+   "w": [
+    "Tuproqdagi zararli moddalar tabiiy fon miqdoridan ortiq bo'lgan va sanoat chiqindilari tushadigan hududlarga",
+    "Tuproq biologik faolligi nazorat ko'rsatkichlaridan 50 foizdan ortiq o'zgargan geografik hududlarga",
+    "Fan-texnika taraqqiyoti tufayli radioaktiv moddalar bilan ifloslanish darajasi ortib borayotgan hududlarga"
+   ],
+   "x": "«Tashqi muhit kimyoviy tarkibining o'zgarishi endemik kasalliklar ko'payishiga olib keladi, bunday geografik hududlar biogeokimyoviy o'lkalar deb ataladi»"
+  },
+  {
+   "q": "Olmaliq va Parkent kabi hududlarda qo'rg'oshin necha baravargacha ko'p iste'mol qilinishi aniqlangan?",
+   "c": "4–7 baravargacha",
+   "w": [
+    "6–7 baravargacha",
+    "10 baravargacha",
+    "25 baravargacha"
+   ],
+   "x": "«qo'rg'oshin 4–7, rux 6–7, mis 10 baravargacha ko'p iste'mol qilinishi aniqlangan»"
+  },
+  {
+   "q": "Tuproqdagi ekzogen zararli moddalar deb nimaga aytiladi?",
+   "c": "Tabiiy fon miqdoridan ortiq yoki tuproq uchun xos bo'lmagan holda antropogen manbalardan tushadigan kimyoviy moddalarga",
+   "w": [
+    "Tuproq tarkibidagi organik birikmalarning mikroorganizmlar yordamida chirishidan hosil bo'ladigan suv, karbonat angidrid va mineral tuzlarga",
+    "Tuproqning biologik faolligini nazorat ko'rsatkichlariga nisbatan o'zgartiradigan mikrob biomassasi va fermentlar faolligiga",
+    "Tuproq-o'simlik-hayvon-odam zanjiri bo'ylab o'tadigan va toksikologik xususiyatga ega bo'lmagan kimyoviy moddalarga"
+   ],
+   "x": "«Tuproqdagi ekzogen zararli moddalar deb tabiiy fon miqdoridan ortiq yoki tuproq uchun xos bo'lmagan holda sanoat, qishloq xo'jaligi, transport, maishiy va boshqa antropogen manbalardan tushadigan kimyoviy moddalarga aytiladi»"
+  },
+  {
+   "q": "Tuproqdagi zararli moddalar qaysi ko'rsatkichlar bilan me'yorlanadi?",
+   "c": "Ruxsat etilgan maksimal konsentratsiya (REMK) va taxminiy konsentratsiya",
+   "w": [
+    "Xavflilik indeksi, LD50 ko'rsatkichi va ishchi hudud havosi sinfi",
+    "Tuproq respiratsiyasi, mikrob biomassasi va fermentlar faolligi ko'rsatkichlari",
+    "Granulometrik tarkib, kislotalilik darajasi va organik moddalar miqdori"
+   ],
+   "x": "«Tuproqdagi zararli moddalar ruxsat etilgan maksimal konsentratsiya (REMK) va taxminiy konsentratsiya bilan me'yorlanadi»"
+  },
+  {
+   "q": "Kimyoviy ifloslanish darajasi qanday aniqlanadi?",
+   "c": "Moddaning haqiqiy miqdorini REMK bilan solishtirish orqali",
+   "w": [
+    "Moddaning toksikologik xususiyatlarini LD50 ko'rsatkichi bilan hisoblash orqali",
+    "Namuna nuqtalarini shamol yo'nalishi bo'ylab manbadan turli masofalarda tanlash orqali",
+    "Tuproqning granulometrik tarkibi va kislotalilik darajasini o'lchash orqali"
+   ],
+   "x": "«Kimyoviy ifloslanish darajasi moddaning haqiqiy miqdorini REMK bilan solishtirish orqali aniqlanadi»"
+  },
+  {
+   "q": "Sanoat chiqindilaridagi zararli moddalar tuproqdagi xavflilik darajasiga ko'ra nechta sinfga bo'linadi?",
+   "c": "4 sinfga bo'linadi",
+   "w": [
+    "3 sinfga bo'linadi",
+    "5 sinfga bo'linadi",
+    "2 sinfga bo'linadi"
+   ],
+   "x": "«zararli kimyoviy moddalar tuproqdagi xavflilik darajasiga ko'ra to'rt sinfga bo'linadi»"
+  },
+  {
+   "q": "Tuproqdagi 3-sinf moddalar qanday xavfli hisoblanadi?",
+   "c": "O'rtacha xavfli",
+   "w": [
+    "O'ta xavfli",
+    "Yuqori xavfli",
+    "Kam xavfli"
+   ],
+   "x": "«1-sinf o'ta xavfli, 2-sinf yuqori xavfli, 3-sinf o'rtacha xavfli va 4-sinf kam xavfli moddalar»"
+  },
+  {
+   "q": "Tuproq mikrobiologik ko'rsatkichlari fon ko'rsatkichlariga nisbatan qancha foizdan ortiq o'zgarmasa, u ifloslanmagan deb baholanadi?",
+   "c": "50 foizdan ortiq o'zgarmasa",
+   "w": [
+    "25 foizdan ortiq o'zgarmasa",
+    "100 foizdan ortiq o'zgarmasa",
+    "75 foizdan ortiq o'zgarmasa"
+   ],
+   "x": "«Tuproqning mikrobiologik ko'rsatkichlari fon yoki nazorat ko'rsatkichlariga nisbatan 50 foizdan, biokimyoviy ko'rsatkichlari esa 25 foizdan ortiq o'zgarmasa»"
+  },
+  {
+   "q": "Tuproq namunasi olinadigan nuqtalar qanday tanlanadi?",
+   "c": "Shamol yo'nalishi bo'ylab manbadan turli masofalarda",
+   "w": [
+    "Ifloslanish manbasidan bir xil masofada, shamol yo'nalishiga teskari",
+    "Ifloslanish manbasi joylashuviga qarab, relyef bo'yicha bir nuqtada",
+    "Tuproqning kimyoviy tarkibi fon qiymatiga teng joylarda"
+   ],
+   "x": "«Namuna nuqtalari shamol yo'nalishi bo'ylab manbadan turli masofalarda tanlanadi»"
+  },
+  {
+   "q": "Kimyoviy moddalar odam organizmiga qaysi zanjir bo'ylab o'tadi?",
+   "c": "Tuproq-o'simlik-hayvon-odam zanjiri bo'ylab",
+   "w": [
+    "Tuproq-suv-havo-oziq-ovqat zanjiri bo'ylab",
+    "Havo-o'simlik-hayvon-tuproq zanjiri bo'ylab",
+    "Suv-tuproq-mikrob-odam zanjiri bo'ylab"
+   ],
+   "x": "«tuproq-o'simlik-hayvon-odam zanjiri bo'ylab kimyoviy moddalarning o'tishi gigiyenik nazoratda alohida baholanadi»"
+  }
+ ]
+}

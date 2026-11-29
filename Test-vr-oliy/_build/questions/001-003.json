@@ -1,0 +1,308 @@
+{
+ "001": [
+  {
+   "q": "Gigiyena fanining asosiy maqsadi nima?",
+   "c": "Kasalliklarning oldini olish va salomatlikni mustahkamlash",
+   "w": [
+    "Kasalliklarni davolash usullarini ishlab chiqish",
+    "Aholini ro'yxatga olish va hisobga olish tizimini yuritish",
+    "Davlat sanitariya nazoratini yuritish va sanitariya qoidalarini belgilash"
+   ],
+   "x": "«Gigiyena inson salomatligi va atrof-muhit omillari o'rtasidagi bog'liqlikni o'rganuvchi tibbiy fan bo'lib, uning asosiy maqsadi kasalliklarning oldini olish va salomatlikni mustahkamlashdir»"
+  },
+  {
+   "q": "Gigiyenada atrof-muhit qaysi to'rt obyekt orqali o'rganiladi?",
+   "c": "Atmosfera va xona havosi, ichimlik suvi, tuproq, oziq-ovqat mahsulotlari",
+   "w": [
+    "Atmosfera havosi, shovqin, tebranish, elektromagnit maydon",
+    "Ichimlik suvi, kiyim, turar joy, mehnat sharoiti",
+    "Tuproq, radiatsiya, psixogen omillar, ijtimoiy omillar"
+   ],
+   "x": "«Gigiyenada atrof-muhit to'rt obyekt orqali o'rganiladi: atmosfera va xona havosi, ichimlik suvi va suv havzalari, tuproq hamda oziq-ovqat mahsulotlari»"
+  },
+  {
+   "q": "Fizik omillarga qaysi omillar kiradi?",
+   "c": "Shovqin, tebranish, elektromagnit maydon va radiatsiya",
+   "w": [
+    "Mehnat va yashash sharoiti, madaniyat va turmush tarzi",
+    "Ichimlik suvi, tuproq va oziq-ovqat mahsulotlari",
+    "Profilaktik emlash, dezinfeksiya va majburiy tibbiy ko'rik"
+   ],
+   "x": "«Omillar tabiatiga ko'ra fizik (shovqin, tebranish, elektromagnit maydon, radiatsiya), kimyoviy, biologik, psixogen va ijtimoiy guruhlarga ajratiladi»"
+  },
+  {
+   "q": "Odatdan tashqari omil ta'sir qilganda organizm va muhit o'rtasida nima yuz beradi?",
+   "c": "Organizm va muhit muvozanati buziladi va kasallik rivojlanadi",
+   "w": [
+    "Organizm muhitga to'liq moslashadi va kasallik paydo bo'lmaydi",
+    "Moddalar va energiya almashinuvi to'xtaydi",
+    "Moslashuv imkoniyati chegarasiz kengayadi"
+   ],
+   "x": "«Odatdan tashqari omil ta'sir qilganda organizm va muhit muvozanati buziladi va kasallik rivojlanadi»"
+  },
+  {
+   "q": "Gigiyenaning tadqiqot usullaridan qaysi biri obyektlarni joyida ko'zdan kechirib, dalolatnoma tuzishni o'z ichiga oladi?",
+   "c": "Sanitariya tekshirish usuli",
+   "w": [
+    "Laboratoriya tekshirish usuli",
+    "Statistika tahlil usuli",
+    "Tajriba o'tkazish usuli"
+   ],
+   "x": "«Sanitariya tekshirish usuli obyektlarni joyida ko'zdan kechirish va aniqlangan kamchiliklarni bartaraf etish bo'yicha taklif hamda muddat ko'rsatilgan dalolatnoma tuzishni o'z ichiga oladi»"
+  },
+  {
+   "q": "Statistika usuli gigiyenada qanday vazifani bajaradi?",
+   "c": "Tashqi muhitning salomatlikka ta'siri natijasini aniqlab, profilaktik chora-tadbirlarni asoslaydi",
+   "w": [
+    "Havo, suv, tuproq va oziq-ovqatni fizik, kimyoviy, bakteriologik va toksikologik jihatdan tekshiradi",
+    "Omillarning ehtimoliy zararli ta'sirini laboratoriyada o'rganishga xizmat qiladi",
+    "Organ va tizimlar holatini fiziologik va klinik kuzatish orqali baholaydi"
+   ],
+   "x": "«Statistika usuli tashqi muhitning salomatlikka ta'siri natijasini aniqlab, profilaktik chora-tadbirlarni asoslaydi»"
+  },
+  {
+   "q": "Gigiyena va sanitariya o'rtasidagi farq nimada?",
+   "c": "Gigiyena salomatlikni saqlash haqidagi fan, sanitariya esa qoidalar asosidagi amaliy faoliyat sohasi",
+   "w": [
+    "Gigiyena amaliy faoliyat sohasi, sanitariya esa salomatlikni saqlash haqidagi fan",
+    "Gigiyena davolash fani, sanitariya esa profilaktika fani",
+    "Gigiyena va sanitariya bir xil ma'noni bildiradi"
+   ],
+   "x": "«gigiyena salomatlikni saqlash va yaxshilash haqidagi fan, sanitariya esa qoidalar asosidagi amaliy faoliyat sohasidir»"
+  },
+  {
+   "q": "Xalqaro tadqiqotga ko'ra aholi salomatligining eng katta qismi qaysi omilga bog'liq?",
+   "c": "Ijtimoiy-iqtisodiy sharoit va turmush tarziga",
+   "w": [
+    "Genetik omillarga, ya'ni 18–20 foizga",
+    "Atrof-muhit sifatiga, ya'ni 17–20 foizga",
+    "Tibbiy yordam darajasiga, ya'ni 8–10 foizga"
+   ],
+   "x": "«aholi salomatligi 48–53 foiz ijtimoiy-iqtisodiy sharoit va turmush tarziga, 18–20 foiz genetik omillarga, 17–20 foiz atrof-muhit sifatiga, 8–10 foiz tibbiy yordam darajasiga bog'liq ekani aniqlangan»"
+  },
+  {
+   "q": "Birlamchi profilaktika nimani amalga oshiradi?",
+   "c": "Kasallik paydo bo'lishining oldini oladi va xavf omillariga ta'sir qiladi",
+   "w": [
+    "Kasallik zo'rayishining oldini oladi va bemorni muntazam davolaydi",
+    "Kasallik qaytalanishining oldini oladi va avvalgi xavf omillarini bartaraf etadi",
+    "Atrof-muhitning zararli omillarini bartaraf etib, kasallik zo'rayishini to'xtatadi"
+   ],
+   "x": "«Birlamchi profilaktika kasallik paydo bo'lishining oldini oladi va xavf omillariga ta'sir qiladi»"
+  },
+  {
+   "q": "Zamonaviy profilaktika tadbirlarni qanday amalga oshirishni talab qiladi?",
+   "c": "Kompleks, ilmiy asoslangan va tabaqalashtirilgan holda",
+   "w": [
+    "Ommaviy me'yorlar asosida, xavf guruhlariga e'tibor qaratmasdan",
+    "Xavf guruhlariga alohida e'tibor qaratib, ommaviy me'yorlarsiz",
+    "Davolash muassasalari doirasida, ilmiy asoslanmagan holda"
+   ],
+   "x": "«Zamonaviy profilaktika tadbirlarni kompleks, ilmiy asoslangan va tabaqalashtirilgan holda amalga oshirishni, ya'ni ommaviy me'yorlar bilan birga xavf guruhlariga alohida e'tibor qaratishni talab qiladi»"
+  }
+ ],
+ "002": [
+  {
+   "q": "Profilaktika nima?",
+   "c": "Salomatlikni saqlash va mustahkamlashga yo'naltirilgan davlat, jamoat va tibbiy tadbirlarning keng tizimi",
+   "w": [
+    "Davolash yo'nalishini profilaktikadan ajratib, kasallikni zo'rayishidan keyin davolovchi tibbiy tadbirlar tizimi",
+    "Aholi salomatligi holatini sanitariya normativlariga qarab baholovchi davlat nazorati tadbirlari tizimi",
+    "Atrof-muhit omillarining zararli ta'sirini laboratoriya va statistika usullari bilan o'rganuvchi fan"
+   ],
+   "x": "«Profilaktika odamlar salomatligini saqlash va mustahkamlash, sog'lom yosh avlodni tarbiyalash, mehnat qobiliyati va faol umr davomiyligini oshirishga yo'naltirilgan davlat, jamoat va tibbiy tadbirlarning keng tizimidir»"
+  },
+  {
+   "q": "Profilaktika turlari tadbirlarni kim amalga oshirishiga qarab qanday bo'linadi?",
+   "c": "Ommaviy va shaxsiy profilaktikaga",
+   "w": [
+    "Birlamchi va ikkilamchi profilaktikaga",
+    "Ikkilamchi va uchlamchi profilaktikaga",
+    "Tibbiy va huquqiy profilaktikaga"
+   ],
+   "x": "«ijrochisiga qarab ommaviy va shaxsiy, kasallik bosqichiga qarab birlamchi, ikkilamchi va uchlamchi turlarga bo'linadi»"
+  },
+  {
+   "q": "Ommaviy profilaktika qanday ta'minlanadi?",
+   "c": "Davlat chora-tadbirlari bilan va aholining barcha qatlamiga qaratiladi",
+   "w": [
+    "Har bir kishining o'z xatti-harakati orqali, asab tizimining zo'riqishiga qarshi kurashish yo'li bilan ta'minlanadi",
+    "Bemorni muntazam davolash va atrof-muhitning zararli omillarini bartaraf etish orqali ta'minlanadi",
+    "Majburiy tibbiy ko'riklar orqali kasallikni erta bosqichda aniqlash yo'li bilan ta'minlanadi"
+   ],
+   "x": "«Ommaviy, ya'ni jamoat profilaktikasi davlat chora-tadbirlari bilan ta'minlanadi va aholining barcha qatlamiga qaratiladi»"
+  },
+  {
+   "q": "Shaxsiy profilaktikaning asosiy vositalari qaysilar?",
+   "c": "Shaxsiy gigiyena qoidalariga rioya qilish, chiniqish va jismoniy tarbiya",
+   "w": [
+    "Sanitariya qoidalari, normalari va gigiyena normativlarini belgilash",
+    "Davlat sanitariya nazoratini yuritish",
+    "Atrof-muhitni muhofaza qilish"
+   ],
+   "x": "«Shaxsiy gigiyena qoidalariga rioya qilish, chiniqish va jismoniy tarbiya shaxsiy profilaktikaning asosiy vositalari hisoblanadi»"
+  },
+  {
+   "q": "Ommaviy profilaktikaning amaliy ko'rinishlariga qaysi tadbirlar kiradi?",
+   "c": "Gigiyena normativlarini belgilash, davlat sanitariya nazoratini yuritish, atrof-muhitni muhofaza qilish",
+   "w": [
+    "Gipodinamiya, spirtli ichimlik va chekish kabi zararli odatlarga qarshi shaxsiy kurash olib borish",
+    "Mehnat, dam olish va ovqatlanish tartibiga rioya qilish hamda asab tizimining zo'riqishiga qarshi kurash",
+    "Shaxsiy gigiyena qoidalariga rioya qilish, chiniqish va jismoniy tarbiya bilan shug'ullanish"
+   ],
+   "x": "«Sanitariya qoidalari, normalari va gigiyena normativlarini belgilash, davlat sanitariya nazoratini yuritish, atrof-muhitni muhofaza qilish ommaviy profilaktikaning amaliy ko'rinishlaridir»"
+  },
+  {
+   "q": "Ikkilamchi profilaktika nimaning oldini oladi?",
+   "c": "Kasallikning rivojlanishi yoki zo'rayishining",
+   "w": [
+    "Kasallik paydo bo'lishining",
+    "Kasallik qaytalanishining",
+    "Yuqumli kasalliklarning tarqalishining"
+   ],
+   "x": "«Ikkilamchi profilaktika kasallikning rivojlanishi yoki zo'rayishining oldini oladi»"
+  },
+  {
+   "q": "Uchlamchi profilaktika qaysi bosqichda qo'llanadi?",
+   "c": "Bemor kasallikdan o'tgan yoki surunkali kasallikka chalingan bosqichda",
+   "w": [
+    "Sog'lom odamlar va aholi guruhlari bilan ishlash bosqichida",
+    "Kasallik xavf omillari paydo bo'lishidan oldingi bosqichda",
+    "Kasallik zo'rayishining oldini olish bosqichida"
+   ],
+   "x": "«U bemor allaqachon kasallikdan o'tgan yoki surunkali kasallikka chalingan bosqichda qo'llanadi»"
+  },
+  {
+   "q": "Uchlamchi profilaktikada avvalgi xavf omillarini bartaraf etish nima uchun muhim?",
+   "c": "Kasallik sabablari saqlanib qolsa, u qayta paydo bo'ladi",
+   "w": [
+    "Xavf omillari saqlanib qolsa ham, kasallik qayta paydo bo'lmaydi",
+    "Qaytalanish faqat davolash tibbiyoti orqali bartaraf etiladi",
+    "Bemor kasallikdan o'tgan bo'lsa, xavf omillari ahamiyatini yo'qotadi"
+   ],
+   "x": "«Bu darajada avvalgi xavf omillarini bartaraf etish muhim, chunki kasallik sabablari saqlanib qolsa, u qayta paydo bo'ladi»"
+  },
+  {
+   "q": "Sanitariya qoidalari va normalari kim tomonidan tasdiqlanadi?",
+   "c": "Bosh davlat sanitariya vrachi tomonidan",
+   "w": [
+    "Davlat organlari va fuqarolar tomonidan",
+    "Yuridik va jismoniy shaxslar tomonidan",
+    "Tibbiyot xodimlari tomonidan"
+   ],
+   "x": "«Sanitariya qoidalari va normalari Bosh davlat sanitariya vrachi tomonidan tasdiqlanadi va huquqiy ekspertizadan o'tadi»"
+  },
+  {
+   "q": "Atrof-muhit sifatini yaxshilashning ahamiyati nimada?",
+   "c": "Davolash tibbiyotining butun faoliyatidan ikki baravar kattaroq ijobiy ta'sir berishi mumkin",
+   "w": [
+    "Davolash tibbiyotining butun faoliyatidan ikki baravar kam ijobiy ta'sir berishi mumkin",
+    "Tibbiy yordam darajasiga bog'liq bo'lmagan holda salomatlikka hech qanday ta'sir qilmaydi",
+    "Genetik omillar ta'sirini kuchaytirib, ijtimoiy-iqtisodiy sharoitni yaxshilamaydi"
+   ],
+   "x": "«Atrof-muhit sifatini yaxshilash davolash tibbiyotining butun faoliyatidan ikki baravar kattaroq ijobiy ta'sir berishi mumkin»"
+  }
+ ],
+ "003": [
+  {
+   "q": "Ishlab chiqarish xonalarida meteorologik sharoitni qaysi to'rtta ko'rsatkich tavsiflaydi?",
+   "c": "Havo harorati, nisbiy namlik, havo harakati tezligi va issiqlik nurlanishi intensivligi",
+   "w": [
+    "Havo harorati, havoning nisbiy namligi, shovqin darajasi va tebranish intensivligi",
+    "Nisbiy namlik, havo harakati tezligi, sirt harorati va yoritilganlik darajasi",
+    "Havo harorati, issiqlik nurlanishi, texnologik uskuna sirti va ish zonasi balandligi"
+   ],
+   "x": "«Yopiq ishlab chiqarish xonalarida meteorologik sharoitni to'rtta ko'rsatkich tavsiflaydi: havo harorati, havoning nisbiy namligi, havoning harakat tezligi va issiqlik nurlanishi intensivligi»"
+  },
+  {
+   "q": "Ish zonasi deb nimaga aytiladi?",
+   "c": "Pol yoki maydoncha sathidan 2 m balandlikkacha bo'lgan bo'shliq",
+   "w": [
+    "Pol sathidan 1,0 m balandlikkacha bo'lgan bo'shliq",
+    "Pol sathidan 1,5 m balandlikkacha bo'lgan bo'shliq",
+    "Ish joylariga eng yaqin va eng uzoq nuqtalar orasidagi bo'shliq"
+   ],
+   "x": "«Ish zonasi pol yoki maydoncha sathidan 2 m balandlikkacha bo'lgan bo'shliq bo'lib»"
+  },
+  {
+   "q": "Qaysi ish joyi doimiy ish joyi hisoblanadi?",
+   "c": "Ishchi ish vaqtining yarmidan ko'pini yoki uzluksiz ikki soatdan ortig'ini o'tkazadigan joy",
+   "w": [
+    "Ishchi ish vaqtining yarmidan kamini yoki uzluksiz ikki soatdan kamini o'tkazadigan joy",
+    "Mahalliy issiqlik, sovuq yoki nam chiqarish manbalariga eng yaqin joylashgan ish o'rni",
+    "Ishlovchilarning doimiy bo'lmagan ish o'rinlari joylashgan, ruxsat etilgan chegarada baholanadigan joy"
+   ],
+   "x": "«Ishchi ish vaqtining yarmidan ko'pini yoki uzluksiz ikki soatdan ortig'ini o'tkazadigan joy doimiy ish joyi hisoblanadi»"
+  },
+  {
+   "q": "Yilning sovuq davri qanday davr hisoblanadi?",
+   "c": "Tashqi havoning o'rtacha sutkalik harorati +10 °C va undan past bo'lgan davr",
+   "w": [
+    "Tashqi havoning o'rtacha sutkalik harorati +10 °C dan yuqori bo'lgan davr",
+    "Havo harorati 0 °C dan past bo'lgan davr",
+    "Havo harorati +20 °C dan past bo'lgan davr"
+   ],
+   "x": "«Yilning sovuq davri tashqi havoning o'rtacha sutkalik harorati +10 °C va undan past bo'lgan davrdir»"
+  },
+  {
+   "q": "Optimal mikroiqlimning asosiy xususiyati nima?",
+   "c": "Uzoq va muntazam ta'sir qilganda ham termoregulyatsiya mexanizmlarini zo'riqtirmaydi",
+   "w": [
+    "Salomatlikni buzmaydi, ammo noqulay issiqlik sezgisi va ish qobiliyatining pasayishiga olib kelishi mumkin",
+    "Faqat texnologik sabablarga ko'ra qo'llaniladi",
+    "Noqulay issiqlik sezgisini yuzaga keltiradi"
+   ],
+   "x": "«Optimal mikroiqlim uzoq va muntazam ta'sir qilganda ham termoregulyatsiya mexanizmlarini zo'riqtirmaydi, issiqlik komfortini ta'minlaydi va yuqori ish qobiliyatini saqlaydi»"
+  },
+  {
+   "q": "Ruxsat etilgan mikroiqlim qachon qo'llaniladi?",
+   "c": "Texnologik yoki iqtisodiy sabablarga ko'ra optimal ko'rsatkichlarni ta'minlash imkoni bo'lmagan hollarda",
+   "w": [
+    "Barcha ish joylarida, xona maydoniga va yil davriga bog'liq bo'lmagan holda doimiy ravishda",
+    "Yilning iliq davrida, tashqi havoning o'rtacha sutkalik harorati +10 °C dan yuqori bo'lganda",
+    "Yengil ishlarda, ya'ni soatiga 120 kkal gacha bo'lgan ish toifalarida"
+   ],
+   "x": "«U texnologik yoki iqtisodiy sabablarga ko'ra optimal ko'rsatkichlarni ta'minlash imkoni bo'lmagan hollardagina qo'llaniladi»"
+  },
+  {
+   "q": "Havo harorati, namligi va harakat tezligi tik turib bajariladigan ishda qanday balandlikda o'lchanadi?",
+   "c": "Poldan yoki ish maydonchasidan 1,5 m balandlikda",
+   "w": [
+    "Poldan yoki ish maydonchasidan 1,0 m balandlikda",
+    "Poldan yoki ish maydonchasidan 0,5 m balandlikda",
+    "Poldan yoki ish maydonchasidan 2 m balandlikda"
+   ],
+   "x": "«Havo harorati, namligi va harakat tezligi ish o'tirib bajarilganda poldan yoki ish maydonchasidan 1,0 m, tik turib bajarilganda 1,5 m balandlikda o'lchanadi»"
+  },
+  {
+   "q": "Havo harorati va nisbiy namligi asosan qaysi asbob bilan o'lchanadi?",
+   "c": "Aspiratsion psixrometr",
+   "w": [
+    "Parrakli anemometr",
+    "Aktinometr",
+    "Katatermometr"
+   ],
+   "x": "«Havo harorati va nisbiy namligi psixrometrik tamoyilga asoslangan asboblar bilan, asosan aspiratsion psixrometr yordamida o'lchanadi»"
+  },
+  {
+   "q": "Havo harakati tezligi 0,3 m/s dan kam bo'lganda qaysi asboblar ishlatiladi?",
+   "c": "Elektroanemometr yoki silindrik hamda sharsimon katatermometr",
+   "w": [
+    "Aspiratsion psixrometr va nurlanishni qabul qilgichlar",
+    "Aktinometr, bolometr va elektrotermometr yordamida",
+    "Parrakli anemometr, chunki u ish joyida qo'llash uchun qulay"
+   ],
+   "x": "«Tezlik 0,3 m/s dan kam bo'lganda, ayniqsa turli yo'nalishdagi oqimlar mavjud sharoitda elektroanemometr yoki silindrik hamda sharsimon katatermometr ishlatiladi»"
+  },
+  {
+   "q": "Maydoni 101 dan 400 m² gacha bo'lgan xonada kamida nechta o'lchash uchastkasi belgilanadi?",
+   "c": "Kamida 8 ta",
+   "w": [
+    "Kamida 4 ta",
+    "Kamida 10 ta",
+    "Kamida 2 ta"
+   ],
+   "x": "«Maydoni 100 m² gacha bo'lgan xonada kamida 4 ta, 101 dan 400 m² gacha bo'lgan xonada kamida 8 ta uchastka belgilanadi»"
+  }
+ ]
+}

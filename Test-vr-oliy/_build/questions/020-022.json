@@ -1,0 +1,308 @@
+{
+ "020": [
+  {
+   "q": "Tuproqning ifloslanishi deganda nima tushuniladi?",
+   "c": "Zararli kimyoviy va radioaktiv moddalar, neft mahsulotlari hamda mikroorganizmlarning tuproqqa tushishi va to'planishi",
+   "w": [
+    "Organik chiqindilarning mikroorganizmlar ta'sirida mineralizatsiyaga uchrab, mineral tuzlarga aylanishi va tuproqning tozalanishi",
+    "Tuproqdagi zaharli birikmalarning oksidlanib, zaharsiz birikmalargacha parchalanishi va tabiiy tozalanishi",
+    "Gijja tuxumlari va patogen mikroblarning noqulay harorat va kam namlik tufayli tuproqda qirilib ketishi"
+   ],
+   "x": "«Tuproqning ifloslanishi uning sifatini yomonlashtiradigan zararli kimyoviy va radioaktiv moddalar, neft va neft mahsulotlari hamda mikroorganizmlarning tuproqqa tushishi va to'planishidir»"
+  },
+  {
+   "q": "Qishloq xo'jaligida tuproq asosan nimalar bilan ifloslanadi?",
+   "c": "Pestitsidlar",
+   "w": [
+    "Qozonxonalar shlaki va kuli",
+    "Hovli va ko'cha axlati",
+    "Mag'zava va yuvundi"
+   ],
+   "x": "«Qishloq xo'jaligida tuproq asosan pestitsidlar bilan ifloslanadi»"
+  },
+  {
+   "q": "Gigiyenik jihatdan qaysi chiqindilar ko'proq ahamiyatga ega?",
+   "c": "Organik moddalarga boy chiqindilar",
+   "w": [
+    "Qozonxonalar shlaki va kuli",
+    "Hovli va ko'cha axlati",
+    "Turar joy va jamoat binolari axlati"
+   ],
+   "x": "«Gigiyenik jihatdan organik moddalarga boy chiqindilar ko'proq ahamiyatga ega»"
+  },
+  {
+   "q": "Xlebnikov tavsiya etgan sanitariya soni nimani ifodalaydi?",
+   "c": "Tuproq gumusidagi oqsil azotining tuproqdagi organik azotga nisbatini",
+   "w": [
+    "Tuproqdagi organik azotning tuproq gumusidagi oqsil azotiga nisbatini",
+    "Ichak tayoqchasi titrining tuproqdagi organik azotga nisbatini",
+    "Tuproqdagi gijja tuxumlari sonining ekstensiv ko'rsatkichga nisbatini"
+   ],
+   "x": "«bu tuproq gumusidagi oqsil azotining tuproqdagi organik azotga nisbatidir»"
+  },
+  {
+   "q": "Deyarli toza tuproqda sanitariya soni qancha bo'ladi?",
+   "c": "0,98 bo'ladi",
+   "w": [
+    "0,70 dan kam bo'ladi",
+    "0,85–0,86 bo'ladi",
+    "0,001 bo'ladi"
+   ],
+   "x": "«Juda ifloslangan tuproqda u 0,70 dan kam, o'rtacha ifloslanganida 0,85–0,86, deyarli toza tuproqda 0,98 bo'ladi»"
+  },
+  {
+   "q": "Tuproqning o'z-o'zini tozalash jarayoni qaysi ikki bosqichda boradi?",
+   "c": "Avval mineralizatsiya, so'ng nitrifikatsiya",
+   "w": [
+    "Avval nitrifikatsiya, so'ng mineralizatsiya",
+    "Avval gumus hosil bo'lishi, so'ng aeratsiya",
+    "Avval oksidlanish, so'ng koli-titr aniqlash"
+   ],
+   "x": "«Parchalanish ikki bosqichda: avval mineralizatsiya, so'ng nitrifikatsiya»"
+  },
+  {
+   "q": "Gumusning qanday xususiyati bor?",
+   "c": "Organik moddadan iborat bo'lsa ham chirimaydi, sassiq hid chiqarmaydi va pashshalar qo'nmaydi",
+   "w": [
+    "Tuproqqa tushgach parchalanib, sassiq hid chiqaradi va pashshalar qo'nadi",
+    "Mineral tuzlardan iborat bo'lib, anaerob chirish mikroflorasi rivojlanishiga sabab bo'ladi",
+    "Zaharli birikmalarni oksidlab, kuydirgi sporalarini tuproqdan butunlay yo'qotadi"
+   ],
+   "x": "«Gumus organik moddadan iborat bo'lsa ham chirimaydi, sassiq hid chiqarmaydi va pashshalar qo'nmaydi»"
+  },
+  {
+   "q": "Qaysi patogenlar tuproqda uzoq saqlanadi?",
+   "c": "Sporali qo'zg'atuvchilar: kuydirgi, botulizm va gazli gangrena",
+   "w": [
+    "Spora hosil qilmaydigan patogen mikroblar, enterobakteriyalar",
+    "Patogen enterobakteriyalar va enteroviruslar, ichak guruhi mikroblari",
+    "Gijja tuxumlari va sinantrop pashshalarning lichinkalari"
+   ],
+   "x": "«Sporali qo'zg'atuvchilar, ya'ni kuydirgi, botulizm va gazli gangrena tuproqda uzoq saqlanadi»"
+  },
+  {
+   "q": "Hovlida hojatxona o'rasi tagiga qancha zichlangan loy solinadi?",
+   "c": "30–40 sm zichlangan loy solinadi",
+   "w": [
+    "2,5–10 sm zichlangan loy solinadi",
+    "50–60 sm zichlangan loy solinadi",
+    "20 × 20 sm zichlangan loy solinadi"
+   ],
+   "x": "«tagiga 30–40 sm zichlangan loy solinadi»"
+  },
+  {
+   "q": "Tuproqning entomologik holati qanday baholanadi?",
+   "c": "20 × 20 sm maydonda sinantrop pashshalarning lichinkalari va g'umbaklari bo'yicha",
+   "w": [
+    "100 g yoki 1 kg tuproqdagi tuxum, lichinka, sista va oosistalar soni bo'yicha",
+    "Tekshirilgan namunalar soniga nisbatan musbat namunalar foizi bo'yicha",
+    "1 g tuproqdagi mikroblar soni va ularning yashovchanligi bo'yicha"
+   ],
+   "x": "«Entomologik holat 20 × 20 sm maydonda sinantrop pashshalarning lichinkalari va g'umbaklari mavjudligi bo'yicha baholanadi»"
+  }
+ ],
+ "021": [
+  {
+   "q": "Tuproqda spora hosil qilmaydigan patogen mikroblar asosan qayerlarda ko'p uchraydi?",
+   "c": "Najas, murdalar, hayvon chiqindilari va oqova suvlar tushadigan tuproqlarda",
+   "w": [
+    "Aholi yashamaydigan joylardagi saprofitlarga boy tuproqlarda",
+    "Cho'l mintaqasidagi namsiz qumtuproqlarda hamda qulay sharoitlarda",
+    "Yerning yuza qismidagi 1 sm dan 10 sm gacha bo'lgan mikroblar qatlamida"
+   ],
+   "x": "«Spora hosil qilmaydigan patogen mikroblar asosan najas, murdalar, hayvon chiqindilari va oqova suvlar tushadigan tuproqlarda ko'p uchraydi»"
+  },
+  {
+   "q": "Tuproqda uzoq yashaydigan sporali patogenlarga qaysilar kiradi?",
+   "c": "Kuydirgi, botulizm va gazli gangrena qo'zg'atuvchilari",
+   "w": [
+    "Askaridoz va trixosefalyoz qo'zg'atuvchilari",
+    "Teniarinxoz va tenioz qo'zg'atuvchilari",
+    "Patogen enterobakteriyalar va enteroviruslar"
+   ],
+   "x": "«guruhiga kuydirgi, botulizm va gazli gangrena qo'zg'atuvchilari kiradi»"
+  },
+  {
+   "q": "Kuydirgi tayoqchalari tuproqqa qanday tushadi?",
+   "c": "Kasal hayvonlarning ajratmalari, o'limtiklar hamda teri-ko'n zavodlari va jun yuvish joylarining oqova suvlari orqali",
+   "w": [
+    "Askarida tuxumlari najas bilan tashqariga chiqib, yer sathida namgarchilik bo'lmaganda quyosh nuri ta'sirida",
+    "Kemiruvchilar va tuproqdan ko'tarilgan chang orqali yer yuzasi va yer osti suvlariga",
+    "Pestitsidlar va radioaktiv moddalar bilan ifloslangan em-xashak berilgan hayvonlarning suti orqali"
+   ],
+   "x": "«Kuydirgi tayoqchalari tuproqqa kasal hayvonlarning ajratmalari, o'limtiklar hamda teri-ko'n zavodlari va jun yuvish joylarining oqova suvlari bilan tushadi»"
+  },
+  {
+   "q": "Odam ichidagi bitta urg'ochi askarida nechtagacha tuxum qo'yadi?",
+   "c": "24 000 gacha tuxum qo'yadi",
+   "w": [
+    "10 000 gacha tuxum qo'yadi",
+    "1 milliongacha tuxum qo'yadi",
+    "100 gacha tuxum qo'yadi"
+   ],
+   "x": "«Odam ichidagi bitta urg'ochi askarida 24 000 gacha tuxum qo'yadi»"
+  },
+  {
+   "q": "Askarida tuxumining yetilishi sharoitga qarab qancha davom etadi?",
+   "c": "10 dan 15 kungacha davom etadi",
+   "w": [
+    "7 soatdan 5 kungacha davom etadi",
+    "Bir yilgacha davom etadi",
+    "O'n yillab davom etadi"
+   ],
+   "x": "«Tuxumning yetilishi sharoitga qarab 10 dan 15 kungacha davom etadi»"
+  },
+  {
+   "q": "Quruq va jazirama issiq iqlimda gijja tuxumlari tuproqda qanday holatga tushadi?",
+   "c": "Qirilib ketadi",
+   "w": [
+    "Ko'payib ketadi",
+    "Spora hosil qiladi",
+    "Uzoq yillab saqlanadi"
+   ],
+   "x": "«Quruq va jazirama issiq iqlimda yoki juda sovuq joylarda tuxumlar tuproqda qirilib ketadi»"
+  },
+  {
+   "q": "Patogen mikroorganizmlar tuproqdan odamga qaysi yo'llar orqali o'tadi?",
+   "c": "Shaxsiy gigiyena buzilganda bevosita, tuproq changi, yer osti va ochiq suv manbalari, qishloq xo'jaligi mahsulotlari orqali",
+   "w": [
+    "Atmosfera havosi, baliq, em-xashak berilgan hayvonlarning suti va go'shti hamda pashshalar orqali",
+    "Faqat bolalarning qo'l va buyumlarni og'izga olib borishi, tasodifan yutishi orqali",
+    "Kemiruvchilar, tuproqdan ko'tarilgan chang va yer yuzasi suvlari orqali tarqalish yo'llari"
+   ],
+   "x": "«Patogen mikroorganizmlar tuproqdan odamga bir necha yo'l bilan o'tadi: shaxsiy gigiyena qoidalari buzilganda tuproqdan bevosita, tuproq changi orqali, yer osti va ochiq suv manbalari orqali, qishloq xo'jaligi mahsulotlari va hayvon go'shti hamda suti orqali»"
+  },
+  {
+   "q": "Parazitologik ifloslanishning ekstensiv ko'rsatkichi nima?",
+   "c": "Musbat namunalarning tekshirilgan namunalarga foizdagi nisbati",
+   "w": [
+    "100 g yoki 1 kg tuproqdagi tuxum, lichinka, sista va oosistalar soni",
+    "20 × 20 sm maydondagi sinantrop pashshalar lichinkalari va g'umbaklari soni",
+    "Tuproqdagi patogen enterobakteriyalar va enteroviruslar miqdorining yashovchanligi"
+   ],
+   "x": "«Parazitologik ifloslanishning ekstensiv ko'rsatkichi musbat namunalarning tekshirilgan namunalarga foizdagi nisbati»"
+  },
+  {
+   "q": "Tuproq orqali odamga zaharli moddalar tushishining zanjirlariga qaysilar kiradi?",
+   "c": "Tuproq-atmosfera havosi-odam va tuproq-yer osti suvlari-odam",
+   "w": [
+    "Tuproq-askarida-odam va tuproq-kuydirgi sporasi-qoramol",
+    "Tuproq-kemiruvchilar-chang va tuproq-pashshalar-axlatxona",
+    "Tuproq-lichinka-g'umbak va tuproq-chiqindi-hojatxona"
+   ],
+   "x": "«tuproq-atmosfera havosi-odam, tuproq-yer osti suvlari-odam, tuproq-ochiq suv manbalari-odam, tuproq-baliq-odam hamda tuproq-qishloq xo'jaligi mahsulotlari-odam»"
+  },
+  {
+   "q": "Bolalar o'yin maydonchalari tuprog'iga nisbatan qaysi talab qo'yiladi?",
+   "c": "Qo'rg'oshin va boshqa zararli moddalar bilan ifloslanishiga yo'l qo'yilmaydi",
+   "w": [
+    "Mikrobiologik ko'rsatkichlar 50 foizdan ortiq o'zgarishi me'yor hisoblanadi",
+    "Sinantrop pashshalarning lichinkalari va g'umbaklari bo'lishi qoniqarli hisoblanadi",
+    "Tuproq biologik faolligi fon ko'rsatkichlaridan ortiq o'zgarishi talab etiladi"
+   ],
+   "x": "«Bolalar o'yin maydonchalari tuprog'i qo'rg'oshin va boshqa zararli moddalar bilan ifloslanishiga yo'l qo'yilmaydi»"
+  }
+ ],
+ "022": [
+  {
+   "q": "Liebig ovqat mahsulotlarini qaysi guruhlarga ajratgan?",
+   "c": "Plastik (qurilish vazifasini bajaruvchi) va nafas olish (energiya beruvchi) guruhlarga",
+   "w": [
+    "Oqsillar, yog'lar va qand moddalari, vitaminlar va bioflavonoidlar guruhlariga",
+    "Ratsional, parhez va profilaktik ovqatlanish guruhlariga, bolalar ovqatlanishi guruhiga",
+    "Almashtirib bo'lmaydigan va almashtiriladigan aminokislotalar guruhlariga"
+   ],
+   "x": "«Liebig ovqat mahsulotlarini plastik, ya'ni qurilish vazifasini bajaruvchi va nafas olish, ya'ni energiya beruvchi guruhlarga ajratgan»"
+  },
+  {
+   "q": "Oqsil nechta aminokislotadan hosil bo'ladi va ularning nechtasi almashtirib bo'lmaydi?",
+   "c": "20 ta aminokislotadan, ularning 10 tasi almashtirib bo'lmaydi",
+   "w": [
+    "10 ta aminokislotadan, ularning 20 tasi almashtirib bo'lmaydi",
+    "20 ta aminokislotadan, ularning 5 tasi almashtirib bo'lmaydi",
+    "50 ta aminokislotadan, ularning 10 tasi almashtirib bo'lmaydi"
+   ],
+   "x": "«Oqsil 20 ta aminokislotadan hosil bo'ladi, ularning 10 tasi almashtirib bo'lmaydigan bo'lib»"
+  },
+  {
+   "q": "Rubner oqsil va uglevodlar uchun qancha kkal qiymatni aniqlagan?",
+   "c": "4,1 kkal qiymatni",
+   "w": [
+    "9,3 kkal qiymatni",
+    "2100 kkal qiymatni",
+    "118 kkal qiymatni"
+   ],
+   "x": "«Rubner oqsil va uglevodlar uchun 4,1 kkal, yog'lar uchun 9,3 kkal qiymatni aniqlagan»"
+  },
+  {
+   "q": "Asosan aqliy mehnatda kunlik quvvat sarfi qancha bo'ladi?",
+   "c": "1800–2450 kkal",
+   "w": [
+    "2100–2800 kkal",
+    "2500–3300 kkal",
+    "3750–4200 kkal"
+   ],
+   "x": "«asosan aqliy mehnatda 1800–2450 kkal»"
+  },
+  {
+   "q": "Quvvat tushishining sarfdan 15–20 foiz ortiq bo'lishi tana vazniga qanday ta'sir qilishi mumkin?",
+   "c": "Tana vazni yiliga 2–3 kg oshishiga olib kelishi mumkin",
+   "w": [
+    "Tana vazni yiliga 15–20 kg oshishiga olib kelishi mumkin",
+    "Ortiqcha yog' va oddiy uglevod tushishi alimentar bog'liq kasalliklarni kamaytiradi",
+    "Yog' zaxirasi to'planmay, tana vazni yiliga 15–20 kg kamayishiga olib keladi"
+   ],
+   "x": "«quvvat tushishining sarfdan 15–20 foiz ortiq bo'lishi tana vazni yiliga 2–3 kg oshishiga olib kelishi mumkin»"
+  },
+  {
+   "q": "Ratsional (optimal) ovqatlanish nimani qondiradi?",
+   "c": "Organizmning ozuqa moddalari va quvvatga bo'lgan fiziologik ehtiyojini yosh, jins va kasb guruhlariga qarab",
+   "w": [
+    "Faqat parhez va davolash muassasalaridagi bemorlarning ozuqa moddalariga bo'lgan ehtiyojini",
+    "Organizmning energiya sarfini oqsil, yog' va uglevodlarning bir tomonlama ratsioni orqali",
+    "Mehnat sharoiti o'ta zararli korxonalardagi xodimlarning radioaktiv yuklamaga moslashuvini"
+   ],
+   "x": "«Ratsional, ya'ni optimal ovqatlanish organizmning ozuqa moddalari va quvvatga bo'lgan fiziologik ehtiyojini yosh, jins va kasb guruhlariga qarab qondiradi»"
+  },
+  {
+   "q": "Ratsional ovqatlanish normalari nechta kasbiy guruh bo'yicha belgilangan?",
+   "c": "5 ta kasbiy guruh bo'yicha",
+   "w": [
+    "3 ta kasbiy guruh bo'yicha",
+    "4 ta kasbiy guruh bo'yicha",
+    "6 ta kasbiy guruh bo'yicha"
+   ],
+   "x": "«beshta kasbiy guruh bo'yicha belgilangan»"
+  },
+  {
+   "q": "Ovqatlanish gigiyenasida ovqatlanishning qaysi turlari ajratiladi?",
+   "c": "Ratsional, bolalar, parhez, profilaktik hamda maxsus sharoitlardagi ovqatlanish",
+   "w": [
+    "Plastik, energetik, katalitik, regulyator va himoya ovqatlanishi turlari hamda ozuqa moddalarining vazifalari",
+    "Oqsilli, yog'li, uglevodli va vitaminli ovqatlanish turlari, har biri o'z energiya qiymatiga ega",
+    "Mehnat og'irligiga qarab aqliy, yengil, o'rta, og'ir va o'ta og'ir ovqatlanish turlari"
+   ],
+   "x": "«Ovqatlanish gigiyenasida ovqatlanishning bir necha turi ajratiladi: sog'lom odamlarning ratsional ovqatlanishi, bolalar ovqatlanishi, parhez (davolash) va profilaktik ovqatlanish hamda maxsus sharoitlardagi ovqatlanish»"
+  },
+  {
+   "q": "B1 vitamini (tiamin) organizmda qaysi jarayonda qatnashadi?",
+   "c": "Uglevod almashinuvi orqali energiya hosil bo'lishida",
+   "w": [
+    "Oqsillarning plastik va himoya vazifalarini bajarishda",
+    "Ortiqcha yog' zaxirasi to'planishi va tana vazni oshishida",
+    "Kalsiy so'rilishi va oziq tolalari tushishini boshqarishda"
+   ],
+   "x": "«uglevod almashinuvi orqali energiya hosil bo'lishida qatnashadi»"
+  },
+  {
+   "q": "Oddiy sharoitda yashovchi sog'lom katta yoshli odamning bioflavonoidlarga kunlik ehtiyoji qancha?",
+   "c": "Kunlik ehtiyoj 50–70 mg",
+   "w": [
+    "Kunlik ehtiyoj 1800–2450 kkal",
+    "Kunlik ehtiyoj 118 g",
+    "Kunlik ehtiyoj 400 g gacha"
+   ],
+   "x": "«odamning kunlik ehtiyoji 50–70 mg»"
+  }
+ ]
+}

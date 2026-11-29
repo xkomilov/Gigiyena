@@ -1,0 +1,328 @@
+{
+ "011": [
+  {
+   "q": "Geometrik usulga qaysi ko'rsatkichlarni aniqlash kiradi?",
+   "c": "Yorug'likning tushish burchagi va tirqish burchagini aniqlash hamda xona chuqurligini baholash",
+   "w": [
+    "Tabiiy yoritilganlik koeffitsientini aniqlash va lyuksmetr bilan o'lchash",
+    "Yorug'lik koeffitsientini hisoblash va deraza maydonini aniqlash",
+    "Joriy sanitariya nazoratida natijani aniqlashtirish uchun fotometrik o'lchash"
+   ],
+   "x": "«Geometrik usulga yorug'likning tushish burchagi va tirqish burchagini aniqlash hamda xona chuqurligini baholash kiradi»"
+  },
+  {
+   "q": "Geometrik usul qaysi sanitariya nazorati bosqichida qo'llaniladi?",
+   "c": "Ogohlantiruvchi sanitariya nazorati bosqichida",
+   "w": [
+    "Joriy sanitariya nazoratida, natijani aniqlashtirish uchun lyuksmetr bilan fotometrik o'lchash",
+    "Loyiha ruxsat etilib, kamchiliklar ko'rsatilib qayta ishlashga qaytarilgan bosqichda",
+    "Qurilgan binoda geometrik natija lyuksmetr bilan tasdiqlanadigan bosqichda"
+   ],
+   "x": "«Geometrik usul asosan ogohlantiruvchi sanitariya nazorati bosqichida qo'llaniladi, chunki bu usulda aniq ma'lumot olish qiyin»"
+  },
+  {
+   "q": "Yorug'lik koeffitsientini hisoblashda deraza maydoni nechaga teng deb qabul qilinadi?",
+   "c": "Doim 1 deb qabul qilinadi",
+   "w": [
+    "Doim 20 deb qabul qilinadi",
+    "Doim 6 deb qabul qilinadi",
+    "Doim 27 deb qabul qilinadi"
+   ],
+   "x": "«Hisoblashda deraza maydoni doim 1 deb qabul qilinadi va koeffitsient YoK = 1 : (pol maydoni / deraza maydoni) shaklida yoziladi»"
+  },
+  {
+   "q": "Kasalxona palatalari uchun yorug'lik koeffitsienti qanday nisbat talab etiladi?",
+   "c": "1:5 va 1:6 nisbat talab etiladi",
+   "w": [
+    "1:5,5 dan 1:8 gacha nisbat talab etiladi",
+    "1:10 gacha nisbat talab etiladi",
+    "1:20 va 1:25 nisbat talab etiladi"
+   ],
+   "x": "«kasalxona palatalari uchun 1:5 va 1:6 nisbat talab etiladi»"
+  },
+  {
+   "q": "Yorug'lik koeffitsientining asosiy cheklovi nimada?",
+   "c": "Xonaning chuqurligi, devor qalinligi va qarama-qarshi binolar bilan to'silishini hisobga olmaydi",
+   "w": [
+    "Faqat tushish burchagini hisobga oladi, tirqish burchagi va xona chuqurligini hisobga olmaydi",
+    "Deraza maydoni doim 1 deb qabul qilingani uchun pol maydonini hisobga olmaydi",
+    "Ish joyidan deraza tokchasigacha bo'lgan gorizontal chiziqni va burchaklarni hisobga olmaydi"
+   ],
+   "x": "«Xonaning chuqurligi, devor qalinligi, yorug'lik tushishi, derazalarning qarama-qarshi binolar bilan to'silishi va binoning joylashuvi uning qiymatida aks etmaydi»"
+  },
+  {
+   "q": "Yorug'likning tushish burchagini aniqlash uchun qaysi usuldan foydalaniladi?",
+   "c": "Tangens usulidan, ya'ni VS : AV nisbatidan",
+   "w": [
+    "Tokchadan deraza yuqori nuqtasigacha bo'lgan balandlikni o'lchash usulidan",
+    "Yorug'lik koeffitsientini pol maydoniga bo'lish usulidan",
+    "Tirqish burchagini ish joyidan ko'rinadigan osmon qismi bo'yicha o'lchash usulidan"
+   ],
+   "x": "«Burchakni aniqlash uchun tangens usulidan foydalaniladi»"
+  },
+  {
+   "q": "Tirqish burchagi nimani bildiradi?",
+   "c": "Tekshirilayotgan ish joyidan ko'rinib turgan osmonning erkin qismini",
+   "w": [
+    "Ish joyidan deraza tokchasigacha bo'lgan gorizontal chiziqni",
+    "Deraza oynabandi yuzasining pol yuzasiga nisbatini",
+    "Xonaning deraza devoridan qarama-qarshi devorgacha bo'lgan chuqurligini"
+   ],
+   "x": "«Tirqish burchagi tekshirilayotgan ish joyidan ko'rinib turgan osmonning erkin qismini bildiradi»"
+  },
+  {
+   "q": "Tushish va tirqish burchaklari xonada qaysi nuqtalarda o'lchanadi?",
+   "c": "Deraza yonidan 1 m masofada, xona o'rtasida va ichki devordan 1 m uzoqlikda",
+   "w": [
+    "Faqat deraza yonidan 1 m masofada va deraza tokchasi sathida",
+    "Xonaning chuqurligida, qarshidagi binoning eng baland nuqtasi yonida va deraza tokchasi ostida",
+    "Deraza yuqori qirrasi sathida, ichki devordan 1 m uzoqlikda va tashqi devor yonida"
+   ],
+   "x": "«Odatda deraza yonidan 1 m masofada, xona o'rtasida va ichki devordan 1 m uzoqlikda o'lchanadi»"
+  },
+  {
+   "q": "Xona chuqurligi koeffitsienti qanday hisoblanadi?",
+   "c": "Xonaning deraza devoridan qarama-qarshi devorgacha bo'lgan chuqurligining deraza yuqori qirrasi balandligiga nisbati sifatida",
+   "w": [
+    "Deraza oynabandi yuzasining pol yuzasiga nisbati sifatida, hisoblashda deraza maydoni doim 1 deb qabul qilinadi",
+    "Ish joyidan oynaning yuqori qirrasigacha va qarshidagi binoning eng baland nuqtasigacha bo'lgan chiziqlar orasidagi burchak sifatida",
+    "Ish joyidan deraza tokchasigacha bo'lgan gorizontal chiziq bilan deraza yuqori qirrasigacha bo'lgan chiziq orasidagi burchak sifatida"
+   ],
+   "x": "«Chuqurlik koeffitsienti xonaning deraza devoridan qarama-qarshi devorgacha bo'lgan chuqurligining deraza yuqori qirrasi balandligiga nisbati sifatida hisoblanadi»"
+  },
+  {
+   "q": "Xona chuqurligi 6 m dan oshsa, qanday noqulaylik yuzaga keladi?",
+   "c": "Quyosh nuri va shamollatish yetarli bo'lmaydi, burchaklarda bakteriyalar ko'payishi uchun qulay zona hosil bo'ladi",
+   "w": [
+    "Deraza maydoni xona umumiy maydonining 20–25 foizidan oshib, yorug'lik koeffitsienti 1:5,5 dan kichrayadi",
+    "Tushish burchagi 27° dan oshib, tirqish burchagi kichrayadi va yoritilganlik yomonlashadi",
+    "Qarama-qarshi binolar va daraxtlar yorug'lik tushishini to'sib, ramalar ulushi oshadi"
+   ],
+   "x": "«aks holda quyosh nuri va shamollatish yetarli bo'lmaydi va burchaklarda bakteriyalar ko'payishi uchun qulay»"
+  },
+  {
+   "q": "Biror geometrik ko'rsatkich me'yoriy chegaradan chiqsa, nima qilish zarur bo'ladi?",
+   "c": "Deraza maydonini oshirish, derazani balandroq qilish, orientatsiyani o'zgartirish yoki xonani kamroq chuqurlikda loyihalash",
+   "w": [
+    "Loyiha ruxsat etilib, joriy nazoratda lyuksmetr bilan o'lchanishi talab etiladi, kamchiliklar ko'rsatilmaydi",
+    "Yorug'lik koeffitsientini 1 deb qabul qilib, hisobni takrorlash hamda loyihani yaroqsiz deb topish",
+    "Deraza oynalarida parda, o'simlik kabi begona narsalar bo'lmasligi va oynalar toza saqlanishini ta'minlash"
+   ],
+   "x": "«Biror ko'rsatkich chegaradan chiqsa, deraza maydonini oshirish, derazani balandroq qilish, orientatsiyani o'zgartirish yoki xonani kamroq chuqurlikda loyihalash zarur bo'ladi»"
+  }
+ ],
+ "012": [
+  {
+   "q": "Tabiiy yoritilganlik koeffitsientining (TYoK) me'yoriy qiymati nimalarga qarab belgilanadi?",
+   "c": "Xonaning vazifasiga, ko'rish ishining aniqligiga va obyektning yorug'lik iqlimi hududida joylashishiga",
+   "w": [
+    "Deraza maydoni xona maydonining 20–25 foizini tashkil etishiga, yorug'lik koeffitsientiga va tushish burchagiga",
+    "Yashash xonalari va oshxonada yorug'lik o'tkazuvchi tirqishlar maydonining pol maydoniga nisbatiga va xona chuqurligiga",
+    "Yilning bahor-kuz mavsumida quyosh nurining davomiy tushishiga va xona orientatsiyasiga"
+   ],
+   "x": "«Tabiiy yoritilganlik koeffitsientining (TYoK) me'yoriy qiymati xonaning vazifasiga, bajariladigan ko'rish ishining aniqligiga va obyektning yorug'lik iqlimi hududida joylashishiga qarab belgilanadi»"
+  },
+  {
+   "q": "Amaldagi normada TYoK ning hisobiy qiymati qaysi formula bilan topiladi?",
+   "c": "e = en · m, bunda en jadvaldagi me'yoriy qiymat, m yorug'lik iqlimi koeffitsienti",
+   "w": [
+    "e = en + m, bunda en jadvaldagi me'yoriy qiymat, m yorug'lik iqlimi koeffitsienti",
+    "e = en / m, bunda en jadvaldagi me'yoriy qiymat, m osmon yorqinligi koeffitsienti",
+    "e = m − en, bunda en yorug'lik iqlimi koeffitsienti, m jadvaldagi me'yoriy qiymat"
+   ],
+   "x": "«TYoK ning hisobiy qiymati e = en · m formulasi bilan topiladi, bunda en jadvaldagi me'yoriy qiymat, m yorug'lik iqlimi koeffitsienti»"
+  },
+  {
+   "q": "Yorug'lik iqlimi koeffitsienti (m) jadvalda qanday qiymatlar oladi?",
+   "c": "0,55 dan 0,70 gacha qiymatlar oladi",
+   "w": [
+    "1:5,5 dan 1:8 gacha qiymatlar oladi",
+    "0,5 dan 1 gacha qiymatlar oladi",
+    "27° dan 5° gacha qiymatlar oladi"
+   ],
+   "x": "«jadvalda 0,55 dan 0,70 gacha qiymatlar oladi»"
+  },
+  {
+   "q": "Turar joy binolarida va kasalxona palatalarida yorug'lik koeffitsienti qanday bo'lishi kerak?",
+   "c": "Turar joy binolarida 1:5,5 dan 1:8 gacha, kasalxona palatalarida 1:5 va 1:6",
+   "w": [
+    "Turar joy binolarida 1:5 va 1:6, kasalxona palatalarida 1:5,5 dan 1:8 gacha",
+    "Turar joy binolarida 1:10 gacha, kasalxona palatalarida 1:5,5 dan 1:8 gacha",
+    "Turar joy binolarida 1:5,5 dan 1:8 gacha, kasalxona palatalarida 1:10 gacha"
+   ],
+   "x": "«turar joy binolarida 1:5,5 dan 1:8 gacha, kasalxona palatalarida 1:5 va 1:6 bo'lishi kerak»"
+  },
+  {
+   "q": "Nima uchun yorug'lik koeffitsienti yolg'iz ishlatilmaydi?",
+   "c": "Xona chuqurligi va qarshidagi to'siqlarni hisobga olmaydi",
+   "w": [
+    "Kasalxona palatalari uchun belgilangan, turar joylarda qo'llanilmaydi",
+    "Qurilgan binolarda lyuksmetr bilan o'lchanadi, loyihada qo'llanilmaydi",
+    "Deraza maydoni odatda xona maydonining 20–25 foizini tashkil etadi"
+   ],
+   "x": "«lekin xona chuqurligi va qarshidagi to'siqlarni hisobga olmaydi»"
+  },
+  {
+   "q": "Turar joy xonalarida sun'iy yoritishda yo'laklar, hammom va hojatxonalarda pol sathida qancha yoritilganlik bo'lishi lozim?",
+   "c": "Pol sathida kamida 50 lk bo'lishi lozim",
+   "w": [
+    "Pol sathida kamida 100 lk bo'lishi lozim",
+    "Pol sathida kamida 0,5 lk bo'lishi lozim",
+    "Pol sathida kamida 12 lk bo'lishi lozim"
+   ],
+   "x": "«yo'laklar, hammom va hojatxonalarda pol sathida 50 lk, zinapoya pog'onalari va lift maydonlarida kamida 50 lk bo'lishi lozim»"
+  },
+  {
+   "q": "Qaysi orientatsiyada insolyatsiya tartibi minimal bo'ladi?",
+   "c": "Shimolga qaragan xonalarda",
+   "w": [
+    "Janubiy orientatsiyali xonalarda",
+    "G'arbiy orientatsiyali xonalarda",
+    "Sharqiy va janubiy-sharqiy orientatsiyali xonalarda"
+   ],
+   "x": "«shimolga qaragan xonalarda esa minimal»"
+  },
+  {
+   "q": "G'arbiy orientatsiyada nima uchun xona qizib ketadi?",
+   "c": "Maksimal insolyatsiya bo'lsa-da, yoz kunlari ikkinchi yarmida xona qizib ketadi",
+   "w": [
+    "O'rtacha va maksimal insolyatsiya ta'minlanadi va xona qizib ketmaydi",
+    "Janubiy orientatsiyada tartib o'rtacha, shimolga qaragan xonalarda esa minimal bo'ladi",
+    "Jarrohlik xonalari kabi maxsus holatlarda qo'llaniladi"
+   ],
+   "x": "«G'arbiy orientatsiyada maksimal insolyatsiya bo'lsa-da, yoz kunlari ikkinchi yarmida xona qizib ketadi»"
+  },
+  {
+   "q": "Foydalanishdagi binolarda tabiiy yoritilganlik qaysi asbobda o'lchanadi?",
+   "c": "Selenli fotoelementdan va galvanometrdan iborat lyuksmetrda",
+   "w": [
+    "Fotoelement ustiga kiydirilgan filtrlardan iborat asbobda",
+    "Ish joyidan ko'rinadigan osmon qismini o'lchovchi asbobda",
+    "Quyosh nuri tushishining davomiyligini aniqlovchi asbobda"
+   ],
+   "x": "«Asbob selenli fotoelementdan va galvanometrdan iborat bo'lib»"
+  },
+  {
+   "q": "Yoritilganlik yuqori bo'lganda fotoelement ustiga qaysi filtrlar kiydiriladi?",
+   "c": "Yorug'likni 10, 100 va 1000 marta kamaytiruvchi filtrlar",
+   "w": [
+    "Yorug'likni 2, 5 va 7 marta kamaytiruvchi filtrlar",
+    "Yorug'likni 0,5, 1 va 27 marta kuchaytiruvchi filtrlar",
+    "Ultrabinafsha nurlarni qaytaruvchi filtrlar"
+   ],
+   "x": "«Yoritilganlik yuqori bo'lganda fotoelement ustiga yorug'likni 10, 100 va 1000 marta kamaytiruvchi filtrlar kiydiriladi»"
+  }
+ ],
+ "013": [
+  {
+   "q": "Mikroiqlim deganda nima tushuniladi?",
+   "c": "Harorat, namlik, havo harakati tezligi hamda atrofdagi yuzalar haroratining birgalikdagi ta'siri bilan belgilanadigan ichki muhit iqlimi",
+   "w": [
+    "Havo bosimi, quyosh radiatsiyasi, harorat va namlikning atmosferaga ta'siri bilan belgilanadigan tashqi muhit holati",
+    "Karbonat angidrid miqdori va mikroorganizmlar soni bilan belgilanadigan xona havosining kimyoviy va bakterial tarkibi",
+    "Binoning rejasiga va joylashuviga, qurilish materiallarining xossalariga hamda odam faoliyatining xarakteriga bog'liq bo'lgan holat"
+   ],
+   "x": "«Mikroiqlim deganda harorat, namlik, havo harakati tezligi hamda atrofdagi yuzalar, jumladan ishlab chiqarish jihozlari haroratining birgalikdagi ta'siri bilan belgilanadigan binolar ichki muhitining iqlimi tushuniladi»"
+  },
+  {
+   "q": "Nima uchun atmosfera bosimi xonada odatda hisobga olinmaydi?",
+   "c": "Atmosfera bosimi xonada kam o'zgaradi",
+   "w": [
+    "Atmosfera bosimi xonada quyosh radiatsiyasiga bog'liq bo'ladi",
+    "Atmosfera bosimi issiqlik almashinuviga ta'sir qilmaydi",
+    "Atmosfera bosimi faqat ishlab chiqarish xonalarida o'lchanadi"
+   ],
+   "x": "«atmosfera bosimi xonada kam o'zgargani uchun odatda hisobga olinmaydi»"
+  },
+  {
+   "q": "Bolalar muassasalarida nima uchun spirtli termometr afzal?",
+   "c": "Xavfsizligi tufayli",
+   "w": [
+    "Sutka davomidagi eng yuqori va eng past qiymatlarni qayd etadi",
+    "Uzluksiz o'zgarishni qayd etadi",
+    "Havoning nisbiy namligini o'lchaydi"
+   ],
+   "x": "«Bolalar muassasalarida xavfsizligi tufayli spirtli termometr afzal»"
+  },
+  {
+   "q": "Xonaning o'rtacha harorati qaysi nuqtalarda o'lchanadi?",
+   "c": "Polidan 1,5 m balandlikda, to'rt burchakda devorlardan va isitgichlardan 10 sm uzoqlikda hamda o'rtasida, ya'ni besh nuqtada",
+   "w": [
+    "Polidan 10 sm, 1,5 m balandlikda va shiftdan 15–20 sm pastda, vertikal bo'yicha o'zgarishni aniqlash uchun uch nuqtada",
+    "Faqat xona o'rtasida polidan 1,5 m balandlikda, bitta nuqtada o'lchanib, o'rtacha arifmetik qiymat olinadi",
+    "Tashqi devordan ichki devorgacha gorizontal yo'nalishda, polidan 10–15 sm va 1,5 m balandlikda, eng sovuq joyda"
+   ],
+   "x": "«Xonaning o'rtacha harorati kattalar uchun polidan 1,5 m balandlikda, xonaning to'rt burchagida devorlardan va isitgichlardan 10 sm uzoqlikda hamda o'rtasida, ya'ni besh nuqtada o'lchanib, o'rtacha arifmetik qiymat olinadi»"
+  },
+  {
+   "q": "Turar joy xonasida sovuq davrda havo harorati qancha bo'lishi kerak?",
+   "c": "Sovuq davrda 20–23 °C bo'lishi kerak",
+   "w": [
+    "Iliq davrda 26–28 °C bo'lishi kerak",
+    "Sovuq davrda 18 °C bo'lishi kerak",
+    "Sovuq davrda 25 °C bo'lishi kerak"
+   ],
+   "x": "«yashash xonasidagi havo harorati sovuq davrda 20–23 °C, iliq davrda 26–28 °C bo'lishi kerak»"
+  },
+  {
+   "q": "Absolyut namlik nima?",
+   "c": "1 m³ havodagi suv bug'i miqdori (g)",
+   "w": [
+    "Berilgan haroratda havoni to'yintiruvchi suv miqdori",
+    "Absolyut namlikning maksimaliga foizdagi nisbati",
+    "Havoning sovutish qobiliyatini bildiruvchi miqdor"
+   ],
+   "x": "«absolyut namlik 1 m³ havodagi suv bug'i miqdori (g)»"
+  },
+  {
+   "q": "Aholi yashaydigan xonalarda nisbiy namlik qancha bo'lishi kerak?",
+   "c": "Nisbiy namlik 40–60 % bo'lishi kerak",
+   "w": [
+    "Nisbiy namlik 30–65 % bo'lishi kerak",
+    "Nisbiy namlik 30–45 % bo'lishi kerak",
+    "Nisbiy namlik 70–90 % bo'lishi kerak"
+   ],
+   "x": "«Aholi yashaydigan xonalarda nisbiy namlik 40–60 % bo'lishi kerak»"
+  },
+  {
+   "q": "Havo harakati tezligi qanotli anemometr bilan qaysi oraliqda o'lchanadi?",
+   "c": "0,3 dan 12 m/s oralig'ida",
+   "w": [
+    "1 dan 20 m/s oralig'ida",
+    "0,1 dan 0,2 m/s oralig'ida",
+    "0,2 dan 0,4 m/s oralig'ida"
+   ],
+   "x": "«Tezlik qanotli anemometr bilan 0,3 dan 12 m/s, kosachali anemometr bilan 1 dan 20 m/s oralig'ida o'lchanadi»"
+  },
+  {
+   "q": "Yopiq xonalarda kichik tezliklar (0,1–0,2 m/s gacha) qaysi asbob bilan aniqlanadi?",
+   "c": "Kataterometr bilan o'lchanadi",
+   "w": [
+    "Qanotli anemometr bilan o'lchanadi",
+    "Kosachali anemometr bilan o'lchanadi",
+    "Aspiratsion psixrometr bilan o'lchanadi"
+   ],
+   "x": "«Yopiq xonalarda kichik tezliklar (0,1–0,2 m/s gacha) kataterometr bilan aniqlanadi»"
+  },
+  {
+   "q": "Yashash va jamoat binolari hamda kasalxonalar havosida CO₂ miqdori qancha gacha bo'lishiga ruxsat etiladi?",
+   "c": "0,1 % gacha",
+   "w": [
+    "4,4 % gacha",
+    "0,07 % gacha",
+    "1 % gacha"
+   ],
+   "x": "«Yashash va jamoat binolari hamda kasalxonalar havosida CO₂ 0,1 % gacha bo'lishiga ruxsat etiladi»"
+  },
+  {
+   "q": "Operatsiya xonalarida operatsiyadan oldin 1 m³ havoda mikroblar soni qancha dan oshmasa havo toza hisoblanadi?",
+   "c": "500 dan oshmasa",
+   "w": [
+    "1000 dan oshmasa",
+    "1500 dan oshmasa",
+    "2000 dan oshmasa"
+   ],
+   "x": "«Operatsiya xonalarida 1 m³ havoda mikroblar soni operatsiyadan oldin 500 dan, keyin 1000 dan oshmasa havo toza hisoblanadi»"
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "008": [
+  {
+   "q": "UB-B sohasining to'lqin uzunligi qancha?",
+   "c": "280–315 nm, o'rta to'lqinli",
+   "w": [
+    "315–400 nm, uzun to'lqinli",
+    "200–280 nm, qisqa to'lqinli",
+    "200–400 nm, umumiy to'lqinli"
+   ],
+   "x": "«UB-B (280–315 nm, o'rta to'lqinli)»"
+  },
+  {
+   "q": "UB-A sohasidagi nurlar qanday ta'sir ko'rsatadi?",
+   "c": "Kuchsiz umumiy stimullovchi ta'sir ko'rsatib, pigment hosil bo'lishini chaqiradi",
+   "w": [
+    "Kuchli stimullovchi, bakteritsid va eritema chaqiruvchi ta'sir ko'rsatadi",
+    "Kuchli bakteritsid ta'sir ko'rsatadi",
+    "D vitamini sintezini ta'minlab, flyuoressent ta'sir ko'rsatadi"
+   ],
+   "x": "«UB-A kuchsiz umumiy stimullovchi ta'sir ko'rsatib, pigment hosil bo'lishini chaqiradi»"
+  },
+  {
+   "q": "Fotokimyoviy eritema nima?",
+   "c": "Terining aniq chegarali qizarishi",
+   "w": [
+    "Keyingi kunlarda melanin hosil bo'lishi",
+    "Yorug'lik yetishmovchiligi tufayli kapillyarlar mustahkamligining buzilishi",
+    "Ko'z shilliq qavatining qizarishi va yosh oqishi"
+   ],
+   "x": "«fotokimyoviy eritema, ya'ni terining aniq chegarali qizarishi paydo bo'ladi»"
+  },
+  {
+   "q": "Ultrabinafsha nurlar yetishmaganda bolalarda qanday kasallik kuzatiladi?",
+   "c": "Raxit",
+   "w": [
+    "Fotoeritema",
+    "Fotooftalmiya",
+    "Dermatit"
+   ],
+   "x": "«bolalarda raxit, kattalarda suyaklarning mo'rtlashishi kuzatiladi»"
+  },
+  {
+   "q": "Ortiqcha ta'sirda fotooftalmiya qanday belgilar bilan namoyon bo'ladi?",
+   "c": "Ko'z shilliq qavati qizarishi, yosh oqishi, yorug'likka qaray olmaslik",
+   "w": [
+    "Terining aniq chegarali qizarishi, qorayish va melanin hosil bo'lishi",
+    "Fosfor-kalsiy almashinuvi, qon yaratilishi va kapillyarlar mustahkamligining buzilishi",
+    "Teri o'smalari xavfining oshishi va suyaklarning mo'rtlashishi"
+   ],
+   "x": "«fotooftalmiya (ko'z shilliq qavati qizarishi, yosh oqishi, yorug'likka qaray olmaslik)»"
+  },
+  {
+   "q": "Biodoza nima?",
+   "c": "Ochilmagan teri sohasida nurlantirishdan 8–20 soat o'tgach kuchsiz eritema chaqiradigan minimal vaqt",
+   "w": [
+    "Ochilmagan teri sohasida nurlantirishdan keyingi kuni qorayish chaqiradigan eng katta vaqt",
+    "Quyosh ochligi xavfi bor kishilarda D vitamini sintezini ta'minlaydigan minimal doza",
+    "Bilak terisida har bir oynacha bo'yicha 1 daqiqalik nurlantirish uchun belgilangan vaqt"
+   ],
+   "x": "«Biodoza ultrabinafsha nurlanishning shunday minimal vaqtiki, u ochilmagan teri sohasida nurlantirishdan 8–20 soat o'tgach kuchsiz eritema chaqiradi»"
+  },
+  {
+   "q": "Biodozani aniqlash uchun qaysi asbobdan foydalaniladi?",
+   "c": "Gorbachev asbobi",
+   "w": [
+    "Ultrafiolet-metr",
+    "Krotov apparati",
+    "Ko'chma raqamli radiometr"
+   ],
+   "x": "«Biodozani aniqlash uchun Gorbachev asbobidan foydalaniladi»"
+  },
+  {
+   "q": "Ultrabinafsha nurlanishning minimal sutkalik profilaktik dozasi biodozaning qancha qismiga teng?",
+   "c": "Biodozaning 1/8 qismiga teng",
+   "w": [
+    "Biodozaning 1/2 qismiga teng",
+    "Biodozaning 1/4 qismiga teng",
+    "Biodozaning 1/10 qismiga teng"
+   ],
+   "x": "«minimal sutkalik profilaktik dozasi biodozaning 1/8 qismiga teng»"
+  },
+  {
+   "q": "Uzoq ta'sir etuvchi nurlantirgichlardan profilaktika maqsadida qaysi muddatda foydalaniladi?",
+   "c": "1 dekabrdan 1 martgacha",
+   "w": [
+    "Ish joylarida kunlik ta'sir muddati 8 soatdan oshmasligi kerak",
+    "Kuz-qish faslida har kuni 2–3 daqiqa",
+    "Yil davomida har kuni 8 soatdan ko'p"
+   ],
+   "x": "«Uzoq ta'sir etuvchi nurlantirgichlardan profilaktika maqsadida 1 dekabrdan 1 martgacha foydalaniladi»"
+  },
+  {
+   "q": "Yer osti ishlari va derazasiz ish o'rinlari uchun mo'ljallangan qisqa vaqt ta'sir etuvchi nurlantirgich nima deyiladi?",
+   "c": "Fotariy",
+   "w": [
+    "Dozimetr",
+    "Manjetka",
+    "Termostat"
+   ],
+   "x": "«qisqa vaqt ta'sir etuvchi nurlantirgich (fotariy) nazarda tutilgan»"
+  },
+  {
+   "q": "Bakteritsid ta'sirni baholashda havo namunasi qaysi apparatda olinadi?",
+   "c": "Krotov apparatida",
+   "w": [
+    "Gorbachev asbobida",
+    "Dozimetrda",
+    "Radiometrda"
+   ],
+   "x": "«Baholash uchun Krotov apparatida havo namunasi olinib»"
+  }
+ ],
+ "009": [
+  {
+   "q": "Insolyatsiya nima?",
+   "c": "Xonalar va hududlarga quyosh nurining bevosita tushishi",
+   "w": [
+    "Xonaning yorug'likning tabiiy manbasi, ya'ni osmon nuri bilan yoritilish darajasi",
+    "Joyning tabiiy yorug'lik resurslari, ya'ni ochiq osmon nurlanishi va quyosh nuri miqdorining ko'p yillik rejimi",
+    "Xonaga quyosh nurining tushish davomiyligi, soatlari va fasllar bo'yicha taqsimoti"
+   ],
+   "x": "«Insolyatsiya xonalar va hududlarga quyosh nurining bevosita tushishidir»"
+  },
+  {
+   "q": "Yorug'lik iqlimi nima?",
+   "c": "Joyning tabiiy yorug'lik resurslari, ya'ni ochiq osmon nurlanishi va quyosh nuri miqdorining ko'p yillik rejimi",
+   "w": [
+    "Xonaning yorug'likning tabiiy manbasi, ya'ni osmon nuri bilan yoritilish darajasi, ko'rsatkichlari TYoK va yorug'lik koeffitsienti",
+    "Xonaga quyosh nurining tushish davomiyligi, soatlari va fasllar bo'yicha taqsimoti, binolar orientatsiyasiga bog'liq",
+    "Xonalar va hududlarga osmonning tarqoq nuri emas, quyoshning to'g'ri nurining bevosita tushishi"
+   ],
+   "x": "«Yorug'lik iqlimi joyning tabiiy yorug'lik resurslari, ya'ni ochiq osmon nurlanishi va quyosh nuri miqdorining ko'p yillik rejimidir»"
+  },
+  {
+   "q": "Tabiiy yoritilganlikning ko'rsatkichlari qaysilar?",
+   "c": "Yorug'lik koeffitsienti, tabiiy yoritilganlik koeffitsienti, yorug'likning tushish burchagi va tirqish burchagi",
+   "w": [
+    "Yorug'lik iqlimi koeffitsienti, quyoshli iqlim koeffitsienti, insolyatsiya davomiyligi va soya uzunligi",
+    "Deraza oynabandi yuzasi, oyna tozaligi, deraza konstruksiyasi va ramalar ulushi ko'rsatkichlari",
+    "Maksimal, o'rtacha va minimal insolyatsiya hamda xona orientatsiyasi ko'rsatkichlari"
+   ],
+   "x": "«uning ko'rsatkichlari yorug'lik koeffitsienti, tabiiy yoritilganlik koeffitsienti (TYoK), yorug'likning tushish burchagi va tirqish burchagidir»"
+  },
+  {
+   "q": "Yorug'lik koeffitsienti (YoK) nima?",
+   "c": "Deraza oynabandi yuzasining pol yuzasiga nisbati",
+   "w": [
+    "Xona ichidagi yoritilganlikning tashqi yoritilganlikka nisbati foizda",
+    "Deraza maydonining xona umumiy maydoniga nisbati foizda",
+    "Pol yuzasining deraza oynabandi yuzasiga nisbati"
+   ],
+   "x": "«Yorug'lik koeffitsienti (YoK) deraza oynabandi yuzasining pol yuzasiga nisbatidir»"
+  },
+  {
+   "q": "Yorug'likning tushish burchagi qancha dan kam bo'lmasligi lozim?",
+   "c": "27° dan kam bo'lmasligi lozim",
+   "w": [
+    "5° dan kam bo'lmasligi lozim",
+    "10° dan kam bo'lmasligi lozim",
+    "45° dan kam bo'lmasligi lozim"
+   ],
+   "x": "«Tushish burchagi ish joyidan deraza tokchasigacha va deraza yuqori qirrasigacha o'tkaziladigan chiziqlar orasidagi burchak bo'lib, 27° dan kam bo'lmasligi lozim»"
+  },
+  {
+   "q": "Bir tomonlama yoritiladigan xonaning chuqurligi qancha dan oshmasligi kerak?",
+   "c": "6 m dan oshmasligi kerak",
+   "w": [
+    "4 m dan oshmasligi kerak",
+    "8 m dan oshmasligi kerak",
+    "10 m dan oshmasligi kerak"
+   ],
+   "x": "«Xona chuqurligi 6 m dan oshmasligi kerak»"
+  },
+  {
+   "q": "Ko'pchilik xonalar uchun qaysi orientatsiya eng maqbul hisoblanadi?",
+   "c": "Sharqiy va janubiy-sharqiy",
+   "w": [
+    "Shimoliy va shimoliy-g'arbiy",
+    "G'arbiy va janubiy-g'arbiy",
+    "Shimoliy va sharqiy"
+   ],
+   "x": "«Ko'pchilik xonalar uchun sharqiy va janubiy-sharqiy orientatsiya eng maqbul hisoblanadi»"
+  },
+  {
+   "q": "Insolyatsiyani aniqlashda qaysi asboblar qo'llanadi?",
+   "c": "Obelenskiy inzolyametri I-60 va nazorat-insolyatsiya chizg'ichi",
+   "w": [
+    "Hisoblash-jadval usuli va soya chizmasi asboblari",
+    "Deraza oynabandi yuzasi va soya uzunligini o'lchovchi trigonometrik asboblar",
+    "Soya uzunligini trigonometrik usulda hisoblovchi jadvallar"
+   ],
+   "x": "«Asboblardan Obelenskiy inzolyametri I-60 va nazorat-insolyatsiya chizg'ichi qo'llanadi»"
+  },
+  {
+   "q": "Insolyatsiya davomiyligini hisoblashda qaysi vaqt hisobga olinmaydi?",
+   "c": "Quyosh chiqqandan keyingi 1,5 soat va quyosh past ko'tarilgan kunlar",
+   "w": [
+    "Quyosh chiqqandan oldingi 1,5 soat va quyosh baland ko'tarilgan kunlar",
+    "Yilning bahor-kuz mavsumidagi 22 mart va 22 sentyabr kunlari",
+    "Derazalar g'arbiy tomonga yo'naltirilgan binolardagi quyosh nuri soatlari"
+   ],
+   "x": "«Insolyatsiya davomiyligini hisoblashda quyosh chiqqandan keyingi 1,5 soat va quyosh past ko'tarilgan kunlar hisobga olinmaydi»"
+  },
+  {
+   "q": "Yetarli insolyatsiya xonaga qanday ta'sir qiladi?",
+   "c": "Xonani bakteritsid ta'sir bilan sanatsiya qiladi va D vitamini sintezini ta'minlaydi",
+   "w": [
+    "Xonani qizdirib yuboradi va ultrabinafsha nurlarni susaytiradi, quyosh ochligi xavfini kuchaytiradi",
+    "Yashash joylari mikroiqlimini yomonlashtiradi va quyosh ochligi xavfini kuchaytiradi",
+    "Osmonning tarqoq nurini bildirib, tabiiy yoritilganlik koeffitsientini oshiradi"
+   ],
+   "x": "«Yetarli insolyatsiya xonani bakteritsid ta'sir bilan sanatsiya qiladi va ultrabinafsha nurlar orqali D vitamini sintezini ta'minlaydi»"
+  },
+  {
+   "q": "Yashash xonalari va oshxonada yorug'lik o'tkazuvchi tirqishlar maydonining pol maydoniga nisbati qancha bo'lishi talab etiladi?",
+   "c": "1:10 gacha",
+   "w": [
+    "1:5,5 gacha",
+    "1:8 gacha",
+    "1:20 gacha"
+   ],
+   "x": "«yorug'lik o'tkazuvchi tirqishlar maydonining pol maydoniga nisbati 1:10 gacha bo'lishi»"
+  }
+ ],
+ "010": [
+  {
+   "q": "Tabiiy yorug'lik koeffitsienti (TYoK) nimani ifodalaydi?",
+   "c": "Xona ichidagi yoritilganlikning tashqi yoritilganlikka nisbatini foizda",
+   "w": [
+    "Deraza oynabandi yuzasining pol yuzasiga nisbatini foizda",
+    "Osmon gumbazini shartli ravishda 10 000 teng bo'lakka bo'lish usulini",
+    "Yorug'likning tushish burchagi va tirqish burchagi nisbatini foizda"
+   ],
+   "x": "«u xona ichidagi yoritilganlikni tashqi yoritilganlikka nisbatan foizda ifodalaydi»"
+  },
+  {
+   "q": "Svetotexnik usulga qaysi ko'rsatkichni aniqlash kiradi?",
+   "c": "TYoK ni aniqlash",
+   "w": [
+    "Yorug'likning tushish burchagini aniqlash",
+    "Tirqish burchagini aniqlash",
+    "Xona chuqurligini baholash"
+   ],
+   "x": "«Svetotexnik usulga TYoK ni aniqlash kiradi»"
+  },
+  {
+   "q": "Geometrik usul qaysi sanitariya nazorati bosqichida qo'llaniladi?",
+   "c": "Ogohlantiruvchi sanitariya nazorati bosqichida, ya'ni loyihani ko'rishda",
+   "w": [
+    "Joriy sanitariya nazoratida aniq natija olish uchun lyuksmetr bilan o'lchashda",
+    "Foydalanishdagi binolarda ochiq osmon ostida bir vaqtda o'lchashda",
+    "Qurilgan binolarda joriy nazorat davomida lyuksmetr bilan o'lchashda"
+   ],
+   "x": "«Geometrik usul asosan ogohlantiruvchi sanitariya nazorati bosqichida, ya'ni loyihani ko'rishda qo'llaniladi»"
+  },
+  {
+   "q": "TYoK qaysi formula bilan hisoblanadi?",
+   "c": "TYoK = E ichki / E tashqi × 100 %",
+   "w": [
+    "TYoK = E tashqi / E ichki × 100 %",
+    "TYoK = E ichki · E tashqi / 100 %",
+    "TYoK = E ichki − E tashqi × 100 %"
+   ],
+   "x": "«TYoK = E ichki / E tashqi × 100 %»"
+  },
+  {
+   "q": "Danilyuk usulida osmon gumbazi nechta teng bo'lakka bo'linadi?",
+   "c": "10 000 ta teng bo'lakka",
+   "w": [
+    "100 ta teng bo'lakka",
+    "10 ta teng bo'lakka",
+    "50 ta teng bo'lakka"
+   ],
+   "x": "«Danilyuk usuli osmon gumbazini yarim sfera sifatida olib, uni shartli ravishda 10 000 teng bo'lakka bo'lishga asoslangan»"
+  },
+  {
+   "q": "Bitta nurning xonaga tushishi TYoK ning qancha qismini tashkil etadi?",
+   "c": "0,01 % ini",
+   "w": [
+    "0,1 % ini",
+    "1 % ini",
+    "0,98 % ini"
+   ],
+   "x": "«bitta nurning tushishi TYoK ning 0,01 % ini tashkil etadi»"
+  },
+  {
+   "q": "Danilyuk usulida geometrik koeffitsient E qaysi formula bilan topiladi?",
+   "c": "E = 0,01 · n1 · n2, bunda n1 va n2 sanalgan nurlar soni",
+   "w": [
+    "E = 0,1 · n1 · n2, bunda n1 va n2 sanalgan nurlar soni",
+    "E = 0,01 · n1 + n2, bunda n1 va n2 sanalgan nurlar soni",
+    "E = 0,01 · n1 / n2, bunda n1 va n2 sanalgan nurlar soni"
+   ],
+   "x": "«E = 0,01 · n1 · n2, bunda n1 va n2 Danilyuk №1 va №2 grafiklari bo'yicha sanalgan nurlar soni»"
+  },
+  {
+   "q": "Yon yoritishda osmon yorqinligining notekisligini qaysi koeffitsient hisobga oladi?",
+   "c": "q koeffitsienti",
+   "w": [
+    "R koeffitsienti",
+    "K koeffitsienti",
+    "r1 koeffitsienti"
+   ],
+   "x": "«osmon yorqinligining notekisligini hisobga oluvchi koeffitsient q»"
+  },
+  {
+   "q": "Yo'laklar, hammom va hojatxonalarda pol sathida sun'iy yoritilganlik qancha bo'lishi kerak?",
+   "c": "50 lk bo'lishi kerak",
+   "w": [
+    "100 lk bo'lishi kerak",
+    "30 lk bo'lishi kerak",
+    "10 lk bo'lishi kerak"
+   ],
+   "x": "«yo'laklar, hammom va hojatxonalarda pol sathida 50 lk bo'lishi kerak»"
+  },
+  {
+   "q": "Lyuksmetr qanday ishlaydi?",
+   "c": "Fotoelement yordamida yorug'lik oqimini elektr tokiga aylantiradi",
+   "w": [
+    "Osmon gumbazini 10 000 teng bo'lakka bo'lib, nurlar sonini sanaydi",
+    "Ichki yoritilganlikning tashqisiga nisbatini hisoblab, foizda ko'rsatadi",
+    "Tirqish burchagini aniqlab, erkin ko'rinadigan osmon qismini baholaydi"
+   ],
+   "x": "«Asbob fotoelement yordamida yorug'lik oqimini elektr tokiga aylantiradi va yoritilganlik lyuksda ko'rsatiladi»"
+  },
+  {
+   "q": "Tirqish burchagi qancha dan kam bo'lmasligi talab etiladi?",
+   "c": "5° dan kam bo'lmasligi",
+   "w": [
+    "27° dan kam bo'lmasligi",
+    "10° dan kam bo'lmasligi",
+    "15° dan kam bo'lmasligi"
+   ],
+   "x": "«va 5° dan kam bo'lmasligi talab etiladi»"
+  }
+ ]
+}
