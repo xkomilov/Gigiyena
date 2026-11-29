@@ -1,0 +1,39 @@
+94.Ichimlik suvi sifatiga baho berish va iste'molga yaroqliligini aniqlash, xulosa yozish. Suv manbalarini sanitariya jihatdan tekshirib, dalolatnoma tuzish.
+Kirish
+Suv ichishga yaroqli yoki yaroqsizligi haqidagi hukm uchta narsaga tayanadi: manbaning sanitariya holati, laboratoriya natijalari va ularni ichimlik suvi talablari bilan solishtirish. Shifokor shu uch qismni bitta xulosada jamlaydi va uni dalolatnomada rasmiylashtiradi [2, 1].
+Ushbu mavzuda ichimlik suviga qo'yiladigan talablar, ko'rsatkichlar guruhi bo'yicha baholash, murakkab ko'rsatkichni hisoblash, manbani sanitariya tekshirish va dalolatnoma tuzish, xulosa yozish tartibi ketma-ket ko'rib chiqiladi.
+Ichimlik suviga qo'yiladigan talablar
+Ichimlik suvi epidemik jihatdan xavfsiz, kimyoviy tarkibi bo'yicha zararsiz, yoqimli organoleptik xususiyatlarga ega va radiatsiya jihatdan xavfsiz bo'lishi kerak. Bu talablar suv sifat ko'rsatkichlari jadvaldagi me'yorlarga mos kelganda bajarilgan hisoblanadi [1].
+Ko'rsatkichlar beshta guruhga bo'linadi: mikrobiologik, parazitologik, toksikologik (kimyoviy), organoleptik va radioaktiv ifloslanish. Bir guruhda me'yordan chetlanish bo'lsa ham, suv iste'molga yaroqsiz deb baholanishi mumkin [1].
+Mikrobiologik va parazitologik baho
+Umumiy mikroblar soni 1 cm³ suvda 100 dan, koli-indeks 1 dm³ suvda 3 dan oshmasligi kerak, esherixiyalar 300 cm³ suvda, kolifaglar 200 cm³ suvda bo'lmasligi lozim. Parazitologik jihatdan 25 dm³ suvda ichak patogen protozoylar sistalari va gelmint tuxumlari hamda lichinkalari bo'lmasligi kerak [1].
+Koli-indeks 3 dan ko'p bo'lsa, o'sgan koloniyalar orasida esherixiyalar ham tekshiriladi, 20 dan oshsa takroriy namuna olinadi. Yangi najasli ifloslanish aniqlansa ham takroriy namuna olinadi [1].
+Kimyoviy va organoleptik baho
+Toksikologik ko'rsatkichlar: alyuminiy 0,2 (0,5), mishyak 0,05, qo'rg'oshin 0,03, nitrat 45, nitrit 3,0, ammiak 2,0, ftor 0,7, simob 0,0005, xrom 0,05, benz(a)piren 0,01 mg/dm³ [1].
+Organoleptik ko'rsatkichlar: ta'm va hid 2 ball, loyqalik 1,5 (2,0) mg/dm³, rang 20 (25)°, pH 6–9, umumiy minerallanish 1000 (1500), temir 0,3, marganes 0,1, mis 1,0, sulfat 400 (500), xlorid 250 (350), rux 3,0, umumiy qattiqlik 7 (10) mg-ekv/dm³, permanganat oksidlanuvchanligi 5,0 mg/dm³. Qavs ichidagi qiymatlar maxsus sharoitlarda ruxsat etiladi [1].
+Radiatsiya jihatdan umumiy alfa-radioaktivlik 0,1 Bk/dm³ dan, beta-radioaktivlik 1,0 Bk/dm³ dan oshmasligi kerak, oshsa radionuklid tarkibi (uran-238, radiy-226, radon-222, stronsiy-90) qo'shimcha nazorat qilinadi [1].
+Murakkab ko'rsatkichni hisoblash
+Suvda toksikologik belgi bo'yicha me'yorlanadigan bir necha kimyoviy modda bo'lsa, ularning haqiqiy konsentratsiyalari chegaraviy yo'l qo'yiladigan konsentratsiyalarga bo'linib, yig'indi 1 dan oshmasligi kerak: C₁/ChYQK₁ + C₂/ChYQK₂ + ... + Cₙ/ChYQKₙ ≤ 1 [1].
+Bu hisob oddiy fikrni ifodalaydi: moddalar bir-birining ta'sirini qo'shadi, shuning uchun har biri alohida me'yorda bo'lsa ham ularning yig'indisi chegaradan oshishi mumkin Ro'yxatga kirmagan, lekin sanoat, qishloq xo'jaligi yoki maishiy ifloslanish tufayli suvda bo'lgan moddalar uchun suv havzalari uchun tasdiqlangan chegaraviy konsentratsiyalar qo'llanadi [1].
+Nazorat turlari va chuqurligi
+Suv sifatini baholash chuqurligiga qarab nazorat turlari belgilanadi. Qisqartirilgan nazorat umumiy mikroblar soni, koli-indeks, hid, ta'm, rang, loyqalik va pH ni oladi. Umumiy fizik-kimyoviy nazoratda alyuminiy, mishyak, nitrat, nitrit, qo'rg'oshin, ftor, temir, qattiqlik, marganes, mis, sulfat, xlorid va rux aniqlanadi [1].
+Bundan tashqari maxsus parazitologik, virusologik (enteroviruslar, gepatit A), toksikologik (pestitsidlar, simob, sianidlar) va radiatsion nazorat bor. Suv ta'minoti korxonasi ro'yxatiga kamida qisqartirilgan va umumiy fizik-kimyoviy nazorat kiritilishi kerak [1].
+Zararsizlantirishning ishonchliligi ham baholanadi: xlor bilan aloqa vaqti kamida 30 daqiqa, bog'langan xlor bilan 60 daqiqa bo'lishi, erkin qoldiq xlor 0,2–0,5 mg/dm³, bog'langan qoldiq xlor 0,8–1,2 mg/dm³ bo'lishi kerak [1].
+Manbani sanitariya tekshirish
+Manbani tekshirish uchun avval uning sanitariya holati baholanadi. Ichimlik suvi manbasida suv sifatini saqlash uchun manba atrofida sanitariya himoya zonalari tashkil etilishi, manba to'g'ri tanlanishi kerak. Quduq tekshirilganda joylashuvi, chuqurligi, suv qatlami balandligi, og'zi yopiqligi, atrofdagi ifloslantiruvchi manbalargacha masofa va aholining shikoyati yoziladi [2].
+Masalan, 1-quduq mavze markazida, og'zi yopiq va betonlangan, atrofidagi suv unga tushmaydigan qilib qiyalik qilingan, suvi tiniq va ta'mi yaxshi; 2-quduq esa chorvachilik majmuasidan 250 m uzoqlikda, og'zi ochiq, 15 m masofada chiqindi suv chuquri bor, suv bahorda loyqalanadi va aholida ichak funksiyasi buzilishi qayd etilgan [2].
+Dalolatnoma tuzish
+Dalolatnomada sana, tekshiruv o'tkazgan sanitariya shifokori, qatnashchilar (vrachlik ambulatoriyasi boshlig'i, mas'ul xodim), obyekt joylashuvi, aholi punkti tavsifi, har bir manbaning sanitariya holati, sinama olingani, laboratoriya natijalari va xulosa-takliflar yoziladi. Hujjat shifokor, bo'lim boshlig'i va mas'ul xodim imzosi bilan tugaydi [2].
+Dalolatnomaning xulosa qismi kimyoviy va bakteriologik tajriba natijalari bilan birga to'ldiriladi: «sanitariya tekshiruvlari shuni ko'rsatdiki ...», «natijalar shundan dalolat beradiki ...» shaklida, so'ngra xulosa va takliflar yoziladi [2].
+Xulosa yozish tartibi
+Xulosada avval manbaning sanitariya holati, keyin laboratoriya natijalari (bakteriologik va kimyoviy) standart me'yorlari bilan solishtirib baholanadi, so'ng suvning iste'molga yaroqliligi haqida qaror beriladi. Yaroqsiz bo'lsa, sanitariya-texnik chora-tadbirlar suv sifatiga qarab belgilanadi [2, 1].
+Misol sifatida koli-titri 0,4 bo'lgan quduq suvi (koli-indeks standartdan ancha yuqori) ichishga yaroqsiz deb baholanadi va zararsizlantirish hamda ifloslanish manbasini bartaraf etish zarur. Koli-titri 111 dan ko'p bo'lgan quduq esa bakteriologik talabga mos keladi [2, 1].
+Yaroqsiz suvga chora
+Suvni yaxshilash usullari: koagulyatsiya (ishqoriylikka qarab alyuminiy sulfat), xlorlash (xlorning optimal dozasi), qattiqlikni kamaytirish (qaynatish, kimyoviy yoki ion almashtirish). Quduq uchun dezinfeksiya va doimiy keramik patron qo'llanadi [2].
+Amaliy ahamiyati
+Baholashning to'g'riligi tahlilning hamma bosqichiga bog'liq: manba ko'zdan kechirilmasa, sinama noto'g'ri olinsa, ko'rsatkichlar bir-biri bilan solishtirilmasa, xulosa noto'g'ri bo'ladi. Shuning uchun gigiyenist dalolatnomani yagona hujjat sifatida to'ldiradi [2, 1].
+Xulosa
+Ichimlik suvi sifatiga baho berish manbaning sanitariya holatini, mikrobiologik, parazitologik, toksikologik, organoleptik va radioaktiv ko'rsatkichlarni standart bilan solishtirishni o'z ichiga oladi. Natijalar dalolatnomada jamlanib, suvning iste'molga yaroqliligi yoki yaroqsizligi haqida xulosa va takliflar yoziladi [1, 2].
+Foydalanilgan adabiyotlar
+[1] O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston standartlar instituti, Toshkent, 2024 (kutubxona ID 1035).
+[2] Iskandarov T.I. tahriri ostida. Kommunal gigiyena fanidan amaliy mashg'ulotlar uchun qo'llanma. Toshkent, 2006 (kutubxona ID 2311).

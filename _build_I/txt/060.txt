@@ -1,0 +1,40 @@
+60.Quyida keltirilgan qaysi ishlar tashkiliy uslubiy hisoblanadi.
+Kirish
+Mehnat gigiyenasi shifokorining ishi faqat korxonaga chiqib o'lchov o'tkazishdan iborat emas. Chiqishdan oldin reja tuziladi, chiqqandan keyin natija tahlil qilinadi, laboratoriya ishi boshqariladi, boshqa xodimlarning malakasi oshiriladi. Bu ishlarning hammasi tashkiliy-uslubiy ishlar deb ataladi va ular shifokor faoliyatining asosiy qismlaridan biri hisoblanadi [1].
+Ushbu mavzuda shifokor ishining uch guruhi, tashkiliy-uslubiy ishlarning tarkibi, rejalashtirish tartibi, laboratoriya va tarmoq bilan aloqa, malaka oshirish, hisobot va statistik ishlar hamda bu ishlarda qo'llaniladigan usullar ketma-ket ko'rib chiqiladi.
+Shifokor ishining uch guruhi
+Mehnat gigiyenasi shifokori faoliyati davomida uch guruh ish bilan shug'ullanadi: tashkiliy-uslubiy ishlar, ogohlantiruvchi sanitariya nazorati va joriy sanitariya nazorati. Birinchi guruh boshqaruv va uslubiy xarakterga ega, ikkinchi va uchinchi guruh esa obyektlar ustidan bevosita nazoratni o'z ichiga oladi [1].
+Bu bo'linish ishni to'g'ri tushunish uchun muhim. Masalan, yangi qurilayotgan sexni ko'rib chiqish ogohlantiruvchi nazoratga, ishlab turgan korxonadagi shovqinni o'lchash joriy nazoratga, yillik reja tuzish esa tashkiliy-uslubiy ishlarga tegishli [1].
+Tashkiliy-uslubiy ishlarning tarkibi
+Tashkiliy-uslubiy ishlar rejalashtirishni (yillik, yarim yillik va choraklik), o'z faoliyatini tahlil qilishni, sanitariya laboratoriyasi ishini boshqarish va nazorat qilishni hamda ishlab chiqarish obyektlarining tarmoq laboratoriyalari va tarmoq sanitariya markazlari bilan aloqani yuritishni o'z ichiga oladi [1].
+Bundan tashqari, ishlab chiqarish korxonalarida nazorat faoliyati bilan shug'ullanayotgan barcha xodimlarning malakasini oshirish, ularni davlat sanitariya nazorati bo'yicha yangi qonunchilik hujjatlari hamda standartlashtirish idoralarining yangi uslubiy hujjatlari bilan tanishtirish, ilmiy-ishlab chiqarish seminarlarini tashkil qilish va yangi hisobot hujjatlarini tushuntirish ham shu guruhga kiradi [1].
+Rejalashtirish
+Rejalashtirish tashkiliy-uslubiy ishlarning birinchi bosqichi hisoblanadi. Yillik reja tuzishda uning asosiy bo'limlari va yozma qismi tayyorlanadi, tashkiliy tadbirlar va kadrlar bilan ishlash, aholi kasallanishining oldini olish va kamaytirishga qaratilgan tadbirlar hamda umumsanitariya sog'lomlashtirish tadbirlari rejalashtiriladi [1].
+Rejalashtirish obyektlar ro'yxatiga tayanadi. Hududda qancha ishlab chiqarish obyekti borligi hokimiyatning ishlab chiqarish bo'limidan olinadi, davlat sanitariya nazorati o'tkaziladigan obyektlar ro'yxati esa har yili noyabr oyida qayta tuziladi va tasdiqlanadi, chunki keyingi yil shtatlarini rejalashtirish uchun kerak. Tarmoq sanitariya markazlari nazorat qiladigan obyektlar bu ro'yxatga kiritilmaydi [1].
+Laboratoriya va tarmoq bilan aloqa
+Shifokorning tashkiliy ishlaridan yana biri sanitariya laboratoriyasi faoliyatini boshqarish va nazorat qilishdir. Laboratoriya o'lchovni bajaradi, shifokor esa qaysi omil, qaysi nuqtada, qanday asbob bilan o'lchanishini belgilaydi va natijani baholaydi [1, 2].
+Ishlab chiqarish obyektlarining tarmoq laboratoriyalari va tarmoq sanitariya markazlari bilan aloqa ham tashkiliy ish hisoblanadi. Bu aloqa o'lchov natijalari almashinuvini, ko'rsatmalar bajarilishini birgalikda nazorat qilishni va ma'lumotlarni muvofiqlashtirishni ta'minlaydi [1].
+Malaka oshirish va uslubiy yordam
+Hududiy markaz quyi bo'g'inlarga tashkiliy, uslubiy va amaliy yordam beradi: viloyat, Toshkent shahri va Qoraqalpog'iston markazlari shahar va tuman sanitariya-epidemiologiya markazlariga atrof-muhitni sog'lomlashtirish hamda kasalliklarning oldini olishga qaratilgan tadbirlarni o'tkazishda yordam ko'rsatadi [1].
+Shuningdek, Mudofaa vazirligi, Ichki ishlar vazirligi, Milliy xavfsizlik xizmati, temir yo'l va boshqa idoralarning sanitariya-epidemiologiya xizmatiga uslubiy rahbarlik qilinadi va ularning ish faoliyati ustidan nazorat ta'minlanadi. Mehnat gigiyenasi bo'linmasi o'z vakolatiga kirgan masalalar bo'yicha uslubiy materiallar ishlab chiqish, konferensiya va seminarlar o'tkazish huquqiga ham ega [1, 3].
+Hisobot va statistik ishlar
+Statistik ma'lumotlarni yuritish, to'plash va tahlil qilishga uslubiy rahbarlik qilish ham shu guruhga yaqin. Bo'linma zararli va noqulay sharoitda ishlayotgan xodimlar to'g'risidagi ma'lumotlarni yuritadi, tibbiy ko'rik natijalarini tahlil qiladi va hisobotini olib boradi [3].
+Shuningdek, kasb kasalliklari va kasbiy faoliyatga bog'liq kasalliklar hisobotini, qishloq xo'jaligida ishlatiladigan zaharli ximikatlar bo'yicha hisobotni yuritadi hamda statistik ma'lumotlarni to'plab, umumlashtirib, tahlil qiladi va belgilangan muddatlarda yuqori turuvchi xizmatga taqdim etadi [3].
+Tashkiliy-uslubiy ishlarda qo'llaniladigan usullar
+Shifokor ishda to'rt usuldan foydalanadi. Sanitar-gigiyenik usulda nazorat ostidagi obyektlar kuzatiladi, ish faoliyatining xronometraji o'tkaziladi, xavfli va zararli omillar darajasi laboratoriyada aniqlanadi. Fiziologik usulda organizmning organ va tizimlari funksional holatining ish davomidagi o'zgarishi kuzatiladi, ish qobiliyati aniqlanadi, ish og'irligi va tig'izligi baholanadi [1].
+Tajriba usulida kimyoviy zaharli moddalar darajasi laboratoriya hayvonlarida tajriba o'tkazib aniqlanadi va ruxsat etiladigan miqdorlar belgilanadi. Statistik usulda nazorat ishlari umumlashtiriladi va tahlil qilinadi, umumiy va kasb kasalliklari bo'yicha ma'lumot yig'iladi [1].
+Tashkiliy-uslubiy ishning asosiy maqsadlari
+Tashkiliy-uslubiy ishlarni olib borishda shifokorning asosiy maqsadi uchta: optimal ish sharoitini yaratish, umumiy va kasb bilan bog'liq kasallanishni kamaytirish va ish bajarish qobiliyatini oshirish [1].
+Bu maqsadlar ishning boshqa guruhlaridan farq qilmaydi, ammo tashkiliy-uslubiy ish ularga bevosita emas, boshqaruv orqali erishadi: reja belgilaydi, laboratoriya o'lchaydi, malaka oshirish xodimlarni tayyorlaydi, hisobot esa natijani ko'rsatadi [1].
+Boshqa ishlardan farqi
+Tashkiliy-uslubiy ish sifatida rejalashtirish, hisobot yozish va dalolatnoma tuzish hisoblanadi, ya'ni obyektda o'lchov o'tkazish yoki ko'rsatma bajarilishini tekshirish emas. Chunki o'lchov va ko'rsatma ijrosini tekshirish nazorat ishiga, ya'ni ogohlantiruvchi yoki joriy nazoratga tegishli, tashkiliy-uslubiy ish esa shu nazoratni tayyorlaydi va umumlashtiradi [1].
+Shu sababli «qaysi ishlar tashkiliy-uslubiy hisoblanadi» degan masala yechilganda, ishning boshqarish, rejalashtirish, hisobot va hujjatlashtirish xarakteriga ega ekanligiga e'tibor beriladi. Nazorat ishlari bilan chalkashtirmaslik muhim [1].
+Amaliy ahamiyati
+Tashkiliy-uslubiy ishlarni to'g'ri bajarish shifokorning butun faoliyati sifatini belgilaydi. Reja bo'lmasa, tekshiruvlar tartibsiz o'tadi, hisobot bo'lmasa, natija ko'rinmaydi, malaka oshirilmasa, xodimlar yangi talablarni bilmaydi [1, 3].
+Shuning uchun bu ish «qog'oz ishi» emas: u nazorat samaradorligini ta'minlaydigan poydevor hisoblanadi. Reja asosida obyektlar tizimli tekshiriladi, hisobot asosida eng muammoli sohalar aniqlanadi, uslubiy yordam esa pastki bo'g'inlarda ish sifatini bir xil saqlaydi [1, 3].
+Xulosa
+Tashkiliy-uslubiy ishlarga rejalashtirish, faoliyatni tahlil qilish, laboratoriya ishini boshqarish va tarmoq tuzilmalari bilan aloqa, malaka oshirish va seminarlar, uslubiy yordam hamda hisobot va statistik ma'lumotlarni yuritish kiradi. Ular shifokor ishining asosiy qismlaridan biri bo'lib, optimal ish sharoitini yaratish, kasallanishni kamaytirish va ish qobiliyatini oshirishga xizmat qiladi [1, 3].
+Foydalanilgan adabiyotlar
+[1] Mehnat gigiyenasi. Majmua. 2017. Kutubxona ID 2322.
+[2] Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. (kutubxona ID 1309).
+[3] O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmatining 2021-yil 5-fevraldagi 20-son buyrug'iga 32-ilova: Hududiy boshqarmalarning Mehnat gigiyenasi, toksikologiyasi va zaharli ximikatlar gigiyenasi bo'linmalari to'g'risida namunaviy Nizom. 2021 (kutubxona ID 260).

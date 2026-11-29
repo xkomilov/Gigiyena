@@ -1,0 +1,36 @@
+123.Suvdan kimyoviy va bakteriologik tekshirish uchun sinama olish.
+Kirish
+Bitta suv manbasidan kimyoviy va bakteriologik tahlil uchun olinadigan sinamalar bir-biridan farq qiladi: bakteriologik namuna toza va steril bo'lishi, tez ekilishi kerak, kimyoviy namuna esa ko'proq hajmda olinadi va ayrim ko'rsatkichlar uchun avval tayyorlanadi. Ikkala tahlil ham bir sanitariya tekshiruvining bo'laklari bo'lib, ularning natijasi birgalikda baholanadi [2, 1].
+Ushbu mavzuda umumiy sinama olish qoidalari, bakteriologik sinamaning xususiyatlari, kimyoviy sinamaning xususiyatlari, ularning tahlilgacha tayyorlanishi va natijalarni solishtirish ketma-ket ko'rib chiqiladi.
+Umumiy qoidalar
+Sinama olishdan oldin suv manbasi ko'zdan kechiriladi: quduqning joylashuvi va tuzilishi, suv qatlami balandligi, og'zi yopiq yoki ochiqligi, atrofdagi ifloslantiruvchi manbalargacha masofa. Natijalar dalolatnomaga yoziladi va sinama olinadi [2].
+Markazlashtirilgan tizimda suv olish inshootlari, toza suv rezervuarlari, taqsimlash tarmog'iga chiqishdan oldingi nuqta, berk ko'chalar va tarmoqning eng baland uchastkalaridan namuna olinadi. Namunalarni tanlash, konservatsiyalash, saqlash va tashish amaldagi standartlarga muvofiq o'tkaziladi [1].
+Bakteriologik tahlil uchun sinama
+Bakteriologik tahlilda asosiy ko'rsatkichlar umumiy mikroblar soni (1 cm³ suvdagi mikroblar) va koli-indeks (1 dm³ suvdagi ichak tayoqchasi guruhi bakteriyalari) hisoblanadi. Bu ko'rsatkichlar uchun sinama steril idishga olinadi [1, 2].
+Laboratoriya tomonidan tayyorlanadigan asboblar sterillangan bo'ladi: alangada kuydirilgan flakon, steril pipetka, Petri idishi. Sinama olingan kuni suv oziqa muhitiga ekiladi: umumiy mikroblar soni uchun agarga, koli-indeks uchun glyukozali muhitga [2].
+Umumiy mikroblar sonini aniqlashda steril pipetka bilan 1 ml suv olinib Petri idishiga quyiladi, ustiga 10–12 ml eritilgan va 45°C gacha sovitilgan agar qo'shiladi, aralashtiriladi va qotgach idish teskari qilinib termostatda 37°C da 24 soat ushlanadi. So'ng koloniyalar sanaladi: ko'p bo'lsa idish 4, 8 yoki 16 sektorga bo'linadi va olingan son mos ravishda ko'paytiriladi [2].
+Koli-titr va koli-indeksni aniqlash uchun ekish
+Koli-titr va koli-indeks uchun suvning 100, 10, 1 va 0,1 ml hajmlari glyukoza-peptonli muhitga ekiladi: 100 ml suv ikki hissa konsentratsiyali muhit solingan flakonga, 10 ml va 1 ml hajmlar probirkalarga, 0,1 ml esa suvni 1:10 suyultirib ekiladi. Ekmalar 37°C da 24 soat ushlanadi [2].
+Loyqalanish va gaz hosil bo'lishi ichak tayoqchasi borligidan dalolat beradi. Bunday namunalar Endo muhitiga ekiladi, 16–18 soatdan keyin to'q qizil metallsimon koloniyalar o'sishi, Gram bo'yog'ida gramnegativ tayoqchalar topilishi va oksidaza testi salbiy bo'lishi ichak tayoqchasini tasdiqlaydi [2].
+Kimyoviy tahlil uchun sinama
+Kimyoviy tahlil uchun suv ko'proq hajmda olinadi va tegishli ko'rsatkich uchun maxsus tayyorlanadi. Masalan, azot-ammiak, nitrit va nitratlarning miqdorini aniqlashdan oldin suv koagulyatsiya qilinadi: 500 ml li kolbaga 300–400 ml suv solinib, 1 ml 1 foizli soda va 1 ml 5 foizli alyuminiy sulfat qo'shiladi, cho'kma hosil bo'lgach suv filtrlanadi [2].
+Umumiy fizik-kimyoviy nazorat alyuminiy, mishyak, nitrat, nitrit, qo'rg'oshin, ftor, temir, umumiy qattiqlik, marganes, mis, sulfat, quruq qoldiq, xlorid va ruxni aniqlashni o'z ichiga oladi, har bir moddaning aniqlash usuli alohida belgilab qo'yilgan [1].
+Xlorlangan suvdan sinama
+Xlorlangan suvdan bakteriologik sinama olinganda qoldiq xlor mikroblarni tahlil jarayonida ham o'ldirib qo'yishi mumkin. Shu sababli suv xlor bilan 30 daqiqa aloqada bo'lgandan keyin unga 1 foizli tiosulfat eritmasidan 1 ml qo'shiladi va keyin ichak tayoqchasi hamda umumiy mikroblar soni aniqlanadi [2].
+Qoldiq xlorni aniqlash uchun esa 200 ml xlorlangan suv 10 foizli kaliy yodid va xlorid kislota (1:4) bilan aralashtiriladi, ajralgan yod 0,01 N tiosulfat bilan titrlanadi. Demak, bitta suvning ikki xil sinamasi ikki xil maqsadga mo'ljallangan va ularni bir-biri bilan almashtirib bo'lmaydi [2].
+Organoleptik va fizik ko'rsatkichlar uchun namuna
+Hid, ta'm, rang, loyqalik kabi ko'rsatkichlar suv olingan zahoti baholanadi, chunki ular tez o'zgaradi. Hid 150–200 ml li keng og'izli kolbada, kolbaning uchdan ikki qismigacha suv solib, og'zini yopib aylantirib chayqatish orqali aniqlanadi [2].
+Suv ifloslangan bo'lsa, hid avval sovuq, keyin isitilgan holda tekshiriladi. Ta'm aniqlash uchun 15 ml suv og'izda bir necha soniya ushlanadi va yutilmaydi, bu ham 5 balli tizimda baholanadi [2].
+Sinamalar natijasini solishtirish
+Ikki xil tahlil natijasi birga o'qiladi. Masalan, ikki quduq tekshirilganda birinchi quduqda glyukoza-peptonli muhitda loyqalik va gaz hosil bo'lmagani uchun koli-titr 111 dan ko'p deb baholangan, ikkinchi quduqda 100, 10 va 1 ml hajmlarda gaz va loyqalik hosil bo'lib, 0,1 ml da hosil bo'lmagani uchun koli-titr 0,4 ga teng bo'lgan [2].
+Ikkinchi quduq aholi ichak faoliyatini buzilishi bilan bog'liq edi, ya'ni bakteriologik natija sanitariya kuzatuviga mos kelgan. Bunday moslik xulosaning ishonchliligini oshiradi [2].
+Standartga muvofiqlikni baholash
+Ichimlik suvi talabi: umumiy mikroblar soni 1 cm³ da 100 dan, koli-indeks 1 dm³ da 3 dan oshmasligi kerak; esherixiyalar 300 cm³ suvda bo'lmasligi lozim. Kimyoviy ko'rsatkichlar: nitrat 45 mg/dm³, nitrit 3,0, ammiak 2,0, xlorid 250, sulfat 400, temir 0,3, umumiy qattiqlik 7 mg-ekv/dm³ gacha [1].
+Toksikologik belgi bo'yicha me'yorlanadigan bir necha modda bo'lsa, ularning haqiqiy konsentratsiyalari chegaraviy yo'l qo'yiladigan konsentratsiyalarga bo'linib, yig'indisi 1 dan oshmasligi kerak [1].
+Amaliy ahamiyati
+To'g'ri sinama olish shifokorning birinchi mas'uliyati: noto'g'ri idish yoki kech ekilgan namuna natijani buzadi. Bakteriologik va kimyoviy namunalarni bir vaqtda olish ikki natijani bir sharoit uchun bog'lashga imkon beradi [2, 1].
+Xulosa
+Bakteriologik tahlil uchun suv steril idishga olinib, sinama olingan kuni oziqa muhitiga ekiladi (umumiy mikroblar soni, koli-indeks), kimyoviy tahlil uchun esa ko'proq hajmda olinib, ayrim ko'rsatkichlar uchun koagulyatsiya qilinadi. Natijalar standart ko'rsatkichlari bilan solishtirilib, dalolatnomada umumiy xulosa beriladi [2, 1].
+Foydalanilgan adabiyotlar
+[1] O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston standartlar instituti, Toshkent, 2024 (kutubxona ID 1035).
+[2] Iskandarov T.I. tahriri ostida. Kommunal gigiyena fanidan amaliy mashg'ulotlar uchun qo'llanma. Toshkent, 2006 (kutubxona ID 2311).

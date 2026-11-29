@@ -1,0 +1,38 @@
+125.Suvning organoleptik, fizik, kimyoviy xususiyatlarini tekshirish.
+Kirish
+Suv sifatini baholashda uch guruh xususiyat o'rganiladi: organoleptik (odam sezgisi bilan aniqlanadigan), fizik (o'lchanadigan fizik kattaliklar) va kimyoviy (tarkibidagi moddalar). Ular bir-birini to'ldiradi: organoleptik belgi suvda nimadir o'zgarganini tez ko'rsatadi, kimyoviy tahlil esa nima o'zgarganini aniqlaydi [2, 1].
+Ushbu mavzuda har bir guruhning ko'rsatkichlari, ularni aniqlash tartibi, normativ qiymatlari va natijalarni birgalikda baholash ketma-ket ko'rib chiqiladi.
+Organoleptik xususiyatlar
+Organoleptik ko'rsatkichlarga hid, ta'm, rang va loyqalik kiradi. Hid va ta'm besh ballik tizimda baholanadi va ichimlik suvida 2 balldan oshmasligi kerak. Hidni aniqlash uchun 150–200 ml li kolbada suv chayqatilib hidlanadi, ta'm uchun 15 ml suv og'izda bir necha soniya ushlanadi [2, 1].
+Ball tizimi: 0 — hid yo'q; 1 — juda kuchsiz (faqat laboratoriyada seziladi); 2 — kuchsiz; 3 — sezilarli; 4 — o'ta sezilarli, ichishga yaroqsiz; 5 — ichishga imkon bermaydi [2].
+Rang platina-kobalt shkalasi bilan solishtirilib graduslarda ifodalanadi (me'yor 20° gacha), loyqalik esa mg/dm³ da (1,5 gacha) [2, 1].
+Fizik xususiyatlar
+Fizik xususiyatlarga tiniqlik, turg'unlik va vodorod ko'rsatkichi (pH) kiradi. Tiniqlik Snellen silindrida santimetrda o'lchanadi: silindr tubidagi shrift aniq ko'ringuncha suv to'kiladi va qolgan suv ustuni balandligi o'lchanadi [2].
+Tiniqlik 20 sm yoki undan kam bo'lsa, turg'unlik ham baholanadi: suv 24 soat tinch qoldirilib, cho'kma miqdori va xususiyati belgilanadi. pH lakmus qog'ozi, universal indikator yoki potensiometr bilan aniqlanadi va 6–9 oralig'ida bo'lishi kerak [2, 1].
+Kimyoviy xususiyatlar: umumiy tavsif
+Kimyoviy xususiyatlar ikkiga bo'linadi: suvning tabiiy tarkibini ko'rsatuvchilar (ishqoriylik, qattiqlik, minerallanish, xlorid, sulfat) va ifloslanishni ko'rsatuvchilar (oksidlanuvchanlik, azot birikmalari, og'ir metallar, pestitsidlar). Standartda ular toksikologik va organoleptikka ta'sir qiluvchi guruhlarga ajratilgan [1].
+Toksikologik belgi bo'yicha me'yorlangan moddalar: mishyak 0,05, qo'rg'oshin 0,03, nitrat 45, nitrit 3,0, ammiak 2,0, ftor 0,7, simob 0,0005 mg/dm³. Organoleptikka ta'sir qiluvchilar: temir 0,3, marganes 0,1, mis 1,0, rux 3,0, xlorid 250, sulfat 400 mg/dm³, quruq qoldiq 1000 mg/dm³, qattiqlik 7 mg-ekv/dm³ [1].
+Kimyoviy tekshirish usullari
+Ishqoriylik 100 ml suvni metiloranj indikatori bilan 0,1 N xlorid kislota bilan titrlab aniqlanadi. Oksidlanuvchanlik Kubel usulida kaliy permanganat bilan, xloridlar xromat indikatori ishtirokida titrlash bilan, azot-ammiak Nessler reaktivi bilan, nitrit Gris reaktivi bilan, nitrat disulfofenol usuli bilan aniqlanadi [2].
+Miqdoriy azot birikmalarini aniqlash uchun suv koagulyatsiya qilinib filtrlanadi va FEK-M da optik zichlik o'lchanadi. Ichimlik suvining qattiqligi qaynatish yoki kimyoviy usul yordamida kamaytirilishi mumkin, vaqtinchalik qattiqlik qaynatish bilan yo'qoladi, doimiy qattiqlik yo'qolmaydi [2].
+Standartdagi nazorat usullari
+Har bir ko'rsatkich uchun nazorat usuli alohida bor: masalan ta'm, hid, rang va loyqalik uchun GOST 3351, xloridlar uchun GOST 4245, sulfatlar uchun GOST 4389, umumiy qattiqlik uchun GOST 4151, umumiy temir uchun GOST 4011. Pestitsidlar uchun gaz-suyuqlik xromatografiyasi qo'llanadi [1].
+Sezgirlik chegarasi 0,3 ChYQK bo'lsa, xalqaro standartlardagi usullardan foydalanishga ham yo'l qo'yiladi. Bundan tashqari, aniqlashning sodda usuli bo'lmagan kimyoviy ifloslanish gumon qilinganda, infuzoriya yoki dafniyalar uchun toksiklik indeksi bo'yicha biosinov o'tkazish mumkin, u zararsizlantirishdan keyin 50 foizdan oshmasligi kerak [1].
+Me'yordan vaqtincha chetlanish
+Organoleptik xususiyatlarga ta'sir etuvchi ko'rsatkichlar bo'yicha me'yordan vaqtincha chetlanishga ob'ektiv tabiiy sharoit yoki avariya holatida, agar u aholi salomatligiga zarar yetkazmasa, yo'l qo'yiladi. Bu haqda mintaqa aholisiga axborot yetkaziladi. Toshqin va noxush tabiiy hodisalar vaqtida umumiy mikroblar soni va koli-indeks bo'yicha yiliga ko'pi bilan 5 foiz namunada og'ishga yo'l qo'yiladi [1].
+Nazorat turlari
+Tekshiruv hajmi nazorat turiga bog'liq. Qisqartirilgan nazoratga bakteriologik (umumiy mikroblar soni, koli-indeks), organoleptik (hid, ta'm, rang, loyqalik) va oddiy fizik-kimyoviy ko'rsatkichlar (pH) kiradi. Umumiy fizik-kimyoviy nazorat esa alyuminiy, mishyak, nitrat, nitrit, poliakrilamid, qo'rg'oshin, ftor, temir, qattiqlik, marganes, mis, polifosfat, sulfat, quruq qoldiq, xlorid va ruxni aniqlashni o'z ichiga oladi [1].
+Nazoratning har bir turi uchun tahlillar tarkibi va davriyligi suv ta'minoti tashkilotlari tomonidan ishlab chiqiladi va vakolatli tashkilotlar bilan kelishiladi. Ro'yxatga kamida qisqartirilgan va umumiy fizik-kimyoviy nazorat kiritilishi kerak [1].
+Natijalarni birgalikda baholash
+Uch guruh natijalari birga o'qiladi. Masalan, suv tiniq va hidsiz bo'lsa-yu, nitrit va ammiak yuqori bo'lsa, yaqin vaqtdagi organik ifloslanish gumon qilinadi; hid va rang yomon, lekin kimyo normada bo'lsa, tabiiy sabablar (temir, organik gumus) tekshiriladi [2, 1].
+Tiniq suv ham mikroblar saqlashi mumkin, shuning uchun bu uch guruh bakteriologik tahlil bilan to'ldiriladi. Shu sababli natija faqat bitta guruh bo'yicha emas, uchala guruh va bakteriologik ko'rsatkichlar bo'yicha birgalikda yoziladi hamda dalolatnomaga kiritiladi. Suv tekshiruvi bosqichlari ham shunday: bakteriologik ekish, so'ng tiniqlik, rang, hid va pH, keyin azot birikmalari va xloridlar [3, 2].
+Dalolatnoma va xulosa
+Natijalar jadvalga kiritilib, ichimlik suvi me'yorlari bilan solishtiriladi va xulosa yoziladi: suv organoleptik, fizik va kimyoviy jihatdan talabga javob beradimi, yo'qmi, qaysi ko'rsatkichlar oshgan va qanday sanitariya-texnik chora ko'rish kerak. Xulosa suvning iste'molga yaroqliligini belgilaydi [2, 1].
+Amaliy ahamiyati
+Bu tekshiruvlar suv manbasini tezkor baholash, suvni tozalash samarasini kuzatish va aholi shikoyatlarini tekshirish uchun qo'llanadi. Organoleptik va fizik ko'rsatkichlarni o'lchash sodda, kimyoviy tahlil esa aniq sabab va ifloslanish darajasini ko'rsatadi [2].
+Xulosa
+Suvning organoleptik (hid, ta'm, rang, loyqalik), fizik (tiniqlik, turg'unlik, pH) va kimyoviy (ishqoriylik, qattiqlik, oksidlanuvchanlik, xlorid, sulfat, azot birikmalari, zaharli moddalar) xususiyatlari tegishli usullar bilan aniqlanadi va ichimlik suvi talablari bilan solishtirib baholanadi [2, 1].
+Foydalanilgan adabiyotlar
+[1] O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston standartlar instituti, Toshkent, 2024 (kutubxona ID 1035).
+[2] Iskandarov T.I. tahriri ostida. Kommunal gigiyena fanidan amaliy mashg'ulotlar uchun qo'llanma. Toshkent, 2006 (kutubxona ID 2311).
+[3] Shaxsiy va jamiyat gigiyenasi (o'quv-targ'ibot matni). Kutubxona ID 1859.

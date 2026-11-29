@@ -1,0 +1,41 @@
+58.Mehnat gigiyenasida quyida keltirilgan tekshirishlar turkumi.
+Kirish
+Mehnat gigiyenasi ish joyidagi omillarning odamga ta'sirini aniqlaydigan fan bo'lgani uchun uning ishi bitta usul bilan cheklanmaydi. Sanitariya shifokori ish joyiga borib sharoitni ko'zdan kechiradi, havo yoki shovqinni asbob bilan o'lchaydi, xodim organizmining ish paytidagi holatini kuzatadi, zaharli moddaning ta'sirini tajribada sinaydi va kasallanish ko'rsatkichlarini hisoblaydi. Bu to'rt xil usul mehnat gigiyenasi tekshirishlarining asosiy turkumini tashkil etadi [1, 2].
+Ushbu mavzuda tekshirishlarning to'rtta asosiy turi, ularning mazmuni va o'zaro bog'liqligi, tekshirishlar o'tkaziladigan nazorat shakllari hamda natijalarni rasmiylashtirish tartibi ketma-ket ko'rib chiqiladi.
+Tekshirish usullari turkumi
+Mehnat gigiyenasida ishlash usuli sanitar-gigiyenik, laborator, fiziologik, eksperimental va statistik tekshirishlardan iborat. Tekshirishlar turkumini aytganda to'rtta asosiy tur nazarda tutiladi: sanitar-gigiyenik, fiziologik, eksperimental va statistik. Laborator usul esa sanitar-gigiyenik tekshiruvning ichida o'lchov vositasi bo'lib ishlaydi [1].
+Bu usullar bir-birini to'ldiradi. Sanitar-gigiyenik tekshiruv ish joyi sharoitini ko'rsatadi, fiziologik tekshiruv bu sharoit xodim organizmiga qanday ta'sir qilishini ko'rsatadi, eksperimental usul sababni aniqlaydi, statistik usul esa natijani aholi darajasida isbotlaydi [1, 2].
+Sanitar-gigiyenik usul
+Bu usul nazorat qilinayotgan obyektning sanitariya holatini yozib borishga va uni baholashga asoslanadi. Shifokor texnologik jarayonni, xomashyoni, uskunalarni, ish xonasini va sanitariya-texnik qurilmalarni o'rganadi, sexning va ish joyining sanitariya tavsifini tuzadi [2, 3].
+Bu tekshirishning tarkibida ish joyidagi havoni o'rganish, uning fizik xossalari va zararli aralashmalar miqdorini aniqlash ham bor. Shu bilan birga shamollatish, isitish va yoritish kabi sanitariya-texnik qurilmalarning samaradorligi tavsiflanadi va baholanadi [3].
+Laborator va asbob usuli
+Laborator usul tekshirishning o'lchov qismini beradi. Unda laboratoriya va asboblar yordamida omillar miqdori aniqlanadi. Tekshirish turiga qarab kimyoviy, fizik, biologik va fiziologik tekshirish usullaridan foydalaniladi [2].
+Mukammal sanitariya tekshiruvida olinadigan barcha ma'lumot laboratoriya tekshiruvlari va o'lchov asboblari natijalariga asoslanishi shart. Shuning uchun laborator usul sanitar-gigiyenik tekshiruvdan ajralgan holda emas, uning ishonchli asosi sifatida ishlaydi [4].
+Fiziologik usul
+Fiziologik tekshirishlarning maqsadi mehnat jarayonining odam holatiga va ish qobiliyatiga ta'sirini o'rganishdir. Shu ma'lumot asosida ishni yengillashtiradigan va ish qobiliyatini oshiradigan profilaktik tadbirlar tizimi tuziladi hamda ish va dam olishning oqilona rejimi belgilanadi [3].
+Bunday tekshirish ayniqsa yuqori harorat sharoitida og'ir jismoniy ishda, konveyer ishida yoki ish tartibi va ritmi ish qobiliyatiga ta'sir qiladigan hollarda o'tkaziladi. Natija ishning sharoit bilan birga organizmdagi o'zgarishini ko'rsatadi, shuning uchun o'lchov faqat havo yoki shovqin darajasi bilan cheklanmaydi [3].
+Eksperimental usul
+Eksperimental usul ayniqsa kimyoviy zaharlarni o'rganishda kerak bo'ladi. Ishlab chiqarish toksikologiyasining maqsadi organizmga zararli ta'sir qiluvchi omilning oldini olishdir, shuning uchun yangi kimyoviy moddalarning zaharlilik xususiyatlari o'rganiladi va ularni ishlab chiqarish va ishlatishning texnologik jarayonlariga gigiyenik baho beriladi [2].
+Bunday tekshirishning natijasi ruxsat etilgan konsentratsiya va ish kunining davomiyligi kabi choralarni belgilash uchun asos bo'ladi. Har bir yangi kimyoviy modda xalq xo'jaligiga joriy etilishidan avval sanitariya-epidemiologiya xizmati ruxsatnomasidan o'tishi shart. Shu sababli eksperiment faqat olimning ishi emas, amaliy gigiyenaning ham bir qismi [2].
+Statistik usul
+Statistik usul ishlab chiqarish va atrof-muhit omillarining inson organizmiga ta'siri, aholining yashash va xo'jalik sanitariya sharoiti, yuqumli va yuqumsiz kasalliklar hamda demografiya ma'lumotlarini ishlab chiqish va o'rganishga asoslanadi [2].
+Mehnat gigiyenasida bu usul umumiy va kasbiy kasallanishni o'rganishda, kasallanish darajasi va dinamikasini korxona, sex yoki ishchilar guruhlari bo'yicha aniqlashda ishlatiladi. Statistik tahlil dalillar asosida sog'lomlashtirish rejasini tuzishga yordam beradi [3].
+Tekshirishlar o'tkaziladigan nazorat shakllari
+Tekshirishlar sanitariya nazoratining ikki asosiy shaklida qo'llaniladi. Ogohlantiruvchi sanitariya nazorati qurilayotgan, kengaytirilayotgan va qurilgan ishlab chiqarish obyektlari hamda yangi texnologik jarayonlar, texnika, apparatura va kimyoviy moddalarni qo'llash ustidan olib boriladi [1].
+Joriy sanitariya nazorati esa ishlab turgan obyektlar ustidan sanitar norma va qonunlarga amal qilish nazorati bo'lib, sanitar rejali kontrolni va ishlab chiqarish muhitiga zararli va xavfli omillarni miqdoriy baholashni o'z ichiga oladi. Ko'rib turganimizdek, to'rtta usul har ikki shaklda ham qo'llaniladi [1].
+Tekshirish uchun asos bo'ladigan talablar
+Davlat sanitariya nazoratini amalga oshirishda shifokor amaldagi qonunchilikka, sanitariya-gigiyena va epidemiyaga qarshi qoidalar hamda normalarga, davlat va tarmoq standartlariga, texnik shartlarga, qurilish normalari va qoidalariga tayanadi. O'lchangan miqdor aynan shu talablar bilan solishtiriladi [3].
+Bunday solishtirish tekshirishning mohiyatidir: o'lchov o'zi baho emas, baho me'yor bilan taqqoslangandan keyin chiqadi. Shuning uchun to'rt usul ham yakunda bitta savolga, ya'ni ish sharoiti talabga mos yoki mos emasligini aniqlashga xizmat qiladi [3].
+Tekshiruv natijalarini rasmiylashtirish
+Tekshiruv natijalari tekshiruv dalolatnomasi, sanitariya qoidalari buzilganligi to'g'risida protokol, jarima solish haqidagi qaror yoki to'xtatish va ruxsat bermaslik haqidagi qaror ko'rinishida rasmiylashtiriladi. Obyektning sanitariya holati qoniqarsiz bo'lsa, kerakli tadbirlarni o'tkazish talab qilinadi [2].
+Mukammal tekshiruvda esa natijalar qaydnoma, barcha omillarni tekshirish protokollari va reja-topshiriq bilan rasmiylashtiriladi. Shunday qilib, tekshirish usuli qanday bo'lishidan qat'i nazar, natija hujjatda aks etib, keyingi nazoratning asosiga aylanadi [4].
+Amaliy ahamiyati
+To'rt turkumni bilish mutaxassisga vazifaga mos usulni tanlash imkonini beradi. Ish joyida shovqin me'yordan oshgani aniqlansa, sanitar-gigiyenik va laborator usul yetarli bo'ladi, shu shovqin xodimning ish qobiliyatini pasaytirishi isbotlanishi kerak bo'lsa, fiziologik usul qo'shiladi, kasallanish ortgan bo'lsa, statistik usul kerak bo'ladi [1, 3].
+Shuningdek, bu turkum fanning yagona tekshirish tizimi ekanini ko'rsatadi: alohida usul yordamida to'liq xulosa chiqarib bo'lmaydi, shuning uchun gigiyenist bir vaqtning o'zida bir necha usuldan foydalanadi. Bunday yondashuv sog'lomlashtirish choralarini ishonchli asosda belgilashga yordam beradi [3].
+Xulosa
+Mehnat gigiyenasida tekshirishlar turkumi sanitar-gigiyenik, fiziologik, eksperimental va statistik usullardan iborat bo'lib, laborator o'lchovlar ularning asosiy qismini tashkil qiladi. Bu usullar ogohlantiruvchi va joriy sanitariya nazorati doirasida birgalikda qo'llanilib, ish sharoitini, uning organizmga ta'sirini, sababini va aholi darajasidagi natijasini aniqlaydi [1, 2, 3].
+Foydalanilgan adabiyotlar
+[1] Mehnat gigiyenasi. Majmua. 2017. Kutubxona ID 2322.
+[2] Mehnat gigiyenasi. O'quv adabiyoti. 2009. Kutubxona ID 1308.
+[3] Руководство к лабораторным занятиям по гигиене труда / под ред. З.И. Израэльсона. 5-е изд. М.: Медицина, 1981 (kutubxona, id 2336).
+[4] Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. (kutubxona ID 1309).

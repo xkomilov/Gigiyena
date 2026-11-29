@@ -1,0 +1,35 @@
+91.Ichimlik suvidan sinama olish usullari, yo'llanma varaqasini to'ldirish.
+Kirish
+Suv sifati haqidagi xulosa laboratoriyada olinadi, lekin uning to'g'riligi sinama qayerdan, qachon va qanday olinganiga bog'liq. Noto'g'ri nuqtadan olingan yoki noto'g'ri saqlangan namuna eng aniq tahlilni ham ma'nosiz qiladi. Shu sababli ichimlik suvidan sinama olish alohida tartibga solingan va uni rasmiylashtirish yo'llanma yoki kuzatuv xati bilan amalga oshiriladi [1, 2].
+Ushbu mavzuda sinama olish nuqtalari, markazlashtirilgan va mahalliy suv ta'minotida sinama olish tartibi, sinama olishdan oldingi kuzatuv, namunani idishga solish, yo'llanma varaqasini to'ldirish va tahlil turini tanlash ketma-ket ko'rib chiqiladi.
+Sinama olish nuqtalari
+Markazlashtirilgan suv ta'minotida suv namunalari suv olish inshootlaridan, toza suv rezervuarlaridan, bosim bilan suv chiqadigan joylardan, taqsimlash tarmog'iga chiqarilishidan oldin va taqsimlovchi suv quvuri tarmog'idagi nuqtalardan olinadi. Nuqtalar soni sanitariya ko'rsatmalari bo'yicha belgilanadi [1].
+Taqsimlash tarmog'idan namuna berk ko'chalar va tarmoqning eng baland uchastkalaridan, asosiy magistral liniyalardagi ko'cha suv olish tarmoqlaridan olinadi. Chunki suv eng sust oqadigan va eng uzoqda turadigan nuqtalarda sifat pasayishi ehtimoli yuqori bo'ladi [1].
+Namunalarni tanlab olish, konservatsiyalash, saqlash va transportda tashish amaldagi standartlarga muvofiq o'tkaziladi. Suv ta'minoti manbaida ifloslantiruvchi moddalar yo'qligi haqida ishonchli ma'lumot bo'lsa, ayrim moddalarni nazorat ro'yxatidan 1 dan 3 yilgacha muddatga chiqarish mumkin [1].
+Mahalliy suv ta'minotida sinama
+Mahalliy suv ta'minoti manbalari, ya'ni quduq, buloq va kaptajlardan sinama olishda avval manbaning o'zi ko'zdan kechiriladi: quduqning joylashuvi, chuqurligi, suv qatlami balandligi, og'zining yopiqligi, atrofidagi ifloslantiruvchi manbalargacha masofa, aholining sifatga munosabati. Shundan keyin suvdan sinama olinadi va dalolatnoma yoziladi [2].
+Misol sifatida bitta qishloqda ikki quduq tekshirilgan: birinchisining og'zi yopiq, atrofi betonlangan, suvi tiniq; ikkinchisi chorvachilik majmuasidan 250 m uzoqlikda, og'zi ochiq, 15 m masofada chiqindi suv chuquri bor, aholi ta'm yomonligidan shikoyat qilgan va ichak faoliyati buzilish holatlari qayd etilgan. Ikkala quduqdan ham bakteriologik va kimyoviy tekshiruv uchun sinama olingan [2].
+Idish va asboblarni tayyorlash
+Bakteriologik tahlil uchun sterillangan idish va asboblar ishlatiladi. Idish alangada kuydirilgan flakon bo'lishi, suvdan sinama steril pipetka bilan olinishi, Petri idishi qopqog'iga quduqning tartib raqami yozilishi ko'rsatilgan [2].
+Bakteriologik tekshiruv uchun sinama olingan kuni suv oziqa muhitiga ekiladi: umumiy mikroblar soni uchun agarga, koli-indeks uchun glyukozali muhitga. Shu sababli bakteriologik namunalar kechiktirilmasdan laboratoriyaga yetkazilishi kerak [2].
+Yo'llanma va kuzatuv xati
+Sinama bilan birga uning kelib chiqishini aniqlovchi yozuv yuboriladi. Yozuvda sinama olingan manba (quduq tartib raqami), joy va sana ko'rsatiladi, har bir sinama raqamlanadi. Tuproq va havo namunalari uchun ham xuddi shunday kuzatuv xati to'ldirilib, namuna bilan birga laboratoriyaga jo'natiladi [2].
+Yo'llanma varaqasining rasmiy shakli kutubxonadagi o'quv matnlarida to'liq keltirilmagan, shuning uchun uning aniq bandlari bu mavzuda uydirilmadi. Mazkur matnlarda sinama manbasi, raqami va sanasi, tekshiruv maqsadi bayon qilinishi sinama bilan birga yuborilishi kerak bo'lgan asosiy ma'lumotlar sifatida ko'rinadi [2].
+Tahlil turi va nazorat shakllari
+Suv sifatini nazorat qilishda tahlil tarkibiga qarab turlar belgilanadi. Qisqartirilgan nazorat umumiy mikroblar soni va koli-indeksni, organoleptik ko'rsatkichlarni (hid, ta'm, rang, loyqalik) hamda pH kabi oddiy fizik-kimyoviy ko'rsatkichlarni oladi [1].
+Umumiy fizik-kimyoviy nazorat alyuminiy, mishyak, nitrat, nitrit, qo'rg'oshin, ftor, temir, umumiy qattiqlik, marganes, mis, sulfatlar, quruq qoldiq, xloridlar va ruxni aniqlashni o'z ichiga oladi. Bundan tashqari maxsus parazitologik, virusologik, toksikologik va radiatsion nazorat bor [1].
+Dezinfeksiya ustidan nazorat uchun sinama
+Xlor yoki ozon bilan zararsizlantirishni nazorat qilishda qoldiq xlor va qoldiq ozon konsentratsiyasi har soatda kamida bir marta aniqlanadi. Erkin qoldiq xlor toza suv rezervuaridan keyin 0,2–0,5 mg/dm³, bog'langan xlor 0,8–1,2 mg/dm³, qoldiq ozon aralashtirish kamerasidan keyin 0,1–0,3 mg/dm³ bo'lishi kerak [1].
+Erkin xlor bilan suvning aloqa vaqti kamida 30 daqiqa, bog'langan xlor bilan kamida 60 daqiqa bo'lishi kerak, shuning uchun sinama aloqa vaqti o'tgandan keyin olinadi. Laboratoriya amaliyotida xlorlangan suvda qoldiq xlorni aniqlash uchun suv xlor bilan 30 daqiqa aloqada bo'lgach tahlil qilinadi [1, 2].
+Natijani baholash va dalolatnoma
+Barcha tekshiruvlar tugagach, ularning natijasi bo'yicha dalolatnoma tuziladi: unda manba sanitariya holati, kimyoviy va bakteriologik natijalar, xulosa va takliflar yoziladi. Sanitariya-texnik tadbirlar suv sifatiga qarab belgilanadi [2].
+Ichimlik suvining ruxsat etilgan ko'rsatkichlari: umumiy mikroblar soni 1 cm³ da 100 dan oshmasligi, koli-indeks 1 dm³ da 3 dan oshmasligi, hid va ta'm 2 balldan oshmasligi, loyqalik 1,5 mg/dm³ dan, rang 20° dan oshmasligi, pH 6–9 oralig'ida bo'lishi kerak [1].
+Natija chegaradan oshgan bo'lsa, qayta namuna olinadi: koli-indeks 3 dan ko'p bo'lganda o'sgan koloniyalar orasida esherixiyalar ham tekshiriladi, koli-indeks 20 dan ko'p bo'lsa esherixiyalar aniqlanishidan qat'i nazar takroriy suv namunalari olinadi, yangi najasli ifloslanish aniqlanganda ham takroriy namuna olinadi [1].
+Amaliy ahamiyati
+Sinama olish qoidalariga rioya qilish tahlil natijasining ishonchliligini belgilaydi. Shifokor sinama olishdan oldin manbani ko'zdan kechiradi, nuqtalarni mantiqan tanlaydi (tarmoqning eng chekka nuqtalari), idish steril ekanini tekshiradi va kuzatuv xatini to'liq to'ldiradi [1, 2].
+Yaxshi to'ldirilgan yo'llanma laboratoriya xodimiga natijani to'g'ri talqin qilish imkonini beradi, keyinchalik esa dalolatnoma va nazorat qarori uchun asos bo'ladi [2].
+Xulosa
+Ichimlik suvidan sinama manbaga qarab (suv olish inshooti, rezervuar, tarmoqning berk va baland nuqtalari, quduq) steril idish va asboblar bilan olinadi, raqamlanadi, kuzatuv xati bilan laboratoriyaga yetkaziladi va bakteriologik tekshiruv sinama olingan kuni boshlanadi. Tahlil turi (qisqartirilgan yoki umumiy nazorat) va natijani baholash standart ko'rsatkichlariga asoslanadi [1, 2].
+Foydalanilgan adabiyotlar
+[1] O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston standartlar instituti, Toshkent, 2024 (kutubxona ID 1035).
+[2] Iskandarov T.I. tahriri ostida. Kommunal gigiyena fanidan amaliy mashg'ulotlar uchun qo'llanma. Toshkent, 2006 (kutubxona ID 2311).

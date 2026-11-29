@@ -1,0 +1,42 @@
+68.Past havo xarakati tezligi qaysi asboblarda o'lchanadi.
+Kirish
+Xonada havo deyarli turg'un bo'lganda, odam uni his qilmaydi, ammo sanitariya shifokori uchun bu holat ham o'lchanadigan kattalik hisoblanadi. Havo harakatining kichik tezliklari, ya'ni 0,3 m/s dan past qiymatlari aynan ish xonalarida ko'p uchraydi, ularni oddiy parrakli asbob aniq o'lchay olmaydi, shuning uchun alohida asboblar qo'llaniladi [1].
+Ushbu mavzuda havo harakatining gigiyenik ahamiyati, uning normativ qiymatlari, past tezliklarni o'lchash uchun qo'llaniladigan asboblar, kataterometriya tartibi va o'lchash talablari ketma-ket ko'rib chiqiladi.
+Havo harakatining gigiyenik ahamiyati
+Havo harakati tezligi havo qatlamlari orasidagi haroratdagi farqqa bog'liq bo'lib, m/s da o'lchanadi. U mikroiqlimning to'rt ko'rsatkichidan biri: havo harorati, nisbiy namligi, havo harakati tezligi va issiqlik nurlanishi [2, 1].
+Harakatlanayotgan havo tana yuzasidan issiqlikni olib ketadi, ya'ni konveksiya yo'li bilan issiqlik chiqishini kuchaytiradi. Shu sababli havo harakati qulay haroratda ham odam his-tuyg'usiga ta'sir qiladi, shamol kuchayganda sovuqroq, havo turg'un bo'lganda esa bo'g'iqroq seziladi [2].
+Havo harakatining normativ darajasi
+Past tezliklar odatda sovuq davrda va yengil ishlarda normativ bo'ladi. Yilning sovuq davrida optimal sharoitda havo harakati tezligi yengil Ia va Ib ishda 0,1 m/s dan, o'rtacha IIa va IIb ishda 0,2 m/s dan, og'ir III ishda 0,3 m/s dan oshmasligi kerak. Ruxsat etilgan tezlik yengil Ia ishda 0,1 m/s, Ib ishda 0,2, IIa ishda 0,3, IIb ishda 0,4 va III ishda 0,5 m/s dan oshmaydi [1].
+Yilning issiq davrida esa tezlik chegarasi kengroq: ruxsat etilgan ko'rsatkichlar 0,3 dan 0,7 m/s gacha. Shunday qilib, normativ yengil ishda o'ta past tezlikni talab qiladi, ya'ni ish joyida deyarli turg'un havo bo'lishi kerak, shuning uchun uni o'lchash uchun yuqori sezgirlikdagi asbob zarur [1].
+Past tezlikni o'lchash asboblari
+Havo harakatining kichik miqdordagi, ya'ni 0,3 m/s dan kam tezliklari, ayniqsa turli yo'nalishdagi oqimlar mavjud bo'lganda elektroanemometrlar hamda silindrsimon yoki sharsimon katatermometrlar bilan o'lchanadi. Parrakli (rotatsion) anemometrlar esa kattaroq tezliklar uchun qo'llaniladi [1].
+Shunday qilib, past havo harakati tezligi elektroanemometrlar va katatermometrlar (silindrsimon yoki sharsimon) bilan o'lchanadi. Standart aynan yo'nalishi turlicha bo'lgan sust oqimlarda shu asboblardan foydalanishni talab qiladi [1].
+Katatermometr bilan o'lchash
+Katatermometr ichida spirt solingan shisha asbob bo'lib, uning ishlashi havoning sovitish qobiliyatiga asoslangan. Tartib quyidagicha: katatermometr rezervuari qaynoq suvga solinadi va spirt yuqori rezervuarning yarmigacha ko'tarilguncha kutiladi [2].
+Keyin asbob suvdan olinib, quritiladi va tekshiriladigan joyda shtativga osiladi. Spirt soviyotganda uning 38 dan 35°C gacha tushish vaqti (sekund) belgilanadi. Bu vaqt asbob doimiysiga bo'linib, havoning sovitish xususiyati hisoblanadi, shundan keyin formula orqali havo tezligi (m/s) topiladi [2].
+Demak, katatermometr havo tezligini bevosita emas, uning sovitish ta'siri orqali aniqlaydi. Havo tezroq harakatlansa, asbob tezroq soviydi, havo turg'un bo'lsa sekinroq soviydi, shuning uchun u sust oqimlarni sezadi [2].
+O'lchash joyi va balandligi
+Havo harakati tezligi o'tirib bajariladigan ishda poldan 1,0 m balandlikda, tik turib bajariladigan ishda 1,5 m balandlikda o'lchanadi. Bundan tashqari tadqiqot maqsadida ishchi hududning tikligi bo'yicha 0,1; 1,0 va 1,7 m balandliklarda ham o'lchanadi va ularning har biri normativ talabga mos kelishi kerak [1].
+O'lchash mahalliy issiqlik yoki namlik manbalaridan eng yaqin va eng uzoq masofada, doimiy va doimiy bo'lmagan ish joylarida o'tkaziladi. Xona maydoni 100 m² gacha bo'lsa, kamida 4 uchastkada, 101–400 m² bo'lsa 8 uchastkada o'lchash o'tkaziladi [1].
+Asbobga qo'yiladigan talablar
+Havo harakati tezligini o'lchash oralig'i 0 dan 0,5 m/s gacha bo'lganda ruxsat etilgan xatolik ±0,05 m/s, 0,5 m/s dan yuqorida ±0,1 m/s. Bu talab past tezliklarda asbob aniqligi yuqori bo'lishini bildiradi, chunki normativ farq ham o'ndan bir m/s darajasida [1].
+Asboblar davlat tekshiruvidan o'tgan va kalibrlangan bo'lishi kerak. O'lchov natijasi 1-jadvalda belgilangan tezlik chegarasi bilan solishtirilib, mikroiqlimning boshqa ko'rsatkichlari bilan birga baholanadi [1].
+Natijani rasmiylashtirish
+Olingan natijalar bayonnomaga yoziladi, so'ng sanitariya talablaridan kerakli gigiyenik me'yor yozib olinib, o'lchangan qiymat bilan solishtiriladi. Hamma mikroiqlim parametrlari normativ chegarada bo'lsa, gigiyenik talab bajarilgan hisoblanadi [2, 1].
+Agar tezlik normadan past yoki yuqori bo'lsa, shifokor sababini aniqlaydi (shamollatish yetarli emas yoki aksincha, qoralama) va sog'lomlashtirish chorasini belgilaydi. O'lchovning asosiy maqsadi ham shu: tezlikning o'zi emas, uning organizm issiqlik holatiga ta'siri baholanadi [2].
+Ish toifalari va ish joyi tushunchalari
+Normativlar ish toifasiga qarab farqlanadi, toifa esa organizmning umumiy energiya sarfiga ko'ra belgilanadi. Yengil ishlar (I toifa) soatiga 120 kkal gacha (Ia, o'tirib bajariladigan ish) va 120–150 kkal (Ib, o'tirib, tik turib yoki yurib, biroz jismoniy zo'riqish bilan) bo'lgan faoliyatni qamrab oladi [1].
+O'rtacha og'irlikdagi ishlar (II toifa) soatiga 150–200 kkal (IIa, yurib bajariladigan va 1 kg gacha buyum ko'chiriladigan ishlar) va 200–250 kkal (IIb, 10 kg gacha yuk tashish bilan) energiya sarfi bilan tavsiflanadi. Og'ir ishlar (III toifa) soatiga 250 kkal dan ortiq bo'lib, doimiy ravishda 10 kg dan ortiq yuk ko'chirishni o'z ichiga oladi [1].
+Ish joyi ham ikki turga bo'linadi. Doimiy ish joyi — xodim ish vaqtining 50 foizdan ortig'ida yoki uzluksiz 2 soatdan ortiq bo'ladigan joy, doimiy bo'lmagan ish joyi esa bundan kam vaqt bo'ladigan joy. Ishchi hudud pol yoki maydoncha sathidan 2 m balandlikkacha bo'lgan bo'shliqdir [1].
+O'lchashga tayyorgarlik va bosqichlar
+Mikroiqlimga gigiyenik baho berish bosqichma-bosqich olib boriladi. Avval texnologik jarayon o'rganiladi: havo holatiga ta'sir etuvchi omillar va ularning manbalari, issiqlik nurlanishi manbalari hamda mavjud sog'lomlashtirish choralari aniqlanadi. So'ng ish xonalarining eskizi chizilib, tekshiruv o'tkaziladigan nuqtalar belgilanadi [2].
+Shundan keyin asboblar yordamida o'lchov o'tkaziladi, natijalar amaldagi talablarga solishtirib baholanadi va talabga javob bermaydigan sharoitni yaxshilash choralari ishlab chiqiladi. Bu bosqichlarni mehnat gigiyenasi shifokori olib boradi, o'lchovning o'zini esa sanitariya-gigiyena laboratoriyasi xodimlari bajaradi [2].
+Shifokor laboratoriyaga talabnoma beradi va unda tadqiqot qachon, qayerda va qanday sharoitda o'tkazilishi ko'rsatiladi. Markazda laboratoriya bo'lmasa, o'lchovni mehnat gigiyenasi bo'limi xodimlari bajaradi, shuningdek yirik korxonalar qoshidagi maxsus laboratoriyalardan ham foydalanish mumkin [2].
+Amaliy ahamiyati
+Past havo tezligini to'g'ri o'lchash yopiq, kam shamollatiladigan xonalarda (ofis, laboratoriya, nozik montaj ishlari) ayniqsa muhim. Bunday joyda tezlik 0,3 m/s dan past bo'lgani uchun standart katatermometr yoki elektroanemometrdan foydalanishni belgilaydi [1].
+Natijada shifokor ish joyidagi havo almashinuvi yetarli yoki yetarli emasligini baholay oladi va shamollatish tizimini yaxshilash bo'yicha asoslangan xulosa beradi [1, 2].
+Xulosa
+Havo harakatining past tezliklari, ya'ni 0,3 m/s dan kam qiymatlari elektroanemometrlar hamda silindrsimon yoki sharsimon katatermometrlar bilan o'lchanadi. Katatermometr havoning sovitish ta'siri orqali tezlikni aniqlaydi, o'lchash ish joyida 1,0 yoki 1,5 m balandlikda, ±0,05 m/s aniqlikda o'tkaziladi va natija normativ chegara bilan solishtiriladi [1, 2].
+Foydalanilgan adabiyotlar
+[1] Sanitariya qoidalari va me'yorlari: SanQvaN № 0324-16 Ishlab chiqarish xonalari mikroiqlimini sanitar-gigiyenik normativlari. 2016. Kutubxona (xayrullokomilov.uz/kutubxona), ID 648; holati: kuchda.
+[2] Mehnat gigiyenasi. Majmua. 2017. Kutubxona ID 2322.

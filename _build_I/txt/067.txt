@@ -1,0 +1,38 @@
+67.Monitor bilan ko'z orasidagi minimal masofa qancha.
+Kirish
+Kompyuter bilan ishlaydigan odam kuniga bir necha soat ekranga tikilib o'tiradi, shuning uchun ko'z va ekran orasidagi masofa uning ko'rish a'zosi uchun eng muhim ish sharti hisoblanadi. Kompyuter bilan ishlaganda ko'rish analizatori zo'riqadi, shuningdek monitor nurlanishi ham ta'sir qiladi, shu sababli ekran ko'z uchun maqbul masofada joylashishi kerak [1].
+Ushbu mavzuda minimal va optimal masofa, ularning asoslanishi, monitor atrofidagi qo'shimcha masofalar, yoritilganlik va ish joyi jihozlari, ko'z uchun mashqlar hamda masofaga rioya qilinishini nazorat qilish ketma-ket ko'rib chiqiladi.
+Minimal va optimal masofa
+Video monitor (displey) ekrani ishlovchi ko'zi uchun optimal masofada joylashishi kerak, lekin 500 mm dan yaqin bo'lmasligi shart. Demak, minimal masofa 500 mm, ya'ni 50 sm. Optimal masofa esa 600–700 mm [1].
+Ko'rsatkichlarning farqi muhim. Minimal masofa 50 sm dan yaqinda ishlashga yo'l qo'yilmaydi, 60–70 sm esa ko'z uchun eng qulay masofa hisoblanadi, shuning uchun ish joyi imkon qadar shu oraliqda tashkil etiladi [1].
+Nima uchun aynan 50 sm
+Bu masofa nurlanish bilan ham bog'liq. Monitor yuzasidan 50 sm masofada elektromagnit maydon kuchlanganligi cheklanadi: 5 Gts–2 kGts diapazonida elektr tashkil etuvchisi 25 V/m dan, 2–400 kGts diapazonida 2,5 V/m dan oshmasligi kerak, magnit tashkil etuvchisi esa 5–400 Gts da 5 A/m dan oshmasligi lozim [1].
+Shu sababli 50 sm masofa ham ko'z uchun, ham nurlanishdan himoya uchun kamida zarur chegara hisoblanadi. Normativ talablar monitor yuzasidan aynan shu masofada o'lchanadi [1].
+Boshqa odamlar uchun masofa
+Monitorning orqa va yon yuzasidan ham nurlanish chiqadi. Shuning uchun ish joylarining joylashuvi xodimlar va begona shaxslarning monitorning orqa yoki yon yuzasiga 500 mm dan yaqin bo'lishini istisno qilishi kerak [1].
+Kompyuterli stollar quyidagicha joylashtiriladi: bitta displeyning orqa yuzasi bilan boshqasining ekrani orasi kamida 2 m, qo'shni ish joylari displeylarining yon yuzalari orasi kamida 1,2 m bo'lishi lozim. Stollar orasiga maxsus himoya ekranlari o'rnatilishi mumkin [1].
+Ish joyi tuzilishi va mebel
+Masofani saqlash uchun mebel moslashuvchan bo'lishi kerak. Ish stoli va stul ko'tariladigan-aylanadigan hamda egilish burchagi bo'yicha sozlanadigan va qotiriladigan bo'lib, har bir xodim o'z ish holatini tanlay olishi lozim. Stul o'rindig'i va suyanchig'i yarim yumshoq, sirpanmaydigan, antistatik qoplamali bo'ladi [1].
+Kompyuter xonasida bir ish joyiga kamida 6,0 m² maydon va kamida 20,0 m³ hajm to'g'ri keladi. Monitor ish stolida yon devorlar yaqinida boshqa uskuna turmasligi kerak, chunki yon devordan ham nurlanish chiqadi [1].
+Yoritilganlik va ekran yaqinidagi sharoit
+Tabiiy yorug'lik yon tomondan, asosan chap tomondan tushishi kerak. Ish joyi ekranlari bir-biriga qarama-qarshi qo'yilmaydi, chunki yorug'lik oqimlari bir-birini aks ettiradi, aks holda stollar orasiga to'siq qo'yiladi [1].
+Shaxsiy kompyuter bilan ishlar asosan III razryadli ko'rish ishlariga kiradi: kombinatsiyalashgan yoritishda yoritilganlik 400–2000 lk, umumiy yoritishda 200–500 lk bo'lishi kerak. Ekranda yorug' qiyofa aksi bo'lmasligi uchun foydalanuvchiga och rangli kiyimda ishlamaslik kerak. Bu talablar masofani to'g'ri tanlashni to'ldiradi: yaxshi yoritilmagan joyda ko'z ekranga yaqinlashadi [1].
+Himoya vositalari
+Elektr va elektrostatik maydonlarni kamaytirish uchun maxsus himoya ekran filtrlaridan foydalaniladi. Filtr displey ekraniga zich o'rnatilishi va ishonchli erga ulanishi, har kuni ekran bilan birga changdan tozalanishi kerak. Elektrostatik maydon kuchlanganligi 20 kV/m dan oshmasligi lozim [1].
+Elektromagnit maydon darajasi yilda kamida bir marta, shuningdek ta'mirdan keyin va yangi ish joyi ochilganda nazorat qilinadi. Rentgen nurlanishi quvvati ekran yuzasida va undan 10 sm masofada 1 mkSv/soat dan oshmasligi kerak [1].
+Ko'z uchun mashqlar
+Ko'rish zo'riqishini kamaytirish uchun ko'z gimnastikasi mashqlari belgilangan. Masalan, ko'zni qattiq yumib, 1–4 gacha sanagach ochish va 1–6 gacha sanab uzoqqa qarash, burun ustiga qarab 1–4 sanagach uzoqqa qarash, ko'zni diagonal bo'ylab tez ko'chirish, ko'z bilan yuqori–o'ng–pastga–chap bo'yicha aylana harakatlar qilish [1].
+Mashqlardan yana biri 30 sm gacha masofadagi buyumga qarab 1–4 gacha sanash, so'ng uzoqqa qarashdir. Bu usul ko'zning yaqin va uzoq ko'rish o'rtasida o'tishini mashq qildiradi. 6 variantdan istalgan 3 tasi bajariladi, har biri 4–5 marta takrorlanadi [1].
+Ish vaqti bilan bog'liqligi
+Masofaga rioya qilish ish rejimi bilan birga ishlaydi. Kompyuterda tanaffussiz uzluksiz ishlash 2 soatdan oshmasligi kerak, kompyuterda ishlashning umumiy davomiyligi esa 4 soatdan oshmaydi. Ish boshlanganidan 2 soat o'tgach 15 daqiqalik tanaffus belgilanadi, tushlikdan keyin har bir soatdan keyin [1].
+Bunday tartib ko'zga dam berish imkonini beradi: tanaffusda ko'z uzoqqa qaraydi va mashqlar bajariladi. Shunday qilib, to'g'ri masofa va to'g'ri ish rejimi birgalikda ko'rish zo'riqishini kamaytiradi [1].
+Masofaga rioya qilinishini nazorat qilish
+Ish joyini ishga tushirishda maxsus komissiya sanitariya talablariga muvofiqligini tekshiradi. Komissiyaga muassasa rahbari yoki bosh muhandis boshchilik qiladi, tarkibiga bo'linma boshlig'i, bosh energetik, xavfsizlik texnikasi muhandisi va hududiy mehnat gigiyenasi shifokori kiradi [1].
+Qabul qilish dalolatnomasiga shovqin, elektromagnit nurlanish, mikroiqlim va yoritilganlik tadqiqot bayonnomalari ilova qilinadi. Masofa va joylashuv esa ish joyi rejasi bo'yicha baholanadi. Javobgarlik tashkilot ma'muriyatiga yuklangan [1].
+Amaliy ahamiyati
+Shifokor ish joyini tekshirganda masofani oddiy chizg'ich bilan o'lchaydi: xodim ish holatida ko'zdan ekrangacha masofa 50 sm dan kam bo'lmasligi kerak va 60–70 sm bo'lishi maqbul. Shuningdek, ekran yuqori qirrasi, yoritilganlik va stul sozlanishi tekshiriladi [1].
+Ish joyi rejasi, mebelning sozlanishi va yoritilganlik tekshirilgach, masofa yetarli emasligi aniqlansa, ish joyi qayta jihozlanadi va keyingi nazoratda qayta o'lchanadi [1].
+Xulosa
+Monitor ekrani va ko'z orasidagi minimal masofa 500 mm (50 sm), optimal masofa esa 600–700 mm. Bu talab ko'z zo'riqishini kamaytirish bilan birga monitor yuzasidan 50 sm masofada o'lchanadigan elektromagnit nurlanish me'yoriga ham mos keladi va ish joyining boshqa talablari bilan birgalikda ta'minlanadi [1].
+Foydalanilgan adabiyotlar
+[1] O'zbekiston Respublikasi Bosh davlat sanitariya vrachi tomonidan 2007-yil 29-martda tasdiqlangan SanPiN № 0224-07: Shaxsiy kompyuterlar, videodispley terminallari va orgtexnika bilan ishlashda sanitariya qoidalari va normalari (rus tilidagi matn). lex.uz (kutubxona ID 805).

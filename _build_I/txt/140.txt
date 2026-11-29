@@ -1,0 +1,41 @@
+140.Suvni tiniqligi va ta'mini aniqlash.
+Kirish
+Odam suvga birinchi navbatda ko'rib va tatib baho beradi: tiniq, hidsiz va yoqimli ta'mli suvni ichishga tayyor bo'ladi, loyqa va noxush ta'mli suvdan esa tortinadi. Gigiyenada tiniqlik va ta'm organoleptik ko'rsatkichlar qatoriga kiradi va suvning iste'molga yaroqliligi haqidagi birinchi, ammo aniq o'lchanadigan belgi hisoblanadi [2, 1].
+Ushbu mavzuda tiniqlik va ta'mning gigiyenik ahamiyati, tiniqlikni Snellen usuli va «krest» usuli bilan aniqlash, ta'mni baholash tartibi, ball tizimi hamda natijalarni standart bilan solishtirish ketma-ket ko'rib chiqiladi.
+Organoleptik ko'rsatkichlarning ahamiyati
+Ichimlik suvi epidemik jihatdan xavfsiz, kimyoviy tarkibi bo'yicha zararsiz, radiatsiya jihatdan xavfsiz hamda yoqimli organoleptik xususiyatlarga ega bo'lishi kerak. Demak, tiniqlik va ta'm xavfsizlik bilan birga qulaylik talabining ham bir qismi [1].
+Organoleptik ko'rsatkichlar odam sezgisiga tayanadi va tez aniqlanadi, shu sababli suv sifatining qisqartirilgan nazoratiga hid, ta'm, rang va loyqalik kiritilgan [1].
+Tiniqlik nima
+Tiniqlik suvning yorug'likni o'tkazish xususiyati bo'lib, uning teskarisi loyqalikdir. Suv loyqa bo'lsa, undagi muallaq zarralar ko'rinish chuqurligini kamaytiradi. Tiniqlik santimetrda, loyqalik esa mg/dm³ da ifodalanadi [2, 1].
+Normativ talab bo'yicha ichimlik suvining loyqaligi 1,5 mg/dm³ dan oshmasligi kerak (suv zararsizlantirishning kafolatlangan ishonchliligi bo'lganda 2,0 gacha ruxsat etiladi). [1].
+Tiniqlikni Snellen usuli bilan aniqlash
+Snellen cilindri osti yassi shisha idish bo'lib, tubidan bo'yi bo'ylab santimetrlarga bo'lingan, balandligi 30 sm, aniqlash darajasi 0,5 sm. Tekshiriladigan suv yaxshilab chayqatiladi va cilindrga quyiladi [2].
+Silindr qimirlab ketmasligi uchun shtativga o'rnatiladi, uning tubi shriftdan 4 sm yuqorida turishi kerak. Tubiga standart shrift qo'yiladi va yuqoridan pastga qaraladi. Shrift aniq va ravshan ko'rinmaguncha, ya'ni qora chiziqlar ravshan ko'rinmaguncha, silindrdagi suv jo'mrak orqali to'kib boriladi yoki qo'shiladi [2].
+Suvning tiniqligi shu paytdagi suv ustuni balandligi bilan santimetrda o'lchanadi. Agar tiniqlik 20 sm va undan kam bo'lsa, suvning turg'unligi ham baholanadi: suv bir soatdan keyin yana tekshiriladi, quduq suvi aralashtirilib, 30 sm hajmda o'lchov silindriga solinadi va 24 soat tinch qoldiriladi, cho'kma holati va miqdori belgilanadi [2].
+«Krest» usuli va loyqalikni o'lchash
+Tiniqlikni aniqlashning «krest» usuli suv tozalash inshootlarini doimiy tekshirishda va suv tarmog'i suvi sifatini kuzatishda qo'llanadi. Boshqa barcha hollarda Snellen shrifti usulidan foydalaniladi [2].
+Loyqalik Beylis loyqa o'lchagich tizimida aniqlanadi: ichida tekshiriladigan suv va loyqalikning standart eritmalari solingan silindrlar yopiq qutida joylashadi, suvdagi pufakchalar chiqib ketishi uchun 5–10 daqiqa kutiladi va natija standart bilan solishtiriladi. Natija mg/l da ifodalanadi, me'yor 1,5 mg/l dan oshmasligi kerak [2].
+Ta'mni aniqlash tartibi
+Ta'mni aniqlash uchun tekshiriladigan suvdan 15 ml olinib, og'izda yutmasdan bir necha soniya ushlab turiladi. Ta'm to'rt turga bo'linadi: achchiq, sho'r, shirin va nordon, qolgan ta'mlar qo'shimcha ta'm deb ataladi, masalan xlor, baliq va metall ta'mlari [2].
+Agar qaynatilgandan keyin sovutilgan suvning ta'mi aniqlansa, ta'mi «qaynatilgan suvning ta'mi» deb yozib qo'yiladi [2].
+Hid va ta'mning bog'liqligi
+Ta'm hid bilan birga baholanadi, chunki ularni odam bir vaqtda sezadi. Hidni aniqlash uchun suv 150–200 ml li keng og'izli kolbaga uchdan ikki qismigacha solinadi, og'zi yopilib, aylantirib chayqatiladi va kolba ochilgach hidlab ko'riladi, hidning kuchi va turi yoziladi [2].
+Hid turi harf belgisi bilan yoziladi: aromatik (bodring, gul hidi), balchiq (chirindi hidi), loy (axlat va chirindi hidi), daraxt, yer, mog'or, baliq, oltingugurt (palag'da tuxum), o't va noaniq. Bu belgilash ta'mni ham tavsiflashga yordam beradi [2].
+Ball tizimi
+Ta'm ham, hid ham besh ballik tizimda baholanadi. 0 ball — hech qanday ta'm yo'q; 1 ball — juda kuchsiz, iste'molchi payqamaydi, laboratoriyada aniqlanadi; 2 ball — kuchsiz, iste'molchi e'tibor bermasa ham, e'tibor bersa seziladi; 3 ball — sezilarli, tez aniqlanadi; 4 ball — ta'm e'tiborni tortadi, ichishga yaroqsiz; 5 ball — shu qadar kuchliki, suvni ichishga imkon bermaydi [2].
+Ichimlik suvi uchun hid va ta'm 2 balldan oshmasligi kerak. Shu bilan 2 ball chegarasi iste'molchi payqamaydigan yoki deyarli payqamaydigan darajaga to'g'ri keladi [1, 2].
+Ta'mga ta'sir etuvchi omillar
+Suvning ta'miga unda erigan moddalar ta'sir qiladi. Standartda xloridlar 250 mg/dm³ (350 gacha), sulfatlar 400 mg/dm³ (500 gacha), umumiy minerallanish 1000 mg/dm³ (1500 gacha), temir 0,3, marganes 0,1, mis 1,0 va rux 3,0 mg/dm³ dan oshmasligi kerak, ular organoleptik xususiyatlarga ta'sir qiladi [1].
+Shuningdek, suvni zararsizlantirishda qo'llaniladigan xlor ham ta'mga ta'sir qilishi mumkin, shuning uchun erkin qoldiq xlor 0,2–0,5 mg/dm³ chegarasida ushlab turiladi [1].
+Natijani rasmiylashtirish
+Natija suv manbasi, joyi, sana va tekshirgan shifokor bilan birga bayonnomaga yoziladi: tiniqlik santimetrda, loyqalik mg/dm³ da, ta'm va hid ballarda va ta'm turi (xlorli, metall, baliq) bilan. So'ng ular standart me'yorlari bilan solishtirilib, suvning organoleptik jihatdan yaroqliligi haqida xulosa beriladi [2, 1].
+Organoleptik ko'rsatkichlar normadan oshsa, shifokor sababini aniqlash uchun kimyoviy va bakteriologik tahlilni ham o'tkazadi, chunki tiniqlik yoki ta'm o'zgarishi ifloslanishning birinchi belgisi bo'lishi mumkin [2].
+Amaliy ahamiyati
+Tiniqlik va ta'mni aniqlash laboratoriya asbobi bo'lmagan joyda ham, quduq va buloqni tekshirishda ham o'tkaziladigan eng sodda tekshiruv. Sifat o'zgarishini aholi ham birinchi bo'lib shu belgilar orqali sezadi va sanitariya xizmatiga shikoyat qiladi [2].
+Shuning uchun shifokor xalqqa tushuntiradi: suv ko'rinishidan tiniq bo'lsa ham mikroblar bo'lishi mumkin, shu sabab organoleptik baho bakteriologik tahlilni almashtirmaydi, faqat to'ldiradi [3, 1].
+Xulosa
+Suvning tiniqligi Snellen cilindrida (yoki «krest» usulida) santimetrda, ta'mi esa 15 ml suvni og'izda ushlab, besh ballik tizimda aniqlanadi. Ichimlik suvi uchun loyqalik 1,5 mg/dm³ dan, ta'm va hid 2 balldan oshmasligi kerak, natija esa bayonnomada rasmiylashtirilib, kimyoviy va bakteriologik tahlil bilan to'ldiriladi [2, 1].
+Foydalanilgan adabiyotlar
+[1] O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston standartlar instituti, Toshkent, 2024 (kutubxona ID 1035).
+[2] Iskandarov T.I. tahriri ostida. Kommunal gigiyena fanidan amaliy mashg'ulotlar uchun qo'llanma. Toshkent, 2006 (kutubxona ID 2311).
+[3] Shaxsiy va jamiyat gigiyenasi (o'quv-targ'ibot matni). Kutubxona ID 1859.

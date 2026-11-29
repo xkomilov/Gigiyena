@@ -1,0 +1,43 @@
+70.Ultrabinafsha nur ta'sirida qanday kasallik kelib chiqadi.
+Kirish
+Ultrabinafsha nur ko'zga ko'rinmaydi, shuning uchun uning zarari ko'pincha kech seziladi. Payvandchi ishlayotganda kamar yoyiga bir necha daqiqa qarasa, kechga yaqin ko'zi og'riy boshlaydi, shu zahotiyoq kasallik rivojlanadi. Ultrabinafsha nur ta'sirida kelib chiqadigan asosiy ishlab chiqarish kasalligi elektroftalmiya (fotooftalmiya) bo'lib, bundan tashqari teri va umumiy holat o'zgarishlari ham kuzatiladi [2, 3].
+Ushbu mavzuda ultrabinafsha nurning tavsifi va manbalari, uning foydali va zararli ta'siri, ko'z va teri kasalliklari, yorug'lik tanqisligi, ruxsat etilgan intensivlik va himoya choralari ketma-ket ko'rib chiqiladi.
+Ultrabinafsha nur nima
+Ultrabinafsha nur to'lqin uzunligi 200 dan 400 nm gacha bo'lgan elektromagnit nurlanishdir. U uch sohaga bo'linadi: UB-A (315–400 nm) uzun to'lqinli, UB-B (280–315 nm) o'rta to'lqinli va UB-C (200–280 nm) qisqa to'lqinli nurlar [1].
+Tabiiy manba quyosh, ammo yer yuziga yetib keladigan qisqa to'lqinli nurlarni atmosferadagi ozon qatlami (qalinligi taxminan o'n millimetr) ushlab qoladi. Ishlab chiqarishda manba sifatida elektr payvandlash yoyi, simob-kvars chiroqlari va boshqa maxsus chiroqlar xizmat qiladi [4, 1, 3].
+Ultrabinafsha nurning foydali ta'siri
+Ultrabinafsha nur organizm uchun zarur. O'rta to'lqinli (290–315 nm) nur ta'sirida teridagi 7-degidroxolesteringdan D vitamini sintezlanadi, bu holat qondagi kalsiy-fosfor almashinuvini yaxshilab, suyaklanish jarayoniga yordam beradi [4].
+Shuningdek qisqa to'lqinli (290 nm dan kam) ultrabinafsha nur bakteritsid ta'sirga ega: mikroblar bir necha daqiqadan bir necha soatgacha bo'lgan vaqtda nobud bo'ladi. Shu sababli sun'iy ultrabinafsha nurlardan havo, suv va sutni zararsizlantirishda foydalaniladi [4, 2].
+Ko'z kasalligi: elektroftalmiya
+Ko'zga ultrabinafsha nur ta'sir qilganda fotooftalmiya rivojlanadi: konyunktiva giperemiyasi va shishishi, blefarospazm, ko'zdan yosh oqishi va yorug'likka qaray olmaslik bilan namoyon bo'ladi. Bunday zararlanishlar arktik va baland tog'li rayonlarda, shuningdek elektr payvandlash paytida kuzatiladi [2].
+Elektr payvandlash ishlarida bu holat elektroftalmiya nomi bilan ma'lum va ishlab chiqarishdagi shikastlanishlar qatoriga kiradi. Kasbiy kasalliklar ro'yxatida ham elektroftalmiya alohida punkt sifatida ko'rsatilgan [3, 5].
+Nurning ko'zga ta'siri atmosfera ozonining himoyasi bilan ham izohlanadi: ozon kuchli ultrabinafsha nurning bir qismini tutib qolmasa, ko'z to'r pardasi va ko'z gavhari faoliyati buziladi [4, 2].
+Elektroftalmiyaning kechishi va oqibati
+Elektroftalmiya o'tkir kasbiy kasallik bo'lgani uchun uni aniqlagan shifokor sanitariya xizmatiga shoshilinch xabarnoma yuborishi shart. Amaliy mashg'ulot misolida payvandchining yordamchisi shaxsiy himoya vositalarisiz ishlab, kuchli og'riq bilan oftalmologga olib kelingan va elektroftalmiya tashxisi qo'yilgan [3].
+Bunday holatda o'tkir kasbiy kasallik uchun belgilangan tartib bajariladi: shoshilinch xabarnoma 3 kun ichida yuboriladi, sabablar 7 kun ichida aniqlanadi, maxsus komissiya tuziladi, dalolatnoma yoziladi, ish joyiga sanitariya-gigiyenik tavsifnoma beriladi va sog'lomlashtirish choralari ishlab chiqiladi [3].
+Teri va umumiy ta'sir
+Intensiv ultrabinafsha nurlanish teri yallig'lanishiga, ya'ni shish va ekssudatsiya bilan o'tadigan dermatitga, ruhiy holatning yomonlashuviga va tana haroratining ko'tarilishiga olib kelishi mumkin [2].
+Shuning uchun ultrabinafsha nur manbalari bilan ishlaganda teri va ko'z birgalikda himoya qilinadi. Normativ talablarda UB-B va UB-C nurlarini o'tkazmaydigan maxsus kiyim hamda yuz va qo'lni himoya qiluvchi vositalar ishlatilganda nurlanish intensivligi 1 Vt/m² dan oshmasligi ko'rsatilgan [1].
+Yorug'lik tanqisligi
+Kasallik faqat ortiqcha nurdan emas, uning yetishmasligidan ham kelib chiqadi. Organizmning ultrabinafsha nur bilan yetarli nurlanmasligi yorug'lik tanqisligi (yorug'likka yolchimaslik) deb ataladi. Unda organizmning tashqi muhit salbiy omillariga qarshiligi susayadi, kapillyarlar mustahkamligi buziladi, kamqonlik paydo bo'ladi [4, 2].
+Bolalarda D vitamini yetarli sintezlanmasa, raxit rivojlanadi. Kattalarda suyaklar siyraklashadi (osteoporoz), mo'rt bo'ladi va singanda sekin bitadi. Yorug'lik tanqisligi ayniqsa yer osti konlarida ishlovchilarda va uzoq yotib qolgan bemorlarda uchraydi [4, 2].
+Ruxsat etilgan intensivlik
+Ishlab chiqarishda ultrabinafsha nurlarining ruxsat etilgan intensivligi nurlanish davomiyligi va teri ochiq qismining maydoniga bog'liq. Terining 0,2 m² dan oshmagan himoyalanmagan qismi bo'lganda 5 daqiqagacha nurlanishda UB-A 50 Vt/m², UB-B 0,05 Vt/m², UB-C 0,001 Vt/m² dan oshmasligi kerak, umumiy ta'sir davomiyligi esa 60 daqiqadan oshmaydi [1].
+Smenada 5 daqiqadan uzoq nurlanishda UB-A 10 Vt/m², UB-B 0,01 Vt/m² dan oshmaydi va umumiy davomiylik 4 soatdan oshmasligi kerak, UB-C sohada esa bunday uzoq nurlanishga yo'l qo'yilmaydi. Simob-kvars chiroqlari ishlatilganda nazorat hududida nurlanish intensivligi 65 mVt/m² dan oshmasligi lozim [1].
+Himoya choralari
+Ko'zni himoyalash uchun nurni qaytaruvchi vositalar qo'llaniladi, ular ko'ndalang va bo'ylama tekisliklarda kamida 25° himoya burchagiga ega bo'lishi kerak. Ochiq himoyalanmagan eritemik chiroqlardan foydalanishga yo'l qo'yilmaydi, to'g'ridan-to'g'ri vizual oqimdan esa himoya ekrani bilan himoyalanadi [1].
+Nurlanish intensivligi ish joylarida yilda kamida bir marta, yangi ish joyi tashkil etilganda, uskunaga texnik o'zgartirish kiritilganda va yangi texnologiya o'rnatilganda o'lchanadi. O'lchov yerdan 0,5; 1,0 va 1,5 m balandlikda, nur qabul qiluvchi nurlanishga perpendikulyar qo'yilib bajariladi, bunda ko'chma raqamli radiometr va dozimetr ishlatiladi [1].
+Yorug'lik tanqisligining oldini olish
+Tabiiy yorug'lik yetarli bo'lmagan binalarda (tabiiy yoritilganlik koeffitsiyenti 0,1 foizdan kam) ishlovchilar uchun ultrabinafsha nurlantiruvchi mosliklar o'rnatiladi. Ularning intensivligi poldan 1 m balandlikda 7,5 Vt/m² dan, doza 60 mer·soat/m² dan oshmasligi kerak [1].
+Qisqa muddatli nurlantirish moslamasi (fotariy) yer osti ishlari va derazasiz ish o'rinlarida ishlovchilar uchun mo'ljallangan, nurlanish intensivligi 30 mVt/m² dan oshmaydi. Kabinali moslamalarda nurlantirish yilning kuz-qish faslida har kuni 2–3 daqiqa o'tkaziladi, profilaktik uzoq ta'sirli moslamalar 1 dekabrdan 1 martgacha ishlatiladi [1].
+Amaliy ahamiyati
+Ultrabinafsha nurning ortiqcha ta'siri ko'zda elektroftalmiya (fotooftalmiya), teri sathida dermatit hamda umumiy holatning yomonlashuviga, yetishmasligi esa D vitamini tanqisligi, raxit va osteoporozga olib keladi. Mutaxassis bu ikki yo'nalishni ham ko'rishi kerak [2, 4].
+Ish joyida payvandlash, kvars chiroqlari va boshqa manbalar bo'lsa, shifokor nurlanish intensivligini o'lchaydi, ish xodimlari himoya vositalari bilan ta'minlanganini tekshiradi, yorug'lik yetishmovchiligi bor ish o'rinlarida esa profilaktik nurlantirish tashkil etilishini nazorat qiladi [1, 2].
+Xulosa
+Ultrabinafsha nurlar ta'sirida ko'zda elektroftalmiya (fotooftalmiya), teri sathida dermatit, nurlar yetishmaganda esa raxit, osteoporoz va yorug'lik tanqisligi holatlari kelib chiqadi. Ularning oldini olish uchun intensivlik normativ chegaralarda saqlanadi, ko'z va teri himoya qilinadi, yorug'lik yetishmovchiligida esa profilaktik nurlantirish qo'llanadi [1, 2, 4].
+Foydalanilgan adabiyotlar
+[1] O'zbekiston Respublikasi SanQvaN № 0014-21 (2021-yil 16-iyun): Ishlab chiqarish sharoitida ultrabinafsha nurlarining sanitariya qoidalari, normalari va gigiyena normativlari. lex.uz (kutubxona ID 885).
+[2] Azizov M. A., Solixo'jayev S. S., Qambarova Sh. Q. Gigiyena. Tibbiyot kasb-hunar kollejlari uchun darslik. 2003. Kutubxona ID 2361.
+[3] Mehnat gigiyenasi. Majmua. 2017. Kutubxona ID 2322.
+[4] Duschanov B. A., Iskandarov Sh. T. Umumiy gigiyena. Darslik. 2008. Kutubxona ID 2767.
+[5] Руководство к лабораторным занятиям по гигиене труда / под ред. З.И. Израэльсона. 5-е изд. М.: Медицина, 1981 (kutubxona, id 2336).

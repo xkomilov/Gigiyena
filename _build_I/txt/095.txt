@@ -1,0 +1,38 @@
+95.Tozalash inshootlarida chiqindi suvlarini zararsizlantirish usullari bilan tanishish.
+Kirish
+Mexanik va biologik tozalashdan keyin ham oqava suvda kasallik qo'zg'atuvchi mikroblar va gijja tuxumlari qolishi mumkin. Shu sababli tozalash stansiyasining oxirgi bosqichi zararsizlantirish bo'lib, u oqava suvni suv havzasiga tashlashdan oldin epidemik jihatdan xavfsiz holatga keltiradi [1].
+Ushbu mavzuda zararsizlantirish inshootlarining vazifasi, qo'llaniladigan usullar (xlorlash, ammonizatsiya, ozonlash, ultrabinafsha nur), reagent dozasini aniqlash, nazorat ko'rsatkichlari va sanitariya tekshiruvi ketma-ket ko'rib chiqiladi.
+Zararsizlantirishning zarurligi
+Tozalanmagan maishiy oqava suvning bir litrida bir necha ming patogen mikroorganizm va yuz minglab gijja tuxumi bo'lishi mumkin. Zararsizlantirilmagan maishiy oqavani tashlash har doim xavfli hisoblanadi, xavf esa patogenlar va tuxumlar konsentratsiyasi qancha yuqori bo'lsa shuncha katta [1].
+Epidemiologik xavfsizlikning bilvosita ko'rsatkichi koli-titr: zararsizlantirishdan keyin u 0,000001 dan 1 gacha ko'tarilsa, oqava suv epidemiologik jihatdan xavfsiz deb baholanadi [1].
+Zararsizlantirish inshooti va uning nazorati
+Sanitariya tekshiruvida zararsizlantirish inshooti bo'yicha qo'llanilayotgan reagent, uni dozalash usuli, zaxiradagi reagent miqdori va saqlash sharoiti, oqava suvning xlor yutuvchanligi va qo'llanayotgan doza, aloqa vaqti hamda qoldiq xlor miqdori tekshiriladi [1].
+Ishlab chiqarish laboratoriyasi oqava suv zararsizlantirilayotgan bo'lsa, oyda kamida bir marta suvning xlor yutuvchanligini va sutkasiga 4–5 marta qoldiq xlor miqdorini aniqlashi shart. Shifokor laboratoriya natijalarining ishonchliligini ham tekshiradi: turli bosqichlardan sinama olib, sanitariya xizmati laboratoriyasida solishtiradi [1].
+Xlorlash
+Xlorlash eng keng tarqalgan usul. Suvga xlor yoki xlorli ohak qo'shiladi, xlor suv bilan reaksiyaga kirishib, mikroblarni o'ldiradi. Zararsizlantirish uchun kerakli xlor miqdori laboratoriyada tajriba yo'li bilan topiladi: 10 ta kolbaga 1 litrdan suv solinib, 1 dan 10 mg gacha faol xlor hisobida 1 foizli xlorli ohak eritmasi qo'shiladi [1].
+Aloqa 30 daqiqa davom etgandan keyin har bir kolbada qoldiq xlor aniqlanadi. Xlorning optimal miqdori shunday dozaki, suv xlor bilan 30 daqiqa aloqada bo'lgach erkin qoldiq xlor 0,5 mg/l dan oshmaydi, 1 litr suvdagi ichak tayoqchasi soni 3 tadan oshmaydi va umumiy mikroblar soni 1 ml da 100 tadan oshmaydi [1].
+Qoldiq xlor yodometrik usulda aniqlanadi: 200 ml suvga kaliy yodid va xlorid kislota qo'shilib, ajralgan yod 0,01 N tiosulfat bilan titrlanadi, 1 ml tiosulfat 0,355 mg faol xlorga to'g'ri keladi [1].
+Ammonizatsiya
+Ammonizatsiyada suvga avval ammiak, bir necha soniyadan keyin xlor qo'shiladi, natijada mono- va dixloraminlar hosil bo'ladi. Xloraminning bakteritsid ta'siri xlorga nisbatan uzoqroq davom etadi, suvning yoqimsiz hid va ta'mini yo'qotadi, ayniqsa fenol va neft bo'lganda foydali. Xlor va ammiak odatda 1:4, 1:6 yoki 1:8 nisbatda qo'shiladi [2].
+Yuqori dozali xlorlash
+Ko'p miqdordagi xlor bilan zararsizlantirishda 1 litr suvga 5–10 mg xlor qo'shiladi va qoldiq xlor 1–5 mg ga teng bo'ladi. Bu usul suvda bakteriyalar juda ko'p bo'lganda va nazorat qilish qiyin bo'lganda qo'llanadi, lekin bunday suvni darrov ichib bo'lmaydi, shuning uchun ichimlik suvi uchun yuqori dozali xlorlashga ruxsat etilmaydi [2].
+Xlor o'ta zaharli bo'lgani uchun uni saqlash va tashishda mehnat xavfsizligi qoidalariga rioya qilinadi, ishchilar respirator, protivogaz va boshqa vositalar bilan ta'minlanadi [2].
+Ozonlash
+Ozon o'tkir oksidlovchi, bakteritsid xususiyati juda yuqori gaz. U oz vaqt ichida suvni ishonchli zararsizlantiradi, o'zicha maza yoki hid bermaydi, suvni rangsizlantiradi, pH va harorat ta'sir etmaydi. Ozonlash samarasi qoldiq ozon bilan baholanadi: aralashtirish kamerasidan keyin 1 litr suvda 0,1–0,3 mg [2].
+Ozonning kamchiligi elektr quvvatining ko'p sarflanishi, uni olish uchun havo nihoyatda quruq (absolyut namligi 0,05 mg/l) bo'lishi kerak [2].
+Ultrabinafsha nur
+Ultrabinafsha nurlar mikroorganizmlar hujayrasining protoplazmasini buzib bakteritsid ta'sir qiladi, faol to'lqin uzunligi 200–205 nm. Usul juda tez ishlaydi, lekin suv nihoyatda tiniq va kolloid moddalardan holi bo'lishi kerak, shu sababli oqava suvga emas, asosan toza suvlarga mos keladi. Simob-kvars lampalarining xizmat muddati 5000 soat [2].
+Zararsizlantirish natijasini baholash
+Oqava suvda zararsizlantirish samarasi tozalashdan oldingi va keyingi namunalarda mikroblar soni, koli-indeks va qoldiq xlor bilan baholanadi. Koli-titr va koli-indeks jadvaldan topiladi: 0,01, 0,001, 0,0001 va 0,00001 ml hajmlar uchun ekmalar natijasi koli-titr qiymatini beradi [1].
+Natija me'yordan past bo'lsa, buzilish sabablari aniqlanadi: inshoot yuklamasining oshishi, tozalash jarayonining buzilishi, reagent yetishmasligi yoki dozalash xatosi. Fovqulodda holatda shifokor oqibatlarni bartaraf etish tadbirlarini ishlab chiqishda ishtirok etadi [1].
+Zararsizlantirishdan keyin suv havzasini nazorat qilish
+Zararsizlantirilgan oqava suv tashlanadigan joyda havza suvining holati ham tekshiriladi. Namunalar oqava tashlanadigan joydan yuqorida, to'liq aralashgandan keyingi pastki kesimda va eng yaqin suv foydalanish joyidan 1 km yuqorida olinadi, tekshiruv har fasl davomida ikki marta o'tkaziladi [1].
+Shu tarzda tozalash inshootining samarasi faqat chiqishdagi ko'rsatkichlar bilan emas, balki havzaga ta'siri bilan ham baholanadi: biokimyoviy kislorod ehtiyoji (BKE) 15–20 mg/l dan oshmasligi kerak, zararsizlantirishdan keyingi koli-titr esa yuqorida ko'rsatilgan oraliqda bo'ladi [1].
+Zararsizlantirish inshootida reagent omborining holati ham sanitariya nazorati ob'yekti hisoblanadi: reagent ombori, uning hajmi va saqlash sharoiti tekshirilib, ish davomida reagent yetishmovchiligi yuzaga kelmasligi ta'minlanadi [1].
+Amaliy ahamiyati
+Zararsizlantirishni nazorat qilish suv havzalarini va ular orqali aholini yuqumli ichak kasalliklaridan himoya qiladi. Shifokor reagent dozasi, aloqa vaqti va qoldiq xlor kabi uchta ko'rsatkichni birgalikda kuzatadi, chunki ulardan birining buzilishi zararsizlantirishni samarasiz qiladi [1].
+Xulosa
+Oqava suvni zararsizlantirish xlorlash, ammonizatsiya, ozonlash yoki ultrabinafsha nur yordamida amalga oshiriladi, xlorlashda optimal doza laboratoriyada topiladi va 30 daqiqalik aloqadan keyin qoldiq xlor 0,5 mg/l dan, ichak tayoqchasi 3 tadan oshmasligi kerak. Natija koli-titr, qoldiq xlor va umumiy mikroblar soni bo'yicha baholanadi [1, 2].
+Foydalanilgan adabiyotlar
+[1] Iskandarov T.I. tahriri ostida. Kommunal gigiyena fanidan amaliy mashg'ulotlar uchun qo'llanma. Toshkent, 2006 (kutubxona ID 2311).
+[2] Otaboev Sh. T., Iskandarov T. I. Kommunal gigiena: Tibbiyot oliy o'quv yurtlari talabalari uchun darslik. Toshkent: Ibn Sino nomidagi nashriyot-matbaa birlashmasi, 1994. Kutubxona ID 2364.

@@ -1,0 +1,36 @@
+121.Havoning yo'nalish tezligini o'lchash va tahlil qilish.
+Kirish
+Havoning harakati mikroiqlimning uchinchi asosiy ko'rsatkichi bo'lib, harorat va namlik bilan birga organizmning issiqlik holatini belgilaydi. Sanitariya amaliyotida havo harakatining tezligi va shamolning yo'nalishi aniqlanadi [2].
+Ushbu mavzuda havo harakatining organizmga va aholi yashaydigan joyga ta'siri, tezlikni o'lchaydigan asboblar (qanotli va kosachali anemometr, katatermometr), hisoblash formulalari, shamol guli va natijani tahlil qilish ketma-ket ko'rib chiqiladi.
+Havo harakatining gigiyenik ahamiyati
+Havo harakatining tezligi sekundiga metrlarda (m/s) ifodalanadi. Havo harakati konveksiya hisobiga issiqlik chiqarishni oshiradi, chunki kiyim ostidagi qizigan havo qatlami harakatlanayotgan havo bilan olib ketiladi, uning o'rniga sovuqroq qatlamlar keladi [2].
+Havo harorati yuqori bo'lganda shamol ortiqcha issiqlikning chiqarilishiga yordam beradi va foydali ta'sir ko'rsatadi. Past haroratda esa issiqlikning ko'p chiqarilishi tufayli sovib ketish xavfi ortadi, shuning uchun shamol salbiy ta'sir qiladi. Kuchli shamol odamning kayfiyatini yomonlashtirishi, ba'zi surunkali kasalliklarning qo'zishiga va nafas olishning qiyinlashuviga sabab bo'lishi mumkin [2].
+O'rta Osiyo iqlimi sharoitida havo harakatini aniqlash alohida gigiyenik ahamiyatga ega: u turar joy, ko'cha va binolar atmosfera havosining tibbiy tozalanishini ta'minlaydi, turar joy mavzelari va binolar ventilatsiyasini yaxshilaydi, atmosferaning o'z-o'zidan tozalanishiga yordam beradi [2].
+Havo harakatining me'yori
+Turar joy xonalaridagi mikroiqlim ko'rsatkichlari SanQvaN № 0102-25 ning 5-ilovasi bo'yicha: iliq davrda nisbiy namlik 30–65 foiz, havo harakati tezligi 0,2–0,25 m/s; sovuq davrda nisbiy namlik 30–45 foiz, havo tezligi 0,1–0,15 m/s [1]. Boshqa xonalarda tezlik xonaning turiga qarab belgilanadi: sport zallarida 0,5 m/s gacha, ishlab chiqarishda va issiq sexlarda 1–1,5 m/s gacha, davolash-profilaktika muassasalarida 0,2–0,4 m/s oralig'ida bo'ladi [2].
+Yangi tug'ilgan bolalar uchun havo harakati tezligi 0,1–0,2 m/s atrofida bo'lgani ma'qul [2].
+Qanotli anemometr
+Qanotli anemometr shamolda aylanadigan o'qqa o'rnatilgan qanotlardan iborat. Qanotlar harakati natijasida aylanadigan o'q ko'rsatkichni harakatga keltiradi va havoning yo'nalish tezligi siferblatda ko'rinadi [2].
+Asbob ishlatishdan oldin siferblatdagi son yozib olinadi. Asbob ma'lum vaqt ishlagach, oxirgi ko'rsatkichdan oldingisi ayriladi, hosil bo'lgan farq sekundlarda ifodalangan o'lchash vaqtiga bo'linadi. Natija havo harakatining tezligini beradi. Qanotli anemometr yordamida tezligi 0,3 dan 12 m/s gacha bo'lgan havo harakatini aniqlash mumkin [2].
+Kosachali anemometr
+Kosachali anemometr qanotli anemometrdan aylanuvchi o'qqa qanotlar o'rniga kosachalar o'rnatilishi bilan farq qiladi. Uning yordamida tezligi sekundiga 1 dan 20 m gacha bo'lgan havo harakatini aniqlash mumkin [2].
+Katatermometr
+Yopiq xonalarda havoning kichik harakat tezligini (0,1–0,2 m/s gacha) aniqlash uchun katatermometr ishlatiladi. Havoning sovitish xususiyatini aniqlash uchun katatermometrning yuqori rezervuaridagi spirt rezervuarning 1/2–1/3 hajmiga ko'tarilguncha suv hammomida isitiladi [2].
+So'ngra asbobning ho'llangan qismi quruq qilib artiladi va shtativga tekshirilayotgan joyda o'rnatiladi. Naychadagi spirtning 38° dan 35° ga tushishi uchun ketgan vaqt sekundlarda belgilanadi. Katatermometrning sovish tezligi (mkal/sm²/s) havoning sovitish xususiyatini ifodalaydi va H = F/a formulasi bilan topiladi: bunda F — katatermometr omili (o'zgarmas kattalik), a — spirtning 38° dan 35° gacha tushish vaqti, sekundlarda [2].
+Sovish tezligi (H) va atrofdagi havo harorati ma'lum bo'lsa, empirik formula bilan xonadagi harakat tezligi hisoblanadi. 1 m/s gacha bo'lgan tezlik uchun V = ((H/Q − 0,20)/0,40)², 1 m/s dan yuqori tezlik uchun V = ((H/Q − 0,13)/0,47)². Bunda V — havo harakati tezligi (m/s), H — quruq katatermometrning sovish tezligi (mkal/sm²/s), Q — odamning tana harorati 36,5° bilan tashqi muhit harorati orasidagi farq, 0,20, 0,40, 0,13 va 0,47 — empirik koeffitsiyentlar [2].
+Shamol yo'nalishi va shamollar guli
+Shamolning yo'nalishi u esayotgan dunyo tomoni bilan aniqlanadi va rumblar bilan belgilanadi. Muayyan joyda shamol takrorlanishining grafik tasviri shamollar guli deyiladi. Masalan, shimoli-g'arbiy shamollar ustun bo'lgan hududda gul shu yo'nalishda uzayadi [2].
+Shamollar guli shaharlarni rejalashtirishda hisobga olinadi: turar joy rayonlari va sanoat korxonalari shamolning hukmron yo'nalishiga nisbatan noto'g'ri joylashtirilsa, yashash mavzelaridagi atmosfera havosi ifloslanishi mumkin. Turar joy mavzelari sanoat korxonalariga nisbatan shamol esadigan tomonda joylashtirilishi kerak [2].
+Shamol tezligini havodan namuna olishda qo'llash
+Shamol tezligi va yo'nalishi atmosfera havosidan sanitariya namunasi olishda ham aniqlanadi. Buning uchun kosachali anemometr, flyuger moslamasi va psixrometr tayyorlanadi, psixrometr uchun distillangan suv zaxirasi, sekundomer va xarita tayyorlab qo'yiladi [3].
+Namuna olish nuqtalari flyuger yordamida shunday tanlanadi: shamol havoni ifloslantiruvchi manbadan tekshiruvchi tomonga esishi kerak. Keyin shamol tezligi o'lchanadi va unga mos holda havo so'ruvchi moslamaning diafragmasi tanlanadi [3].
+Diafragma teshigining diametri shamol tezligiga va aspiratorning ish qobiliyatiga bog'liq. Masalan, shamol tezligi 1 m/s bo'lganda aspirator quvvati 50, 100 va 150 l/min bo'lsa teshik diametri mos ravishda 31, 46 va 55 mm, 4 m/s da 15, 23 va 29 mm, 10 m/s da 10, 15 va 18 mm bo'ladi [3].
+Filtr orqali 3000 litr havo o'tkaziladi: 50 l/min tezlikda so'rilganda bu 60 daqiqa davom etadi. Namuna olish bilan bir vaqtda psixrometr va termometr natijalari ham xaritaga yoziladi, ishonchlilik uchun bir vaqtning o'zida kamida 2 ta namuna olinadi [3].
+Natijani tahlil qilish
+Anemometr yoki katatermometr bilan olingan tezlik xonaning vazifasiga mos qiymat bilan solishtiriladi. Havo harakati harorat va namlik bilan birgalikda baholanadi, chunki yuqori haroratda tezlikning oshishi organizm uchun foydali, past haroratda esa xavfli bo'lishi mumkin [2].
+Xulosa
+Havo harakatining tezligi 0,3–12 m/s oralig'ida qanotli, 1–20 m/s oralig'ida kosachali anemometr bilan, yopiq xonalardagi 0,1–0,2 m/s gacha bo'lgan kichik tezlik esa katatermometr va H = F/a formulasi bilan aniqlanadi. Turar joy xonalarida tezlik sovuq davrda 0,1–0,15 m/s, iliq davrda 0,2–0,25 m/s bo'lishi kerak [1], shamol yo'nalishi esa shamollar guli orqali baholanib, aholi yashaydigan joylarni rejalashtirishda hisobga olinadi [2].
+Foydalanilgan adabiyotlar
+[1] SanQvaN № 0102-25. Turar joy obyektlarini loyihalashtirish va qurishga doir sanitariya qoidalari, normalari va gigiyena normativlari. O'zbekiston Respublikasi Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasining 2025 yil 4 avgustdagi 22-son qaroriga ilova (kutubxona ID 674).
+[2] Azizov M. A., Solixo'jayev S. S., Qambarova Sh. Q. Gigiyena. Tibbiyot kasb-hunar kollejlari uchun darslik. 2003. Kutubxona ID 2361.
+[3] Iskandarov T.I. tahriri ostida. Kommunal gigiyena fanidan amaliy mashg'ulotlar uchun qo'llanma. Toshkent, 2006 (kutubxona ID 2311).

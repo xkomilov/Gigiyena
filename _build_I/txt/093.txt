@@ -1,0 +1,38 @@
+93.Suvning kimyoviy tarkibini aniqlash: ishqoriyligi, qattiqligi, oksidlanishi, xloridlar, sulfatlar, azot birikmalarini aniqlash, suvda erigan kislorod miqdoriga baho berish.
+Kirish
+Suvning kimyoviy tarkibi uning tabiiy minerallanishini ham, ifloslanish darajasini ham ko'rsatadi. Ishqoriylik va qattiqlik suvning tabiiy xossalarini, oksidlanuvchanlik organik moddalar bilan ifloslanishni, ammiak, nitrit va nitratlar hamda xloridlar esa ifloslanish davrini va manbasini aniqlashga yordam beradi [2, 1].
+Ushbu mavzuda ishqoriylik, qattiqlik, oksidlanish (permanganat usuli), xloridlar, sulfatlar va azot birikmalarini aniqlash usullari, ularning gigiyenik ahamiyati hamda suvda erigan kislorod bo'yicha baholash masalasi ketma-ket ko'rib chiqiladi.
+Ishqoriylikni aniqlash
+Ishqoriylikni aniqlash uchun 100 ml suvga 2 tomchi metiloranj qo'shiladi va 0,1 N xlorid kislota eritmasi bilan och pushti rang hosil bo'lguncha titrlanadi. Bunda bikarbonatlar xlorid kislota bilan reaksiyaga kirishib, karbonat angidrid ajraladi [2].
+Ishqoriylik graduslarda beriladi: 1 gradus bir litr suvdagi 10 mg CaO ga to'g'ri keladi, 1 ml 0,1 N HCl 2,8 mg CaO ga teng. Hisoblash uchun titrlashga sarflangan HCl miqdori 2,8 ga ko'paytiriladi, olingan son 100 ml suvdagi CaO ni mg da beradi, litrga o'tkazish uchun 10 ga ko'paytirilib, gradusga aylantirish uchun 10 ga bo'linadi. Masalan 4 ml HCl sarflansa, 4×2,8 = 11,2 [2].
+Ishqoriylikning ahamiyati suvni tozalashda ko'rinadi: koagulyant (alyuminiy sulfat) dozasi ishqoriylikka qarab hisoblanadi, ishqoriylikning har bir gradusiga 39,6 mg alyuminiy sulfat to'g'ri keladi, koagulyatsiya ishqoriy muhitda yaxshi o'tadi [2].
+Qattiqlikni aniqlash
+Qattiqlik suvdagi kalsiy va magniy tuzlariga (karbonat, bikarbonat, sulfat, xlorid) bog'liq: Ca²⁺ va Mg²⁺ ionlari qattiqlikni hosil qiladi, ionlari kam bo'lsa suv yumshoq bo'ladi. Qattiqlik umumiy, doimiy va vaqtinchalik turlarga bo'linadi [2].
+Vaqtinchalik qattiqlik kalsiy va magniy bikarbonatlariga bog'liq va qaynatish bilan yo'qotiladi, chunki bikarbonatlar erimaydigan karbonatlarga aylanib cho'kadi. Doimiy qattiqlik sulfatlar va xloridlar hisobiga bo'lib, qaynatish bilan bartaraf bo'lmaydi [2].
+Qattiqlikni kamaytirish usullari: termik (qaynatish), kimyoviy (reagentlar yordamida), ion almashtirish va kombinatsiyalashgan usullar. Ichimlik suvining umumiy qattiqligi 7 mg-ekv/dm³ dan (maxsus tozalashsiz quvurlar uchun 10 gacha) oshmasligi kerak [2, 1].
+Oksidlanuvchanlikni aniqlash
+Suvning oksidlanuvchanligi suvdagi organik va noorganik moddalarni oksidlash uchun sarflangan kislorod miqdori bo'lib, mg/l bilan o'lchanadi. U suvning organik moddalar bilan ifloslanganligini ko'rsatadi. Kubel usuli kaliy permanganat ishtirokiga asoslangan [2].
+Tartib: 100 ml suvga 10 ml 0,01 N KMnO₄ va 5 ml sulfat kislota (1:3) qo'shilib, 10 daqiqa qaynatiladi, so'ng 10 ml 0,01 N oksalat kislota solinib rang yo'qotiladi va qolgan oksalat kislota 0,01 N KMnO₄ bilan och pushti rang hosil bo'lguncha titrlanadi. Hisoblashda permanganat titrining tuzatish koeffitsiyenti (K) ham hisobga olinadi, 1 ml permanganat 0,08 mg kislorodga teng [2].
+Quduq suvida organik modda ko'p bo'lsa, suv suyultiriladi (masalan 1:4) va natija suyultirish ko'rsatkichiga ko'paytiriladi. Permanganat oksidlanuvchanligi ichimlik suvida 5,0 mg/dm³ dan oshmasligi kerak [2, 1].
+Xloridlarni aniqlash
+Sifat jihatidan xloridlar probirkada 5 ml suvga 3 tomchi 10 foizli nitrat kislota qo'shib, cho'kma yoki loyqalanishga qarab baholanadi: kuchsiz loyqalik 1–10 mg/l, kuchli loyqa 10–50, cho'kmaning sekin cho'kishi 50–100, ko'p oq cho'kma 100 mg/l dan ortiq xloridni bildiradi [2].
+Miqdoriy aniqlashda 100 ml suv xromat indikatori ishtirokida titrlovchi eritma bilan to'q qo'ng'ir rang hosil bo'lguncha titrlanadi, natija mg/l da hisoblanadi. Ichimlik suvida xlorid 250 mg/dm³ dan (maxsus tozalashsiz quvurlar uchun 350 gacha) oshmasligi kerak, ko'p bo'lsa ifloslanish belgisi bo'lishi mumkin [2, 1].
+Sulfatlar
+Sulfatlar ham xloridlar kabi suvning minerallanishiga hissa qo'shadi. Ichimlik suvida sulfat 400 mg/dm³ dan (maxsus tozalashsiz quvurlar uchun 500 gacha) oshmasligi kerak. Sulfatlarni aniqlashning bosqichma-bosqich usuli kutubxonadagi amaliy matnda yoritilmagan, shuning uchun bu mavzuda uydirilmadi [1].
+Azot birikmalari
+Azot-ammiak, azot-nitrit va azot-nitratlar suv ifloslanishining organik izlaridir. Sifat jihatidan ammiak 5 ml suvga segnet tuzi va Nessler reaktivi qo'shilib aniqlanadi: kam miqdorda sariq, ko'p bo'lsa qizil-qo'ng'ir rang hosil bo'ladi. Nitrit Gris reaktivi bilan pushti rang beradi [2].
+Miqdoriy aniqlash uchun suv avval koagulyatsiya qilinadi (soda va alyuminiy sulfat bilan), filtrlanadi va rangli eritmaning optik zichligi FEK-M da o'lchanadi, so'ng kalibrovka jadvaliga ko'ra miqdor topiladi. Nitratlar uchun suv bug'latiladi, disulfofenol va ammiak bilan sariq rang hosil qilinadi [2].
+Normativ ko'rsatkichlar: nitrat 45 mg/dm³, nitrit 3,0, ammiak 2,0 mg/dm³ [1].
+Suvda erigan kislorod
+Suvda erigan kislorod suvning o'z-o'zini tozalash qobiliyati va organik ifloslanish darajasi bilan bog'liq: organik moddalar ko'p bo'lsa, kislorod ularni oksidlashga sarflanadi va miqdori kamayadi. Erigan kislorodni aniqlash usuli va uning me'yoriy qiymati kutubxonadagi ichimlik suviga oid amaliy qo'llanmada bayon qilinmagan [2].
+Shu sababli bu mavzuda erigan kislorod bo'yicha aniq raqamlar keltirilmadi. Suvning oksidlanuvchanligi ham organik modda va kislorod sarfi bilan bog'liq ko'rsatkich bo'lib, erigan kislorodga bilvosita baho berishda ishlatiladi [2].
+Natijani baholash va xulosa
+Barcha tekshiruvlar tugagach, suv sifati bo'yicha xulosa yoziladi va suv sifatiga qarab sanitariya-texnik tadbirlar belgilanadi. Dalolatnomaga sanitariya ko'rigi va kimyoviy-bakteriologik natijalar birgalikda kiritiladi [2].
+Amaliy ahamiyati
+Kimyoviy tahlil ichimlik suvini tozalash va zararsizlantirishda ham ishlatiladi: ishqoriylik koagulyant dozasini, qattiqlik suvni yumshatish usulini, xlorning optimal miqdori esa qoldiq xlor bilan belgilanadi. Shu sababli shifokor natijani sanitariya xulosasi bilan bog'laydi [2].
+Koagulyatsiyaning optimal dozasi laboratoriyada tanlanadi: 5 foizli alyuminiy sulfat eritmasidan ishqoriylikning har bir gradusiga taxminan 0,8 ml (1 litr suvga) qo'shiladi, 30 daqiqa tinch qoldiriladi, so'ng suv filtrlanadi va qoldiq alyuminiy aniqlanadi. Qoldiq alyuminiy 0,5 mg/l dan oshmasa, doza to'g'ri tanlangan hisoblanadi [2].
+Xulosa
+Suvning kimyoviy tarkibi ishqoriylikni titrlash, qattiqlik (umumiy, doimiy, vaqtinchalik), permanganat oksidlanuvchanligi (Kubel), xloridlar, sulfatlar va azot birikmalari bo'yicha aniqlanadi. Natijalar ichimlik suvi standartining ko'rsatkichlari bilan solishtirilib, ifloslanish va yaroqlilik haqida xulosa beriladi [2, 1].
+Foydalanilgan adabiyotlar
+[1] O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston standartlar instituti, Toshkent, 2024 (kutubxona ID 1035).
+[2] Iskandarov T.I. tahriri ostida. Kommunal gigiyena fanidan amaliy mashg'ulotlar uchun qo'llanma. Toshkent, 2006 (kutubxona ID 2311).

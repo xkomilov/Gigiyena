@@ -1,0 +1,41 @@
+69.Yuqori havo xarakati tezligi qaysi asboblarda o'lchanadi.
+Kirish
+Havo oqimi kuchli bo'lgan joylarda, masalan shamollatish qurilmasi yaqinida, ochiq darvozada yoki sovitish tizimi oldida havo harakati odam his qiladigan darajada tez bo'ladi. Bunday tezliklarni o'lchash uchun aylanuvchi parrakli (rotatsion) anemometrlar qo'llaniladi [1].
+Ushbu mavzuda yuqori havo harakati tezligining gigiyenik ahamiyati, uni o'lchash asboblari, anemometr bilan ishlash tartibi, o'lchash joyi va aniqligi hamda natijani baholash ketma-ket ko'rib chiqiladi.
+Yuqori havo tezligining gigiyenik ahamiyati
+Havo harakati tezligi havo qatlamlari orasidagi haroratdagi farqqa bog'liq va m/s da o'lchanadi. Tez harakatlanayotgan havo tana yuzasidan issiqlikni ko'proq olib ketadi, shuning uchun issiqda foydali, sovuqda esa tananing sovishiga va shamollashga sabab bo'lishi mumkin [2].
+Yilning issiq davrida havo harakatining ancha yuqori tezligi ruxsat etiladi, chunki u ter bug'lanishi va konveksiyani kuchaytirib, issiqlikni chiqarishga yordam beradi. Normativda esa tezlik ish og'irligi va harorat bilan bog'langan: katta tezlik havoning maksimal haroratiga, kichik tezlik minimal haroratiga mos keladi [1].
+Normativ qiymatlar
+Yilning issiq davrida optimal tezlik yengil Ia ishda 0,1 m/s, og'ir III ishda 0,4 m/s, ya'ni ish og'irligi ortgani sari oshadi. Ruxsat etilgan tezlik yengil Ia ishda 0,3–0,5 m/s, III ishda 0,4–0,7 m/s oralig'ida bo'ladi [1].
+Yilning sovuq davrida esa tezlik yuqori bo'lmasligi kerak: optimal sharoitda yengil ishda 0,1 m/s, og'ir ishda 0,3 m/s dan ortmaydi, ruxsat etilgan sharoitda esa 0,5 m/s dan oshmaydi. Shuning uchun yuqori tezlik ko'pincha issiq davr yoki shamollatish manbasi bilan bog'liq [1].
+Yuqori tezlikni o'lchash asboblari
+Havo harakatining tezligi aylanuvchi parrakli anemometrlar bilan o'lchanadi. Bu asboblar parrak (qanot) yoki kosachali bo'ladi: havo oqimi parrakni aylantiradi, aylanish soni asbob sanagichiga yoziladi [1, 2].
+Shunday qilib, yuqori havo harakati tezligi parrakli (qanotli) va kosachali anemometrlar bilan o'lchanadi. Elektroanemometr va katatermometr esa 0,3 m/s dan kam tezliklar uchun belgilangan, shuning uchun bu ikki guruh bir-birini to'ldiradi [1].
+Anemometr bilan o'lchash tartibi
+Anemometriya quyidagi tartibda olib boriladi. Avval asbob shkalasining boshlang'ich ko'rsatkichi yoziladi. Asbob kerakli joyga o'rnatiladi va uning qanotlari yoki kosachalari to'liq aylanishiga imkon beriladi [2].
+Keyin asbob richagi ishchi holatga 3 daqiqaga o'tkaziladi (T, sekund), so'ng asbob o'chirilib, ko'rsatkichi yoziladi. Boshlang'ich va oxirgi ko'rsatkich o'rtasidagi farq (A) hisoblanadi, parrak yoki kosacha aylanishi soni sekundda topiladi (B = A : T) [2].
+Nihoyat, asbobga ilova qilingan grafik bo'yicha topilgan «aylanish/sekund» soniga mos havo harakati tezligi (m/s) aniqlanadi. Shu sababli asbob grafigi o'lchash natijasining ajralmas qismi [2].
+O'lchash joyi va balandligi
+Havo harakati tezligi o'tirib bajariladigan ishda poldan 1,0 m, tik turib bajariladigan ishda 1,5 m balandlikda o'lchanadi. O'lchash doimiy va doimiy bo'lmagan ish joylarida, mahalliy issiqlik yoki namlik chiqarish manbalaridan eng yaqin va eng uzoq masofada bir marta bajariladi [1].
+Smena davomida mikroiqlim parametrlari tebransa, eng katta va eng kichik termik yuklama sharoitida ham o'lchanadi, o'lchov yilning issiq va sovuq faslida, smena boshi va o'rtasida o'tkaziladi [1].
+Asbobga qo'yiladigan talablar
+Havo harakati tezligi 0,5 m/s dan yuqori bo'lganda asbob ruxsat etilgan xatoligi ±0,1 m/s. Asboblar davlat tekshiruvidan o'tgan va kalibrlangan bo'lishi kerak [1].
+Bunday xatolik chegarasi past tezlikdagidan kattaroq (±0,05 m/s), lekin yuqori tezlikda nisbiy xato kam bo'ladi. Shu sababli parrakli anemometr yuqori tezlikda ishonchli, past tezlikda esa kataterometr yoki elektroanemometr o'rinli [1].
+Natijani baholash
+O'lchov natijasi bayonnomaga yoziladi, amaldagi sanitariya talablaridan ish toifasi va yil davriga mos me'yor olinib, solishtiriladi. Mikroiqlimning barcha parametrlari normativ chegarada bo'lsa, gigiyenik talab bajarilgan hisoblanadi [2, 1].
+Tezlik normadan oshsa, shifokor qoralama yoki ortiqcha shamollatishni tekshiradi, past bo'lsa, shamollatish yetarli emasligini aniqlaydi. Ish joyida tezlik harorat bilan birga baholanadi, chunki ular issiqlik almashinuviga birgalikda ta'sir qiladi [1, 2].
+O'lchash oldidan bajariladigan ishlar
+Anemometr bilan o'lchash oldidan texnologik jarayon va havo harakatini yaratuvchi manbalar (shamollatish, deraza, eshik, uskuna) aniqlanadi, ish xonasi eskizi chizilib, o'lchash nuqtalari belgilanadi. Shundan keyingina asbob nuqtalarga o'rnatiladi [2].
+O'lchovni sanitariya-gigiyena laboratoriyasi xodimlari bajaradi, shifokor esa talabnoma beradi: unda tekshiruv qachon, qayerda va qanday sharoitda o'tkazilishi yoziladi. Bu tartib natija keyinchalik shifokor baholashida ishlatilishi uchun kerak [2].
+Ish toifalari va ish joyi tushunchalari
+Normativlar ish toifasiga qarab farqlanadi, toifa esa organizmning umumiy energiya sarfiga ko'ra belgilanadi. Yengil ishlar (I toifa) soatiga 120 kkal gacha (Ia, o'tirib bajariladigan ish) va 120–150 kkal (Ib, o'tirib, tik turib yoki yurib, biroz jismoniy zo'riqish bilan) bo'lgan faoliyatni qamrab oladi [1].
+O'rtacha og'irlikdagi ishlar (II toifa) soatiga 150–200 kkal (IIa, yurib bajariladigan va 1 kg gacha buyum ko'chiriladigan ishlar) va 200–250 kkal (IIb, 10 kg gacha yuk tashish bilan) energiya sarfi bilan tavsiflanadi. Og'ir ishlar (III toifa) soatiga 250 kkal dan ortiq bo'lib, doimiy ravishda 10 kg dan ortiq yuk ko'chirishni o'z ichiga oladi [1].
+Ish joyi ham ikki turga bo'linadi. Doimiy ish joyi — xodim ish vaqtining 50 foizdan ortig'ida yoki uzluksiz 2 soatdan ortiq bo'ladigan joy, doimiy bo'lmagan ish joyi esa bundan kam vaqt bo'ladigan joy. Ishchi hudud pol yoki maydoncha sathidan 2 m balandlikkacha bo'lgan bo'shliqdir [1].
+Amaliy ahamiyati
+Yuqori havo tezligini o'lchash shamollatish, kondicionerlar va havo dushlarining samaradorligini tekshirishda ishlatiladi. Havo dushi issiq sexda xodimni qizib ketishdan himoya qiluvchi chora sifatida tezlikni oshiradi va o'lchov uning ishlashini tasdiqlaydi [1].
+Shuningdek, tezlik haddan oshsa, xodim sovuqqotishi yoki chang ko'tarilishi mumkin, shuning uchun o'lchov nafaqat yetishmovchilikni, balki ortiqchalikni ham aniqlashga imkon beradi [1, 2].
+Xulosa
+Yuqori havo harakati tezligi aylanuvchi parrakli, ya'ni qanotli va kosachali anemometrlar bilan o'lchanadi. O'lchash anemometr tartibi bo'yicha 3 daqiqa davomida, ish joyida 1,0 yoki 1,5 m balandlikda o'tkaziladi, 0,5 m/s dan yuqori tezlikda xatolik ±0,1 m/s dan oshmasligi kerak, natija esa ish toifasi va yil davriga mos normativ chegara bilan solishtiriladi [1, 2].
+Foydalanilgan adabiyotlar
+[1] Sanitariya qoidalari va me'yorlari: SanQvaN № 0324-16 Ishlab chiqarish xonalari mikroiqlimini sanitar-gigiyenik normativlari. 2016. Kutubxona (xayrullokomilov.uz/kutubxona), ID 648; holati: kuchda.
+[2] Mehnat gigiyenasi. Majmua. 2017. Kutubxona ID 2322.

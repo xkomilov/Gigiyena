@@ -1,0 +1,39 @@
+92.Suvning fizik xususiyatlari: suvni rangi, mazasi, xidi, tiniqligi, harorati, loyqaligini aniqlash usullari.
+Kirish
+Suvning fizik xususiyatlari uning sifati haqida eng tez ma'lumot beradi va ko'pincha laboratoriya jihozisiz ham aniqlanadi. Rang, ta'm, hid, tiniqlik va loyqalik organoleptik ko'rsatkichlar deb ataladi, chunki ularni odam sezgi a'zolari yoki oddiy vositalar bilan baholaydi. Bu ko'rsatkichlar ichimlik suvining qisqartirilgan nazoratiga kiradi [2, 1].
+Ushbu mavzuda rang, ta'm, hid, tiniqlik, loyqalik, turg'unlik va vodorod ko'rsatkichini aniqlash usullari, ularning ball va daraja bilan ifodalanishi hamda standart me'yorlari ketma-ket ko'rib chiqiladi.
+Rangni aniqlash
+Suv rangini sifat jihatdan aniqlash uchun tekshiriladigan suv distillangan suv bilan oq qog'oz fonida yuqoridan va yon tomondan solishtiriladi: rangsiz, och sariq, ko'k, kul rang va hokazo deb yoziladi [2].
+Rangning miqdoriy ko'rsatkichi Nessler silindrida aniqlanadi: 100 ml suv oq fonda yuqoridan pastga qarab oldindan tayyorlangan platina-kobalt shkalasi bilan solishtiriladi. Shkala 13 silindrdan iborat bo'lib, rang 0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70 va 80 graduslarni ko'rsatadi [2].
+Suvning rangi 80° dan yuqori bo'lsa, distillangan suv bilan suyultiriladi va natija suyultirish soniga ko'paytiriladi. Suv juda loyqa bo'lsa, avval filtrlanadi yoki sentrifugadan o'tkaziladi. Rang natijasi shkaladagi mos silindr bilan graduslarda yoziladi va ko'rsatkichlar bayonnomasiga kiritiladi. Ichimlik suvi uchun rang 20° dan (ayrim hollarda 25° gacha) oshmasligi kerak [2, 1].
+Hidni aniqlash
+Hidni aniqlash uchun suv 150–200 ml li keng og'izli kolbaga uchdan ikki qismigacha solinadi, og'zi yopiladi va aylantirib chayqatiladi, so'ng kolba og'zidan hidlab, hidning turi va kuchi baholanadi [2].
+Hidning turi harf belgisi bilan yoziladi: aromatik (bodring, gul), balchiq (chirindi), loy (axlat, chirindi), daraxt (yangi arralangan yog'och), yer (yangi haydalgan yer), mog'or, baliq (baliq yog'i), oltingugurt (palag'da tuxum), o't (o'rilgan o't, pichan) va noaniq. Hidning kuchi 0 dan 5 gacha ball bilan ifodalanadi [2].
+Ta'mni aniqlash
+Ta'm uchun 15 ml suv og'izda yutmasdan bir necha soniya ushlab turiladi. Ta'm to'rt asosiy turga (achchiq, sho'r, shirin, nordon) va qo'shimcha ta'mlarga (xlor, baliq, metall va boshqalar) bo'linadi. Qaynatilib sovutilgan suvning ta'mi «qaynatilgan suv ta'mi» deb yoziladi [2].
+Hid va ta'mning besh ballik shkalasi: 0 — yo'q; 1 — juda kuchsiz (faqat laboratoriyada seziladi); 2 — kuchsiz (iste'molchi e'tibor bermasa payqamaydi); 3 — sezilarli; 4 — o'ta sezilarli (ichishga yaroqsiz); 5 — o'ta-o'ta sezilarli (ichishga imkon yo'q). Ichimlik suvida hid va ta'm 2 balldan oshmasligi kerak [2, 1].
+Tiniqlik va loyqalik
+Tiniqlik Snellen silindrida o'lchanadi: silindr tubi shriftdan 4 sm yuqorida turadi, tubiga standart shrift qo'yilib, suv jo'mrak orqali shrift aniq ko'ringunga qadar to'kiladi va suv ustuni balandligi santimetrda yoziladi. Silindr balandligi 30 sm, aniqlash darajasi 0,5 sm [2].
+Loyqalik Beylis tizimida yoki ko'z bilan aniqlanadi (kuchsiz, kuchli, sezilarli). Natija mg/l da ifodalanadi, me'yor 1,5 mg/l dan oshmasligi kerak (suvning rangi 300° dan yuqori bo'lsa kompensatsion svetofiltr ishlatiladi). Tiniqlikni doimiy tekshirishda «krest» usuli, boshqa hollarda Snellen shrifti usuli qo'llanadi [2, 1].
+Turg'unlik
+Suvning tiniqligi 20 sm yoki undan kam bo'lsa, uning turg'unligi baholanadi. Quduq suvi yaxshilab aralashtirilib, o'lchov silindriga 30 sm hajmda solinadi va 24 soat tinch qoldiriladi, cho'kma holati va miqdori belgilanadi. Cho'kma miqdori bo'yicha yo'q, sezilarsiz yoki katta deb yoziladi, ko'p bo'lsa qatlami millimetrda ko'rsatiladi [2].
+Cho'kma ipir-ipir, qumsimon yoki botqoqqa o'xshash bo'lishi, rangi esa kul rang, qo'ng'ir va hokazo bo'lishi mumkin. Bu tavsif suvning ifloslanish manbasini topishda yordam beradi [2].
+Vodorod ko'rsatkichi
+Suvning pH ini aniqlash uchun suv ikki probirkaga solinadi, biriga qizil, ikkinchisiga havorang lakmus qog'ozi tushiriladi, besh daqiqadan keyin distillangan suvdagi qog'oz bilan solishtiriladi. Aniqroq pH universal Mixaelis indikatori yoki potensiometr bilan aniqlanadi [2].
+Ichimlik suvida pH 6–9 oralig'ida bo'lishi kerak. Standartda umumiy minerallanish 1000 mg/dm³ (1500 gacha), temir 0,3 mg/dm³ va umumiy qattiqlik 7 mg-ekv/dm³ gacha organoleptik xususiyatga ta'sir qiluvchi moddalar sifatida me'yorlanadi [1].
+Harorat
+Suv haroratini o'lchashning aniq usuli kutubxonadagi tegishli o'quv matnlarida bayon qilinmagan, shuning uchun bu mavzuda uydirilmadi. Harorat bo'yicha me'yoriy qiymat ham ushbu manbalarda keltirilmagan [2, 1].
+Amaliyotda fizik ko'rsatkichlar tekshiruvning bosqichlari bilan bog'langan: quduq suvi tekshirilganda avval bakteriologik ekish o'tkaziladi, ikkinchi bosqichda tiniqlik, rang, hid va pH aniqlanadi, keyingi bosqichlarda esa azot birikmalari va xloridlar tekshiriladi [2].
+Natijani rasmiylashtirish
+Fizik ko'rsatkichlar natijasi suv manbasi, sana va tekshirgan shifokor bilan bayonnomaga yoziladi, so'ng ichimlik suvi me'yorlari bilan solishtiriladi: hid va ta'm 2 ball, loyqalik 1,5 mg/dm³, rang 20°, pH 6–9. Natija me'yordan oshsa, kimyoviy va bakteriologik tahlil qo'shimcha o'tkaziladi [2, 1].
+Me'yordan vaqtincha chetlanish
+Organoleptik xususiyatlarga ta'sir etuvchi ko'rsatkichlar bo'yicha me'yordan vaqtincha chetlanishga ob'ektiv tabiiy sharoit yoki avariya holatida, agar u aholi salomatligiga zarar yetkazmasa, yo'l qo'yiladi. Bunday chetlanishlar haqidagi ma'lumot mintaqa aholisiga yetkaziladi [1].
+Amaliy ahamiyati
+Fizik xususiyatlarni aniqlash sodda, tezkor va arzon, shuning uchun quduq va buloq suvlarini dastlabki baholashda ko'p ishlatiladi. Ular suv ifloslanganini ko'rsatuvchi birinchi belgi bo'lishi mumkin, ammo xavfsizlikni to'liq tasdiqlamaydi [2].
+Tiniq suv ham mikroblar saqlashi mumkin, shu sababli organoleptik baho har doim bakteriologik va kimyoviy tahlil bilan to'ldiriladi [3].
+Xulosa
+Suvning fizik xususiyatlari rangni platina-kobalt shkalasi bilan, hid va ta'mni besh ballik tizimda, tiniqlikni Snellen silindrida, loyqalikni Beylis tizimida, turg'unlikni 24 soatlik cho'kma bilan aniqlash orqali baholanadi. Ichimlik suvi uchun rang 20° dan, loyqalik 1,5 mg/dm³ dan, hid va ta'm 2 balldan oshmasligi, pH 6–9 bo'lishi kerak [2, 1].
+Foydalanilgan adabiyotlar
+[1] O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston standartlar instituti, Toshkent, 2024 (kutubxona ID 1035).
+[2] Iskandarov T.I. tahriri ostida. Kommunal gigiyena fanidan amaliy mashg'ulotlar uchun qo'llanma. Toshkent, 2006 (kutubxona ID 2311).
+[3] Shaxsiy va jamiyat gigiyenasi (o'quv-targ'ibot matni). Kutubxona ID 1859.

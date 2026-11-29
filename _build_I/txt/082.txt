@@ -1,0 +1,36 @@
+82.Suvdan sinama olish, yo'llanma varaqasini to'ldirish, suvning fizik, organoleptik, kimyoviy ko'rsatkichlarini aniqlash, quduq suvlarini xlorlash.
+Kirish
+Quduq va buloq suvi aholining katta qismi uchun asosiy ichimlik manbai, shuning uchun uning sifati sanitariya shifokorining doimiy e'tiborida turadi. Tekshiruv bir zanjir bo'yicha boradi: manbani ko'zdan kechirish, sinama olish va rasmiylashtirish, fizik, organoleptik va kimyoviy ko'rsatkichlarni aniqlash, kerak bo'lsa quduqni xlorlab zararsizlantirish [2, 1].
+Ushbu mavzuda sinama olish va uni rasmiylashtirish, organoleptik va fizik ko'rsatkichlar, asosiy kimyoviy ko'rsatkichlar hamda quduq suvini xlorlash usullari ketma-ket ko'rib chiqiladi.
+Manbani ko'rish va sinama olish
+Tekshiruvning birinchi bosqichida aholini ichimlik-xo'jalik suvi bilan ta'minlovchi manbalar (quduq, buloq, kaptaj) ko'zdan kechiriladi, so'ngra suvdan sinamalar olinadi va dalolatnoma yoziladi. Dalolatnomada quduqning joylashuvi, chuqurligi, suv qatlami balandligi, og'zining yopiqligi, chorvachilik majmuasi va chiqindi suv chuquri kabi manbalargacha masofa, aholining shikoyati yoziladi [2].
+Bakteriologik sinama uchun steril idish va pipetka ishlatiladi, har bir idish raqamlanadi. Sinama olingan kuni suv oziqa muhitiga ekiladi (umumiy mikroblar uchun agarga, koli-indeks uchun glyukozali muhitga) [2].
+Yo'llanma varaqasiga manba, joy, sana va tekshiruv maqsadi yoziladi. Varaqaning rasmiy bandlari o'quv matnlarida to'liq keltirilmagan, shuning uchun ular bu mavzuda uydirilmadi [2].
+Organoleptik va fizik ko'rsatkichlar
+Hid va ta'm besh ballik tizimda aniqlanadi: hid uchun suv keng og'izli kolbaning uchdan ikki qismigacha solinib, chayqatiladi va hidlab ko'riladi, ta'm uchun 15 ml suv og'izda bir necha soniya ushlanadi. Ichimlik suvida ikkalasi 2 balldan oshmasligi kerak [2, 1].
+Rang platina-kobalt shkalasi bilan graduslarda (me'yor 20° gacha) aniqlanadi, tiniqlik Snellen silindrida santimetrda, loyqalik esa Beylis tizimida mg/l da (me'yor 1,5 mg/l gacha). pH lakmus qog'ozi yoki indikator bilan aniqlanadi, ichimlik suvida 6–9 bo'lishi kerak [2, 1].
+Kimyoviy ko'rsatkichlar
+Kimyoviy ko'rsatkichlar ishqoriylik (metiloranj bilan 0,1 N HCl titrlash), oksidlanuvchanlik (permanganat bilan Kubel usuli), xloridlar (xromat indikatori bilan titrlash) hamda azot-ammiak, nitrit va nitratlarni (Nessler, Gris reaktivlari va FEK-M bo'yicha) o'z ichiga oladi [2].
+Normativ ko'rsatkichlar: nitrat 45 mg/dm³, nitrit 3,0, ammiak 2,0, xlorid 250 (350 gacha), sulfat 400 (500 gacha), temir 0,3, umumiy qattiqlik 7 mg-ekv/dm³ (10 gacha), permanganat oksidlanuvchanligi 5,0 mg/dm³ [1].
+Quduqni xlorlash zarurati
+Quduq suvi ishlatishdan oldin, to'liq ta'mirdan keyin va epidemiologik xavf davrida zararsizlantiriladi: agar quduq suvi kasallik tarqatuvchi manba sifatida xavf tug'dirsa, chiqindi suvlari bilan ifloslangan bo'lsa yoki hayvon o'liklari tushgan bo'lsa [2].
+Profilaktika ikki bosqichda: avval quduq tozalanadi, so'ng dezinfeksiya qilinadi. Epidemiologik xavf davrida dezinfeksiya uch bosqichda o'tadi: oldindan, tozalangandan keyin va yakunlovchi dezinfeksiya [2].
+Quduq hajmi va debitini aniqlash
+Xlor miqdorini hisoblash uchun avval suv hajmi aniqlanadi: quduqning ko'ndalang kesimi (S = 3,14 R²) suv ustuni balandligiga ko'paytiriladi. Quduq debiti (m³/soat) quyidagicha topiladi: D = V × 60 / t, bunda V — olib tashlangan suv hajmi (m³), t — suv avvalgi holatiga qaytgunicha o'tgan vaqt (daqiqa) [2].
+Misol: 10 daqiqada 18 chelak (har biri 10 litr) suv olinsa va suv 20 daqiqadan keyin o'z holatiga qaytsa, debit shu formula bo'yicha hisoblanadi [2].
+Xlorli ohak bilan zararsizlantirish
+Quduqning ustki qismi 5 foizli xlorli ohak eritmasi (faolligi 25 foiz bo'lishi kerak) yoki 3 foizli kalsiy gipoxlorid eritmasi bilan, har 1 m² yerga 0,5 litr hisobida ishlov beriladi. Quduqning suvli qismi esa 1 litr suvga 100–150 mg faol xlor hisobida dezinfeksiya qilinadi [2].
+Xlorli ohak yoki kalsiy gipoxloridning miqdori (g) P = V × C × 100 / H formulasi bilan topiladi: V — quduq suvi hajmi, C — suvdagi faol xlor miqdori (mg/l), H — xlorli ohakdagi faol xlor foizi. Eritma tayyorlab quduqqa quyiladi, 15 daqiqadan keyin suv aralashtiriladi, xlor suv bilan 1,5–2 soat aloqada bo'lgach, to'liq xulosa uchun 6 soatdan keyin qoldiq xlor aniqlanadi [2].
+Qoldiq xlor hidi kuchli bo'lsa, hid kamayguncha quduqdan bir necha qism suv olinadi. Hid sezilmasa, suv hajmiga nisbatan 1:3 yoki 1:4 nisbatda xlorli ohak eritmasi solinib, 3–4 soatdan keyin qayta tekshiriladi [2].
+Doimiy zararsizlantirish: keramik patron
+Doimiy dezinfeksiya uchun keramik patron ishlatiladi, ayniqsa yuqumli kasallik manbasi yo'qolguncha, xlorli ohak eritmasi yaxshi natija bermaganda (koli-titr 100 dan kichik bo'lsa) yoki ifloslantiruvchi manba topilgunga qadar [2].
+Patronga solinadigan modda miqdori quduq suvi hajmi, debiti, sutkalik iste'moli va suvning xlor yutuvchanligiga qarab hisoblanadi. Kalsiy gipoxlorid 52 foiz, xlorli ohak 25 foiz faol xlor ushlashi kerak, qish faslida natija 2 baravar oshiriladi. Patron 3–5 soat suvda ushlanib, to'ldiriladi va quduq tubidan 20–30 sm yuqorida, suv yuzasidan 0,5 m chuqurlikda joylashtiriladi [2].
+Xlorlash samarasini baholash
+Suvni zararsizlantirish uchun xlorning optimal dozasi shunday miqdorki, suv xlor bilan 30 daqiqa aloqada bo'lgandan keyin erkin qoldiq xlor 0,5 mg/l dan oshmasa, 1 litr suvda ichak tayoqchasi 3 tadan oshmasa va umumiy mikroblar soni 100 dan oshmasa. Toza suv rezervuaridan keyin erkin qoldiq xlor 0,2–0,5 mg/dm³ bo'lishi kerak [2, 1].
+Amaliy ahamiyati
+Sinama olish, ko'rsatkichlarni aniqlash va xlorlash o'zaro bog'liq: tahlil quduq zararsizlantirish kerakligini ko'rsatadi, xlorlashdan keyin esa natijani yana tahlil bilan tekshirish zarur. Shu sababli shifokor har bir bosqichni kuzatuv xati va dalolatnomada qayd etadi [2].
+Xulosa
+Quduq suvini tekshirish manbani ko'rish, sinama olish va rasmiylashtirish, organoleptik, fizik va kimyoviy ko'rsatkichlarni aniqlash va natijani standart bilan solishtirishdan iborat, ifloslangan quduq esa 100–150 mg/l faol xlor bilan zararsizlantiriladi, xlor sarfi suv hajmi va xlorli ohak faolligi bo'yicha hisoblanadi, natija qoldiq xlor va bakteriologik tahlil bilan tasdiqlanadi [2, 1].
+Foydalanilgan adabiyotlar
+[1] O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston standartlar instituti, Toshkent, 2024 (kutubxona ID 1035).
+[2] Iskandarov T.I. tahriri ostida. Kommunal gigiyena fanidan amaliy mashg'ulotlar uchun qo'llanma. Toshkent, 2006 (kutubxona ID 2311).
