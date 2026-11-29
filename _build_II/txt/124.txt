@@ -1,0 +1,41 @@
+124. Tuproqning donadorligini va uning tarkibi.
+Kirish
+Bir xil yomg'ir yog'ganda qumli maydonda suv tez singib ketadi, loyli maydonda esa uzoq turib qoladi. Farq tuproqning tuzilishida: zarralarning kattaligi (donadorligi) va ular orasidagi bo'shliqlar (g'ovaklik) tuproqning suv, havo va issiqlik o'tkazishini, o'z-o'zini tozalash qobiliyatini hamda ifloslantiruvchi moddalarning chuqur qatlamga o'tishini belgilaydi [2, 3].
+Ushbu mavzuda donadorlik va g'ovaklik tushunchalari, ularning o'zaro bog'liqligi, tuproq turlari, havo va suv o'tkazuvchanlik, suv sig'imi va kapillyarlik, gigiyenik ahamiyati hamda laboratoriya tekshiruviga namuna tayyorlash ketma-ket ko'rib chiqiladi.
+Donadorlik nima
+Tuproq kattaligi bir necha mikrondan santimetrgacha bo'lgan qattiq jinslardan tashkil topgan va donadorligi, sochilib turishi hamda g'ovakligi bilan tavsiflanadi. Kattaligi 0,1 dan 3 mm gacha bo'lgan zarralar qumtuproq skeletini tashkil qiladi [2, 4].
+Donadorlik, ya'ni mexanik tarkib qum, chang va loy zarralarining nisbatini ko'rsatadi. Tarkibida 90 foiz qum va 10 foiz loy bo'lsa — qumloq, 10–30 foiz loy bo'lsa — soz tuproq (loytuproq), 50 foizdan ko'p loy bo'lsa — loy tuproq deyiladi [2, 4].
+G'ovaklik nima
+G'ovaklik tuproqdagi bo'shliqlarning umumiy hajmi bo'lib, foizda ifodalanadi. G'ovaklik donadorlikka bog'liq: tuproq qancha mayda bo'lsa, g'ovakligi shuncha kam bo'ladi. Teshiklarining hajmi katta va zarralari yirik tuproqning havo va suv o'tkazuvchanligi yuqori bo'ladi [2, 4].
+G'ovaklarning kattaligi mexanik tarkibga bog'liq: eng yirik g'ovaklar toshloq tuproqda, eng maydasi loy tuproqda uchraydi. Tabiiy g'ovaklardan tashqari kemiruvchi hayvonlar va odamlar faoliyatidan paydo bo'ladigan darzlar va kanallar ham bo'lishi mumkin [3].
+Masalan, qum tuproqning g'ovakligi 40 foiz, torfniki 82 foiz. G'ovaklik yuqori bo'lgan tuproqning filtrlash xususiyati past, shuning uchun u gigiyenik jihatdan nosog'lom deb ataladi. G'ovaklik 60–65 foiz bo'lganda tuproqning o'z-o'zini tozalash jarayoni yaxshi o'tadi [3].
+Havo o'tkazuvchanlik
+Tuproqning havo o'tkazishi g'ovakligiga bog'liq. Bir daqiqada mayda qumdan 1 hajm havo o'tsa, o'rtacha qumdan 84 hajm, yirik qumdan 961 hajm, mayda shag'al toshdan 5195 hajm havo o'tadi [3].
+Tuproq nam bo'lsa va qatlami qalin bo'lsa, havo o'tkazuvchanligi kamayadi. G'ovaklar suvga to'lsa, havo o'tishi pasayadi, hamma g'ovak suvga to'lib yaxlasa havo o'tishi nolga tenglashadi. Barometrik bosim oshishi bilan havo o'tkazuvchanlik ortadi [3].
+Havo o'tkazuvchanlik gigiyenik jihatdan muhim, chunki tuproqqa tushgan organik moddalarning parchalanishi va oksidlanishi kislorod bilan bog'liq. Toza tuproq havosida ko'p uglerod (IV) oksid, suv bug'i va kislorod bo'ladi. G'ovak tuproqda biokimyoviy jarayonlar aerob yo'lda o'tadi, ifloslangan tuproqda esa kislorod yetishmasligidan ammiak, vodorod va boshqa gazlar to'planishi mumkin [3, 2].
+Suv o'tkazuvchanlik va filtrlash
+Tuproqning suv o'tkazuvchanligi deb uning yuza suvlarni shimib olishi tushuniladi. Suvning shimilishi filtratsiyaning birinchi bosqichi, bunda hamma g'ovaklar suvga to'ladi. Namlik ko'p bo'lsa, shimilish kamayadi. Suvga to'yingan tuproqda og'irlik kuchi ta'sirida filtrlash bosqichi boshlanadi [3].
+Filtrlash qatlamining qalinligi 1–2 m, uning suv shimish xususiyatiga qarab har bir kub metr tuproqda 150–350 litr suv ushlanishi mumkin. Ortiqcha suv suv o'tkazmaydigan joyda to'planib, yer osti (quduq) suvlarini hosil qiladi [3].
+Tuproqning filtrlash xususiyati yer osti suvlarini hosil qilishdan tashqari aholi turar joylarida paydo bo'ladigan chiqindi suvlarni zararsizlantirishda ham ishlatiladi. Shu bilan birga g'ovaklari yirik yoki darz ketgan tuproqda kimyoviy va biologik moddalar chuqur qatlamlardagi suvlarni ifloslantirishi mumkin [3].
+Suv sig'imi va kapillyarlik
+Tuproqning suv sig'imi uning shimish va kapillyar kuchlar yordamida namlikni ushlab qolish xususiyatidir. G'ovaklik qancha kichik bo'lsa, suv sig'imi shuncha katta: o'rtacha shag'al 7 foiz, yirik qum 23 foiz, o'rtacha qum 47 foiz, mayda qum 65 foizgacha suv ushlaydi [3].
+Kapillyarlik tuproqning chuqur qatlamlaridagi namlikni yuqoriga ko'tarish xususiyatidir. Donadorlik qancha kam bo'lsa, g'ovaklik kam va kapillyarlik yuqori bo'ladi. Kapillyarligi yuqori tuproqqa poydevor qurish gigiyenik talabga mos kelmaydi, chunki bino qurilgach, podvalga suv sizib chiqishi mumkin [3].
+Issiqlik xossalari va gigiyenik ahamiyati
+Tuproq issiqlikni yomon o'tkazadi, shu sababli yuza qatlamdagi issiqlik va sovuq chuqur qatlamga sekin o'tadi. Tuproq harorati iqlim, relyef, quyosh nuri tushishi, o'simlik va tuproq rangi hamda tuzilishiga bog'liq [2].
+Gigiyenik jihatdan g'ovaklik va donadorlik uch masalani hal qiladi: tuproqning o'z-o'zini tozalash darajasini, yer osti suvlarining ifloslanish xavfini va qurilish uchun yaroqliligini. Namligi yuqori tuproqda binolar poydevori zax bosadi va havo yaxshi o'tmaydi [3].
+Laboratoriya tekshiruvi uchun namuna
+Donadorlikni aniqlash tuproqdan sinama olish va fizik-kimyoviy tekshiruvlar tarkibiga kiradi. Granulometrik tarkib, pH, gumus, makro va mikroelementlar miqdorini aniqlash uchun olingan tuproq namunalari toza polietilen paketlarga solinib, tamg'alanadi, ro'yxatga olinadi va raqamlanadi [5, 1].
+Namuna olishdan oldin har birining maydoni 25 m² bo'lgan ikki uchastka tanlanadi, namunalar burg'u yoki belkurak bilan diagonal bo'yicha 5–6 nuqtadan olinadi. Laboratoriyada namuna aralashtiriladi, tortiladi va teshiklari 3 mm bo'lgan elakdan o'tkaziladi. Elakdan o'tkazish donadorlik tahlilining boshlang'ich bosqichi hisoblanadi [6, 1].
+Donadorlik va g'ovaklikni son jihatidan aniqlashning aniq laboratoriya usullari (elak, areometr, hajmiy zichlik hisobi) kutubxonadagi o'quv matnlarida qadamma-qadam keltirilmagan, shu sababli bu mavzuda usul tafsilotlari uydirilmadi, faqat namuna tayyorlash va natijani baholash qoidalari yozildi [5, 6].
+Amaliy ahamiyati
+Donadorlik va g'ovaklikni bilish gigiyenistga qurilish uchun yer uchastkasini, chiqindi yoki oqava suv ko'milishi mumkin bo'lgan joyni va suv manbasi himoyasini baholashga imkon beradi. Yirik g'ovakli tuproqda ifloslantiruvchi modda tez pastga tushadi, mayda g'ovakli tuproqda esa suv turib qoladi va zax paydo bo'ladi [3].
+Natijalar tuproqning boshqa ko'rsatkichlari, ya'ni zaharli moddalar, mikroblar va gijja tuxumlari bilan birga baholanadi, chunki granulometrik tarkib zararli moddalarning harakatchanligi va o'zlashtirilishiga ham ta'sir qiladi [1].
+Xulosa
+Donadorlik tuproqdagi qum, chang va loy zarralari nisbatini, g'ovaklik esa zarralar orasidagi bo'shliq hajmini ko'rsatadi. Ikkalasi tuproqning havo va suv o'tkazuvchanligini, suv sig'imi va kapillyarligini, o'z-o'zini tozalash qobiliyatini belgilaydi, shu sababli yer osti suvlarini muhofaza qilish va qurilish uchun yer tanlashda muhim gigiyenik ko'rsatkichlar hisoblanadi [3, 2, 4].
+Foydalanilgan adabiyotlar
+[1] Sanitariya qoidalari va me'yorlari: SanQvaM № 0112-26 Tuproqning sanitariya-gigiyenik holatini baholash hamda tuproqdagi ekzogen zararli moddalarning ruxsat etilgan maksimal va taxminiy konsentrat. 2026. Kutubxona (xayrullokomilov.uz/kutubxona), ID 2702; holati: kuchda.
+[2] Duschanov B. A., Iskandarov Sh. T. Umumiy gigiyena. Darslik. 2008. Kutubxona ID 2767.
+[3] Otaboev Sh. T., Iskandarov T. I. Kommunal gigiena: Tibbiyot oliy o'quv yurtlari talabalari uchun darslik. Toshkent: Ibn Sino nomidagi nashriyot-matbaa birlashmasi, 1994. Kutubxona ID 2364.
+[4] Azizov M. A., Solixo'jayev S. S., Qambarova Sh. Q. Gigiyena. Tibbiyot kasb-hunar kollejlari uchun darslik. 2003. Kutubxona ID 2361.
+[5] Esonturdiyev S., Qarshiboyeva M. Gigiyena va sanitariya tekshirishlar texnikasi. 2007. Kutubxona ID 2771.
+[6] Iskandarov T.I. tahriri ostida. Kommunal gigiyena fanidan amaliy mashg'ulotlar uchun qo'llanma. Toshkent, 2006 (kutubxona ID 2311).

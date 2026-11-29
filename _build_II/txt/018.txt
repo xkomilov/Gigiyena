@@ -1,0 +1,40 @@
+18. Antropometrik tekshirish kunning qaysi qismida o'tkazilsa maqsadga muvofiq bo'lar edi.
+Kirish
+Antropometrik tekshiruv natijalari bolaning jismoniy rivojlanishini aniq baholashi uchun tekshiruvni muayyan sharoit va vaqtda o'tkazish kerak. Bu qoida bolalar va o'smirlar gigiyenasi amaliyotida jismoniy rivojlanishni aniqlashda qat'iy qo'llanadi [1].
+Ushbu mavzuda tekshiruvni o'tkazish vaqti, uni o'tkazishga qo'yiladigan boshqa shartlar, tekshiruv muddatlari, yosh bo'yicha tekshiruv dasturi va natijalarni qayd etish ketma-ket ko'rib chiqiladi.
+Tekshiruvni o'tkazish vaqti
+Antropometrik tekshiruvlarni kunning birinchi yarmida, ya'ni ertalabki soatlarda o'tkazish kerak. Tekshiruv to'g'ri sozlangan asboblar yordamida, yorug' xonalarda, qulay mikroiqlim sharoitida, bolani yalang'och qilgan holda bajariladi [1], [2].
+Tekshiruv xonasiga qo'yiladigan shartlar
+Tekshiruv o'tkaziladigan xona yorug' bo'lishi, qulay mikroiqlimga ega bo'lishi kerak: bola yalang'och holatda tekshirilgani uchun havo harorati, namligi va havo harakati qulay sharoitga mos bo'ladi [1].
+Kasalxona xonalari, shuningdek bolalar va o'smirlar uchun xonalarda havoning optimal nisbiy namligi 40–60 foiz, harakat tezligi 0,12–0,3 m/s bo'lishi kerak; bolalar muassasalaridagi asosiy xonalarda nisbiy namlik 40–55 foiz, havo harakati tezligi 0,2 m/s [3], [4].
+Tekshiruv muddatlari
+Kunning vaqtidan tashqari, tekshiruv yosh bosqichiga qarab turli muddatlarda o'tkaziladi: chaqaloqlar har oyda bir marta, ilk bolalik davrida har uch oyda bir marta, maktabgacha yoshda har 3–6 oyda, maktab yoshida yilda bir marta [1].
+Yosh bo'yicha tekshiruv dasturi
+Maktabgacha yoshdagi bolalarning jismoniy rivojlanishini aniqlashda qo'shimcha harakat faoliyati va tilning rivojlanishiga ahamiyat beriladi, o'pkaning hayotiy sig'imi, qo'l va bel mushaklarining kuchini aniqlash zarur emas; o'smirlarda esa jinsiy taraqqiyotga e'tibor beriladi [1].
+Bolalar kun tartibi va tekshiruv vaqti
+Maktabgacha tarbiya yoshidagi bolalar kun tartibi ularning jismoniy, asabiy va ruhiy xususiyatlarini hisobga olgan holda tuziladi va uyqu, faol dam olish mashg'ulotlari hamda ovqatlanishni to'g'ri rejalashtirishdan iborat bo'ladi. Bolalar to'g'ri kun tartibiga rioya qilganda serharakat, kayfiyati chog' bo'ladi, ishtaha bilan ovqatlanadi va darrov uxlab qoladi [1].
+Uyquga ehtiyoj yoshga qarab turlicha: 3–4 yashar bolalar 12–13 soat uxlashi kerak (kunduzi ikki soat uxlash ham shunga kiradi). Mashg'ulot o'tkaziladigan joyni to'g'ri yoritish va yorug'likning chap tarafdan tushishi lozim [1].
+Kun tartibida bola organizmining shartli refleks faoliyati ham shakllanadi: bola ma'lum vaqtda, masalan har 3 soatda ovqatlantirilsa, vaqt shartli signalga aylanadi, uzoq vaqt har kuni ma'lum vaqtda ochiq havoda uxlatiladigan bola shu vaqt kelganda darrov uxlab qoladi. Shu tekshiruvni har safar bir xil vaqtda o'tkazish natijalarni taqqoslashga yordam beradi [1].
+Jismoniy rivojlanishni kuzatishning ahamiyati
+Bolalar va o'smirlarning jismoniy rivojlanish ko'rsatkichlari aholining sanitariya holatini ifodalovchi ma'lumotlardan biri hisoblanadi; ular salomatlik darajasini, shuningdek o'sish va rivojlanish davrida tashqi muhit sharoitining ijobiy yoki salbiy ta'sirini belgilaydi. Jismoniy rivojlanishni aniqlash tibbiy ko'rikdan o'tkazish bilan bir qatorda olib boriladi [1].
+Yoppasiga kuzatish usuli qisqa muddat ichida bir mintaqada sog'lom bolalarda o'tkaziladi, olingan ma'lumotlar yosh, jins va millatga qarab statistika usuli bilan o'rtacha ko'rsatkichlarga aylantiriladi. Ijtimoiy turmush o'zgarishi tufayli bu standart vaqt-vaqti bilan qayta aniqlanadi, chunki keyingi 30–40 yilda yangi tug'ilgan chaqaloqlarning bo'yi 0,5–1 sm uzunroq, vazni 50–100 g ortiqroq bo'lib qolgan [1], [2].
+Tekshiriladigan ko'rsatkichlar
+Tekshiruvda somatometrik ko'rsatkichlar (bo'yning o'tirgan va turgan holdagi uzunligi, tana vazni, ko'krak qafasi kengligi), fiziometrik ko'rsatkichlar (o'pkaning hayotiy sig'imi, qo'l va bel mushaklari kuchi) va somatoskopik ko'rsatkichlar (qad-qomat tuzilishi, umurtqa pog'onasi shakli, ko'krak qafasi, oyoq mushaklari rivojlanishi, teri osti yog' qatlamining miqdori, jinsiy rivojlanish alomatlari) aniqlanadi [2].
+Antropometrik ma'lumotlardan maktablar va ustaxonalarni standart jihozlar bilan ta'minlashda (ularning soni va raqamlari), bolalar kiyim-kechaklari va poyabzal o'lchamini aniqlashda hamda boshqa kerakli buyumlar bilan ta'minlashda foydalaniladi [1].
+Bolalar organizmining yosh xususiyatlari
+Bola organizmi katta odam organizmining mitti nusxasi emas: to'qimalarining va a'zolarining faoliyati kattalarnikidan farq qiladi, rivojlanishning har bir bosqichida to'qimalar tuzilishi ham, barcha a'zolar faoliyati ham ma'lum darajada o'zgaradi. Yasli yoshida bo'yning tez o'sishi va tana vaznining tez ortishi bilan bir qatorda miya faoliyati, avvalo katta yarim sharlar po'stlog'i faoliyati tez takomillashadi [1].
+Maktabgacha tarbiya yoshidagi bolalarda markaziy asab tizimida bosh miya po'stlog'i differensiyasi asosan yetti yoshga borib tugaydi; yetti yashar bolaning jismoniy va asab-ruhiy jihatdan zo'r berib rivojlanishi tayanch-harakat apparati va asab tizimining takomillashishi bilan bog'liq. 4–6 yashar bolalarda qon yaratilishida o'zgarishlar jadal kechadi, 12–15 yoshda qon yaratilishi kattalardagidek bo'lib qoladi [1].
+Organizm a'zo va tizimlarining o'sishi va rivojlanishi bir vaqtda sodir bo'lmaydi (geteroxroniya): hayotning dastlabki yillarida bosh va orqa miya massasi ko'proq ortadi, jinsiy a'zolarning jadal rivojlanishi esa 12 yoshdan keyin boshlanadi; o'sish jarayonida tana proporsiyalari ham o'zgaradi, shu sababli antropometrik ko'rsatkichlar yoshga mos standart bilan solishtiriladi [5].
+Biologik rivojlanish ko'rsatkichlari sifatida suyaklanish darajasi, tishlarning chiqish va almashinish muddatlari, ikkilamchi jinsiy belgilarning paydo bo'lishi, hayz boshlanishi hamda tana uzunligi va uning yillik qo'shilishi olinadi [5].
+Natijalarni qayd etish va baholash
+Antropometrik ko'rsatkichlar shu mintaqa uchun aniqlangan yosh, jins va millatga xos standart bilan taqqoslanadi; baholash sigma, regressiya shkalasi, sentil yoki kompleks usullarda amalga oshiriladi. Antropometrik o'zgarishlari aniqlangan shaxslarda o'zgarish sabablari aniqlanadi va sog'lomlashtirish choralari belgilanadi [2].
+Tekshiruv natijalari bolalar muassasalarida bolalarning kiyim-kechagi, poyabzali va mebellarini tanlashda ham asos bo'ladi; shu bois o'lchash aniq asboblar bilan, bir xil usulda va har bir bolada bir xil sharoitda bajariladi [1].
+Antropometrik tekshiruv natijalari yosh, jins va millat bo'yicha mintaqaviy standart bilan taqqoslanadi va bolaning rivojlanishi o'rtacha, o'rtachadan yuqori yoki past deb baholanadi; rivojlanish bir tekis (uyg'un) yoki bir tekis emasligi ko'rsatkichlarning bo'y uzunligi bilan nisbati orqali aniqlanadi [2].
+Xulosa
+Antropometrik tekshiruvni kunning birinchi yarmida, yorug' xonada, qulay mikroiqlimda, bola yalang'och holatda, to'g'ri asboblar bilan va yosh bosqichiga mos muddatlarda o'tkazish maqsadga muvofiq [1], [2].
+Foydalanilgan adabiyotlar
+[1] Azizov M. A., Solixo'jayev S. S., Qambarova Sh. Q. Gigiyena. Tibbiyot kasb-hunar kollejlari uchun darslik. 2003. Kutubxona ID 2361.
+[2] Duschanov B. A., Iskandarov Sh. T. Umumiy gigiyena. Darslik. 2008. Kutubxona ID 2767.
+[3] Umumiy gigiyena bilan ekologiya. Amaliy mashg'ulotlar uchun o'quv qo'llanma (kutubxona ID 2365).
+[4] Esonturdiyev S., Qarshiboyeva M. Gigiyena va sanitariya tekshirishlar texnikasi. 2007. Kutubxona ID 2771.
+[5] Kuchma V.R. Gigiyena detey i podrostkov. Uchebnik. Moskva, 2010 (kutubxona ID 2301).

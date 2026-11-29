@@ -1,0 +1,38 @@
+50. Havodagi CO2 gazini shprits yordamida qanday aniqlanadi.
+Kirish
+Shprits usuli karbonat angidrid gazining konsentratsiyasini xonada joyida, murakkab asboblarsiz tezkor aniqlashga imkon beradi. Usul ishqoriy eritmaning havodagi CO₂ ni yutib, rangsizlanishiga asoslangan [2].
+Ushbu mavzuda usulning mohiyati, tekshirishga tayyorgarlik, shpritsni to'ldirish va chayqatish tartibi, tashqi havo bilan taqqoslash, hisoblash va natijani baholash ketma-ket ko'rib chiqiladi.
+Usulning mohiyati
+CO₂ konsentratsiyasi tezkor usul — shprits usulida aniqlanadi. Shprisga olingan kuchsiz ishqoriy eritma havo tarkibidagi CO₂ ni o'ziga yutib oladi va shunga ko'ra rangi o'zgaradi (rangsizlanadi): havoda CO₂ qancha ko'p bo'lsa, eritmani rangsizlantirish uchun shuncha kam hajmdagi havo namunasi yetarli bo'ladi [2].
+Tayyorgarlik
+10,0 yoki 20,0 ml hajmli shprits olinib, unga 1 yoki 2,0 ml (aniq o'lchanishi kerak) rang berilgan kuchsiz ishqoriy eritma tortiladi. Shundan keyin shprisning to'liq hajmigacha tekshiriluvchi havo olinadi [2].
+Chayqatish va namunalarni sanash
+Shprits 10–15 marta kuchli chayqatiladi, chunki shprisga olingan ishqoriy eritma havo tarkibidagi CO₂ ni yutib olishi kerak. Agar shprisdagi eritma rangsizlanmasa, shprisdagi havoni asta chiqarib, o'rniga yangi havo namunasi olinadi va yana chayqatiladi; bu jarayon eritma to'liq rangsizlanib ketguncha davom ettiriladi [2].
+Shprisga olingan havo namunalarining soni sanab borilishi shart (A). Xuddi shunday tajriba tashqaridagi toza atmosfera havosi bilan ham bajariladi va u yerda olingan havo namunasining soni (B) bilan ifodalanadi [2].
+Hisoblash
+Xona havosi tarkibidagi karbonat angidrid gazining konsentratsiyasi X = (B / A) · 0,03 % formulasi bo'yicha hisoblanadi, bunda 0,03 — atmosfera havosidagi CO₂ ning konsentratsiyasi, B va A — mos ravishda tashqi va xona havosining rangsizlanish uchun olingan namunalari soni [2].
+Natijani baholash
+Yashash va jamoat uylari, kasalxonalar havosi uchun CO₂ konsentratsiyasining 0,1 foizgacha bo'lishiga ruxsat etiladi; bu qiymatdan ortishi xona havosining yaxshi shamollatilmaganini ko'rsatadi [2].
+Bolalar muassasalarida o'quv xonalari havosi sun'iy ventilyatsiya orqali almashtiriladi, o'quv xonalarining shamollatilishi har bir o'quvchini 4,5–5 m³ havo bilan ta'minlashi zarur; sinf harorati 16–18 °C, nisbiy namlik 40–60 foiz, havoning yo'nalish tezligi 0,1 m/s bo'lishi kerak [3].
+Maktabdagi temir va yog'ochga ishlov berish ustaxonalarida, yig'ilishlar zalida har bir kishi hisobiga kelayotgan havo kamida soatiga 20 m³, sport zalida esa soatiga 80 m³ bo'lishi lozim. Sinflarda CO₂ ning miqdori tez ortib boradi va 15 daqiqadan so'ng ruxsat etilgan chegaraga yetadi [3].
+Natijaning gigiyenik izohi
+Xona havosidagi CO₂ miqdori 0,07–0,1 foizdan ortsa, havo yoqimsiz hidga ega bo'ladi va organizm funksional holatining yomonlashuvi sodir bo'lishi mumkin. CO₂ miqdori oshishi bilan bir vaqtda havo harorati va namligi ko'tariladi, yengil ionlar soni kamayadi va mikroorganizmlar miqdori ortadi, shu sababli karbonat angidrid antropogen ifloslanishning qiyosiy ko'rsatkichi sifatida ishlatiladi [4], [2].
+Kasalxona xonalari havosining antropogen ifloslanish darajasi ularning shamollatilish sifatini ta'riflaydi: palatalar havosida ammiak, vodorod sulfid, merkaptanlar, indol, dezinfeksiyalovchi va dorivor moddalar uchrashi mumkin, ular bemorlarda bosh og'rishi, toliqish va uyquning buzilishiga, tibbiy xodimlarda ish qobiliyatining pasayishiga olib keladi [2].
+Kasalxonalarda shamollatishga qo'yiladigan talablar
+Davolash-profilaktika muassasalarida isitish, shamollatish va konditsionerlash tizimlari xonalar mikroiqlimi va havo muhitining optimal sharoitlarini ta'minlashi shart. Palataga havo oqimi 1 nafar katta yoshli va 1 nafar kichik yoshli bemor uchun soatiga 80 m³ ni tashkil qilishi kerak; palatalardan havoni tortuvchi shamollatish individual kanallar orqali amalga oshiriladi [1].
+Havo harorati, namligi va havo muhitining kimyoviy moddalar bilan ifloslanganligi ustidan nazorat, shamollatish tizimining ishlashi va havo almashinuvi darajasi operatsiya xonalarida, tug'ruq va intensiv terapiya palatalarida 3 oyda bir marta, yuqumli va sil kasalliklari shifoxonalarida, bakteriologiya va virusologiya laboratoriyalarida, rentgen xonalarida 6 oyda bir marta, qolgan xonalarda 12 oyda bir marta tekshiriladi [1].
+Bolalar muassasalarida tabiiy shamollatish
+Bolalar muassasalarida yopiq binolardagi havoning kimyoviy tarkibi va fizikaviy xususiyatlari o'zgaradi: karbonat angidrid, suv bug'lari va og'ir ionlar miqdori ortadi, havoning changlanishi va bakterial ifloslanishi ko'payadi, organik aralashmalar paydo bo'ladi. Havoning tabiiy yo'l bilan almashinuvi deraza va eshiklar orqali amalga oshiriladi, shu bilan bir qatorda o'quv xonalarida 1 soat mobaynida 1 martalik havo almashinuvini ta'minlovchi tabiiy so'ruvchi ventilyatsiya o'rnatish ko'zda tutilgan [3].
+Bolalar muassasalaridagi asosiy xonalarda nisbiy namlik 40–55 foiz, havo harakatining tezligi 0,2 m/s bo'lishi kerak; bolalar komfort havoda o'zlarini yaxshi his etadilar, kam terlaydilar va kamroq kasal bo'ladilar [3].
+Tekshirishni tashkil etish
+Tekshirishning ko'rgazmali bo'lishi uchun auditoriya havosi mashg'ulotning birinchi yarmida shamollatilmaydi; shundan keyin shprits usuli bilan xonadagi antropogen ifloslanish aniqlanadi. Natija bo'yicha kerakli shamollatish karraligi va amaldagi shamollatish karraligi hisoblanadi [2].
+Kerakli havo hajmi V₁ = p · 37 m³/soat (p — xonadagi odamlar soni), kerakli havo almashinish karraligi KBHAK = V₁ / V₂ (V₂ — xona hajmi). Amaldagi shamollatish uchun shamollatish tuynugining maydoni (S) va u orqali kiradigan havoning tezligi (V₁) o'lchanadi, bir soatda kiradigan havo hajmi V = S · V₁ · 3600 m³/soat formulasi bilan topiladi; masalan, maydoni 0,04 m² tuynuk orqali 0,2 m/s tezlikda havo kirsa, soatiga 28,8 m³ havo kiradi [2].
+Havoning bakteriologik ifloslanishi bilan birga baholash
+CO₂ bilan bir vaqtda havoda mikroblar soni ham aniqlanadi: kasalxona xonalari havosi toza bo'lishining ko'rsatkichlari sifatida CO₂ miqdori va 1 m³ havodagi mikroblar soni qo'llanadi [2].
+Xulosa
+Shprits usulida kuchsiz ishqoriy eritma rangsizlanguncha xona va tashqi havo namunalari soni sanalib, X = (B/A)·0,03 foiz formulasi bilan CO₂ konsentratsiyasi hisoblanadi; natija 0,1 foiz me'yori bilan solishtirilib, shamollatish sifati baholanadi [2], [3].
+Foydalanilgan adabiyotlar
+[1] SanPiN № 0020-22. Davolash-profilaktika muassasalarini loyihalashtirish, qurish va ekspluatatsiya qilishning sanitariya qoidalari, normalari va gigiyena normativlari. 2022.
+[2] Umumiy gigiyena bilan ekologiya. Amaliy mashg'ulotlar uchun o'quv qo'llanma (kutubxona ID 2365).
+[3] Esonturdiyev S., Qarshiboyeva M. Gigiyena va sanitariya tekshirishlar texnikasi. 2007. Kutubxona ID 2771.
+[4] Azizov M. A., Solixo'jayev S. S., Qambarova Sh. Q. Gigiyena. Tibbiyot kasb-hunar kollejlari uchun darslik. 2003. Kutubxona ID 2361.

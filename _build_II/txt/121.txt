@@ -1,0 +1,34 @@
+121. Biologik moddalarga sarf bo'lgan kislorodni (BPK)aniqlash.
+Kirish
+Oqava suv uy-ro'zg'or, sanoat va yomg'ir oqovalaridan hosil bo'ladi va tarkibida organik moddalar, muallaq zarralar, mikroblar hamda gijja tuxumlari bo'lishi mumkin. Uni tozalash stansiyasiga kelganda va tozalangandan keyin tekshirish tozalash samarasini va suv havzasiga tashlash xavfini baholashga imkon beradi [1].
+Ushbu mavzuda oqava suvdan sinama olish usullari, fizik xususiyatlarni aniqlash, muallaq va cho'kadigan moddalar, kimyoviy ko'rsatkichlar va biokimyoviy kislorod ehtiyoji (BKE) bo'yicha baholash ketma-ket ko'rib chiqiladi.
+Sinama olish usullari
+Oqava suvdan sinama olish sanitariya shifokori qo'ygan maqsadga bog'liq. Oqava suv hosil bo'lishi bir tekis bo'lsa, o'rtacha smenali yoki o'rtacha sutkalik sinama olinadi: har soatda bir xil hajmda (250–300 ml) namuna olinib, aralashtiriladi. Notekis bo'lsa, bir martalik namunalar olinib, o'rtacha arifmetik qiymat hisoblanadi [1].
+Hosil bo'lish tartibsiz bo'lsa, o'rtacha proporsional sinama olinadi, ya'ni hosil bo'layotgan hajmga mutanosib: birinchi soatda 500 m³ chiqsa 0,5 l, ikkinchi soatda 1000 m³ chiqsa 1,0 l. Sinama katta toza idishga solinadi, 3°C da saqlanadi, sutkadan keyin aralashtirilib, tahlil uchun 1–3 l olinadi [1].
+Tozalash samarasini tekshirishda kirayotgan va tozalangan suv bitta oqimdan olinishi kerak, shuning uchun ular bir vaqtda emas, suvning inshootdan o'tish vaqti hisobga olingan holda olinadi. Namuna bilan birga kuzatuv varaqasi to'ldiriladi: joy, sinama xarakteri (bir martalik, o'rtacha smenali, o'rtacha proporsional), harorat, hid, rang, tiniqlik, tahlil dasturi, vaqt, konservatsiya usuli [1].
+Fizik xususiyatlar
+Harorat sinama olingan joyning o'zida termometr bilan o'lchanadi. Tashqi ko'rinishda yuzada parda, muallaq va suzib yuruvchi moddalar borligi aniqlanadi. Rang cho'ktirilgan yoki filtrlangan suvni 20 sm (yoki 10 sm) rangsiz silindrda oq fonda distillangan suv bilan solishtirib baholanadi: rangsiz, yashilroq, och sariq, qo'ng'ir [1].
+Hid xona haroratida va 60°C gacha isitilganda aniqlanadi, shuningdek hidning yo'qolish darajasi suvni 2, 4, 8, 10, 20 va undan ko'p marta suyultirib topiladi. Tiniqlik ichimlik suvidagi kabi Snellen shriftida aniqlanadi [1].
+Cho'kadigan va muallaq moddalar
+Cho'kadigan moddalar Lisenko silindrida aniqlanadi: yaxshilab aralashtirilgan oqava suv silindrga quyiladi, ma'lum vaqt oralig'ida (har 30 daqiqada) tushgan cho'kma ml da o'lchanadi, natija 1 litr suvdagi ml bilan beriladi. Og'irligi bo'yicha 2 soatdan keyin suv sekin to'kilib, qolgan 100 ml cho'kmali suv Bezzol filtridan o'tkaziladi, quritiladi va tortiladi [1].
+Muallaq moddalar miqdori 10 mg/l dan oshganda Bezzol filtri usuli qo'llanadi: filtr 105°C da 5 soat quritilib tortiladi, 500–1000 ml oqava suv o'tkazilgach yana quritilib tortiladi va farq X = (m₂ − m₁) × 1000 / V formulasi bilan mg/l da hisoblanadi [1].
+Kimyoviy ko'rsatkichlar
+Oqava suvning kimyoviy tahlili tozalash bosqichlariga qarab to'liq yoki qisqa dastur bo'yicha o'tkaziladi. To'liq tahlilda namlik, kimyoviy moddalar, uglevodlar (nemi va alfa tsellyuloza), umumiy va oqsil azoti, fosfor, SFM (sirt faol moddalar), temir, mis, xrom, radioaktiv moddalar va gijja tuxumlari aniqlanadi, qisqa tahlilda esa namlik [1].
+Aerotenklarda faol cho'kma dozasi har kuni (hajm bo'yicha foizda va g/l da), tozalangan suvdagi erigan kislorod sutkada 1–2 marta, cho'kma indeksi, cho'kish tezligi, mikroorganizmlar soni va faol cho'kmaning kislorodga ehtiyoji 10 kunda 2 marta tekshiriladi [1].
+Erigan kislorod
+Tozalangan oqava suvdagi erigan kislorod stansiyadan chiqayotgan suvdan ikki marta (ertalab va kechqurun) olinadi va xuddi shu paytda aniqlanadi. Aerotenkda erigan kislorodni nazorat qilish uchun faol cho'kma bilan birga 500 ml shisha idishga olinadi, idishga oldindan 2–3 ml 5 foizli simob dixlorid yoki 5 ml 10 foizli mis kuporosi solingan bo'lishi kerak [1].
+Bunday konservatsiya mikroorganizmlar kislorodni sarflashini to'xtatadi, shu sababli namuna olinganida kislorod miqdori saqlanib qoladi [1].
+Biokimyoviy kislorod ehtiyoji (BKE)
+BKE suvdagi organik moddalarni mikroorganizmlar oksidlashi uchun sarflanadigan kislorod miqdori bo'lib, mg O₂/l da ifodalanadi. Organik moddalarning biokimyoviy oksidlanishi suv organik moddalardan tozalanishning asosiy yo'llaridan biri hisoblanadi [1].
+BKE₅ besh kunlik ko'rsatkich bo'lib, aerotenkning organik yuklamasi (bir sutkada 1 g cho'kmaga 0,1 g BKE₅ dan oshmasligi) va oqava suv tozalash samarasini baholashda ishlatiladi. Sanitariya talabiga ko'ra suv havzasiga tashlanayotgan maishiy oqava suvda BKE 15–20 mg/l O₂ dan oshmasligi, turg'unligi esa 80 foizdan kam bo'lmasligi kerak [1].
+BKEni aniqlashning laboratoriya bosqichlari (suyultirish, inkubatsiya, kislorod farqi) kutubxonadagi o'quv matnlarida batafsil bayon etilmagan, shu sababli bu mavzuda uydirilmadi, faqat ko'rsatkichning ma'nosi va qiymatlari yozildi [1].
+Epidemiologik xavf va koli-titr
+Tozalanmagan maishiy oqava suvning bir litrida bir necha ming patogen mikroorganizm va yuz minglab gijja tuxumi bo'lishi mumkin. Epidemiologik xavfsizlikning bilvosita ko'rsatkichi koli-titr: zararsizlantirilgandan keyin u 0,000001 dan 1 gacha ko'tarilsa, oqava suv epidemiologik jihatdan xavfsiz hisoblanadi [1].
+Natijani baholash
+Natijalar organoleptik, kimyoviy, bakteriologik va gidrobiologik me'yorlar guruhlari bo'yicha baholanadi, har bir guruhga qisqa xulosa yoziladi, so'ng sanitariya tekshiruvi va laboratoriya natijalari bir-biri bilan solishtirilib, tozalash samarasi va havzaga tashlash shartlari bo'yicha umumiy xulosa tuziladi [1].
+Amaliy ahamiyati
+Fizik va kimyoviy ko'rsatkichlar tozalash inshootlarining ishini nazorat qilishda ishlatiladi: kirishdagi va chiqishdagi muallaq modda, BKE va kislorod farqi tozalash samarasini ko'rsatadi. Natija me'yordan oshsa, buzilish sabablari (yuklama oshgani, sanoat oqovasining qo'shilishi, elektr uzilishi) aniqlanadi [1].
+Xulosa
+Oqava suv tekshirilganda o'rtacha yoki o'rtacha proporsional sinama olinadi, fizik (harorat, ko'rinish, rang, hid, tiniqlik, cho'kadigan va muallaq moddalar), kimyoviy va BKE ko'rsatkichlari aniqlanadi. BKE organik ifloslanish va tozalash samarasining asosiy ko'rsatkichi bo'lib, suv havzasiga tashlanadigan oqovada 15–20 mg/l O₂ dan oshmasligi kerak [1].
+Foydalanilgan adabiyotlar
+[1] Iskandarov T.I. tahriri ostida. Kommunal gigiyena fanidan amaliy mashg'ulotlar uchun qo'llanma. Toshkent, 2006 (kutubxona ID 2311).

@@ -1,0 +1,36 @@
+49. Havodagi CO2 gazi qanday aniqlanadi.
+Kirish
+Karbonat angidrid gazi (CO₂) yashash va jamoat binolari havosining antropogen ifloslanish ko'rsatkichi sifatida baholanadi, shu sababli uning miqdori xonalar shamollatilishining sifatini ko'rsatadi. Gazning konsentratsiyasi tezkor usulda — shprits usulida aniqlanadi [1].
+Ushbu mavzuda karbonat angidridning gigiyenik ahamiyati, uni aniqlashning shprits usuli, hisoblash formulasi, natijani baholash va uni shamollatish karraligi bilan bog'lash ketma-ket ko'rib chiqiladi.
+Karbonat angidridni aniqlashning gigiyenik asoslari
+Karbonat angidrid gazi havoning antropogen ifloslanishining qiyosiy ko'rsatkichi hisoblanadi, chunki uning konsentratsiyasi ortishi chiqariladigan havo tarkibida CO₂ ning yuqori konsentratsiyasi bilan bog'liq. CO₂ konsentratsiyasi ortishi bilan bir vaqtda havo namligi, boshqa antropogen kimyoviy ifloslantiruvchilar va mikroorganizmlar soni ham ortadi [1].
+Atmosfera havosida karbonat angidrid konsentratsiyasi juda turg'un (0,03–0,04 foiz), chunki tabiatda uning aylanishi to'xtovsiz davom etadi. Nafas chiqariladigan havoda u 4,4 foiz miqdorida bo'ladi, shuning uchun yaxshi shamollatilmaydigan xonalarda ko'p odam to'planganda gaz to'planadi [2].
+Karbonat angidrid gazining havoda paydo bo'lish manbalari organik moddalarning chirish va parchalanish jarayonlari, uning tuproqdan va mineral manbalardan ajralishi, odamlar va hayvonlarning nafas olishidir. Uning balansi o'simliklar, okean, dengiz, ko'l va daryolarning ochiq sathlari tomonidan yutilishi hamda atmosfera yog'in-sochinlari yuvib ketishi hisobiga saqlanib turadi [2].
+Yashash va jamoat binolari, kasalxonalar havosi uchun karbonat angidrid konsentratsiyasi 0,1 foizgacha bo'lishiga ruxsat etiladi; bu qiymatdan ortishi xona havosining yomon shamollatilganidan dalolat beradi [1].
+Shprits usuli
+CO₂ konsentratsiyasini tezkor aniqlash uchun shprits usuli qo'llanadi. 10,0 yoki 20,0 ml hajmli shprits olinib, unga 1 yoki 2,0 ml (aniq o'lchab) rang berilgan kuchsiz ishqoriy eritma tortiladi, so'ng shprisning to'liq hajmigacha tekshiriluvchi havo olinadi [1].
+Shpritsni 10–15 marta kuchli chayqatiladi, chunki shprisga olingan ishqoriy eritma havodagi CO₂ ni o'ziga yutib olishi kerak. Agar shprisdagi eritma rangsizlanmasa, shprisdagi havoni asta chiqarib, o'rniga yangi havo namunasi olinadi va yana chayqatiladi; shu tariqa eritma to'liq rangsizlanib ketguncha davom ettiriladi [1].
+Shprisga olingan havo namunalarining soni sanab boriladi (A). Xuddi shunday tajriba tashqaridagi toza atmosfera havosi bilan ham bajariladi va u yerda olingan havo namunasining soni B bilan ifodalanadi [1].
+Hisoblash
+Xona havosi tarkibidagi karbonat angidrid gazining konsentratsiyasi quyidagi formula bo'yicha hisoblanadi: X = (B / A) · 0,03 %, bunda 0,03 — atmosfera havosidagi CO₂ ning konsentratsiyasi, A — xona havosining olingan namunalari soni, B — tashqi havo namunalari soni [1].
+Havoning antropogen ifloslanishi
+Kasalxona xonalari havosida amalda doim turli xil kimyoviy moddalar va mikroorganizmlar uchraydi. Kimyoviy moddalar palatalar havosida antropogen kelib chiqishga ega mahsulotlar (ammiak, vodorod sulfid, merkaptanlar, indol va boshqalar), dezinfeksiyalovchi moddalar hamda kichik konsentratsiyada dorivor moddalar ko'rinishida bo'ladi [1].
+Bu moddalar kichik konsentratsiyada bo'lgani uchun o'tkir zaharlanishlarni keltirib chiqarmaydi, ammo bemorlarning umumiy holatiga ta'sir etib, bosh og'rishi, toliqish sezgisi, kamquvvatlik va uyquning buzilishi kabi ko'rinishlarda namoyon bo'ladi. Havoning antropogen ifloslanishi tibbiy xodimlarning ish qobiliyatiga ham ta'sir qiladi, dorivor moddalar bilan ifloslanish esa ularda allergik kasalliklar shakllanishining asosiy omillaridan biri bo'lishi mumkin [1].
+Qoida bo'yicha kasalxona xonalari havosining antropogen ifloslanish darajasi ularning shamollatilish sifatini ta'riflaydi. Havoning tozalik ko'rsatkichlari sifatida ko'pincha karbonat angidrid gazi miqdori hamda 1 m³ havodagi mikroblar soni qo'llanadi [1].
+Karbonat angidridning organizmga ta'siri
+Karbonat angidrid gazi nafas markazining fiziologik qo'zg'atuvchisidir. Havoda uning miqdori 0,06 foizdan 1 foizgacha oshishi organizmda ayrim funksional siljishlar keltirib chiqarishi mumkin; yuqori miqdorda (10–12 foiz) bo'lganda narkotik ta'sir ko'rsatib, o'limga olib kelishi mumkin [2].
+Yaxshi shamollatilmagan xonalarda ko'pchilik odamlar yig'ilganda karbonat angidrid to'planishi bilan parallel ravishda hayot faoliyatining boshqa mahsulotlari miqdori oshadi, havo harorati va namligi ko'tariladi, yengil ionlar soni kamayadi va mikroorganizmlar miqdori ortadi [2].
+Kasalxona xonalari havosi mikrobli ifloslanishining ko'rsatkichlari
+Karbonat angidrid bilan bir qatorda havo toza bo'lishining mezoni sifatida mikroblar soni qo'llanadi. Operatsiya xonalarida 1 m³ havoda mikroblar soni 500 dan oshmasa, operatsiyadan keyin esa 1000 tadan oshmasa, havo toza hisoblanadi; tug'ruqxonalar va jonlantirish xonalarida 1500 tadan, tug'ishdan keyingi palatalarda 2000 tadan oshmasligi shart [1].
+Natijani baholash
+Olingan konsentratsiya 0,1 foiz bilan solishtiriladi: bu qiymatdan ortishi xonaning yetarli shamollatilmaganini ko'rsatadi. Xona havosidagi CO₂ miqdori 0,07–0,1 foizdan ortsa, havo yoqimsiz hidga ega bo'ladi va organizm funksional holatining yomonlashuvi sodir bo'lishi mumkin [1], [2].
+Tekshirishning ko'rgazmali bo'lishi uchun auditoriya havosi mashg'ulotning birinchi yarmida shamollatilmaydi; xona havosining antropogen ifloslanishi CO₂ bo'yicha aniqlanadi [1].
+Shamollatish karraligi bilan bog'lash
+Xonadagi havo tozaligini (CO₂ miqdoriga qarab baholanganda) saqlash uchun 1 soat davomida bir odam uchun kamida o'rtacha 37 m³ havo kirishi lozim. Kerakli havo hajmi V₁ = p · 37 m³/soat formulasi bilan topiladi (p — xonadagi odamlar soni), kerakli havo almashinish karraligi esa KBHAK = V₁ / V₂ (V₂ — xona hajmi, m³) [1].
+Amaldagi shamollatish karraligini aniqlash uchun shamollatish tuynugi maydoni (S) va undan o'tadigan havoning tezligi (V₁) o'lchanadi; bir soat davomida xonaga kiradigan havo hajmi V = S · V₁ · 3600 m³/soat formulasi bilan hisoblanadi, amaldagi karralik esa shu hajmning xona hajmiga nisbatiga teng [1].
+Kasalxona palatalarining shamollatilishi soatiga ikki karralik bo'lishini ta'minlash kerak; bunda xonadagi odamlar soni hisobga olinadi [1].
+Xulosa
+Havodagi karbonat angidrid gazi shprits usulida: kuchsiz ishqoriy eritma rangsizlanguncha xona va tashqi havo namunalari soni sanalib, X = (B/A)·0,03 foiz formulasi bilan hisoblanadi, natija 0,1 foiz me'yori bilan solishtirilib, xonaning shamollatish sifati baholanadi [1], [2].
+Foydalanilgan adabiyotlar
+[1] Umumiy gigiyena bilan ekologiya. Amaliy mashg'ulotlar uchun o'quv qo'llanma (kutubxona ID 2365).
+[2] Azizov M. A., Solixo'jayev S. S., Qambarova Sh. Q. Gigiyena. Tibbiyot kasb-hunar kollejlari uchun darslik. 2003. Kutubxona ID 2361.

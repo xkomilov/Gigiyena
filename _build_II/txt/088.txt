@@ -1,0 +1,46 @@
+88. Havoning namligini qanday turlarini bilasiz, qaysi moslamalar yordamida o'lchanadi.
+Kirish
+Havo namligi ko'zga ko'rinmaydi, lekin ish joyida uni odam darrov his qiladi: nam sexda havo bo'g'iq, quruq xonada tomoq qurib qoladi. Mehnat gigiyenasida namlik mikroiqlimning to'rt ko'rsatkichidan biri hisoblanadi va uni asbob bilan aniqlash shifokorning asosiy amaliy ko'nikmalaridan biridir [1, 2].
+Ushbu mavzuda havo namligi turlari, uning organizmga ta'siri, normativ darajasi, o'lchash asboblari va tartibi, o'lchash joyi hamda natijani baholash ketma-ket ko'rib chiqiladi.
+Namlik turlari
+Havo namligi uch ko'rsatkich bilan ifodalanadi. Absolyut namlik bir kub metr havoda tekshiruv sharoitida bor bo'lgan suv bug'i miqdoridir. Maksimal namlik shu sharoitda bir kub metr havoni to'liq to'yintirish uchun kerak bo'ladigan suv bug'i miqdoridir [2].
+Nisbiy namlik esa absolyut namlikning maksimal namlikka nisbati bo'lib, foizda ifodalanadi. Gigiyena amaliyotida havoning namlik darajasi aynan nisbiy namlik bo'yicha baholanadi, chunki u havo qancha bug' ushlay olishiga nisbatan qanchasini ushlab turganini ko'rsatadi [2].
+Namlikning organizmga ta'siri
+Namlik issiqlik almashinuviga bevosita ta'sir qiladi. Organizm issiqlikni ter bug'lanishi orqali chiqaradi: 1 g ter bug'langanda 0,6 kkal issiqlik sarflanadi. Havo nam bo'lsa, ter bug'lanishi qiyinlashadi, issiqlik chiqishi sekinlashadi va odam tezroq qiziydi [2].
+Shu sababli yuqori harorat va yuqori namlik birga bo'lganda mikroiqlim eng noqulay bo'ladi, ishlab chiqarishda bu alohida mikroiqlim turi hisoblanadi. Past namlik esa shilliq qavat va terining qurishiga olib kelishi mumkin [2].
+Namlikning normativ darajasi
+Ishlab chiqarish xonalarida nisbiy namlikning optimal darajasi yilning sovuq davrida 40–60 foiz. Ruxsat etilgan sharoitda sovuq davrda namlik 75 foizdan oshmasligi kerak [1].
+Yilning issiq davrida namlik harorat bilan bog'langan holda cheklanadi: yengil Ia ishda havo harorati 32°C bo'lganda nisbiy namlik 30 foizdan, yengil Ib ishda 31°C da 35 foizdan, o'rtacha IIa ishda 30°C da 40 foizdan, IIb ishda 29°C da 45 foizdan oshmasligi lozim. Mantiq oddiy: harorat qancha yuqori bo'lsa, ter bug'lanishiga halal bermaslik uchun namlik shuncha past bo'lishi kerak [1].
+Namlikni o'lchash asboblari
+Havoning harorati va nisbiy namligi psixrometrik tamoyilga asoslangan asboblar bilan o'lchanadi, bulardan eng ko'p ishlatiladigani aspiratsion psixrometrdir. Unda ikkita termometr bor: quruq va xo'llangan (ho'l) termometr. Ho'l termometrdan suv bug'lanib, uni sovitadi, shu sababli ikki termometr o'rtasidagi farq qancha katta bo'lsa, havo shuncha quruq bo'ladi [1, 2].
+Nurli issiqlik manbalari bo'lmagan joylarda psixrometr yetarli. Nurlanish manbalari bo'lib, psixrometr ko'rsatkichi buzilishi mumkin bo'lgan joylarda esa harorat va nisbiy namlik sutkalik va haftalik termograf hamda gigrograflar yordamida baholanadi [1].
+Asbobning aniqligi ham nazorat qilinadi: nisbiy namlikni o'lchash oralig'i 10 dan 90 foizgacha, ruxsat etilgan xatolik ±5 foiz. Quruq termometr bo'yicha harorat ±0,2°C aniqlikda o'lchanishi kerak. Termometrlar davlat tekshiruvidan o'tgan, kalibrlangan va kerak bo'lsa issiqlik nurlanishidan himoyalangan bo'lishi shart [1].
+Psixrometr bilan o'lchash tartibi
+Psixrometrni tayyorlash uchun ho'l termometr sharchasi distillangan suv bilan namlanadi, ventilyator yoqiladi va psixrometr kerakli joyga osiladi. Taxminan 7–8 daqiqadan keyin ho'l va quruq termometrlarning ko'rsatkichi yoziladi [2].
+Aspiratsion psixrometr uchun psixrometrik jadvalga ko'ra quruq va ho'l termometr ko'rsatkichlariga mos nisbiy namlik topiladi. Jadval bo'lmasa hisoblash usulidan foydalanish mumkin. Shuning uchun ish oldidan asbob tayyorligi va suv sifati tekshiriladi [2].
+O'lchash joyi va vaqti
+Havo harorati, nisbiy namligi va harakat tezligi o'tirib bajariladigan ishda poldan 1,0 m balandlikda, tik turib bajariladigan ishda 1,5 m balandlikda o'lchanadi. O'lchash doimiy ish joyida ham, doimiy bo'lmagan ish joyida ham mahalliy issiqlik yoki namlik chiqarish manbalaridan eng yaqin va eng uzoq masofada bir marta o'tkaziladi [1].
+Mikroiqlim parametrlari yilning issiq va sovuq faslida, bir kun davomida smenaning boshida va o'rtasida o'lchanadi. Texnologik sabab bilan sharoit tebransa, smena davomidagi eng katta va eng kichik termik yuklama paytida ham o'lchanadi. Bunday vaqt tanlovi namlikning kun ichidagi o'zgarishini ushlab olishga imkon beradi [1].
+Ish joylari zich joylashgan va mahalliy manbalar bo'lmagan xonada o'lchash uchastkalari butun xona bo'ylab taqsimlanadi: maydoni 100 m² gacha xonada kamida 4 uchastka, 101–400 m² da 8 uchastka, undan katta xonada uchastkalar orasidagi masofa 10 m dan oshmasligi kerak [1].
+Natijani baholash va rasmiylashtirish
+Olingan natijalar bayonnomaga yoziladi, amaldagi sanitariya talablaridan ish toifasi va yil davriga mos me'yor ko'chirib olinadi va o'lchangan qiymat u bilan solishtiriladi. Hamma mikroiqlim parametrlari me'yor chegarasida bo'lsa, gigiyenik talab bajarilgan hisoblanadi [2, 1].
+Shuning uchun bitta namlik ko'rsatkichi me'yorda bo'lishi yetarli emas: harorat yoki havo tezligi oshib ketgan bo'lsa, umumiy baho qoniqarsiz bo'ladi. Namlikka baho berish metodik jihatdan butun mikroiqlimga baho berish bosqichining bir qismi [1].
+O'lchashga tayyorgarlik va bosqichlar
+Mikroiqlimga gigiyenik baho berish bosqichma-bosqich olib boriladi. Avval texnologik jarayon o'rganiladi: havo holatiga ta'sir etuvchi omillar va ularning manbalari, issiqlik nurlanishi manbalari hamda mavjud sog'lomlashtirish choralari aniqlanadi. So'ng ish xonalarining eskizi chizilib, tekshiruv o'tkaziladigan nuqtalar belgilanadi [2].
+Shundan keyin asboblar yordamida o'lchov o'tkaziladi, natijalar amaldagi talablarga solishtirib baholanadi va talabga javob bermaydigan sharoitni yaxshilash choralari ishlab chiqiladi. Bu bosqichlarni mehnat gigiyenasi shifokori olib boradi, o'lchovning o'zini esa sanitariya-gigiyena laboratoriyasi xodimlari bajaradi [2].
+Shifokor laboratoriyaga talabnoma beradi va unda tadqiqot qachon, qayerda va qanday sharoitda o'tkazilishi ko'rsatiladi. Markazda laboratoriya bo'lmasa, o'lchovni mehnat gigiyenasi bo'limi xodimlari bajaradi, shuningdek yirik korxonalar qoshidagi maxsus laboratoriyalardan ham foydalanish mumkin [2].
+Ish toifalari va ish joyi tushunchalari
+Normativlar ish toifasiga qarab farqlanadi, toifa esa organizmning umumiy energiya sarfiga ko'ra belgilanadi. Yengil ishlar (I toifa) soatiga 120 kkal gacha (Ia, o'tirib bajariladigan ish) va 120–150 kkal (Ib, o'tirib, tik turib yoki yurib, biroz jismoniy zo'riqish bilan) bo'lgan faoliyatni qamrab oladi [1].
+O'rtacha og'irlikdagi ishlar (II toifa) soatiga 150–200 kkal (IIa, yurib bajariladigan va 1 kg gacha buyum ko'chiriladigan ishlar) va 200–250 kkal (IIb, 10 kg gacha yuk tashish bilan) energiya sarfi bilan tavsiflanadi. Og'ir ishlar (III toifa) soatiga 250 kkal dan ortiq bo'lib, doimiy ravishda 10 kg dan ortiq yuk ko'chirishni o'z ichiga oladi [1].
+Ish joyi ham ikki turga bo'linadi. Doimiy ish joyi — xodim ish vaqtining 50 foizdan ortig'ida yoki uzluksiz 2 soatdan ortiq bo'ladigan joy, doimiy bo'lmagan ish joyi esa bundan kam vaqt bo'ladigan joy. Ishchi hudud pol yoki maydoncha sathidan 2 m balandlikkacha bo'lgan bo'shliqdir [1].
+Nam sharoitdagi ishlab chiqarish holati
+Galvanika sexi nam mikroiqlimning tipik holati. Unda buyumlar yog'sizlantirish va kislotali ishlov uchun issiq suvli vannalarga botiriladi. Sexda qishda havo harorati 18–20°C, nisbiy namlik 80–85 foiz, havo tezligi 0,3–0,4 m/s bo'lgan hol uchun baho berilganda mikroiqlim talablar bilan solishtirilgan: sovuq davrda harorat 18–20°C, namlik 40–60 foiz, tezlik 0,2 m/s dan oshmasligi kerak, ya'ni namlik va tezlik talabdan yuqori [2].
+Bu holatda organizmdan issiqlik asosan ter bug'lanishi orqali chiqadi, namlik yuqori bo'lgani uchun bu yo'l qiyinlashadi. Shifokor bunday sexda namlikni o'lchaydi, namlik manbalarini (vannalar) aniqlaydi va mahalliy tortuvchi shamollatishning samaradorligini baholaydi [2].
+Amaliy ahamiyati
+Namlikni aniqlashni bilgan mutaxassis nam sexlar (galvanika, bo'yash, to'qimachilik) va issiq sexlarda ish sharoitini to'g'ri baholaydi va qaysi chora, ya'ni shamollatish, havoni quritish yoki himoya vositalari zarurligini aniqlaydi [2, 1].
+Aniq o'lchov asosida tuzilgan baho nafaqat tekshiruv uchun, balki xodim uchun ham foydali: sharoit yaxshilansa, ter bug'lanishi osonlashadi, issiqlik chiqishi tiklanadi va ish qobiliyati saqlanadi [2].
+Xulosa
+Havo namligi absolyut, maksimal va nisbiy ko'rsatkich bilan ifodalanib, gigiyenada nisbiy namlik baholanadi. U aspiratsion psixrometr bilan, nurli manbalar bor joyda esa termograf va gigrograf bilan, ±5 foiz aniqlikda, ish joyida 1,0 yoki 1,5 m balandlikda, smena boshida va o'rtasida o'lchanadi hamda normativ chegara bilan solishtirilib baholanadi [1, 2].
+Foydalanilgan adabiyotlar
+[1] Sanitariya qoidalari va me'yorlari: SanQvaN № 0324-16 Ishlab chiqarish xonalari mikroiqlimini sanitar-gigiyenik normativlari. 2016. Kutubxona (xayrullokomilov.uz/kutubxona), ID 648; holati: kuchda.
+[2] Mehnat gigiyenasi. Majmua. 2017. Kutubxona ID 2322.

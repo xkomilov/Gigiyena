@@ -1,0 +1,39 @@
+80. Dinamometriya qanday o'tkaziladi.
+Kirish
+Dinamometriya — mushaklar kuchini maxsus asbob (dinamometr) yordamida o'lchash usuli. U mehnat gigiyenasi va bolalar gigiyenasida harakat tizimining funksional holatini baholash uchun qo'llanadi: bolalar va o'smirlarning jismoniy rivojlanishida fiziometrik ko'rsatkich, ishchilarda esa mushak ish qobiliyatini tekshirish usuli hisoblanadi [1], [2].
+Ushbu mavzuda dinamometriyaning maqsadi, asboblar turlari, qo'l mushaklari kuchini o'lchash tartibi, mushak chidamliligini aniqlash, bolalarda dinamometriya va natijani baholash ketma-ket ko'rib chiqiladi.
+Dinamometriyaning maqsadi
+Harakat tizimining funksional holati ikkita ko'rsatkich bilan aniqlanadi. Birinchisi — mushak kuchi bo'lib, u qo'l dinamometri yoki boshqa dinamometrlar yordamida aniqlanadi va kilogrammlarda o'lchanadi. Ikkinchisi — mushak chidamliligi, ya'ni ma'lum kuchni (dinamometrda aniqlangan mushak maksimal kuchining yarmiga teng kuchni) qancha vaqt ushlab tura olish qobiliyati, u sekundlarda ifodalanadi [1].
+Mushak chidamliligi mushak kuchiga nisbatan ancha sezgir ko'rsatkich bo'lib, nafaqat mushakning funksional holatini, balki asab tizimining holatini ham ko'rsatadi. Chidamlilikni aniqlash uchun ergograf, dinamograf yoki dinamorefleksometrlardan foydalaniladi [1].
+Dinamometrlar turlari
+Mushaklar kuchi qo'l dinamometri (qo'l mushaklari kuchi) yoki oyoq dinamometri (orqa kurak atrofi va umurtqa pog'onasi yonidagi mushaklar kuchi) yordamida aniqlanadi [2].
+Qo'l mushaklari kuchini o'lchash tartibi
+Mushak kuchini aniqlash uchun tekshiriluvchi panja dinamometrini qo'lini yelka tekisligida yon tomonga cho'zgan holda bor kuchi bilan ikki marta siqadi va bu ikkala natijadan kattasi mushak kuchi sifatida qayd qilinadi [1].
+Maktabga kirishdan oldingi profilaktik ko'rikda qo'l panjasining siqish kuchi yetakchi qo'l dinamometriyasi ko'rsatkichlari bo'yicha baholanadi; funksional tayyorgarlikni aniqlashda ham dinamometriya qo'llanadi [3].
+Mushak chidamliligini aniqlash
+Mushak chidamliligi elektr dinamorefleksometr yordamida aniqlanadi: tekshiriluvchi dinamorefleksometrga ulangan panja dinamometrini maksimal kuch bilan bir marta siqadi va bu kuchning kattaligi asbob shkalasidan aniqlanadi. Keyin tekshiriluvchi dinamometrni maksimal kuchning yarmiga teng kuch bilan ushlab turadi; dinamorefleksometr strelkasi orqaga qaytib, siqish kuchining dastlabki kamayishini ko'rsatgan paytda sekundomer to'xtatiladi va mushakning umumiy chidamlilik vaqti sekundlarda aniqlanadi [1].
+Bolalar va o'smirlarda dinamometriya
+Bolalar va o'smirlarning jismoniy rivojlanish ko'rsatkichlari uch guruhga bo'linadi: somatometrik (bo'y, vazn, ko'krak qafasi aylanasi), fiziometrik (mushaklar kuchi, o'pkaning tiriklik sig'imi, arterial bosim, puls tezligi, teri osti yog' qatlami qalinligi) va somatoskopik ko'rsatkichlar. Mushaklar kuchi fiziometrik ko'rsatkichlar qatoriga kiradi [2].
+Maktabgacha yoshdagi bolalarda qo'l va bel mushaklari kuchini aniqlash zarur emas, maktab yoshida esa bu tekshiruv jismoniy rivojlanishni baholashning tarkibiy qismi bo'ladi [4].
+Biologik rivojlanish darajasini baholashda o'ng va chap qo'l mushaklari kuchi o'pkaning tiriklik sig'imi, doimiy tishlar soni va jinsiy rivojlanish formulasi bilan birga standartlar bilan solishtiriladi. Biologik jihatdan «yetilmagan» o'smirlarda spirometriya, dinamometriya, tana uzunligi va massasi ko'rsatkichlari pastroq bo'ladi [2], [3].
+Mehnat fiziologiyasi tadqiqotlarida dinamometriyaning o'rni
+Ishchilar organizmining funksional holati bo'yicha fiziologik tadqiqotlarda mushak tizimi ergometriya, mushak kuchi va chidamliligi, miografiya orqali tekshiriladi; bu tekshiruvlar markaziy asab tizimi, yurak-qon tomir va nafas tizimlari tekshiruvlari bilan birga o'tkaziladi. Fiziologik tadqiqotlar uchun ma'lum kasbdagi, bir xil xavfli omillar bilan ishlovchi va bir xil ish stajiga ega ishchilar tanlanadi, har bir guruhda ishchilar soni 8–10 tadan kam bo'lmasligi kerak [1].
+Ish jarayonida organizmdagi o'zgarishlar tekshiruvlari ish boshlanishidan oldin bir marta (dastlabki holat), ish kuni davomida turli fazalarda bir necha marta va ish tugagandan keyin (tiklanish davrida) o'tkaziladi, chunki ish qobiliyati fazali o'zgaradi [1].
+Sinash tajribasi
+Dinamik jismoniy ish bajarilganda organizmdagi fiziologik reaksiyalarni o'rganish uchun 1–2 talaba tekshiriluvchi sifatida tanlanadi, ularning yurak-qon tomir, nafas, mushak va markaziy asab tizimlari ko'rsatkichlari avval tinch holatda aniqlanadi. So'ngra tekshiriluvchi 3–5 daqiqa velosiped-ergometrda ma'lum dozadagi ishni bajaradi, ish oxirida pulsi, qon bosimi va nafas tezligi aniqlanadi, ishni tugatgan zahoti va 10 daqiqadan keyin (tiklanish davrida) yana tekshiriladi. Natijalar maxsus shaklga kiritilib, bajarilgan ishning og'irligi va keskinligi haqida xulosa chiqariladi [1].
+Dinamometrlarning boshqa qo'llanilishi
+Ishlab chiqarish sharoitlarida «foydali ish»ni baholash uchun bir joydan ikkinchi joyga ko'chiriladigan yuklarni, yo'llarni o'lchash hamda dinamometrlar yordamida qarshilikni (masalan, ko'chma jihozlar, aylantiriladigan richaglar) o'lchash yetarli bo'ladi [5].
+Mushak ishining og'irligi energiya sarfi bo'yicha ham ifodalanadi: yengil ishlarda energiya sarfi soatiga 120 kkal gacha va 120–150 kkal, o'rtacha og'irlikdagi ishlarda 150–200 va 200–250 kkal, og'ir ishlarda soatiga 250 kkal dan yuqori bo'ladi; ishning og'irligi yuk kattaligi (kg), dinamik jismoniy zo'riqish, ish quvvati (Vt), yurib bajarilgan ish (km) va ishchi holat bilan ham baholanadi [1].
+Mushak ishi organizmda energiya sarfini oshiradi: ishchi mushaklarda oksidlanish-qaytarilish jarayonlari natijasida «foydali ish»ga zarur energiya hosil bo'ladi, shu sababli mushak kuchi va chidamliligi bilan bir qatorda pulsning, qon bosimi va nafas tezligining o'zgarishi ham baholanadi. Puls tezligi palpatsiya yoki pulsotaxometr bilan, qon bosimi mavjud klinik va fiziologik asboblar bilan aniqlanadi [1].
+Ishning og'irligi va keskinligi bo'yicha mehnat to'rt toifaga bo'linadi: birinchisi yengil va keskin emas, ikkinchisi o'rtacha og'irlikda va kam keskin, uchinchisi og'ir va keskin, to'rtinchisi juda og'ir va juda keskin; mushak kuchi va chidamliligi dinamikasi shu baholashning fiziologik ko'rsatkichlaridan biri hisoblanadi [1].
+Natijani baholash
+Mushak kuchi va chidamliligi ish kuni boshlanishida, ish davomida va tugagandan keyin aniqlanadi: ish qobiliyatining fazalariga (ishga kirishish, barqaror, pasayish) mos ravishda mushak chidamliligi kamayadi. Masalan, traktorni ta'mirlashda majburiy holatda ishlaydigan chilangarda statik zo'riqish natijasida qo'l mushaklarining chidamliligi boshlang'ich holatga nisbatan 35 foizga kamaygan holat ish og'irligining oshganini ko'rsatadi [1].
+Bolalarda natija yosh, jins, millat va yashash joyiga mos standartlar yoki sentil shkalasi bilan taqqoslanadi, natija shaxsiy rivojlanish kartasiga yoziladi [2].
+Xulosa
+Dinamometriya qo'l (yoki oyoq) dinamometri bilan kuchni ikki urinishdan kattasi bo'yicha, chidamlilikni esa maksimal kuchning yarmini ushlab turish vaqti bo'yicha aniqlashdan iborat; natija yosh va jinsga mos standartlar yoki ish yuklamasi bilan solishtirilib baholanadi [1], [2].
+Foydalanilgan adabiyotlar
+[1] Mehnat gigiyenasi fanidan amaliy mashg'ulotlar uchun o'quv qo'llanma. (kutubxona ID 1309).
+[2] Umumiy gigiyena bilan ekologiya. Amaliy mashg'ulotlar uchun o'quv qo'llanma (kutubxona ID 2365).
+[3] Kuchma V.R. Gigiyena detey i podrostkov. Uchebnik. Moskva, 2010 (kutubxona ID 2301).
+[4] Azizov M. A., Solixo'jayev S. S., Qambarova Sh. Q. Gigiyena. Tibbiyot kasb-hunar kollejlari uchun darslik. 2003. Kutubxona ID 2361.
+[5] Iskandarova G.T. tahriri ostida. Mehnat gigiyenasi. Darslik (kutubxona ID 2321).

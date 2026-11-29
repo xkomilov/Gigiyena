@@ -1,0 +1,38 @@
+23. Flyurozning patogenezida yetakchi omil qaysi almashinuvning buzilishi bilan ifodalanadi.
+Kirish
+Flyuoroz — suv va oziq-ovqat orqali organizmga ortiqcha ftor tushishi natijasida rivojlanadigan endemik kasallik bo'lib, tish emali va suyak to'qimasining zararlanishi bilan xarakterlanadi. Kasallik patogenezida mineral, xususan kalsiy almashinuvining buzilishi yetakchi omillardan biri hisoblanadi [1].
+Ushbu mavzuda ftorning organizm uchun ahamiyati, flyuorozning kelib chiqish sabablari va patogenezi, klinik belgilari, tarqalishi hamda profilaktikasi ketma-ket ko'rib chiqiladi.
+Ftorning organizm uchun ahamiyati
+Ftor odam organizmi uchun zarur mikroelementlardan bo'lib, uning 10–80 foizi organizmga suv orqali tushadi; oziq-ovqat bilan ftor juda kam tushadi. Ftor miqdorining suvda kam yoki ko'p bo'lishi organizmga salbiy ta'sir qiladi: yetishmasa kariyes paydo bo'ladi, ko'p bo'lsa flyuoroz rivojlanadi [1].
+Suv tarkibida ftor 0,5 mg/l dan kam bo'lganda maktab o'quvchilari orasida kariyes ko'payishi qayd etilgan; hududda kariyes ko'paysa, suvdagi ftorni 1,5 mg/l gacha yetkazish qo'shiladi (bu miqdor jahon miqyosida qabul qilingan) [2].
+Flyuorozning kelib chiqishi
+Bir litr suv tarkibidagi ftor miqdori 2–8 mg ga yetganda odam va hayvonlarning tish emalida turli o'zgarishlar, suyaklarda ham o'zgarishlar paydo bo'ladi — bu flyuoroz deb ataladi. Ftor 1,4 mg/l dan oshganda tishning turli buzilishlariga sabab bo'ladi; flyuoroz suv tarkibida ftor 1,5 mg/l dan ortiq bo'lgan hududlarda uchraydi [1], [2].
+Bir litr suvdagi ftor konsentratsiyasi 10 mg bo'lsa, shunday suvni 8–10 yil iste'mol qilish bo'g'in harakatlarining kamayishiga, og'rishiga va skeletning deformatsiyasiga olib boradi, odam ishga yaroqsiz bo'lib qoladi. Poltava viloyatining bir qishlog'idagi artezian quduq suvida 9 mg ftor aniqlangan va shu suvni iste'mol qilgan aholining 48 foizida flyuoroz topilgan; aholini boshqa suv manbai bilan ta'minlash natijasida kasallik kamaygan [1].
+Patogenezi
+Organizmda endemik flyuorozning kelib chiqishiga yana organizmning suyaklanish davrida kalsiy elementini ushlab qololmasligi ham sabab bo'ladi: ya'ni kalsiy (mineral) almashinuvining buzilishi flyuorozda suyak va tish to'qimalari zararlanishining yetakchi omili hisoblanadi [1].
+Shu bilan birga ftorning ortiqcha miqdori tish emali va suyaklarda o'zgarishlarga, tishlarning turli buzilishlariga va suyaklar deformatsiyasiga olib keladi; shu sababli flyuoroz tishda ham, skeletda ham namoyon bo'ladi [1].
+Flyuorozning klinik ko'rinishlari
+Flyuorozda tish emalining o'zgarishi (dog'lar, turli buzilishlar) va skelet o'zgarishlari kuzatiladi; ftorning yuqori konsentratsiyalarida bo'g'in harakatlarining kamayishi, og'riq va skelet deformatsiyasi rivojlanadi va odam ishga yaroqsiz bo'lib qoladi. Tishlarning o'zgarishi bolalarda tish emali shakllanish davrida ftor ortiqcha tushganda yuzaga keladi, shu sababli kasallikning tarqalishi bolalar va o'smirlar orasida o'rganiladi [1].
+Bunday holatlarda aholini boshqa suv manbaiga o'tkazish kasallanishni kamaytiradi: Poltava viloyatidagi kuzatuvda suv manbai almashtirilgandan keyin kasallik birmuncha kamaygan. Shu tufayli suv manbalarini tanlashda ftor miqdori laboratoriya yo'li bilan aniqlanib, sanitariya nazorati ostida bo'ladi [1].
+Tarqalishi
+Flyuoroz Rossiyaning ko'pchilik viloyatlarida, Ukraina, Gruziya, Ozarbayjon, Moldova va Qozog'iston respublikalarida uchraydi. Ftor miqdorining ko'payishi flyuorozning sababchisi bo'lishi bilan bir qatorda, tish kariyesiga qarshi profilaktik omildir [2].
+Suvdagi ftor miqdori bo'yicha me'yorlar
+Davlat standartida ftorning 1 litr suvdagi ruxsat etilgan miqdori iqlim mintaqalari bo'yicha 0,7–1,5 mg qabul qilingan: shimoliy rayonlar aholisi uchun 1,5 mg, janubiy rayonlar uchun 0,7 mg/l. Suvda ftor yetishmasa, unga ftor qo'shib beriladi [1].
+Suvdagi ortiqcha ftorni kamaytirish va suvni ftorlash
+Suvda ftor ortiqcha bo'lsa, uni kamaytirish uchun faollashtirilgan alyuminiy oksididan foydalaniladi; ba'zan tarkibida ko'p ftor tutgan suvlar kam ftor tutgan suvlar bilan aralashtirilib, umumiy miqdorni kamaytirishga erishiladi [3].
+Kariyes kasalligining oldini olish maqsadida suvni sun'iy ftorlash qo'llanadi: kariyes faqat tishlarning kasallanishiga emas, balki og'iz bo'shlig'i va suyak kasalliklariga (jag' suyagi osteomielit), surunkali sepsis, revmatizm, ovqatni chaynab yutish faoliyatining buzilishiga olib kelishi mumkin. Suv avval tozalanib, so'ng unga ftorli birikmalar (natriy ftorid, kremniy ftorid va boshqalar) qo'shiladi; ftorning suvdagi miqdori sovuq iqlimda 1 mg/l, iliq iqlimda 0,9 mg/l, issiq iqlimda 0,7–0,8 mg/l ga tenglashtiriladi, miqdor ±5–10 foizdan oshmasligi kerak, ftor miqdorini muntazam aniqlab turish sanitariya xodimlari zimmasiga yuklanadi [3].
+Flyuoroz va kariyesning o'zaro bog'liqligi
+Flyuoroz suvda ftor yuqori bo'lgan hududlarda, kariyes esa ftor yetishmaydigan hududlarda ko'p uchraydi, shuning uchun suvdagi ftor miqdori ikki yo'nalishda — flyuorozning oldini olish uchun yuqori chegarasi va kariyesning oldini olish uchun pastki chegarasi bo'yicha nazorat qilinadi [1], [2].
+Suv organoleptik jihatdan (tiniqligi, rangi, ta'mi, harorati, qattiqligi, hidi) baholanadi; mineral tuzlar ko'payishi bilan suv ta'mi buziladi, oshqozon-ichak yo'li va boshqa a'zolar faoliyatiga salbiy ta'sir qiladi; ba'zi tuzlar, jumladan nitrit va ftorid, ma'lum miqdorda zaharli ta'sir ko'rsatadi [4].
+Boshqa mikroelementlar bilan birga baholash
+Ftor bilan bir qatorda boshqa mikroelementlar ham organizm uchun muhim: yod yetishmasa endemik buqoq, strontsiy ko'p bo'lsa bolalarda suyak to'qimasining shikastlanishi, tishlarning kech chiqishi va gormonal buzilishlar kuzatiladi; nitratlar 10 mg/l dan oshganda ko'krak yoshidagi bolalarda nitrat methemoglobinemiya aniqlangan [1], [2].
+Profilaktika
+Flyuoroz profilaktikasi aholini ftor miqdori me'yoriy bo'lgan ichimlik suvi bilan ta'minlash, ftor ko'p bo'lgan manbalardan voz kechish va ftor yetishmaydigan hududlarda suvga ftor qo'shishdan iborat; aholi uchun suv sifatini gigiyenik baholash ham ftor miqdorini aniqlashni o'z ichiga oladi [1].
+Odamda ftorning kunlik tushishi asosan ichimlik suvi hisobiga bo'lgani uchun suv sifatini gigiyenik baholashda ftor eng muhim ko'rsatkichlardan biri sifatida o'lchanadi va hududning iqlim mintaqasiga mos chegarada ushlab turiladi [1].
+Xulosa
+Flyuoroz ichimlik suvida ftorning me'yordan ortiq (2–8 mg/l va undan ko'p) bo'lishi natijasida tish va suyaklarning zararlanishi bilan kechadi; patogenezida kalsiy (mineral) almashinuvining buzilishi, ya'ni suyaklanish davrida kalsiyni ushlab qololmaslik yetakchi omildir [1], [2].
+Foydalanilgan adabiyotlar
+[1] Otaboev Sh. T., Iskandarov T. I. Kommunal gigiena: Tibbiyot oliy o'quv yurtlari talabalari uchun darslik. Toshkent: Ibn Sino nomidagi nashriyot-matbaa birlashmasi, 1994. Kutubxona ID 2364.
+[2] Azizov M. A., Solixo'jayev S. S., Qambarova Sh. Q. Gigiyena. Tibbiyot kasb-hunar kollejlari uchun darslik. 2003. Kutubxona ID 2361.
+[3] Duschanov B. A., Iskandarov Sh. T. Umumiy gigiyena. Darslik. 2008. Kutubxona ID 2767.
+[4] Umumiy gigiyena va ekologiya. O'quv qo'llanma (hamshiralar uchun), 2016 (kutubxona ID 2350).

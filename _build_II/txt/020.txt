@@ -1,0 +1,35 @@
+20. Oshxona ishchi xodimlari va ularning ishini gigiyenik nazorat qilish.
+Kirish
+Oshxona xodimlari tayyor taomning xavfsizligiga bevosita ta'sir qiladi: tayyorlash jarayonida ularning qo'li, kiyimi va sog'lig'i orqali mikroorganizmlar taomga o'tishi mumkin. Shuning uchun maktabgacha ta'lim tashkilotlarida ishchi xodimlarning shaxsiy gigiyenasi va profilaktik tibbiy ko'rikdan o'tishiga qo'yiladigan talablar SanPiN № 0016-21 da alohida bobda belgilangan [1].
+Ushbu mavzuda xodimlarning shaxsiy gigiyena qoidalari, kundalik tibbiy nazorat tartibi, ish kiyimi va taqiqlar, oshxonaga kirish tartibi, xom mahsulotlarni qabul qilish va taom sifatini baholashdagi nazorat, kunlik sinama olish va nazorat hujjatlari ketma-ket ko'rib chiqiladi.
+Shaxsiy gigiyena qoidalari
+Maktabgacha ta'lim tashkiloti xodimlari ishga toza kiyim va poyabzalda kelishi, ustki kiyimi, bosh kiyimi va shaxsiy buyumlarini kiyim shkafida qoldirishi, tirnoqlarini qisqa olgan bo'lishi kerak. Ish boshlashdan oldin qo'llar tozalab yuviladi, ustiga toza xalat va boshqa maxsus kiyim kiyiladi, sochlar yig'ib qo'yiladi [1].
+Xojatxonaga kirishdan oldin xalat yechiladi, undan chiqqandan so'ng qo'llar sovunlab yuviladi. Ishchi xodimlarga bolalar xojatxonasidan foydalanish taqiqlanadi [1].
+Oshxona xodimlariga ish vaqtida uzuk va sirg'a taqish taqiqlanadi, maxsus kiyimni to'g'nog'ich bilan qistirish, ish joyida ovqatlanish va chekish mumkin emas [1].
+Kundalik tibbiy nazorat
+Oziq-ovqat bo'limi xodimlari har kuni hamshira tomonidan nazoratdan o'tkaziladi: tanasida kesilgan, yiringlagan, ko'kargan joylar bor-yo'qligi va yuqori nafas yo'llarida kataral holatlar mavjudligi og'zini ochtirib tekshiriladi va natija belgilangan tartibda jurnalga yoziladi [1].
+Bunday kundalik ko'rikning mohiyati shundaki, teridagi yiringli jarohatlar va yuqori nafas yo'llari yallig'lanishi oziq-ovqat orqali yuqadigan infeksiyalarning manbai bo'lishi mumkin, shu sababli aniqlangan xodim taom tayyorlash jarayonidan chetlatiladi. Sanitariya-epidemiologiya xizmatlari uchun oziq-ovqat korxonalarida ishlovchilarga qo'yiladigan umumiy talablar ham ishga qabul qilishdagi tibbiy ko'rik, terapevt, teri-tanosil, bakteriologik va fluorografik tekshiruvlar natijalarini sanitariya daftarchasiga yozib borishni nazarda tutadi [2].
+Oshxonaga kirish tartibi
+Maxsus kiyimsiz va tibbiy ko'rikdan o'tmagan shaxslarning maktabgacha ta'lim tashkiloti oshxonasiga kirishiga ruxsat etilmaydi [1].
+Mahsulot yetkazib beruvchining ham maxsus kiyimi bo'lishi, tibbiy ko'rik va laboratoriya tekshiruvidan o'tgan bo'lishi talab qilinadi; mahsulot tashiladigan transport toza bo'lib, unda odam yoki boshqa yuk tashilmaydi, har kuni haydovchi tomonidan tozalanadi va 10 kunda 1 marta zararsizlantiriladi [1].
+Mahsulot sifatini qabul qilishdagi nazorat
+Olib kelingan oziq-ovqat mahsulotlarining sifatini maktabgacha ta'lim tashkiloti brakeraj komissiyasining barcha a'zolari tekshiradi, tekshiruvdan so'ng tibbiyot xodimi xulosani brakeraj jurnaliga qayd etadi. Ruxsati berilmagan, hujjati bo'lmagan, sifati aynigan, saqlash harorati buzilgan va muddati o'tgan oziq-ovqat mahsulotlari qabul qilinmaydi [1].
+Tez buziladigan mahsulotlarga hamroh yozuvda ishlab chiqarilgan sana ko'rsatilgan bo'lishi shart; bunday mahsulotlar sovutgich kameralari va sovutgichlarda +2...+6 °C haroratda saqlanadi, haroratni nazorat qilish uchun termometrlar o'rnatiladi [1].
+Taom sifatini nazorat qilish
+Tayyorlangan taomning umumiy miqdori bolalar soniga mos bo'lishi kerak. Taomning sof og'irligi mahsulotlarga dastlabki va termik ishlov berishda yo'qotiladigan og'irlik normalariga muvofiq nazorat qilinadi, sifati esa organoleptik usulda baholanadi [1].
+Tayyor taomlar tibbiyot xodimi taomlar sifatini nazorat qilish jurnaliga tarqatishga ruxsat berilganligi haqida yozuv qayd etgandan keyin tarqatiladi. Taomlar sifatsiz tayyorlangan bo'lsa, sababi qayd etiladi va aniqlangan kamchiliklar bartaraf etilgandan keyingina tarqatishga ruxsat beriladi [1].
+Kunlik sinama olish
+Har kuni tayyorlangan taomlardan kunlik sinama olinadi: porsiyali taomlar to'liq hajmda, birinchi taom, garnirlar va uchinchi taomlar 100 g dan kam bo'lmagan miqdorda. Noxush epidemik vaziyatlarda mikrobiologik tekshiruv o'tkazish maqsadida sinamalar steril shisha idishlarga olinadi [1].
+Kunlik sinamalar qopqoqli idishlarda (garnir va salatlar alohida idishlarda) 24 soat davomida maxsus sovutgichda +2...+6 °C haroratda saqlanadi. Juma va shanba kunlari olingan namunalar dushanbagacha saqlanadi, avval olingan namunalar bugungi nonushta, tushlik, ikkinchi tushlik va kechki ovqat sinamalari bilan almashtiriladi. Sinamalarni olish va saqlash nazorati tibbiyot xodimlari tomonidan amalga oshiriladi [1].
+Nazorat hujjatlari
+Oshxonada yuritiladigan nazorat hujjatlari orasida olib kelingan oziq-ovqat mahsulotlarining brakeraj jurnali va taomlar sifatini nazorat qilish brakeraj jurnali bor. Birinchi jurnalda mahsulot yetkazib beruvchi, sana, mahsulot nomi va miqdori, organoleptik baho, sifatsizlik belgilarining izohi, komissiya ruxsati va a'zolar imzosi qayd etiladi; sifatsiz mahsulot aniqlansa, uni yetkazib beruvchiga qaytarish yoki hisobdan chiqarish haqida yoziladi [1].
+Taomlar jurnalida tayyor taomning nomi, bahosi, sinama olingan vaqt, tibbiyot xodimining ruxsati va imzosi, taomnoma bajarilishi, taom tayyorlash texnologiyasiga rioya qilinishi qayd etiladi [1].
+Xodimlar bajaradigan tozalash va zararsizlantirish ishlari
+Iste'mol idishlari mexanik tozalangach, birinchi vannada yuvish vositali kamida 45 °C suvda yuviladi, ikkinchi vannada kamida 65 °C issiq suvda chayiladi va maxsus stellajlarda quritiladi. Taxtakachlar va yog'ochdan yasalgan mayda anjomlar 50 °C suvda yuvilib, kamida 65 °C suvda chayiladi, qozonlar taom tarqatilgach kamida 40 °C suvda yuvib quritiladi. Idish yuvishda kir yuvish kukuni va sun'iy sintetik mato ishlatilmaydi [1].
+Xom va pishgan mahsulotlar uchun stol, pichoq va taxtakachlar alohida bo'lishi va o'chmaydigan bo'yoq bilan markalanishi (XG, PG, XB, PB, XS, PS, G, N, X) xodimlardan ish jarayonida xom va tayyor mahsulotlar aralashib ketmasligiga rioya qilishni talab qiladi. Oshxona qoldiqlari qopqoqli metall chelak yoki baklarda yig'iladi, 2/3 qismi to'lganda bo'shatiladi va har kuni 2 foizli kaltsiyli soda eritmasida yuviladi [1].
+Xonalarning devor, pol, radiator va deraza tokchalari har kuni tozalanadi; hafta oxirida barcha xona, jihoz va anjomlar dezinfeksiya qilinib, mukammal tozalanadi; har chorakda pashsha, suvarak va kemiruvchilarga qarshi dezinseksiya va deratizatsiya o'tkaziladi [1].
+Xulosa
+Oshxona xodimlarini gigiyenik nazorat qilish ularning shaxsiy gigiyenasi, kundalik tibbiy ko'rigi, oshxonaga kirish tartibi, mahsulot va taom sifatini brakerajlash, kunlik sinama olish va nazorat jurnallarini yuritishni o'z ichiga oladi [1], [2].
+Foydalanilgan adabiyotlar
+[1] SanPiN № 0016-21. O'zbekiston Respublikasi maktabgacha ta'lim tashkilotlarida tarbiyalanayotgan bolalarni xavfsiz va sifatli ovqatlanishini tashkil etilishiga oid gigienik talablar. 2021 (kutubxona ID 886).
+[2] Esonturdiyev S., Qarshiboyeva M. Gigiyena va sanitariya tekshirishlar texnikasi. 2007. Kutubxona ID 2771.

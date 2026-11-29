@@ -1,0 +1,36 @@
+57. Havodagi CO2 gazining ahamiyati qanday.
+Kirish
+Karbonat angidrid gazi (CO₂) atmosfera havosining doimiy tarkibiy qismi bo'lib, tabiatda moddalar aylanishida ishtirok etadi, odam organizmi uchun esa nafas markazining fiziologik qo'zg'atuvchisi hisoblanadi. Yopiq xonalarda uning miqdori havo ifloslanishining va shamollatish sifatining ko'rsatkichi sifatida baholanadi [1], [2].
+Ushbu mavzuda karbonat angidridning atmosferadagi miqdori va aylanishi, organizmga ta'siri, xona havosi ifloslanishining ko'rsatkichi sifatidagi ahamiyati, ruxsat etilgan konsentratsiya va uning shamollatish bilan bog'liqligi ketma-ket ko'rib chiqiladi.
+Atmosferadagi miqdori va manbalari
+Atmosfera havosining asosiy tarkibiy qismi azot (78 foiz), kislorod (21 foiz atrofida), uglerod (IV) oksid (0,03–0,04 foiz), suv bug'lari, inert gazlar, ozon va vodorod peroksiddan iborat [1].
+Karbonat angidridning atmosfera havosidagi konsentratsiyasi juda turg'un (0,03–0,04 foiz), chunki tabiatda uning aylanishi to'xtovsiz davom etadi. Havoda paydo bo'lish manbalari organik moddalarning chirishi va parchalanishi, uning tuproqdan va mineral manbalardan ajralishi, odamlar va hayvonlarning nafas olishidir [1].
+Havodagi karbonat angidrid balansi uning o'simlik, okean, dengiz, ko'l va daryolar ochiq sathlari tomonidan yutilishi, atmosfera yog'in-sochinlari yuvib ketishi hisobiga saqlanadi. O'simliklar karbonat angidridni yutib, undagi uglerodni o'zlashtiradi va erkin kislorodni atmosferaga ajratadi [1].
+Organizmga ta'siri
+Karbonat angidrid gazi nafas markazining fiziologik qo'zg'atuvchisidir. Havoda uning miqdorining 0,06 foizdan 1 foizgacha oshishi organizmda ayrim funksional siljishlar keltirib chiqarishi mumkin; ko'p miqdorda (10–12 foiz) bo'lganda narkotik ta'sir ko'rsatib, o'limga olib kelishi mumkin [1].
+Odamlar nafas chiqargan havoda CO₂ 4,4 foiz miqdorida bo'ladi, shuning uchun ventilyatsiyasi yaxshi bo'lmagan xonalarda ko'pchilik odamlar yig'ilganda gaz to'planadi. Shu bilan parallel ravishda hayot faoliyatining boshqa mahsulotlari miqdori oshadi, havo harorati va namligi ko'tariladi, yengil ionlar soni kamayadi va mikroorganizmlar miqdori ortadi [1].
+Xona havosidagi karbonat angidrid miqdori 0,07–0,1 foizdan ortiq bo'lsa, havo yoqimsiz hidga ega bo'ladi va organizm funksional holatining yomonlashuvi sodir bo'lishi mumkin [1].
+Havo ifloslanishining ko'rsatkichi sifatidagi ahamiyati
+Karbonat angidrid yashash va jamoat binolari havosining antropogen ifloslanish ko'rsatkichi sifatida baholanadi, chunki uning konsentratsiyasi ortishi chiqariladigan havodagi yuqori CO₂ bilan bog'liq. CO₂ ortishi bilan bir vaqtda havo namligi, boshqa ko'rinishdagi antropogen kimyoviy ifloslantiruvchilar va mikroorganizmlar soni ham ortadi. Shu sababli yashash va jamoat uylari, kasalxonalar havosi uchun karbonat angidrid konsentratsiyasi 0,1 foizgacha bo'lishiga ruxsat etiladi; bu qiymatdan ortishi xona havosining yaxshi shamollatilmaganidan dalolat beradi [2].
+Xonalardagi havoning sifati undagi karbonat angidrid miqdoriga qarab baholanadi; bu gazning miqdori nafas bilan chiqarilayotgan havo hisobiga havoda ro'y berayotgan kimyoviy va fizikaviy o'zgarishlarga parallel ravishda o'zgaradi. Organizmning hayotiy faoliyati natijasida tashqi muhitga katta miqdorda issiqlik va suv bug'lari ham ajralib chiqadi [3].
+Xona havosining antropogen ifloslanish darajasi uning shamollatish sifatini ta'riflaydi, havo tozaligining ko'rsatkichlari sifatida karbonat angidrid miqdori hamda 1 m³ havodagi mikroblar soni qo'llanadi [2].
+Shamollatish bilan bog'liqligi
+Xonadagi havo tozaligini (CO₂ miqdoriga qarab baholanganda) saqlash uchun bir soat davomida bir odam uchun kamida o'rtacha 37 m³ havo kirishi kerak: kerakli havo hajmi V₁ = p · 37 m³/soat (p — xonadagi odamlar soni), kerakli havo almashinish karraligi esa V₁ ning xona hajmiga nisbati bilan topiladi [2].
+Binolardagi havo almashinuvi tabiiy yo'l bilan (deraza va eshiklar orqali) va sun'iy ventilyatsiya yo'li bilan amalga oshiriladi. Kasalxona palatalarining shamollatilishi soatiga ikki karralik bo'lishi ta'minlanishi kerak [3], [2].
+Ko'kalamzorlashtirish va CO₂ balansi
+Daraxtlar havodagi karbonat angidridni o'zlashtirib, havoni tozalashda muhim rol o'ynaydi: bitta terak bir yilda 44 kg karbonat angidridni o'zlashtiradi, shahar aholisining har biriga 12–15 m² ko'kalamzorlashtirilgan maydon to'g'ri kelishi lozim. Daraxtlar havoni uchuvchi birikmalar — fitontsidlar bilan ham boyitadi [4].
+Atmosfera havosi ifloslanishining eng katta manbai yoqilg'i yoqishdir; avtotransport chiqindi gazlari tarkibiga uglerod oksidi, azot oksidlari, karbonat angidrid, aldegidlar va to'yinmagan uglevodorodlar kiradi. Shuning uchun karbonat angidrid atmosfera ifloslantiruvchi birikmalarning kislorodli birikmalar guruhiga kiritiladi [4].
+Kislorod bilan o'zaro bog'liqligi
+Organizmning hayot faoliyatida kislorod eng muhim rol o'ynaydi, chunki barcha oksidlanish jarayonlari bevosita uning ishtirokida sodir bo'ladi. Odam tinch holatda minutiga 350 ml kislorod sarflaydi; nafas bilan chiqarilgan havoda 15–16 foiz kislorod bo'ladi, ya'ni organizm to'qimalari nafas bilan olingan havodagi kislorodning taxminan to'rtdan bir qismini o'zlashtiradi. Nafas bilan olinadigan havoda kislorod miqdorining 7–8 foizgacha kamayishi organizmning kislorod bilan yetarlicha ta'minlanmasligiga olib keladi [1].
+Havo muhitida kislorod aylanishi doimiy bo'lgani uchun uning miqdori deyarli o'zgarmaydi: u odam va hayvonlarning nafas olishiga, organik moddalarning oksidlanishiga va yoqilg'ining yonishiga sarflanadi, o'simliklar chiqaradigan kislorod hisobiga tiklanadi [1].
+Havo tozaligining boshqa ko'rsatkichlari bilan bog'liqligi
+Havoda chang va karbonat angidrid qancha ko'p bo'lsa, harorat va namlik qancha yuqori bo'lsa, undagi og'ir ionlar shuncha ko'p bo'ladi; toza havo ifloslangan havodan yengil manfiy ionlarning ko'pligi bilan farqlanadi. Shu sababli turar joy va jamoat binolaridagi havoning ionizatsiya darajasi havo tozaligining ko'rsatkichi hisoblanadi [3].
+Qulaylik zonasida havo harorati 17–18 °C, nisbiy namlik 40–60 foiz, havo harakati tezligi 0,1 m/s, atmosfera bosimi esa 760 mm simob ustuniga teng bo'lishi kerak [3].
+Karbonat angidridning boshqa ifloslantiruvchilar bilan birga to'planishi kasalxona xonalarida ham ahamiyatli: kimyoviy moddalar kichik konsentratsiyada bo'lgani uchun o'tkir zaharlanishlarni keltirib chiqarmaydi, ammo bosh og'rishi, toliqish sezgisi, kamquvvatlik va uyquning buzilishi kabi ko'rinishlarda bemorlarning umumiy holatiga ta'sir qiladi [2].
+Xulosa
+Havodagi karbonat angidrid atmosferada 0,03–0,04 foiz miqdorida turg'un bo'lib, yopiq xonalarda antropogen ifloslanishning ko'rsatkichi sifatida baholanadi; uning 0,1 foizdan oshishi shamollatish yetarli emasligini, 0,07–0,1 foizdan oshishi esa havo yoqimsiz hidga ega bo'lishini va organizm funksional holati yomonlashishi mumkinligini bildiradi [1], [2].
+Foydalanilgan adabiyotlar
+[1] Azizov M. A., Solixo'jayev S. S., Qambarova Sh. Q. Gigiyena. Tibbiyot kasb-hunar kollejlari uchun darslik. 2003. Kutubxona ID 2361.
+[2] Umumiy gigiyena bilan ekologiya. Amaliy mashg'ulotlar uchun o'quv qo'llanma (kutubxona ID 2365).
+[3] Esonturdiyev S., Qarshiboyeva M. Gigiyena va sanitariya tekshirishlar texnikasi. 2007. Kutubxona ID 2771.
+[4] Duschanov B. A., Iskandarov Sh. T. Umumiy gigiyena. Darslik. 2008. Kutubxona ID 2767.

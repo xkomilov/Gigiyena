@@ -1,0 +1,38 @@
+138. Antropometrik tekshirish o'tkazishga qoyiladigan talablar qanday.
+Kirish
+Bolalar va o'smirlarning jismoniy rivojlanish ko'rsatkichlari ko'p jihatdan tarbiyalash va o'qitish sharoitlariga bog'liq, shu sababli shifokor ularni to'g'ri tekshirish va baholay olishi kerak. Natijalar asosida tarbiyalash va o'qitish sharoitlari qanday tashkil etilganligi haqida fikr yuritish mumkin bo'ladi [1].
+Ushbu mavzuda tekshiruvni o'tkazish sharoitiga qo'yiladigan umumiy talablar, bo'y, vazn va ko'krak qafasi aylanasini o'lchash qoidalari, funksional ko'rsatkichlarni aniqlash, tekshiruv muddatlari va natijani baholash talablari ketma-ket ko'rib chiqiladi.
+Tekshiruv sharoitiga qo'yiladigan talablar
+Antropometrik tekshiruvlar kunning birinchi yarmida, ya'ni ertalabki soatlarda, yorug' xonalarda, qulay mikroiqlim sharoitida, to'g'ri asboblar yordamida va bolani yalang'och qilgan holda o'tkazilishi kerak [2], [1].
+Jismoniy rivojlanishni tekshirish va baholash albatta yilda bir marta o'tkaziladi, olingan natijalar har bir bolaning shaxsiy rivojlanish kartasiga yozib boriladi [1].
+Bo'yni o'lchash qoidalari
+Bolaning bo'yi yog'ochli yoki temirli bo'y o'lchagichda aniqlanadi. O'lchash vaqtida bo'y o'lchagichning vertikal taxtasiga bola tanasining quyidagi qismlari tegib turishi kerak: kurak oralig'idagi umurtqa pog'onasi, dumba sohasi va tovonlar; bosh biroz oldinga egilgan holda bo'ladi [1].
+Vaznni o'lchash qoidalari
+Vazn tibbiy tarozi yordamida aniqlanadi. Bolaning yoshini hisobga olgan holda olingan qiymatlardan bola nonushta qilgan bo'lsa ovqat uchun taxminan 0,3 kg, kiyimdan yil fasllariga muvofiq 0,3–0,5 kg ayriladi; umuman, o'lchangan vazndan yozda 0,5 kg, qishda 1 kg olib tashlanadi [1].
+Ko'krak qafasi aylanasini o'lchash
+Ko'krak qafasi aylanasi (KQA) santimetrli tasma yordamida aniqlanadi: tasma orqa tomonda kurak burchaklari sohasida, old tomonda esa o'g'il bolalarda 4-qovurg'a sohasida, qiz bolalarda ko'krak bezi aylanasining ustki qismida turishi kerak [1].
+Funksional ko'rsatkichlarni aniqlash
+Mushaklar kuchi qo'l dinamometri (qo'l mushaklari kuchi) yoki oyoq dinamometri (orqa kurak atrofi va umurtqa pog'onasi yonidagi mushaklar kuchi) yordamida aniqlanadi. O'pkaning tiriklik sig'imi spirometr asbobi bilan aniqlanadi: bolaga spirometrga qanday puflash (to'liq nafas chiqarish) kerakligi haqida yo'l-yo'riq beriladi. Arterial bosim tonometr yordamida, puls tezligi esa palpatsiya orqali aniqlanadi [1].
+Teri osti yog' kletchatkasining qalinligi maxsus shtangensirkul yordamida o'lchanib, santimetrda ifodalanadi. Somatoskopik belgilar tavsiflash orqali ifodalanadi, jinsiy yetilish belgilari esa formula yordamida yoziladi [1].
+Yosh bo'yicha tekshiruv dasturi va muddatlari
+Maktabgacha yoshdagi bolalarda qo'shimcha ravishda harakat faoliyati va tilning rivojlanishiga e'tibor beriladi, o'pkaning hayotiy sig'imi, qo'l va bel mushaklarining kuchini aniqlash zarur emas; o'smirlarda jinsiy rivojlanishga ahamiyat beriladi [2].
+Chaqaloqlar har oyda bir marta, ilk bolalik davrida har uch oyda bir marta, maktabgacha yoshda har 3–6 oyda, maktab yoshida yilda bir marta tekshiriladi [2].
+Baholashga qo'yiladigan talablar
+Bolalar va o'smirlarning jismoniy rivojlanish ko'rsatkichlari jismoniy rivojlanish standartlari bilan taqqoslanib baholanadi. Standartlar bolaning jinsi, yoshi, millati va yashash joyiga bog'liq, shuning uchun, masalan, shahar bolasining rivojlanishini qishloq joylarida yashovchi bolalar standarti bilan taqqoslash noto'g'ri natija beradi [1].
+Standartlarni tayyorlash uchun har bir jins va yosh uchun, bir xil millatdan va bir joyda yashaydigan kamida 100 ta bola tekshiriladi; natijalar matematik ishlovdan o'tkazilib, regressiya shkalasi, sentil shkalasi yoki biologik rivojlanish standartlari ko'rinishida rasmiylashtiriladi [1].
+Shaxsiy baholash regressiya shkalasi, kompleks sxema va sentil shkalasi bo'yicha amalga oshiriladi (avval sigmali og'ish usuli ham qo'llangan). Regressiya shkalasida vazn va KQA qiymatlari bo'yning 1 sm ga o'zgarishini hisobga olib baholanadi; sigmali og'ish ±1 sigma atrofida bo'lsa, rivojlanish garmonik, ±1 dan ±2 sigmagacha bo'lsa disgarmonik, 2 sigmadan ortiq bo'lsa keskin disgarmonik hisoblanadi [1].
+Kompleks va sentil baholash
+Kompleks sxemada morfofunksional rivojlanish regressiya shkalasi bo'yicha, biologik rivojlanish esa fiziometrik va somatoskopik ko'rsatkichlarni (bo'yning yillik qo'shilishi, o'ng va chap qo'l mushaklari kuchi, o'pkaning tiriklik sig'imi, doimiy tishlar soni, jinsiy rivojlanish formulasi) yosh, jins, millat va yashash joyi standartlari bilan solishtirish orqali baholanadi [1].
+Sentil shkalalari jismoniy rivojlanish ko'rsatkichlarining takrorlanish soniga qarab taqsimlanishi bo'lib, qiymatlar bir necha zonaga (6 yoki 8) bo'linadi; amaldagi ko'rsatkich qaysi zonaga yaqin joylashganiga qarab rivojlanish baholanadi [1].
+Jismoniy rivojlanishga ta'sir qiluvchi omillar
+Bolalar va o'smirlarning jismoniy rivojlanish ko'rsatkichlari oilada, maktabgacha va maktab muassasalarida tarbiyalash va o'qitish sharoitlari qanday yaratilganiga bog'liq. Eng ahamiyatli omillar qatoriga bolalarning ovqatlanish sifati, jismoniy yuklamalarning xarakteri va darajasi, o'qish joylarining tashkil etilganligi, oqilona tuzilgan va bajariladigan kun tartibi, maktabdagi darslarning tartibi va xarakteri, sanitar-texnik jihozlarning sozligi hamda xonalarning yoritilish sifati kiradi [1].
+Jinsiy rivojlanish formulasi
+Jinsiy yetilish belgilari formula yordamida ifodalanadi. O'g'il bolalar uchun formulada qov va qo'ltiq ostidagi junlarning o'sganlik darajasi ko'rsatiladi (masalan, P0 Ax1 — qov sohasida tuklar hali chiqmagan, qo'ltiq ostida 1-darajali, ya'ni bittayarimta o'sish bor). Qiz bolalarda ko'krak bezining rivojlanganligi va hayz sikli boshlanish vaqti (menarxe) ham qo'shiladi [1].
+Tekshiruv natijalarini rasmiylashtirish
+Baholash natijalari shaxsiy rivojlanish kartasiga yoziladi: rivojlanish darajasi va garmonikligi haqidagi xulosa ko'rsatiladi, masalan, «rivojlanish o'rtacha garmonik», «rivojlanish o'rtachadan past disgarmonik bo'lib, KQA kichikligi hisobiga» yoki «ortiqcha vazn hisobiga rivojlanish o'rtachadan yuqori disgarmonik». Kompleks usulda esa ham morfofunksional, ham biologik rivojlanishning yoshga muvofiqligi darajasi yoziladi, masalan, biologik rivojlanish mushaklar kuchi va o'pkaning tiriklik sig'imi hisobiga orqada qolgan bo'lishi mumkin [1].
+Jismoniy rivojlanishni aniqlash tibbiy ko'rik bilan bir qatorda o'tkaziladi, ko'rik barcha bolalar va o'smirlar muassasalarida, bolalar poliklinikalarida, o'smirlar kabinetida hamda vrachlar bilan ta'minlangan jismoniy tarbiya kabinetlarida amalga oshiriladi [2].
+Xulosa
+Antropometrik tekshiruv ertalabki soatlarda, yorug', qulay mikroiqlimli xonada, bola yalang'och holatda, standart usullar va asboblar (bo'y o'lchagich, tibbiy tarozi, santimetrli tasma, dinamometr, spirometr, shtangensirkul) bilan, yilda kamida bir marta o'tkaziladi va natija mos standartlar bilan solishtirib baholanadi [1], [2].
+Foydalanilgan adabiyotlar
+[1] Umumiy gigiyena bilan ekologiya. Amaliy mashg'ulotlar uchun o'quv qo'llanma (kutubxona ID 2365).
+[2] Azizov M. A., Solixo'jayev S. S., Qambarova Sh. Q. Gigiyena. Tibbiyot kasb-hunar kollejlari uchun darslik. 2003. Kutubxona ID 2361.

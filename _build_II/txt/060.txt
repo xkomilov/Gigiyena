@@ -1,0 +1,35 @@
+60. Maktab o'quvchilarining dars jadvalini gigiyenik jihatdan baholash.
+Kirish
+Dars jadvali o'quvchilarning aqliy ish qobiliyatiga va charchash darajasiga bevosita ta'sir qiladi, shu sababli uni tuzishda ruxsat etilgan yuklama me'yorlariga va aqliy faoliyatning bioritmologik qonuniyatlariga rioya qilish talab etiladi [1].
+Ushbu mavzuda dars jadvalini gigiyenik jihatdan baholashda asos bo'ladigan yuklama me'yorlari, tanaffuslar, haftalik va kunlik aqliy ish qobiliyati dinamikasi, fanlarning qiyinlik ballari va jadvalni oqilona tuzish qoidalari ketma-ket ko'rib chiqiladi.
+O'quv yuklamasi me'yorlari
+O'quv jarayonining jadvali har bir ta'lim muassasasida mustaqil ravishda, lekin o'quvchilarning ruxsat etilgan maksimal yuklama me'yorlariga rioya qilinishini hisobga olgan holda ishlab chiqiladi. Barcha turdagi umumta'lim muassasalari uchun ta'lim tilidan qat'i nazar haftasiga ruxsat etilgan maksimal soat miqdori belgilanadi; kollej va litseylardagi fakultativ va individual dars soatlari o'quvchilarning ruxsat etilgan maksimal yuklamasiga kiritiladi [1].
+Umumiy ta'lim muassasalarida (tanlov fanlari bilan) o'quvchilarning ruxsat etilgan maksimal o'quv yuklamasi haftasiga 42 soatdan oshmasligi kerak. Kundalik o'quv yuki 6–7 soatdan oshmasligi lozim. Maxsus maqsadli darslarni o'tkazish uchun qo'sh darslar o'tkazishga ruxsat beriladi [1].
+Tanaffuslar va smenalar
+Barcha kurslar o'quvchilari uchun majburiy darslar orasida 10 daqiqalik kichik tanaffuslar beriladi. Katta tanaffus (ikkinchi darsdan keyin) 30 daqiqa davom etadi; bir katta tanaffus o'rniga ikkinchi va uchinchi darslardan keyin 20 daqiqadan 2 ta tanaffus tashkil etishga ruxsat beriladi [1].
+Smenalar o'rtasida kamida 20–30 daqiqa davomida nam tozalash va binolarni ventilyatsiya qilish uchun tanaffus beriladi. O'quv dasturlari chuqurlashtirilgan mazmundagi umumta'lim muassasalarida ta'lim faqat birinchi smenada tashkil etilishi kerak [1].
+Aqliy ish qobiliyati dinamikasi
+Zamonaviy ilmiy tadqiqotlar o'smir bolalarda aqliy faoliyatning bioritmologik optimalligi soat 10–12 oralig'iga to'g'ri kelishini ko'rsatgan. Ushbu soatlarda materialni o'zlashtirishning eng katta samaradorligi organizmning eng past psixofiziologik xarajatlarida qayd etiladi [1].
+O'quv haftasining turli kunlarida o'quvchilarning aqliy faoliyati bir xil emas: uning darajasi haftaning o'rtalarida ortadi, haftaning boshida (dushanba) va oxirida (juma) esa past bo'lib qoladi. Shu sababli hafta davomida o'quv yukini taqsimlashda eng katta yuk seshanba yoki chorshanba kuniga to'g'ri kelishi kerak. Shu kunlarda jadvalda eng qiyin fanlar yoki o'rta va yengil qiyinchilikdagi mavzular haftaning boshqa kunlariga qaraganda ko'proq bo'lishi lozim [1].
+Fanlarning qiyinlik ballari
+Dars jadvalini baholash uchun fanlar qiyinlik darajasi bo'yicha ballanadi: matematika va informatika — 11 ball; ona tili, adabiyot, o'zbek tili va chet tillari — 10; fizika, kimyo, astronomiya — 9; tarix, ijtimoiy huquq, iqtisodiyot asoslari — 8; tabiatshunoslik, geografiya, biologiya — 7; ma'naviyat — 6; jismoniy tarbiya — 5; mehnat — 4; chizmachilik — 3; tasviriy san'at — 2; qo'shiq (musiqa) — 1 ball [1].
+To'g'ri tuzilgan dars jadvalida kun bo'yicha barcha fanlar ballari yig'indisining eng katta qiymati seshanba va (yoki) chorshanba kunlariga to'g'ri kelishi kerak. Haftalik o'quv yukining bunday taqsimlanishi yuqori kurslar uchun jadval tuzishda ham ko'zda tutiladi [1].
+Jadvalni oqilona tuzish qoidalari
+Yangi materialning bayoni va nazorat ishlari (testlar) o'quv haftasining o'rtalarida, 2–4 darslarda o'tkazilishi kerak. Uyda tayyorgarlik ko'rish uchun ko'p vaqt talab qiladigan fanlar o'quv jadvalining bir kuniga to'planmasligi lozim [1].
+Darslarni rejalashtirishda kun va hafta davomida asosiy fanlarni musiqa, tasviriy san'at, mehnat va jismoniy tarbiya darslari bilan almashtirish zarur; bunda matematik va gumanitar fanlar navbatlashtiriladi [1].
+Harakat faolligi va ta'tillar
+Ta'lim muassasalari o'quvchilarning harakatdagi biologik ehtiyojlarini qondirish uchun sharoit yaratishi kerak. Bu ehtiyoj o'quvchilarning kamida 2 soatlik kundalik jismoniy faolligi orqali qondiriladi; jismoniy faollikning bunday hajmi o'quvchilarning har bir o'quv kunidagi tadbirlar majmuasida ishtirok etishidan iborat [1].
+Ta'til muddati birinchi semestrdan (17 hafta) keyin 14 kun; ikkinchi semestrdan (23 hafta) keyin o'quv yili oxirida 1 iyundan 2 sentyabrgacha belgilangan [1].
+Ovqatlanish rejimi
+O'quv rejimini tashkil etishda ovqatlanish ratsioni oqsillar, yog'lar va uglevodlar, vitaminlar hamda mineral tuzlar miqdori bo'yicha muvozanatli bo'lishi kerak; asosiy oziq moddalar orasidagi nisbat 1:1:4 bo'ladi. Ovqatlanish, qoida tariqasida, to'rt martalik rejimni ta'minlashi lozim [1].
+Kundalik kaloriyaning optimal taqsimoti quyidagicha: nonushta — 25 foiz, tushlik — 30–35 foiz, tushlikdan keyingi ovqat — 15–20 foiz, kechki ovqat — kunlik kaloriyaning 25 foizi. Tayyor ovqat sifatini nazorat qilish uchun har kuni namuna saqlanadi [1].
+Gigiyenik tarbiya
+Ta'lim muassasalarida o'quvchilarning gigiyenik tarbiyasi o'smirlarda zarur gigiyenik ko'nikma va bilimlarni shakllantirishga kompleks yondashishga asoslanadi. Gigiyenik ta'lim o'smirlarda kundalik tartib-qoidalarni, o'quv va ishlab chiqarish jarayonini bajarish ko'nikmalarini, binolarni shamollatish rejimiga rioya qilishni, o'quv mebelidan to'g'ri foydalanishni va shaxsiy gigiyena qoidalarini rivojlantirishga qaratilgan bo'lishi kerak [1].
+Barcha o'quvchilar chiniqtirish va suv muolajalarini bajara olishi, ertalabki gimnastika, o'z-o'zini massaj qilish usullarini va sog'lig'ini o'z-o'zi nazorat qilish qoidalarini bilishi kerak. Sanitariya masalalari ta'lim muassasalarining pedagogik kengashlari yig'ilishlarida tizimli ravishda ko'rib chiqiladi [1].
+O'quvchilar salomatligini hisobga olish
+Ta'lim muassasasi o'quvchilari tibbiy ko'rikdan o'tkaziladi; shifokor tekshiruv natijalarini umumlashtirib, har bir o'quvchining sog'lig'i holati to'g'risida xulosa beradi (jismoniy rivojlanishini baholaydi, aniqlangan o'zgarishlarni tavsiflaydi), sog'liq guruhini va jismoniy tarbiya darslari uchun tibbiy guruhni belgilaydi. Ma'lumotlar o'quvchining tibbiy kartasida qayd etiladi, har bir guruh uchun esa guruh kuratoriga topshirish uchun «Salomatlik varaqasi» tuziladi [1].
+Chuqurlashtirilgan ta'lim mazmunidagi muassasalarga surunkali kasalliklarga chalingan o'quvchilar kirganda ma'muriyat va tibbiyot xodimlari ota-onalarga bunday muassasalarda o'qish bemor bola salomatligi uchun qo'shimcha xavf omili ekanligini tushuntirishi kerak [1].
+Xulosa
+Dars jadvalini gigiyenik jihatdan baholashda haftalik va kundalik yuklama me'yorlariga, tanaffuslar davomiyligiga, aqliy ish qobiliyatining haftalik dinamikasiga va fanlarning qiyinlik ballari yig'indisining kunlar bo'yicha taqsimlanishiga rioya etilishi tekshiriladi [1].
+Foydalanilgan adabiyotlar
+[1] SanPiN № 0145-03. Akademik litsey va kasb-hunar kollejlarida jihozlash, mazmuni, o'quv rejimini tashkil etish, mehnatni muhofaza qilishning sanitariya qoidalari va normalari. (www.med.uz, Kutubxona ID 915).

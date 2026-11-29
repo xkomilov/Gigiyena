@@ -1,0 +1,35 @@
+17. Antropometrik tekshiruv o'tkazilish tartibi qanday.
+Kirish
+Antropometrik tekshiruv bolalar va o'smirlarning jismoniy rivojlanishini aniqlashning asosiy usuli bo'lib, tibbiy ko'rik bilan birga o'tkaziladi. Tekshiruv natijalari bolalar salomatligi darajasini va o'sish davrida tashqi muhit sharoitining ta'sirini baholashga imkon beradi [1].
+Ushbu mavzuda tekshiruvning maqsadi va turlari, tekshiruvga tayyorgarlik va uni o'tkazish shartlari, o'lchanadigan ko'rsatkichlar, tekshiruv muddatlari, natijalarni standart bilan solishtirish va baholash usullari ketma-ket ko'rib chiqiladi.
+Tekshiruvning turlari
+Bolalarning jismoniy rivojlanishini aniqlash kompleks usulda olib boriladi. Har bir bolaning jismoniy rivojlanishini muntazam va yakka tartibda kuzatish uchun individual tekshiruv o'tkaziladi, shuningdek bolalar va o'smirlarda qisqa muddat ichida bir mintaqada sog'lom bolalarni yoppasiga kuzatish usuli qo'llanadi [1].
+Yoppasiga kuzatish asosida har bir bolaning yoshi, jinsi va millatiga qarab statistika usuli bilan o'rtacha ko'rsatkichlar («me'yorlar») hisoblanadi; ular mintaqa uchun shartli standart hisoblanib, generalizatsiyalashgan usul deb ataladi [2].
+Tekshiruvni o'tkazish shartlari
+Antropometrik tekshiruvlar kunning birinchi yarmida, to'g'ri sozlangan asboblar yordamida, yorug' xonalarda, qulay mikroiqlim sharoitida, bolani yalang'och qilgan holda o'tkazilishi kerak [1].
+Tekshiruv dasturi bolaning yoshiga bog'liq: maktabgacha yoshdagi bolalarda qo'shimcha ravishda harakat faoliyati va tilning rivojlanishiga e'tibor beriladi, o'pkaning hayotiy sig'imi, qo'l va bel mushaklari kuchini aniqlash zarur emas; o'smirlarda esa jinsiy rivojlanish alohida baholanadi [1].
+O'lchanadigan ko'rsatkichlar
+Somatometrik ko'rsatkichlar (bo'yning o'tirgan va turgan holdagi uzunligi, tana vazni, ko'krak qafasining kengligi), fiziometrik ko'rsatkichlar (o'pkaning hayotiy sig'imi, qo'l va bel mushaklarining kuchi) hamda somatoskopik ko'rsatkichlar (qad-qomat tuzilishi, umurtqa pog'onasi shakli, ko'krak qafasi, oyoq mushaklari, teri osti yog' qatlami, jinsiy rivojlanish alomatlari) aniqlanadi [1], [2].
+Tekshiruv muddatlari
+Chaqaloqlar har oyda bir marta, ilk bolalik davrida har uch oyda bir marta, maktabgacha yoshda har 3–6 oyda, maktab yoshida yilda bir marta tibbiy ko'rikdan o'tkaziladi va antropometrik usulda tekshiriladi [1].
+Natijalarni baholash
+Shaxsiy antropometrik ko'rsatkichlar shu mintaqa uchun aniqlangan standart bilan taqqoslanadi. Dastlab grafik (sigma) usuli qo'llangan: bo'y, vazn va ko'krak qafasi kengligi yosh va jinsga xos o'rtacha arifmetik (M) bilan, o'rtacha kvadratik chetlanish (σ) bo'yicha taqqoslangan. Bu usulda somatometrik ko'rsatkichlar bir-biriga bog'lanmagan holda baholanadi [2].
+Hozirgi kunda jismoniy rivojlanish regressiya shkalasi usulida baholanadi: har bir somatometrik ko'rsatkich shu shaxsning bo'y uzunligi bilan taqqoslanadi. Bo'y uzunligi M va σ ga qarab 5 guruhga bo'linadi: o'rtacha (M ± 1σ), o'rtachadan yuqori (M + 1σ dan M + 2σ gacha), yuqori (M + 2σ dan yuqori), o'rtachadan past (M − 1σ dan M − 2σ gacha), past (M − 2σ dan past) [2].
+Sentil usulida jadvallarda har bir ko'rsatkich 3 dan 97 sentilgacha 6 ustun bilan beriladi, bolaning ko'rsatkichi tushgan ustunga qarab jismoniy va uyg'un rivojlanish baholanadi. Kompleks usul eng zamonaviy va aniq bo'lib, morfofunksional rivojlanishni grafik va jadval orqali, biologik rivojlanishni esa kalendar yoshiga qarab (bo'y uzunligi, doimiy tishlar soni, jinsiy rivojlanish) baholaydi [2].
+Biologik yoshni aniqlash
+Antropometrik tekshiruv bilan birga biologik rivojlanish ko'rsatkichlari baholanadi: suyak skeletining shakllanish (ossifikatsiya) darajasi, sut va doimiy tishlarning chiqish va almashinish muddatlari, ikkilamchi jinsiy belgilarning paydo bo'lishi, hayz boshlanishi, shuningdek jismoniy rivojlanishning morfologik ko'rsatkichlari (tana uzunligi va uning yillik qo'shilishi) [3].
+Yosh o'tishi bilan ko'rsatkichlarning informativligi o'zgaradi: 6 yoshdan 12 yoshgacha asosiy ko'rsatkichlar doimiy tishlar soni («tish yoshi») va tana uzunligi; 11 yoshdan 15 yoshgacha eng informativ ko'rsatkichlar tana uzunligining yillik qo'shilishi, ikkilamchi jinsiy belgilarning ifodalanish darajasi va hayz boshlanish yoshi; 15 yoshda va undan keyin muhim ko'rsatkich ikkilamchi jinsiy belgilarning paydo bo'lishi bo'lib, tana uzunligi va tishlar o'z informativligini yo'qotadi [3].
+Suyaklanish darajasi rentgenografik tekshiruv yordamida aniqlanadi va faqat maxsus tibbiy ko'rsatmalar bo'lganda, rivojlanishda keskin buzilishlar mavjud bo'lganda o'tkaziladi. Sut tishlarining chiqish muddatlari: pastki va yuqori birinchi kesuvchi tishlar 6–8 oyda, ikkinchi kesuvchilar 8–12 oyda, qoziq tishlar 16–20 oyda, birinchi kichik oziq tishlar 12–16 oyda, ikkinchi kichik oziq tishlar 20–30 oyda chiqadi [3].
+Organizm qismlarining notekis o'sishini hisobga olish
+Organizm alohida a'zo va tizimlarining o'sishi va rivojlanishi bir vaqtda sodir bo'lmaydi (geteroxroniya). Hayotning dastlabki yillarida bosh va orqa miya massasi ko'proq ortadi, limfatik to'qimaning o'sishi 10–12 yoshda yuz beradi, jinsiy a'zolarning jadal rivojlanishi 12 yoshdan keyin boshlanadi. O'sish jarayonida tana proporsiyalari ham o'zgaradi: bola nisbatan katta boshli, kalta oyoqli va uzun tanali holatdan kichik boshli, uzun oyoqli va qisqa tanali holatga o'tadi [3].
+Natijalardan foydalanish
+Antropometrik o'zgarishlari bo'lgan shaxslarda o'zgarish sabablari aniqlanadi va tegishli sog'lomlashtirish choralari belgilanadi. Antropometrik ma'lumotlar maktablar va ustaxonalarni standart jihozlar bilan ta'minlash, bolalar kiyim-kechagi va poyabzal o'lchamini aniqlash uchun ham ishlatiladi [2], [1].
+Bolalar va o'smirlarning jismoniy rivojlanishiga oid standartlar jadval shaklida respublika sog'liqni saqlash muassasalariga «Bolalar va o'smirlarning jismoniy rivojlanishiga oid ko'rsatkichlar» deb nomlangan shartli qo'llanma shaklida tarqatiladi; ijtimoiy turmush o'zgarishi tufayli bu standart dinamikada qayta aniqlanadi [2].
+Akseleratsiyani hisobga olish
+Akseleratsiya tufayli o'sish tezlashgani sababli eski standartlar bilan taqqoslash noto'g'ri natija berishi mumkin: keyingi 30–40 yilda yangi tug'ilgan chaqaloqlarning bo'yi 0,5–1 sm, vazni 50–100 g ortiq tug'ilmoqda, sut va doimiy tishlar ilgari chiqmoqda; shu sababli standart qayta aniqlanib turadi [2].
+Xulosa
+Antropometrik tekshiruv kunning birinchi yarmida, yorug' va qulay mikroiqlimli xonada, bola yalang'och holda, to'g'ri asboblar bilan, yosh bo'yicha muddatlarda o'tkaziladi; natijalar mintaqa standarti bilan sigma, regressiya, sentil yoki kompleks usullarda solishtirilib baholanadi [1], [2].
+Foydalanilgan adabiyotlar
+[1] Azizov M. A., Solixo'jayev S. S., Qambarova Sh. Q. Gigiyena. Tibbiyot kasb-hunar kollejlari uchun darslik. 2003. Kutubxona ID 2361.
+[2] Duschanov B. A., Iskandarov Sh. T. Umumiy gigiyena. Darslik. 2008. Kutubxona ID 2767.
+[3] Kuchma V.R. Gigiyena detey i podrostkov. Uchebnik. Moskva, 2010 (kutubxona ID 2301).

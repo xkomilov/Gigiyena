@@ -1,0 +1,38 @@
+122. Suvning koli-titri va koli-indeksini aniqlash.
+Kirish
+Suvning mikroblar bilan ifloslanishini bevosita ko'rib bo'lmaydi, shuning uchun uni ichak tayoqchasi guruhi bakteriyalari orqali baholaydilar: ular odam va hayvon najasi bilan suvga tushadi va najasli ifloslanish ko'rsatkichi hisoblanadi. Shu bakteriyalar miqdori koli-indeks va koli-titr bilan ifodalanadi [2, 1].
+Ushbu mavzuda koli-indeks va koli-titr tushunchalari, ularni aniqlash tartibi, natijani hisoblash, suv havzalarini sanitariya muhofaza qilish nazoratining bosqichlari hamda tekshiruv hujjatini to'ldirish ketma-ket ko'rib chiqiladi.
+Koli-indeks va koli-titr tushunchasi
+Koli-indeks 1 litr suvdagi ichak tayoqchasi guruhi bakteriyalarining soni. Ichimlik suvida koli-indeks 3 dan oshmasligi kerak. Koli-titr esa ichak tayoqchasi aniqlanadigan eng kam suv hajmi (ml), ya'ni indeksning teskarisi: koli-indeks 3 bo'lsa, koli-titr 333 ml ga teng [2, 1].
+Standartda bundan tashqari esherixiyalar (yangi najasli ifloslanish ko'rsatkichi) 300 cm³ suvda bo'lmasligi va kolifaglar 200 cm³ suvda bo'lmasligi talab qilinadi. Umumiy mikroblar soni 1 cm³ suvda 100 dan oshmaydi [1].
+Aniqlash usullari
+Ichak tayoqchasi ikki yo'l bilan aniqlanadi: membranali filtr usuli va achitish usuli. Ikkala holda ham natija koli-indeks, ya'ni 1 litr suvdagi ichak tayoqchasi soni bilan ifodalanadi. Bu o'quv matnida batafsil bayon etilgan usul achitish usuli bo'lib, u uch xil hajmdagi ekmalarga asoslanadi [2].
+Umumiy mikroblar sonini aniqlash uchun alohida ekish o'tkaziladi: 1 ml suv Petri idishida agar bilan aralashtirilib, 37°C da 24 soat ushlanadi va o'sgan koloniyalar sanaladi [2].
+Ekish tartibi
+Koli-titrni aniqlash uchun tekshiriladigan suvdan 100; 10; 1 va 0,1 ml hajmlar glyukoza-peptonli muhitga ekiladi: 100 ml suv konsentrlangan muhitli flakonga, 10 va 1 ml probirkalarga, 0,1 ml esa 1:10 suyultirilib ekiladi. Ekmalar termostatda 37°C da 24 soat ushlanadi [2].
+Loyqalanish va gaz hosil bo'lishiga qarab taxminiy koli-indeks aniqlanadi: loyqalik va gaz bo'lmasa, suvda ichak tayoqchasi yo'q deb hisoblanadi, flakon yoki probirkada loyqalanish va gaz hosil bo'lsa, ichak tayoqchasi borligidan dalolat beradi [2].
+Tasdiqlash bosqichi
+Gaz va loyqalik hosil bo'lgan ekmalardan Endo muhitiga (fuksin-sulfat agariga) ekiladi: Petri idishi to'rt sektorga bo'linib, har sektorga alohida sinama shtrix shaklida ekiladi va 16–18 soat 37°C da ushlanadi. Endo muhitida o'smasligi ichak tayoqchasi yo'qligini kafolatlaydi [2].
+To'q qizil metallsimon yaltiroq koloniya o'ssa, uni Gram usulida bo'yab mikroskopda ko'rishadi: gramnegativ (qizil) tayoqchalar ichak tayoqchasi guruhini bildiradi. So'ng oksidaza testi qo'yiladi: filtr qog'ozga olingan koloniya rangi o'zgarmasa test salbiy, bir daqiqada ko'karsa faol. Yana glyukozali yarim suyuq muhitda 4–5 soat 37°C da kislota va gaz hosil bo'lishi tekshiriladi [2].
+Natijani hisoblash
+Natija jadvaldan topiladi: har bir hajmdagi mos natija (ijobiy yoki salbiy) kombinatsiyasiga qarab koli-indeks va koli-titr beriladi. Masalan, 100, 10 va 1 ml da gaz va loyqalik hosil bo'lib, 0,1 ml da hosil bo'lmasa, koli-titr 0,4 ga teng. Hech qaysi hajmda o'sish bo'lmasa, koli-titr 111 dan ko'p deb baholanadi [2].
+Shu usul bilan ikki quduq suvi solishtirilgan: birinchisida koli-titr 111 dan ko'p (mos), ikkinchisida 0,4 (ichish uchun yaroqsiz) [2, 1].
+Suv havzalarining sanitariya muhofazasi
+Suv havzalarini ifloslanishdan muhofaza qilish sanitariya nazoratining asosiy bosqichlaridan biri ifloslantiruvchi manbalarni aniqlash, ularga gigiyenik ko'rsatmalar berish hamda suv havzasi suvlariga, aholining suvdan foydalanish sharoitiga va salomatligiga ta'sirini o'rganishdir [2].
+Suv havzalarining asosiy ifloslantiruvchilari: sanoat chiqindi suvlari, maishiy-xo'jalik chiqindi suvlari, yomg'ir va qor erishidan hosil bo'ladigan oqovalar hamda suv havzasi bo'ylarida qum qazib olish kabi ishlar. Manbalar joyida sanitariya tekshiruvi bilan aniqlanadi [2].
+Havzani sanitariya tekshirish dasturi
+Ochiq suv havzasini sanitariya tekshirish dasturi 23 banddan iborat: havzaning nomi, kengligi, uzunligi, o'rtacha chuqurligi, suv harakat tezligi, sarfi, irmoqlar, hajm o'zgaruvchanligi, yozda qurishi, qirg'oq holati, aholi turar joylariga nisbatan joylashuvi, korxonalar va ularga nisbatan suv olish joyi, havzaning o'zidagi ifloslantiruvchi manbalar (cho'milish, hayvon sug'orish joylari) [2].
+Dasturga yana sanoat chiqindilarining miqdor va sifat ko'rsatkichlari, havzani tozalash sanasi, maqsadi (ichimlik, cho'milish, sport, dam olish), joyidagi suv tahlili, aholidagi o'tkir ichak kasalliklari, fluoroz va bo'qoq bilan kasallanish, uy va suv hayvonlari orasidagi yuqumli kasalliklar, umumiy sanitariya xulosasi va yaxshilash tadbirlari kiradi [2].
+Sinama nuqtalari va xarita
+Barcha aniqlangan ifloslantiruvchi manbalar maxsus topografik xaritaga, havza rejasiga yoki vaziyatli rejaga tushiriladi va ular ustidan muntazam tekshiruv olib boriladi. Havza oqimining yuqori va pastki qismlarida laboratoriya uchun sinama olish nuqtalari belgilanadi [2].
+Shuningdek, havzaga tushirilayotgan chiqindi suvlarning miqdori va tarkibi o'rganilib, ularning sanitar va epidemiologik xavfi haqida gigiyenik xulosa beriladi, ifloslanish tarqalishi chegaralari ko'rsatkichlar bo'yicha belgilanadi. Turli masofalarda ifloslanish darajasi va aholi salomatligi uchun xavfliligi haqida xulosa tuziladi [2].
+Hujjat va dalolatnoma
+Havza va manba tekshiruvi natijasi dalolatnomaga yoziladi: kim, qachon va qayerda tekshirgani, manbaning sanitariya holati, tekshiruvda ishtirok etgan shaxslar, sinama olingani, laboratoriya natijalari (koli-titr, kimyoviy ko'rsatkichlar), xulosa va takliflar. Dalolatnomani sanitariya shifokori, bo'lim boshlig'i va mas'ul xodim imzolaydi [2].
+Shu tarzda to'ldirilgan hujjat keyinchalik ma'muriyatga ko'rsatma berish va takroriy tekshiruvda natijani solishtirish uchun ishlatiladi [2].
+Amaliy ahamiyati
+Koli-titr va koli-indeks suvning epidemiologik xavfsizligini bevosita ko'rsatadi, shuning uchun suv havzalari nazoratida va ichimlik suvi tekshiruvida asosiy ko'rsatkich hisoblanadi. Natija me'yordan oshsa, suv zararsizlantiriladi, manba aniqlanadi va tekshiruv takrorlanadi [1, 2].
+Xulosa
+Koli-indeks 1 litr suvdagi, koli-titr esa ichak tayoqchasi topiladigan eng kam hajmdagi suvdagi bakteriyalar miqdorini ifodalaydi va glyukoza-peptonli muhitga, Endo muhitiga ekish, Gram bo'yog'i va oksidaza testi bilan aniqlanadi. Suv havzalari ustidan nazorat manbalarni aniqlash, havzani 23 bandli dastur bo'yicha tekshirish, sinama olish va natijani dalolatnomada rasmiylashtirishni o'z ichiga oladi [2, 1].
+Foydalanilgan adabiyotlar
+[1] O'zMSt 133:2024. Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish. O'zbekiston standartlar instituti, Toshkent, 2024 (kutubxona ID 1035).
+[2] Iskandarov T.I. tahriri ostida. Kommunal gigiyena fanidan amaliy mashg'ulotlar uchun qo'llanma. Toshkent, 2006 (kutubxona ID 2311).
