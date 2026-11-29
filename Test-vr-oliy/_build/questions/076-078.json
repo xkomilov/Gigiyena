@@ -1,0 +1,308 @@
+{
+ "076": [
+  {
+   "q": "Sanitariya nazorati qanday ikki turga bo'linadi?",
+   "c": "Ehtiyot (ogohlantiruvchi) va joriy nazoratga",
+   "w": [
+    "Davlat va korxona sanitariya-epidemiologiya xizmati nazoratiga",
+    "Ruxsat etilgan konsentratsiyalar va xavflilik sinflari nazoratiga",
+    "Aholi yashash joylari va ishlab turgan obyektlar nazoratiga"
+   ],
+   "x": "«Sanitariya nazorati ikki turga bo'linadi: ehtiyot (ogohlantiruvchi) nazorat obyektlarni loyihalash va qurish jarayonida sanitariya qoidalariga rioya qilinganini tekshirib, ularni qabul qilishdan oldin amalga oshiriladi; joriy nazorat esa ishlab turgan obyektlarning sanitariya holatini muntazam tekshirishdir»"
+  },
+  {
+   "q": "Nima uchun ogohlantiruvchi nazorat eng samarali hisoblanadi?",
+   "c": "Zararli ta'sirni obyekt qurilmasdan oldin, loyihada bartaraf etish imkonini beradi",
+   "w": [
+    "Ishlab turgan obyektlarning sanitariya holatini muntazam tekshirish imkonini beradi",
+    "Atmosfera havosini ifloslantiruvchi moddalarning ruxsat etilgan miqdorini belgilash imkonini beradi",
+    "Korxona va aholi yashaydigan joylar orasida ma'lum masofa saqlash imkonini beradi"
+   ],
+   "x": "«Ogohlantiruvchi nazorat eng samarali, chunki zararli ta'sirni obyekt qurilmasdan oldin — loyihada, joy tanlashda va texnologiyani tanlashda bartaraf etish imkonini beradi»"
+  },
+  {
+   "q": "Hozirgi vaqtda taxminan nechta zaharli moddaning ruxsat etilgan miqdori aniqlangan?",
+   "c": "560 ga yaqin",
+   "w": [
+    "100 ga yaqin",
+    "40 ga yaqin",
+    "1000 ga yaqin"
+   ],
+   "x": "«Hozirgi vaqtda 560 ga yaqin zaharli moddaning ruxsat etilgan miqdori aniqlangan»"
+  },
+  {
+   "q": "Texnologik choralar tamoyilida ifloslanishning oldini olishda nimaga ustunlik beriladi?",
+   "c": "Chiqindisiz yoki kam chiqindili texnologiyani ishlab chiqish va qo'llashga",
+   "w": [
+    "Baland trubalar o'rnatib, ifloslikni tarqatib yuborish va ifloslanishni bartaraf etish",
+    "Sanitariya-himoya zonasini ko'kalamzorlashtirib, chang va shovqinni ushlab qolish",
+    "Siklon va elektr filtrlarini o'rnatib, kul va changni tutib qolish"
+   ],
+   "x": "«Ifloslanishning oldini olishda texnologik tadbirlarga ustunlik beriladi: xomashyo va oraliq mahsulotlardan to'liq foydalanishni ta'minlaydigan chiqindisiz yoki kam chiqindili texnologiyani ishlab chiqish va qo'llash»"
+  },
+  {
+   "q": "Sanitariya-himoya zonasi I sinf korxonalar uchun qancha bo'ladi?",
+   "c": "I sinf uchun 1000 m",
+   "w": [
+    "II sinf uchun 500 m",
+    "III sinf uchun 300 m",
+    "V sinf uchun 50 m"
+   ],
+   "x": "«I sinf korxonalar uchun 1000 m, II sinf uchun 500 m»"
+  },
+  {
+   "q": "Katta ko'chalar va aholi yashaydigan binolar orasida daraxt va butalar qanday ekish tavsiya etiladi?",
+   "c": "Daraxtlarni uch-to'rt qator, butalarni ikki qator qilib",
+   "w": [
+    "Daraxtlarni ikki qator, butalarni uch-to'rt qator qilib",
+    "Faqat daraxtlarni bir qator qilib",
+    "Butalarni uch-to'rt qator, daraxtlarni bir qator qilib"
+   ],
+   "x": "«Katta ko'chalar va aholi yashaydigan binolar orasida daraxtlarni uch-to'rt qator, butalarni ikki qator qilib ekish tavsiya etiladi»"
+  },
+  {
+   "q": "Chiqindilarni yirik muallaq zarralardan tozalash uchun qaysi inshoot ishlatiladi?",
+   "c": "Siklonlar",
+   "w": [
+    "Mato filtrlari",
+    "Qog'oz filtrlari",
+    "Elektr filtrlari"
+   ],
+   "x": "«Chiqindilarni yirik muallaq zarralardan tozalash uchun siklonlar, mayda zarralar uchun mato, qog'oz va elektr filtrlari ishlatiladi»"
+  },
+  {
+   "q": "Atmosferani ifloslaydigan zaharli moddalarning taxminan qancha qismi transportdan chiqadi?",
+   "c": "40 foizi",
+   "w": [
+    "20 foizi",
+    "15 foizi",
+    "25 foizi"
+   ],
+   "x": "«Atmosferani ifloslaydigan zaharli moddalarning taxminan 40 foizi transportdan, 20 foizi turli yoqilg'ilardan, 15 foizi ishlab chiqarish jarayonlaridan va 25 foizi boshqa manbalardan chiqadi»"
+  },
+  {
+   "q": "Elektr bilan yuradigan transport vositalarining qulayligi nimada?",
+   "c": "Atmosfera havosini ifloslamasligi va kam shovqinliligi",
+   "w": [
+    "Yoqilg'i yonish mahsulotlari bilan havoni ko'proq ifloslashi",
+    "Chiqindilarni siklonlarda tutib qolishi",
+    "Sanitariya-himoya zonasini talab qilishi"
+   ],
+   "x": "«Elektr bilan yuradigan transport vositalari (tramvay, trolleybus, metro) atmosfera havosini ifloslamasligi va kam shovqinliligi bilan qulay»"
+  },
+  {
+   "q": "Ozon qatlamini saqlash bo'yicha qaysi konvensiya 1985-yilda qabul qilindi?",
+   "c": "Vena konvensiyasi",
+   "w": [
+    "Boltiq konvensiyasi",
+    "Atmosfera konvensiyasi",
+    "Ozon konvensiyasi"
+   ],
+   "x": "«Ozon qatlamini saqlash bo'yicha 1985-yilda Vena konvensiyasi qabul qilindi»"
+  }
+ ],
+ "077": [
+  {
+   "q": "Gigiyenaning eng mas'uliyatli vazifalaridan biri nima?",
+   "c": "Atrof-muhitning gigiyenik normalarini asoslab berish",
+   "w": [
+    "Gigiyena tavsiyalarini amaliyotga joriy etish",
+    "Sanitariya tekshirish usulida dalolatnoma tuzish",
+    "Laboratoriya usullariga umumiy talablarni belgilash"
+   ],
+   "x": "«Gigiyenaning asosiy va eng mas'uliyatli vazifalaridan biri atrof-muhitning gigiyenik normalarini asoslab berishdir»"
+  },
+  {
+   "q": "Sanitariya tekshirish usuli nimani o'z ichiga oladi?",
+   "c": "Obyektning holatini joyida ko'zdan kechirish va kamchiliklarni yo'qotish bo'yicha dalolatnoma tuzishni",
+   "w": [
+    "Havo namunalarini aspirator yordamida olib, chang miqdorini aniqlashni",
+    "Odam a'zolari va tizimlarining vazifaviy holatini turli sharoitlarda tekshirishni",
+    "Muhit omillari ko'rsatkichlarini salomatlik ko'rsatkichlari bilan solishtirishni"
+   ],
+   "x": "«U obyektning holatini joyida ko'zdan kechirish, aniqlangan kamchiliklarni yo'qotish bo'yicha takliflar va ijro muddatlari ko'rsatilgan dalolatnomalar tuzishni o'z ichiga oladi»"
+  },
+  {
+   "q": "Ish joyi havosidagi kimyoviy moddalarni aniqlash uchun namuna olishning qaysi ikki usuli bor?",
+   "c": "Aspiratsion usul va bir vaqtlik usul",
+   "w": [
+    "Sanitariya tekshirish va laboratoriya usuli",
+    "Tajriba va statistika usuli",
+    "Fiziologik va klinik usul"
+   ],
+   "x": "«namuna olishning ikki usuli bor: aspiratsion usul»"
+  },
+  {
+   "q": "Aspiratsion usul nimadan iborat?",
+   "c": "Ma'lum miqdordagi havoni yutish muhitlaridan o'tkazib, moddani ajratib olish",
+   "w": [
+    "Ma'lum hajmdagi idishni tahlil qilinadigan havo bilan to'ldirish",
+    "Obyektning holatini joyida ko'zdan kechirib, kamchiliklar bo'yicha dalolatnoma tuzish",
+    "Omilning zararli ta'sirini laboratoriya sharoitlarida o'rganib, sanitariya-texnik asboblarda baholash"
+   ],
+   "x": "«aspiratsion usul (ma'lum miqdordagi havoni maxsus yutish muhitlaridan o'tkazib, aniqlanadigan moddani ajratib olish)»"
+  },
+  {
+   "q": "Qattiq yutish muhitlari qaysilar?",
+   "c": "AFA filtri, silikagel, faollashtirilgan ko'mir",
+   "w": [
+    "Petri, Polejayev, Drexsler va Zaytsev moslamalari",
+    "Reaktiv qog'ozlar va indikator naychalar",
+    "Kolorimetriya va nefelometriya asboblari"
+   ],
+   "x": "«ular moddani mexanik ushlab qoladi (AFA filtri, silikagel, faollashtirilgan ko'mir) yoki u bilan reaksiyaga kiradi (suyuq muhitlar)»"
+  },
+  {
+   "q": "Aniqlashning umumiy xatosi qancha foizdan oshmasligi lozim?",
+   "c": "25 foizdan oshmasligi lozim",
+   "w": [
+    "5 foizdan oshmasligi lozim",
+    "50 foizdan oshmasligi lozim",
+    "0,5 foizdan oshmasligi lozim"
+   ],
+   "x": "«aniqlashning umumiy xatosi 25 foizdan oshmasligi lozim»"
+  },
+  {
+   "q": "Tajriba usuli nimaga asoslanadi?",
+   "c": "Omillarning organizmga ehtimol tutilgan zararli ta'sirini laboratoriyada o'rganishga",
+   "w": [
+    "Obyektlarni joyida ko'zdan kechirib, dalolatnoma tuzishga qaratilgan sanitariya usuliga",
+    "Muhit omillarining salomatlikka ta'sirini ko'rsatkichlarni solishtirib baholashga",
+    "Profilaktik tibbiy ko'riklar o'tkazib, kasbiy kasalliklarni aniqlashga"
+   ],
+   "x": "«Tajriba usuli turli omillarning, shu jumladan kimyoviy va fizikaviy omillarning organizmga ehtimol tutilgan zararli ta'sirini laboratoriya sharoitlarida o'rganish va uni sanitariya-texnik asboblar hamda qurilmalar yordamida baholashga asoslanadi»"
+  },
+  {
+   "q": "Fiziologik kuzatish usullari nimaga qaratilgan?",
+   "c": "Odam a'zolari va tizimlarining vazifaviy holatini turli sharoitlarda tekshirishga",
+   "w": [
+    "Atrof-muhit omillarining miqdoriy ko'rsatkichini aniqlashga",
+    "Profilaktik tibbiy ko'riklar orqali kasbiy kasalliklarni aniqlashga",
+    "Muhit omillari va salomatlik ko'rsatkichlarini solishtirishga"
+   ],
+   "x": "«Fiziologik kuzatish usullari odam a'zolari va tizimlarining vazifaviy holatini turli sharoitlarda tekshirishga qaratilgan»"
+  },
+  {
+   "q": "Klinik kuzatish usuli qanday vaqtda qo'llanadi?",
+   "c": "Klinikalarda, korxonalarda, maktablarda profilaktik tibbiy ko'riklar o'tkazish vaqtida",
+   "w": [
+    "Obyektni qabul qilishdan oldin sanitariya qoidalariga mosligini tekshirish vaqtida",
+    "Havo namunalarini olish va tahlil qilish vaqtida",
+    "Ish zonasi mikroiqlimini o'lchash vaqtida"
+   ],
+   "x": "«Klinik kuzatish usuli klinikalarda, korxonalarda, maktablarda va boshqa joylarda profilaktik tibbiy ko'riklar o'tkazish vaqtida qo'llanadi»"
+  },
+  {
+   "q": "Statistika usuli nimani aniqlaydi?",
+   "c": "Tashqi muhitning salomatlikka ijobiy yoki salbiy ta'sirini",
+   "w": [
+    "Obyektning holatini joyida va kamchiliklarini",
+    "Havo, suv, tuproq va oziq-ovqatning kimyoviy tarkibini",
+    "Odam a'zolari va tizimlarining vazifaviy holatini"
+   ],
+   "x": "«Statistika usuli tashqi muhitning salomatlikka ijobiy yoki salbiy ta'sirini aniqlaydi»"
+  }
+ ],
+ "078": [
+  {
+   "q": "Tashqi muhit omillari qaysi guruhlarga bo'linadi?",
+   "c": "Kimyoviy, fizikaviy, biologik, radioaktiv va ruhiy omillarga",
+   "w": [
+    "Zararli omillar va xavfli omillar, ya'ni ishlab chiqarish omillariga",
+    "Texnologik, sanitar-texnik va tibbiy-profilaktik omillar guruhlariga",
+    "Tabiiy radiatsion fon va sun'iy manbalardan olinadigan doza guruhlariga"
+   ],
+   "x": "«Ular kimyoviy, fizikaviy, biologik, radioaktiv va ruhiy omillarga bo'linadi»"
+  },
+  {
+   "q": "Kasallik odamda qachon paydo bo'ladi?",
+   "c": "Organizm bilan muhit orasidagi muvozanat buzilganda, odatdan tashqari omillar ta'sirida",
+   "w": [
+    "Sovuqqa asta-sekin o'rganish natijasida shamollamaydigan bo'lib qolganda",
+    "Tashqi muhit omillari inson himoya kuchlariga ijobiy ta'sir qilganda",
+    "Moslashuvchanlik chegarasi bo'lmaganda va muvozanat saqlanganda"
+   ],
+   "x": "«Kasallik odam tashqi muhitning kuchi yoki holatiga ko'ra odatdan tashqari omillari ta'siriga duch kelgandagina, organizm bilan muhit orasidagi muvozanat buzilganda paydo bo'ladi»"
+  },
+  {
+   "q": "Havoga tushadigan oltingugurt birikmalariga qaysilar kiradi?",
+   "c": "Sulfat va sulfid angidrid, vodorod sulfid, merkaptanlar",
+   "w": [
+    "Aldegidlar, uglevodorodlar, qatronlar va organik birikmalar",
+    "Azot oksidlari, ammiak va azot birikmalari",
+    "Uchuvchan kullar, changlar, qurum va qattiq zarralar"
+   ],
+   "x": "«oltingugurt birikmalari (sulfat va sulfid angidrid, vodorod sulfid, merkaptanlar)»"
+  },
+  {
+   "q": "Fizikaviy omillarga qaysilar kiradi?",
+   "c": "Havoning harorati, namligi, atmosfera bosimi, shovqin va tebranish",
+   "w": [
+    "Patogen mikroblar, viruslar, eng sodda jonivorlar va gijjalar",
+    "Zaharli, fibrogen, allergen va kanserogen ta'sirli changlar va gazlar",
+    "So'z, nutq, maktub va o'zaro munosabat kabi ta'sirlar"
+   ],
+   "x": "«Havoning harorati, namligi va harakati, atmosfera bosimi, quyosh radiatsiyasi, shovqin, tebranish, ionlashtiruvchi nurlar, elektromagnit, issiqlik, akustik, gravitatsion va shu kabi energiya ko'rinishlari fizik omillar hisoblanadi»"
+  },
+  {
+   "q": "Biologik omillarga qaysilar kiradi?",
+   "c": "Patogen mikroblar, viruslar, eng sodda jonivorlar, gijjalar va zamburug'lar",
+   "w": [
+    "Havo harorati, namligi va harakati hamda quyosh radiatsiyasi",
+    "Uchuvchan kullar, qurum, aldegidlar va azot oksidlari",
+    "Ionlashtiruvchi nurlar va tabiiy radiatsion fon"
+   ],
+   "x": "«Biologik omillarga patogen mikroblar, viruslar va eng sodda jonivorlar, gijjalar, makro- va mikroskopik zamburug'lar kiradi»"
+  },
+  {
+   "q": "Zararli ishlab chiqarish omili deb qanday omilga aytiladi?",
+   "c": "Ta'siri xodimning kasb kasalligiga chalinishiga olib kelishi mumkin bo'lgan omilga",
+   "w": [
+    "Ta'siri jarohat olishga sabab bo'lishi mumkin bo'lgan xavfli omilga",
+    "Kanserogen, mutagen, allergen yoki fibrogen kabi maxsus ta'sirga ega omilga",
+    "Ta'siri ta'sir to'xtagach tiklanadigan, gigiyenik normalardan oshadigan omilga"
+   ],
+   "x": "«zararli ishlab chiqarish omili deb ta'siri xodimning kasb kasalligiga chalinishiga olib kelishi mumkin bo'lgan omil»"
+  },
+  {
+   "q": "Xavfli ishlab chiqarish omili deb qanday omilga aytiladi?",
+   "c": "Ta'siri jarohat olishga sabab bo'lishi mumkin bo'lgan omilga",
+   "w": [
+    "Ta'siri xodimning kasb kasalligiga chalinishiga olib kelishi mumkin bo'lgan omilga",
+    "Ta'siri ta'sir to'xtagach tiklanadigan omilga",
+    "Gigiyenik normalardan oshadigan va tiklanadigan omilga"
+   ],
+   "x": "«xavfli omil deb ta'siri jarohat olishga sabab bo'lishi mumkin bo'lgan omil aytiladi»"
+  },
+  {
+   "q": "Mehnat sharoitlari qaysi sinflarga bo'linadi?",
+   "c": "1-sinf — maqbul, 2-sinf — ruxsat etilgan, 3-sinf — zararli, 4-sinf — xavfli",
+   "w": [
+    "1-sinf — xavfli, 2-sinf — zararli, 3-sinf — ruxsat etilgan, 4-sinf — maqbul",
+    "1-sinf — zararli, 2-sinf — maqbul, 3-sinf — xavfli, 4-sinf — ruxsat etilgan",
+    "1-sinf — maqbul, 2-sinf — zararli, 3-sinf — ruxsat etilgan, 4-sinf — xavfli"
+   ],
+   "x": "«Mehnat sharoitlari sinflarga bo'linadi: 1-sinf — maqbul, 2-sinf — ruxsat etilgan, 3-sinf — zararli (3.1–3.4 darajalar), 4-sinf — xavfli mehnat sharoitlari»"
+  },
+  {
+   "q": "Zararli mehnat sharoitining 3.1 darajasida organizmdagi o'zgarishlar qanday bo'ladi?",
+   "c": "Ta'sir to'xtagach tiklanadi",
+   "w": [
+    "Kasbiy kasalliklarning dastlabki belgilari paydo bo'ladi",
+    "Kasb kasalliklari og'ir shakllarda kechadi",
+    "Kasallanish ortadi va 15 yildan ko'p stajdan keyin belgilar paydo bo'ladi"
+   ],
+   "x": "«3.1 darajada o'zgarishlar ta'sir to'xtagach tiklanadi»"
+  },
+  {
+   "q": "Modda kanserogen, mutagen, allergen, ta'sirlantiruvchi yoki fibrogen kabi maxsus ta'sirga ega bo'lsa, mehnat sharoiti qanday baholanadi?",
+   "c": "Bir daraja yuqori sinfga o'tkaziladi",
+   "w": [
+    "Bir daraja past sinfga o'tkaziladi",
+    "Maqbul sinfga o'tkaziladi",
+    "O'zgartirilmaydi"
+   ],
+   "x": "«Agar modda kanserogen, mutagen, allergen, ta'sirlantiruvchi yoki fibrogen kabi maxsus ta'sirga ega bo'lsa, mehnat sharoiti bir daraja yuqori sinfga o'tkaziladi»"
+  }
+ ]
+}

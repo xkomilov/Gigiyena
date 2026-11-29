@@ -1,0 +1,308 @@
+{
+ "079": [
+  {
+   "q": "Umumiy radiatsion fon qaysi tarkibiy qismlardan tashkil topadi?",
+   "c": "Tabiiy fon, texnologik o'zgartirilgan tabiiy fon va sun'iy fondan",
+   "w": [
+    "Kosmik nurlanish, radon va tibbiyotda qo'llaniladigan nurlardan",
+    "Somatik, somato-stoxastik va genetik ta'sirlardan",
+    "Birlamchi kosmik nurlar, alfa-zarralar va og'ir yadrolardan"
+   ],
+   "x": "«Umumiy radiatsion fon tabiiy fon (TRF), texnologik o'zgartirilgan tabiiy fon va sun'iy fondan tashkil topadi»"
+  },
+  {
+   "q": "Birlamchi kosmik nurlar qaysi zarralardan tashkil topgan?",
+   "c": "Protonlar, alfa-zarralar va og'ir yadrolardan",
+   "w": [
+    "Uran, toriy va aktinouran oilalarining izotoplaridan",
+    "Radon-222, toron-220 va aktinon-219 gazlaridan",
+    "Uran, toriy va aktiniy yemirilishidan"
+   ],
+   "x": "«birlamchi kosmik nurlar protonlardan (92 foiz), alfa-zarralardan (7 foiz) va og'ir yadrolardan tashkil topgan»"
+  },
+  {
+   "q": "Havoning tabiiy radioaktivligini qaysi gazlar belgilaydi?",
+   "c": "Uran, toriy va aktiniy yemirilishida hosil bo'ladigan radioaktiv gazlar",
+   "w": [
+    "Kosmik nurlanish va Quyoshdagi termoyadroviy reaksiyalar mahsulotlari",
+    "Mineral suvlar va yer osti suvlaridagi tuproqdan yuviladigan radionuklidlar",
+    "O'simlik va hayvonlardagi radioaktiv izotoplar, ya'ni oz o'rganilgan poloniy va radiy"
+   ],
+   "x": "«Havoning tabiiy radioaktivligi ¹⁴C va ³H hamda uran (radon-222), toriy (toron-220) va aktiniy (aktinon-219) yemirilishida hosil bo'ladigan radioaktiv gazlar bilan belgilanadi»"
+  },
+  {
+   "q": "Radonning yarim yemirilish davri qancha?",
+   "c": "3,8 sutka",
+   "w": [
+    "2,5 sutka",
+    "80 sutka",
+    "370 sutka"
+   ],
+   "x": "«Radonning yarim yemirilish davri 3,8 sutka»"
+  },
+  {
+   "q": "Yer aholisi uchun doimiy manbalardan o'rtacha yillik doza taxminan qancha?",
+   "c": "Taxminan 2,4 mZv",
+   "w": [
+    "Taxminan 0,6 mZv",
+    "Taxminan 1,5 mZv",
+    "Taxminan 3,5 mZv"
+   ],
+   "x": "«Yer aholisi uchun doimiy manbalardan o'rtacha yillik doza taxminan 2,4 mZv»"
+  },
+  {
+   "q": "Sun'iy radioaktiv ifloslanish manbalariga qaysilar kiradi?",
+   "c": "Yadro qurollari sinovlari va bo'linuvchi moddalarni qayta ishlash korxonalari faoliyati",
+   "w": [
+    "Litosfera, gidrosfera va tirik organizmlardagi uran, toriy va kaliy izotoplari",
+    "Radon va uning parchalanish mahsulotlari hamda kosmik nurlanish ta'siri",
+    "Temir-beton binolardagi gamma-fon va qurilish materiallari radioaktivligi"
+   ],
+   "x": "«Ular quyidagilar natijasida hosil bo'ladi: yadro qurollari sinovlari; bo'linuvchi moddalarni olish va qayta ishlash korxonalari faoliyati»"
+  },
+  {
+   "q": "Yangi qurilayotgan turar joy obyektlarida xonalar havosidagi radonning o'rtacha yillik ekvivalent hajmi qancha dan oshmasligi kerak?",
+   "c": "370 Bk/m³ dan oshmasligi kerak",
+   "w": [
+    "20 Bk/m³ dan oshmasligi kerak",
+    "0,3 Bk/m³ dan oshmasligi kerak",
+    "1500 Bk/m³ dan oshmasligi kerak"
+   ],
+   "x": "«Turar joy obyektlarida xonalar havosidagi radonning o'rtacha yillik ekvivalent hajmi (yangi qurilayotgan obyektlarda) 370 Bk/m³ dan oshmasligi kerak»"
+  },
+  {
+   "q": "Ionlashtiruvchi nurlanish ta'siri qaysi uch guruhga bo'linadi?",
+   "c": "Somatik, somato-stoxastik va genetik",
+   "w": [
+    "A, B va V toifa nurlanishi",
+    "Tashqi nurlanish, ichki nurlanish va radiatsion fon",
+    "Birlamchi, kosmik va tabiiy nurlanish"
+   ],
+   "x": "«Ionlashtiruvchi nurlanish ta'siri uch guruhga bo'linadi: somatik»"
+  },
+  {
+   "q": "Eng radiosezgir organlar qaysilar?",
+   "c": "Qizil suyak ko'migi, jinsiy a'zolar va taloq",
+   "w": [
+    "Teri, suyak to'qimasi va qo'l-oyoq panjalari",
+    "Mushaklar, qalqonsimon bez va jigar",
+    "Buyrak, o'pka va oshqozon-ichak yo'li"
+   ],
+   "x": "«Eng radiosezgir organlar — qizil suyak ko'migi, jinsiy a'zolar va taloq»"
+  },
+  {
+   "q": "A toifadagi xodimlar uchun asosiy doza chegarasi (samarali doza) qancha?",
+   "c": "20 mZv/yil",
+   "w": [
+    "2 mZv/yil",
+    "1 mZv/yil",
+    "5 mZv/yil"
+   ],
+   "x": "«Asosiy doza chegarasi (samarali doza) A uchun 20, B uchun 2, V uchun 1 mZv/yil»"
+  }
+ ],
+ "080": [
+  {
+   "q": "«Ekologiya» atamasini kim kiritgan?",
+   "c": "1866-yilda nemis zoologi E. Gekkel",
+   "w": [
+    "1866-yilda biosfera va noosfera ta'limoti muallifi V. I. Vernadskiy",
+    "1985-yilda Vena konvensiyasini qabul qilgan davlatlar",
+    "1866-yilda radioekologiya fani paydo bo'lishiga sabab bo'lgan olimlar"
+   ],
+   "x": "«atamasini 1866-yilda nemis zoologi E. Gekkel kiritgan»"
+  },
+  {
+   "q": "V. I. Vernadskiy ta'limotiga ko'ra biosfera nimaga aylanmoqda?",
+   "c": "Noosferaga",
+   "w": [
+    "Atmosferaga",
+    "Biosferaga",
+    "Ekologiyaga"
+   ],
+   "x": "«biosfera noosferaga aylanmoqda, odam tabiatni ongli boshqara boshladi»"
+  },
+  {
+   "q": "Zaharli moddalarning taxminan qancha qismi atmosferaga transportdan chiqadi?",
+   "c": "40 foizi transportdan",
+   "w": [
+    "20 foizi transportdan",
+    "15 foizi transportdan",
+    "25 foizi transportdan"
+   ],
+   "x": "«zaharli moddalarning taxminan 40 foizi transportdan, 20 foizi turli yoqilg'ilardan»"
+  },
+  {
+   "q": "Toshkent shahri havosi gazlarining deyarli necha foizi avtomobil chiqindilari hisobiga paydo bo'ladi?",
+   "c": "Deyarli 60 foizi",
+   "w": [
+    "Deyarli 20 foizi",
+    "Deyarli 15 foizi",
+    "Deyarli 40 foizi"
+   ],
+   "x": "«shahar havosi gazlarining deyarli 60 foizi avtomobil chiqindilari hisobiga paydo bo'ladi»"
+  },
+  {
+   "q": "O'zbekistonda atmosfera havosini ifloslantiruvchi o'ziga xos omillar qaysilar?",
+   "c": "Paxta tozalash zavodlari, pestitsidlar, mineral o'g'itlar va chorvachilik chiqindilari",
+   "w": [
+    "Transport, yoqilg'i yoqish va sanoat korxonalari chiqindilari hamda zaharli ximikatlar",
+    "Freon, xladon gazlari va boshqa ftoruglerodlar hamda karbonat angidrid",
+    "Daryolarning sayozlashishi va chuchuk suv havzalarining chiqindi suvlarga to'lishi"
+   ],
+   "x": "«O'zbekistonda atmosfera havosini ifloslantiruvchi o'ziga xos manbalar bor: masalan, paxta tozalash zavodlari, qishloq xo'jaligida ishlatiladigan pestitsidlar va mineral o'g'itlar, chorvachilik komplekslari chiqindilari»"
+  },
+  {
+   "q": "Freon va xladon gazlari qaysi qatlamni yemiradi?",
+   "c": "Ozon qatlamini",
+   "w": [
+    "Daryolar va chuchuk suv havzalarini",
+    "Foydali qazilmalar qatlamini",
+    "O'simlik va hayvonot turlarini"
+   ],
+   "x": "«Freon, xladon gazlari va boshqa ftoruglerodlar ozon qatlamini yemiradi»"
+  },
+  {
+   "q": "Atmosferada karbonat angidrid ko'payishi qanday oqibatga olib kelishi mumkin?",
+   "c": "Issiqlik nuri oqimi oshib, muzliklar erishi va okean sathining ko'tarilishiga",
+   "w": [
+    "Ozon qatlamining bir foizga kamayishi va ultrabinafsha nur o'tishining ikki baravar oshishiga",
+    "Daryolarning sayozlashishi va Orol dengizining qurishiga",
+    "Zaharli birikmalarning tuproq va o'simliklarda to'planishiga"
+   ],
+   "x": "«Atmosferada karbonat angidrid ko'payishi issiqlik nuri oqimini oshiradi, bu muzliklar erishiga va okean sathining ko'tarilishiga olib kelishi mumkin»"
+  },
+  {
+   "q": "Barqaror zaharli kimyoviy moddalar nima uchun xavfli?",
+   "c": "Muhitda uzoq saqlanadi, havo kislorodi, yorug'lik va mikroorganizmlar ta'siriga chidamli",
+   "w": [
+    "Havo kislorodi va yorug'lik ta'sirida parchalanib, zaharsiz moddalarga aylanadi",
+    "Faqat suv havzalarida to'planib, tuproq va o'simliklarga o'tmaydi",
+    "Mikroorganizmlar ta'sirida zaharsiz birikmalarga aylanib, havo kislorodi bilan reaksiyaga kirishadi"
+   ],
+   "x": "«Barqaror zaharli kimyoviy moddalar (masalan, pestitsidlar) muhitda uzoq saqlanadi, havo kislorodi, yorug'lik va mikroorganizmlar ta'siriga chidamli bo'lgani uchun xavfli»"
+  },
+  {
+   "q": "Texnologik o'zgargan radiatsion fon nima uchun atrof-muhitning ifloslanishi hisoblanadi?",
+   "c": "Aholining har qanday qo'shimcha nurlanishi stoxastik effektlar xavfini oshiradi",
+   "w": [
+    "Aholining nurlanishi faqat tabiiy radiatsion fondan iborat bo'ladi",
+    "Radioaktiv moddalar tuproq va o'simliklarda to'planmaydi",
+    "Qo'shimcha nurlanish genetik effektlar xavfini kamaytiradi"
+   ],
+   "x": "«Texnologik o'zgargan radiatsion fon atrof-muhitning ifloslanishi hisoblanadi, chunki aholining har qanday qo'shimcha nurlanishi stoxastik effektlar xavfini oshiradi»"
+  },
+  {
+   "q": "Muhofaza choralari qatoriga qaysilar kiradi?",
+   "c": "Chiqindisiz texnologiyalar, sanitariya-himoya zonalari va tozalash inshootlari",
+   "w": [
+    "Aholining zich yashashi va turar joylarning ko'kalamzorlashtirilmasligi",
+    "Ko'mir yoqishni ko'paytirish va neft yoqilg'isidan keng foydalanish",
+    "Sintetik mahsulotlar va yangi sintez qilingan moddalarni qo'llash"
+   ],
+   "x": "«Chiqindisiz yoki kam chiqindili texnologiyalarni joriy qilish, sanitariya-himoya zonalarini saqlash va ko'kalamzorlashtirish, tozalash inshootlarini o'rnatish, elektr transportdan foydalanish va ruxsat etilgan chegaraviy konsentratsiyalarga rioya qilish muhofaza choralari qatoriga kiradi»"
+  }
+ ],
+ "081": [
+  {
+   "q": "Havo asosan nima hisobiga isiydi?",
+   "c": "Quyosh radiatsiyasini yutuvchi tuproq issiqligining qaytishi hisobiga",
+   "w": [
+    "Quyosh nurining atmosferadan o'tishi va uni qizdirishi hisobiga",
+    "Dengiz oqimi, o'simlik dunyosi va relef issiqligi hisobiga",
+    "Passat va musson kabi havo oqimlari harakati hisobiga"
+   ],
+   "x": "«havoning isishi quyosh radiatsiyasini yutuvchi va bir shakldan ikkinchisiga aylantiruvchi tuproq issiqligining qaytishi hisobiga yuz beradi»"
+  },
+  {
+   "q": "O'zbekistonda iyulda eng yuqori harorat qaysi shaharda kuzatilgan?",
+   "c": "Muborak shahrida (+50 °C)",
+   "w": [
+    "Toshkent shahrida (+40 °C)",
+    "Verxoyansk shahrida (−69,8 °C)",
+    "Antarktidada (+30 °C)"
+   ],
+   "x": "«eng yuqori harorat +50 °C iyulda O'zbekistonning Muborak shahrida qayd etilgan»"
+  },
+  {
+   "q": "Organizmda issiqlik qanday hosil bo'ladi?",
+   "c": "Hujayra va to'qimalarda oksidlanish jarayonlari hisobiga",
+   "w": [
+    "Konveksiya va nurlanish orqali issiqlik yo'qotish hisobiga",
+    "Ovqat, suv va havoni isitish hisobiga",
+    "Ter bug'lanishi orqali issiqlik yo'qotish hisobiga"
+   ],
+   "x": "«Odam organizmida issiqlik hujayra va to'qimalarda oksidlanish jarayonlari hisobiga hosil bo'ladi»"
+  },
+  {
+   "q": "Odatdagi sharoitda (xona harorati 18 °C) odam terisi orqali issiqlikning taxminan qancha qismini yo'qotadi?",
+   "c": "Taxminan 85 foizini",
+   "w": [
+    "Taxminan 30 foizini",
+    "Taxminan 40 foizini",
+    "Taxminan 15 foizini"
+   ],
+   "x": "«Odatdagi sharoitda (xona harorati 18 °C) odam terisi orqali issiqlikning taxminan 85 foizini yo'qotadi»"
+  },
+  {
+   "q": "Konveksiya orqali issiqlik yo'qotish qaysi haroratda butunlay to'xtaydi?",
+   "c": "+35–36 °C da to'xtaydi",
+   "w": [
+    "+15–25 °C da to'xtaydi",
+    "+18 °C da to'xtaydi",
+    "+50 °C da to'xtaydi"
+   ],
+   "x": "«havo harorati oshgan sari kamayib, +35–36 °C da butunlay to'xtaydi»"
+  },
+  {
+   "q": "1 g ter bug'langanda organizm qancha issiqlik yo'qotadi?",
+   "c": "0,6 kkal",
+   "w": [
+    "6 kkal",
+    "0,3 kkal",
+    "30 kkal"
+   ],
+   "x": "«1 g ter bug'langanda organizm 0,6 kkal issiqlik yo'qotadi»"
+  },
+  {
+   "q": "Odatdagi sharoitda qaysi nisbiy namlik eng qulay hisoblanadi?",
+   "c": "40–60 foiz",
+   "w": [
+    "30–65 foiz",
+    "30–45 foiz",
+    "85–90 foiz"
+   ],
+   "x": "«odatdagi sharoitda 40–60 foiz nisbiy namlik eng qulay»"
+  },
+  {
+   "q": "Havo harakati nima uchun konveksiya orqali issiqlik chiqarilishini oshiradi?",
+   "c": "Harakatdagi havo kiyim ostidagi qizigan qatlamni olib ketadi, uning o'rniga sovuqroq qatlam keladi",
+   "w": [
+    "Harakatdagi havo kiyim ostidagi namlikni oshirib, bug'lanishni susaytiradi, qatlam o'zgarmaydi",
+    "Harakatdagi havo nurlanish orqali issiqlik yo'qotishni to'xtatib, tana haroratini oshiradi",
+    "Harakatdagi havo ionlarni musbat zaryadlab, issiqlikni saqlab, konveksiyani kamaytiradi"
+   ],
+   "x": "«Havo harakati konveksiya hisobiga issiqlik chiqarilishini oshiradi, chunki harakatdagi havo kiyim ostidagi qizigan qatlamni olib ketadi va uning o'rniga sovuqroq qatlam keladi»"
+  },
+  {
+   "q": "Atmosfera bosimining yillik o'zgarishi qancha gPa ga yetadi?",
+   "c": "Yillik o'zgarishi 26–40 gPa (20–30 mm Hg) ga yetadi",
+   "w": [
+    "Yillik o'zgarishi 1 mm Hg gacha yetadi, sutkalik o'zgarishi esa 26 gPa ga yetadi",
+    "Yillik o'zgarishi 400–600 gPa ga yetadi, bu odam salomatligiga ta'sir qiladi",
+    "Yillik o'zgarishi 1013 gPa ga yetadi, bu dengiz sathidagi normal bosim"
+   ],
+   "x": "«yillik o'zgarishi 26–40 gPa (20–30 mm Hg) ga yetadi»"
+  },
+  {
+   "q": "Komfort mikroiqlimda kattalar uchun havo harorati, namlik va havo harakati tezligi qancha bo'lishi kerak?",
+   "c": "Havo harorati 17–18 °C, nisbiy namlik 40–60 foiz, havo harakati tezligi 0,1 m/s",
+   "w": [
+    "Havo harorati 20–23 °C, nisbiy namlik 30–45 foiz, havo harakati tezligi 0,2 m/s",
+    "Havo harorati 26–28 °C, nisbiy namlik 30–65 foiz, havo harakati tezligi 0,25 m/s",
+    "Havo harorati 25 °C, nisbiy namlik 55 foizgacha, havo harakati tezligi 0,5 m/s"
+   ],
+   "x": "«kattalar uchun havo harorati 17–18 °C, nisbiy namlik 40–60 foiz, havo harakati tezligi 0,1 m/s»"
+  }
+ ]
+}

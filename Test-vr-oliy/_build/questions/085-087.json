@@ -1,0 +1,308 @@
+{
+ "085": [
+  {
+   "q": "Iqlim nima?",
+   "c": "Katta hududdagi yerga yaqin qatlamning o'rtacha statistik fizik ko'rsatkichlari majmuasi",
+   "w": [
+    "Yer yuzasining cheklangan qismidagi, o'rab turgan hudud iqlimidan farq qiluvchi iqlim",
+    "Yerga yaqin qatlam fizik xossalarining qisqa vaqtdagi o'zgaruvchan majmuasi",
+    "Uylarning joylashishi va qurilish materiallarining xossalariga bog'liq ichki muhit"
+   ],
+   "x": "«Iqlim — katta hududdagi yerga yaqin qatlamning o'rtacha statistik fizik ko'rsatkichlari majmuasi»"
+  },
+  {
+   "q": "Asosiy iqlim hosil qiluvchi omillarga qaysilar kiradi?",
+   "c": "Geografik kenglik, dengiz sathidan balandlik, relef, havo massalarining aylanishi va dengizlarga yaqinlik",
+   "w": [
+    "Quyosh vannalari, chiniqtiruvchi muolajalar va iqlim bilan davolash ularning zararli ta'sirini oldini olish",
+    "Uylarning joylashish xususiyati, qurilish materiallarining xossalari va yashovchilar faoliyati majmuasi",
+    "O'rtacha oylik va yillik meteorologik qiymatlar, shamol guli va ochiq kunlar soni majmuasi"
+   ],
+   "x": "«Asosiy iqlim hosil qiluvchi omillar: geografik kenglik (quyosh nuri miqdorini belgilaydi), dengiz sathidan balandlik, relef va yer yuzasi turi (muz, qor va boshqalar), havo massalarining aylanish xususiyatlari, dengiz va okeanlarga yaqinlik»"
+  },
+  {
+   "q": "Dengizga yaqin joylarda iqlim qanday bo'ladi?",
+   "c": "Yumshoq, harorat sutka va mavsum davomida kam o'zgaradi",
+   "w": [
+    "Keskin o'zgaruvchan, mavsumiy va sutkalik harorat tebranishi ortadi",
+    "Quruq va keskin o'zgaruvchan, yozda quyosh nuri kuchli bo'ladi",
+    "Sovuq, qishda harorat past va havo oqimi kuchli bo'ladi"
+   ],
+   "x": "«Dengizga yaqin joylarda iqlim yumshoq, harorat sutka va mavsum davomida kam o'zgaradi»"
+  },
+  {
+   "q": "Iqlimiy tumanlar o'rtacha haroratga qarab qaysi to'rt turga bo'linadi?",
+   "c": "Sovuq, mo'tadil, iliq va issiq",
+   "w": [
+    "Dengiz, kontinental, cho'l, tog' va boshqalar",
+    "Passat, musson, siklon va antitsiklon havo oqimlari",
+    "Janubiy, sharqiy va shimoliy-sharqiy iqlim yo'nalishlari"
+   ],
+   "x": "«to'rt iqlimiy tuman farqlanadi: sovuq, mo'tadil, iliq va issiq»"
+  },
+  {
+   "q": "Iqlimning mahalliy turlari qaysilar?",
+   "c": "Dengiz, kontinental, cho'l, tog' va boshqalar",
+   "w": [
+    "Sovuq, mo'tadil, iliq va issiq",
+    "Passat, musson, siklon va antitsiklon",
+    "Geografik kenglik, balandlik va relef kabi omillar"
+   ],
+   "x": "«iqlimning mahalliy turlari — dengiz, kontinental, cho'l, tog' va boshqalar ham bor»"
+  },
+  {
+   "q": "Turar joy obyektlarini O'zbekiston iqlim sharoitida qaysi tomonlarga yo'naltirish talab etiladi?",
+   "c": "Janubiy, janubiy-sharqiy, sharqiy va shimoliy-sharqiy tomonlarga",
+   "w": [
+    "G'arbiy tomonga 200–290° oralig'ida va 90–290° yo'nalishlarga",
+    "Faqat shimoliy va shimoliy-g'arbiy tomonlarga",
+    "Ufqning g'arbiy tomoniga yo'naltirilgan, quyosh nuri ko'p tushadigan tomonlarga"
+   ],
+   "x": "«O'zbekiston iqlim sharoitida turar joy obyektlarini janubiy, janubiy-sharqiy, sharqiy va shimoliy-sharqiy tomonlarga yo'naltirish»"
+  },
+  {
+   "q": "O'zbekistonda yozda eng yuqori harorat +50 °C ga yetgani qaysi shaharda kuzatilgan?",
+   "c": "Muborak shahrida",
+   "w": [
+    "O'rta Yer dengizida",
+    "Kaliforniyada",
+    "Shimol sharoitida"
+   ],
+   "x": "«Yozda eng yuqori harorat +50 °C ga yetgani Muborak shahrida qayd etilgan»"
+  },
+  {
+   "q": "Meteotrop kasalliklar deb qanday kasalliklarga aytiladi?",
+   "c": "Kechishi va oqibati yil mavsumi va ob-havo holati bilan bog'liq kasalliklarga",
+   "w": [
+    "Shamollash kasalliklari ko'payishi sovuq tushishiga to'g'ri keladigan kasalliklarga",
+    "Mavsumiy dizenteriya, gripp va meningokokk meningiti kabi iqlimiy xastaliklarga",
+    "Kuzgi-qishki davrda gipertoniya, stenokardiya, revmatizm va bronxial astmaga"
+   ],
+   "x": "«Kechishi va oqibati yil mavsumi va ob-havo holati bilan bog'liq kasalliklar meteotrop kasalliklar deb ataladi»"
+  },
+  {
+   "q": "Ob-havo o'zgarishi indeksi K qancha dan yuqori bo'lsa, iqlim kasallar uchun noqulay hisoblanadi?",
+   "c": "0,5 dan yuqori bo'lsa",
+   "w": [
+    "0,1 dan yuqori bo'lsa",
+    "25 dan yuqori bo'lsa",
+    "3–4 dan yuqori bo'lsa"
+   ],
+   "x": "«K 0,5 dan yuqori bo'lsa iqlim kasallar uchun noqulay hisoblanadi»"
+  },
+  {
+   "q": "Qizigan yuzalardan infraqizil radiatsiya yuqori bo'lgan issiq sexlarda nima ro'y beradi?",
+   "c": "Mikroiqlim ishchilarga zararli ta'sir ko'rsatishi mumkin",
+   "w": [
+    "Mikroiqlim faqat tashqi iqlim bilan belgilanadi",
+    "Mikroiqlim ishchilarga ijobiy ta'sir ko'rsatadi",
+    "Dinamik stereotip o'zgarmaydi va akklimatizatsiya yuz bermaydi"
+   ],
+   "x": "«Qizigan yuzalardan infraqizil radiatsiya yuqori bo'lgan issiq sexlarning mikroiqlimi ishchilarga zararli ta'sir ko'rsatishi mumkin»"
+  }
+ ],
+ "086": [
+  {
+   "q": "Ob-havo va iqlim o'rtasidagi asosiy farq nima?",
+   "c": "Ob-havo o'zgaruvchan hodisa, iqlim esa o'rtacha statistik tushuncha",
+   "w": [
+    "Iqlim o'zgaruvchan hodisa, ob-havo esa o'rtacha statistik tushuncha",
+    "Ob-havo ko'p yillik statistik hisoblangan rejim, iqlim esa dinamik majmua",
+    "Ob-havo troposferaning yuqori qatlamida, iqlim esa yerga yaqin qatlamda"
+   ],
+   "x": "«Shunday qilib ob-havo o'zgaruvchan hodisa, iqlim esa o'rtacha statistik tushuncha»"
+  },
+  {
+   "q": "Ob-havo ta'sirini o'rganish nima uchun qiyin?",
+   "c": "Omillar yetarlicha o'rganilmagan, fiziologik mexanizmlar to'liq aniqlanmagan, reaksiyalar juda individual",
+   "w": [
+    "Omillar yetarlicha o'rganilgan, fiziologik mexanizmlar to'liq aniqlangan, reaksiyalar bir xil",
+    "Reaksiyalar faqat quyosh faolligi va magnit bo'ronlariga bog'liq bo'lgani sababli",
+    "Barcha omillar faqat meteorologik bo'lgani va odam reaksiyalari yengil o'tgani sababli"
+   ],
+   "x": "«Uning ta'sirini o'rganish qiyinligi sabablari: omillar yetarlicha o'rganilmagan, odam reaksiyalarining fiziologik mexanizmlari to'liq aniqlanmagan va reaksiyalar juda individual»"
+  },
+  {
+   "q": "Qaysi meteorologik omillar eng ko'p o'rganilgan?",
+   "c": "Harorat va atmosfera bosimining keskin tebranishlari",
+   "w": [
+    "Quyosh nurlanishi va faolligi, Volf indeksi va quyosh shamoli",
+    "Bulutlilik, yog'ingarchilik va kislorod hamda karbonat angidrid miqdori",
+    "Yerning elektr va magnit maydonlari hamda geomagnit bo'ronlar"
+   ],
+   "x": "«eng ko'p o'rganilgan meteorologik omillar — harorat va atmosfera bosimining keskin tebranishlari»"
+  },
+  {
+   "q": "Havo massalari o'rtacha qancha vaqtda bir marta almashadi?",
+   "c": "5–6 kunda",
+   "w": [
+    "11–12 kunda",
+    "6–7 kunda",
+    "3–4 kunda"
+   ],
+   "x": "«Havo massalari o'rtacha 5–6 kunda bir almashadi»"
+  },
+  {
+   "q": "Siklon qanday ob-havo bilan xarakterlanadi?",
+   "c": "Beqaror, bulutli, yog'ingarchilikli, dovulli va biotrop",
+   "w": [
+    "Ochiq, yog'insiz va ancha qulay",
+    "Qishda sovuq, yozda qattiq issiq va keskin o'zgarishlarsiz",
+    "Sutkalararo o'zgarishlari kam, optimal"
+   ],
+   "x": "«Siklon — markazida past bosim bo'lgan atmosfera uyurmasi; u beqaror ob-havo — bulutli, yog'ingarchilik, dovul bilan xarakterlanadi»"
+  },
+  {
+   "q": "Quyosh faolligining tirik organizmlarga ta'sirini kim aniqlagan?",
+   "c": "A. L. Chijevskiy",
+   "w": [
+    "N. Ye. Vvedenskiy",
+    "G. P. Fyodorov",
+    "Volf"
+   ],
+   "x": "«A. L. Chijevskiy 1920-yillarda quyosh faolligining tirik organizmlarga, shu jumladan odamlarga ta'sirini aniqlagan»"
+  },
+  {
+   "q": "Meteosezgir odamlar aholining qancha foizini tashkil qiladi?",
+   "c": "30–70 foizini",
+   "w": [
+    "90 foizini",
+    "25–45 foizini",
+    "3–4 foizini"
+   ],
+   "x": "«meteosezgir (aholining 30–70 foizi; keksalarda, bronxial astma va gipertoniya bilan og'riganlarda 90 foizgacha)»"
+  },
+  {
+   "q": "Spastik effekt qaysi ob-havoda kuzatiladi?",
+   "c": "Antitsiklon va kuchli shamolda tomir spazmi, bosh va yurak og'rig'i kuzatiladi",
+   "w": [
+    "Antitsiklonli ochiq havoda qon bosimining ortishi kuzatiladi",
+    "Keskin isish va bosim pasayishida yurak-qon tomir va o'pka kasalliklari og'irlashadi",
+    "Siklonda qon bosimi tushadi va markaziy asab tizimi faolligi susayadi"
+   ],
+   "x": "«spastik (antitsiklon va kuchli shamol — tomir spazmi, bosh va yurak og'rig'i)»"
+  },
+  {
+   "q": "Ob-havoning patogenlik indeksi bo'yicha 20–49 qanday ob-havoga mos keladi?",
+   "c": "Bezovta qiluvchi, kuchaytirilgan tibbiy nazorat",
+   "w": [
+    "Optimal ob-havo",
+    "O'tkir, qat'iy nazorat va dorivor profilaktika",
+    "O'ta turg'un ob-havo"
+   ],
+   "x": "«0–19 — optimal, 20–49 — bezovta qiluvchi (kuchaytirilgan tibbiy nazorat), 50 dan yuqori — o'tkir (qat'iy nazorat va dorivor profilaktika)»"
+  },
+  {
+   "q": "GMR profilaktikasi qaysi uch yo'nalishda olib boriladi?",
+   "c": "Umumgigiyenik, tashkiliy va davolash-profilaktik",
+   "w": [
+    "Tonuslantiruvchi, spastik, gipoksik va gipotenziv",
+    "Meteobarqaror, meteosezgir va biotrop ob-havo guruhlari",
+    "Optimal, bezovta qiluvchi va o'tkir ob-havo turlari"
+   ],
+   "x": "«GMR profilaktikasi uch yo'nalishda: umumgigiyenik»"
+  }
+ ],
+ "087": [
+  {
+   "q": "Akklimatizatsiya nima?",
+   "c": "Odam organizmining yangi iqlim sharoitiga asta-sekin moslashishi",
+   "w": [
+    "Organizmning faqat tuproq sharoitiga ko'nikishi",
+    "Tashqi muhitni noqulay omillardan butunlay ajratib qo'yish",
+    "Moddalar almashinuvining nasl bilan o'tuvchi doimiy o'zgarishi"
+   ],
+   "x": "«odam organizmining yangi sharoitga shunday moslashishi akklimatizatsiya deb ataladi»"
+  },
+  {
+   "q": "Akklimatizatsiya qaysi mexanizmga asoslanadi?",
+   "c": "Katta miya yarim sharlari po'stlog'ida yangi bog'lanishlar va yangi dinamik stereotip hosil bo'lishiga",
+   "w": [
+    "Moddalar almashinuvining o'zgarishi (modifikatsiya), nasl bilan o'tmaydigan holatga asoslanadi",
+    "Turning genetik tuzilishi o'zgarishi va tabiiy tanlanish oqibatiga asoslanadi",
+    "Termik ta'sir natijasida vujudga keluvchi kompensator mexanizmlarga asoslanadi"
+   ],
+   "x": "«katta miya yarim sharlari po'stlog'ida yangi bog'lanishlar va yangi dinamik stereotip hosil bo'lishi bilan yuzaga keladi»"
+  },
+  {
+   "q": "Iqlimga moslashishning ikki yo'li qaysilar?",
+   "c": "Moddalar almashinuvining o'zgarishi (modifikatsiya) va turning genetik tuzilishi o'zgarishi",
+   "w": [
+    "Qisman akklimatizatsiya yoki adaptatsiya va to'liq akklimatizatsiya bosqichlari",
+    "Issiqlik adaptatsiyasi va sovuq iqlimga moslashishning dastlabki kompensator bosqichi",
+    "Reflektor va neyrogumoral yo'l bilan boshqariladigan bioritmning o'zgarishi"
+   ],
+   "x": "«Iqlimga moslashish ikki yo'l bilan bo'lishi mumkin: birinchisi organizmda moddalar almashinuvining o'zgarishi (modifikatsiya) — nasl bilan o'tmaydi, populyatsiyaning genetik tuzilishi o'zgarmaydi; ikkinchisi turning genetik tuzilishi o'zgarishi bilan bog'liq haqiqiy moslashuv»"
+  },
+  {
+   "q": "Qisman akklimatizatsiya qancha davom etadi?",
+   "c": "Yangi iqlimda birinchi soatlardan 14 sutkagacha",
+   "w": [
+    "14 sutkadan keyin boshlanib, bir necha oy davom etadi",
+    "Uzoq Shimolda 1,5 yilgacha davom etadi",
+    "Kurortologiyada asosiy davr 24 kun davom etadi"
+   ],
+   "x": "«qisman akklimatizatsiya yoki adaptatsiya — yangi iqlimda birinchi soatlardan 14 sutkagacha (kasallarda 30 kun va undan ko'p)»"
+  },
+  {
+   "q": "To'liq akklimatizatsiya qachon kuzatiladi?",
+   "c": "Dastlabki 14 sutkadan keyin kuzatiladi va bir necha oy davom etadi",
+   "w": [
+    "Yangi iqlimda birinchi soatlardan 14 sutkagacha kuzatiladi",
+    "Kasallarda 30 kun va undan ko'p vaqt davom etadi",
+    "Faqat tog' iqlimida 4000–4500 m balandlikda kuzatiladi"
+   ],
+   "x": "«to'liq akklimatizatsiya — dastlabki 14 sutkadan keyin kuzatiladi va bir necha oy davom etadi»"
+  },
+  {
+   "q": "Issiq iqlimga akklimatizatsiya qanday namoyon bo'ladi?",
+   "c": "Metabolik jarayonlar jadalligi, arterial bosim va tana haroratining pasayishi, tomir urishining siyraklashuvi",
+   "w": [
+    "Moddalar almashinuvining buzilishi, issiqlik hosil bo'lishining kuchayishi va qon aylanishining o'zgarishi",
+    "Ko'p eritrotsit hosil bo'lishi, nafas va yurak-tomir faoliyatining kuchayishi",
+    "Modda almashinuvining ortishi, mushak tonusi oshishi va mushaklarning titrashi"
+   ],
+   "x": "«Issiq iqlimga akklimatizatsiya metabolik jarayonlar jadalligi, arterial bosim va tana haroratining pasayishi, tomir urishining siyraklashuvi bilan namoyon bo'ladi»"
+  },
+  {
+   "q": "«Tog' kasalligi» alomatlari qaysi balandliklarda seziladi?",
+   "c": "Ba'zilarda 2000–2500 m, boshqalarda 4000–4500 m balandlikda",
+   "w": [
+    "Kurortologiyada asosiy akklimatizatsiya davri 24 kun hisoblanadigan balandlikda",
+    "Uzoq Shimol sharoitida 1,5 yilgacha davom etadigan balandlikda",
+    "Past atmosfera bosimi tufayli kislorodning partsial bosimi oshadigan balandlikda"
+   ],
+   "x": "«alomatlari ba'zilarda 2000–2500 m, boshqalarda 4000–4500 m balandlikda seziladi»"
+  },
+  {
+   "q": "Past haroratda harorat 1 °C ga pasayganda modda almashinuvi taxminan qancha ortadi?",
+   "c": "Taxminan 10 foiz",
+   "w": [
+    "Taxminan 5 foiz",
+    "Taxminan 25 foiz",
+    "Taxminan 0,5 foiz"
+   ],
+   "x": "«Past haroratda modda almashinuvi ortadi (harorat 1 °C ga pasayganda taxminan 10 foiz)»"
+  },
+  {
+   "q": "Isituvchi mikroiqlimda ishlovchilar uchun qanday ichimlik tavsiya etiladi?",
+   "c": "0,5 foizli natriy xlorli gazlangan sovuq ichimlik suvi",
+   "w": [
+    "Sovuq gipertenziyasini oldini oluvchi issiq ichimliklar",
+    "Teri shish kasalligini davolovchi gazlangan sovuq ichimlik suvi",
+    "Moslashuvga yordam beruvchi ter ajralishini kamaytiradigan ichimlik"
+   ],
+   "x": "«ular uchun 0,5 foizli natriy xlorli gazlangan sovuq ichimlik suvi bilan ta'minlash tavsiya etiladi»"
+  },
+  {
+   "q": "Akklimatizatsiya profilaktikasining birinchi yo'li nima?",
+   "c": "Sababini bartaraf etish, ya'ni zarurat bo'lmasa iqlimning keskin o'zgarishidan qochish",
+   "w": [
+    "Organizmning umumiy chidamliligini oshirish, chiniqish va ratsional ovqatlanish",
+    "Janubiy kurortlarda iqlim muolajalarining yengil rejimi",
+    "Tog'li joylarda ish yuklamasini asta-sekin oshirish"
+   ],
+   "x": "«Profilaktika: akklimatizatsiya sabablarini bartaraf etish — zarurat bo'lmasa, ayniqsa kasallar, keksalar va bolalar uchun iqlimning keskin o'zgarishidan qochish»"
+  }
+ ]
+}

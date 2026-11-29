@@ -1,0 +1,308 @@
+{
+ "082": [
+  {
+   "q": "Atmosfera bosimining yagona o'lchov birligi sifatida qaysi birlik qabul qilingan?",
+   "c": "Paskal (Pa)",
+   "w": [
+    "Millibar",
+    "Simob ustuni (mm Hg)",
+    "Atmosfera simob ustuni"
+   ],
+   "x": "«1980-yil 1-yanvardan atmosfera bosimining yagona o'lchov birligi sifatida Paskal (Pa) qabul qilingan»"
+  },
+  {
+   "q": "1 mm simob ustuni necha millibarga teng?",
+   "c": "1,33 millibarga teng",
+   "w": [
+    "0,75 millibarga teng",
+    "1013,25 millibarga teng",
+    "0,001 millibarga teng"
+   ],
+   "x": "«Bir millibar 0,75 mm simob ustuniga, 1 mm simob ustuni esa 1,33 millibarga teng»"
+  },
+  {
+   "q": "Odam organizmi yuqori gaz bosimiga qaysi sharoitlarda duch keladi?",
+   "c": "Kesson sharoitida, akvalang bilan ishlaganda, barokameralarda davolanganda",
+   "w": [
+    "Tog'li hududlarda va atmosferaning yuqori qatlamlarida ishlaganda",
+    "Ob-havo o'zgarganda eski og'riqlar kuchayganda",
+    "Kislorod bilan boyitilgan havodan qisqa muddat nafas olganda"
+   ],
+   "x": "«Odam organizmi yuqori gaz bosimiga kesson sharoitida, yuqori kislorod bosimida, maxsus yuqori bosimli kameralarda davolanganda, suv ostida akvalang bilan ishlaganda va barokameralarda jarrohlik amallarini bajarganda duch keladi»"
+  },
+  {
+   "q": "Kessonda har 10 m chuqurlikda bosim qancha oshadi?",
+   "c": "100 gPa ortadi",
+   "w": [
+    "10 gPa ortadi",
+    "210 gPa ortadi",
+    "1050 gPa ortadi"
+   ],
+   "x": "«bosim gidrostatik bosimga teng bo'lishi kerak va har 10 m chuqurlikda 100 gPa ortadi»"
+  },
+  {
+   "q": "Kesson ishida yuqori bosim qanday uch davrda ta'sir qiladi?",
+   "c": "Asta-sekin oshishi (kompressiya), eng yuqori darajada turishi va pasayishi (dekompressiya)",
+   "w": [
+    "Yengil, o'rta og'ir va og'ir turlarda uchraydigan kesson kasalligi va osteoartralgiya belgilari",
+    "Kesson, barokamera, akvalang va giperbarik oksigenatsiya sharoitlarida bosim oshib boradi",
+    "Kislorod miqdori 16–17 foizgacha tushganda fiziologik siljishlar kuzatiladigan davrlarda"
+   ],
+   "x": "«Kesson ishida yuqori bosim uch davrda ta'sir qiladi: asta-sekin oshishi (kompressiya), eng yuqori darajada turishi va pasayishi (dekompressiya)»"
+  },
+  {
+   "q": "Dekompression (kesson) kasallik nima sababli rivojlanadi?",
+   "c": "Dekompressiya jadal bo'lganda qonda ko'p miqdorda azot pufakchalari hosil bo'ladi",
+   "w": [
+    "Past bosimda kislorodning partsial bosimi kamayib, anoksiya paydo bo'ladi",
+    "Kompressiya davrida organizm qon orqali havo tarkibidagi azotga boyiydi",
+    "Giperbar sharoitda havo zichlashgani sababli nafas olish va yurak urishi sekinlashadi"
+   ],
+   "x": "«Agar dekompressiya tez bo'lsa, qonda va boshqa suyuqliklarda ko'p miqdorda azot pufakchalari hosil bo'lib, gazli emboliya va dekompression (kesson) kasallik rivojlanadi»"
+  },
+  {
+   "q": "Kesson kasalligining yengil turida qanday belgi kuzatiladi?",
+   "c": "Osteoartralgiya: et uvishishi, tizza, tirsak va to'piq bo'g'imlarida og'riq",
+   "w": [
+    "Mener sindromi, bosh aylanishi, qusish va ikki bo'lib ko'rish",
+    "Orqa va bosh miya jarohatlanishi hamda kollaps",
+    "Gallyutsinatsiya, xotira susayishi va muvozanatni yo'qotish"
+   ],
+   "x": "«Yengil turda osteoartralgiya kuzatiladi (et uvishishi, tizza, tirsak va to'piq bo'g'imlarida og'riq)»"
+  },
+  {
+   "q": "Kessondan chiqqan ishchiga nima tavsiya etiladi?",
+   "c": "Harorati 37–38 °C bo'lgan dushda cho'milish va ikki stakan qahva yoki issiq choy ichish",
+   "w": [
+    "Dekompressiya shartlariga rioya qilib, bosimni asta-sekin kamaytirish",
+    "Ishlarni imkon qadar mexanizatsiyalash va chuqurlik hamda bosimga mos mikroiqlim yaratish",
+    "Havo bosimi 1,9 ati dan ko'p bo'lmagan ishga 18–50 yoshgacha sog'lom erkaklarni qo'yish"
+   ],
+   "x": "«Kessondan chiqqan ishchiga harorati 37–38 °C bo'lgan dushda cho'milish va ikki stakan qahva yoki issiq choy ichish tavsiya etiladi»"
+  },
+  {
+   "q": "Past atmosfera bosimida nima sodir bo'ladi?",
+   "c": "Havoda kislorodning partsial bosimi kamayadi, bu anoksiyaga olib keladi",
+   "w": [
+    "Havo zichlashib, nafas olish va yurak urishi sekinlashadi",
+    "Qonda azot pufakchalari hosil bo'lib, gazli emboliya rivojlanadi",
+    "Havo tarkibidagi ba'zi birikmalarning zaharli ta'siri ortib, muvozanat yo'qoladi"
+   ],
+   "x": "«Past bosimda havoda kislorodning partsial bosimi kamayadi, bu anoksiyaga olib keladi»"
+  },
+  {
+   "q": "Giperbarik oksigenatsiya nima?",
+   "c": "Barokamerada bosimni 3 atmosferagacha oshirib, kislorodning partsial bosimini ko'tarib davolash",
+   "w": [
+    "Kesson sharoitida suv ostida payvandlovchilar va akvalangchilar ishlash usuli",
+    "Tog' sharoitiga moslashish uchun ish yuklamasini asta-sekin oshirish va chiniqish usuli",
+    "Dekompressiya shartlariga rioya qilib, bosimni asta-sekin kamaytirish usuli"
+   ],
+   "x": "«barokameradagi bosim 3 atmosferagacha oshirilganda kislorodning partsial bosimi 640 gPa gacha ko'tariladi. Bu davo usuli giperbarik oksigenatsiya deyiladi»"
+  }
+ ],
+ "083": [
+  {
+   "q": "Issiqlik boshqarilishi qaysi ikki qismdan iborat?",
+   "c": "Issiqlik hosil bo'lishi (kimyoviy) va issiqlik almashinuvi (fizikaviy termoregulyatsiya)",
+   "w": [
+    "Konveksiya, kondaksiya, nurlanish va bug'lanish orqali issiqlik almashinuvi",
+    "Issiqlik chiqarish markazi va issiqlik hosil bo'lishi markazi gipotalamusda",
+    "Gipotermiya va gipertermiya hamda turg'un moslashuv akklimatizatsiya"
+   ],
+   "x": "«Boshqarilish ikki qismdan iborat: issiqlik hosil bo'lishi (kimyoviy termoregulyatsiya) va issiqlikning tashqi muhit bilan almashinuvi (fizikaviy termoregulyatsiya)»"
+  },
+  {
+   "q": "Tana haroratini saqlovchi asosiy markazlar qayerda joylashgan?",
+   "c": "Gipotalamusda",
+   "w": [
+    "Teri tomirlarida",
+    "Nafas yo'llarida",
+    "Yurak-qon tomir tizimida"
+   ],
+   "x": "«Tana haroratini saqlovchi asosiy markazlar gipotalamusda joylashgan»"
+  },
+  {
+   "q": "Organizm tashqi muhit bilan issiqlikni qaysi yo'llar bilan almashtiradi?",
+   "c": "Konveksiya, kondaksiya, nurlanish va bug'lanish orqali",
+   "w": [
+    "Asab-endokrin boshqarilish va issiqlik hosil bo'lishi orqali",
+    "Teri tomirlari tonusi, terlash va hansirash orqali",
+    "Faqat ter bug'lanishi va nafas olish orqali"
+   ],
+   "x": "«Organizm tashqi muhit bilan issiqlikni konveksiya (tana yuzasidan oqib o'tuvchi havo orqali), kondaksiya (buyumlar bilan bevosita tegish), nurlanish (infraqizil nurlar) va terining hamda nafas yo'llarining bug'lanishi orqali almashtiradi»"
+  },
+  {
+   "q": "Havo harorati 20 °C dan pasayganda nima ortadi?",
+   "c": "Issiqlik hosil bo'lishi ortadi",
+   "w": [
+    "Ter ajralishi ortadi",
+    "Modda almashinuvi pasayadi",
+    "Havo harakati tezligi ortadi"
+   ],
+   "x": "«Havo harorati 20 °C dan pasayganda issiqlik hosil bo'lishi ortadi (modda almashinuvining quyi zonasi)»"
+  },
+  {
+   "q": "35–40 °C da issiqlik berishning qaysi yo'li qoladi?",
+   "c": "Faqat ter bug'lanishi qoladi",
+   "w": [
+    "Konveksiya va kondaksiya qoladi",
+    "Nurlanish va ter bug'lanishi qoladi",
+    "Konveksiya va nurlanish qoladi"
+   ],
+   "x": "«35–40 °C da issiqlik berishning barcha yo'llari (konveksiya, kondaksiya, nurlanish) yopilib, faqat ter bug'lanishi qoladi»"
+  },
+  {
+   "q": "Isituvchi mikroiqlimda ter bilan sutkasiga qancha natriy xlor chiqib ketadi?",
+   "c": "Sutkasiga 20–50 g natriy xlor",
+   "w": [
+    "Sutkasiga 5–8 g natriy xlor",
+    "Sutkasiga 100–180 g natriy xlor",
+    "Sutkasiga 0,6 g natriy xlor"
+   ],
+   "x": "«ter bilan organizmdan tuzlar (sutkasiga 20–50 g natriy xlor) chiqib ketadi»"
+  },
+  {
+   "q": "Sovituvchi mikroiqlimda organizmda qanday o'zgarishlar yuzaga keladi?",
+   "c": "Periferik tomirlar torayadi, modda almashinuvi va mushak tonusi ortadi, mushaklar titraydi",
+   "w": [
+    "Ter ajralishi ortadi, qon avval suyulib, keyin quyuqlashadi",
+    "Yurak urishi ishning og'irligiga qarab 100–180 martaga yetadi",
+    "Tana harorati ko'tarilib, issiqlik berishning barcha yo'llari yopiladi"
+   ],
+   "x": "«Sovituvchi mikroiqlimda issiqlik berish ortib, gipotermiya yuzaga keladi: periferik (qo'l, oyoq, yuz) tomirlar torayadi, qon ichki a'zolarda qayta taqsimlanadi, modda almashinuvi va mushak tonusi ortadi, mushaklar titraydi»"
+  },
+  {
+   "q": "Past haroratda yuqori namlik organizmga qanday ta'sir qiladi?",
+   "c": "Issiqlik chiqarishni oshiradi va sovib ketishni tezlashtiradi",
+   "w": [
+    "Ter bug'lanishini kamaytirib, qizib ketishga olib keladi",
+    "Teri va shilliq qavatlarni quritadi",
+    "Konveksiya orqali issiqlik yo'qotishni to'xtatadi"
+   ],
+   "x": "«past haroratda yuqori namlik issiqlik chiqarishni oshiradi va sovib ketishni tezlashtiradi»"
+  },
+  {
+   "q": "Subyektiv issiqlik sezgisi ball bilan qanday baholanadi?",
+   "c": "Sovuq — 1, salqin — 2, qulay — 3, issiq — 4, juda issiq — 5",
+   "w": [
+    "Sovuq — 5, salqin — 4, qulay — 3, issiq — 2, juda issiq — 1",
+    "Juda sovuq — 1, sovuq — 2, qulay — 3, issiq — 4, juda issiq — 5",
+    "Sovuq — 1, qulay — 2, salqin — 3, issiq — 4, juda issiq — 5"
+   ],
+   "x": "«Subyektiv sezgi ball bilan baholanadi: sovuq — 1, salqin — 2, qulay — 3, issiq — 4, juda issiq — 5»"
+  },
+  {
+   "q": "Turg'un moslashuv nima deyiladi?",
+   "c": "Akklimatizatsiya",
+   "w": [
+    "Termoregulyatsiya",
+    "Gipertermiya",
+    "Gipotermiya"
+   ],
+   "x": "«turg'un moslashuv akklimatizatsiya deyiladi»"
+  }
+ ],
+ "084": [
+  {
+   "q": "Toza havo ifloslangan havodan qanday ionlarining ko'pligi bilan farqlanadi?",
+   "c": "Yengil manfiy ionlarining ko'pligiga qarab",
+   "w": [
+    "Og'ir musbat ionlarining ko'pligiga qarab",
+    "Og'ir ionlar va chang zarralarining ko'pligiga qarab",
+    "Karbonat angidrid va yuqori namlik ionlarining ko'pligiga qarab"
+   ],
+   "x": "«Toza havo ifloslangan havodan yengil manfiy ionlarining ko'pligi bilan farqlanadi»"
+  },
+  {
+   "q": "Havoda qanday sharoitda og'ir ionlar ko'p bo'ladi?",
+   "c": "Chang va karbonat angidrid ko'p, harorat va namlik yuqori bo'lsa",
+   "w": [
+    "Havo toza, harorat va namlik past bo'lib, yengil manfiy ionlar ko'p bo'lsa",
+    "Qishloq joylar va kurort zonalarida havo toza bo'lganda",
+    "Manfiy ionizatsiyali havo shifobaxsh bo'lib, ish qobiliyatini oshirganda"
+   ],
+   "x": "«Havoda chang va karbonat angidrid qancha ko'p, harorat va namlik qancha yuqori bo'lsa, og'ir ionlar shuncha ko'p bo'ladi»"
+  },
+  {
+   "q": "To'lqin zonasida elektr va magnit maydon orasidagi nisbat E/H qanchaga teng?",
+   "c": "E/H = 377 ga teng",
+   "w": [
+    "E/H = 50 ga teng",
+    "E/H = 15 ga teng",
+    "E/H = 0,5 ga teng"
+   ],
+   "x": "«bu zonada elektr va magnit maydon to'la shakllanib, ular orasidagi nisbat E/H = 377 ga teng»"
+  },
+  {
+   "q": "Turar joy xonalari havosining 1 sm³ dagi yengil musbat ionlarining eng kam miqdori qancha?",
+   "c": "Eng kam miqdori 400–600 ion/sm³",
+   "w": [
+    "Optimal miqdori 1500–5000 ion/sm³",
+    "Yo'l qo'yiladigan miqdori 5000 ion/sm³",
+    "Elektrostatik maydon kuchlanganligi 15 kV/m"
+   ],
+   "x": "«xonalar havosining 1 sm³ dagi yengil musbat ionlarining eng kam miqdori 400–600, optimal miqdori 1500–5000 ion/sm³»"
+  },
+  {
+   "q": "Qurilish va pardozlash materiallari yuzasidagi elektrostatik maydon kuchlanganligi qancha dan oshmasligi kerak?",
+   "c": "15 kV/m dan oshmasligi kerak",
+   "w": [
+    "0,5 kV/m dan oshmasligi kerak",
+    "1 kV/m dan oshmasligi kerak",
+    "377 kV/m dan oshmasligi kerak"
+   ],
+   "x": "«elektrostatik maydon kuchlanganligi nisbiy namlik 30–60 foiz bo'lganda 15 kV/m dan oshmasligi kerak»"
+  },
+  {
+   "q": "Elektromagnit maydon qaysi ikki tarkibiy qismdan iborat?",
+   "c": "Elektr maydon kuchlanganligi (V/m) va magnit maydon kuchlanganligi (A/m)",
+   "w": [
+    "Induksiya zonasi, oraliq zonasi va to'lqin zonasi tarkibiy qismlari",
+    "A-sinf va B-sinf manbalari hamda ularning ekranlari",
+    "To'lqin uzunligi va tebranish chastotasi ko'rsatkichlari"
+   ],
+   "x": "«Elektromagnit maydon ikki tarkibiy qismdan iborat: elektr maydon kuchlanganligi (V/m) va magnit maydon kuchlanganligi (A/m)»"
+  },
+  {
+   "q": "Elektromagnit maydon manbasi atrofidagi zonalar qaysilar?",
+   "c": "Induksiya zonasi, oraliq (interferensiya) zonasi va to'lqin zonasi",
+   "w": [
+    "Sanitariya-himoya zonasi, aholi yashash zonasi va ishlab chiqarish zonasi",
+    "Elektr maydon zonasi, magnit maydon zonasi va ionlar zonasi",
+    "Elektr, magnit va issiqlik zonasi bo'lgan uchta qism"
+   ],
+   "x": "«Har qanday manba atrofida uch zona bo'ladi: induksiya zonasi (maydon tarkibiy qismlari to'la shakllanmagan), oraliq (interferensiya) zonasi va to'lqin zonasi»"
+  },
+  {
+   "q": "Elektromagnit maydonning issiqlik ta'sirida energiya yutilishi nimaga bog'liq?",
+   "c": "To'qimadagi suv miqdoriga",
+   "w": [
+    "To'lqin uzunligining 1000 km dan katta bo'lishiga",
+    "Havo harorati va nisbiy namligiga",
+    "Elektr uzatish liniyasidan masofaga"
+   ],
+   "x": "«Energiyaning yutilishi to'qimadagi suv miqdoriga bog'liq»"
+  },
+  {
+   "q": "Sanoat chastotasi 50 Hz uchun turar joyda elektr maydon kuchlanganligi qancha dan oshmasligi kerak?",
+   "c": "0,5 kV/m dan oshmasligi kerak",
+   "w": [
+    "1 kV/m dan oshmasligi kerak",
+    "15 kV/m dan oshmasligi kerak",
+    "10 kV/m dan oshmasligi kerak"
+   ],
+   "x": "«sanoat chastotasi 50 Hz uchun elektr maydon kuchlanganligi 0,5 kV/m dan, magnit maydon induksiyasi 10 mkT dan oshmasligi kerak»"
+  },
+  {
+   "q": "Elektromagnit maydondan himoya qilish uchun manba atrofida nima o'rnatiladi?",
+   "c": "Sanitariya-himoya zonasi, uning kengligi manba quvvati va to'lqin uzunligiga qarab 250–700 m",
+   "w": [
+    "Elektr va magnit maydonlarni 22±5 °C haroratda va 40–60 foiz namlikda o'lchash nuqtalari",
+    "Ekranlarning but bo'lishi va maydon sizishidan muhofaza qilishni ta'minlaydigan germetiklik",
+    "Televizor monitorlari ekranidan 50 sm masofada o'tkaziladigan o'lchash chegarasi"
+   ],
+   "x": "«Aholini himoya qilish uchun manba atrofida sanitariya-himoya zonasi o'rnatiladi; uning kengligi manbaning quvvati va to'lqin uzunligiga qarab 250–700 m bo'lishi mumkin»"
+  }
+ ]
+}
