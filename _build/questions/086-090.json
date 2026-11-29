@@ -1,0 +1,512 @@
+{
+  "086": [
+    {
+      "q": "Sanitariya maorifining maqsadi nima?",
+      "c": "Aholining sanitariya madaniyatini oshirish va uzoq umr ko'rishni ta'minlash",
+      "w": [
+        "Davlat organlari bilan hamkorlikda ma'muriy rahbarlik qilish",
+        "Fanda isbotlangan dalillarni oddiy va hammabop bayon etish",
+        "Bemorlar va dispanser hisobidagi kishilar bilan guruhli ishlash"
+      ],
+      "x": "«Sanitariya maorifining maqsadi aholining sanitariya madaniyatini oshirish, sog'lig'ini mustahkamlashda muhim zamin bo'lgan gigiyenaga oid bilimlarni berish, yuksak saviyali madaniy axloqni shakllantirish, mehnat qobiliyatini oshirish va uzoq umr ko'rishni ta'minlashdir.»"
+    },
+    {
+      "q": "Sanitariya maorifining ilmiylik tamoyili nimani anglatadi?",
+      "c": "Faqat fanda isbotlangan dalillar oddiy va hammabop ommalashtiriladi",
+      "w": [
+        "U davlat organlari va sog'liqni saqlash muassasalari tomonidan olib boriladi",
+        "Profilaktik yo'nalish uning asosiy tayanchi hisoblanadi",
+        "Mavzu tinglovchilarning yoshi va kasbiga qarab tanlanadi"
+      ],
+      "x": "«Ilmiylik tamoyili bo'yicha faqat fanda isbotlangan va tasdiqlangan dalillar ommalashtiriladi, ular oddiy va hammabop bayon etiladi.»"
+    },
+    {
+      "q": "Sanitariya maorifida qaysi uslublar farqlanadi?",
+      "c": "Og'zaki, bosma, ko'rgazmali va aralash uslublar",
+      "w": [
+        "Ma'ruza, suhbat, munozara va konferensiya uslublari",
+        "Statsionar, ko'chma va vagon-ko'rgazma uslublari",
+        "Individual, guruhli, rejali va rejadan tashqari uslublar"
+      ],
+      "x": "«Og'zaki, bosma, ko'rgazmali va aralash uslublar farqlanadi.»"
+    },
+    {
+      "q": "Og'zaki usul qaysi shakllarni o'z ichiga oladi?",
+      "c": "Ma'ruza, munozara, konferensiya va suhbatni",
+      "w": [
+        "Broshura, varaqa, sanitariya bulleteni va esdalikni",
+        "Ko'rgazma va plakatlar namoyishini",
+        "Modellar, maketlar, diagramma va diafilmni"
+      ],
+      "x": "«Og'zaki usul asosiy uslublardan biri hisoblanadi, u ma'ruza, munozara, konferensiya va suhbatni o'z ichiga oladi.»"
+    },
+    {
+      "q": "Ma'ruza tayyorlashda konspekt nima?",
+      "c": "Raqamlar va misollar yozilgan reja",
+      "w": [
+        "Ma'ruzada yoritiladigan savollar ro'yxati",
+        "Asosiy fikrlarning qisqacha bayoni",
+        "Kirish, asosiy qism va xulosa"
+      ],
+      "x": "«reja ma'ruzada yoritiladigan savollar ro'yxati, tezislar asosiy fikrlarning qisqacha bayoni, konspekt esa raqamlar va misollar yozilgan rejadir.»"
+    },
+    {
+      "q": "Guruhli suhbatlar qancha kishigacha bo'lgan auditoriyada o'tkaziladi?",
+      "c": "25-30 kishigacha",
+      "w": [
+        "20 kishigacha",
+        "4 kishigacha",
+        "30 daqiqagacha"
+      ],
+      "x": "«Guruhli suhbatlar 25-30 kishigacha bo'lgan auditoriyada o'tkaziladi, buning uchun tinglovchilar bilimi bir xil, ular faol bo'lishi muhim.»"
+    },
+    {
+      "q": "Sanitariya bulleteni gazetadan qanday farq qiladi?",
+      "c": "Gazetadan qisqa bo'lib, bitta muhim mavzuni yoritadi",
+      "w": [
+        "Gazetadan uzun bo'lib, bir necha mavzuni yoritadi",
+        "Ochiq rangli bo'lib, salomatlikka tegishli masalani tushuntiradi",
+        "Matn va suratlarsiz, raqamlardan iborat bo'ladi"
+      ],
+      "x": "«Bulleten gazetadan qisqa bo'lib, bitta muhim mavzuni, masalan, grippning oldini olishni yoritadi, matn, maqola va suratlar vatman qog'ozga montaj qilinadi.»"
+    },
+    {
+      "q": "Tashviqot plakati qanday bo'ladi?",
+      "c": "Ochiq rangli, salomatlikka tegishli bir masalani qisqa tushuntiradi",
+      "w": [
+        "O'ylab, mulohaza bilan o'qishni talab qiladi",
+        "Eksponatlari bir mavzuga mantiqan bog'langan bo'ladi",
+        "Matn, maqola va suratlar vatman qog'ozga montaj qilinadi"
+      ],
+      "x": "«tashviqot plakati ochiq rangli, salomatlikka tegishli bir masalani qisqa tushuntiradi, masalan, tozalik salomatlik garovi.»"
+    },
+    {
+      "q": "Ko'chma ko'rgazmalar qanday ko'rinishlarda tashkil etiladi?",
+      "c": "Vagon-ko'rgazma, santarg'ibot avtomobili va yig'ma ko'rgazma",
+      "w": [
+        "Sanitariya maorifi uylari va tibbiyot muassasalarida",
+        "Shahar poliklinikalari qoshidagi kabinetlarda",
+        "Statsionar ko'rgazma va savol-javoblar taxtasi"
+      ],
+      "x": "«Statsionar ko'rgazmalar sanitariya maorifi uylari va tibbiyot muassasalarida, ko'chmalari esa vagon-ko'rgazma, santarg'ibot avtomobili va yig'ma ko'rgazma ko'rinishida tashkil etiladi.»"
+    },
+    {
+      "q": "Sanitariya maorifining samaradorligi nimalar bo'yicha baholanadi?",
+      "c": "Sanitariya madaniyati darajasi va gigiyenik bilimlar bo'yicha",
+      "w": [
+        "Chiqarilgan broshura va varaqalar soni bo'yicha",
+        "Ma'ruza va suhbatlar davomiyligi bo'yicha",
+        "Ko'rgazma eksponatlari soni bo'yicha"
+      ],
+      "x": "«Sanitariya maorifining samaradorligi sanitariya madaniyati darajasi, ayniqsa bolalar sanitariya madaniyati, gigiyenik bilimlar, atrof-muhitning sanitariya holati, oiladagi turmush tarzi va maktabning gigiyenik ta'siri bo'yicha baholanadi.»"
+    }
+  ],
+  "087": [
+    {
+      "q": "Yoritilganlik qaysi asbob bilan aniqlanadi?",
+      "c": "Lyuksmetr deb ataladigan asbob",
+      "w": [
+        "Fotoelement deb ataladigan asbob",
+        "Svetotexnik usul deb ataladigan asbob",
+        "Geometrik hisob deb ataladigan asbob"
+      ],
+      "x": "«Yoritilganlik, ya'ni sirtga tushayotgan yorug'lik oqimining zichligi, lyuksmetr deb ataladigan asbob bilan aniqlanadi va lyuksda, lk, ifodalanadi.»"
+    },
+    {
+      "q": "Lyuksmetrning ishlash tamoyili qanday?",
+      "c": "Yorug'lik oqimi fotoelementga tushib, elektr tokiga aylanadi",
+      "w": [
+        "Yorug'lik oqimi geometrik hisob orqali oyna yuzasiga nisbatlanadi",
+        "Yorug'lik oqimi ichki va tashqi yoritilganlik nisbatiga aylanadi",
+        "Yorug'lik koeffitsienti pol yuzasiga bo'linib hisoblanadi"
+      ],
+      "x": "«Uning ishlash tamoyili fotoelementga asoslangan: yorug'lik oqimi fotoelementga tushib, elektr tokiga aylanadi, asbob shkalasi esa yoritilganlikni lyuksda ko'rsatadi.»"
+    },
+    {
+      "q": "Tabiiy yoritilganlik qaysi ikki guruh usul bilan baholanadi?",
+      "c": "Geometrik va svetotexnik usullar",
+      "w": [
+        "Birgalikdagi va sun'iy yoritish usullari",
+        "Ogohlantiruvchi va joriy nazorat usullari",
+        "Hisobiy va nuqtaviy o'lchash usullari"
+      ],
+      "x": "«Tabiiy yoritilganlik ikki guruh usul bilan baholanadi: geometrik va svetotexnik.»"
+    },
+    {
+      "q": "Tabiiy yorug'lik koeffitsienti (TYoK) nimaning nisbati?",
+      "c": "Ichki yoritilganlikning tashqi yoritilganlikka nisbati",
+      "w": [
+        "Deraza oynasi yuzasining pol yuzasiga nisbati",
+        "Tushish burchagining tuynuk burchagiga nisbati",
+        "Ichki yoritilganlikning xona chuqurligiga nisbati"
+      ],
+      "x": "«Tabiiy yorug'lik koeffitsienti xona ichidagi ish sathining yoritilganligining shu paytdagi ochiq osmon ostidagi tashqi yoritilganlikka nisbati bo'lib, foizda ifodalanadi»"
+    },
+    {
+      "q": "Turar joylarda yorug'lik koeffitsienti qancha atrofida bo'lishi kerak?",
+      "c": "1:8-1:10 atrofida",
+      "w": [
+        "1:4-1:5 atrofida",
+        "27 daraja atrofida",
+        "1,5 foiz atrofida"
+      ],
+      "x": "«Yorug'lik koeffitsienti deraza oynasi yuzasining pol yuzasiga nisbati bo'lib, turar joyda 1:8-1:10, o'quv xonalarida 1:4-1:5 atrofida.»"
+    },
+    {
+      "q": "Yorug'likning tushish burchagi kamida necha darajadan kam bo'lmasligi kerak?",
+      "c": "27 darajadan",
+      "w": [
+        "5 darajadan",
+        "25 darajadan",
+        "20 darajadan"
+      ],
+      "x": "«Tushish burchagi 27 darajadan, tuynuk burchagi 5 darajadan kam bo'lmasligi kerak.»"
+    },
+    {
+      "q": "Kasalxona palatalari uchun tabiiy yorug'lik koeffitsientining me'yoriy qiymati qancha?",
+      "c": "1 foiz",
+      "w": [
+        "1,5 foiz",
+        "0,5-0,75 foiz",
+        "1,6-2,5 foiz"
+      ],
+      "x": "«Me'yoriy qiymat obyektning turiga qarab farqlanadi: turar joylar uchun 0,5-0,75 foiz, o'quv xonalari uchun 1,5 foiz, kasalxona palatalari uchun 1 foiz, operatsiya xonalari uchun 1,6-2,5 foiz atrofida.»"
+    },
+    {
+      "q": "Sun'iy yoritilganlik qanday sharoitda o'lchanadi?",
+      "c": "Lampalar yoqilgan, tabiiy yorug'lik iloji boricha cheklangan sharoitda",
+      "w": [
+        "Lampalar o'chirilgan, deraza pardalari ochiq sharoitda",
+        "Tashqi yoritilganlik ochiq osmon ostida o'lchangan sharoitda",
+        "Ichki va tashqi yoritilganlik bir vaqtda o'lchangan sharoitda"
+      ],
+      "x": "«Bunda lampalar yoqilgan, tabiiy yorug'lik esa iloji boricha cheklangan, ya'ni kechqurun yoki pardalar yopiq sharoitda, o'lchash o'tkaziladi.»"
+    },
+    {
+      "q": "Turar joy xonalari va oshxonada sun'iy yoritilganlik o'rtacha qancha bo'lishi kerak?",
+      "c": "Kamida 100 lk",
+      "w": [
+        "Pol sathida 50 lk",
+        "Ish turiga qarab belgilanadi",
+        "Kamida 25 lk"
+      ],
+      "x": "«Turar joy xonalari va oshxonada sun'iy yoritilganlik o'rtacha kamida 100 lk, yo'laklar, hammom va hojatxonalarda pol sathida 50 lk bo'lishi kerak.»"
+    },
+    {
+      "q": "Geometrik usul asosan qayerda qo'llanadi?",
+      "c": "Ogohlantiruvchi sanitariya nazoratida, ya'ni loyihani ko'rib chiqishda",
+      "w": [
+        "Joriy sanitariya nazoratida, ya'ni fotometrik o'lchashda",
+        "Yoritish yetishmaganda, ya'ni derazalarni tozalashda",
+        "Qurilgan binoda lyuksmetr o'lchovini tasdiqlashda"
+      ],
+      "x": "«Geometrik usul asosan ogohlantiruvchi sanitariya nazoratida, ya'ni loyihani ko'rib chiqishda, qo'llanadi, chunki unda aniq natija olish qiyin.»"
+    }
+  ],
+  "088": [
+    {
+      "q": "Jismoniy rivojlanish deganda nima tushuniladi?",
+      "c": "Biologik rivojlanishning yosh darajasini belgilovchi morfologik belgilar majmui",
+      "w": [
+        "Bolaning tana vazni, bo'y uzunligi va ko'krak qafasi aylanasi yig'indisi",
+        "Funksional ko'rsatkichlarning yoshga qarab yillik qo'shilishi majmui",
+        "Ko'krak qafasi, qomat va oyoq tovoni shakli belgilari yig'indisi"
+      ],
+      "x": "«Jismoniy rivojlanish deganda biologik rivojlanishning yosh darajasini belgilab beruvchi morfologik belgilar majmui tushuniladi.»"
+    },
+    {
+      "q": "Qaysi ko'rsatkichlar somatometrik ko'rsatkichlar hisoblanadi?",
+      "c": "Bo'y uzunligi, tana vazni va ko'krak qafasi aylanasi",
+      "w": [
+        "O'pkaning tiriklik sig'imi va qo'l kafti kuchi hamda mushaklar holati",
+        "Doimiy tishlar soni, jinsiy rivojlanish va bo'y uzunligining yillik qo'shilishi",
+        "Qomat, mushaklar holati, yog' to'planishi va teri elastikligi"
+      ],
+      "x": "«Jismoniy rivojlanishni baholashda eng ko'p ishlatiladigan somatometrik ko'rsatkichlar bo'y uzunligi, tana vazni va ko'krak qafasi aylanasi.»"
+    },
+    {
+      "q": "Biologik ko'rsatkichlar bolaning nimaga mosligini ko'rsatadi?",
+      "c": "Biologik yoshi pasport yoshiga mosligini",
+      "w": [
+        "Tana vazni bo'y uzunligiga mosligini",
+        "Funksional ko'rsatkichlar yoshga mosligini",
+        "Mushaklar holati jinsiga mosligini"
+      ],
+      "x": "«Bu belgilar bolaning biologik yoshi pasport yoshiga mosligini ko'rsatadi.»"
+    },
+    {
+      "q": "Chaqaloqlar tibbiy ko'rik va antropometrik tekshiruvdan qanchalik tez-tez o'tadi?",
+      "c": "Har oyda bir marta",
+      "w": [
+        "Har 3 oyda bir marta",
+        "Har 3-6 oyda bir marta",
+        "Yilda bir marta"
+      ],
+      "x": "«chaqaloqlar har oyda bir marta, ilk bolalik davrida har 3 oyda, maktabgacha yoshda har 3-6 oyda, maktab yoshida yilda bir marta.»"
+    },
+    {
+      "q": "Sigmal og'ishlar usulining kamchiligi nimada?",
+      "c": "Somatometrik ko'rsatkichlar bir-biriga bog'lanmasdan alohida baholanadi",
+      "w": [
+        "Faqat bo'y uzunligi bo'yicha besh guruhga bo'linadi",
+        "Yosh va jinsga mos o'rtacha qiymat bilan taqqoslanmaydi",
+        "Jadvallarda olti ustun bilan beriladi"
+      ],
+      "x": "«Bu usulning kamchiligi shuki, somatometrik ko'rsatkichlar bir-biriga bog'lanmasdan alohida baholanadi.»"
+    },
+    {
+      "q": "Regressiya shkalasi usulida har bir somatometrik ko'rsatkich nimaga taqqoslanadi?",
+      "c": "Bolaning bo'y uzunligiga",
+      "w": [
+        "Yoshi va jinsiga mos o'rtacha arifmetik qiymatga",
+        "3 dan 97 sentilgacha bo'lgan jadval ustunlariga",
+        "Taqvim yoshiga nisbatan biologik rivojlanishga"
+      ],
+      "x": "«Regressiya shkalasi usulida har bir somatometrik ko'rsatkich shu bolaning bo'y uzunligi bilan taqqoslanadi, shu orqali ko'rsatkichlarning o'zaro korrelyatsion bog'liqligi va uyg'un rivojlanishi aniqlanadi.»"
+    },
+    {
+      "q": "Kompleks sxemada qaysi sentil oralig'i yoshga mos qiymat hisoblanadi?",
+      "c": "25-75 sentil oralig'i",
+      "w": [
+        "3-97 sentil oralig'i",
+        "M ± 1 sigma oralig'i",
+        "M + 2 sigma va undan yuqori oraliq"
+      ],
+      "x": "«Kompleks sxemada 25-75 sentil oralig'i yoshga mos qiymat hisoblanadi.»"
+    },
+    {
+      "q": "Biologik rivojlanish darajasi qaysi ko'rsatkichlar bilan aniqlanadi?",
+      "c": "Bo'y uzunligi va uning yillik qo'shilishi, doimiy tishlar soni va jinsiy yetilish",
+      "w": [
+        "Tana vazni, ko'krak qafasi aylanasi, o'pka tiriklik sig'imi va mushak kuchi",
+        "Bo'y uzunligi, tana vazni va ko'krak qafasi aylanasi",
+        "Qomat, mushaklar holati, yog' to'planishi va teri elastikligi"
+      ],
+      "x": "«Biologik rivojlanish darajasi bo'y uzunligi va uning yillik qo'shilishi, doimiy tishlar soni va jinsiy yetilish bilan aniqlanadi.»"
+    },
+    {
+      "q": "Akseleratsiya nimani bildiradi?",
+      "c": "O'tgan avlodlarga nisbatan organizm rivojlanishining jadallashuvini",
+      "w": [
+        "Bolaning biologik yoshi pasport yoshidan orqada qolishini",
+        "Standartlar bo'yicha tana vazni yetishmovchiligini",
+        "Jinsiy yetilishning maktab yoshigacha kechikishini"
+      ],
+      "x": "«Akseleratsiya o'sish jarayonining tezlashishini bildiradi: o'tgan avlodlarga nisbatan organizm rivojlanishining jadallashuvi.»"
+    },
+    {
+      "q": "Morfofunksional holat qanday baholanadi?",
+      "c": "Garmonik, disgarmonik yoki keskin disgarmonik",
+      "w": [
+        "Yoshga mos, ilgarilagan yoki orqada qolgan",
+        "O'rtacha, yuqori yoki past",
+        "Individual, ommaviy yoki aralash"
+      ],
+      "x": "«Morfofunksional holat tana vazni, ko'krak qafasi aylanasi, o'pka tiriklik sig'imi va mushak kuchi bo'yicha garmonik, disgarmonik yoki keskin disgarmonik deb baholanadi.»"
+    }
+  ],
+  "089": [
+    {
+      "q": "Mikroiqlim qaysi ko'rsatkichlar bilan tavsiflanadi?",
+      "c": "Harorat, namlik, havo harakati tezligi va atrofdagi yuzalar harorati",
+      "w": [
+        "Havo harorati, devor materiali va xona balandligi",
+        "Termometr turi, ko'rsatkichlar soni va o'lchash nuqtalari",
+        "Isitish moslamasi, ventilyatsiya va tashqi havo harorati"
+      ],
+      "x": "«Mikroiqlim deganda harorat, namlik, havo harakatining tezligi hamda atrofdagi yuzalarning, shu jumladan ishlab chiqarish jihozlarining, harorati bilan tavsiflanadigan bino ichki muhitining iqlimi tushuniladi.»"
+    },
+    {
+      "q": "Xonadagi havo harorati qaysi asboblarda aniqlanadi?",
+      "c": "Simobli va spirtli termometrlarda",
+      "w": [
+        "Maksimal va minimal termograflarda",
+        "Aylanuvchi barabanli termograflarda",
+        "Devorga yopishtiriladigan termometrlarda"
+      ],
+      "x": "«Xonadagi havo harorati simobli va spirtli termometrlarda aniqlanadi.»"
+    },
+    {
+      "q": "Termograf nima maqsadda qo'llanadi?",
+      "c": "Tashqi muhit haroratini uzluksiz yozib borishga xizmat qiladi",
+      "w": [
+        "Kun davomidagi eng yuqori va past haroratni qayd etishga xizmat qiladi",
+        "Devor haroratini mum bilan yopishtirib o'lchashga xizmat qiladi",
+        "Xona haroratini besh nuqtada o'lchashga xizmat qiladi"
+      ],
+      "x": "«Tashqi muhit haroratini uzluksiz yozib borish uchun termograf qo'llanadi.»"
+    },
+    {
+      "q": "Termometrni o'qish paytida ko'z qanday turishi kerak?",
+      "c": "Menisk chizig'i bilan bir balandlikda turishi kerak",
+      "w": [
+        "Isituvchi moslama bilan bir balandlikda turishi kerak",
+        "Shkaladagi bo'linma qiymatidan yuqorida turishi kerak",
+        "Devorga yopishtirilgan termometr yonida turishi kerak"
+      ],
+      "x": "«O'qish paytida ko'z menisk chizig'i bilan bir balandlikda turishi kerak, aks holda ko'rsatkich noto'g'ri chiqadi.»"
+    },
+    {
+      "q": "Termometr xonada qayerga o'rnatiladi?",
+      "c": "Isituvchi yoki sovituvchi moslamalardan imkon qadar uzoqroqqa",
+      "w": [
+        "Isitish moslamasidan 10 sm nariroqda, devor yonida",
+        "Xonaning eng sovuq burchagida, poldan 10 sm balandlikda",
+        "Shiftdan 15-20 sm pastda, deraza yonida"
+      ],
+      "x": "«Termometr isituvchi yoki sovituvchi moslamalardan imkon qadar uzoqroqqa o'rnatiladi.»"
+    },
+    {
+      "q": "Kattalar uchun xona havosining o'rtacha harorati gorizontal yo'nalishda qaysi nuqtalarda o'lchanadi?",
+      "c": "Beshta nuqtada: xonaning to'rt burchagida va xona o'rtasida",
+      "w": [
+        "Uch balandlikda: poldan 10 sm, 1,5 m va shiftdan 15-20 sm pastda",
+        "Ikki balandlikda: pol sathidan 10-15 sm va 1,5 m",
+        "Bitta nuqtada: tashqi devordan ichki devorgacha"
+      ],
+      "x": "«Xona havosining o'rtacha haroratini aniqlash uchun gorizontal yo'nalishda, kattalar uchun poldan 1,5 metr balandlikda, bolalar muassasalarida esa bolalarning o'rtacha bo'yiga qarab, beshta nuqtada o'lchanadi: xonaning to'rt burchagida, devor va isitish moslamasidan 10 sm nariroqda, hamda xona o'rtasida.»"
+    },
+    {
+      "q": "Vertikal yo'nalishda harorat o'zgarishi qaysi balandliklarda aniqlanadi?",
+      "c": "Poldan 10 sm, poldan 1,5 m va shiftdan 15-20 sm pastda",
+      "w": [
+        "Poldan 10-15 sm va poldan 1,5 m balandlikda",
+        "Xonaning to'rt burchagida va o'rtasida poldan 1,5 m",
+        "Tashqi devordan ichki devorgacha 2 darajadan"
+      ],
+      "x": "«Vertikal yo'nalishda harorat o'zgarishi uch balandlikda aniqlanadi: poldan 10 sm, poldan 1,5 m balandlikda va shiftdan 15-20 sm pastda.»"
+    },
+    {
+      "q": "Haroratning gorizontal o'zgarishi tashqi devordan ichki devorgacha qancha darajadan oshmasligi kerak?",
+      "c": "2 darajadan",
+      "w": [
+        "1,5 darajadan",
+        "0,2 darajadan",
+        "5 darajadan"
+      ],
+      "x": "«Gorizontal yo'nalishda haroratning o'zgarishi tashqi devordan ichki devorgacha 2 darajadan, vertikal yo'nalishda xona polidan 1,5 m balandlikda 1,5-2,0 darajadan oshmasligi kerak.»"
+    },
+    {
+      "q": "Maktab xonalarida havo harorati va nisbiy namlik qanday bo'lishi lozim?",
+      "c": "20 daraja, nisbiy namlik 40-60 foiz",
+      "w": [
+        "21 daraja, nisbiy namlik 40-60 foiz",
+        "18-20 daraja, nisbiy namlik 40-60 foiz",
+        "22 daraja, nisbiy namlik 75 foiz"
+      ],
+      "x": "«Maktab xonalarida havo harorati 20 daraja, nisbiy namlik 40-60 foiz bo'lishi lozim.»"
+    },
+    {
+      "q": "Davolash muassasalarida qish faslida palatalarda havo harorati qancha bo'lishi kerak?",
+      "c": "Palatalarda 20 daraja",
+      "w": [
+        "Jarrohlik xonasida 21 daraja",
+        "Muolaja va bog'lash xonalarida 22 daraja",
+        "Tug'ish xonasida 25 daraja"
+      ],
+      "x": "«Davolash muassasalarida qish faslida palatalarda harorat 20 daraja, chala tug'ilgan bolalar xonalarida 25 daraja, muolaja va bog'lash xonalarida 22 daraja, jarrohlik xonasida 21 daraja, tug'ish xonasida 25 daraja bo'lishi kerak.»"
+    }
+  ],
+  "090": [
+    {
+      "q": "Yopiq xonalarda kichik tezlikdagi havo harakatini aniqlash uchun qaysi asbob qo'llanadi?",
+      "c": "Havoning sovitish xususiyatini ko'rsatuvchi katatermometr",
+      "w": [
+        "Shamolda harakatga keluvchi qanotli anemometr",
+        "Aylanuvchi o'qiga kosachalar o'rnatilgan anemometr",
+        "Sekundomerli siferblatli anemometr"
+      ],
+      "x": "«Yopiq xonalarda havoning kichik harakat tezligini, 0,1-0,2 m/s gacha, aniqlash uchun katatermometr qo'llanadi. U havoning sovitish xususiyatini ko'rsatadi.»"
+    },
+    {
+      "q": "Qanotli anemometr yordamida qanday tezlikdagi havo harakatini aniqlash mumkin?",
+      "c": "0,3 dan 12 m/s gacha",
+      "w": [
+        "1 dan 20 m/s gacha",
+        "0,1-0,2 m/s gacha",
+        "0,2-0,4 m/s oralig'ida"
+      ],
+      "x": "«Qanotli anemometr yordamida tezligi 0,3 dan 12 m/s gacha bo'lgan havo harakatini aniqlash mumkin.»"
+    },
+    {
+      "q": "Kosachali anemometr yordamida qanday tezlikdagi havo harakatini aniqlash mumkin?",
+      "c": "Sekundiga 1 dan 20 metrgacha",
+      "w": [
+        "Sekundiga 0,3 dan 12 metrgacha",
+        "Sekundiga 0,1 dan 0,2 metrgacha",
+        "Sekundiga 1 dan 1,5 metrgacha"
+      ],
+      "x": "«kosachali anemometrda tezligi sekundiga 1 dan 20 metrgacha bo'lgan havo harakatini aniqlash mumkin.»"
+    },
+    {
+      "q": "Anemometr ko'rsatkichidan havo tezligi qanday hisoblanadi?",
+      "c": "So'nggi ko'rsatkichdan oldingisi ayriladi va raqam sekundlarga bo'linadi",
+      "w": [
+        "So'nggi ko'rsatkich oldingisiga qo'shiladi va raqam sekundlarga ko'paytiriladi",
+        "Siferblatdagi son harorat farqiga bo'linadi",
+        "Raqam asbob omiliga bo'linadi va sekundomerga ko'paytiriladi"
+      ],
+      "x": "«Ma'lum vaqt ishlatilgach, so'nggi ko'rsatkichdan oldingisi ayriladi va hosil bo'lgan raqam sekundlarga bo'linadi, shunda havo harakatining tezligi sekundiga metrlarda chiqadi.»"
+    },
+    {
+      "q": "Katatermometr bilan ishlaganda qaysi vaqt sekundlarda belgilanadi?",
+      "c": "Spirt 38 darajadan 35 darajagacha tushish vaqti",
+      "w": [
+        "Spirt hajmining 1/2-1/3 qismigacha ko'tarilish vaqti",
+        "Ho'llangan qismi quruq artilib, shtativga o'rnatish vaqti",
+        "Asbobni suv hammomida isitish vaqti"
+      ],
+      "x": "«So'ngra naychadagi spirt 38 darajadan 35 darajagacha tushish vaqti sekundlarda belgilanadi.»"
+    },
+    {
+      "q": "H = F/a formulasida F nimani bildiradi?",
+      "c": "Katatermometr omili, ya'ni o'zgarmas kattalik",
+      "w": [
+        "Spirt 38 dan 35 darajagacha tushgan vaqt",
+        "Odam tana harorati bilan atrof harorati orasidagi farq",
+        "Havoning harakat tezligi sekundiga metrlarda"
+      ],
+      "x": "«bu yerda F katatermometr omili, ya'ni o'zgarmas kattalik, a esa spirt 38 dan 35 darajagacha tushgan vaqt.»"
+    },
+    {
+      "q": "Havo harakati tezligi formulalarida Q nimani bildiradi?",
+      "c": "Odam tana harorati 36,5 daraja bilan atrof harorati orasidagi farqni",
+      "w": [
+        "Katatermometr omili va spirt tushgan vaqt orasidagi nisbatni",
+        "Xona harorati bilan tashqi havo harorati orasidagi farqni",
+        "Empirik koeffitsientlar va sovish tezligining yig'indisini"
+      ],
+      "x": "«Bu yerda Q odam tana harorati 36,5 daraja bilan atrof harorati orasidagi farq.»"
+    },
+    {
+      "q": "Yopiq xonalarda, davolash-profilaktika muassasalarida havo harakat tezligi qancha bo'lishi kerak?",
+      "c": "0,2-0,4 m/s orasida",
+      "w": [
+        "0,1-0,3 m/s orasida",
+        "0,5 m/s gacha",
+        "1-1,5 m/s gacha"
+      ],
+      "x": "«Yopiq xonalarda, davolash-profilaktika muassasalarida havo harakat tezligi 0,2-0,4 m/s orasida bo'lishi kerak.»"
+    },
+    {
+      "q": "Sport zallarida havo harakati tezligi qancha gacha qulay hisoblanadi?",
+      "c": "0,5 m/s gacha",
+      "w": [
+        "0,1-0,3 m/s oralig'ida",
+        "1-1,5 m/s gacha",
+        "0,1-0,2 m/s atrofida"
+      ],
+      "x": "«Turar joy xonalarida havo harakati tezligi 0,1-0,3 m/s, sport zallarida 0,5 m/s gacha, ishlab chiqarishda va issiq sexlarda 1-1,5 m/s gacha qulay hisoblanadi.»"
+    },
+    {
+      "q": "Kattalar uchun komfort zona qaysi ko'rsatkichlarda hosil bo'ladi?",
+      "c": "Havo harorati 17-18 daraja, nisbiy namlik 40-60 foiz, havo tezligi 0,1 m/s",
+      "w": [
+        "Havo harorati 20 daraja, nisbiy namlik 40-60 foiz, havo tezligi 0,2-0,4 m/s",
+        "Havo harorati 21 daraja, nisbiy namlik 40-60 foiz, havo tezligi 1-1,5 m/s",
+        "Havo harorati 17-18 daraja, nisbiy namlik 75 foiz, havo tezligi 0,5 m/s"
+      ],
+      "x": "«Komfort zona, ya'ni organizmda issiqlik almashinuvi va fiziologik faoliyat normal kechadigan mikroiqlim, kattalar uchun havo harorati 17-18 daraja, nisbiy namlik 40-60 foiz va havo yo'nalish tezligi 0,1 m/s bo'lganda hosil bo'ladi.»"
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "081": [
+    {
+      "q": "Tuproqning sanitariya-bakteriologik holati qanday ko'rsatkichlar bo'yicha baholanadi?",
+      "c": "Patogen va sanitariya-ko'rsatkich mikroorganizmlarning mavjudligi hamda miqdori bo'yicha",
+      "w": [
+        "Sanitariya raqami, ammoniy va nitrat azoti hamda xloridlar miqdori bo'yicha",
+        "Sinantrop pashsha lichinkalari va g'umbaklarining soni bo'yicha",
+        "Fon yoki nazorat ko'rsatkichlaridan mikrobiologik o'zgarish darajasi bo'yicha"
+      ],
+      "x": "«Tuproqning sanitariya-bakteriologik holati unda patogen va sanitariya-ko'rsatkich mikroorganizmlarning mavjudligi hamda miqdori bo'yicha baholanadi.»"
+    },
+    {
+      "q": "Ichak tayoqchasi guruhi bakteriyalari tuproqning qanday ifloslanishini ko'rsatadi?",
+      "c": "Tuproqning najas bilan ifloslanganligini",
+      "w": [
+        "Tuproqning eski ifloslanganligini",
+        "Tuproqning o'z-o'zini tozalash kuchini",
+        "Tuproqning virusli fekal ifloslanishini"
+      ],
+      "x": "«Ichak tayoqchasi guruhi bakteriyalari tuproqning najas bilan ifloslanganligini ko'rsatuvchi asosiy sanitariya-ko'rsatkich mikroorganizmdir.»"
+    },
+    {
+      "q": "Clostridium perfringens tuproqning qanday ifloslanishini ko'rsatadi?",
+      "c": "Eski ifloslanishning ko'rsatkichi hisoblanadi",
+      "w": [
+        "Yangi ifloslanishning ko'rsatkichi hisoblanadi",
+        "Virusli ifloslanishning ko'rsatkichi hisoblanadi",
+        "Gelmint tuxumlari bilan ifloslanishning ko'rsatkichi"
+      ],
+      "x": "«Clostridium perfringens spora hosil qiluvchi anaerob mikroorganizm bo'lib, tuproqda uzoq saqlanadi, shu sababli u eski ifloslanishning ko'rsatkichi hisoblanadi.»"
+    },
+    {
+      "q": "Termofil bakteriyalar indeksi tuproqning nimasini ko'rsatadi?",
+      "c": "O'z-o'zini tozalash jarayoni kuchini",
+      "w": [
+        "Najas bilan yangi ifloslanish darajasini",
+        "Patogen enterobakteriyalar miqdorini",
+        "Biologik faolligi o'zgarmaganligini"
+      ],
+      "x": "«Termofil bakteriyalar indeksi tuproqning o'z-o'zini tozalash jarayoni kuchini ko'rsatadi, chunki termofillar organik moddalar parchalanishida ishtirok etadi.»"
+    },
+    {
+      "q": "Aholi punktlari tuprog'idan yuzaki ta'sirni baholash uchun namunalar qaysi chuqurlikdan olinadi?",
+      "c": "0-10 sm chuqurlikdagi qatlamdan",
+      "w": [
+        "10-15 sm chuqurlikdagi qatlamdan",
+        "5-10 sm chuqurlikdagi qatlamdan",
+        "1-9 sm chuqurlikdagi qatlamdan"
+      ],
+      "x": "«Aholi punktlari hududlari va bolalar o'yin maydonchalarida namunalar yuzaki ta'sirni baholash uchun 0-10 sm chuqurlikdagi qatlamdan olinadi.»"
+    },
+    {
+      "q": "Tuproqni tekshirish yiliga necha marta va qaysi fasllarda o'tkaziladi?",
+      "c": "Yiliga ikki marta, bahor va kuzda",
+      "w": [
+        "Yiliga bir marta, bahorda",
+        "Yiliga uch marta, bahor va kuzda",
+        "Har oyda bir marta, bahor va kuzda"
+      ],
+      "x": "«Tuproqni tekshirish birinchi navbatda maktabgacha va umumiy o'rta ta'lim tashkilotlari, tibbiyot tashkilotlari, turar joy va rekreatsiya hududlarida, yiliga ikki marta, bahor va kuzda, o'tkaziladi.»"
+    },
+    {
+      "q": "Har bir uchastkada aralash namuna qanday tayyorlanadi?",
+      "c": "Konvert yoki diagonal usulda 5-10 ta nuqtaviy namuna olinadi",
+      "w": [
+        "Har 15 gektar maydondan bitta nuqtaviy namuna olinadi",
+        "0-10 sm qatlamdan bitta steril idishga namuna olinadi",
+        "Yiliga ikki marta bir nuqtadan namuna olib aralashtiriladi"
+      ],
+      "x": "«Har bir uchastkada 5 x 5 m maydon ichidan konvert yoki diagonal usulda 5-10 ta nuqtaviy namuna olinib, bitta aralash namuna tayyorlanadi.»"
+    },
+    {
+      "q": "Yuqori xavf zonalarida ichak tayoqchasi indeksi qanday bo'lsa tuproq ifloslangan hisoblanadi?",
+      "c": "Indeks 10 va undan yuqori bo'lsa",
+      "w": [
+        "Indeks 100 dan yuqori bo'lsa",
+        "Indeks 5 dan ortiq bo'lsa",
+        "Indeks 1-9 bo'lsa"
+      ],
+      "x": "«Yuqori xavf zonalarida ichak tayoqchasi va enterokokklar indeksi 1-9 bo'lsa tuproq toza, 10 va undan yuqori bo'lsa ifloslangan hisoblanadi.»"
+    },
+    {
+      "q": "Juda ifloslangan tuproqning koli-titri qanday bo'ladi?",
+      "c": "0,001 va undan past bo'ladi",
+      "w": [
+        "1,0 va undan yuqori bo'ladi",
+        "10 va undan yuqori bo'ladi",
+        "100 dan yuqori bo'ladi"
+      ],
+      "x": "«juda ifloslangan tuproqning koli-titri 0,001 va undan past, toza tuproqda titr 1,0 va undan yuqori bo'ladi.»"
+    },
+    {
+      "q": "Sanitariya-muhofaza hududlarida gijja tuxumlari qancha bo'lsa tuproq toza hisoblanadi?",
+      "c": "5 dona/kg gacha bo'lsa",
+      "w": [
+        "5 dan ortiq bo'lsa",
+        "100 dan yuqori bo'lsa",
+        "1-9 bo'lsa"
+      ],
+      "x": "«Sanitariya-muhofaza hududlarida gijja tuxumlari 5 dona/kg gacha bo'lsa tuproq toza, 5 dan ortiq bo'lsa ifloslangan hisoblanadi.»"
+    }
+  ],
+  "082": [
+    {
+      "q": "Epidemiologik nuqtai nazardan suvning xavfsizligini ta'minlovchi asosiy ko'rsatkich qaysi mikroorganizmlar hisoblanadi?",
+      "c": "Ichak tayoqchalari guruhi bakteriyalari va esherixiyalar",
+      "w": [
+        "Kolifaglar va umumiy mikroblar soni",
+        "Lyamblia sistalari va dizenteriya amyobalari",
+        "Leptospiroz va tulyaremiya qo'zg'atuvchilari"
+      ],
+      "x": "«Epidemiologik nuqtai nazardan suvning xavfsizligini ta'minlovchi asosiy ko'rsatkich ichak tayoqchalari guruhi bakteriyalari, ya'ni BGKP va ulardan esherixiyalar hisoblanadi.»"
+    },
+    {
+      "q": "Suvda ichak tayoqchalarining topilishi nimani bildiradi?",
+      "c": "Suvga najas tushganini, ya'ni fekal ifloslanishni",
+      "w": [
+        "Suvda gelmint tuxumlari va lichinkalari mavjudligini",
+        "Suvning kimyoviy tarkibi zararli ekanini",
+        "Suvda kolifaglar miqdori bo'lmasligini"
+      ],
+      "x": "«Bu mikroorganizmlar odam va hayvon ichagida yashaydi, shu sababli ularning suvda topilishi suvga najas tushganini, ya'ni fekal ifloslanishni bildiradi.»"
+    },
+    {
+      "q": "Suvning xavfsizligi nima uchun najas ifloslanishining ko'rsatkichi bo'yicha baholanadi?",
+      "c": "Alohida patogenlarni har safar izlash qiyin",
+      "w": [
+        "Najas ifloslanishi suvda uchramaydi",
+        "Patogenlar suvda hayot faoliyatini saqlamaydi",
+        "Ichimlik suvi kimyoviy jihatdan xavfli"
+      ],
+      "x": "«Alohida patogenlarni har safar izlash qiyin, shuning uchun suvning xavfsizligini bilvosita, ya'ni najas ifloslanishining ko'rsatkichi bo'yicha, baholash qabul qilingan.»"
+    },
+    {
+      "q": "Koli-indeks nimani bildiradi?",
+      "c": "1 litr suvdagi ichak tayoqchalari sonini",
+      "w": [
+        "Bitta ichak tayoqchasi topiladigan suvning eng kam hajmini",
+        "1 ml suvdagi mikroblar miqdorini",
+        "1 cm3 suvdagi umumiy mikroblar sonini"
+      ],
+      "x": "«Koli-indeks 1 litr suvdagi ichak tayoqchalari soni, koli-titr esa bitta ichak tayoqchasi topiladigan suvning eng kam hajmi hisoblanadi.»"
+    },
+    {
+      "q": "Qanday holatda suv shuncha toza hisoblanadi?",
+      "c": "Koli-titr qancha katta bo'lsa",
+      "w": [
+        "Koli-indeks qancha katta bo'lsa",
+        "Mikroblar soni qancha ko'p bo'lsa",
+        "Koli-titr qancha past bo'lsa"
+      ],
+      "x": "«Koli-indeks qancha past bo'lsa, suv shuncha toza; koli-titr aksincha, qancha katta bo'lsa, suv shuncha toza hisoblanadi.»"
+    },
+    {
+      "q": "Ichimlik suvida BGKP miqdori qanday bo'lishi kerak?",
+      "c": "1 dm3 suvda ko'pi bilan 3 bo'lishi kerak",
+      "w": [
+        "300 cm3 suvda umuman bo'lmasligi kerak",
+        "1 cm3 suvda ko'pi bilan 100 bo'lishi kerak",
+        "25 dm3 suvda ko'pi bilan 20 bo'lishi kerak"
+      ],
+      "x": "«Ichimlik suvida O'zMSt 133:2024 bo'yicha 1 dm3 suvdagi BGKP miqdori ko'pi bilan 3 bo'lishi kerak.»"
+    },
+    {
+      "q": "Esherixiyalar suvning qanday ifloslanishini ko'rsatadi?",
+      "c": "Yangi najasli, ya'ni fekal, ifloslanishning ko'rsatkichi",
+      "w": [
+        "Virusli ifloslanishning bilvosita ko'rsatkichi",
+        "Gelmint tuxumlari bilan ifloslanishning ko'rsatkichi",
+        "Kolifaglar bilan ifloslanishning ko'rsatkichi"
+      ],
+      "x": "«Esherixiyalar yangi najasli, ya'ni fekal, ifloslanishning ko'rsatkichi hisoblanadi.»"
+    },
+    {
+      "q": "Kolifaglar suvda qanday ifloslanishning ko'rsatkichi sifatida ishlatiladi?",
+      "c": "Virusli ifloslanishning bilvosita ko'rsatkichi sifatida",
+      "w": [
+        "Najasli ifloslanishning asosiy ko'rsatkichi sifatida",
+        "Gelmint tuxumlari bilan ifloslanish ko'rsatkichi sifatida",
+        "Kimyoviy ifloslanishning bilvosita ko'rsatkichi sifatida"
+      ],
+      "x": "«Kolifaglar, ya'ni ichak tayoqchasini yemiruvchi viruslar, virusli ifloslanishning bilvosita ko'rsatkichi sifatida ishlatiladi: 200 cm3 suvda ularning miqdori bo'lmasligi kerak.»"
+    },
+    {
+      "q": "Lyamblia sistalari va gelmint tuxumlari suvning qaysi hajmida aniqlanadi?",
+      "c": "25 dm3 suvda",
+      "w": [
+        "300 cm3 suvda",
+        "200 cm3 suvda",
+        "1 dm3 suvda"
+      ],
+      "x": "«Mikrobiologik ko'rsatkichlardan tashqari suvda ichakning patogen sodda jonivorlari, ya'ni lyamblia sistalari, dizenteriya amyobalari va balantidiylar sistalari, hamda gelmint tuxumlari va lichinkalari bo'lmasligi kerak. Ular 25 dm3 suvda aniqlanadi.»"
+    },
+    {
+      "q": "Qisqartirilgan sifat nazorati qaysi ko'rsatkichlarni o'z ichiga oladi?",
+      "c": "Umumiy mikroblar soni va koli-indeks hamda oddiy fizik-kimyoviy ko'rsatkichlar",
+      "w": [
+        "Kimyoviy, parazitologik va virusologik tekshiruvlar",
+        "Lyamblia sistalari va gelmint tuxumlari bo'yicha tekshiruvlar",
+        "Kolifaglar va esherixiyalar bo'yicha takroriy namunalar"
+      ],
+      "x": "«Qisqartirilgan sifat nazorati asosiy bakteriologik ko'rsatkichlarni, ya'ni umumiy mikroblar soni va koli-indeksni, organoleptik ko'rsatkichlarni va oddiy fizik-kimyoviy ko'rsatkichlarni o'z ichiga oladi.»"
+    }
+  ],
+  "083": [
+    {
+      "q": "Tibbiyot muassasalarida B sinf chiqindilari qanday chiqindilar hisoblanadi?",
+      "c": "Epidemiya jihatidan xavfli chiqindilar",
+      "w": [
+        "Toksik kimyoviy chiqindilar, ya'ni G sinf",
+        "O'ta xavfli chiqindilar, ya'ni V sinf",
+        "Radioaktiv chiqindilar, ya'ni D sinf"
+      ],
+      "x": "«A sinf, ya'ni xavfsiz umumiy chiqindilar; B sinf, ya'ni epidemiya jihatidan xavfli chiqindilar; V sinf, ya'ni o'ta xavfli chiqindilar; G sinf, ya'ni toksik kimyoviy chiqindilar; D sinf, ya'ni radioaktiv chiqindilar.»"
+    },
+    {
+      "q": "Chiqindi saqlash joyining poli qanday bo'lishi kerak?",
+      "c": "Namlik o'tkazmaydigan, qattiq qoplamali va drenaj tizimiga ega",
+      "w": [
+        "Germetik qoplama yoki plitka bilan qoplangan",
+        "Suv va kimyoviy ta'sirga chidamli oqava tizimiga ega",
+        "Konteyner tagi maydonidan har tomondan kengroq"
+      ],
+      "x": "«Chiqindi saqlash joyining poli namlik o'tkazmaydigan, qattiq qoplamali va yaxshi drenaj tizimiga ega, tozalash va dezinfeksiya qilish oson bo'lishi kerak.»"
+    },
+    {
+      "q": "Chiqindi saqlash joylari qaysi joylardan uzoqda joylashtiriladi?",
+      "c": "Oziq-ovqat do'konlari va ovqat tayyorlanadigan joylardan",
+      "w": [
+        "Davolash binolari va ovqat pishiriladigan blokdan",
+        "Tozalash anjomlari saqlanadigan xonalardan",
+        "Oqar suvli rakovina va sovun joylaridan"
+      ],
+      "x": "«Bu joylar oziq-ovqat do'konlari va ovqat tayyorlanadigan joylardan uzoqda joylashtiriladi.»"
+    },
+    {
+      "q": "Chiqindi saqlash joyi muntazam qanchalik tez-tez tozalanishi talab etiladi?",
+      "c": "Haftasiga kamida bir marta",
+      "w": [
+        "Oyiga kamida bir marta",
+        "Har bir smenada bir marta",
+        "Yiliga kamida ikki marta"
+      ],
+      "x": "«Tozalash anjomlari, himoya kiyimi va axlat xaltalari yoki idishlari saqlash joyiga yaqin turishi, joy esa muntazam, haftasiga kamida bir marta, tozalanishi talab etiladi.»"
+    },
+    {
+      "q": "Oziq-ovqat chiqindilari qancha muddatdan ko'p saqlansa, sovutgich yoki muzlatgichga joylanadi?",
+      "c": "Yozda 24 soatdan, qishda 48 soatdan ko'p saqlansa",
+      "w": [
+        "Yozda 48 soatdan, qishda 24 soatdan ko'p saqlansa",
+        "Yozda 8 soatdan, qishda 24 soatdan ko'p saqlansa",
+        "Yozda 24 soatdan, qishda 8 soatdan ko'p saqlansa"
+      ],
+      "x": "«Oziq-ovqat chiqindilari va B sinf chiqindilari yozda 24 soatdan, qishda 48 soatdan ko'p saqlansa, sovutgich yoki muzlatgichga joylanadi.»"
+    },
+    {
+      "q": "Chiqindi to'planadigan maydoncha davolash binolaridan kamida qancha uzoqda joylashtiriladi?",
+      "c": "25 metr uzoqlikda",
+      "w": [
+        "100 metr uzoqlikda",
+        "20 metr uzoqlikda",
+        "1,5 metr uzoqlikda"
+      ],
+      "x": "«Chiqindi to'planadigan maydoncha xo'jalik hududida, davolash binolaridan kamida 25 metr va ovqat pishiriladigan blokdan 100 metr uzoqda joylashtiriladi, qattiq qoplamaga ega bo'lishi kerak.»"
+    },
+    {
+      "q": "G sinf kimyoviy chiqindilarini saqlash joyi qanday bo'lishi kerak?",
+      "c": "Yopiq, boshqa chiqindilar saqlanadigan joydan alohida xona",
+      "w": [
+        "Bakteritsid nurlatgichli zararsizlantirish xonasi",
+        "Qattiq qoplamali va atrofi o'ralgan maydoncha",
+        "Yuqumli moddalar belgisi qo'yilgan xona"
+      ],
+      "x": "«G sinf kimyoviy chiqindilarini saqlash joyi yopiq, boshqa chiqindilar saqlanadigan joydan alohida xona bo'lishi kerak.»"
+    },
+    {
+      "q": "B va V sinf chiqindilari saqlanadigan xona yoki binoga nima qo'yiladi?",
+      "c": "Yuqumli moddalarning xalqaro belgisi",
+      "w": [
+        "Tozalash turi yozilgan belgi",
+        "Chiqindi sinfi rangidagi paket belgisi",
+        "Muassasa rahbari tasdiqlagan sxema belgisi"
+      ],
+      "x": "«Ajratilgan xona yoki binoga yuqumli moddalarning xalqaro belgisi qo'yiladi.»"
+    },
+    {
+      "q": "Maktab xo'jalik zonasida chiqindi yig'ish maydonchasi binodan kamida qancha uzoqlikda tashkil etiladi?",
+      "c": "20 metr uzoqlikda",
+      "w": [
+        "25 metr uzoqlikda",
+        "100 metr uzoqlikda",
+        "1,5 metr uzoqlikda"
+      ],
+      "x": "«Maktab xo'jalik zonasida chiqindi yig'ish maydonchasi binodan kamida 20 metr uzoqlikda tashkil etiladi, qattiq qoplamali maydonchaga zich yopiladigan qopqoqli konteynerlar o'rnatiladi, maydoncha konteyner asosidan har tomonga 1,0 metr katta bo'ladi.»"
+    },
+    {
+      "q": "Zararsizlantirish samaradorligini mikrobiologik nazorat qilish qanchalik tez-tez o'tkaziladi?",
+      "c": "Yiliga kamida bir marta",
+      "w": [
+        "Oyiga kamida ikki marta",
+        "Haftasiga kamida bir marta",
+        "Ish smenasi davomida bir marta"
+      ],
+      "x": "«Laboratoriya-asbob tekshiruvlari ham o'tkaziladi: zararsizlantirish samaradorligini mikrobiologik nazorat qilish yiliga kamida bir marta, mikroiqlim ko'rsatkichlarini o'lchash yiliga kamida bir marta amalga oshiriladi.»"
+    }
+  ],
+  "084": [
+    {
+      "q": "7 yoshdan katta bolalar va kattalar uchun yuqumsiz kasalliklar palatasida bitta o'ringa qancha maydon ajratiladi?",
+      "c": "7 kvadrat metr",
+      "w": [
+        "12 kvadrat metr",
+        "8 kvadrat metr",
+        "9 kvadrat metr"
+      ],
+      "x": "«7 yoshdan katta bolalar hamda kattalar uchun yuqumsiz kasalliklar palatasida bitta o'ringa 7 kvadrat metr maydon ajratiladi.»"
+    },
+    {
+      "q": "7 yoshga to'lmagan bolalar uchun yuqumsiz kasalliklar palatasida, onalar uchun navbatchi joysiz, qancha maydon hisoblanadi?",
+      "c": "6 kvadrat metr",
+      "w": [
+        "5 kvadrat metr",
+        "10 kvadrat metr",
+        "13 kvadrat metr"
+      ],
+      "x": "«7 yoshga to'lmagan bolalar uchun yuqumsiz kasalliklar palatasida, onalar uchun navbatchi joysiz, 6 kvadrat metr hisoblanadi.»"
+    },
+    {
+      "q": "Onalar bola yonida tunu kun bo'ladigan palatalarda bitta o'ringa qancha maydon ajratiladi?",
+      "c": "12 kvadrat metr",
+      "w": [
+        "22 kvadrat metr",
+        "14 kvadrat metr",
+        "4 kvadrat metr"
+      ],
+      "x": "«Onalar bola yonida kunduzi bo'ladigan palatalarda bitta o'ringa 8, onalar tunu kun bo'ladigan palatalarda 12 kvadrat metr ajratiladi.»"
+    },
+    {
+      "q": "Intensiv terapiya va operatsiyadan keyingi palatalarda maydon qanday hisoblanadi?",
+      "c": "Dastlabki o'rin uchun 14, har bir qo'shimcha uchun 12 kvadrat metr",
+      "w": [
+        "Bir o'rinli palata uchun 9, bir o'rinli boks uchun 22 kvadrat metr",
+        "Kattalar uchun 9, onalar kunduzi bor bolalar uchun 10 kvadrat metr",
+        "Kattalar uchun 9, onalar tunu kun bor bolalar uchun 13 kvadrat metr"
+      ],
+      "x": "«Intensiv terapiya palatalari va operatsiyadan keyingi palatalar uchun 14+12 kvadrat metr hisobi qo'llanadi: dastlabki o'rin 14, har bir qo'shimcha o'rin uchun 12 kvadrat metr.»"
+    },
+    {
+      "q": "Kattalar uchun neyroxirurgiya, kuyish va radiologik palatalarda maydon qanday hisoblanadi?",
+      "c": "Birinchi o'rin uchun 12, har bir qo'shimcha uchun 9 kvadrat metr",
+      "w": [
+        "Dastlabki o'rin uchun 9, har bir qo'shimcha uchun 7 kvadrat metr",
+        "Har bir o'rin uchun 9 kvadrat metr, qo'shimcha o'rin uchun 12",
+        "Bir o'rinli boks uchun 22 kvadrat metr"
+      ],
+      "x": "«Kattalar uchun neyroxirurgiya, kuyish va radiologik palatalarda 12+9, ya'ni birinchi o'rin uchun 12 va har bir qo'shimcha o'rin uchun 9 kvadrat metr ajratiladi.»"
+    },
+    {
+      "q": "Yangi tug'ilgan chaqaloqlar izolyatorida bitta karavotga va bitta kuvezga qancha maydon ajratiladi?",
+      "c": "Bitta karavotga 5, bitta kuvezga 6 kvadrat metr",
+      "w": [
+        "Kuvezga 5, karavotga 6 kvadrat metr",
+        "Bitta kuvezga 12, bitta karavotga 9 kvadrat metr",
+        "Kuvezga 4, karavotga 5 kvadrat metr"
+      ],
+      "x": "«Yangi tug'ilgan chaqaloqlar izolyatorida bitta karavotga 5, bitta kuvezga 6 kvadrat metr, kunduzgi stasionar palatalarida kattalar uchun 5, bolalar uchun 4 kvadrat metr belgilangan.»"
+    },
+    {
+      "q": "Bir yoshgacha bolalar palatalarida maydon qanday hisoblanadi?",
+      "c": "Dastlabki koyka uchun 9, har bir qo'shimcha koyka uchun 3 kvadrat metr",
+      "w": [
+        "Har bir koyka uchun 5 kvadrat metr",
+        "Birinchi koyka uchun 12, qo'shimcha koyka uchun 9 kvadrat metr",
+        "Barcha koykalar uchun 6 kvadrat metr"
+      ],
+      "x": "«Bir yoshgacha bolalar, shu jumladan yangi tug'ilgan chaqaloqlar, palatalarida va ularning intensiv terapiya palatalarida 9+3 kvadrat metr, ya'ni dastlabki koyka uchun 9, har bir qo'shimcha koyka uchun 3 kvadrat metr hisoblanadi.»"
+    },
+    {
+      "q": "Asosiy xonalar balandligi poldan shiftgacha kamida qancha bo'lishi kerak?",
+      "c": "2,7 metr",
+      "w": [
+        "3,0 metr",
+        "2,0 metr",
+        "2,4 metr"
+      ],
+      "x": "«Asosiy xonalar balandligi poldan shiftgacha kamida 2,7 metr, operatsiya bloklarida 3,0 metr bo'ladi.»"
+    },
+    {
+      "q": "Davolash-profilaktika muassasalarida nima taqiqlanadi?",
+      "c": "Loyiha me'yoridan ortiq bemor o'rinlari tashkil etish va bemorlarni yo'laklarda joylashtirish",
+      "w": [
+        "Yuqumli kasalliklar bilan kasallangan bolalar uchun boks va boksli palatalar ajratish",
+        "Palatalarda chig'anoq va unitaz bilan jihozlangan sanuzellar loyihalash",
+        "Operatsiya bloklarida balandligi 3,0 metr bo'lgan xonalar qurish"
+      ],
+      "x": "«Davolash-profilaktika muassasalarida loyiha me'yoridan ortiq bemor o'rinlari tashkil etish, shuningdek bemorlarni yo'laklarda va moslashtirilgan boshqa xonalarda joylashtirish taqiqlanadi.»"
+    },
+    {
+      "q": "Sanitariya tekshiruvida palataning bitta o'ringa nisbatan maydoni qanday hisoblanadi?",
+      "c": "Palata maydoni undagi karavotlar soniga bo'linadi",
+      "w": [
+        "Palata maydoni koridor kengligiga ko'paytiriladi",
+        "Palata maydoni shift balandligiga bo'linadi",
+        "Palata maydoni sanuzellar soniga qo'shiladi"
+      ],
+      "x": "«Tekshiruvda har bir palataning haqiqiy maydoni o'lchanadi, bu o'ringa nisbatan hisoblanadi, ya'ni palata maydoni undagi karavotlar soniga bo'linadi va natija bemor profiliga mos me'yor bilan solishtiriladi.»"
+    }
+  ],
+  "085": [
+    {
+      "q": "Ish beruvchi xodimlar tibbiy ko'rigini qachon tashkil etishi shart?",
+      "c": "Mehnat shartnomasi tuzilayotganda",
+      "w": [
+        "Har yili hududiy markaz bilan kelishilgan holda",
+        "Xodim ish joyini o'zgartirgandan keyin",
+        "Ishdan chetlatilgan xodim davolangandan keyin"
+      ],
+      "x": "«Ish beruvchi ularni mehnat shartnomasi tuzilayotganda tashkil etishi shart.»"
+    },
+    {
+      "q": "Davriy tibbiy ko'rik qachon o'tkaziladi?",
+      "c": "Ish davomida belgilangan muddatlarda",
+      "w": [
+        "Ishga qabul qilishda",
+        "Har yil 1-dekabrgacha kontingent aniqlanganda",
+        "Xodim ishdan chetlatilganda"
+      ],
+      "x": "«Dastlabki ko'rik ishga qabul qilishda, davriy ko'rik esa ish davomida belgilangan muddatlarda o'tkaziladi.»"
+    },
+    {
+      "q": "Tibbiy komissiya raisi qanday vrach bo'lishi lozim?",
+      "c": "Profpatologiya yoki kasb kasalliklari bo'yicha tayyorgarlikdan o'tgan vrach",
+      "w": [
+        "Yuqumli yoki parazitar kasallik tashxisini aniqlaydigan vrach-infeksionist",
+        "Yashash joyidagi psixik kasalliklar bo'yicha vrach-psixiatr",
+        "Hududiy markaz bilan ko'rik kalendar rejasini tuzuvchi vrach"
+      ],
+      "x": "«Komissiya raisi profpatologiya yoki kasb kasalliklari bo'yicha tayyorgarlikdan o'tgan vrach bo'lishi lozim.»"
+    },
+    {
+      "q": "Dermatovenerolog ko'rigi davriy ko'rikda qachon o'tkaziladi?",
+      "c": "Vrach-terapevtning ko'rsatmasi bo'lsagina",
+      "w": [
+        "Barcha xodimlar uchun majburiy bo'lsa",
+        "Yuqumli kasallik tashxisi aniqlansa",
+        "Yashash joyidagi psixiatr tomonidan"
+      ],
+      "x": "«Dermatovenerolog ko'rigi dastlabki ko'rikda majburiy, davriy ko'rikda esa vrach-terapevtning ko'rsatmasi bo'lsagina o'tkaziladi.»"
+    },
+    {
+      "q": "Ayollar yilda kamida necha marta akusher-ginekolog ko'rigidan o'tishi kerak?",
+      "c": "Yilda kamida bir marta",
+      "w": [
+        "Yilda kamida ikki marta",
+        "Yilda kamida uch marta",
+        "Har oyda kamida bir marta"
+      ],
+      "x": "«Ayollar yilda kamida bir marta akusher-ginekolog ko'rigidan o'tishi kerak.»"
+    },
+    {
+      "q": "Somatik profildagi statsionarlarning tibbiy xodimlari qanchalik tez-tez ko'rikdan o'tadi?",
+      "c": "Yiliga bir marta",
+      "w": [
+        "Yiliga uch marta",
+        "Har oyda bir marta",
+        "Har 3 oyda bir marta"
+      ],
+      "x": "«Somatik profildagi statsionarlarning tibbiy xodimlari yiliga bir marta terapevt, dermatovenerolog, ginekolog va stomatolog ko'rigidan o'tadi.»"
+    },
+    {
+      "q": "Jarrohlik profilidagi statsionarlar xodimlari qaysi mutaxassislar ko'rigidan o'tadi?",
+      "c": "Ginekolog, terapevt, stomatolog va otolaringolog",
+      "w": [
+        "Terapevt, infeksionist, dermatovenerolog va ginekolog",
+        "Terapevt, dermatovenerolog va stomatolog hamda najas tahlili",
+        "Nevropatolog, oftalmolog, psixiatr va jarroh"
+      ],
+      "x": "«Jarrohlik profilidagi statsionarlar, jarrohlik, travmatologik va bog'lash kabinetlari xodimlari, stomatologlar va markaziy zararsizlantirish bo'linmalari xodimlari yiliga ikki marta ginekolog, terapevt, stomatolog va otolaringolog ko'rigidan o'tadi.»"
+    },
+    {
+      "q": "Oshxona va oziq-ovqat bilan band xodimlar yiliga necha marta ko'rikdan o'tadi?",
+      "c": "Yiliga ikki marta",
+      "w": [
+        "Yiliga bir marta",
+        "Yiliga uch marta",
+        "Har oyda ikki marta"
+      ],
+      "x": "«yiliga ikki marta terapevt, dermatovenerolog, ginekolog ko'rigidan o'tadi»"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri xodimni ishdan chetlatadigan holat hisoblanadi?",
+      "c": "O'pka tuberkulyozining yuqumli shakllari",
+      "w": [
+        "Ayollarning yillik ginekolog ko'rigi",
+        "Dermatovenerolog ko'rigidan o'tish",
+        "Psixik kasalliklar bo'yicha tekshiruv"
+      ],
+      "x": "«Xodimlarni ishdan chetlatadigan holatlar sifatida qorin tifi, paratiflar, dizenteriya, salmonellyoz, gelmintozlar, yuqumli davrdagi sifilis, lepra bilan kasallangan va bakteriya tashuvchilar, terining yuqumli kasalliklari, o'pka tuberkulyozining yuqumli shakllari, gonoreya, yiringli kasalliklar»"
+    },
+    {
+      "q": "Xodim ish joyini o'zgartirsa, ambulator tibbiy karta qaerga topshiriladi?",
+      "c": "Yangi muassasaga topshiriladi",
+      "w": [
+        "Hududiy markazga yuboriladi",
+        "Kasaba uyushmasiga yuboriladi",
+        "Ko'rikni o'tkazgan muassasada qoladi"
+      ],
+      "x": "«Xodim ish joyini o'zgartirsa, karta yangi muassasaga topshiriladi.»"
+    }
+  ]
+}

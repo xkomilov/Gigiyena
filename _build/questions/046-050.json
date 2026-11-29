@@ -1,0 +1,512 @@
+{
+  "046": [
+    {
+      "q": "Simob bug'ini uzoq muddat nafas yo'llari orqali qabul qilish natijasida qaysi kasallik rivojlanadi?",
+      "c": "merkurializm, ya'ni surunkali simob zaharlanishi",
+      "w": [
+        "Minamata kasalligi, ya'ni metilsimobdan zaharlanish",
+        "simobli eretizm, ya'ni asab-ruhiy buzilishlar majmuasi",
+        "simobli stomatit, ya'ni tish milklarining shishishi"
+      ],
+      "x": "«merkurializm, ya'ni surunkali simob zaharlanishi, rivojlanadi»"
+    },
+    {
+      "q": "Simob asosan qaysi yo'l orqali organizmga kiradi?",
+      "c": "simob bug'ining nafas yo'llari orqali kirishi",
+      "w": [
+        "simobning ovqat hazm qilish yo'li orqali kirishi",
+        "simobning teri orqali ishqalanishi",
+        "simob tuzlarining siydik orqali kirishi"
+      ],
+      "x": "«Zaharlanish asosan simob bug'ining nafas yo'llari orqali kirishidan kelib chiqadi, chunki u uchuvchan.»"
+    },
+    {
+      "q": "Siydikda qancha simob aniqlansa, zaharlanishning dastlabki belgilari haqida gapirish mumkin?",
+      "c": "0,01 mg/l dan ortiq simob",
+      "w": [
+        "0,05 mg/l dan ortiq simob",
+        "0,7 mg/l dan ortiq simob",
+        "0,005 mg/l dan ortiq simob"
+      ],
+      "x": "«Siydikda 0,01 mg/l dan ortiq simob aniqlansa, zaharlanishning dastlabki belgilari haqida gapirish mumkin.»"
+    },
+    {
+      "q": "Merkurializmda tremor dastlab qayerda paydo bo'ladi?",
+      "c": "barmoqlarda, keyin butun qo'lga tarqaladi",
+      "w": [
+        "qovoqlarda, keyin butun qo'lga tarqaladi",
+        "milkda, keyin butun og'iz bo'shlig'iga tarqaladi",
+        "barmoqlarda, keyin butun yurak-qon tomir tizimiga tarqaladi"
+      ],
+      "x": "«Tremor dastlab barmoqlarda paydo bo'lib, keyin butun qo'lga tarqaladi»"
+    },
+    {
+      "q": "Simobli stomatit qanday belgilar bilan kechadi?",
+      "c": "og'riq, so'lak ajralishi ko'payishi va tish milklarining shishishi bilan kechadi",
+      "w": [
+        "tremor, qo'l yozuvining o'zgarishi va uyqu buzilishi bilan kechadi",
+        "limfotsitoz, monotsitoz va EKG o'zgarishlari bilan kechadi",
+        "qalqonsimon bez funksiyasi va hayz sikllari buzilishi bilan kechadi"
+      ],
+      "x": "«Simobli stomatit og'riq, so'lak ajralishi ko'payishi va tish milklarining shishishi bilan kechadi.»"
+    },
+    {
+      "q": "Simob qaysi a'zolarda to'planib, depo hosil qiladi?",
+      "c": "jigar, buyrak, o'pka, ichak va miya to'qimalarida",
+      "w": [
+        "qalqonsimon bez, jinsiy tizim va teri to'qimalarida",
+        "og'iz bo'shlig'i va tish milklarida",
+        "nerv hujayralari va qon tomir tizimida"
+      ],
+      "x": "«U jigar, buyrak, o'pka, ichak va miya to'qimalarida to'planib, depo hosil qiladi»"
+    },
+    {
+      "q": "Qaysi tahlil bir martalik namunadan ishonchliroq hisoblanadi?",
+      "c": "sutkalik siydik tahlili",
+      "w": [
+        "bir martalik qon tahlili",
+        "soch tahlili",
+        "bir martalik siydik tahlili"
+      ],
+      "x": "«Sutkalik siydik tahlili bir martalik namunadan ishonchliroq.»"
+    },
+    {
+      "q": "Simob bilan ishlaydigan sexlar binoning qayerida joylashishi lozim?",
+      "c": "binoning birinchi qavatida",
+      "w": [
+        "binoning birinchi qavatidan yuqorida",
+        "binoning birinchi qavatidan tashqarida",
+        "binoning birinchi qavatida emas"
+      ],
+      "x": "«simob bilan ishlaydigan sexlar binoning birinchi qavatida joylashishi»"
+    },
+    {
+      "q": "Mahalliy so'ruvchi shkaflarda havo tezligi qanday bo'lishi lozim?",
+      "c": "kamida sekundiga 1,5 metr",
+      "w": [
+        "kamida sekundiga 0,7 metr",
+        "kamida sekundiga 42 metr",
+        "kamida sekundiga 3 metr"
+      ],
+      "x": "«mahalliy so'ruvchi shkaflarda havo tezligi kamida sekundiga 1,5 metr bo'lishi lozim»"
+    },
+    {
+      "q": "Ish joyi havosida simob konsentratsiyasi qancha qiymatdan oshmasligi nazorat qilinadi?",
+      "c": "bir martalik namunada 0,01 mg/m3 va o'rtacha smenada 0,005 mg/m3",
+      "w": [
+        "bir martalik namunada 0,005 mg/m3 va o'rtacha smenada 0,01 mg/m3",
+        "bir martalik namunada 0,05 mg/m3 va o'rtacha smenada 0,01 mg/m3",
+        "bir martalik namunada 0,01 mg/m3 va o'rtacha smenada 0,7 mg/m3"
+      ],
+      "x": "«Ish joyi havosida simob konsentratsiyasi bir martalik namunada 0,01 mg/m3 va o'rtacha smenada 0,005 mg/m3 dan oshmasligi nazorat qilinadi.»"
+    }
+  ],
+  "047": [
+    {
+      "q": "Material kumulyatsiya nima?",
+      "c": "moddaning o'zi organizmda to'planishi",
+      "w": [
+        "ta'sir oqibatining to'planishi",
+        "modda organizmdan to'liq chiqarilishi",
+        "moddaning ta'siri bir martalik o'lchanishi"
+      ],
+      "x": "«moddaning o'zi to'planishi material kumulyatsiya, ta'sir oqibatining to'planishi esa funksional kumulyatsiya deyiladi»"
+    },
+    {
+      "q": "Kumulyatsiya koeffitsiyenti 1 dan kam bo'lsa, modda qanday kumulyatsiyaga ega hisoblanadi?",
+      "c": "o'ta kumulyatsiya",
+      "w": [
+        "kam kumulyatsiya",
+        "o'rtacha kumulyatsiya",
+        "yuqori kumulyatsiya"
+      ],
+      "x": "«u 1 dan kam bo'lsa o'ta, 1 dan 3 gacha yuqori, 3 dan 5 gacha o'rtacha, 5 dan ortiq bo'lsa kam kumulyatsiya hisoblanadi»"
+    },
+    {
+      "q": "Kattalarda so'rilgan qo'rg'oshinning qancha qismi suyak va tishlarda joylashadi?",
+      "c": "taxminan 94 foizi",
+      "w": [
+        "taxminan 5 foizi",
+        "taxminan 3 foizi",
+        "taxminan 1 foizi"
+      ],
+      "x": "«Kattalarda so'rilgan qo'rg'oshinning taxminan 94 foizi suyak va tishlarda joylashadi.»"
+    },
+    {
+      "q": "Depodagi qo'rg'oshin qanday holatlarda qonga qaytib, ta'sirini kuchaytiradi?",
+      "c": "spirtli ichimliklar iste'mol qilganda, ochlikda",
+      "w": [
+        "ovqatlanish va chekish ish xonasida taqiqlanganda",
+        "kumulyatsiya koeffitsiyenti 5 dan ortiq bo'lganda",
+        "siydikda simob miqdori ortganda"
+      ],
+      "x": "«Depodagi qo'rg'oshin spirtli ichimliklar iste'mol qilganda, ochlikda, o'ta charchaganda va ayrim infeksiyalarda qonga qaytib, ta'sirini kuchaytiradi.»"
+    },
+    {
+      "q": "Marganesning depolari qaysi a'zolar hisoblanadi?",
+      "c": "jigar, buyrak, suyak, qalqonsimon bez va buyrak usti bezlari",
+      "w": [
+        "suyak, miya, jigar va mushaklar",
+        "jigar, buyrak, o'pka, ichak va miya to'qimalari",
+        "asab to'qimasi va parenximatoz organlar"
+      ],
+      "x": "«Uning depolari jigar, buyrak, suyak, qalqonsimon bez va buyrak usti bezlaridir.»"
+    },
+    {
+      "q": "Marganes bilan ishlovchilar tibbiy ko'rikdan qancha oraliqda o'tadi?",
+      "c": "olti oydan ikki yilgacha oraliqda",
+      "w": [
+        "ikki yildan olti yilgacha oraliqda",
+        "olti oydan o'n ikki yilgacha oraliqda",
+        "bir oydan olti oygacha oraliqda"
+      ],
+      "x": "«marganes bilan ishlovchilar tibbiy ko'rikdan olti oydan ikki yilgacha oraliqda o'tadi»"
+    },
+    {
+      "q": "Tetraetil qo'rg'oshin nima maqsadda ishlatiladi?",
+      "c": "benzinga antidetonator sifatida qo'shiladi",
+      "w": [
+        "oziq zanjiriga ozuqa sifatida qo'shiladi",
+        "pestitsidlarga kumulyativ qo'shimcha sifatida qo'shiladi",
+        "kumulyatsiya koeffitsiyentini kamaytirish sifatida qo'shiladi"
+      ],
+      "x": "«Tetraetil qo'rg'oshin qo'rg'oshinning organik birikmasi bo'lib, benzinga antidetonator sifatida qo'shiladi.»"
+    },
+    {
+      "q": "Tetraetil qo'rg'oshin qaysi xavflilik sinfiga kiradi?",
+      "c": "birinchi xavflilik sinfiga kiradi",
+      "w": [
+        "ikkinchi xavflilik sinfiga kiradi",
+        "uchinchi xavflilik sinfiga kiradi",
+        "to'rtinchi xavflilik sinfiga kiradi"
+      ],
+      "x": "«Tetraetil qo'rg'oshin birinchi xavflilik sinfiga kiradi»"
+    },
+    {
+      "q": "Qo'rg'oshin uchun smena bo'yicha o'rtacha ruxsat etilgan daraja qancha?",
+      "c": "o'rtacha ruxsat etilgan daraja 0,05 mg/m3",
+      "w": [
+        "o'rtacha ruxsat etilgan daraja 0,01 mg/m3",
+        "o'rtacha ruxsat etilgan daraja 0,005 mg/m3",
+        "o'rtacha ruxsat etilgan daraja 1,5 mg/m3"
+      ],
+      "x": "«Qo'rg'oshin uchun smena bo'yicha o'rtacha ruxsat etilgan daraja 0,05 mg/m3»"
+    },
+    {
+      "q": "Kumulyativ moddalar bilan kimlar ishlamaydi?",
+      "c": "ayollar va o'smirlar",
+      "w": [
+        "ish stajiga ega ishchilar",
+        "dastlabki ko'rikdan o'tgan ishchilar",
+        "davriy ko'rikdan o'tgan ishchilar"
+      ],
+      "x": "«Ayollar va o'smirlar bunday moddalar bilan ishlamaydi.»"
+    }
+  ],
+  "048": [
+    {
+      "q": "Kasb kasalliklari va zaharlanishlarni tekshirishda qaysi hujjat asosiy va majburiy hisoblanadi?",
+      "c": "362/u shaklidagi kasb kasalliklari tekshiruv qaydnomasi",
+      "w": [
+        "058/u shaklidagi kasb kasalliklari xabarnomasi",
+        "363/u shaklidagi kasb kasalliklari jurnali",
+        "152/u shaklidagi kasb kasalliklari kartasi"
+      ],
+      "x": "«Bunday asosiy hujjat 362/u shaklidagi kasb kasalliklari (zaharlanishlari) tekshiruv qaydnomasidir.»"
+    },
+    {
+      "q": "O'tkir holatlarda tekshiruv qaysi hujjat olingandan keyin boshlanadi?",
+      "c": "058/u shaklidagi shoshilinch xabarnoma",
+      "w": [
+        "151/u shaklidagi surunkali xabarnoma",
+        "361/u shaklidagi xabarnomalar qayd daftari",
+        "362/u shaklidagi qaydnoma"
+      ],
+      "x": "«O'tkir holatlarda tekshiruv 058/u shaklidagi shoshilinch xabarnoma olingandan keyin»"
+    },
+    {
+      "q": "Tekshiruv qaydnomasi necha nusxada tuziladi?",
+      "c": "to'rt nusxada",
+      "w": [
+        "ikki nusxada",
+        "olti nusxada",
+        "bir nusxada"
+      ],
+      "x": "«Qaydnoma to'rt nusxada tuziladi»"
+    },
+    {
+      "q": "Qaydnomaning 16-bandida nima ko'rsatiladi?",
+      "c": "kasallikni keltirib chiqargan sabablarni yo'qotish choralari",
+      "w": [
+        "kasallik tashxisi va ish qobiliyati yo'qotilgan kunlar",
+        "zararli omillar turi va ularning o'lchangan darajalari",
+        "bemorning kasbi, ish staji va ish jarayoni"
+      ],
+      "x": "«Qaydnomaning 16-bandida kasallikni keltirib chiqargan sabablarni yo'qotish va ularning takrorlanishini oldini olish choralari ko'rsatiladi.»"
+    },
+    {
+      "q": "Sanitariya-gigiyenik tavsifnomani kim va qanday asosda tuzadi?",
+      "c": "mehnat gigiyenasi vrachi o'lchash va laboratoriya natijalari asosida",
+      "w": [
+        "korxona ma'muriyati vakillari xabarnoma va hisobot asosida",
+        "kasaba uyushmasi vakillari qaydnoma va tekshiruv natijalari asosida",
+        "markazdagi xodim jurnal yozuvlari va xabarnoma asosida"
+      ],
+      "x": "«Uni mehnat gigiyenasi vrachi o'lchash va laboratoriya natijalari asosida tuzadi.»"
+    },
+    {
+      "q": "Sanitariya-gigiyenik tavsifnoma bo'lmasa nima bo'ladi?",
+      "c": "kasb kasalligi tashxisi asoslanmagan hisoblanadi",
+      "w": [
+        "xabarnoma bekor qilingan hisoblanadi",
+        "qaydnoma komissiyasiz tuzilgan hisoblanadi",
+        "hisobga olish jurnali yuritilmagan hisoblanadi"
+      ],
+      "x": "«U bo'lmasa kasb kasalligi tashxisi asoslanmagan hisoblanadi»"
+    },
+    {
+      "q": "Markazlarda har bir yangi kasallik qaysi hujjatga yoziladi?",
+      "c": "363/u shaklidagi kasb kasalliklarini hisobga olish jurnaliga",
+      "w": [
+        "152/u shaklidagi kasb kasalliklarini hisobga olish kartasiga",
+        "361/u shaklidagi qayd daftariga",
+        "151/u shaklidagi xabarnomaga"
+      ],
+      "x": "«har bir yangi kasallik 363/u shaklidagi kasb kasalliklarini hisobga olish jurnaliga yoziladi»"
+    },
+    {
+      "q": "152/u shaklidagi kasb kasalliklarini hisobga olish kartasi qanday maqsadda ishlatiladi?",
+      "c": "elektron hisoblash mashinasi uchun mo'ljallangan",
+      "w": [
+        "tergov organlariga topshirish uchun mo'ljallangan",
+        "ish joyini sanitariya-gigiyenik tavsiflash uchun mo'ljallangan",
+        "sabablarni yo'qotish choralarini belgilash uchun mo'ljallangan"
+      ],
+      "x": "«Karta elektron hisoblash mashinasi uchun mo'ljallangan va tahlil uchun asos bo'ladi.»"
+    },
+    {
+      "q": "Ishchi ish qobiliyatini butunlay yo'qotsa yoki o'lim yuz bersa, hujjatlar kimga topshiriladi?",
+      "c": "tergov organlariga topshiriladi",
+      "w": [
+        "yuqori turuvchi markazga topshiriladi",
+        "kasaba uyushmasiga topshiriladi",
+        "korxona ma'muriyatiga topshiriladi"
+      ],
+      "x": "«Agar kasallik natijasida ishchi ish qobiliyatini butunlay yo'qotsa yoki o'lim yuz bersa, hujjatlar tergov organlariga topshiriladi.»"
+    },
+    {
+      "q": "Markaz xabarnomani qaysi daftarga yozadi?",
+      "c": "361/u shaklidagi qayd daftariga",
+      "w": [
+        "363/u shaklidagi hisobga olish jurnaliga",
+        "152/u shaklidagi hisobga olish kartasiga",
+        "058/u shaklidagi shoshilinch xabarnomaga"
+      ],
+      "x": "«Markaz xabarnomani 361/u shaklidagi shoshilinch xabarnomalar qayd daftariga yozadi»"
+    }
+  ],
+  "049": [
+    {
+      "q": "Sarkoidozda ko'krak qafasi rentgenogrammasi bo'yicha o'pka jarayoni nechta bosqichga bo'linadi?",
+      "c": "4 bosqich",
+      "w": [
+        "3 bosqich",
+        "2 bosqich",
+        "6 bosqich"
+      ],
+      "x": "«Ko'krak qafasi rentgenogrammasi bo'yicha o'pka jarayoni to'rt bosqichga bo'linadi.»"
+    },
+    {
+      "q": "Sarkoidozning birinchi bosqichida rentgenda nima kuzatiladi?",
+      "c": "ikki tomonlama ildiz limfa tugunlari kattalashgan, o'pka to'qimasi o'zgarmagan",
+      "w": [
+        "limfa tugunlari kattalashuviga o'pka infiltratlari qo'shiladi",
+        "o'pka to'qimasi chandiqlanib, fibroz rivojlanadi",
+        "o'pka infiltratlari bo'ladi, limfa tugunlari kattalashuvi qoladi"
+      ],
+      "x": "«Birinchi bosqichda ikki tomonlama ildiz limfa tugunlari kattalashgan, o'pka to'qimasi o'zgarmagan.»"
+    },
+    {
+      "q": "Sarkoidozning uchinchi bosqichida rentgenda nima kuzatiladi?",
+      "c": "o'pka infiltratlari bo'ladi, limfa tugunlari kattalashuvi esa kuzatilmaydi",
+      "w": [
+        "ildiz limfa tugunlari kattalashuvi yagona o'zgarish bo'ladi",
+        "o'pka to'qimasida fibroz rivojlanadi",
+        "limfa tugunlari bilan birga infiltratlar paydo bo'ladi"
+      ],
+      "x": "«Uchinchi bosqichda o'pka infiltratlari bo'ladi, limfa tugunlari kattalashuvi esa kuzatilmaydi.»"
+    },
+    {
+      "q": "Sarkoidozning to'rtinchi bosqichi nima bilan tavsiflanadi?",
+      "c": "o'pka fibrozi va o'pka tuzilishi buzilishi",
+      "w": [
+        "limfa tugunlari kattalashuvi va o'pka infiltratlari",
+        "ikki tomonlama ildiz limfa tugunlarining kattalashuvi",
+        "qaytalanish va o'lim ko'rsatkichining ortishi"
+      ],
+      "x": "«To'rtinchi bosqich o'pka fibrozi bilan tavsiflanadi va o'pka tuzilishi buziladi.»"
+    },
+    {
+      "q": "Sarkoidozda o'pka shikastlanishi bemorlarning qancha qismida uchraydi?",
+      "c": "kamida 90 foiz bemorda",
+      "w": [
+        "taxminan 25 foiz bemorda",
+        "70 foiz bemorda",
+        "14-38 foiz bemorda"
+      ],
+      "x": "«O'pka shikastlanishi kamida 90 foiz bemorda uchraydi.»"
+    },
+    {
+      "q": "Lyofgren sindromi qanday belgilar bilan kechadi?",
+      "c": "eritema nodozum, ildiz limfa tugunlari kattalashuvi va bo'g'im og'rig'i",
+      "w": [
+        "uveoparotid isitma, yuz nervi falaji va yurakda aritmiya",
+        "yurakda o'tkazuvchanlik buzilishlari, aritmiya va yuz nervi falaji",
+        "holsizlik, quruq yo'tal, nafas qisilishi va teri toshmalari"
+      ],
+      "x": "«Lyofgren sindromi eritema nodozum, ikki tomonlama ildiz limfa tugunlari kattalashuvi va bo'g'im og'rig'i bilan kechadi»"
+    },
+    {
+      "q": "Sarkoidozda prognoz bosqichlarga qarab qanday o'zgaradi?",
+      "c": "birinchi bosqichda eng yaxshi, to'rtinchi bosqichda eng yomon",
+      "w": [
+        "birinchi bosqichda eng yomon, to'rtinchi bosqichda eng yaxshi",
+        "ikkinchi bosqichda eng yaxshi, uchinchi bosqichda eng yomon",
+        "uchinchi bosqichda eng yaxshi, ikkinchi bosqichda eng yomon"
+      ],
+      "x": "«Prognoz birinchi bosqichda eng yaxshi, to'rtinchi bosqichda eng yomon.»"
+    },
+    {
+      "q": "Sarkoidozda jarayon sezilarli bo'lsa, qaysi dori qo'llanadi?",
+      "c": "glyukokortikoid prednizolon qo'llanadi",
+      "w": [
+        "steroidni tejash uchun metotreksat qo'llanadi",
+        "yallig'lanishga qarshi vositalar qo'llanadi",
+        "xlorokin yoki azatioprin qo'llanadi"
+      ],
+      "x": "«jarayon sezilarli bo'lsa glyukokortikoid prednizolon qo'llanadi»"
+    },
+    {
+      "q": "Pnevmokoniozdan farqli ravishda sarkoidozda nima yo'q?",
+      "c": "chang bilan aloqa staji bilan bog'liqlik",
+      "w": [
+        "rentgenda tugunchali o'zgarishlar",
+        "nekrozsiz granulyomalar",
+        "o'pka infiltratlari"
+      ],
+      "x": "«Pnevmokoniozlarda rentgenologik bosqichlar chang bilan aloqa staji bilan bog'liq, sarkoidozda esa bunday bog'liqlik yo'q.»"
+    },
+    {
+      "q": "Berilliy changi o'pkada qanday kasallik chaqirishi mumkin?",
+      "c": "sarkoidozga o'xshash granulyomatoz kasallik",
+      "w": [
+        "pnevmokonioz, ya'ni chang bilan aloqa stajiga bog'liq kasallik",
+        "uveoparotid isitma, ya'ni Xeerfordt sindromi",
+        "Lyofgren sindromi, ya'ni eritema nodozum bilan kasallik"
+      ],
+      "x": "«masalan berilliy changi, o'pkada sarkoidozga o'xshash granulyomatoz kasallikni, ya'ni berilliozni, chaqirishi mumkin»"
+    }
+  ],
+  "050": [
+    {
+      "q": "Faoliyatni to'xtatib turish va taqiqlash to'g'risidagi qarorni kimlar chiqaradi?",
+      "c": "Bosh davlat sanitariya vrachi va uning o'rinbosarlari",
+      "w": [
+        "oddiy sanitariya vrachi yoki vrach yordamchisi",
+        "tekshiruv komissiyasi a'zolari va korxona rahbari",
+        "korxona rahbari va sanitariya xodimlari"
+      ],
+      "x": "«Faoliyatni to'xtatib turish va taqiqlash to'g'risidagi qarorni O'zbekiston Respublikasining Bosh davlat sanitariya vrachi, viloyat, Toshkent shahar, tuman va shahar bosh davlat sanitariya vrachlari, ularning o'rinbosarlari va qonunda nazarda tutilgan tarkibiy bo'linma rahbarlari chiqaradi.»"
+    },
+    {
+      "q": "Faoliyatni to'xtatib turishning birinchi asosi nima?",
+      "c": "sanitariya qoidalari, normalari va gigiyena normativlari buzilishi",
+      "w": [
+        "favqulodda vaziyat, epidemiya yoki boshqa haqiqiy xavf",
+        "ishchilar orasida o'tkir zaharlanish holatlari ko'p uchrashi",
+        "ichimlik suvi sifati xavf tug'dirishi"
+      ],
+      "x": "«Birinchi asos sanitariya qoidalari, normalari va gigiyena normativlari buzilishi»"
+    },
+    {
+      "q": "Favqulodda vaziyat, epidemiya yoki haqiqiy xavf bo'lganda tadbirkorlik faoliyati qancha muddatga cheklanishi mumkin?",
+      "c": "o'n ish kunidan ko'p bo'lmagan muddatga",
+      "w": [
+        "ikki ish kunidan ko'p bo'lmagan muddatga",
+        "o'n ikki soatdan ko'p bo'lmagan muddatga",
+        "buzilish bartaraf etilgunga qadar bo'lgan muddatga"
+      ],
+      "x": "«tadbirkorlik subyektlari faoliyati o'n ish kunidan ko'p bo'lmagan muddatga cheklanishi, to'xtatib turilishi va taqiqlanishi mumkin»"
+    },
+    {
+      "q": "O'tkir kasb kasalligi yoki zaharlanish yuz berganda shifokor shoshilinch xabarnomani qancha vaqt ichida yuboradi?",
+      "c": "12 soat ichida",
+      "w": [
+        "o'n ish kuni ichida",
+        "ikki soat ichida",
+        "12 soat ichida yozma"
+      ],
+      "x": "«shifokor 12 soat ichida davlat sanitariya-epidemiologiya nazorati markaziga shoshilinch xabarnoma yuboradi»"
+    },
+    {
+      "q": "Ikki va undan ortiq kishi shikastlansa yoki zaharlanish o'limga olib kelsa, xabar qanday beriladi?",
+      "c": "darhol telefon orqali xabar beriladi",
+      "w": [
+        "12 soat ichida yozma xabar beriladi",
+        "tekshiruv qaydnomasi orqali xabar beriladi",
+        "o'n ish kunidan keyin xabar beriladi"
+      ],
+      "x": "«Ikki va undan ortiq kishi shikastlansa, zaharlanish o'limga olib kelsa, darhol telefon orqali xabar beriladi.»"
+    },
+    {
+      "q": "Faoliyatni to'xtatish qarori oxirgi chora bo'lib, undan avval nimalar beriladi?",
+      "c": "ko'rsatma, bayonnoma va tuzatish muddati",
+      "w": [
+        "dalolatnoma, jarima va qayta tekshiruv",
+        "bayonnoma, ruxsat va qayta tekshiruv",
+        "namuna, laboratoriya o'lchovi va ruxsat"
+      ],
+      "x": "«avval ko'rsatma, bayonnoma va tuzatish muddati beriladi»"
+    },
+    {
+      "q": "Faoliyatni to'xtatish qarori kimga topshiriladi?",
+      "c": "korxona rahbariga topshiriladi",
+      "w": [
+        "yuqori turuvchi organga topshiriladi",
+        "sudga topshiriladi",
+        "davlat sanitariya markaziga topshiriladi"
+      ],
+      "x": "«Qaror korxona rahbariga topshiriladi va nusxasi saqlanadi.»"
+    },
+    {
+      "q": "Faoliyat tiklanishi uchun korxona nima qiladi?",
+      "c": "kamchiliklarni bartaraf etgani to'g'risida xabar beradi",
+      "w": [
+        "qaror nusxasini yuqori turuvchi organga topshiradi",
+        "yangi tekshiruv komissiyasini tuzadi",
+        "qarordan sudga shikoyat qiladi"
+      ],
+      "x": "«Faoliyat tiklanishi uchun korxona kamchiliklarni bartaraf etgani to'g'risida xabar beradi»"
+    },
+    {
+      "q": "Ma'muriy javobgarlik choralariga nimalar kiradi?",
+      "c": "bayonnoma va jarima",
+      "w": [
+        "ko'rsatma va dalolatnoma",
+        "taqiqlash va to'xtatib turish",
+        "namuna olish va o'lchov"
+      ],
+      "x": "«Faoliyatni to'xtatish ma'muriy javobgarlik choralaridan, ya'ni bayonnoma va jarimadan, alohida»"
+    },
+    {
+      "q": "Davlat sanitariya nazorati organlarining qarorlari ustidan kimga shikoyat qilish mumkin?",
+      "c": "yuqori turuvchi organga, mansabdor shaxsga yoki sudga",
+      "w": [
+        "tekshiruv komissiyasiga yoki korxona rahbariga",
+        "tergov organlariga yoki bosh vrachga",
+        "tekshiruv komissiyasiga yoki mas'ul shaxsga"
+      ],
+      "x": "«yuqori turuvchi organga, mansabdor shaxsga yoki sudga belgilangan tartibda shikoyat qilish mumkin»"
+    }
+  ]
+}

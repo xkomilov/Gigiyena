@@ -1,0 +1,512 @@
+{
+  "041": [
+    {
+      "q": "Fosfororganik birikmalar bilan zaharlanishda asosiy antidot qaysi va uni kim yuboradi?",
+      "c": "Atropin, uni tibbiy xodim yuboradi",
+      "w": [
+        "Diazepam, uni tibbiy xodim yuboradi",
+        "Novshadil spirti, uni tibbiy xodim yuboradi",
+        "Faollashtirilgan ko'mir, uni tibbiy xodim yuboradi"
+      ],
+      "x": "«Fosfororganik birikmalar bilan zaharlanishda asosiy antidot atropin hisoblanadi va uni tibbiy xodim yuboradi.»"
+    },
+    {
+      "q": "Zaharlanish belgilari dastlabki soatlarda qancha vaqt ichida paydo bo'ladi?",
+      "c": "odatda 12 soat ichida",
+      "w": [
+        "ish kuni tugagandan keyin",
+        "bir necha kun ichida",
+        "yarim soat ichida"
+      ],
+      "x": "«Zaharlanish belgilari dastlabki soatlarda, odatda 12 soat ichida paydo bo'ladi»"
+    },
+    {
+      "q": "Zahar og'iz orqali tushganda me'da yuvish qachon bajariladi?",
+      "c": "bemor hushi joyida bo'lgandagina",
+      "w": [
+        "bemor nafas olishi susayganda",
+        "qorachiqlar torayganda",
+        "talvasa boshlanganda"
+      ],
+      "x": "«Bu chora bemor hushi joyida bo'lgandagina bajariladi.»"
+    },
+    {
+      "q": "Eritma kiyimga tushganda zaharning teri orqali shimilishini to'xtatuvchi eng muhim dastlabki chora qaysi?",
+      "c": "kiyim yechiladi va badan iliq suvda sovun bilan yuviladi",
+      "w": [
+        "og'iz toza suv bilan chayiladi va me'da yuviladi",
+        "ko'z suv yoki bor kislotasi eritmasi bilan yuviladi",
+        "bemor shamolga teskari tomondagi toza havoga yotqiziladi"
+      ],
+      "x": "«kiyim yechiladi va badan iliq suvda sovun bilan yuviladi»"
+    },
+    {
+      "q": "Zahar ko'zga tushganda ko'zlar nima bilan yuviladi?",
+      "c": "suv, 2 foizli ichimlik sodasi yoki bor kislotasi eritmasi",
+      "w": [
+        "och-pushti kaliy permanganat eritmasi yoki iliq suv",
+        "kuchsiz ishqor eritmasi yoki sovun eritmasi",
+        "kanakunjut moyi yoki surgi tuz eritmasi"
+      ],
+      "x": "«ko'zlar suv, 2 foizli ichimlik sodasi yoki bor kislotasi eritmasi bilan yaxshilab yuviladi»"
+    },
+    {
+      "q": "Nafas to'xtab qolganda birinchi navbatda nima qilinadi?",
+      "c": "darhol sun'iy nafas oldirishga kirishiladi",
+      "w": [
+        "novshadil spirti hidlatiladi",
+        "bemor yarim o'tirgan holatda kuzatiladi",
+        "kislorod va tomir ichiga suyuqlik beriladi"
+      ],
+      "x": "«Nafas to'xtab qolsa, darhol sun'iy nafas oldirishga kirishiladi»"
+    },
+    {
+      "q": "Yurak massaji qanday chastota va chuqurlikda bajariladi?",
+      "c": "daqiqasiga 60-70 marta 3-5 sm chuqurlikda",
+      "w": [
+        "daqiqasiga 3-5 marta 60-70 sm chuqurlikda",
+        "daqiqasiga 60-70 marta 12 sm chuqurlikda",
+        "daqiqasiga 24-96 marta 3-5 sm chuqurlikda"
+      ],
+      "x": "«daqiqasiga 60-70 marta 3-5 sm chuqurlikda bosadi»"
+    },
+    {
+      "q": "Talvasada bemorni ushlab turish yoki majburan harakatsiz qilishga urinish nimaga olib kelishi mumkin?",
+      "c": "bemorga jarohat yetkazishi mumkin",
+      "w": [
+        "nafas yo'liga qusuq tushishi mumkin",
+        "qorachiqlarning torayishi kuzatilishi mumkin",
+        "yurak urishi doimiy kuzatilishi mumkin"
+      ],
+      "x": "«Talvasada bemorni ushlab turish yoki majburan harakatsiz qilishga urinish jarohat yetkazishi mumkin.»"
+    },
+    {
+      "q": "Nafas yo'llari orqali zaharlanishda nafas susayganda nima hidlatiladi?",
+      "c": "novshadil spirti",
+      "w": [
+        "kaliy permanganat eritmasi",
+        "kanakunjut moyi",
+        "bor kislotasi eritmasi"
+      ],
+      "x": "«Nafas susayganda novshadil spirti hidlatiladi.»"
+    },
+    {
+      "q": "Kechikkan polinevropatiya qachon paydo bo'lishi mumkin?",
+      "c": "taxminan ikki haftadan keyin",
+      "w": [
+        "24-96 soatdan keyin",
+        "bir necha kundan keyin",
+        "birinchi soatlarda"
+      ],
+      "x": "«kechikkan polinevropatiya esa taxminan ikki haftadan keyin paydo bo'lishi mumkin»"
+    }
+  ],
+  "042": [
+    {
+      "q": "Mehnat gigiyenasi vrachi ishlovchilar salomatligini asosan qaysi ko'rsatkich orqali baholaydi?",
+      "c": "kasallanish ko'rsatkichi orqali",
+      "w": [
+        "demografik ko'rsatkichlar orqali",
+        "nogironlik ko'rsatkichlari orqali",
+        "jismoniy rivojlanish ko'rsatkichlari orqali"
+      ],
+      "x": "«Biroq mehnat gigiyenasi vrachi ishlovchilar salomatligini asosan kasallanish ko'rsatkichi orqali baholaydi»"
+    },
+    {
+      "q": "Kasallanishni o'rganish uchun ma'lumotlar qaysi uchta manbadan olinadi?",
+      "c": "tibbiy yordamga murojaat sabablari, tibbiy ko'riklar natijalari va o'lim sabablari",
+      "w": [
+        "shaxsiy hisob varaqalari, tibbiy ko'riklar natijalari va o'lim sabablari",
+        "tibbiy yordamga murojaat sabablari, hisobot va shaxsiy hisob varaqalari",
+        "tibbiy ko'riklar natijalari, kasallik varaqasi va ishsizlik kunlari"
+      ],
+      "x": "«Kasallanishni o'rganish uchun ma'lumotlar uchta manbadan olinadi: tibbiy yordamga murojaat sabablari, tibbiy ko'riklar natijalari va o'lim sabablari.»"
+    },
+    {
+      "q": "Sex, uchastka, kasb, yosh va jins bo'yicha kasallanishni o'rganish uchun vrach ma'lumotni qayerdan oladi?",
+      "c": "har bir ishlovchining shaxsiy hisobga olish varaqasidan",
+      "w": [
+        "vaqtincha mehnatga layoqatsizlik hisobotidan",
+        "tuman fuqarolik holatini hisobga olish bo'limlaridan",
+        "davriy tibbiy ko'riklarning yakunlovchi qaydnomasidan"
+      ],
+      "x": "«vrach ma'lumotni tibbiy muassasada har bir ishlovchining shaxsiy hisobga olish varaqasidan oladi»"
+    },
+    {
+      "q": "Hisobotdan statistika organlari, kasaba uyushmalari va tibbiy muassasalar ham foydalangani uchun u qanday hujjat hisoblanadi?",
+      "c": "tarmoqlararo hujjat",
+      "w": [
+        "yakunlovchi qaydnoma",
+        "shaxsiy hisobga olish varaqasi",
+        "kasallik varaqasi"
+      ],
+      "x": "«shu sababli u tarmoqlararo hujjat hisoblanadi»"
+    },
+    {
+      "q": "Umumiy ko'rik, ya'ni dispanserizatsiya, kimlar uchun o'tkaziladi?",
+      "c": "jamoadagi barcha xodimlar",
+      "w": [
+        "zararli sharoitda ishga olinuvchilar",
+        "faqat xavfli sharoitda ishlovchilar",
+        "tor mutaxassislar ko'rigidan o'tuvchilar"
+      ],
+      "x": "«Umumiy ko'rik, ya'ni dispanserizatsiya, jamoadagi barcha xodimlar uchun o'tkaziladi»"
+    },
+    {
+      "q": "Davriy ko'rik nimani aniqlash maqsadida o'tkaziladi?",
+      "c": "dinamik kuzatuv va kasb kasalligining dastlabki belgilarini aniqlash",
+      "w": [
+        "ishga qabul qilish mumkinligini va tibbiy ko'rik natijalarini aniqlash",
+        "kasallik guruhlari bo'yicha holatlar va ishsizlik kunlarini aniqlash",
+        "ishlovchilar soni va ayollar ulushini absolyut ko'rinishda aniqlash"
+      ],
+      "x": "«davriy ko'rik dinamik kuzatuv va kasb kasalligining dastlabki belgilarini aniqlash uchun»"
+    },
+    {
+      "q": "Butunjahon sog'liqni saqlash tashkiloti ta'rifiga ko'ra salomatlik nima?",
+      "c": "to'liq jismoniy, ruhiy va ijtimoiy barkamollik",
+      "w": [
+        "faqat kasallik yoki jismoniy nuqson yo'qligi",
+        "demografik, kasallanish va nogironlik ko'rsatkichlari majmuasi",
+        "ish qobiliyatini yo'qotmagan holat"
+      ],
+      "x": "«to'liq jismoniy, ruhiy va ijtimoiy barkamollik»"
+    },
+    {
+      "q": "O'lim sabablari to'g'risidagi ma'lumot ko'p hollarda nima sababdan yetarli emas?",
+      "c": "chunki har bir korxonada o'lim holatlari kam",
+      "w": [
+        "chunki har bir korxonada ishlovchilar soni kam",
+        "chunki ish qobiliyati yo'qotilmagan holatlar ko'p",
+        "chunki tashxis ko'p hollarda qo'yilmaydi"
+      ],
+      "x": "«Biroq har bir korxonada o'lim holatlari kam bo'lgani uchun u ko'p hollarda yetarli emas.»"
+    },
+    {
+      "q": "Ish qobiliyatini yo'qotmagan holda tibbiy yordamga murojaatlar ko'payishi nimani bildiradi?",
+      "c": "zararli omillar borligini bildiradi",
+      "w": [
+        "o'lim holatlari ko'payganini bildiradi",
+        "tashxis qo'yilganini bildiradi",
+        "kasallik varaqasi berilganini bildiradi"
+      ],
+      "x": "«lekin bunday murojaatlar ko'payishi zararli omillar borligini bildiradi»"
+    },
+    {
+      "q": "Kasallanishga ta'sir etuvchi biologik omillarga nimalar kiradi?",
+      "c": "yosh, jins, antropometrik va fiziometrik ko'rsatkichlar",
+      "w": [
+        "oilaviy ahvol, yashash sharoiti va tibbiy yordamga murojaat",
+        "omil turi, uning miqdori, ta'sir vaqti va ish staji",
+        "ish og'irligi, zo'riqishi, ish kunining davomiyligi va dam olish tartibi"
+      ],
+      "x": "«Biologik omillarga yosh, jins, antropometrik va fiziometrik ko'rsatkichlar, ichki a'zolar holati, tibbiy-ijtimoiy omillarga oilaviy ahvol va yashash sharoiti kiradi.»"
+    }
+  ],
+  "043": [
+    {
+      "q": "Infraqizil nurlanish ta'sirida ko'zda qaysi kasallik rivojlanadi?",
+      "c": "katarakta, ya'ni ko'z gavharining xiralashishi",
+      "w": [
+        "fotokeratit, ya'ni shox parda yallig'lanishi",
+        "keratit, ya'ni ko'z shox pardasi yallig'lanishi",
+        "elektroofthalmiya, ya'ni elektr payvandlash kasalligi"
+      ],
+      "x": "«Infraqizil nurlanish ta'sirida ko'zda eng xarakterli kasallik kataraktadir, ya'ni ko'z gavharining xiralashishi.»"
+    },
+    {
+      "q": "Infraqizil nurlanishning to'lqin uzunligi qancha?",
+      "c": "760 nm dan 1 mm gacha",
+      "w": [
+        "760 nm dan 1500 nm gacha",
+        "1500 nm dan 4000 nm gacha",
+        "1 mm dan 4000 nm gacha"
+      ],
+      "x": "«to'lqin uzunligi 760 nm dan 1 mm gacha bo'lgan elektromagnit to'lqinlardir»"
+    },
+    {
+      "q": "Infraqizil nurlanish nima sababdan ko'z gavharini shikastlaydi?",
+      "c": "qon tomirlariga ega emas va hosil bo'lgan issiqlikni yaxshi tarqata olmaydi",
+      "w": [
+        "qon tomirlariga ega va hosil bo'lgan issiqlikni yaxshi tarqatadi",
+        "nurlanishni yutmaydi va hosil bo'lgan issiqlikni yaxshi tarqatadi",
+        "qon bilan ortiqcha ta'minlanadi va hosil bo'lgan issiqlikni yo'qotadi"
+      ],
+      "x": "«Gavhar qon tomirlariga ega emas va hosil bo'lgan issiqlikni yaxshi tarqata olmaydi»"
+    },
+    {
+      "q": "Gavharning xiralashishi avval qaysi ko'zdan boshlanadi?",
+      "c": "nurlanish manbaiga yaqinroq ko'zdan",
+      "w": [
+        "nurlanishga uchramagan ko'zdan",
+        "manba bilan aloqa qilmagan ko'zdan",
+        "ko'rishi pasaygan ko'zdan"
+      ],
+      "x": "«Gavharning xiralashishi avval nurlanish manbaiga yaqinroq ko'zdan boshlanadi.»"
+    },
+    {
+      "q": "Ultrabinafsha nurlanish ko'zda qanday o'tkir shikastlanish keltirib chiqaradi?",
+      "c": "shox parda va kon'yunktiva yallig'lanishi",
+      "w": [
+        "gavharning xiralashishi",
+        "yurak-qon tomir tizimining zo'riqishi",
+        "teri va ko'z jarohatlari"
+      ],
+      "x": "«Ultrabinafsha nurlanish, aksincha, o'tkir fotokeratit, ya'ni shox parda va kon'yunktivaning yallig'lanishi, keltirib chiqaradi»"
+    },
+    {
+      "q": "Issiqlik nurlanishi qaysi qiymatdan oshsa, sharoit zararli va xavfli hisoblanadi?",
+      "c": "1000 Vt/m2 dan oshsa",
+      "w": [
+        "760 Vt/m2 dan oshsa",
+        "1500 Vt/m2 dan oshsa",
+        "4000 Vt/m2 dan oshsa"
+      ],
+      "x": "«Issiqlik nurlanishi 1000 Vt/m2 dan oshsa, sharoit zararli va xavfli hisoblanadi.»"
+    },
+    {
+      "q": "Ishchida katarakta aniqlansa, birinchi navbatda nima qilinadi?",
+      "c": "ishchi nurlanishdan uzoqlashtiriladi",
+      "w": [
+        "ish joyi ekranlanadi va izolyatsiyalanadi",
+        "ishchi suv-tuz rejimiga o'tkaziladi",
+        "ishchining ish vaqti cheklanadi"
+      ],
+      "x": "«Katarakta aniqlansa, ishchi nurlanishdan uzoqlashtiriladi»"
+    },
+    {
+      "q": "Kataraktaning dastlabki bosqichida ko'rish qanday bo'ladi?",
+      "c": "ko'rish deyarli o'zgarmaydi",
+      "w": [
+        "ko'rish keskin pasayadi",
+        "ko'z oldida xira dog' paydo bo'ladi",
+        "ko'z og'rig'i va yosh oqishi boshlanadi"
+      ],
+      "x": "«Kataraktaning dastlabki bosqichida ko'rish deyarli o'zgarmaydi»"
+    },
+    {
+      "q": "Infraqizil nurlanishdan ko'zni himoya qiluvchi shaxsiy himoya vositalari qaysilar?",
+      "c": "maxsus ko'zoynak va yuz himoyasi",
+      "w": [
+        "issiqlik manbalarini ekranlash va izolyatsiyalash",
+        "ishchi o'rnini manbadan uzoqlashtirish",
+        "issiq sexlarda suv-tuz rejimini tashkil etish"
+      ],
+      "x": "«shaxsiy himoya vositalari, ya'ni maxsus ko'zoynak va yuz himoyasi, qo'llanadi»"
+    },
+    {
+      "q": "Qaysi nurlanishlar ham ko'zda katarakta chaqiradi?",
+      "c": "ionlovchi nurlanish va yuqori chastotali elektromagnit maydonlar",
+      "w": [
+        "ultrabinafsha nurlanish va lazer nurlanishi",
+        "elektr payvandlash nurlanishi va ultrabinafsha nurlar",
+        "lazer nurlanishi va issiq sexlardagi ekranlash"
+      ],
+      "x": "«Ionlovchi nurlanish va yuqori chastotali elektromagnit maydonlar ham ko'zda katarakta chaqiradi.»"
+    }
+  ],
+  "044": [
+    {
+      "q": "Fibrogen aerozollar nima?",
+      "c": "o'pka to'qimasida biriktiruvchi to'qima hosil bo'lishiga sabab bo'ladigan chang",
+      "w": [
+        "organizmdan chiqib ketadigan yaxshi eruvchan chang",
+        "teriga ta'sir qilib fotosensibilizatsiya hosil qiladigan chang",
+        "nafas yo'llarini qo'zg'atadigan va ionlovchi chang"
+      ],
+      "x": "«Fibrogen aerozollar nafas yo'llariga tushib, o'pka to'qimasida biriktiruvchi to'qima, ya'ni fibroz, hosil bo'lishiga sabab bo'ladigan chang va aerozollardir.»"
+    },
+    {
+      "q": "Chang tarkibidagi erkin kremniy dioksidi (kvars) qaysi kasallikka sabab bo'ladi?",
+      "c": "silikozga sabab bo'ladi",
+      "w": [
+        "silikatozni keltirib chiqaradi",
+        "asbestozni keltirib chiqaradi",
+        "pnevmokoniozga olib keladi"
+      ],
+      "x": "«Kvars, ya'ni erkin kremniy, eng xavfli hisoblanadi va silikozga sabab bo'ladi.»"
+    },
+    {
+      "q": "Nafas yo'llariga kirish bo'yicha respirabel fraksiya o'lchami qancha?",
+      "c": "5 mkm",
+      "w": [
+        "1-2 mkm",
+        "1-5 mkm",
+        "10 mkm"
+      ],
+      "x": "«Nafas yo'llariga kirish bo'yicha respirabel fraksiya 5 mkm, fibrogenlik bo'yicha esa 1-2 mkm hisoblanadi.»"
+    },
+    {
+      "q": "Chang yuklamasi nima?",
+      "c": "chang konsentratsiyasi va ta'sir davomiyligining ko'paytmasi",
+      "w": [
+        "chang konsentratsiyasi va zarracha o'lchamining ko'paytmasi",
+        "erkin kremniy miqdori va ish staji yig'indisi",
+        "zarracha dispersligi va eruvchanligi yig'indisi"
+      ],
+      "x": "«Xavf havodagi chang konsentratsiyasi va ta'sir davomiyligiga bog'liq. Ularning ko'paytmasi, ya'ni chang yuklamasi, o'pkada to'plangan chang miqdorini belgilaydi.»"
+    },
+    {
+      "q": "Fibrogen aerozollar uchun yaxshi eruvchanlik nega foydali hisoblanadi?",
+      "c": "yaxshi eriydigan changlar organizmdan chiqib ketadi",
+      "w": [
+        "yaxshi eriydigan changlar o'pkada to'planib qoladi",
+        "yaxshi eriydigan changlar alveolalarga chuqurroq kiradi",
+        "yaxshi eriydigan changlar fibroblastlarni faollashtiradi"
+      ],
+      "x": "«chunki yaxshi eriydigan qand, kraxmal va ayrim tuzlar organizmdan tez chiqib ketadi»"
+    },
+    {
+      "q": "Fibrogen changlarning umumiy yig'indisi qancha qiymatdan oshmasligi kerak?",
+      "c": "10 mg/m3 dan oshmasligi kerak",
+      "w": [
+        "5 mg/m3 dan oshmasligi kerak",
+        "30 mg/m3 dan oshmasligi kerak",
+        "1-2 mg/m3 dan oshmasligi kerak"
+      ],
+      "x": "«ularning umumiy yig'indisi 10 mg/m3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Nazorat davriyligi xavflilik sinfiga bog'liq bo'lib, birinchi sinfda qancha?",
+      "c": "kamida 10 kunda bir marta",
+      "w": [
+        "oyda bir marta",
+        "chorakda bir marta",
+        "kamida 5 kunda bir marta"
+      ],
+      "x": "«birinchi sinfda kamida 10 kunda bir marta»"
+    },
+    {
+      "q": "Chang zarrasi o'pka to'qimasiga tushgan joyda dastlab nima rivojlanadi?",
+      "c": "kataral bronxit va bronxospazm",
+      "w": [
+        "tugunchali yoki diffuz fibroz",
+        "kollagen tolalari hosil bo'lishi",
+        "o'pkaning nafas yuzasi kamayishi"
+      ],
+      "x": "«dastlab kataral bronxit va bronxospazm rivojlanadi»"
+    },
+    {
+      "q": "Texnologik choralar chang kasalliklarining oldini olishda nimani amalga oshiradi?",
+      "c": "changni hosil bo'lish manbaida kamaytiradi",
+      "w": [
+        "ventilyatsiya va changni tutib olishni o'z ichiga oladi",
+        "dastlabki va davriy ko'riklarni o'tkazadi",
+        "nafas gimnastikasi va ishqorli ingalyatsiyalarni qamrab oladi"
+      ],
+      "x": "«Texnologik choralar eng samarali bo'lib, changni hosil bo'lish manbaida kamaytiradi»"
+    },
+    {
+      "q": "Chang tarkibida erkin kremniyning ulushi yuqori bo'lsa, nima bo'ladi?",
+      "c": "fibrogen ta'sir shuncha kuchli bo'ladi",
+      "w": [
+        "fibrogen ta'sir shuncha kuchsiz bo'ladi",
+        "zarrachalar shuncha kam cho'kadi",
+        "chang shuncha yaxshi eriydi"
+      ],
+      "x": "«Chang tarkibida erkin kremniyning ulushi qancha yuqori bo'lsa, fibrogen ta'sir shuncha kuchli bo'ladi.»"
+    }
+  ],
+  "045": [
+    {
+      "q": "Fibrogen changga eng ta'sirchan a'zo qaysi?",
+      "c": "o'pka, ya'ni alveolalar va interstitsial to'qima",
+      "w": [
+        "teri va uning yog' qatlami",
+        "ko'z shilliq pardasi",
+        "yuqori nafas yo'llari shilliq pardasi"
+      ],
+      "x": "«Fibrogen changga eng ta'sirchan a'zo o'pka hisoblanadi, chunki chang nafas yo'llari orqali kirib, avvalo o'pka to'qimasiga, ya'ni alveolalar va interstitsial to'qimaga, joylashadi»"
+    },
+    {
+      "q": "Chang zarrasi fagotsitoz qilinib, fibroblastlar kollagen tolalari hosil qilgan jarayon nima deb ataladi?",
+      "c": "pnevmokonioz deb ataladi",
+      "w": [
+        "silikoz deb ataladi",
+        "koniotuberkulyoz deb ataladi",
+        "o'pka yuragi deb ataladi"
+      ],
+      "x": "«Bu jarayon pnevmokonioz deb ataladi.»"
+    },
+    {
+      "q": "Fibrogen ta'sir qaysi zarralarda eng kuchli bo'ladi?",
+      "c": "1-2 mkm zarralarda",
+      "w": [
+        "yirik zarralarda",
+        "5 mkm dan yirik zarralarda",
+        "yuqori nafas yo'llarida ushlanadigan zarralarda"
+      ],
+      "x": "«fibrogen ta'sir esa 1-2 mkm zarralarda eng kuchli»"
+    },
+    {
+      "q": "Yirik zarralar nafas yo'llarining qaysi qismida ushlanib qoladi?",
+      "c": "yuqori nafas yo'llarida",
+      "w": [
+        "o'pka alveolalarining nozik devorida",
+        "o'pka to'qimasi va interstitsial to'qimada",
+        "bronxlar va traxeya shilliq qavatida"
+      ],
+      "x": "«yirik zarralar yuqori nafas yo'llarida, mayda zarralar esa alveolalarda»"
+    },
+    {
+      "q": "Kichik qon aylanish doirasida bosim ortib, nima hosil bo'ladi?",
+      "c": "o'pka yuragi",
+      "w": [
+        "o'pka saratoni",
+        "bronxial astma",
+        "revmatoid artrit"
+      ],
+      "x": "«kichik qon aylanish doirasida bosim ortib, o'pka yuragi hosil bo'ladi»"
+    },
+    {
+      "q": "Changli bronxitlar so'nggi yillarda qaysi kasalliklarga nisbatan ko'proq uchraydi?",
+      "c": "pnevmokoniozlardan ko'ra ko'proq uchraydi",
+      "w": [
+        "silikozdan ko'ra ko'proq uchraydi",
+        "dermatozlardan ko'ra ko'proq uchraydi",
+        "emfizemadan ko'ra ko'proq uchraydi"
+      ],
+      "x": "«ular so'nggi yillarda pnevmokoniozlardan ko'ra ko'proq uchraydi»"
+    },
+    {
+      "q": "Chang ta'sirida ko'z shilliq pardasida qanday kasalliklar rivojlanadi?",
+      "c": "konyunktivit va keratit",
+      "w": [
+        "piodermiya va follikulit",
+        "dermatozlar va husnbuzarlar",
+        "gipertrofik va atrofik yallig'lanish"
+      ],
+      "x": "«Chang ko'z shilliq pardasiga ta'sir qilib, konyunktivit va keratitga olib keladi»"
+    },
+    {
+      "q": "Silikozda qaysi birikma ayniqsa tez-tez uchraydi?",
+      "c": "sil bilan birikma, koniotuberkulyoz",
+      "w": [
+        "o'pka saratoni bilan birikma",
+        "bronxial astma bilan birikma",
+        "revmatoid artrit bilan birikma"
+      ],
+      "x": "«Silikozda sil bilan birikma, koniotuberkulyoz, ayniqsa tez-tez uchraydi.»"
+    },
+    {
+      "q": "Qaysi changlar o'pka va bronx o'smalariga, ya'ni saratonga, sabab bo'lishi mumkin?",
+      "c": "asbest, nikel, berilliy, xrom va uran changlari",
+      "w": [
+        "tal'k, ohak, kalsiy karbid va mishyak changlari",
+        "trinitrotoluol, ohak va plastmassa changlari",
+        "toksik changlar, ya'ni jigar va qon tizimiga ta'sir qiluvchilar"
+      ],
+      "x": "«asbest, nikel, berilliy, xrom va uran changlari o'pka va bronx o'smalariga, ya'ni saratonga, sabab bo'lishi mumkin»"
+    },
+    {
+      "q": "Chang bilan aloqa tugagandan keyin ham fibroz rivojlanishda davom etishi nimani ko'rsatadi?",
+      "c": "o'pka to'qimasidagi o'zgarishning qaytmasligini",
+      "w": [
+        "yuqori nafas yo'llarining himoya funksiyasi saqlanishini",
+        "teri kasalliklarining kamayishini",
+        "yuqori nafas yo'llari himoyasi kuchayishini"
+      ],
+      "x": "«Bu o'pka to'qimasidagi o'zgarishning qaytmasligini ko'rsatadi.»"
+    }
+  ]
+}
