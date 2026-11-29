@@ -1,0 +1,308 @@
+{
+ "148": [
+  {
+   "q": "Har bir bolaning jismoniy rivojlanishini muntazam va yakka tartibda kuzatish qanday usul deyiladi?",
+   "c": "Shaxsiy (individual) uslub",
+   "w": [
+    "Generalizatsiyalashgan usul",
+    "Sigmal og'ish usuli",
+    "Sentil usuli"
+   ],
+   "x": "«Har bir bolaning jismoniy rivojlanishini muntazam va yakka tartibda kuzatish shaxsiy (individual) uslub deb ataladi»"
+  },
+  {
+   "q": "Jismoniy rivojlanishni qisqa muddat ichida yoppasiga aniqlash usuli qanday ataladi?",
+   "c": "Generalizatsiyalashgan usul",
+   "w": [
+    "Shaxsiy (individual) uslub",
+    "Regressiya shkalasi usuli",
+    "Kompleks baho berish usuli"
+   ],
+   "x": "«bolalar va o'smirlar jismoniy rivojlanishini qisqa muddat ichida yoppasiga aniqlash ham mumkin: olingan ma'lumotlardan yoshi, jinsi va millatiga qarab statistika usulida o'rtacha ko'rsatkichlar (me'yorlar) hisoblanadi, bu generalizatsiyalashgan usul deyiladi»"
+  },
+  {
+   "q": "Fiziometrik funksional ko'rsatkichlarga qaysilar kiradi?",
+   "c": "O'pkaning hayotiy sig'imi, qo'l va bel mushaklarining kuchi",
+   "w": [
+    "Bo'y uzunligi, vazn va ko'krak qafasi kengligi",
+    "Qad-qomat tuzilishi va teri osti yog' qatlami",
+    "Jinsiy rivojlanish alomatlari va tishlar soni"
+   ],
+   "x": "«fiziometrik funksional ko'rsatkichlarga o'pkaning hayotiy sig'imi, qo'l va bel mushaklarining kuchi»"
+  },
+  {
+   "q": "Antropometrik tekshiruvlar qachon o'tkaziladi?",
+   "c": "Kunning birinchi yarmida, yorug' xonalarda",
+   "w": [
+    "Kunning ikkinchi yarmida, yorug' xonalarda",
+    "Kunning ikkinchi yarmida, qulay mikroiqlimda",
+    "Kunning ikkinchi yarmida, asboblar yordamida"
+   ],
+   "x": "«Antropometrik tekshiruvlar kunning birinchi yarmida, yorug' xonalarda»"
+  },
+  {
+   "q": "Chaqaloqlar tibbiy ko'rikdan va antropometrik tekshiruvdan qanchalik tez-tez o'tadi?",
+   "c": "Har oyda bir marta",
+   "w": [
+    "3 oyda bir marta",
+    "3–6 oyda bir marta",
+    "Yilda bir marta"
+   ],
+   "x": "«chaqaloqlar — har oyda bir marta»"
+  },
+  {
+   "q": "Maktab yoshidagi bolalar antropometrik tekshiruvdan qanchalik tez-tez o'tadi?",
+   "c": "Yilda bir marta",
+   "w": [
+    "Chaqaloqlardagidek har oyda",
+    "Ilk bolalikdagidek 3 oyda bir marta",
+    "Maktabgacha yoshdagidek 3–6 oyda bir marta"
+   ],
+   "x": "«maktab yoshida — yilda bir marta»"
+  },
+  {
+   "q": "Sigmal og'ish usulining kamchiligi nima?",
+   "c": "Somatometrik ko'rsatkichlarni bir-biri bilan bog'lamasdan aniqlash",
+   "w": [
+    "Biologik yoshni hisobga olmasdan faqat bo'y uzunligini aniqlash",
+    "Rentgenografik tekshiruvga bog'liqlik va tishlar sonini aniqlash",
+    "Standartni vaqti-vaqti bilan dinamikada qayta aniqlash zarurati"
+   ],
+   "x": "«Somatometrik ko'rsatkichlarni bir-biri bilan bog'lamasdan aniqlash bu usulning kamchiligi»"
+  },
+  {
+   "q": "Sentil usulida har bir ko'rsatkich jadvali nechta ustundan iborat?",
+   "c": "6 ustundan (3 dan 97 sentilgacha)",
+   "w": [
+    "5 ustundan (M±1σ)",
+    "3 ustundan (3 dan 97 sentilgacha)",
+    "2 ustundan (3 dan 97 sentilgacha)"
+   ],
+   "x": "«jadvaldagi har bir jismoniy rivojlanish ko'rsatkichi 6 ustundan (3 dan 97 sentilgacha) iborat»"
+  },
+  {
+   "q": "6 yoshdan 12 yoshgacha rivojlanishning asosiy ko'rsatkichi qaysi?",
+   "c": "Doimiy tishlar soni",
+   "w": [
+    "Bo'yning yillik qo'shilishi",
+    "Ikkilamchi jinsiy belgilar paydo bo'lishi",
+    "Hayzning boshlanish yoshi"
+   ],
+   "x": "«6 yoshdan 12 yoshgacha rivojlanishning asosiy ko'rsatkichlari doimiy tishlar soni»"
+  },
+  {
+   "q": "Skeletning suyaklanish darajasi qachon rentgenografik tekshiruv bilan aniqlanadi?",
+   "c": "Maxsus tibbiy ko'rsatmalar bo'lganda",
+   "w": [
+    "Har yili barcha maktab o'quvchilarida o'tkaziladigan tibbiy ko'rikda",
+    "Maktabga kirishda bolalar poliklinikasida o'tkaziladigan ko'rikda",
+    "Jismoniy tarbiya kabinetidagi muntazam tekshiruvlarda"
+   ],
+   "x": "«Skeletning suyaklanish darajasi rentgenografik tekshiruv yordamida faqat maxsus tibbiy ko'rsatmalar bo'lganda — rivojlanishda keskin ifodalangan buzilishlar mavjud bo'lganda aniqlanadi»"
+  }
+ ],
+ "149": [
+  {
+   "q": "JSST qoidalariga ko'ra salomatlik shakllanishiga ijtimoiy omillar ta'siri qancha?",
+   "c": "Taxminan 50 foiz",
+   "w": [
+    "Taxminan 20 foiz",
+    "Taxminan 10 foizgacha",
+    "Taxminan 30 foiz"
+   ],
+   "x": "«salomatlik shakllanishiga ijtimoiy omillar ta'siri taxminan 50 foiz»"
+  },
+  {
+   "q": "JSST qoidalariga ko'ra tibbiy xizmat hissasi qancha?",
+   "c": "Tibbiy xizmat 10 foizgacha",
+   "w": [
+    "Tibbiy xizmat 20 foiz",
+    "Tibbiy xizmat 50 foiz",
+    "Tibbiy xizmat 30 foiz"
+   ],
+   "x": "«tibbiy xizmat — 10 foizgacha»"
+  },
+  {
+   "q": "Surunkali kasalliklar rivojlanish xavfi eng yuqori bo'lgan bolalar qaysilar?",
+   "c": "Irsiyati og'irlashgan bolalar",
+   "w": [
+    "To'liq oilalardagi bolalar",
+    "Sport bilan shug'ullanuvchi bolalar",
+    "Qishloqda yashovchi bolalar"
+   ],
+   "x": "«Surunkali kasalliklar rivojlanish xavfi eng yuqori bo'lgan bolalar — irsiyati og'irlashgan bolalar»"
+  },
+  {
+   "q": "Ifloslangan hududlarda yashovchi bolalarda ayrim kasalliklar xavfi necha marta ortadi?",
+   "c": "Xavf 2–3 marta ortadi",
+   "w": [
+    "Xavf 5 marta ortadi",
+    "Xavf 12 marta ortadi",
+    "Xavf 30 marta ortadi"
+   ],
+   "x": "«ifloslangan hududlarda yashovchi bolalarda ayrim kasalliklar xavfi 2–3 marta ortadi»"
+  },
+  {
+   "q": "To'liq bo'lmagan oilalarda bolalar kasallanishi qanday?",
+   "c": "To'liq oilalardagiga qaraganda yuqori",
+   "w": [
+    "To'liq oilalardagiga qaraganda ishonchli darajada past",
+    "To'liq oilalardagiga qaraganda deyarli ortiq emas",
+    "Yosh bilan chuqurlashmaydi va past"
+   ],
+   "x": "«to'liq bo'lmagan oilalarda bolalar kasallanishi to'liq oilalardagiga qaraganda ishonchli darajada yuqori»"
+  },
+  {
+   "q": "Kuniga kamida qancha toza havoda bo'lmaydigan o'quvchilar ko'proq kasallanadi?",
+   "c": "Kuniga 1 soat va undan kam",
+   "w": [
+    "Kuniga 3 soat va undan ko'p",
+    "Kuniga 4 soat va undan ko'p",
+    "Kuniga 8 soat va undan ko'p"
+   ],
+   "x": "«Kuniga 1 soat va undan kam toza havoda bo'ladigan o'quvchilar»"
+  },
+  {
+   "q": "Bolalar kasalliklari rivojlanishida ekologik omilning ustuvor ulushi qancha?",
+   "c": "Ekologik omil 30 foizgacha",
+   "w": [
+    "Ekologik omil 10 foiz",
+    "Ekologik omil 50 foiz",
+    "Ekologik omil 80 foiz"
+   ],
+   "x": "«Bolalar kasalliklari rivojlanishida ekologik omil (30 foizgacha) ustuvor ahamiyatga ega»"
+  },
+  {
+   "q": "Maktab ichidagi muhit omili boshlang'ich sinflarda kasallanishning necha foizini belgilaydi?",
+   "c": "12,5 foizini",
+   "w": [
+    "20,7 foizini",
+    "27,5 foizini",
+    "13,9 foizini"
+   ],
+   "x": "«Maktab ichidagi muhit omili boshlang'ich sinflarda kasallanishning 12,5 foizini belgilaydi»"
+  },
+  {
+   "q": "Bir yoshgacha bolalarda ijtimoiy omillar ichida qaysi omil hal qiluvchi?",
+   "c": "Oila xarakteri va ota-ona ma'lumoti",
+   "w": [
+    "MTMga qatnash",
+    "Turar-joy sharoiti va oila daromadi",
+    "Uy hayvonlarini saqlash"
+   ],
+   "x": "«Bir yoshgacha bolalarda ijtimoiy omillar ichida hal qiluvchi ahamiyatga oila xarakteri va ota-ona ma'lumoti ega»"
+  },
+  {
+   "q": "Qaysi omillar sog'lomlashtiruvchi omillarga kiradi?",
+   "c": "Optimal harakat rejimi, chiniqtirish, muvozanatlashtirilgan ovqatlanish",
+   "w": [
+    "Oila xarakteri va tanlash MTMga qatnash ahamiyati",
+    "Turar-joy sharoiti va oila daromadi, uy hayvonlari",
+    "Uy hayvonlarini saqlash va qarindoshlarning uyda chekishi"
+   ],
+   "x": "«Qulay (sog'lomlashtiruvchi) omillar: tashqi muhitning gigiyenik normativlarga mosligi, optimal harakat rejimi, chiniqtirish, muvozanatlashtirilgan ovqatlanish»"
+  }
+ ],
+ "150": [
+  {
+   "q": "Nisbatan kam energiya sarfi bilan kechadigan faoliyat soatiga qancha kkal sarflaydi?",
+   "c": "Soatiga 50–100 kkal",
+   "w": [
+    "Soatiga 100 kkaldan ortiq",
+    "Soatiga 5–7 kkal",
+    "Soatiga 15–30 kkal"
+   ],
+   "x": "«nisbatan kam energiya sarfi bilan kechadigan faoliyat (bolalar yoshi va mashg'ulot xarakteriga qarab soatiga 50–100 kkal)»"
+  },
+  {
+   "q": "P. K. Anoxin va K. V. Sudakov qaysi nazariya tamoyillari bilan bog'liq?",
+   "c": "Funksional tizimlar nazariyasi",
+   "w": [
+    "Dinamik stereotip nazariyasi",
+    "Ratsional kun tartibi nazariyasi",
+    "Efferent sintez nazariyasi"
+   ],
+   "x": "«funksional tizimlarning shakllanish tamoyillari (P. K. Anoxin, K. V. Sudakov)»"
+  },
+  {
+   "q": "Dinamik stereotip shakllanishiga nima yordam beradi?",
+   "c": "Bolalarning ratsional kun tartibi",
+   "w": [
+    "Ortiqcha vertikal yuklama",
+    "Uzoq statik zo'riqish",
+    "Ruhiy zo'riqish va depressiya"
+   ],
+   "x": "«Dinamik stereotip shakllanishiga bolalarning ratsional kun tartibi yordam beradi»"
+  },
+  {
+   "q": "5–7 yoshdagi bolalar faol diqqatni qancha saqlay oladi?",
+   "c": "15 daqiqa",
+   "w": [
+    "20 daqiqa",
+    "25 daqiqa",
+    "30 daqiqa"
+   ],
+   "x": "«5–7 yoshdagi bolalar faol diqqatni 15 daqiqa, 8–10 yoshda 20 daqiqa»"
+  },
+  {
+   "q": "12–15 yoshdagi o'quvchilar faol diqqatni qancha saqlay oladi?",
+   "c": "30 daqiqa",
+   "w": [
+    "15 daqiqa",
+    "20 daqiqa",
+    "25 daqiqa"
+   ],
+   "x": "«12–15 yoshda 30 daqiqa saqlay oladi»"
+  },
+  {
+   "q": "Normal o'sish uchun kun tartibining ikki yetakchi omilidan biri qaysi?",
+   "c": "Adekvat jismoniy harakatchanlik",
+   "w": [
+    "Ortiqcha vertikal yuklama",
+    "Ruhiy zo'riqish",
+    "Uzoq statik holat"
+   ],
+   "x": "«Birinchisi — adekvat jismoniy harakatchanlik»"
+  },
+  {
+   "q": "Skeletning shakllanishini belgilovchi metabolik qayta qurilish qachon amalga oshadi?",
+   "c": "Uyquda",
+   "w": [
+    "Mushak ishi vaqtida",
+    "Maktab partasida",
+    "Ish holatini saqlashda"
+   ],
+   "x": "«aynan uyquda skeletning shakllanishini belgilovchi barcha asosiy metabolik va hujayraviy qayta qurilish amalga oshadi»"
+  },
+  {
+   "q": "MTMda o'quv-o'yin va ta'lim faoliyati kun tartibida qancha vaqtdan oshmaydi?",
+   "c": "1,5 soatdan",
+   "w": [
+    "2 soat 45 daqiqadan",
+    "4 soatdan",
+    "6 soat 15 daqiqadan"
+   ],
+   "x": "«O'quv-o'yin va ta'lim faoliyati (o'yinlar, ta'lim faoliyatiga tayyorgarlik, shaxsiy gigiyena) kun tartibida 1,5 soatdan oshmaydi»"
+  },
+  {
+   "q": "Aqliy zo'riqish talab qiladigan faoliyat kunning qaysi qismida o'tkaziladi?",
+   "c": "Kunning birinchi yarmida",
+   "w": [
+    "Kunning ikkinchi yarmida",
+    "Sayr vaqtida",
+    "Jismoniy tarbiya vaqtida"
+   ],
+   "x": "«Aqliy zo'riqish va yuqori bilish faolligini talab qiladigan faoliyat kunning birinchi yarmida»"
+  },
+  {
+   "q": "3–7 yoshdagi bolalarning uzluksiz uyg'oq bo'lish davomiyligi qancha soatdan oshmasligi kerak?",
+   "c": "5,5–6 soatdan",
+   "w": [
+    "12–12,5 soatdan",
+    "3–4 soatdan",
+    "2–2,5 soatdan"
+   ],
+   "x": "«3–7 yoshdagi bolalarning uzluksiz uyg'oq bo'lish davomiyligi 5,5–6 soatdan oshmasligi talab etiladi»"
+  }
+ ]
+}
