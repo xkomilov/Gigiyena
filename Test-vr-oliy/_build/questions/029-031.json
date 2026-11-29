@@ -1,0 +1,308 @@
+{
+ "029": [
+  {
+   "q": "Ovqat zaharlanishlariga qaysi kasallanishlar kiradi?",
+   "c": "Ikki va undan ortiq shaxs bir xil ovqatni iste'mol qilgach kasallanib, laboratoriya tekshiruvlari tasdiqlagan kasallanishlar",
+   "w": [
+    "Alkogoldan mast bo'lish, ovqat allergiyasi va dori vositalari dozasini oshirib yuborish oqibatidagi kasallanishlar",
+    "Yakka holatda, bir kishida zaharli moddani ataylab solib qo'yish oqibatida kelib chiqqan kasallanishlar",
+    "Mahsulotni iste'mol qilmagan atrofdagi odamlar orasida ham ommaviy tarqaladigan kasallanishlar"
+   ],
+   "x": "«Ovqat zaharlanishlariga odatda ikki va undan ortiq shaxs bir xil ovqatni iste'mol qilganidan keyin kasallik paydo bo'lganini laboratoriya tekshiruvlari tasdiqlagan kasallanishlar kiradi»"
+  },
+  {
+   "q": "Mikrobli zaharlanishlarga xos belgi qaysi?",
+   "c": "Aynan bir ovqatni iste'mol qilganlarning deyarli hammasi bir vaqtda kasallanadi",
+   "w": [
+    "Mahsulotni iste'mol qilmagan atrofdagi odamlar orasida ham kasallanish kuzatiladi",
+    "Kasallik yakka holatda bo'lib, aybdor mahsulot muomaladan olinsa ham davom etadi",
+    "Kasallik ovqat yeyishga bog'liq bo'lmay, hududiy jihatdan cheklanmaydi"
+   ],
+   "x": "«Aynan bir ovqatni iste'mol qilganlarning deyarli hammasi bir vaqtda kasallanadi»"
+  },
+  {
+   "q": "Ovqat toksikoinfeksiyalari qanday tavsiflanadi?",
+   "c": "Shartli patogen mikroorganizmlar soni ko'p bo'lishi va zaharli birikmalar bevosita ichakda hosil bo'lishi",
+   "w": [
+    "Toksin ozuqa xomashyosini tayyorlashda yoki saqlash vaqtida mahsulotning o'zida yig'ilishi, mikroorganizmlar shart emasligi",
+    "Zamburug'lar ishlab chiqargan toksinlar bilan zaharlanish, jigar shikastlanishi bilan surunkali kechishi",
+    "Tabiatan zaharli o'simlik va hayvon mahsulotlari yoki kimyoviy moddalar bilan zaharlanish"
+   ],
+   "x": "«Zaharli birikmalar bevosita ichakda hosil bo'lishi oqibatida kasallik kelib chiqadi»"
+  },
+  {
+   "q": "Ovqat toksikozlari qanday hosil bo'ladi?",
+   "c": "Organizmga patogen ta'sir qiluvchi turli biologik toksinlar alimentar yo'l bilan tushganda",
+   "w": [
+    "Shartli patogen mikroorganizmlar soni ko'p bo'lib, zaharli birikmalar ichakda hosil bo'lganda",
+    "Zamburug'lar ishlab chiqargan toksinlar uzoq vaqt davomida kichik miqdorda tushganda",
+    "Antropogen kelib chiqishli moddalar ruxsat etilgan konsentratsiyadan oshgan ovqat iste'mol qilinganda"
+   ],
+   "x": "«Ovqat toksikozlari organizmga patogen ta'sir qiluvchi turli biologik toksinlar alimentar yo'l bilan tushganda hosil bo'ladi»"
+  },
+  {
+   "q": "Mikotoksikozlar boshqa mikrobli zaharlanishlardan nimasi bilan farq qiladi?",
+   "c": "Surunkali kechishi mumkin: kichik miqdordagi aflatoksin uzoq tushsa jigar shikastlanadi",
+   "w": [
+    "Toksin mahsulotda oldindan hosil bo'ladi va tirik bakteriyalar soni 10⁵–10⁶ dan kam bo'lmaydi",
+    "Faqat o'tkir kechadi va mikroorganizmlar ichakda ko'p to'planganda rivojlanadi",
+    "Ular zaharli qo'ziqorinlar va yovvoyi o'simliklar bilan zaharlanishlarga bo'linadi"
+   ],
+   "x": "«Mikotoksikozlar boshqa mikrobli zaharlanishlardan farqli ravishda surunkali kechishi mumkin: organizmga uzoq vaqt davomida kichik miqdorda, masalan aflatoksin tushsa, jigar shikastlanishi bilan ifodalanuvchi surunkali zaharlanish keladi»"
+  },
+  {
+   "q": "Mikrobsiz zaharlanishlar qanday guruhlarga bo'linadi?",
+   "c": "Tabiatan zaharli mahsulotlar, muayyan sharoitda zaharli bo'ladigan mahsulotlar va kimyoviy moddalar (ksenobiotiklar)",
+   "w": [
+    "Toksikoinfeksiya, toksikoz, mikotoksikoz va aralash etiologiyali zaharlanishlar guruhlariga",
+    "Zaharli qo'ziqorinlar, yovvoyi o'simliklar, baliq ikrasi hamda xom loviya guruhlariga",
+    "Biologik, kimyoviy va fizik xavf omillari guruhlariga hamda ularning ta'sir yo'llari"
+   ],
+   "x": "«Mikrobsiz zaharlanishlar tabiatan zaharli o'simlik va hayvon mahsulotlari, muayyan sharoitda zaharli bo'ladigan mahsulotlar hamda kimyoviy moddalar (ksenobiotiklar) bilan zaharlanishlarga bo'linadi»"
+  },
+  {
+   "q": "Skombrotoksin qanday xususiyatga ega?",
+   "c": "Pazandalik ishlovi bilan parchalanmaydi",
+   "w": [
+    "Pazandalik ishlovi bilan to'liq parchalanadi",
+    "Faqat zamburug'lar ishlab chiqargan toksinlar tarkibida bo'ladi",
+    "Ichak tayoqchasi guruhi bakteriyalari tomonidan ichakda hosil bo'ladi"
+   ],
+   "x": "«hosil bo'ladi va pazandalik ishlovi bilan parchalanmaydi»"
+  },
+  {
+   "q": "Skombrotoksikozda kasallik odatda qancha davom etadi?",
+   "c": "Odatda 3 soat davom etadi",
+   "w": [
+    "Odatda 2 soat davom etadi",
+    "Odatda 24 soat davom etadi",
+    "Odatda 12–24 soat davom etadi"
+   ],
+   "x": "«Kasallik odatda 3 soat davom etadi va antigistamin dorilar yaxshi samara beradi»"
+  },
+  {
+   "q": "Ovqat zaharlanishlariga nimalar kirmaydi?",
+   "c": "Alkogoldan mast bo'lish va ovqat allergiyasi",
+   "w": [
+    "Ikki va undan ortiq shaxsda bir xil ovqatdan keyin paydo bo'lgan toksikoz",
+    "Mikrobli tabiatga ega o'tkir kasallikka olib keladigan toksikoinfeksiya",
+    "Surunkali zaharlanishga olib keladigan mikotoksikoz"
+   ],
+   "x": "«Ovqat zaharlanishlariga alkogoldan mast bo'lish, biror zaharli moddani ataylab yoki oziq-ovqat o'rniga xo'jalikda ishlatiladigan zaharli moddani bilmasdan solib qo'yish oqibatidagi kasallanish, ovqat allergiyasi va nutrientlar manbai bo'lgan dori vositalari dozasini oshirib yuborish kirmaydi»"
+  },
+  {
+   "q": "Ovqat zaharlanishining sanitariya-epidemiologik tekshiruvi natijalari qanday rasmiylashtiriladi?",
+   "c": "Shifokor tomonidan hujjatlar, ya'ni tekshiruv akti ko'rinishida",
+   "w": [
+    "Tergov tomonidan tasdiqlangan hujjatlar, ya'ni jinoiy javobgarlik ko'rinishida",
+    "Jabrlanganlar tomonidan hujjatlar, ya'ni qat'iy hisob ko'rinishida",
+    "Oziq-ovqat bilan shug'ullanuvchi shaxslar tomonidan hujjatlar ko'rinishida"
+   ],
+   "x": "«Ovqat zaharlanishining sanitariya-epidemiologik tekshiruvi natijalari shifokor tomonidan hujjatlar, ya'ni tekshiruv akti bilan rasmiylashtiriladi»"
+  }
+ ],
+ "030": [
+  {
+   "q": "Ovqat zaharlanishlari qaysi ikki asosiy guruhga bo'linadi?",
+   "c": "Mikrobli va mikrobsiz",
+   "w": [
+    "Toksikoinfeksiya va toksikoz",
+    "Tabiiy va kimyoviy",
+    "Bakterial va mikotoksik"
+   ],
+   "x": "«Ovqat zaharlanishlari ikki asosiy guruhga bo'linadi: mikrobli va mikrobsiz»"
+  },
+  {
+   "q": "Toksikoinfeksiyalarni qaysi bakteriyalar qo'zg'atadi?",
+   "c": "Ichak tayoqchasi guruhi bakteriyalari, Proteus, enterokokklar va sporali anaeroblar (Clostridium perfringens)",
+   "w": [
+    "Staphylococcus aureus, Clostridium botulinum va Bacillus cereus (qayt qildiruvchi shakli)",
+    "Aspergillus, Fusarium va Claviceps purpurea turkumlariga mansub zamburug'lar",
+    "Zaharli qo'ziqorinlar, yovvoyi o'simliklar va g'alla orasidagi begona o'tlar urug'lari"
+   ],
+   "x": "«Toksikoinfeksiyalar bakterial tabiatga ega bo'lib, ularni ichak tayoqchasi guruhi bakteriyalari (koliformlar: E. coli saprofit shakllari, Citrobacter, Enterobacter, Klebsiella, Serratia), Proteus turkumi (P. vulgaris, P. mirabilis), enterokokklar va sporali anaeroblar (Clostridium perfringens) qo'zg'atadi»"
+  },
+  {
+   "q": "Bakterial toksikozlarni qaysi mikroorganizmlar qo'zg'atadi?",
+   "c": "Staphylococcus aureus, Clostridium botulinum va Bacillus cereus (qayt qildiruvchi shakli)",
+   "w": [
+    "Vibrio parahaemolyticus, V. vulnificus, Plesiomonas shigeloides va Aeromonas hydrophila",
+    "E. coli saprofit shakllari, Citrobacter, Enterobacter, Klebsiella va Serratia",
+    "Proteus vulgaris, Proteus mirabilis va enterokokklar hamda Clostridium perfringens"
+   ],
+   "x": "«Bakterial toksikozlarni Staphylococcus aureus, Clostridium botulinum va Bacillus cereus (qayt qildiruvchi shakli) qo'zg'atadi»"
+  },
+  {
+   "q": "Bakterial toksikozlarda kasallik nima bilan bog'liq?",
+   "c": "Mikrobning o'zi emas, mahsulotda oldindan hosil bo'lgan toksinga",
+   "w": [
+    "Tirik mikroorganizmlarning ko'p soni va ichakda hosil bo'ladigan zaharli birikmalarga",
+    "Zamburug'lar toksinlarining uzoq vaqt kichik miqdorda tushishiga",
+    "Tabiiy toksik moddalarning mahsulot tarkibida bo'lishiga"
+   ],
+   "x": "«Bularda kasallik mikrobning o'zi emas, mahsulotda oldindan hosil bo'lgan toksin bilan bog'liq»"
+  },
+  {
+   "q": "Mikotoksikozlar qaysi zamburug'lar turkumlariga mansub?",
+   "c": "Aspergillus, Fusarium va Claviceps purpurea",
+   "w": [
+    "Staphylococcus, Clostridium va Bacillus turkumlari",
+    "Proteus, Citrobacter va Enterobacter turkumlari",
+    "Vibrio, Plesiomonas va Aeromonas turkumlari"
+   ],
+   "x": "«Mikotoksikozlar zamburug'lar toksinlari bilan zaharlanish bo'lib, Aspergillus, Fusarium va Claviceps purpurea turkumlariga mansub zamburug'lar sabab bo'ladi»"
+  },
+  {
+   "q": "Aralash etiologiyali (mikst) zaharlanishlar qachon ayniqsa qayd etiladi?",
+   "c": "Mahsulot ishlab chiqarish va muomalasida sanitariya qoidalari qo'pol buzilganda",
+   "w": [
+    "Mahsulot yaxshi sifat ko'rsatkichlariga ega bo'lsa ham tabiiy toksik moddalar bo'lganda",
+    "Zaharli qo'ziqorinlar adashib ishlatilganda yoki bilmaslik oqibatida yuz berganda",
+    "Laboratoriya imkoniyatlari yetmaganda yoki namuna olinmaganda"
+   ],
+   "x": "«Ular ayniqsa mahsulot ishlab chiqarish va muomalasida sanitariya qoidalari qo'pol buzilganda qayd etiladi»"
+  },
+  {
+   "q": "O'simliklardan olinadigan tabiatan zaharli mahsulotlarga nimalar kiradi?",
+   "c": "Zaharli qo'ziqorinlar (rangpar poganka, muxomor), yovvoyi o'simliklar va zaharli urug'li begona o'tlar",
+   "w": [
+    "Amigdalin tutgan shaftoli, o'rik, olcha va bodom danagining achchiq mag'zi",
+    "Solanin hosil bo'lgan ko'kargan kartoshka va fazin tutgan xom loviya qo'zoqlari",
+    "Ba'zi baliqlarning ikrasi va suti, ayrim mollyuskalar hamda so'yilgan hayvonlarning bezlari"
+   ],
+   "x": "«O'simliklardan olinadigan tabiatan zaharli mahsulotlarga zaharli qo'ziqorinlar (rangpar poganka, muxomor), yovvoyi o'simliklar (bangidevona, shaytonkosa, belladonna) hamda g'alla ekinlari orasida o'sadigan zaharli urug'li begona o'tlar kiradi»"
+  },
+  {
+   "q": "Qaysi mahsulotlar muayyan sharoitda zaharli bo'ladi?",
+   "c": "Amigdalin tutgan o'rik, olcha, bodom danagining achchiq mag'zi va fazin tutgan xom loviya",
+   "w": [
+    "Zaharli qo'ziqorinlar, bangidevona, shaytonkosa va belladonna kabi yovvoyi o'simliklar",
+    "Marinka, usach va ninaqorin ikrasi, ayrim mollyuskalar va buyrakusti bezlari",
+    "Pestitsidlar, nitratlar, nitritlar, nitrozaminlar va polixlorli bifenillar"
+   ],
+   "x": "«Ayrim mahsulotlar muayyan sharoitda zaharli bo'ladi: tarkibida amigdalin bor shaftoli, o'rik, olcha, bodom danagining achchiq mag'zi, to'g'ri ishlov berilmagan shartli qo'ziqorinlar, fazin tutgan xom loviya qo'zoqlari»"
+  },
+  {
+   "q": "Kimyoviy moddalar bilan zaharlanishlar sabablariga qaysilar kiradi?",
+   "c": "Og'ir metallar va mishyak, pestitsidlar, nitratlar va nitritlar, nitrozaminlar, polixlorli bifenillar",
+   "w": [
+    "Zaharli qo'ziqorinlar, yovvoyi o'simliklar va g'alla ekinlari orasida o'sadigan begona o'tlar",
+    "Fazin, solanin va amigdalin kabi tabiiy toksinlar hamda xom loviya",
+    "Bakterial toksinlar va zamburug'lar toksinlari, ya'ni Clostridium botulinum va Aspergillus"
+   ],
+   "x": "«Kimyoviy zaharlanishlar sabablari zaharli elementlar (og'ir metallar va mishyak), pestitsidlar va agrokimyoviy vositalar, nitratlar va nitritlar, nitrozaminlar, siklik uglevodorodlar, polixlorli bifenillar, oziq-ovqat qo'shimchalari hamda veterinariya (zootexnika) preparatlaridir»"
+  },
+  {
+   "q": "Xom loviya nima uchun zaharli bo'lishi mumkin?",
+   "c": "Tarkibida glikoproteinli birikmalar, ya'ni fitogemagglyutininlar (fazin) bo'ladi",
+   "w": [
+    "Tarkibida amigdalin bo'lib, to'g'ri ishlov berilmaganda zaharli bo'ladi",
+    "Tarkibida solanin hosil bo'lib, ko'karganda zaharli bo'ladi",
+    "Tarkibida zamburug'lar toksinlari yig'ilib, surunkali zaharlanish beradi"
+   ],
+   "x": "«Unda glikoproteinli organik birikmalar, ya'ni fitogemagglyutininlar (fazin), lektin va gemagglyutinin mavjud»"
+  }
+ ],
+ "031": [
+  {
+   "q": "Toksikoinfeksiyalarda mahsulotdagi tirik bakteriyalar soni qancha bo'ladi?",
+   "c": "Tirik bakteriyalar soni 10⁵–10⁶ dan kam emas",
+   "w": [
+    "1 g mahsulotda klostridiyalar soni 10⁶ dan ko'p bo'lganda yashirin davr 8–22 soat",
+    "Toksin mahsulotda oldindan hosil bo'lib, mikroorganizmlarning o'zi shart emas",
+    "Mikrobning o'zi emas, faqat mahsulotda hosil bo'lgan toksin kasallik keltiradi"
+   ],
+   "x": "«tirik bakteriyalar 10⁵–10⁶ dan kam emas»"
+  },
+  {
+   "q": "Koliformlar guruhiga qaysi bakteriyalar kiradi?",
+   "c": "E. coli, Citrobacter, Enterobacter, Klebsiella va Serratia",
+   "w": [
+    "Proteus vulgaris, Proteus mirabilis va Clostridium perfringens",
+    "Streptokokklar, enterokokklar va Bacillus cereus",
+    "Listeriya, yersiniya va Proteus mirabilis"
+   ],
+   "x": "«E. coli, Citrobacter, Enterobacter, Klebsiella va Serratia»"
+  },
+  {
+   "q": "Koliformlar toksikoinfeksiyasida gastroenterit belgilari qancha vaqtdan keyin paydo bo'ladi?",
+   "c": "12–24 soatdan keyin",
+   "w": [
+    "4–36 soatdan keyin",
+    "8–22 soatdan keyin",
+    "2–36 soatdan keyin"
+   ],
+   "x": "«Ichakda koliformlar ko'p to'planganda 12–24 soatdan keyin gastroenterit belgilari paydo bo'ladi»"
+  },
+  {
+   "q": "Proteus toksikoinfeksiyasida yashirin davr qancha?",
+   "c": "4–36 soat",
+   "w": [
+    "12–24 soat",
+    "8–22 soat",
+    "12–72 soat"
+   ],
+   "x": "«Yashirin davr 4–36 soat»"
+  },
+  {
+   "q": "Clostridium perfringens sporalari qaysi jarayonlarda ham tirik qoladi?",
+   "c": "Pasterizatsiya va qaynatish, muzlatish va tuzlashda",
+   "w": [
+    "Faqat 75 °C dan yuqori haroratda qizdirishda",
+    "Muzlatgich haroratida va nordon muhitda saqlashda",
+    "Yuqori shakar konsentratsiyasi va osh tuzida"
+   ],
+   "x": "«Sporalar pasterizatsiya va qaynatish, muzlatish va tuzlashda ham tirik qoladi»"
+  },
+  {
+   "q": "Clostridium perfringens toksikoinfeksiyasida klinik ko'rinish qanday?",
+   "c": "Ichak sanchiqlari, ko'ngil aynishi va badbo'y diareya, tana harorati ko'tarilmaydi",
+   "w": [
+    "To'lg'oqsimon qorin og'rig'i, qayt qilish, ba'zan qonli diareya va 38 °C gacha isitma",
+    "Tomoq yallig'lanishi, tonzillit, isitma va ko'ngil aynishi 1–3 kun davom etadi",
+    "Suvdek diareya 6–15 soat davom etadi, qayt qilish bo'lmaydi va harorat oshmaydi"
+   ],
+   "x": "«Klinik ko'rinishda ichak sanchiqlari, ko'ngil aynishi va badbo'y diareya ustun, tana harorati ko'tarilmaydi»"
+  },
+  {
+   "q": "Bacillus cereus diareyali shaklida nima kuzatiladi?",
+   "c": "Suvdek diareya 6–15 soat davom etadi, qayt qilish bo'lmaydi va harorat odatda oshmaydi",
+   "w": [
+    "Iste'moldan 5–6 soatdan keyin qayt qilish boshlanadi va toksikozga yaqin kechadi",
+    "Ichak sanchiqlari va badbo'y diareya ustun, tana harorati ko'tarilmaydi",
+    "To'lg'oqsimon qorin og'rig'i, qayt qilish va qonli diareya bilan 2–5 sutka kechadi"
+   ],
+   "x": "«Diareyali shaklda iste'moldan 24 soat ichida suvdek diareya 6–15 soat davom etadi, qayt qilish bo'lmaydi va harorat odatda oshmaydi»"
+  },
+  {
+   "q": "Mikroorganizmlar qaysi xavfli harorat oralig'ida ko'payadi?",
+   "c": "15–45 °C oralig'ida",
+   "w": [
+    "6 °C dan past oralig'ida",
+    "65 °C dan yuqori oralig'ida",
+    "75 °C dan yuqori oralig'ida"
+   ],
+   "x": "«Mikroorganizmlar 15–45 °C oralig'ida, ya'ni xavfli haroratda tez ko'payadi»"
+  },
+  {
+   "q": "Potensial xavfli mahsulotlar qanday haroratda saqlansa, mikroorganizmlar o'sa olmaydi?",
+   "c": "6 °C dan past haroratda",
+   "w": [
+    "15 °C dan yuqori haroratda",
+    "45 °C dan yuqori haroratda",
+    "65 °C dan yuqori haroratda"
+   ],
+   "x": "«Potensial xavfli mahsulotlarni 6 °C dan past haroratda saqlaganda mikroorganizmlar o'sa olmaydi»"
+  },
+  {
+   "q": "Toksikoinfeksiyalarning asosiy manbai qaysi choralar bilan yopiladi?",
+   "c": "Xodimlar muntazam tibbiy ko'rikdan o'tadi, kasallar va tashuvchilar to'liq davolanguncha ishdan chetlatiladi",
+   "w": [
+    "Ovqat xavfli haroratda 2 soatdan ortiq turmaydi va tayyor taomlar muzlatgichda saqlanadi",
+    "Kasallar ajratmalari va aybdor mahsulot namunalari erta olinib, serologik tekshiriladi",
+    "Qo'zg'atuvchi shtammlarning kasallar, mahsulot va xodimlarda mos kelishi tekshiriladi"
+   ],
+   "x": "«Xodimlar muntazam tibbiy ko'rikdan o'tadi, kasallar va tashuvchilar to'liq davolanguncha ishdan chetlatiladi»"
+  }
+ ]
+}

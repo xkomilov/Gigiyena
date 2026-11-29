@@ -1,0 +1,308 @@
+{
+ "032": [
+  {
+   "q": "Mahsulotlar mikrobli zaharlanish omili sifatida qaysi guruhlarga bo'linadi?",
+   "c": "Xavfli va potensial xavfli guruhlarga",
+   "w": [
+    "Sanitariya-ko'rsatkich va patogen guruhlarga",
+    "Birlamchi va ikkilamchi ifloslanish guruhlariga",
+    "Nordon va neytral mahsulot guruhlariga"
+   ],
+   "x": "«Mahsulotlar mikrobli zaharlanish omili sifatida xavfli va potensial xavfli guruhlarga bo'linadi»"
+  },
+  {
+   "q": "Potensial xavfli mahsulotlarga qanday kislotalilik va suv faolligi xos?",
+   "c": "pH 4,6 va undan yuqori hamda suv faolligi 0,85 va undan yuqori",
+   "w": [
+    "pH 2,2–4,5 oralig'ida va suv faolligi 0,85 dan past",
+    "pH 7 atrofida va suv faolligi 1 dan yuqori",
+    "pH 4,6 dan past hamda suv faolligi 0,85 dan past"
+   ],
+   "x": "«Potensial xavfli mahsulotlarga pH 4,6 va undan yuqori hamda suv faolligi 0,85 va undan yuqori bo'lgan turli xomashyo va ovqat kompozitsiyalari kiradi»"
+  },
+  {
+   "q": "Qaysi mahsulotlar nordon (pH 2,2–4,5) mahsulotlar hisoblanadi?",
+   "c": "Sitrus mevalar, nok, olma, rezavorlar va pomidor",
+   "w": [
+    "Banan, sabzi, dukkaklilar, makkajo'xori, kartoshka va non",
+    "Go'sht, baliq, parranda go'shti va sut",
+    "Karam, qovoq, tayyor makaronli taomlar va sabzavotli taomlar"
+   ],
+   "x": "«Sitrus mevalar, nok, olma, rezavorlar va pomidor pH 2,2–4,5 oralig'idagi nordon mahsulotlar hisoblanadi»"
+  },
+  {
+   "q": "Suv faolligi deb nimaga aytiladi?",
+   "c": "Mahsulotning bog'lanmagan, mikroblar foydalana oladigan erkin suv miqdoriga",
+   "w": [
+    "Mahsulotning kislotaliligini bildiruvchi ko'rsatkichga",
+    "Mahsulot tarkibidagi uglevod va oqsil miqdoriga qarab xavfliligining oshishiga",
+    "Quritish, muzlatish, tuz va shakar qo'shish bilan kamayadigan namlik foiziga"
+   ],
+   "x": "«mahsulotning bog'lanmagan, mikroblar foydalana oladigan erkin suv miqdori suv faolligi deyiladi»"
+  },
+  {
+   "q": "Quritish, muzlatish, tuz va shakar qo'shish suv faolligiga qanday ta'sir qiladi?",
+   "c": "Suv faolligini kamaytirib, bakteriyalar o'sishini susaytiradi yoki to'xtatadi",
+   "w": [
+    "Suv faolligini oshirib, bakteriyalar o'sishini kuchaytiradi va toksin hosil qiladi",
+    "Mahsulot kislotaligini pH 7 atrofiga keltirib, mikroorganizmlar o'sishiga yordam beradi",
+    "Suv faolligini 1 ga tenglashtirib, mikroorganizmlar ko'payishini davom ettiradi"
+   ],
+   "x": "«Quritish, muzlatish, tuz va shakar qo'shish suv faolligini kamaytirib, bakteriyalar o'sishini susaytiradi yoki to'xtatadi»"
+  },
+  {
+   "q": "Koliformlar qaysi mahsulotlarda ko'proq to'planadi?",
+   "c": "Sut mahsulotlari va ikkilamchi issiqlik ishlovi berilmaydigan taomlarda",
+   "w": [
+    "Qiyma, qonli va jigarli kolbasalar, studen va go'shtli salatlarda",
+    "Muzqaymoq, tuxum, pishloq va krevetkali salatlarda ayniqsa",
+    "Sut, kolbasa, kartoshkali va tuxumli salatlar hamda go'shtli yarim tayyor mahsulotlarda"
+   ],
+   "x": "«Koliformlar sut mahsulotlari va ikkilamchi issiqlik ishlovi berilmaydigan taomlar, ya'ni salatlar, mollyuskalar va shunga o'xshash mahsulotlarda ko'proq to'planadi»"
+  },
+  {
+   "q": "Proteus ifloslantirgan mahsulotlar orasida qaysilar alohida ajratiladi?",
+   "c": "Go'sht mahsulotlari (qiyma, kolbasalar, studen), baliqli va sabzavotli, ayniqsa kartoshkali taomlar",
+   "w": [
+    "Sut, muzqaymoq, tuxum, pishloq va krevetkali salatlar hamda go'shtli yarim tayyor mahsulotlar",
+    "Tayyor oziq-ovqat va taomlar, sekin sovitilgan tayyor taom hamda uzoq saqlanadigan taomlar",
+    "Sitrus mevalar, nok, olma, rezavorlar va pomidor kabi nordon mahsulotlar"
+   ],
+   "x": "«Proteus ifloslantirgan mahsulotlar orasida go'sht mahsulotlari (qiyma, qonli va jigarli kolbasalar, studen, go'shtli salatlar), baliqli va sabzavotli, ayniqsa kartoshkali taomlar alohida ajratiladi»"
+  },
+  {
+   "q": "Streptokokklar saqlash harorati rejimi buzilganda qachon intensiv ko'payadi?",
+   "c": "Tayyorlash va iste'mol oralig'ida bir necha soat davomida 10 °C dan baland bo'lganda",
+   "w": [
+    "Tayyorlash va iste'mol oralig'ida 6 °C dan past haroratda saqlanganda",
+    "Mahsulot 10 °C dan baland haroratda bir necha soat turib, qayta issiqlik ishlovi berilganda",
+    "Tayyor taom sekin sovitilib, sporalar pishirishdan keyin ham tirik qolganda"
+   ],
+   "x": "«Ko'payish saqlash harorati rejimi buzilganda, ya'ni tayyorlash va iste'mol oralig'ida bir necha soat davomida 10 °C dan baland bo'lganda intensiv bo'ladi»"
+  },
+  {
+   "q": "Ovqat mikrob agentlari bilan ifloslanishining uchta umumiy yo'li qaysilar?",
+   "c": "Oziq xomashyosi, ovqat, odam; odam, ovqat, odam; ishlab chiqarish muhiti, ovqat, odam",
+   "w": [
+    "Kasal hayvonlar, xomashyo, odam; sifatsiz suv, ovqat, odam; qoniqarsiz sanitariya, ovqat, odam",
+    "Birlamchi ifloslanish, ikkilamchi ifloslanish va tashuvchi xodim orqali ifloslanish",
+    "Oziq xomashyosi, odam, ovqat; ovqat, odam, odam; ishlab chiqarish muhiti, odam, ovqat"
+   ],
+   "x": "«Ovqat mikrob agentlari bilan ifloslanishining uchta umumiy yo'li ajratiladi: oziq xomashyosi, ovqat, odam; odam, ovqat, odam; ishlab chiqarish muhiti, ovqat, odam»"
+  },
+  {
+   "q": "Potensial xavfli mikroorganizmlar xodimning qaysi a'zolaridan ovqatga o'tishi mumkin?",
+   "c": "Burun-halqum, ichak va teridan",
+   "w": [
+    "Faqat teri va yiringli jarohatlardan",
+    "Burun-halqum va qo'l yuvilgan suvdan",
+    "Ichak va jihoz hamda buyumlardan"
+   ],
+   "x": "«Potensial xavfli mikroorganizmlar burun-halqum, ichak va teridan ovqatga o'tishi mumkin»"
+  }
+ ],
+ "033": [
+  {
+   "q": "Bakterial toksikozlar guruhiga qaysilar kiradi?",
+   "c": "Botulizm, stafilokokkli toksikoz va Bacillus cereus qayt qildiruvchi shakli",
+   "w": [
+    "Chaqaloqlarga xos va yarali shakldagi botulizm hamda rivojlanish mexanizmi aniqlanmagan botulizm",
+    "Ovqat toksikozi, stafilokokkli enterotoksin va oq sichqonlardagi neytrallash reaksiyasi",
+    "Klinik ifodalangan shakllarning 20 % va undan ko'pi o'lim bilan tugaydigan zaharlanishlar"
+   ],
+   "x": "«Bakterial toksikozlar guruhiga an'anaviy ravishda botulizm va stafilokokkli toksikoz, shuningdek Bacillus cereus tufayli yuz beradigan zaharlanishning toksikozsimon (qayt qildiruvchi) shakli kiradi»"
+  },
+  {
+   "q": "Botulotoksin qanday modda?",
+   "c": "Mikrob toksinlari ichida eng xavflisi bo'lgan oqsil neyrotoksini",
+   "w": [
+    "Staphylococcus aureus ishlab chiqaradigan oqsil enterotoksini",
+    "Bacillus cereus ishlab chiqaradigan termobarqaror toksin",
+    "Oshqozon kislotasi va proteolitik fermentlar ta'sirida parchalanadigan toksin"
+   ],
+   "x": "«Botulotoksin mikrob toksinlari ichida eng xavflisi bo'lib»"
+  },
+  {
+   "q": "Botulotoksin qaysi omillarga chidamli?",
+   "c": "Oshqozon kislotasi va proteolitik fermentlarga, yuqori tuz konsentratsiyasi va past haroratga",
+   "w": [
+    "Yuqori harorat va ishqoriy muhit birlashganda, masalan 15 daqiqa qaynatishga",
+    "Faqat 80 °C da 15 daqiqada halok bo'ladigan vegetativ shakl sharoitiga",
+    "Osh tuzining 12 % dan va shakarning 60 % dan kam bo'lmagan konsentratsiyalariga"
+   ],
+   "x": "«U oshqozon kislotasi va proteolitik fermentlarga, yuqori tuz konsentratsiyasi va past haroratga chidamli»"
+  },
+  {
+   "q": "Klassik botulizmda yashirin davr o'rtacha qancha?",
+   "c": "O'rtacha 12–36 soat",
+   "w": [
+    "O'rtacha 2–4 soat",
+    "O'rtacha 5–6 soat",
+    "O'rtacha 24–48 soat"
+   ],
+   "x": "«Klassik shaklda yashirin davr o'rtacha 12–36 soat»"
+  },
+  {
+   "q": "Botulizmning dastlabki nevrologik belgilari qaysilar?",
+   "c": "Ptoz, diplopiya, midriaz va mimika mushaklari pareziga o'xshash buzilishlar",
+   "w": [
+    "Ko'ngil aynishi, ko'p martalik qayt qilish, epigastral og'riq va ong xiralashishi",
+    "Qabziyat, ishtaha yo'qolishi va so'lak ajralishining kuchayishi",
+    "Qusuq massasi va oshqozon yuvindisida kulturaning ajralishi, isitma"
+   ],
+   "x": "«Dastlab umumiy madorsizlik va bosh og'rig'i, keyin ptoz, diplopiya, midriaz, mimika mushaklari pareziga o'xshash nevrologik buzilishlar qo'shiladi»"
+  },
+  {
+   "q": "Botulizmning nechta shakli ajratiladi va qaysilar?",
+   "c": "To'rt shakli: ovqat toksikozi, chaqaloqlarga xos tur, yarali shakl va mexanizmi aniqlanmagan botulizm",
+   "w": [
+    "To'rt serotipi: A, B, E va F serotiplari odamda kasallik chaqiradi va o'lim bilan tugaydi",
+    "Diareyali, qayt qildiruvchi, klassik va yarali shakllar hamda chaqaloqlarga xos tur",
+    "Birlamchi, ikkilamchi, uchlamchi va yarali botulizm shakllari, ya'ni ovqat toksikozi"
+   ],
+   "x": "«Botulizmning to'rt shakli ajratiladi: ovqat toksikozi (klassik), chaqaloqlarga xos tur, yarali shakl va rivojlanish mexanizmi aniqlanmagan botulizm»"
+  },
+  {
+   "q": "Botulizm bilan kasallanishlarning katta qismi qaysi mahsulotlar bilan bog'liq?",
+   "c": "Uyda konservalangan yoki dudlangan mahsulotlarni iste'mol qilish",
+   "w": [
+    "Qayta isitilmagan kremli qandolat mahsulotlari va murakkab buterbrodlarni iste'mol qilish",
+    "Sut va sut mahsulotlari, tuxum va parranda go'shtini iste'mol qilish",
+    "Kartoshka va makaronni xodim qo'li bilan tayyorlab iste'mol qilish"
+   ],
+   "x": "«Botulizm bilan kasallanishlarning katta qismi uyda konservalangan yoki dudlangan mahsulotlarni iste'mol qilish bilan bog'liq»"
+  },
+  {
+   "q": "Stafilokokkli toksikozda yashirin davr o'rtacha qancha?",
+   "c": "O'rtacha 2–4 soat",
+   "w": [
+    "O'rtacha 12–36 soat",
+    "O'rtacha 5–6 soat",
+    "O'rtacha 4 sutka"
+   ],
+   "x": "«toksinli ovqat iste'mol qilgandan o'rtacha 2–4 soat ichida kasallik boshlanadi»"
+  },
+  {
+   "q": "Stafilokokk toksini qanday xususiyatga ega?",
+   "c": "Issiqlikka o'ta chidamli va 1 soat qaynatishga bardosh beradi",
+   "w": [
+    "80 °C da 10 daqiqada yoki qaynatganda halok bo'ladi",
+    "Osh tuzi 12 % dan va shakar 60 % dan kam bo'lganda to'xtaydi",
+    "Yuqori harorat va ishqoriy muhit birlashganda 15 daqiqa qaynatganda parchalanadi"
+   ],
+   "x": "«Toksin issiqlikka o'ta chidamli va 1 soat qaynatishga bardosh beradi»"
+  },
+  {
+   "q": "Bacillus cereusning qayt qildiruvchi shaklida ko'ngil aynishi va qayt qilish qachon boshlanadi?",
+   "c": "5–6 soatdan keyin boshlanadi va 24 soatgacha davom etishi mumkin",
+   "w": [
+    "2–4 soat ichida boshlanadi va 24–48 soat davom etadi",
+    "12–36 soatdan keyin boshlanadi va nafas yetishmovchiligi ortadi",
+    "4 soatgacha qisqarishi yoki 8 sutkagacha cho'zilishi mumkin"
+   ],
+   "x": "«5–6 soatdan keyin ko'ngil aynishi va qayt qilish boshlanadi hamda 24 soatgacha davom etishi mumkin»"
+  }
+ ],
+ "034": [
+  {
+   "q": "Botulizm bilan kasallanishlarning salmoqli qismi qaysi mahsulotlar bilan bog'liq?",
+   "c": "Uyda konservalangan yoki dudlangan mahsulotlarni iste'mol qilishga",
+   "w": [
+    "Sut va sut mahsulotlari, go'sht, tuxum va parranda go'shtini iste'mol qilishga",
+    "Kremli qandolat mahsulotlari va murakkab buterbrodlarni iste'mol qilishga",
+    "Kartoshkali salatlar va makaronli taomlarni qayta issiqlik ishlovisiz iste'mol qilishga"
+   ],
+   "x": "«Botulizm bilan kasallanishlarning salmoqli qismi uyda konservalangan yoki dudlangan mahsulotlarni iste'mol qilish bilan bog'liq»"
+  },
+  {
+   "q": "Baliq mahsulotlarida ko'proq Clostridium botulinum ning qaysi serotipi uchraydi?",
+   "c": "E serotipi",
+   "w": [
+    "A serotipi",
+    "B serotipi",
+    "F serotipi"
+   ],
+   "x": "«Baliq mahsulotlarida ko'proq Clostridium botulinum ning E serotipi uchraydi»"
+  },
+  {
+   "q": "Konserva sanoatida tayyor mahsulotning kislotaligi nechadan yuqori bo'lmasligi kerak?",
+   "c": "4,4 dan yuqori bo'lmasligi kerak",
+   "w": [
+    "4,6 dan yuqori bo'lmasligi kerak",
+    "7 dan yuqori bo'lmasligi kerak",
+    "2,2 dan yuqori bo'lmasligi kerak"
+   ],
+   "x": "«Konserva sanoatida tayyor mahsulotning kislotaligi 4,4 dan yuqori bo'lmasligi kerak»"
+  },
+  {
+   "q": "Osh tuzi va shakarning qanday miqdori stafilokokk ko'payishini to'xtatmaydi?",
+   "c": "Osh tuzining 12 % dan va shakarning 60 % dan kam miqdori",
+   "w": [
+    "Osh tuzining 12 % dan va shakarning 60 % dan ko'p miqdori",
+    "Namligi 15,8 % dan oshmaydigan oliy nav sariyog' miqdori",
+    "Pasterizatsiyalanmagan sut tarkibidagi osh tuzi va shakar miqdori"
+   ],
+   "x": "«Osh tuzining 12 % dan va shakarning 60 % dan kam miqdori ko'payishni to'xtatmaydi»"
+  },
+  {
+   "q": "Kremli qandolat mahsulotlarida bakterial barqarorlikni oshirish uchun qanday sariyog' ishlatiladi?",
+   "c": "Namligi 15,8 % dan oshmaydigan oliy nav sariyog'",
+   "w": [
+    "Namligi 20–25 % bo'lgan oliy nav sariyog'",
+    "Pasterizatsiyalanmagan sut bilan tayyorlangan oliy nav sariyog'",
+    "Issiqlik ishlovi berilgan kremga qo'shiladigan sariyog'"
+   ],
+   "x": "«Namligi 15,8 % dan oshmaydigan oliy nav sariyog'dan foydalanish tayyor mahsulotning bakterial barqarorligini oshiradi»"
+  },
+  {
+   "q": "Stafilokokk 80 °C da 10 daqiqada halok bo'lsa ham, uning toksini nimaga chidaydi?",
+   "c": "1 soat qaynatishga ham chidaydi",
+   "w": [
+    "Sovitilganda toksini yo'qoladi",
+    "80 °C da 10 daqiqada halok bo'ladi",
+    "Qayta isitishda xavfsiz bo'lib qoladi"
+   ],
+   "x": "«uning toksini 1 soat qaynatishga ham chidaydi»"
+  },
+  {
+   "q": "Nima uchun kartoshkali salatlar va makaronli taomlarda stafilokokk toksin hosil qilib ulguradi?",
+   "c": "Ular qayta issiqlik ishlovisiz iste'mol qilinadi, xodim qo'li orqali stafilokokk tushadi",
+   "w": [
+    "Ular nordon mahsulotlar bo'lib, pH 2,2–4,5 oralig'ida yaxshi muhit yaratadi",
+    "Ular germetik idishda saqlanib, anaerob sharoitda toksin hosil bo'lishi uchun qulay",
+    "Ular qayta issiqlik ishlovidan o'tkazilib, xodim qo'li tegmasdan tayyorlanadi"
+   ],
+   "x": "«Kartoshkali salatlar va makaronli taomlar odatda qayta issiqlik ishlovisiz iste'mol qilinadi, shu sababli xodim qo'li orqali tushgan stafilokokk toksin hosil qilib ulguradi»"
+  },
+  {
+   "q": "Stafilokokk bilan mahsulot ifloslanishining asosiy manbai kim?",
+   "c": "Burun-halqumda yoki terida patogen shtammlar tashuvchi xodim",
+   "w": [
+    "Tuproq bilan ifloslangan sabzavot, hayvon va baliq",
+    "Germetik idishdagi uyda konservalangan mahsulotlar",
+    "Sporalari tuproqda yashaydigan klostridiyalar"
+   ],
+   "x": "«Stafilokokk bilan mahsulot ifloslanishining asosiy manbai burun-halqumda yoki terida patogen shtammlar tashuvchi xodim bo'lib»"
+  },
+  {
+   "q": "Botulotoksin bilan ifloslangan mahsulot bilan nima qilinishi shart?",
+   "c": "Uni har qanday holatda yo'qotish shart",
+   "w": [
+    "Uni qayta isitib, xavfsiz qilib iste'mol qilish mumkin",
+    "Uni muzlatgichda 6 °C dan past haroratda saqlash kifoya",
+    "Uni kislotalilik pH 4,5 dan past muhitda qayta ishlash kifoya"
+   ],
+   "x": "«Botulotoksin bilan ifloslangan mahsulotni qayta isitish uning xavfsizligini kafolatlamaydi va uni har qanday holatda yo'qotish shart»"
+  },
+  {
+   "q": "Stafilokokkli toksikoz profilaktikasi nimalarga asoslanadi?",
+   "c": "Xodimlarni muntazam tibbiy ko'rikdan o'tkazish va yiringli jarohati borlarni ishdan chetlatish",
+   "w": [
+    "Xomashyoni yuvish va tozalash, vegetativ mikroflorani yo'qotish uchun zarur issiqlik rejimiga rioya qilish",
+    "Mahsulot kislotaligini xavfsiz darajada saqlash va zardob profilaktikasini mushak ichiga kiritish",
+    "Sut va sut mahsulotlarini pasterizatsiyalamasdan iste'mol qilish va xavfli haroratda saqlash"
+   ],
+   "x": "«Stafilokokkli toksikoz profilaktikasi xodimlarni muntazam tibbiy ko'rikdan o'tkazish, yiringli jarohati borlarni ishdan chetlatish, tayyor mahsulotni tez sovitish, xavfli haroratda 2 soatdan ortiq qoldirmaslik va potensial xavfli mahsulotni 6 °C dan past haroratda saqlashga asoslanadi»"
+  }
+ ]
+}

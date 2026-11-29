@@ -1,0 +1,308 @@
+{
+ "026": [
+  {
+   "q": "Ovqatlanish holati qaysi uch komponent bo'yicha tasniflanadi?",
+   "c": "Haqiqiy ovqatlanish, salomatlik holati va ekologik status",
+   "w": [
+    "Ovqat statusi, alimentar kasallanish va antropometrik mezonlar",
+    "Optimal, ortiqcha va yetishmaydigan ovqat statuslari",
+    "Klinik, biokimyoviy va antropometrik mezonlar"
+   ],
+   "x": "«Ovqatlanish holati uch komponent bo'yicha tasniflanadi: haqiqiy ovqatlanish, salomatlik holati va ekologik status»"
+  },
+  {
+   "q": "Tana vazni indeksi (BMI) bo'yicha ortiqcha tana vazni qaysi oraliqda?",
+   "c": "25,1–30 oralig'i",
+   "w": [
+    "18,5–25 oralig'i",
+    "30,1 dan yuqori oralig'i",
+    "18,5 dan past oralig'i"
+   ],
+   "x": "«bo'yicha maqbul diapazon 18,5–25 deb qabul qilingan, 25,1–30 oralig'i ortiqcha tana vazni»"
+  },
+  {
+   "q": "Tana vazni indeksi tasnifining kamchiligi nima?",
+   "c": "Tana tarkibini aks ettirmaydi, mushak massasi yuqori kishilarda natija noto'g'ri baholanishi mumkin",
+   "w": [
+    "Bo'y va vaznni talab qilgani uchun ommaviy skrining uchun noqulay hisoblanadi",
+    "Faqat bel aylanasining son aylanasiga nisbatini hisobga oladi, teri osti yog'ini o'lchamaydi",
+    "Ovqat statusining biokimyoviy markerlarini qon zardobi va peshobdan aniqlay olmaydi"
+   ],
+   "x": "«Biroq u tana tarkibini aks ettirmaydi, shu sababli mushak massasi yuqori kishilarda natijalar noto'g'ri baholanishi mumkin»"
+  },
+  {
+   "q": "Kaliper o'lchovlari qaysi nuqtalarda olinadi?",
+   "c": "Qo'ltiq o'rta chizig'idan ko'krak uchigacha, kindik darajasida, kurak burchagi ostida va yelka orqasida",
+   "w": [
+    "Bel aylanasi sathida, son aylanasi sathida, kindik darajasida va yelka orqasida",
+    "Qo'ltiq o'rta chizig'idan ko'krak uchigacha, bel aylanasi va son aylanasi sathida",
+    "Kindik darajasida, qon zardobi sathida va kurak burchagi ostida hamda tirnoqda"
+   ],
+   "x": "«Kaliper o'lchovlari tananing uchta nuqtasida (qo'ltiq o'rta chizig'idan ko'krak uchigacha, kindik darajasida va kurak burchagi ostida) hamda yelka orqasida olinadi»"
+  },
+  {
+   "q": "Bel aylanasining son aylanasiga nisbati qancha dan oshsa, abdominal semizlik xavfi ayniqsa ahamiyatli bo'ladi?",
+   "c": "0,85 dan oshsa",
+   "w": [
+    "18,5 dan oshsa",
+    "25,1 dan oshsa",
+    "0,5 dan oshsa"
+   ],
+   "x": "«Bel aylanasining son aylanasiga nisbati 0,85 dan oshsa, bu xavf ayniqsa ahamiyatli bo'ladi»"
+  },
+  {
+   "q": "Qaysi vitaminlar fiziologik normadan 5–10 baravar ortiq uzoq tushsa, gipervitaminoz kuzatilishi mumkin?",
+   "c": "Yog'da eruvchan A va D vitaminlari",
+   "w": [
+    "Qon zardobida eruvchan B1 va C vitaminlari",
+    "Qon zardobi va peshobdagi B1 vitamini",
+    "Eritrotsitlardagi transketolaza ferment vitamini"
+   ],
+   "x": "«Yog'da eruvchan A va D vitaminlari fiziologik normadan 5–10 baravar ortiq uzoq tushsa, gipervitaminoz kuzatilishi mumkin»"
+  },
+  {
+   "q": "B1 vitamini tanqisligida qaysi ferment faolligi pasayadi?",
+   "c": "Eritrotsitlardagi transketolaza",
+   "w": [
+    "Qon zardobidagi xolesterin",
+    "Peshobdagi fosfolipid",
+    "So'lakdagi trigliserid"
+   ],
+   "x": "«B1 vitamini tanqisligida eritrotsitlardagi transketolaza faolligi pasayadi»"
+  },
+  {
+   "q": "Biokimyoviy mezonlar klinik belgilarga nisbatan qanday afzallikka ega?",
+   "c": "Klinik belgilar paydo bo'lmasidan oldin tanqislikni aniqlashga imkon beradi",
+   "w": [
+    "Haqiqiy ovqatlanishni normalar bilan taqqoslashga imkon beradi",
+    "Faqat ommaviy skrining uchun bo'y va vaznni o'lchashga imkon beradi",
+    "Semizlik xavf darajasini bel va son aylanasi nisbati orqali aniqlashga imkon beradi"
+   ],
+   "x": "«Biokimyoviy mezonlar klinik belgilar paydo bo'lmasidan oldin tanqislikni aniqlashga imkon beradi»"
+  },
+  {
+   "q": "Tana vazni oshishida isbotlangan xavf kamaytiruvchi omillar qaysilar?",
+   "c": "Muntazam jismoniy faollik va ratsionda oziq tolalarining ko'pligi",
+   "w": [
+    "Kam harakatli hayot tarzi va yuqori kaloriyali ovqatlarni muntazam iste'mol qilish",
+    "Shirin salqin ichimliklarni muntazam ichish va tezkor ovqatlanish mahsulotlari",
+    "Kaliper bilan teri osti yog' qatlamini o'lchash va bel aylanasini kamaytirish"
+   ],
+   "x": "«Isbotlangan xavf kamaytiruvchi omillar muntazam jismoniy faollik va ratsionda oziq tolalarining ko'pligi»"
+  },
+  {
+   "q": "Ovqatlanish holati qanday baholanadi?",
+   "c": "Yagona ko'rsatkichga qarab emas, mezonlar majmuasiga qarab",
+   "w": [
+    "Tana vazni indeksiga qarab, boshqa mezonlarsiz",
+    "Biokimyoviy markerlarga qarab, klinik ma'lumotlarsiz",
+    "Haqiqiy ovqatlanishga qarab, kasallanish ko'rsatkichlarisiz"
+   ],
+   "x": "«Ovqatlanish holati yagona ko'rsatkich bilan emas, mezonlar majmuasi bilan baholanadi»"
+  }
+ ],
+ "027": [
+  {
+   "q": "Ovqatlanish holatini baholash bosqichlari nimadan boshlanadi?",
+   "c": "Haqiqiy ovqatlanishni o'rganishdan",
+   "w": [
+    "Ovqat statusini baholashdan",
+    "Ekologik statusni tahlil qilishdan",
+    "Optimallash va nazoratdan"
+   ],
+   "x": "«Ovqatlanish holatini tahlil qilish va tuzatish bosqichlari haqiqiy ovqatlanishni o'rganishdan boshlanadi»"
+  },
+  {
+   "q": "Birinchi bosqichda qaysi ma'lumotlar aniqlanadi?",
+   "c": "Oziq-ovqat to'plami, nutrient tarkibi va ovqatlanish tartibi",
+   "w": [
+    "Qon hamda peshobning laboratoriya tekshiruvi ma'lumotlari",
+    "Bo'y, tana vazni va teri osti yog' qatlami qalinligi",
+    "Ekologik xavf manbalari, yo'llari va begona ta'sir mexanizmlari"
+   ],
+   "x": "«Bu bosqichda oziq-ovqat to'plami, nutrient tarkibi va ovqatlanish tartibi aniqlanadi»"
+  },
+  {
+   "q": "Ikkinchi bosqichda olingan ma'lumotlar nimaga taqqoslanadi?",
+   "c": "Kasbiy guruh, jins va yoshga mos ratsional ovqatlanish normalariga",
+   "w": [
+    "Tana vazni indeksining maqbul 18,5–25 diapazoniga hamda bel va son aylanalari nisbatiga",
+    "Qon zardobi, peshob va so'lakdagi vitamin va mineral markerlarga",
+    "Alimentar bog'liq kasallanish tuzilmasi va xavf guruhlariga"
+   ],
+   "x": "«Taqqoslash kasbiy guruh, jins va yoshga mos normalar bo'yicha o'tkaziladi»"
+  },
+  {
+   "q": "Uchinchi bosqichda ovqat statusini o'rganishda qaysi uch guruh ma'lumot baholanadi?",
+   "c": "Jismoniy rivojlanish ma'lumotlari, mikronutrient muvozanati belgilari va qon hamda peshobning laboratoriya tekshiruvi",
+   "w": [
+    "Haqiqiy ovqatlanish, salomatlik holati va ekologik status ko'rsatkichlari, ya'ni uchta komponent bo'yicha",
+    "Oziq-ovqat to'plami, nutrient tarkibi, ovqatlanish tartibi va alimentar bog'liq kasallanish tuzilmasi",
+    "Ekologik xavf manbalari, ta'sir yo'llari va begona ta'sir mexanizmlari haqidagi ma'lumotlar"
+   ],
+   "x": "«Ovqat statusini o'rganishda jismoniy rivojlanish ma'lumotlari, mikronutrient muvozanati buzilishining belgilari va qon hamda peshobning laboratoriya tekshiruvi baholanadi»"
+  },
+  {
+   "q": "To'rtinchi bosqichda nima tahlil qilinadi?",
+   "c": "Alimentar bog'liq kasallanish tuzilmasi",
+   "w": [
+    "Ekologik xavf manbalari va yo'llari",
+    "Haqiqiy ovqatlanish va normalar farqi",
+    "Jismoniy rivojlanish ma'lumotlari"
+   ],
+   "x": "«Ovqat statusi bilan bog'liq salomatlik holati alimentar bog'liq kasallanish tuzilmasi bo'yicha baholanadi»"
+  },
+  {
+   "q": "Noqulay ekologik hududlarda yashovchi aholi ratsionida nima ko'zda tutiladi?",
+   "c": "Himoya xususiyatli moddalar (vitaminlar, minerallar, oziq tolalari) miqdorini oshirish",
+   "w": [
+    "Quvvat sarfini kamaytirish va yog' hamda uglevod miqdorini cheklash",
+    "Yog'da eruvchan A va D vitaminlarini fiziologik normadan 5–10 baravar oshirish",
+    "Ovqatlanishni tashkil etilgan jamoalarda yoyma-taomnomalar bo'yicha hisoblash"
+   ],
+   "x": "«ovqatlanish ratsionida himoya xususiyatli moddalar (vitaminlar, minerallar, oziq tolalari) miqdorini oshirish ko'zda tutiladi»"
+  },
+  {
+   "q": "Oltinchi (integral tahlil) bosqich nimadan iborat?",
+   "c": "Barcha bosqichlar ma'lumotlarini birgalikda tahlil qilib, ovqatlanish holatiga integral baho berish",
+   "w": [
+    "Haqiqiy ovqatlanishni optimallashtirish bo'yicha tavsiyalar berish va takroriy baholash",
+    "Antropometrik ma'lumotlarni normalar bilan taqqoslab, quvvat sarfini aniqlash",
+    "Alimentar bog'liq kasallanish tuzilmasini tahlil qilib, xavf guruhlarini ajratish"
+   ],
+   "x": "«Barcha bosqichlar ma'lumotlari birgalikda tahlil qilinib, ovqatlanish holatiga integral baho beriladi»"
+  },
+  {
+   "q": "Yettinchi (yakuniy) bosqichda nima amalga oshiriladi?",
+   "c": "Haqiqiy ovqatlanishni optimallashtirish bo'yicha tavsiyalar beriladi",
+   "w": [
+    "Barcha bosqichlar ma'lumotlari birgalikda tahlil qilinib, integral baho beriladi",
+    "Ekologik xavf manbalari va organizmga begona ta'sir mexanizmlari baholanadi",
+    "Ovqat statusi optimal, ortiqcha yoki yetishmaydigan deb tasniflanadi"
+   ],
+   "x": "«Yakuniy bosqichda haqiqiy ovqatlanishni optimallashtirish bo'yicha tavsiyalar beriladi»"
+  },
+  {
+   "q": "Takroriy baholash nimani ko'rsatadi?",
+   "c": "Tuzatish samaradorligini ko'rsatadi",
+   "w": [
+    "Alimentar moslashishning asosini ko'rsatadi",
+    "Yashirin tanqislikni ko'rsatadi",
+    "Kasbiy guruhlar bo'yicha quvvat sarfini ko'rsatadi"
+   ],
+   "x": "«Takroriy baholash tuzatish samaradorligini ko'rsatadi va kerak bo'lsa tavsiyalarni o'zgartirishga imkon beradi»"
+  },
+  {
+   "q": "Haqiqiy ovqatlanishni o'rganish usullarining natijalar aniqligi qaysi tartibda kamayadi?",
+   "c": "Laboratoriya, yozib olish, tasvirlash va anketa usullari tartibida",
+   "w": [
+    "Anketa, tasvirlash, yozib olish va laboratoriya usullari tartibida",
+    "Tasvirlash, anketa, laboratoriya va yozib olish usullari tartibida",
+    "Yozib olish, laboratoriya, anketa va tasvirlash usullari tartibida"
+   ],
+   "x": "«natijalar aniqligi esa laboratoriya, yozib olish, tasvirlash va anketa usullari tartibida kamayadi»"
+  }
+ ],
+ "028": [
+  {
+   "q": "Quvvat tushishining sarfdan 15–20 foiz ortiq bo'lishi tana vazniga qanday ta'sir qilishi mumkin?",
+   "c": "Tana vaznining yiliga 2–3 kg oshishiga olib kelishi mumkin",
+   "w": [
+    "Tana vaznining yiliga 15–20 kg oshishiga olib kelishi mumkin",
+    "Tana vaznining yiliga 2–3 kg kamayishiga olib kelishi mumkin",
+    "Tana vaznining yiliga 50 kg oshishiga olib kelishi mumkin"
+   ],
+   "x": "«quvvat tushishining sarfdan 15–20 foiz ortiq bo'lishi tana vaznining yiliga 2–3 kg oshishiga olib kelishi mumkin»"
+  },
+  {
+   "q": "Jismoniy rivojlanishni baholashda tana vazni va bo'y qanday aniqlikda o'lchanadi?",
+   "c": "Tana vazni 100 g gacha, bo'y esa 0,5 sm gacha",
+   "w": [
+    "Tana vazni 500 g gacha, bo'y esa 1 sm gacha",
+    "Tana vazni 1 kg gacha, bo'y esa 0,5 sm gacha",
+    "Tana vazni 100 g gacha, bo'y esa 5 sm gacha"
+   ],
+   "x": "«Tana vazni 100 g gacha, bo'y esa 0,5 sm gacha aniqlikda o'lchanadi»"
+  },
+  {
+   "q": "Rivojlangan mamlakatlarda ortiqcha tana vazni chastotasi aholining qancha foizini tashkil qiladi?",
+   "c": "50 foizi va undan ko'pini",
+   "w": [
+    "15–20 foizi va undan ko'pini",
+    "30 foizi va undan ko'pini",
+    "2–3 foizi va undan ko'pini"
+   ],
+   "x": "«Rivojlangan mamlakatlarda ortiqcha tana vazni chastotasi aholining 50 foizi va undan ko'pini tashkil qiladi»"
+  },
+  {
+   "q": "Nima uchun faqat tana vazniga tayanish kamlik qiladi?",
+   "c": "Vazn yog' qatlami emas, mushak to'qimalarining yaxshi rivojlanishi hisobiga ham oshgan bo'lishi mumkin",
+   "w": [
+    "Vazn faqat kaliper bilan o'lchanganda aniqlanadi va BMI formulasida qatnashmaydi",
+    "Vazn bel aylanasining son aylanasiga nisbati 0,85 dan oshganda o'z-o'zidan pasayadi",
+    "Vazn raxit va avitaminozlarda doim oshadi, bunda profil jismoniy rivojlanishni aks ettirmaydi"
+   ],
+   "x": "«chunki vazn yog' qatlami emas, mushak to'qimalarining yaxshi rivojlanishi hisobiga ham oshgan bo'lishi mumkin»"
+  },
+  {
+   "q": "Kaliper qanday maqsadda ishlatiladi?",
+   "c": "Teri osti yog' qatlamining qalinligini o'lchashda",
+   "w": [
+    "Bo'y va tana vaznini 0,5 sm va 100 g aniqlikda o'lchashda",
+    "Bel aylanasining son aylanasiga nisbatini hisoblashda",
+    "Tana vazni indeksini BMI formulasi bo'yicha hisoblashda"
+   ],
+   "x": "«Shu sababli teri osti qatlamlarining qalinligi aniqlanadi»"
+  },
+  {
+   "q": "Bel aylanasining son aylanasiga nisbati qancha dan oshsa, abdominal yog'lar xavfi ayniqsa ahamiyatli bo'ladi?",
+   "c": "0,85 dan oshsa",
+   "w": [
+    "0,5 dan oshsa",
+    "18,5 dan oshsa",
+    "25,1 dan oshsa"
+   ],
+   "x": "«Bel aylanasining son aylanasiga nisbati 0,85 dan oshsa, bu xavf ayniqsa ahamiyatli bo'ladi»"
+  },
+  {
+   "q": "Ovqat statusi optimal bo'lganda jismoniy rivojlanish profili qanday bo'ladi?",
+   "c": "BMI maqbul chegarada va yog' qatlami me'yorda",
+   "w": [
+    "Ortiqcha vazn yoki semizlik kuzatiladi",
+    "Vazn tanqisligi kuzatiladi",
+    "Bo'y o'sishi to'xtab, raxit belgilari kuzatiladi"
+   ],
+   "x": "«ovqat statusi optimal bo'lsa BMI maqbul chegarada va yog' qatlami me'yorda»"
+  },
+  {
+   "q": "Bolalar organizmida qaysi kasallik ayniqsa jismoniy rivojlanish buzilishiga olib keladi?",
+   "c": "Raxit",
+   "w": [
+    "Singa",
+    "Pellagra",
+    "Beri-beri"
+   ],
+   "x": "«Bolalar organizmida raxit ayniqsa jismoniy rivojlanish buzilishiga olib keladi»"
+  },
+  {
+   "q": "Ortiqcha vazn profilaktikasida passiv dam olish vaqtini qanday cheklash tavsiya etiladi?",
+   "c": "Televizor ko'rishni cheklash",
+   "w": [
+    "Ona suti bilan boqishni cheklash",
+    "Meva va sabzavot iste'molini cheklash",
+    "Jismoniy faollik vaqtini cheklash"
+   ],
+   "x": "«passiv dam olish vaqtini, ya'ni televizor ko'rishni cheklash»"
+  },
+  {
+   "q": "Alimentar semizlik rivojlanishida eng salbiy o'rinni nima egallaydi?",
+   "c": "Hayvon yog'lari hamda mono- va disaxaridlar hisobiga yuqori quvvatli ovqatlarning ortiqcha tushishi",
+   "w": [
+    "Meva, sabzavot va glikemik indeksi past mahsulotlarning ortiqcha iste'mol qilinishi",
+    "Ratsionda oziq tolalarining ko'pligi va muntazam jismoniy faollikning yetishmasligi",
+    "Passiv dam olish vaqtining qisqarishi va har kuni 30 daqiqa jismoniy faollikning saqlanishi"
+   ],
+   "x": "«Hayvon yog'lari hisobiga, shuningdek mono- va disaxaridlar hisobiga yuqori quvvatli ovqatlarning ortiqcha tushishi alimentar semizlik rivojlanishida eng salbiy o'rin tutadi»"
+  }
+ ]
+}

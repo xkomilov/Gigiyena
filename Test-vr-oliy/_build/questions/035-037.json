@@ -1,0 +1,308 @@
+{
+ "035": [
+  {
+   "q": "Mikotoksinlar nima?",
+   "c": "Mikroskopik zamburug'larning ikkilamchi metabolitlari bo'lgan tabiiy organik birikmalar",
+   "w": [
+    "Aspergillus, Penicillium va Fusarium turkumlarining boshoqlilar va soya donlarida o'sadigan hujayralari",
+    "Hujayra himoyasi bo'lgan glutation, A, C va E vitaminlari kabi organik birikmalar",
+    "Hayvonlar emidagi toksin konsentratsiyasini pasaytiruvchi nonaflatoksigen zamburug'lar turlari"
+   ],
+   "x": "«Mikotoksinlar tuproqdagi turli o'simliklarda parazitlik qiladigan mikroskopik zamburug'larning ikkilamchi metabolitlari bo'lib, murakkab kimyoviy tuzilishga ega tabiiy organik birikmalardir»"
+  },
+  {
+   "q": "Mikotoksinlar qanday haroratga chidamli?",
+   "c": "O'ta issiqlikka chidamli, 100 °C va undan yuqori haroratga bardosh beradi",
+   "w": [
+    "Issiqlikka chidamsiz, pishirishda to'liq parchalanadi va mahsulotdan yo'qoladi",
+    "Faqat harorat 12 °C dan past hamda 42 °C dan yuqori bo'lganda toksin hosil qiladi",
+    "Yuqori namlik 30 % dan oshganda issiqlik ta'sirida o'z-o'zidan parchalanadi"
+   ],
+   "x": "«Mikotoksinlar o'ta issiqlikka chidamli, 100 °C va undan yuqori haroratga bardosh beradi»"
+  },
+  {
+   "q": "Aflatoksinlarni qaysi zamburug'lar hosil qiladi?",
+   "c": "A. flavus va boshqa aspergillalar",
+   "w": [
+    "Fusarium va Claviceps purpurea turkumlari",
+    "Penicillium va Claviceps purpurea",
+    "Fusarium turkumi zamburug'lari"
+   ],
+   "x": "«A. flavus va boshqa aspergillalar boshoqli o'simliklar (makkajo'xori, bug'doy, sorgo, suli, tariq, sholi), soya, yong'oq, ziravorlar, yeryong'oq va yog' olinadigan ekinlarda B1, B2, G1, G2 turidagi aflatoksinlarni hosil qiladi»"
+  },
+  {
+   "q": "Aflatoksin hosil bo'lishi uchun harorat optimumi qancha?",
+   "c": "Harorat optimumi 24–35 °C",
+   "w": [
+    "Harorat optimumi 12 °C dan past",
+    "Harorat optimumi 42 °C dan yuqori",
+    "Harorat optimumi 100 °C va undan yuqori"
+   ],
+   "x": "«harorat optimumi 24–35 °C»"
+  },
+  {
+   "q": "Sutdagi M1 aflatoksin miqdori em bilan tushgan B turidagi aflatoksinlarning qancha qismini tashkil qiladi?",
+   "c": "O'rtacha 1–2 % ini",
+   "w": [
+    "O'rtacha 25–30 % ini",
+    "O'rtacha 9 % ini",
+    "O'rtacha 18 % ini"
+   ],
+   "x": "«sutdagi M1 miqdori em bilan tushgan B turidagi aflatoksinlar yig'indisining o'rtacha 1–2 % ini tashkil qiladi»"
+  },
+  {
+   "q": "Aflatoksikozning o'tkir shaklida qanday belgilar kuzatiladi?",
+   "c": "Jigarning gemorragik nekrozi, shishlar va letargiya",
+   "w": [
+    "Timus aplaziyasi, limfotsitlar soni pasayishi va vaksinatsiyaga javobning susayishi",
+    "Tana massasi pasayishi, bolalarda bo'y o'sishining sekinlashishi",
+    "Mog'orlagan don, yeryong'oq va quritilgan mevalarning iste'molga yaroqsizligi"
+   ],
+   "x": "«O'tkir intoksikatsiya katta doza tushganda paydo bo'lib, jigarning gemorragik nekrozi, shishlar va letargiya bilan ifodalanadi»"
+  },
+  {
+   "q": "Aflatoksin B va C gepatiti viruslari bilan uyg'unlashganda jigar saratoni xavfi necha marta ortadi?",
+   "c": "25–30 marta",
+   "w": [
+    "9 marta",
+    "2–3 marta",
+    "500 marta"
+   ],
+   "x": "«jigar saratoni xavfi 25–30 marta ortadi»"
+  },
+  {
+   "q": "Aflatoksinning qoldiq miqdori o'simlik mahsulotlarida va sutda qancha bo'lishi me'yorlangan?",
+   "c": "O'simlik mahsulotlarida 5 mkg/kg, sutda 0,5 mkg/kg",
+   "w": [
+    "O'simlik mahsulotlarida 0,5 mkg/kg, sutda 5 mkg/kg",
+    "O'simlik mahsulotlarida 25 mkg/kg, sutda 2,5 mkg/kg",
+    "O'simlik mahsulotlarida 9 mkg/kg, sutda 1 mkg/kg"
+   ],
+   "x": "«o'simlik mahsulotlarida 5 mkg/kg va sutda 0,5 mkg/kg»"
+  },
+  {
+   "q": "Aflatoksikozlar qaysi hududlardagi mamlakatlarda eng ko'p tarqalgan?",
+   "c": "40° shimoliy va janubiy kengliklar orasidagi mamlakatlarda",
+   "w": [
+    "Harorat 12 °C dan past bo'lgan va namligi 30 % dan oshgan hududlarda",
+    "Iqlim isishi tufayli toksigen zamburug'lar tarqalmagan mamlakatlarda",
+    "Aflatoksin nazorati kuchaytirilgan import va eksport mamlakatlarida"
+   ],
+   "x": "«Aflatoksikozlar 40° shimoliy va janubiy kengliklar orasidagi mamlakatlarda eng ko'p tarqalgan»"
+  },
+  {
+   "q": "Mog'orlagan mahsulotlar nima uchun iste'molga yaroqsiz deb baholanadi?",
+   "c": "Toksin pishirishda parchalanmaydi",
+   "w": [
+    "Toksin pishirishda to'liq yo'qoladi",
+    "Zamburug'lar mahsulotda sporalar hosil qiladi",
+    "Mahsulot namligi 8–9 % gacha pasayadi"
+   ],
+   "x": "«Mog'orlagan mahsulotlar, ayniqsa don, yeryong'oq, yong'oq va quritilgan mevalar iste'molga yaroqsiz deb baholanadi, chunki toksin pishirishda parchalanmaydi»"
+  }
+ ],
+ "036": [
+  {
+   "q": "Mikrob etiologiyali zaharlanishning majburiy omillari nechta va qaysilar?",
+   "c": "Ikkita: mikrob agenti bilan ifloslanish hamda ko'payishi va toksin yaralishi uchun sharoit mavjudligi",
+   "w": [
+    "Ikkita: xomashyo yetishtirish va tayyor taomni realizatsiya qilish sharoitlari bo'lishi",
+    "Uchta: oziq xomashyosi, ovqat va odam hamda ularning o'zaro bog'liqligi mavjudligi",
+    "Ikkita: shaxsiy gigiyena buzilishi va xodimlarning tibbiy ko'rikdan o'tmasligi holati"
+   ],
+   "x": "«Mikrob etiologiyali zaharlanish paydo bo'lishining majburiy omillari ikkita: oziq xomashyosi yoki tayyor taomning mikrob agenti bilan ifloslanishi hamda uning ko'payishi va toksin yaralishi uchun sharoit mavjudligi»"
+  },
+  {
+   "q": "Birlamchi ifloslanish nima bilan bog'liq?",
+   "c": "Kasal yoki tashuvchi hayvonlardan olingan go'sht, sut va parranda go'shti xomashyosiga",
+   "w": [
+    "Sifatsiz suv ishlatilishi, kasallar va tashuvchilarning ishlashi hamda sanitariya holatining qoniqarsizligiga",
+    "Texnologik shartlarga rioya qilmaslik va xodimlarning shaxsiy gigiyena qoidalarini buzishiga",
+    "Asbob-uskunalar, jihozlar va idishlar bilan aloqada bo'lish natijasidagi mikroblar bilan zararlanishga"
+   ],
+   "x": "«Birlamchi ifloslanish hayvonlardan olingan oziq xomashyosi, ya'ni kasal yoki tashuvchi jonivorlardan olingan go'sht, sut va parranda go'shti bilan bog'liq»"
+  },
+  {
+   "q": "Ikkilamchi ifloslanishga qaysi omillar sabab bo'ladi?",
+   "c": "Sifatsiz suv ishlatilishi, kasallar va tashuvchilarning ishlashi, obyektning qoniqarsiz sanitariya holati",
+   "w": [
+    "Kasal yoki tashuvchi jonivorlardan olingan go'sht, sut va parranda go'shti xomashyosi",
+    "Tuproq, suv, maishiy chiqindi, hasharotlar va baliqlar kabi abiogen muhit manbalari",
+    "Mahsulot partiyasining nooziqa utilizatsiya qilinishi va bolalar oziq-ovqatlarida ishlatilmasligi"
+   ],
+   "x": "«Ikkilamchi ifloslanish ovqat tayyorlashda sifatsiz suv ishlatilishi, oziq-ovqat obyektlarida kasal va tashuvchilarning ishlashi, obyektning sanitariya-epidemiologik holati qoniqarsizligi»"
+  },
+  {
+   "q": "Mezofil mikroorganizmlar qaysi haroratda xavfli ko'payadi?",
+   "c": "15 dan 45 °C gacha bo'lgan oraliqda",
+   "w": [
+    "6 °C dan past bo'lgan oraliqda",
+    "65 °C dan yuqori bo'lgan oraliqda",
+    "75 °C dan yuqori bo'lgan oraliqda"
+   ],
+   "x": "«15 dan 45 °C gacha bo'lgan optimal oraliqda, ya'ni xavfli haroratda»"
+  },
+  {
+   "q": "Bitta bakteriya hujayrasi 5 soatda necha nusxa beradi?",
+   "c": "1 million nusxa beradi",
+   "w": [
+    "2 nusxa beradi",
+    "15–20 nusxa beradi",
+    "45 nusxa beradi"
+   ],
+   "x": "«bitta hujayra 5 soatda 1 million nusxa beradi»"
+  },
+  {
+   "q": "Potensial xavfli mahsulotlar qanday haroratda saqlansa, mikroorganizmlar o'smaydi?",
+   "c": "6 °C dan past haroratda",
+   "w": [
+    "15 °C dan yuqori haroratda",
+    "45 °C dan yuqori haroratda",
+    "65 °C dan yuqori haroratda"
+   ],
+   "x": "«Potensial xavfli mahsulotlarni 6 °C dan past haroratda saqlaganda mikroorganizmlar o'smaydi»"
+  },
+  {
+   "q": "Qaysi bakteriyalar qat'iy anaerob hisoblanadi?",
+   "c": "Klostridiyalar",
+   "w": [
+    "Listeriya va yersiniya",
+    "Fakultativ anaerob bakteriyalar",
+    "Mezofil bakteriyalar"
+   ],
+   "x": "«faqat klostridiyalar qat'iy anaerob»"
+  },
+  {
+   "q": "Ish kiyimi va jihozlarni smena davomida almashtirmaslik qaysi omilga misol bo'ladi?",
+   "c": "Ishlab chiqarish gigiyenasiga rioya qilmaslikka",
+   "w": [
+    "Hayvon xomashyosiga yetarlicha issiqlik ishlovi berilmasligiga",
+    "Tayyor mahsulotni noto'g'ri sovitish va saqlashga",
+    "Xomashyo sifatini va texnologik jarayon uzluksizligini nazorat qilishga"
+   ],
+   "x": "«Shaxsiy gigiyena buzilishi va ishlab chiqarish gigiyenasiga rioya qilmaslik (ish kiyimi va jihozlarni smena davomida almashtirmaslik) bunga sabab»"
+  },
+  {
+   "q": "Proteusning yo'qolishi qaysi haroratda kafolatlanadi?",
+   "c": "75 °C dan yuqori haroratda",
+   "w": [
+    "65 °C dan yuqori haroratda",
+    "45 °C dan yuqori haroratda",
+    "6 °C dan past haroratda"
+   ],
+   "x": "«Proteusning yo'qolishi 75 °C dan yuqori haroratda kafolatlanadi»"
+  },
+  {
+   "q": "Aralash etiologiyali zaharlanishlar qanday sharoitda qayd etilishi mumkin?",
+   "c": "Sanitariya qoidalari qo'pol buzilgan sharoitda toksikoinfeksiya va toksikoz birga",
+   "w": [
+    "Sanitariya qoidalariga rioya qilinib, mahsulot to'g'ri sovitilgan sharoitda toksikoinfeksiya va toksikoz",
+    "Faqat bitta omil, ya'ni ifloslangan xomashyo bo'lgan sharoitda",
+    "Tashuvchi xodim bo'lmagan va issiqlik ishlovi yetarli bo'lgan sharoitda ikki omil birga"
+   ],
+   "x": "«Sanitariya qoidalari qo'pol buzilgan sharoitda aralash etiologiyali zaharlanishlar, ya'ni toksikoinfeksiya va toksikoz birga qayd etilishi mumkin»"
+  }
+ ],
+ "037": [
+  {
+   "q": "Mikrobsiz zaharlanishlarning sabablari qaysi uch guruhga bo'linadi?",
+   "c": "Tabiatan zaharli mahsulotlar, muayyan sharoitda zaharli bo'ladigan mahsulotlar va kimyoviy moddalar (ksenobiotiklar)",
+   "w": [
+    "Zaharli qo'ziqorinlar, zaharli o'simliklar va dengiz mahsulotlari toksinlari bilan zaharlanishlar",
+    "Pestitsidlar, nitratlar, polixlorli bifenillar va veterinariya preparatlari bilan zaharlanishlar",
+    "Retinol miqdori yuqori jigarlar, gormonlarga boy bezlar va ba'zi baliq turlari bilan zaharlanishlar"
+   ],
+   "x": "«Mikrobsiz zaharlanishlarning sabablari uch guruhga bo'linadi: tabiatan zaharli mahsulotlar, muayyan sharoitda zaharli bo'ladigan mahsulotlar va kimyoviy moddalar (ksenobiotiklar)»"
+  },
+  {
+   "q": "Rangpar poganka, muxomorlar va shayton zamburug'idan saqlanishning yagona yo'li nima?",
+   "c": "Ularni ishlatmaslik",
+   "w": [
+    "Qaynatib iste'mol qilish",
+    "Quritib iste'mol qilish",
+    "Marinadlab iste'mol qilish"
+   ],
+   "x": "«shu sababli yagona himoya ularni ishlatmaslikdir»"
+  },
+  {
+   "q": "Zaharli o'simliklar mevalaridan zaharlanish asosan kimlar orasida uchraydi?",
+   "c": "Asosan bolalar orasida",
+   "w": [
+    "Asosan tajribasiz qo'ziqorin terivchilar orasida",
+    "Asosan oziq-ovqat korxonalari xodimlari orasida",
+    "Asosan baliq iste'mol qiluvchilar orasida"
+   ],
+   "x": "«Yovvoyi o'sadigan zaharli o'simliklar mevalaridan zaharlanish asosan bolalar orasida uchraydi»"
+  },
+  {
+   "q": "Zaharli o'simliklardan zaharlanishda yashirin davr qancha?",
+   "c": "O'ta qisqa, 30 daqiqadan 1 soatgacha",
+   "w": [
+    "Qisqa, 20 daqiqadan 3 soatgacha",
+    "O'ta qisqa, 4–6 soatgacha",
+    "Qisqa, 100 daqiqadan 1 soatgacha"
+   ],
+   "x": "«barchasida yashirin davr o'ta qisqa (30 daqiqadan 1 soatgacha)»"
+  },
+  {
+   "q": "Muayyan sharoitda zaharli bo'ladigan o'simlik mahsulotlariga qaysilar kiradi?",
+   "c": "Amigdalin tutgan achchiq mag'zi, fazin bo'lgan xom loviya qo'zoqlari va solanin tutgan kartoshka",
+   "w": [
+    "Rangpar poganka, muxomorlar va shayton zamburug'i hamda shaytonkosa va bangidevona",
+    "Tetrodotoksin saqlovchi fugu baliqlarining terisi, jigari, ikrasi va ichak-chavog'i",
+    "Tyulen va ayiq jigari hamda oshqozonosti va buyrakusti bezlari"
+   ],
+   "x": "«shaftoli, o'rik, olcha va bodom danagining amigdalin tutgan achchiq mag'zi, to'g'ri pazandalik ishlovi berilmagan shartli qo'ziqorinlar, tarkibida fazin bo'lgan xom loviya qo'zoqlari»"
+  },
+  {
+   "q": "Qaysi hayvonlar jigarini iste'mol qilganda retinol miqdori juda yuqori bo'lgani uchun o'tkir zaharlanish yuz beradi?",
+   "c": "Tyulen, ayiq va ba'zi jonivorlar jigarini",
+   "w": [
+    "Oshqozonosti va buyrakusti bezlarini",
+    "Tetrodotoksin saqlovchi fugu baliqlarining jigarini",
+    "So'yilgan hayvonlarning ichki sekretsiya bezlarini"
+   ],
+   "x": "«Tyulen, ayiq va ba'zi jonivorlar jigarini iste'mol qilganda retinol miqdori juda yuqori (100 g da bir necha yuz mg) bo'lgani uchun o'tkir zaharlanish yuz beradi»"
+  },
+  {
+   "q": "Tetrodotoksin qaysi baliqlarda mavjud?",
+   "c": "Fugu kabi baliqlarning terisi, jigari, ikrasi va ichak-chavog'ida",
+   "w": [
+    "Tyulen va ayiq jigari hamda oshqozonosti va buyrakusti bezlarida",
+    "Nobaliq dengiz mahsulotlari va ba'zi baliq turlarining ichki bezlarida",
+    "Shaftoli, o'rik va olcha danagining achchiq mag'zida"
+   ],
+   "x": "«Tetrodotoksin eng xavfli bo'lib, fugu kabi baliqlarning terisi, jigari, ikrasi va ichak-chavog'ida mavjud»"
+  },
+  {
+   "q": "Tetrodotoksin bilan zaharlanishning birinchi belgilari qaysilar?",
+   "c": "Lablar va tilning sezgirligi yo'qolishi, so'ngra paresteziya, bosh aylanishi, qayt qilish",
+   "w": [
+    "Yashirin davri o'ta qisqa bo'lgan alkaloid va glikozidlar bilan bog'liq polimorf belgilar",
+    "Yashirin davri 30 daqiqadan 1 soatgacha bo'lgan alkaloid va glikozid belgilari",
+    "Gipervitaminoz A ga mos klinik belgilar, issiqlik ishlovi bilan bartaraf etilmaydi"
+   ],
+   "x": "«Zaharlanishning birinchi belgilari 20 daqiqadan 3 soatgacha lablar va tilning sezgirligi yo'qolishi, so'ngra paresteziya, bosh aylanishi, qayt qilish bo'lib»"
+  },
+  {
+   "q": "Kimyoviy etiologiyali zaharlanishlarning sabablari qaysilar?",
+   "c": "Og'ir metallar va mishyak, pestitsidlar, nitrat va nitritlar, nitrozaminlar, polixlorli bifenillar",
+   "w": [
+    "Zaharli qo'ziqorinlar, yovvoyi o'simliklar, belladonna, bangidevona va kanakunjut",
+    "Amigdalin, fazin va solanin tutgan o'simlik mahsulotlari hamda tetrodotoksin",
+    "Tyulen va ayiq jigari, ichki sekretsiya bezlari va ba'zi dengiz mahsulotlari"
+   ],
+   "x": "«Kimyoviy etiologiyali zaharlanishlarning sabablari og'ir metallar va mishyak, pestitsidlar va agrokimyoviy vositalar, nitrat va nitritlar, nitrozaminlar, siklik uglevodorodlar, polixlorli bifenillar, oziq-ovqat qo'shimchalari va veterinariya preparatlari»"
+  },
+  {
+   "q": "Mikrobsiz zaharlanishlar profilaktikasi nimadan iborat?",
+   "c": "Zaharli qo'ziqorin va o'simliklarni, noma'lum baliq va dengiz mahsulotlarini ovqatga ishlatmaslik",
+   "w": [
+    "Mahsulotni issiqlik ishlovisiz iste'mol qilish va saqlash qoidalariga rioya qilmaslik",
+    "Zaharli o'simliklarni bolalar obyektlarida saqlab, xomashyoni ekologik iflos hududlarda yetishtirish",
+    "Kimyoviy ifloslanishni nazorat qilmaslik va noma'lum baliq mahsulotlarini qayta ishlab iste'mol qilish"
+   ],
+   "x": "«Mikrobsiz zaharlanishlar profilaktikasi zaharli qo'ziqorin va o'simliklarni, noma'lum baliq va dengiz mahsulotlarini ovqatga ishlatmaslik, shartli zaharli mahsulotlarga to'g'ri ishlov berish, mahsulotni saqlash qoidalariga rioya qilish va kimyoviy ifloslanishni nazorat qilishdan iborat»"
+  }
+ ]
+}
