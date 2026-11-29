@@ -1,0 +1,308 @@
+{
+ "175": [
+  {
+   "q": "LD50 nimani bildiradi?",
+   "c": "Tajribadagi hayvonlarning 50 foizini o'ldiradigan miqdorni",
+   "w": [
+    "Hayvonlarni o'ldiradigan eng katta miqdorni",
+    "Eng kam zaharli miqdorni",
+    "Hayvonlarning 84 foizini o'ldiradigan miqdorni"
+   ],
+   "x": "«LD50 — tajribadagi hayvonlarning 50 foizini o'ldiradigan miqdor»"
+  },
+  {
+   "q": "Moddaning bo'sag'a miqdori hayvonga har kuni qancha muddat berilganda aniqlanadi?",
+   "c": "4–6 oydan 10–12 oygacha",
+   "w": [
+    "Bir oy davomida har kuni",
+    "4 oy davomida har kuni",
+    "Hayvonning butun umri davomida"
+   ],
+   "x": "«uzoq muddat davomida (4–6 oydan 10–12 oygacha) hayvonga har kuni berib turilganida»"
+  },
+  {
+   "q": "Yo'l qo'yiladigan miqdor (REK) nimaga asoslanib belgilanadi?",
+   "c": "Bo'sag'a miqdoriga",
+   "w": [
+    "LD100 miqdoriga",
+    "Zaxira koeffitsientiga",
+    "Hayvon vazniga"
+   ],
+   "x": "«Bo'sag'a miqdori asosida oziq-ovqat mahsulotlarida, ichimlik suvida, havoda va tashqi muhitning boshqa ob'ektlarida yo'l qo'yiladigan miqdor (REK, ya'ni me'yor) belgilanadi»"
+  },
+  {
+   "q": "Kumulyativlik koeffitsienti qaysi tajribada aniqlanadi?",
+   "c": "Oraliq (subxronik) tajribada",
+   "w": [
+    "O'tkir tajribada",
+    "Surunkali tajribada",
+    "Fizik-kimyoviy tavsifda"
+   ],
+   "x": "«Oraliq (subxronik) tajribada moddaning kumulyativlik xossasi aniqlanadi»"
+  },
+  {
+   "q": "Surunkali tajribada preparat LD50 ga nisbatan qaysi dozalarda yuboriladi?",
+   "c": "1/20, 1/50, 1/100 dozalarda",
+   "w": [
+    "1/5, 1/10, 1/20 dozalarda",
+    "LD16, LD50, LD84 dozalarda",
+    "1/2 va 1/3 dozalarda"
+   ],
+   "x": "«Surunkali tajribada preparat LD50 ga nisbatan 1/20, 1/50, 1/100 dozalarda 4 oy davomida»"
+  },
+  {
+   "q": "Maxsus ta'sir xususiyati aniqlanganda zaxira koeffitsienti Lim chr ni necha martagacha kamaytirishni bildiradi?",
+   "c": "100 martagacha",
+   "w": [
+    "5–10 martagacha",
+    "4 martagacha",
+    "20 martagacha"
+   ],
+   "x": "«maxsus ta'sir xususiyati aniqlanganda esa 100 martagacha kamaytirishni bildiradi»"
+  },
+  {
+   "q": "Suv uchun REK hisoblashda organizmning kunlik suvga ehtiyoji qancha olinadi?",
+   "c": "Kuniga 4 l",
+   "w": [
+    "Kuniga 1 l",
+    "Kuniga 10 l",
+    "Kuniga 4 ml"
+   ],
+   "x": "«organizmning kunlik suvga ehtiyoji (kuniga 4 l) olinadi»"
+  },
+  {
+   "q": "Sinergizm nima?",
+   "c": "Moddalar birgalikdagi ta'sirida zaharlanishning ortishi",
+   "w": [
+    "Kam miqdorda surunkali tushganda moddaning to'planishi",
+    "Moddaning a'zo yoki tizimga tanlab ta'sir qilishi",
+    "Yuqori harorat va namlikda zaharli ta'sirning ortishi"
+   ],
+   "x": "«sinergizm (bir nechta moddaning birgalikdagi ta'sirida zaharlanish xossasi ortishi)»"
+  },
+  {
+   "q": "Shovqinda og'riq chaqirish bo'sag'asi qancha?",
+   "c": "Og'riq bo'sag'asi 140 dB",
+   "w": [
+    "Og'riq bo'sag'asi 130 dB",
+    "Og'riq bo'sag'asi 0 dB",
+    "Og'riq bo'sag'asi 84 dB"
+   ],
+   "x": "«140 dB og'riq chaqirish bo'sag'asi hisoblanadi»"
+  },
+  {
+   "q": "Atmosfera havosi ro'yxatida qaysi miqdorlar beriladi?",
+   "c": "O'rtacha sutkalik, maksimal bir martalik, bir oylik, yillik",
+   "w": [
+    "O'rtacha sutkalik va xavflilik sinflari ro'yxati",
+    "Bir oylik va yillik ishchi zona miqdorlari",
+    "Maksimal bir martalik va suv uchun miqdorlar"
+   ],
+   "x": "«o'rtacha sutkalik, maksimal bir martalik, bir oylik va yillik ruxsat etilgan miqdorlar (mg/m³)»"
+  }
+ ],
+ "176": [
+  {
+   "q": "Sog'liqni saqlash qonunining 3-moddasida nima mustahkamlangan?",
+   "c": "Davlat siyosatining asosiy prinsiplari",
+   "w": [
+    "Majburiy emlash tartibi joriy etilishi",
+    "Tibbiy ekspertiza o'tkazish qoidalari",
+    "Tibbiyot xodimlari huquqlari ro'yxati"
+   ],
+   "x": "«Qonunning 3-moddasida davlat siyosatining asosiy prinsiplari»"
+  },
+  {
+   "q": "Aholining sanitariya-epidemiologik osoyishtaligi qonunida ta'minlashga doir talablar qaysi moddalarda?",
+   "c": "Talablar 18–29-moddalarda",
+   "w": [
+    "Talablar 4–14-moddalarda",
+    "Talablar 30–36-moddalarda",
+    "Talablar 37–42-moddalarda"
+   ],
+   "x": "«sanitariya-epidemiologik osoyishtalikni ta'minlashga doir talablar (18–29)»"
+  },
+  {
+   "q": "Sog'liqni saqlash qonunining 13-moddasida nima e'tirof etilgan?",
+   "c": "Sog'liqni saqlash huquqi daxlsizligi",
+   "w": [
+    "Majburiy emlash tartibi joriy etilishi",
+    "Tibbiy ekspertiza o'tkazish qoidalari",
+    "Tibbiyot xodimlari huquqlari ro'yxati"
+   ],
+   "x": "«13-moddada fuqarolarning sog'liqni saqlash huquqi daxlsiz deb e'tirof etilgan»"
+  },
+  {
+   "q": "Majburiy emlashni kim qaroriga ko'ra joriy etish mumkin?",
+   "c": "Bosh davlat sanitariya vrachining qarori",
+   "w": [
+    "Vazirlar Mahkamasining qarori",
+    "Davlat organlarining qarori bilan joriy",
+    "Tibbiyot xodimlarining qarori"
+   ],
+   "x": "«Bosh davlat sanitariya vrachining qarori bilan majburiy emlash joriy etilishi mumkin»"
+  },
+  {
+   "q": "Aholining sanitariya-epidemiologik osoyishtaligi to'g'risidagi qonun qachon imzolangan?",
+   "c": "2015-yil 26-avgustda",
+   "w": [
+    "2023-yil 29-avgustda",
+    "1996-yil 29-avgustda",
+    "2023-yil 27-fevralda"
+   ],
+   "x": "«Qonun 2015-yil 26-avgustda O'RQ-393-son bilan imzolangan»"
+  },
+  {
+   "q": "Sanitariya qoidalari va normalarini kim tasdiqlaydi?",
+   "c": "Bosh davlat sanitariya vrachi",
+   "w": [
+    "Vazirlar Mahkamasi",
+    "Adliya vazirligi",
+    "Bosh davlat sanitariya vrachi o'rinbosari"
+   ],
+   "x": "«ularni Bosh davlat sanitariya vrachi tasdiqlaydi»"
+  },
+  {
+   "q": "Sanitariya qoidalari qayerda majburiy huquqiy ekspertizadan o'tadi?",
+   "c": "Adliya vazirligida",
+   "w": [
+    "Vazirlar Mahkamasida",
+    "Sog'liqni saqlash qonunida",
+    "Texnik reglament doirasida"
+   ],
+   "x": "«Adliya vazirligida majburiy huquqiy ekspertizadan o'tadi»"
+  },
+  {
+   "q": "Texnik jihatdan tartibga solish to'g'risidagi qonun qachon qabul qilingan?",
+   "c": "2023-yil 27-fevralda",
+   "w": [
+    "1996-yil 29-avgustda",
+    "2015-yil 26-avgustda",
+    "2023-yil 29-avgustda"
+   ],
+   "x": "«Qonun 2023-yil 27-fevralda O'RQ-819-son bilan qabul qilingan»"
+  },
+  {
+   "q": "Texnik reglamentlarni kim tasdiqlaydi?",
+   "c": "Vazirlar Mahkamasi",
+   "w": [
+    "Bosh davlat sanitariya vrachi",
+    "Adliya vazirligi",
+    "Texnik reglament ishlab chiqaruvchisi"
+   ],
+   "x": "«ular Vazirlar Mahkamasi tomonidan tasdiqlanadi»"
+  },
+  {
+   "q": "Texnik tartibga solish qonunining amal qilish doirasidan nimalar tashqarida qoldirilgan?",
+   "c": "Sanitariya, fitosanitariya va veterinariya choralari",
+   "w": [
+    "Texnik reglamentlar va muvofiqlikni baholash choralari",
+    "Davlat nazorati va mahsulotni chaqirib olish choralari",
+    "Ishlab chiqaruvchi va sotuvchi majburiyatlari choralari"
+   ],
+   "x": "«sanitariya, fitosanitariya va veterinariya choralari, mehnatni muhofaza qilish va tibbiy yordam standartlari uning amal qilish doirasidan tashqarida qoldirilgan»"
+  }
+ ],
+ "177": [
+  {
+   "q": "Qonunning qaysi moddasi davlat sanitariya nazorati organlarini belgilaydi?",
+   "c": "Nazorat organlari 8-moddada",
+   "w": [
+    "Nazorat organlari 9-moddada",
+    "Nazorat organlari 12-moddada",
+    "Nazorat organlari 15-moddada"
+   ],
+   "x": "«Qonunning 8-moddasiga muvofiq davlat sanitariya nazoratini Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati»"
+  },
+  {
+   "q": "Bosh davlat sanitariya vrachini kim tayinlaydi?",
+   "c": "O'zbekiston Prezidenti tomonidan",
+   "w": [
+    "Vazirlar Mahkamasi tomonidan",
+    "Hududiy bosh vrachlar tomonidan",
+    "Mudofaa vazirligi tomonidan"
+   ],
+   "x": "«Bosh davlat sanitariya vrachi O'zbekiston Prezidenti tomonidan tayinlanadi»"
+  },
+  {
+   "q": "Profilaktik emlashlarning milliy taqvimini kim tasdiqlaydi?",
+   "c": "Bosh davlat sanitariya vrachi",
+   "w": [
+    "Hududiy bosh vrachlar",
+    "Tuman va shahar bosh vrachlari",
+    "Vazirlar Mahkamasi"
+   ],
+   "x": "«Bosh davlat sanitariya vrachi O'zbekiston Prezidenti tomonidan tayinlanadi va xizmatga rahbarlik qiladi, sanitariya qoidalari, normalari va gigiyena normativlarini tasdiqlaydi, profilaktik emlashlarning milliy taqvimini tasdiqlaydi»"
+  },
+  {
+   "q": "Tuman va shahar bosh vrachlari kim bilan kelishgan holda tayinlanadi?",
+   "c": "Bosh davlat sanitariya vrachi bilan kelishgan holda",
+   "w": [
+    "Hududiy hokimiyat bilan kelishgan holda",
+    "Vazirlar Mahkamasi bilan kelishgan holda",
+    "Mudofaa vazirligi bilan kelishgan holda"
+   ],
+   "x": "«tuman va shahar bosh vrachlari Bosh davlat sanitariya vrachi bilan kelishgan holda tayinlanadi»"
+  },
+  {
+   "q": "Bosh va hududiy bosh vrachlar tadbirkorlik faoliyatini qancha muddatga cheklashi mumkin?",
+   "c": "O'n ish kunidan oshmagan muddatga",
+   "w": [
+    "O'n ikki ish kunidan oshmagan muddatga",
+    "Yigirma ish kunidan oshmagan muddatga",
+    "O'n ish kunidan ko'p muddatga"
+   ],
+   "x": "«tadbirkorlik faoliyatini o'n ish kunidan oshmagan muddatga cheklashi mumkin»"
+  },
+  {
+   "q": "Davlat sanitariya nazorati qarorlari ustidan qayerga shikoyat qilish mumkin?",
+   "c": "Yuqori organga, mansabdor shaxsga yoki sudga",
+   "w": [
+    "Mahalla organiga yoki ish beruvchiga",
+    "Davlat organiga yoki tadbirkorga",
+    "Hududiy mansabdor shaxsga yoki nodavlat tashkilotga"
+   ],
+   "x": "«davlat sanitariya nazorati qarorlari ustidan yuqori organga, mansabdor shaxsga yoki sudga shikoyat qilish huquqiga ega»"
+  },
+  {
+   "q": "Markazlashgan suv manbalari uchun sanitariya muhofazasi zonalarini kim tasdiqlaydi?",
+   "c": "Mahalliy ijro etuvchi hokimiyat",
+   "w": [
+    "Bosh davlat sanitariya vrachi",
+    "Vazirlar Mahkamasi",
+    "Hududiy bosh davlat sanitariya vrachi"
+   ],
+   "x": "«markazlashgan suv manbalari uchun maxsus sanitariya muhofazasi zonalarini mahalliy ijro etuvchi hokimiyat tasdiqlaydi»"
+  },
+  {
+   "q": "Karantin joriy etish kim tomonidan amalga oshiriladi?",
+   "c": "Vazirlar Mahkamasi yoki vakillik organlari",
+   "w": [
+    "Mudofaa vazirligi yoki ichki ishlar organlari",
+    "Hududiy bosh vrachlar yakka o'zi",
+    "Tuman va shahar bo'limlari rahbarlari"
+   ],
+   "x": "«karantin joriy etish Vazirlar Mahkamasi, Qoraqalpog'iston Kengashi yoki mahalliy hokimiyat vakillik organlari tomonidan»"
+  },
+  {
+   "q": "Sanitariya-epidemiologik qonunchilikni buzgan shaxslar nima uchun javobgar bo'ladi?",
+   "c": "Ma'muriy va jinoyat javobgarligi",
+   "w": [
+    "Ma'muriy javobgarlik bilan cheklanadi",
+    "Jinoyat javobgarligi nazarda tutilmagan",
+    "Qonunchilikda javobgarlik belgilanmagan"
+   ],
+   "x": "«javobgarlik ma'muriy va jinoyat kodekslarining bir qator moddalarida nazarda tutilgan»"
+  },
+  {
+   "q": "Nazorat qiluvchi mansabdor shaxslar qaysi moddada keltirilgan?",
+   "c": "Mansabdor shaxslar 9-moddada",
+   "w": [
+    "Mansabdor shaxslar 10-moddada",
+    "Mansabdor shaxslar 12-moddada",
+    "Mansabdor shaxslar 13-moddada"
+   ],
+   "x": "«Nazorat qiluvchi mansabdor shaxslar sifatida Bosh davlat sanitariya vrachi, hududiy bosh davlat sanitariya vrachlari, ularning o'rinbosarlari hamda mudofaa, ichki ishlar va boshqa tegishli bo'linmalar rahbarlari ishtirok etadi (9-modda)»"
+  }
+ ]
+}
