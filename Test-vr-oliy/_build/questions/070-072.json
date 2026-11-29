@@ -1,0 +1,308 @@
+{
+ "070": [
+  {
+   "q": "Turar joy xonalarida iliq davrda nisbiy namlik qancha bo'lishi lozim?",
+   "c": "30–65 foiz bo'lishi lozim",
+   "w": [
+    "30–45 foiz bo'lishi lozim",
+    "40–60 foiz bo'lishi lozim",
+    "85–90 foiz bo'lishi lozim"
+   ],
+   "x": "«Turar joy xonalarida nisbiy namlik iliq davrda 30–65 foiz, sovuq davrda 30–45 foiz bo'lishi lozim»"
+  },
+  {
+   "q": "Yashash xonasida sovuq davrda havo harorati qancha bo'lishi kerak?",
+   "c": "Sovuq davrda 20–23 °C",
+   "w": [
+    "Iliq davrda 26–28 °C",
+    "Sovuq davrda 18 °C",
+    "Sovuq davrda 25 °C"
+   ],
+   "x": "«yashash xonasida sovuq davrda 20–23 °C, iliq davrda 26–28 °C»"
+  },
+  {
+   "q": "Davriy yoqiladigan xonalarda havo haroratining sutka davomida o'zgarishi qancha dan oshmasligi kerak?",
+   "c": "±3 °C dan oshmasligi kerak",
+   "w": [
+    "±5 °C dan oshmasligi kerak",
+    "2–3 °C dan oshmasligi kerak",
+    "±1 °C dan oshmasligi kerak"
+   ],
+   "x": "«Davriy yoqiladigan xonalarda havo haroratining sutka davomida o'zgarishi ±3 °C dan oshmasligi kerak»"
+  },
+  {
+   "q": "Operatsiya xonalarida harorat nima uchun 22–24 °C bo'lishi kerak?",
+   "c": "Bemor narkozda, termoregulyatsiya markazlari o'chgan, shuning uchun sovuq tegib asoratlar bo'lishi mumkin",
+   "w": [
+    "Issiqlik ajralishi katta bo'lgani sababli harorat 16–18 °C ushlanadi, bemor narkozda emas",
+    "Bolalar yaslilarida sovuq tegishdan saqlash maqsadida harorat past, havo harakati 0,1 m/s gacha",
+    "Harorat farqi 2–3 °C dan oshmasligi uchun xona 3 nuqtada vertikal o'lchanadi"
+   ],
+   "x": "«operatsiya xonalarida 22–24 °C (bemor narkozda, termoregulyatsiya markazlari o'chgan, shu sababli sovuq tegib asoratlar bo'lishi mumkin)»"
+  },
+  {
+   "q": "Xona havo harorati qanday nuqtalarda o'lchanadi (konvert qoidasi)?",
+   "c": "3 nuqtada vertikal va 5 nuqtada gorizontal",
+   "w": [
+    "5 nuqtada vertikal va 3 nuqtada gorizontal",
+    "2 nuqtada vertikal va 2 nuqtada gorizontal",
+    "10 nuqtada vertikal va 1 nuqtada gorizontal"
+   ],
+   "x": "«Xona havo harorati 3 nuqtada vertikal va 5 nuqtada gorizontal»"
+  },
+  {
+   "q": "Nima uchun xona haroratini bir martalik tekshirish natijasi to'liq emas?",
+   "c": "Ko'rsatkich faslga, isitish moslamasi turiga, issiqlik chiqarish davomiyligiga va odamlar soniga bog'liq",
+   "w": [
+    "Harorat farqi 2–3 °C dan oshmasligi kerak, sovuq tegishdan kasalliklarning oldini oladi",
+    "Operatsiya xonalarida namlik 55 foizgacha bo'lishi, havo harakati tezligi 0,2–0,4 m/s oralig'ida",
+    "Isitish jihozlari yuzasi harorati 90 °C dan yuqori bo'lmasligi, silliq va oson tozalanadigan bo'lishi"
+   ],
+   "x": "«Xona haroratini bir martalik tekshirish natijasi to'liq emas, chunki ko'rsatkich faslga, isitish moslamalarining turiga, issiqlik chiqarish davomiyligiga, xonadagi odamlar soniga va ularning xonada bo'lish vaqtiga bog'liq»"
+  },
+  {
+   "q": "Suv bilan isitish jihozlarining yuza harorati qancha dan yuqori bo'lmasligi kerak?",
+   "c": "90 °C dan yuqori bo'lmasligi kerak",
+   "w": [
+    "24 °C dan yuqori bo'lmasligi kerak",
+    "28 °C dan yuqori bo'lmasligi kerak",
+    "35 °C dan yuqori bo'lmasligi kerak"
+   ],
+   "x": "«Suv bilan isitish jihozlarining yuzasi oson tozalanadigan silliq bo'lishi va yuza harorati 90 °C dan yuqori bo'lmasligi kerak»"
+  },
+  {
+   "q": "Davolash muassasalarida palatalar va toza havoga muhtoj xonalar sutkada kamida necha marta shamollatiladi?",
+   "c": "Kamida 4 marta",
+   "w": [
+    "Kamida 1 marta",
+    "Kamida 2 marta",
+    "Kamida 7 marta"
+   ],
+   "x": "«palatalar va toza havoga muhtoj xonalar deraza va fortochkalar orqali sutkada kamida 4 marta shamollatiladi»"
+  },
+  {
+   "q": "Turar joy qurilishida ishlatiladigan materiallar qanday bo'lishi kerak?",
+   "c": "Past issiqlik o'tkazuvchanlikka ega, namlikni shimmaydigan va past tovush o'tkazuvchanlikka ega materiallar",
+   "w": [
+    "Yuqori issiqlik o'tkazuvchanlikka ega, namlikni yaxshi shimadigan va tovushni yaxshi o'tkazadigan materiallar",
+    "Faqat issiqlikka chidamliligi past bo'lgan, yuqori tovush o'tkazuvchan materiallar",
+    "Havo o'tkazuvchanligi past, g'ovakligi kam va namlikni shimadigan materiallar"
+   ],
+   "x": "«Turar joy qurilishida ishlatiladigan materiallar past issiqlik o'tkazuvchanlikka ega bo'lishi, to'siqlarning yetarli issiqlik qarshiligini hamda issiqlikka chidamliligini ta'minlashi, yaxshi havo o'tkazuvchanlik va g'ovaklikka ega bo'lishi, namlikni shimmasligi va past tovush o'tkazuvchanlikka ega bo'lishi kerak»"
+  },
+  {
+   "q": "Mikroiqlimning qaysi ko'rsatkichlari termometr, psixrometr va anemometr bilan o'lchanadi?",
+   "c": "Harorat, namlik va havo harakati tezligi",
+   "w": [
+    "Havo almashinuvi, tortish va oqim hajmi",
+    "Pol yuzasi, shift va isitish jihozlari harorati",
+    "Namlik, ventilyatsiya kanallari va filtrlar holati"
+   ],
+   "x": "«harorat, namlik va havo harakati tezligi termometr, psixrometr va anemometr bilan o'lchanadi»"
+  }
+ ],
+ "071": [
+  {
+   "q": "Psixrometr qaysi termometrlardan iborat?",
+   "c": "Quruq va nam termometr",
+   "w": [
+    "Quruq va aspiratsion termometr",
+    "Nam va statsionar termometr",
+    "Quruq termometr va gigrometr"
+   ],
+   "x": "«Psixrometr ikki termometrdan iborat: quruq (oddiy termometr) va nam (rezervuari nam mato bilan o'ralgan, mato suvga botirilgan termometr)»"
+  },
+  {
+   "q": "Nam termometr nima uchun quruq termometrdan past harorat ko'rsatadi?",
+   "c": "Suv bug'lanishi hisobiga soviydi",
+   "w": [
+    "Radiatsion nur ta'sirida qiziydi",
+    "Havo harakati sezilmagani sababli past ko'rsatadi",
+    "Aspiratsiya natijasida quruq termometrdan yuqori ko'rsatadi"
+   ],
+   "x": "«Nam termometr suv bug'lanishi hisobiga sovib, quruq termometrdan past harorat ko'rsatadi»"
+  },
+  {
+   "q": "Termometrlar ko'rsatkichlari orasidagi farq qancha katta bo'lsa, havo qanday bo'ladi?",
+   "c": "Havo shuncha quruq bo'ladi",
+   "w": [
+    "Havo shuncha nam bo'ladi",
+    "Havo shuncha to'yingan bo'ladi",
+    "Havo harorati shuncha past bo'ladi"
+   ],
+   "x": "«farq qancha katta bo'lsa, havo shuncha quruq»"
+  },
+  {
+   "q": "Avgust (statik) psixrometri qayerlarda ishlatiladi?",
+   "c": "Havo harakati sezilmaydigan xonalarda nisbiy namlikni hisoblashda",
+   "w": [
+    "Katta hajmdagi havoni ventilyator orqali o'tkazish talab etiladigan xonalarda",
+    "Namlikning sutka davomida o'zgarishini uzluksiz yozib borishda",
+    "Havo harakati kuchli, nurlanish ta'siri mavjud joylarda"
+   ],
+   "x": "«Avgust psixrometri ikki termometrdan iborat statsionar asbob bo'lib, havo harakati sezilmaydigan xonalarda nisbiy namlikni hisoblash uchun ishlatiladi»"
+  },
+  {
+   "q": "Assman aspiratsion psixrometrining statik psixrometrdan afzalligi nimada?",
+   "c": "Ventilyator yordamida katta hajmdagi havoni o'tkazib, aniqroq va o'rtachalashgan natija beradi",
+   "w": [
+    "Faqat o'zi turgan kichik qismdagi namlikni ko'rsatadi, nurlanishdan himoyalanmagan bo'ladi",
+    "Namlikni to'g'ridan-to'g'ri foizlarda ko'rsatadi va soch elastikligiga bog'liq bo'ladi",
+    "Namlik o'zgarishini soat mexanizmi bilan aylanuvchi barabanga uzluksiz chizib boradi"
+   ],
+   "x": "«Aspiratsion psixrometr (Assman) o'rnatilgan ventilyator yordamida katta hajmdagi havoni quruq va nam termometr yonidan o'tkazadi, shu tufayli xona bo'yicha aniqroq va o'rtachalashgan natija beradi»"
+  },
+  {
+   "q": "Aspiratsion psixrometrda termometr ko'rsatkichlari ishga tushirilgandan keyin qancha daqiqadan so'ng yozib olinadi?",
+   "c": "7–8 daqiqadan so'ng",
+   "w": [
+    "1–2 daqiqadan so'ng",
+    "15–20 daqiqadan so'ng",
+    "30 daqiqadan so'ng"
+   ],
+   "x": "«7–8 daqiqadan so'ng quruq va nam termometr ko'rsatkichlarini yozib olish»"
+  },
+  {
+   "q": "Gigrometr nimadan iborat va qanday ishlaydi?",
+   "c": "Yog'sizlantirilgan uzun soch yoki ot yolidan iborat: soch uzunligi namlikka qarab o'zgaradi",
+   "w": [
+    "Quruq va nam termometrdan iborat: farq havo namligiga bog'liq bo'ladi, farq qancha katta bo'lsa havo shuncha quruq",
+    "Ventilyator va radiatsion nurdan himoyalangan termometrlardan iborat bo'lib, xona bo'yicha o'rtachalashgan natija beradi",
+    "Soat mexanizmi bilan aylanuvchi baraban va qog'oz lentadan iborat bo'lib, namlikni uzluksiz chizadi"
+   ],
+   "x": "«Gigrometr yog'sizlantirilgan uzun inson sochi (yoki ot yoli) dan iborat: sochning uzunligi havo namligiga qarab o'zgaradi va bu o'zgarish strelkaga uzatiladi»"
+  },
+  {
+   "q": "Gigrometr ko'rsatkichlari nima uchun psixrometr bilan solishtirilib turiladi?",
+   "c": "Soch elastikligini yo'qotgani sari asbob aniqligini yo'qotadi",
+   "w": [
+    "Asbob namlikni uzluksiz qayd qilib borib, soat mexanizmi bilan aylanadi",
+    "Gigrometr faqat absolyut namlikni elastiklik hisobida ko'rsatadi",
+    "Termometrlari radiatsion nur ta'siridan himoyalangan bo'lgani sababli aniq natija beradi"
+   ],
+   "x": "«Gigrometrning ko'rsatkichlari vaqt o'tishi bilan aniqligini yo'qotadi, chunki soch elastikligini yo'qotadi. Shu sababli u psixrometr bilan solishtirilib turiladi»"
+  },
+  {
+   "q": "Havo namligini uzluksiz qayd qilib boruvchi asbob qaysi?",
+   "c": "Gigrograf",
+   "w": [
+    "Gigrometr",
+    "Aspiratsion psixrometr",
+    "Statik psixrometr"
+   ],
+   "x": "«Gigrograf havo namligini uzluksiz qayd qilib boruvchi asbob»"
+  },
+  {
+   "q": "Gigrografda namlik o'zgarishini qaysi qism chizadi?",
+   "c": "Richag uchiga o'rnatilgan chizg'ich",
+   "w": [
+    "Soat mexanizmi bilan aylanuvchi baraban",
+    "Yog'sizlantirilgan soch yoki ot yoli",
+    "Uzatma mexanizmi"
+   ],
+   "x": "«Namlik o'zgarishi soat mexanizmi bilan aylanib turadigan barabanga o'ralgan qog'oz lentadagi richag uchiga o'rnatilgan chizg'ich yordamida uzluksiz chiziladi»"
+  }
+ ],
+ "072": [
+  {
+   "q": "Ob-havo nima?",
+   "c": "Yer yuzasining muayyan qismida ma'lum vaqtda mavjud bo'ladigan atmosfera meteorologik komponentlarining yig'indisi",
+   "w": [
+    "Geografik kenglik, dengiz sathidan balandlik va joy relefi ta'sirida vujudga kelgan holat",
+    "Katta hududdagi yerga yaqin qatlamning o'rtacha statistik fizik ko'rsatkichlari majmuasi",
+    "Yer yuzasining cheklangan qismidagi, o'rab turgan hudud iqlimidan farq qiladigan iqlim"
+   ],
+   "x": "«Ob-havo yer yuzasining muayyan qismida ma'lum vaqtda mavjud bo'ladigan atmosfera meteorologik komponentlarining yig'indisi»"
+  },
+  {
+   "q": "Mikroiqlim nima?",
+   "c": "Yer yuzasining cheklangan qismidagi, uni o'rab turgan hudud iqlimidan farq qiladigan iqlim",
+   "w": [
+    "Katta hududdagi yerga yaqin qatlamning o'rtacha statistik fizik ko'rsatkichlari majmuasi",
+    "Yer yuzasining muayyan qismida ma'lum vaqtda mavjud bo'ladigan ob-havo holati",
+    "Quyosh radiatsiyasi ta'sirida shakllanadigan havo oqimlari majmuasi"
+   ],
+   "x": "«Mikroiqlim — yer yuzasining cheklangan qismidagi, uni o'rab turgan hudud iqlimidan farq qiladigan iqlim»"
+  },
+  {
+   "q": "Atmosfera havosi asosan qaysi manba hisobiga isiydi?",
+   "c": "Yer yuzasi (tuproq) ning issiqligi hisobiga",
+   "w": [
+    "Quyosh nurining atmosferadan o'tishi hisobiga",
+    "Dengiz va okeanlardan suvning bug'lanishi hisobiga",
+    "Havo oqimlari — passat va musson hisobiga"
+   ],
+   "x": "«Quyosh nuri atmosferadan o'tayotganda uni deyarli qizdirmaydi: havo yer yuzasi (tuproq) ning issiqligi hisobiga isiydi»"
+  },
+  {
+   "q": "Bir xil absolyut namlikda nisbiy namlik qaysi haroratda yuqori bo'ladi?",
+   "c": "Past haroratda yuqori, yuqori haroratda past bo'ladi",
+   "w": [
+    "Yuqori haroratda yuqori, past haroratda past bo'ladi",
+    "Harorat o'zgarishi bilan o'zgarmaydi",
+    "Faqat dengiz sathidan balandlikka bog'liq bo'ladi"
+   ],
+   "x": "«Shu sababli bir xil absolyut namlikda nisbiy namlik past haroratda yuqori, yuqori haroratda past bo'ladi»"
+  },
+  {
+   "q": "Iqlimiy tumanlar yanvar va iyul oylarida o'rtacha haroratga qarab qanday turlarga bo'linadi?",
+   "c": "Sovuq, mo'tadil, iliq va issiq",
+   "w": [
+    "Dengiz, kontinental, cho'l va tog'",
+    "Passat, musson, siklon va antitsiklon",
+    "Quyosh, havo, namlik va bosim"
+   ],
+   "x": "«Iqlimiy tumanlar yanvar va iyul oylarida o'rtacha haroratga qarab sovuq, mo'tadil, iliq va issiq turlarga bo'linadi»"
+  },
+  {
+   "q": "Passat nima?",
+   "c": "Shimoldan janubga yo'nalgan doimiy kuchli havo oqimi",
+   "w": [
+    "Dengiz va okean atrofida yozda quruqlikka, qishda dengizga yo'naladigan oqim",
+    "Bulut va yog'ingarchilik olib keluvchi tund havo oqimi",
+    "Quruq, ochiq havo keltiruvchi bosim yuqori oqimi"
+   ],
+   "x": "«Shimoldan janubga yo'nalgan doimiy kuchli oqim passat»"
+  },
+  {
+   "q": "Siklonlar qanday ob-havo olib keladi?",
+   "c": "Bulut va yog'ingarchilik olib keluvchi tund havo",
+   "w": [
+    "Quruq, ochiq havo keltiruvchi antitsiklon oqimlari",
+    "Shimoldan janubga yo'nalgan doimiy kuchli oqim passat",
+    "Dengiz va okean atrofida yozda quruqlikka yo'naladigan oqim"
+   ],
+   "x": "«Siklonlar bulut va yog'ingarchilik olib keluvchi tund havo, antitsiklonlar esa quruq, ochiq havo keltiradi»"
+  },
+  {
+   "q": "Dengizga yaqin joylarda iqlim qanday bo'ladi?",
+   "c": "Yumshoq, iliq bo'lib, harorat sutka va mavsum davomida kam o'zgaradi",
+   "w": [
+    "Keskin kontinental bo'lib, mavsumiy va sutkalik harorat tebranishi ortib boradi",
+    "Quruq va keskin o'zgaruvchan bo'lib, kuchli shamol esadi",
+    "Sovuq va nam bo'lib, havo oqimi kuchli bo'ladi"
+   ],
+   "x": "«Issiqlikni akkumulyatsiya qiluvchi dengizga yaqin joylarda iqlim yumshoq, iliq bo'lib, harorat sutka va mavsum davomida kam o'zgaradi»"
+  },
+  {
+   "q": "O'rta Osiyo iqlimida yoz faslida namlik qanday bo'ladi?",
+   "c": "Juda kam bo'ladi",
+   "w": [
+    "Juda yuqori bo'ladi",
+    "O'zgaruvchan va kuchli shamol bilan yuqori bo'ladi",
+    "Bahor va kuzdagiga qaraganda yuqori bo'ladi"
+   ],
+   "x": "«Yoz faslida kunlar juda isib ketadi, quyosh nuri kuchli va namlik juda kam bo'ladi»"
+  },
+  {
+   "q": "Meteotrop kasalliklar deb qanday kasalliklarga aytiladi?",
+   "c": "Kechishi va oqibati yil mavsumi va ob-havo holati bilan bog'liq kasalliklarga",
+   "w": [
+    "Kuzgi-qishki davrda uchraydigan shamollash kasalliklariga",
+    "Namlik va havo harakati tezligiga bog'liq bo'lmagan kasalliklarga",
+    "Iqlim va mikroiqlim sharoitlarini hisobga olishni talab qilmaydigan kasalliklarga"
+   ],
+   "x": "«Kechishi va oqibati yil mavsumi va ob-havo holati bilan bog'liq kasalliklar meteotrop kasalliklar deb ataladi»"
+  }
+ ]
+}

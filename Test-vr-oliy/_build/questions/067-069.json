@@ -1,0 +1,308 @@
+{
+ "067": [
+  {
+   "q": "Termoregulyatsiya qaysi ikki qismdan iborat?",
+   "c": "Kimyoviy (issiqlik hosil bo'lishi, Q₁) va fizik (issiqlik berish, Q₂)",
+   "w": [
+    "Konveksiya (issiqlik o'tkazish) va nurlanish (issiqlik berish)",
+    "Issiqlik o'tkazish (konveksiya va kondaksiya) hamda issiqlik nurlanishi",
+    "Qizib ketish (issiqlik urishi) va sovib ketish (sovqotish)"
+   ],
+   "x": "«Termoregulyatsiya kimyoviy (issiqlik hosil bo'lishi, Q₁) va fizik (issiqlik berish, Q₂) bo'lib»"
+  },
+  {
+   "q": "Issiqlik berishning qaysi yo'li eng katta ulushni (taxminan 40–45 foiz) tashkil etadi?",
+   "c": "Issiqlik nurlanishi",
+   "w": [
+    "Issiqlik bug'lanishi",
+    "Issiqlik o'tkazish (konveksiya va kondaksiya)",
+    "Kondaksiya orqali issiqlik yo'qotish"
+   ],
+   "x": "«issiqlik nurlanishi, taxminan 40–45 foiz»"
+  },
+  {
+   "q": "Havo haroratining qaysi oralig'ida befarqlik zonasi bo'ladi?",
+   "c": "15–25 °C oralig'ida",
+   "w": [
+    "25–35 °C oralig'ida",
+    "5–15 °C oralig'ida",
+    "35 °C dan yuqori oraliqda"
+   ],
+   "x": "«Havo harorati 15–25 °C oralig'ida befarqlik zonasi bo'ladi»"
+  },
+  {
+   "q": "Kiyimning issiqlik himoyasi nimalarga bog'liq?",
+   "c": "Matoning issiqlik o'tkazuvchanligi, qalinligi, havo o'tkazuvchanligi, qavatlar soni va qavatlar orasidagi havoga",
+   "w": [
+    "Tana yuzasi harorati va issiqlik oqimining 9–11 nuqtadagi o'lchamlari hamda foizdagi ulushiga",
+    "Faqat matoning gigroskopikligi, elektrlanishi va sanitariya-kimyoviy xavfsizligiga bog'liq bo'ladi",
+    "Havo harorati, namligi va harakat tezligi hamda havoning sovutish qobiliyatiga"
+   ],
+   "x": "«Kiyimning issiqlik himoyasi matoning issiqlik o'tkazuvchanligiga, qalinligiga, havo o'tkazuvchanligiga, qavatlar soniga va qavatlar orasidagi havoga bog'liq»"
+  },
+  {
+   "q": "Issiqlik oqimining zichligi qanday birlikda ifodalanadi?",
+   "c": "kkal/(m²·soat) birligida",
+   "w": [
+    "mkal/sm²·s birligida",
+    "kV/sm² birligida",
+    "m/s birligida"
+   ],
+   "x": "«Issiqlik oqimining tana yuzasi birligida aniqlanadigan miqdori issiqlik oqimining zichligi bo'lib, u kkal/(m²·soat) birligida ifodalanadi»"
+  },
+  {
+   "q": "Tana yuzasining harorati va issiqlik oqimi tananing nechta nuqtasida o'lchash asosida aniqlanadi?",
+   "c": "9–11 nuqtasida",
+   "w": [
+    "3 nuqtasida",
+    "5–6 nuqtasida",
+    "20 nuqtasida"
+   ],
+   "x": "«Tana yuzasining harorati va issiqlik oqimining o'rtacha solishtirma o'lchamlari tananing 9–11 nuqtasida o'lchash asosida aniqlanadi»"
+  },
+  {
+   "q": "Peshona va qo'l kafti orqasi haroratlari farqi 5–6 °C bo'lsa, bu nimani bildiradi?",
+   "c": "Sovqotishni",
+   "w": [
+    "Qizib ketishni",
+    "Qulay issiqlik sezgisini",
+    "Termoregulyatsiya buzilishini"
+   ],
+   "x": "«Peshona va qo'l kafti orqasi haroratlari farqi 5–6 °C bo'lsa — sovqotish, 2–3 °C dan kam bo'lsa — qizib ketish deb baholanadi»"
+  },
+  {
+   "q": "Bir yoshli bola har kg tana vazniga qancha issiqlik ajratadi?",
+   "c": "91,3 kkal issiqlik ajratadi",
+   "w": [
+    "71,5 kkal issiqlik ajratadi",
+    "42,2 kkal issiqlik ajratadi",
+    "704 kkal issiqlik ajratadi"
+   ],
+   "x": "«Bir yoshli bola har kg tana vazniga 91,3 kkal, 2,5 yoshli bola 71,5 kkal, katta odam atigi 42,2 kkal issiqlik ajratadi»"
+  },
+  {
+   "q": "Havoning sovutish qobiliyati qaysi asbob yordamida aniqlanadi?",
+   "c": "Kata-termometr yordamida",
+   "w": [
+    "Psixrometr yordamida",
+    "Anemometr yordamida",
+    "Elektrotermometr yordamida"
+   ],
+   "x": "«Havoning sovutish qobiliyati kata-termometr yordamida aniqlanadi (norma 5,5–7 mkal/sm²·s)»"
+  },
+  {
+   "q": "Statik zaryadning qaysi qiymati chegara kattaligi deb qabul qilingan?",
+   "c": "0,3 kV/sm² qiymati chegara kattaligi",
+   "w": [
+    "0,15 kV/sm² qiymati chegara kattaligi",
+    "5,5 kV/sm² qiymati chegara kattaligi",
+    "42,2 kV/sm² qiymati chegara kattaligi"
+   ],
+   "x": "«0,15 kV/sm² qiymati chegara oldi, 0,3 kV/sm² chegara kattaligi deb qabul qilingan»"
+  }
+ ],
+ "068": [
+  {
+   "q": "Atmosferaga suv bug'lari qanday tushadi?",
+   "c": "Dengiz, okean, ko'l va daryolardan suvning bug'lanishi natijasida",
+   "w": [
+    "Terining yuzasidan va o'pkadan bug'lanish natijasida",
+    "Ovqat tayyorlash, kir yuvish va quritish natijasida",
+    "Qurilish materiallari namlikni shimishi natijasida"
+   ],
+   "x": "«Suv bug'lari atmosferaga dengiz, okean, ko'l va daryolardan suvning bug'lanishi natijasida tushadi»"
+  },
+  {
+   "q": "1 g ter bug'langanda organizm taxminan qancha issiqlik yo'qotadi?",
+   "c": "0,6 kkal issiqlik yo'qotadi",
+   "w": [
+    "30 kkal issiqlik yo'qotadi",
+    "6 kkal issiqlik yo'qotadi",
+    "3600 kkal issiqlik yo'qotadi"
+   ],
+   "x": "«1 g ter bug'langanda organizm taxminan 0,6 kkal issiqlik yo'qotadi»"
+  },
+  {
+   "q": "Yuqori haroratda havo namligi katta bo'lsa organizmda nima yuz beradi?",
+   "c": "Ter bug'lanishi susayadi, organizm issiqlikni yetarli bera olmaydi va qizib ketadi",
+   "w": [
+    "Ter bug'lanishi kuchayadi va organizm sovib ketadi",
+    "Teri va shilliq pardalar quriydi, bug'lanish keskin ortadi",
+    "Issiqlik o'tkazish ortib, nurlanish orqali issiqlik yo'qotish kuchayadi"
+   ],
+   "x": "«yuqori haroratda havo namligi katta bo'lsa ter bug'lanishi susayadi, organizm issiqlikni yetarli bera olmaydi va qizib ketadi»"
+  },
+  {
+   "q": "Odatdagi meteorologik sharoitlarda qaysi nisbiy namlik eng qulay hisoblanadi?",
+   "c": "40–60 foiz orasidagi nisbiy namlik",
+   "w": [
+    "30–45 foiz orasidagi nisbiy namlik",
+    "85–90 foiz orasidagi nisbiy namlik",
+    "30–70 foiz orasidagi nisbiy namlik"
+   ],
+   "x": "«Odatdagi meteorologik sharoitlarda 40–60 foiz orasidagi nisbiy namlik eng qulay hisoblanadi»"
+  },
+  {
+   "q": "Turar joy xonalarida sovuq davrda nisbiy namlik va havo harakati tezligi qanday bo'lishi kerak?",
+   "c": "Nisbiy namlik 30–45 foiz, havo harakati tezligi 0,1–0,15 m/s",
+   "w": [
+    "Nisbiy namlik 30–65 foiz, havo harakati tezligi 0,2–0,25 m/s",
+    "Nisbiy namlik 40–60 foiz, havo harakati tezligi 0,1 m/s",
+    "Nisbiy namlik 55 foizgacha, havo harakati tezligi 0,3 m/s"
+   ],
+   "x": "«sovuq davrda esa nisbiy namlik 30–45 foiz va havo harakati tezligi 0,1–0,15 m/s bo'lishi kerak»"
+  },
+  {
+   "q": "Operatsiya xonalarida havo namligi qancha foizgacha bo'lishi kerak?",
+   "c": "55 foizgacha",
+   "w": [
+    "30 foizgacha",
+    "85 foizgacha",
+    "95 foizgacha"
+   ],
+   "x": "«Operatsiya xonalarida havo namligi 55 foizgacha bo'lishi kerak»"
+  },
+  {
+   "q": "Operatsiya xonalarida namlik yuqori bo'lsa nima xavf tug'iladi?",
+   "c": "Havoning elektr o'tkazuvchanligi ortadi, uchqun hosil bo'ladi va narkoz aralashmasi portlashi mumkin",
+   "w": [
+    "Teri va shilliq qavatlar qurib, bug'lanish buziladi, havo harakati 0,3 m/s dan oshib ketadi",
+    "Havo harakati tezligi 0,3 m/s dan oshib, kiyim ostidagi qizigan havo qatlami saqlanadi",
+    "Qurilish materiallari namlikni shimib, mikroflora, zamburug' va suv o'tlari rivojlanadi"
+   ],
+   "x": "«namlik yuqori bo'lsa havoning elektr o'tkazuvchanligi ortadi, elektr asboblarda uchqun hosil bo'ladi va narkoz aralashmasi portlashi mumkin»"
+  },
+  {
+   "q": "Maktab va o'quv yurtlari xonalarida havo harorati va nisbiy namlik qancha bo'lishi lozim?",
+   "c": "Havo harorati 20 °C, nisbiy namlik 40–60 foiz",
+   "w": [
+    "Havo harorati 25 °C, nisbiy namlik 30–50 foiz",
+    "Havo harorati 22 °C, nisbiy namlik 55 foizgacha",
+    "Havo harorati 17–18 °C, nisbiy namlik 85–90 foiz"
+   ],
+   "x": "«Maktab, maktab-internat va o'quv yurtlari xonalarida havo harorati 20 °C, nisbiy namlik 40–60 foiz bo'lishi lozim»"
+  },
+  {
+   "q": "Yuvinish xonasida nisbiy namlik qancha bo'ladi?",
+   "c": "85–90 foiz",
+   "w": [
+    "95 foiz",
+    "65–70 foiz",
+    "60 foizgacha"
+   ],
+   "x": "«yuvinish xonasida nisbiy namlik 85–90 foiz, bug'lanish xonasida 95 foiz»"
+  },
+  {
+   "q": "Havo harakati namlik bilan bog'liq holda qanday ta'sir qiladi?",
+   "c": "Kiyim ostidagi qizigan va nam havo qatlamini olib ketadi, bug'lanish va konveksiya kuchayadi",
+   "w": [
+    "Kiyim ostidagi havo qatlamini saqlab, bug'lanish va konveksiyani susaytiradi, quruqroq qatlam kelmaydi",
+    "Havoning elektr o'tkazuvchanligini oshirib, elektr asboblarda uchqun hosil bo'lishiga olib keladi",
+    "Odam terisi yuzasidan bir sutkada taxminan 0,5 l nam bug'lanishiga sabab bo'ladi"
+   ],
+   "x": "«harakatdagi havo kiyim ostidagi qizigan va nam havo qatlamini olib ketadi, uning o'rniga quruqroq va sovuqroq qatlam keladi, shu tufayli bug'lanish va konveksiya orqali issiqlik berish kuchayadi»"
+  }
+ ],
+ "069": [
+  {
+   "q": "Namlik deganda nima tushuniladi?",
+   "c": "Havoda mavjud suv bug'lari miqdori",
+   "w": [
+    "Havoning haroratga bog'liq to'yinish darajasi",
+    "Suv bug'larining bug'lanish tezligi",
+    "Havoning simob ustuni hisobidagi bosimi"
+   ],
+   "x": "«Namlik deganda havoda mavjud suv bug'lari miqdori tushuniladi»"
+  },
+  {
+   "q": "Havoning namlik darajasi qaysi uch tushuncha bilan belgilanadi?",
+   "c": "Absolyut, maksimal va nisbiy namlik",
+   "w": [
+    "Quruq, nam va to'yingan namlik",
+    "Past, o'rta va yuqori namlik",
+    "Absolyut, nisbiy va barometrik namlik"
+   ],
+   "x": "«Havoning namlik darajasi absolyut, maksimal va nisbiy namlik tushunchalari bilan belgilanadi»"
+  },
+  {
+   "q": "Absolyut namlik nima?",
+   "c": "Havodagi suv bug'larining tekshirish paytidagi elastikligi yoki 1 m³ havodagi suv bug'lari miqdori",
+   "w": [
+    "Suv bug'larining ma'lum haroratda havo to'liq to'yinganda o'lchangan elastikligi",
+    "Absolyut namlikning foizlarda ifodalangan maksimal namlikka nisbati",
+    "Havo to'liq to'yingan holatdagi barometrik bosimning simob ustuni miqdori"
+   ],
+   "x": "«Absolyut namlik — havodagi suv bug'larining tekshirish paytida simob ustuni millimetrlarida o'lchangan elastikligi yoki 1 m³ havodagi suv bug'larining grammlardagi miqdori»"
+  },
+  {
+   "q": "Maksimal namlik nima?",
+   "c": "Ma'lum haroratda 1 m³ havoning suv bug'lari bilan to'liq to'yinishi uchun zarur suv bug'i miqdori",
+   "w": [
+    "Tekshirish paytida havodagi suv bug'larining elastikligi, ya'ni absolyut namlik tushunchasi",
+    "Absolyut namlikning foizlarda ifodalangan maksimal namlikka nisbati, ya'ni nisbiy namlik",
+    "Quruq termometr harorati bo'yicha jadvaldan olinadigan, havoning to'yinish darajasi"
+   ],
+   "x": "«Maksimal namlik — suv bug'larining ma'lum haroratda havo to'liq to'yinganda o'lchangan elastikligi yoki 1 m³ havoning ma'lum haroratda suv bug'lari bilan to'liq to'yinishi uchun zarur bo'lgan suv bug'ining grammlardagi miqdori»"
+  },
+  {
+   "q": "Nisbiy namlik qaysi formula bilan hisoblanadi?",
+   "c": "(Absolyut namlik / maksimal namlik) × 100 %",
+   "w": [
+    "(Maksimal namlik / absolyut namlik) × 100 %",
+    "(Absolyut namlik − maksimal namlik) × 100 %",
+    "(Absolyut namlik + maksimal namlik) / 100 %"
+   ],
+   "x": "«Formulasi: nisbiy namlik = (absolyut namlik / maksimal namlik) × 100 %»"
+  },
+  {
+   "q": "Gigiyenik me'yorlashtirishda qaysi namlik qo'llanadi?",
+   "c": "Nisbiy namlik, chunki u organizmning issiqlik almashinuviga to'g'ridan-to'g'ri ta'sir qiladi",
+   "w": [
+    "Absolyut namlik, chunki u havodagi suv bug'ining grammlardagi miqdorini beradi",
+    "Maksimal namlik, chunki u haroratga bog'liq jadvaldan olinadi",
+    "Barometrik namlik, chunki u bosimni simob ustunida beradi"
+   ],
+   "x": "«Gigiyenik me'yorlashtirishda aynan nisbiy namlik qo'llanadi, chunki u organizmning issiqlik almashinuviga to'g'ridan-to'g'ri ta'sir qiladi»"
+  },
+  {
+   "q": "760 mm simob ustuni necha gektopaskalga teng?",
+   "c": "1013 gPa ga teng",
+   "w": [
+    "755 gPa ga teng",
+    "100 gPa ga teng",
+    "59 gPa ga teng"
+   ],
+   "x": "«760 mm simob ustuni 1013 gPa ga teng»"
+  },
+  {
+   "q": "Harorat oshganda absolyut namlik o'zgarmasa, nisbiy namlik qanday o'zgaradi?",
+   "c": "Maksimal namlik ortgani sababli nisbiy namlik pasayadi",
+   "w": [
+    "Maksimal namlik kamaygani sababli nisbiy namlik oshadi",
+    "Nisbiy namlik o'zgarmaydi, chunki absolyut namlik doimiy",
+    "Havo to'yinishga yaqinlashib, nisbiy namlik 100 foizga yetadi"
+   ],
+   "x": "«harorat oshgan sari maksimal namlik ortadi, shu sababli absolyut namlik o'zgarmasa ham nisbiy namlik pasayadi»"
+  },
+  {
+   "q": "Psixrometr ko'rsatkichlari yordamida absolyut namlik qaysi formula bilan hisoblanadi?",
+   "c": "K = F − 0,50 (T − T₁) · B / 755",
+   "w": [
+    "K = F₁ − 0,50 (T − T₁) · B / 755",
+    "K = F + 0,50 (T − T₁) · B / 755",
+    "K = F − 0,50 (T₁ − T) · B / 100"
+   ],
+   "x": "«K = F − 0,50 (T − T₁) · B / 755»"
+  },
+  {
+   "q": "Havo harakati bor joylarda namlikni o'lchashda qaysi asbob afzal ko'riladi?",
+   "c": "Aspiratsion psixrometr, chunki u termometrlarni nurlanish ta'siridan himoya qiladi",
+   "w": [
+    "Statsionar psixrometr, chunki u havo harakati sezilmaydigan xonalarga mos",
+    "Absolyut namlik jadvali, chunki u har bir harorat uchun maksimal namlikni beradi",
+    "Barometr, chunki u tekshirish paytidagi bosimni mm Hg da ko'rsatadi"
+   ],
+   "x": "«harakat bor joylarda esa aspiratsion psixrometr afzal ko'riladi, chunki u termometrlarni nurlanish ta'siridan himoya qiladi»"
+  }
+ ]
+}

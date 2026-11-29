@@ -1,0 +1,308 @@
+{
+ "073": [
+  {
+   "q": "Atmosfera havosi qaysi gazlarning fizik aralashmasidan iborat?",
+   "c": "Kislorod (20,94 foiz), azot (78,08 foiz), karbonat angidrid (0,04 foiz), argon va boshqa inert gazlar",
+   "w": [
+    "Havo tarkibiga kirmaydigan uglevodorodlar, vodorod sulfid, sulfid gazi, fenol, xlor va ftor birikmalari",
+    "Ozon, freon, xladon gazlari, ftoruglerodlar va poliftoruglevodorod suyuqliklari",
+    "Is gazi, sulfit angidrid, sulfat angidrid, azot oksidlari va aldegidlar"
+   ],
+   "x": "«Atmosfera havosi kislorod (20,94 foiz), azot (78,08 foiz), karbonat angidrid (0,04 foiz), argon va boshqa inert gazlarning fizik aralashmasidan iborat»"
+  },
+  {
+   "q": "Ozon atmosferada qanday sharoitlarda hosil bo'ladi?",
+   "c": "Momaqaldiroq paytida, ultrabinafsha nurlar ta'sirida va ko'p suv hamda qatronli moddalar bug'langanda",
+   "w": [
+    "Freon va xladon gazlari stratosferada parchalanib, atomar xlor ajratganda va zanjirli reaksiya borganda",
+    "Ko'mir yetarli havo berilib, harorat 600–700 °C da saqlanib to'liq yonganda va suv bug'i hosil bo'lganda",
+    "Metall bug'lari sovib, kondensatsiya aerozollari hosil qilganda va nafas yo'llariga chuqur kirganda"
+   ],
+   "x": "«quyoshning ultrabinafsha nurlari ta'sirida hamda juda ko'p suv va qatronli moddalar bug'langanda»"
+  },
+  {
+   "q": "Ozon qatlami yerni qaysi nurlardan saqlaydi?",
+   "c": "Ultrabinafsha nurlardan",
+   "w": [
+    "Kosmik nurlardan",
+    "Radioaktiv nurlardan",
+    "Chang va aerozollardan"
+   ],
+   "x": "«U 20–25 km balandlikda yerni ultrabinafsha nurlardan saqlovchi qavat hosil qiladi»"
+  },
+  {
+   "q": "Ozonning asosiy dushmani qaysi moddalar?",
+   "c": "Freon, xladon gazlari, ftoruglerodlar va poliftoruglevodorod suyuqliklari",
+   "w": [
+    "Karbonat angidrid va azot oksidlari, kondensatsiya aerozollari va chang",
+    "Sulfit angidrid va is gazi hamda yonmagan ko'mir zarralari, qurum",
+    "Ammiak va vodorod sulfid hamda fenol, xlor va ftor birikmalari"
+   ],
+   "x": "«ozonning asosiy dushmani freon, xladon gazlari, ftoruglerodlar va poliftoruglevodorod suyuqliklaridir»"
+  },
+  {
+   "q": "Freon va xladon gazlari ozonni qanday parchalaydi?",
+   "c": "Ultrabinafsha nur ta'sirida parchalanib, atomar xlor ajratadi, xlor ozonni parchalaydi",
+   "w": [
+    "Ko'mir yetarli havo bilan yonib, karbonat angidrid va suv bug'iga aylanadi",
+    "Chang yuzasiga gazlar va zararli bug'larni biriktirib, ozon zaharliligini oshiradi",
+    "Metall bug'lari sovib kondensatsiya aerozollariga aylanib, ozonni zaryadlaydi"
+   ],
+   "x": "«U yerda ultrabinafsha nurlar ta'sirida ular parchalanib, juda faol atomar xlor ajratadi, xlor ozon bilan tez birikib uni parchalaydi»"
+  },
+  {
+   "q": "Bir xlor atomi taxminan nechta ozon molekulasini parchalashi mumkin?",
+   "c": "80 mingga yaqin ozon molekulasini",
+   "w": [
+    "5 millionga yaqin ozon molekulasini",
+    "350 taga yaqin ozon molekulasini",
+    "2,7 ta ozon molekulasini"
+   ],
+   "x": "«bir xlor atomi 80 mingga yaqin ozon molekulasini parchalashi mumkin»"
+  },
+  {
+   "q": "Ozon qatlamini saqlash bo'yicha qaysi konvensiya 1985-yilda qabul qilindi?",
+   "c": "Vena konvensiyasi",
+   "w": [
+    "Antarktida konvensiyasi",
+    "Stratosfera konvensiyasi",
+    "Ozon konvensiyasi"
+   ],
+   "x": "«Ozon qatlamini saqlash bo'yicha 1985-yilda Vena konvensiyasi qabul qilindi»"
+  },
+  {
+   "q": "Tosh ko'mir qanday sharoitda to'liq yonadi?",
+   "c": "Yetarli havo berilganda va harorat 600–700 °C da saqlansa",
+   "w": [
+    "Havo yetarli berilmaganda va harorat past bo'lsa",
+    "O'rtacha tezlikda yurgan mashina benzinida yonganda",
+    "Oltingugurt 1–6 foiz bo'lganda sulfit angidridga aylansa"
+   ],
+   "x": "«Tosh ko'mir yetarli havo berilganda va harorat 600–700 °C da saqlansa to'liq yonadi»"
+  },
+  {
+   "q": "O'choqqa havo yetarli berilmasa yoki harorat past bo'lsa, nima hosil bo'ladi?",
+   "c": "Ko'p is gazi, to'yinmagan uglevodorodlar, yonmagan ko'mir zarralari, qurum va qatronsimon moddalar",
+   "w": [
+    "Faqat karbonat angidrid va suv bug'i, ya'ni to'liq yonish mahsulotlari hosil bo'ladi",
+    "Ozon va atomar xlor hamda kislorod atomlari hosil bo'lib, ozon qatlamini mustahkamlaydi",
+    "Kondensatsiya aerozollari va metall bug'lari hosil bo'lib, nafas yo'llariga chuqur kiradi"
+   ],
+   "x": "«Agar o'choqqa havo yetarli berilmasa yoki harorat past bo'lsa, juda ko'p is gazi, to'yinmagan uglevodorodlar, yonmagan ko'mir zarralari, qurum va qatronsimon moddalar hosil bo'ladi»"
+  },
+  {
+   "q": "Turar joy xonasi havosida yengil musbat ionlarning optimal miqdori qancha?",
+   "c": "Optimal miqdori 1500–5000 ion/sm³",
+   "w": [
+    "Eng kam miqdori 400–600 ion/sm³",
+    "Yo'l qo'yiladigan miqdori 5000 ion/sm³ dan oshmasligi kerak",
+    "Eng ko'p miqdori 85–95 ion/sm³"
+   ],
+   "x": "«xona havosining 1 sm³ dagi yengil musbat ionlarining eng kam miqdori 400–600, optimal miqdori 1500–5000 ion/sm³»"
+  }
+ ],
+ "074": [
+  {
+   "q": "Havo haroratini o'lchash uchun qaysi asboblardan foydalaniladi?",
+   "c": "Maishiy, minimal va maksimal termometrlar hamda termograf",
+   "w": [
+    "Qanotli va kosachali anemometrlar",
+    "Simobli va metall barometrlar hamda barograf",
+    "Assman va Avgust psixrometrlari hamda gigrograf"
+   ],
+   "x": "«Havo haroratini o'lchash uchun maishiy, minimal va maksimal termometrlar hamda termografdan foydalaniladi»"
+  },
+  {
+   "q": "Bolalar muassasalarida nima uchun spirtli termometr afzal?",
+   "c": "Tasodifan to'kilgan oz miqdordagi simob bolalarga zaharli ta'sir ko'rsatishi mumkin",
+   "w": [
+    "Ular maishiy, minimal va maksimal termometrlar bo'lgani sababli maqsadga muvofiq",
+    "Termograf harorat o'zgarishini obyektiv va uzluksiz yozib boradigan asbob bo'lgani sababli",
+    "Devor haroratini o'lchaydigan termometr mum, kanifol yoki alebastr qorishmasiga yopishtirilgani sababli"
+   ],
+   "x": "«ular simobli termometrlarga qaraganda kamroq aniq bo'lsa ham xavfsiz, chunki tasodifan to'kilgan oz miqdordagi simob bolalarga zaharli ta'sir ko'rsatishi mumkin»"
+  },
+  {
+   "q": "Devor harorati pol sathidan qanday balandliklarda o'lchanadi?",
+   "c": "Polidan 10–15 sm va 1,5 m balandlikda",
+   "w": [
+    "Polidan 1,5 m va shiftdan 15–20 sm pastda",
+    "Polidan 0,5 va 3 m balandlikda",
+    "Polidan 2,5–2,8 m balandlikda"
+   ],
+   "x": "«Devor harorati pol sathidan 10–15 sm va 1,5 m balandlikda o'lchanadi»"
+  },
+  {
+   "q": "Xona havosining o'rtacha harorati gorizontal bo'yicha nechta nuqtadan o'lchab topiladi?",
+   "c": "5 nuqtadan: 4 burchak va xona o'rtasi",
+   "w": [
+    "3 nuqtadan: polidan 10 sm, 1,5 m va shiftdan 15–20 sm pastda",
+    "2 nuqtadan: tashqi va ichki devor yonidan",
+    "10 nuqtadan: devor burchaklari va eng sovuq joydan"
+   ],
+   "x": "«Gorizontal bo'yicha xonaning 4 burchagidan devorlar va isitish moslamalaridan 10 sm nariroqda hamda xona o'rtasidan, jami 5 nuqtadan o'lchab, o'rtacha arifmetik qiymat topiladi»"
+  },
+  {
+   "q": "Tashqi devordan ichki devorgacha oraliqda harorat farqi qancha dan oshmasligi kerak?",
+   "c": "2 °C dan oshmasligi kerak",
+   "w": [
+    "1,5–2 °C dan oshmasligi kerak",
+    "10 °C dan oshmasligi kerak",
+    "5 °C dan oshmasligi kerak"
+   ],
+   "x": "«Harorat farqi tashqi devordan ichki devorgacha oraliqda 2 °C dan, vertikal bo'yicha polidan 1,5 m balandlikda 1,5–2 °C dan oshmasligi kerak»"
+  },
+  {
+   "q": "Qanotli anemometr qanday tezlikni aniqlaydi?",
+   "c": "0,3 dan 12 m/s gacha tezlikni",
+   "w": [
+    "1 dan 20 m/s gacha tezlikni",
+    "0,1–0,2 m/s gacha tezlikni",
+    "5,5–7 m/s gacha tezlikni"
+   ],
+   "x": "«u 0,3 dan 12 m/s gacha tezlikni aniqlaydi»"
+  },
+  {
+   "q": "Kata-termometr qanday tezliklarni aniqlash uchun qo'llanadi?",
+   "c": "Yopiq xonalarda havoning kichik harakat tezligini (0,1–0,2 m/s gacha)",
+   "w": [
+    "Shamolda 1 dan 20 m/s gacha bo'lgan tezlikni, kosachali anemometrda",
+    "Havo harorati va nisbiy namligini bir vaqtda, psixrometrda",
+    "Atmosfera bosimining simob ustuni balandligini, barometrda"
+   ],
+   "x": "«Yopiq xonalarda havoning kichik harakat tezligini (0,1–0,2 m/s gacha) aniqlash uchun kata-termometr qo'llanadi»"
+  },
+  {
+   "q": "Kata-termometr ko'rsatkichi qancha bo'lganda kiyingan odam o'zini yaxshi his qiladi?",
+   "c": "5,5–7 mkal/sm²·s bo'lganda",
+   "w": [
+    "7 dan yuqori bo'lganda",
+    "5,5 dan past bo'lganda",
+    "0,3–12 mkal/sm²·s bo'lganda"
+   ],
+   "x": "«Kata-termometr ko'rsatkichi 5,5–7 mkal/sm²·s bo'lganda kiyingan odam o'zini yaxshi his qiladi»"
+  },
+  {
+   "q": "Atmosfera bosimi qaysi birlikda o'lchanadi (1980-yildan boshlab)?",
+   "c": "Paskal (Pa) birligida",
+   "w": [
+    "Millibar birligida",
+    "mm Hg birligida",
+    "Simob ustuni birligida"
+   ],
+   "x": "«Atmosfera bosimi 1980-yildan boshlab Paskal (Pa) birligida o'lchanadi»"
+  },
+  {
+   "q": "Aneroid (metall barometr) qanday ishlaydi?",
+   "c": "Yupqa metall qutichaning shakli o'zgarishi richag orqali strelkani harakatga keltiradi",
+   "w": [
+    "Simob solingan kosachaga ulangan vertikal shisha naychada simob ustuni ko'tariladi",
+    "Soat mexanizmi bilan aylanadigan barabandagi qog'ozda namlik chiziladi",
+    "Shamolda aylanadigan o'qdagi qanotlar tezlikni ko'rsatadi"
+   ],
+   "x": "«Metall barometr (aneroid)da yupqa metall qutichaning shakli o'zgarishi richag orqali strelkani harakatga keltiradi»"
+  }
+ ],
+ "075": [
+  {
+   "q": "Gigiyena bo'yicha empirik ma'lumotlarni birinchi bo'lib kim jamlagan?",
+   "c": "Gippokrat (miloddan avvalgi 460-yil)",
+   "w": [
+    "Abu Ali ibn Sino (980–1037)",
+    "Abu Bakr ar-Roziy",
+    "Ismoil Jurjoniy (1080-yilda tug'ilgan)"
+   ],
+   "x": "«Empirik usulda to'plangan gigiyenik ma'lumotlarni birinchi bo'lib tibbiyot asoschilaridan biri Gippokrat (miloddan avvalgi 460-yil) jamlagan»"
+  },
+  {
+   "q": "Ar-Roziy jahonda birinchi bo'lib qaysi kasallikning oldini olish uchun emlashni tavsiya qilgan?",
+   "c": "Chechakning",
+   "w": [
+    "Vabo va o'latning",
+    "Ich terlamaning",
+    "Moxovning"
+   ],
+   "x": "«ar-Roziy chechakni oldini olish uchun emlashni jahonda birinchi bo'lib tavsiya qilgan»"
+  },
+  {
+   "q": "Ibn Sino yuqumli kasalliklarning kelib chiqishi va tarqalishida nimaning rolini ta'kidlagan?",
+   "c": "Ifloslangan suv va havoning rolini",
+   "w": [
+    "Ovqat va hammomning rolini",
+    "Uyqu va jismoniy tarbiyaning rolini",
+    "Iqlim va turmush sharoitining rolini"
+   ],
+   "x": "«U yuqumli kasalliklarning kelib chiqishi va tarqalishida ifloslangan suv va havoning rolini ta'kidlab, suvni qaynatib yoki suzgichdan o'tkazib ichishni tavsiya qilgan»"
+  },
+  {
+   "q": "Ibn Sino qanday omillarning ahamiyatini ta'kidlagan?",
+   "c": "Chiniqish, doimiy tozalik, ovqatlanish rejimi, uyqu, hammom va jismoniy tarbiya",
+   "w": [
+    "Ichki va tashqi muhit — ovqat, havo, iqlim, turmush sharoiti",
+    "Suvni qaynatib yoki suzgichdan o'tkazib ichish hamda ifloslangan havo",
+    "Chechakni emlash va yuqumli kasallarni alohida xonalarga ajratish"
+   ],
+   "x": "«Ibn Sino organizmni yoshlikdan chiniqtirish, doimiy tozalikka rioya qilish, ovqatlanish rejimi, uyqu, hammom va jismoniy tarbiyaning ahamiyatini ta'kidlagan»"
+  },
+  {
+   "q": "Xorazmda salomatlikni saqlash masalalarini batafsil yoritgan olim kim?",
+   "c": "Ismoil Jurjoniy",
+   "w": [
+    "Abu Sahl Masihiy",
+    "Abu Bakr ar-Roziy",
+    "Ibn Sino"
+   ],
+   "x": "«Ismoil Jurjoniy (1080-yilda tug'ilgan)»"
+  },
+  {
+   "q": "Respublikaning sanitariya organlari to'g'risidagi dekret qaysi sanada qabul qilindi?",
+   "c": "1922-yil 15-sentabrda",
+   "w": [
+    "1928-yil 15-sentabrda",
+    "1933-yil 15-sentabrda",
+    "1934-yil 15-sentabrda"
+   ],
+   "x": "«Uning tashkil etilishi 1918-yildan boshlandi, 1922-yil 15-sentabrdagi»"
+  },
+  {
+   "q": "1924-yilga kelib respublikada nechta sanitariya vrachi ishlagan?",
+   "c": "Atigi 9 nafar",
+   "w": [
+    "Atigi 6 nafar",
+    "Atigi 27 nafar",
+    "Atigi 4 nafar"
+   ],
+   "x": "«1924-yilga kelib respublikada atigi 9 nafar sanitariya vrachi ishlagan»"
+  },
+  {
+   "q": "O'zbekiston sanitariya va gigiyena ilmiy-tadqiqot instituti qachon ochilgan?",
+   "c": "1934-yil iyulida",
+   "w": [
+    "1936-yilda",
+    "1938-yil yanvarda",
+    "1922-yilda"
+   ],
+   "x": "«O'zbekiston sanitariya va gigiyena ilmiy-tadqiqot instituti 1934-yil iyulida ochildi»"
+  },
+  {
+   "q": "O'zbekiston mustaqillikka qachon erishgan?",
+   "c": "1991-yil 1-sentabrda",
+   "w": [
+    "1992-yil 3-iyulda",
+    "1998-yil 2-martda",
+    "2015-yilda"
+   ],
+   "x": "«1991-yil 1-sentabrda O'zbekiston mustaqillikka erishdi»"
+  },
+  {
+   "q": "Ehtiyotkor (loyihalash bosqichidagi) sanitariya nazorati nimani o'z ichiga oladi?",
+   "c": "Obyektni qabul qilishdan oldin sanitariya qoidalariga mosligini tekshirishni",
+   "w": [
+    "Ishlab turgan obyektlar holatini muntazam tekshirishni",
+    "Sanitariya qonunchiligini buzganlik uchun javobgarlikni kuchaytirishni",
+    "Epidemiologik osoyishtalikni urush yillarida ta'minlashni"
+   ],
+   "x": "«Ehtiyotkor nazorat obyektni qabul qilishdan oldin sanitariya qoidalariga mosligini tekshirishni, joriy nazorat esa ishlab turgan obyektlar holatini muntazam tekshirishni o'z ichiga oladi»"
+  }
+ ]
+}
