@@ -1,0 +1,308 @@
+{
+ "151": [
+  {
+   "q": "Ish qobiliyati egri chizig'ining birinchi davri qanday ataladi?",
+   "c": "Ishga kirishish davri",
+   "w": [
+    "Yuqori va barqaror ish qobiliyati davri",
+    "Charchash davri",
+    "Oxirgi turtki davri"
+   ],
+   "x": "«Birinchisi — ishga kirishish (vrabatyvaniye) davri»"
+  },
+  {
+   "q": "Charchash davrida qaysi zonalar ajratiladi?",
+   "c": "To'liq bo'lmagan kompensatsiya, oxirgi turtki, progressiv pasayish",
+   "w": [
+    "Ishga kirishish, yuqori mahsuldorlik va charchash davrlari",
+    "Yuqori mahsuldorlik, barqarorlik va kompensatsiya zonalari",
+    "Ishga kirishish, oxirgi turtki va barqarorlik davrlari"
+   ],
+   "x": "«bu bosqichda uch zona ajratiladi: to'liq bo'lmagan kompensatsiya, oxirgi turtki va progressiv pasayish»"
+  },
+  {
+   "q": "Eng murakkab o'quv materialini qaysi davrda bayon etish maqsadga muvofiq?",
+   "c": "Ish qobiliyati eng yuqori darajaga yetganda",
+   "w": [
+    "Ish qobiliyati ishga kirishish davrida bo'lganda",
+    "Ish qobiliyati progressiv pasayish zonasida bo'lganda",
+    "Ish qobiliyati dars oxirida pasayganda"
+   ],
+   "x": "«ish qobiliyati eng yuqori darajaga yetganda qo'yish mumkin: aynan shu paytda yangi va eng murakkab o'quv materialini bayon etish»"
+  },
+  {
+   "q": "Kun davomidagi ish qobiliyatining birinchi ko'tarilishi ikkinchisidan qanday?",
+   "c": "Yuqori va uzoqroq davom etadi",
+   "w": [
+    "Past va qisqaroq davom etadi",
+    "Teng va bir xil davom etadi",
+    "Yuqori, lekin qisqaroq davom etadi"
+   ],
+   "x": "«Birinchi ko'tarilish, qoida tariqasida, ikkinchisidan yuqori va uzoqroq davom etadi»"
+  },
+  {
+   "q": "Ish qobiliyatining haftalik egri chizig'i qanday?",
+   "c": "Boshida ishga kirishish, o'rtasida yuqori, oxirida pasayish",
+   "w": [
+    "Boshida yuqori, o'rtasida pasayish, oxirida ko'tarilish",
+    "Butun hafta davomida bir xil daraja",
+    "Boshida pasayish, oxirida eng yuqori daraja"
+   ],
+   "x": "«haftaning boshida ishga kirishish davri, o'rtasida eng yuqori ish qobiliyati, haftaning oxirida pasayish»"
+  },
+  {
+   "q": "Uyqu davomiyligi qancha bo'lganda ish qobiliyati yuqori bo'ladi?",
+   "c": "Uyqu 9 soat bo'lganda",
+   "w": [
+    "Uyqu 1,5 soat bo'lganda",
+    "Uyqu 2,5 soat bo'lganda",
+    "Uyqu 7 soat bo'lganda"
+   ],
+   "x": "«uyqu 9 soat bo'lganda ish qobiliyati yuqori»"
+  },
+  {
+   "q": "Birinchi sinfda faol diqqat qancha daqiqadan oshmaydi?",
+   "c": "35 daqiqadan",
+   "w": [
+    "15 daqiqadan",
+    "20 daqiqadan",
+    "45 daqiqadan"
+   ],
+   "x": "«birinchi sinfda faol diqqat 35 daqiqadan oshmaydi»"
+  },
+  {
+   "q": "Yengillashtirilgan o'quv kuni haftada necha marta bo'ladi?",
+   "c": "Haftada bir kun",
+   "w": [
+    "Haftada 2 kun",
+    "Haftada 3 kun",
+    "Haftada 5 kun"
+   ],
+   "x": "«haftada bir kun — payshanba yoki juma — yengillashtirilgan o'quv kuni bo'ladi»"
+  },
+  {
+   "q": "Dars (akademik soat) davomiyligi barcha sinflarda qancha daqiqadan oshmaydi?",
+   "c": "45 daqiqadan",
+   "w": [
+    "35 daqiqadan",
+    "30 daqiqadan",
+    "60 daqiqadan"
+   ],
+   "x": "«Dars (akademik soat) davomiyligi barcha sinflarda 45 daqiqadan oshmaydi»"
+  },
+  {
+   "q": "Katta tanaffus qancha davom etadi?",
+   "c": "20–30 daqiqa",
+   "w": [
+    "10 daqiqa",
+    "7–10 daqiqa",
+    "40 daqiqa"
+   ],
+   "x": "«katta tanaffus (2- yoki 3-darsdan keyin) 20–30 daqiqa davom etadi»"
+  }
+ ],
+ "152": [
+  {
+   "q": "Charchash nima?",
+   "c": "Faoliyat natijasida yuzaga keladigan horg'inlik hissi bilan kechadigan holat",
+   "w": [
+    "Qaytmaydigan va faoliyatdan keyin ham saqlanadigan funksional holat",
+    "Faqat ishchi a'zodagi o'zgarishlarga bog'liq bo'lgan yakka jarayon",
+    "Ish samaradorligining oshishi bilan kechadigan funksional holat"
+   ],
+   "x": "«Charchash — bola faoliyati natijasida yuzaga keladigan holat bo'lib, u horg'inlik hissi, diskoordinatsiya»"
+  },
+  {
+   "q": "Charchash qanday jarayon?",
+   "c": "Qaytuvchan jarayon",
+   "w": [
+    "Patologik jarayon",
+    "Kumulyativ jarayon",
+    "Lokalistik jarayon"
+   ],
+   "x": "«Charchash qaytuvchan jarayon»"
+  },
+  {
+   "q": "Lokalistik nazariyalar tarafdorlari charchashni qanday jarayon deb qaragan?",
+   "c": "Alohida ishchi a'zoda kechuvchi yakka jarayon",
+   "w": [
+    "Markaziy asab tizimi faoliyatining o'zgarishi",
+    "Asab markazlari va periferik a'zolarning murakkab o'zaro bog'lanishi",
+    "Butun organizmdagi o'zgarishlarga bog'liq jarayon"
+   ],
+   "x": "«charchashni alohida ishchi a'zoda, butun organizmdagi o'zgarishlarga bog'liq bo'lmagan holda kechuvchi yakka jarayon deb qaragan»"
+  },
+  {
+   "q": "Zerikarli, bir xil ishda horg'inlik qachon boshlanadi?",
+   "c": "Funksiyalar pasayishidan ancha oldin",
+   "w": [
+    "Funksiyalar pasayishidan keyin",
+    "Ish qobiliyati tiklangandan keyin",
+    "Charchash boshlangandan keyin"
+   ],
+   "x": "«zerikarli, bir xil, qiziq bo'lmagan ishda horg'inlik funksiyalar darajasi pasayishidan ancha oldin boshlanadi»"
+  },
+  {
+   "q": "Faol diqqatni saqlash davomiyligi 8–10 yoshda qancha?",
+   "c": "20 daqiqa",
+   "w": [
+    "15 daqiqa",
+    "25 daqiqa",
+    "30 daqiqa"
+   ],
+   "x": "«8–10 yoshda 20 daqiqa»"
+  },
+  {
+   "q": "Bolalarga, ayniqsa kichik yoshdagilarga qaysi asab jarayonlari xususiyati xos?",
+   "c": "Qo'zg'alishning ustunligi",
+   "w": [
+    "Ichki tormozlanishning ustunligi",
+    "Asab jarayonlarining mukammal muvozanati",
+    "Katta aqliy yuklamaga chidamlilik"
+   ],
+   "x": "«asab jarayonlarining muvozanatsizligi, nisbatan zaif faol ichki tormozlanishda qo'zg'alishning ustunligi xos»"
+  },
+  {
+   "q": "Ichki tormozlanishning susayishi qanday namoyon bo'ladi?",
+   "c": "Harakat bezovtaligi, chalg'ish, e'tiborning tarqoqligi",
+   "w": [
+    "Xatolar soni kamayishi va ish bajarish vaqtining qisqarishi",
+    "Yurak ritmi va harakatlar koordinatsiyasining yaxshilanishi",
+    "Horg'inlik hissi yo'qolishi va mahsuldorlik oshishi"
+   ],
+   "x": "«ichki tormozlanishning susayishi (harakat bezovtaligi, tez-tez chalg'ish, e'tiborning tarqoqligi)»"
+  },
+  {
+   "q": "Ortiqcha charchash nima?",
+   "c": "Charchashning kumulyativ holati",
+   "w": [
+    "Charchashning qaytuvchan tabiiy holati",
+    "Uyqudan keyin yo'qoladigan funksional holat",
+    "Faoliyatning rivojlantiruvchi mashq qildiruvchi roli"
+   ],
+   "x": "«Ortiqcha charchash — charchashning kumulyativ holati bo'lib, uning belgilari na kunlik, na haftalik dam olish bilan yo'qolmaydi»"
+  },
+  {
+   "q": "Ortiqcha charchashning dastlabki belgilari qaysilar?",
+   "c": "Xulq-atvor o'zgarishi, o'zlashtirish pasayishi, ishtaha yo'qolishi",
+   "w": [
+    "Xulq-atvor barqarorligi, o'zlashtirish yaxshilanishi, ishtaha saqlanishi",
+    "Dam olishdan keyin horg'inlik belgilarining yo'qolishi va ishtaha",
+    "Kunlik uyqudan keyin xulq-atvor o'zgarishlarining yo'qolishi"
+   ],
+   "x": "«Ortiqcha charchashning dastlabki belgilari: o'quvchi xulq-atvorining o'zgarishi, o'zlashtirishning pasayishi, ishtahaning yo'qolishi»"
+  },
+  {
+   "q": "Pasaygan funksional holat tiklanishi nechta fazadan iborat?",
+   "c": "Ikki fazadan",
+   "w": [
+    "Funksional darajani tiklash fazasidan",
+    "Funksional darajani mustahkamlash fazasidan",
+    "Faqat dam olish fazasidan"
+   ],
+   "x": "«pasaygan funksional holatning tiklanishi ikki fazadan iborat»"
+  }
+ ],
+ "153": [
+  {
+   "q": "3–7 yoshdagi bolalar uzluksiz uyg'oqligining eng ko'p davomiyligi qancha?",
+   "c": "5,5–6 soat",
+   "w": [
+    "12–12,5 soat",
+    "2–2,5 soat",
+    "3–4 soat"
+   ],
+   "x": "«3–7 yoshdagi bolalar uzluksiz uyg'oqligining eng ko'p davomiyligi 5,5–6 soat»"
+  },
+  {
+   "q": "Maktabgacha yoshdagi bolalarning kunlik uyqusi qancha?",
+   "c": "12–12,5 soat",
+   "w": [
+    "5,5–6 soat",
+    "2–2,5 soat",
+    "9–10 soat"
+   ],
+   "x": "«kunlik uyqu 12–12,5 soat, shundan 2–2,5 soat kunduzgi uyqu»"
+  },
+  {
+   "q": "4-yoshdagi bolalar uchun uzluksiz ta'lim faoliyati davomiyligi qancha?",
+   "c": "15 daqiqadan oshmaydi",
+   "w": [
+    "10 daqiqadan oshmaydi",
+    "20 daqiqadan oshmaydi",
+    "30 daqiqadan oshmaydi"
+   ],
+   "x": "«4-yoshda 15 daqiqadan»"
+  },
+  {
+   "q": "Maktabgacha yoshdagilarda televizor ko'rish katta guruhda bir marta qancha?",
+   "c": "30 daqiqadan oshmasligi",
+   "w": [
+    "20 daqiqadan oshmasligi",
+    "10 daqiqadan oshmasligi",
+    "45 daqiqadan oshmasligi"
+   ],
+   "x": "«20 daqiqadan (kichik va o'rta guruh), 30 daqiqadan (katta va tayyorlov guruhi) oshmasligi»"
+  },
+  {
+   "q": "Maktab mashg'ulotlari soat nechadan oldin boshlanmaydi?",
+   "c": "Soat 8.00 dan oldin",
+   "w": [
+    "Soat 7.00 dan oldin",
+    "Soat 9.00 dan oldin",
+    "Soat 10.00 dan oldin"
+   ],
+   "x": "«Mashg'ulotlar soat 8.00 dan oldin boshlanmaydi»"
+  },
+  {
+   "q": "Sinf to'ldirilishi nechta o'quvchidan oshmaydi?",
+   "c": "25 o'quvchidan",
+   "w": [
+    "30 o'quvchidan",
+    "22 o'quvchidan",
+    "37 o'quvchidan"
+   ],
+   "x": "«Sinf to'ldirilishi 25 o'quvchidan oshmaydi»"
+  },
+  {
+   "q": "Haftalik o'quv yuklamasining eng yuqori hajmi 1-sinfda qancha?",
+   "c": "1-sinfda 22 akademik soat",
+   "w": [
+    "1-sinfda 24 akademik soat",
+    "1-sinfda 26 akademik soat",
+    "1-sinfda 32 akademik soat"
+   ],
+   "x": "«1-sinfda 22, 2–3-sinflarda 24, 4-sinfda 26, 5-sinfda 32, 6-sinfda 34, 7-sinfda 35, 8-sinfda 36, 9-sinfda 37 akademik soat»"
+  },
+  {
+   "q": "Birinchi sinfda kun o'rtasida dinamik pauza kamida qancha bo'lishi kerak?",
+   "c": "Kamida 40 daqiqa",
+   "w": [
+    "Kamida 10 daqiqa",
+    "Kamida 20 daqiqa",
+    "Kamida 1 soat"
+   ],
+   "x": "«kun o'rtasida kamida 40 daqiqalik dinamik pauza»"
+  },
+  {
+   "q": "Haftada kamida nechta jismoniy tarbiya darsi o'tkaziladi?",
+   "c": "Kamida 3 ta",
+   "w": [
+    "Kamida 1 ta",
+    "Kamida 2 ta",
+    "Kamida 5 ta"
+   ],
+   "x": "«Haftada kamida 3 ta jismoniy tarbiya darsi o'tkaziladi»"
+  },
+  {
+   "q": "Qaysi darslarda qo'shaloq darslarga istisno qilinadi?",
+   "c": "Mehnat darslari, qishda jismoniy tarbiya, nazorat va laboratoriya ishlari",
+   "w": [
+    "Boshlang'ich sinflarda barcha fanlar bo'yicha o'tkaziladigan darslar",
+    "Eng qiyin fanlar o'tkaziladigan 2–4-darslar va nazorat ishlari",
+    "Haftada kamida 3 ta o'tkaziladigan jismoniy tarbiya darslari"
+   ],
+   "x": "«istisno — mehnat darslari, qishda jismoniy tarbiya, nazorat va laboratoriya ishlari»"
+  }
+ ]
+}
