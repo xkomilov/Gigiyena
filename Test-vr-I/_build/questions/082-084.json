@@ -1,0 +1,318 @@
+{
+ "082": [
+  {
+   "q": "So'yishdan oldingi chorvachilik bazasini o'rab turuvchi mustahkam panjara balandligi qancha?",
+   "c": "Panjara balandligi 2 m",
+   "w": [
+    "Panjara balandligi 20 m",
+    "Panjara balandligi 0,2 m",
+    "Panjara balandligi 5 m"
+   ],
+   "x": "«hududida balandligi 2 m bo'lgan mustahkam panjara va yashil maydonlar bilan o'ralgan alohida uchastkada karantin bo'limi»"
+  },
+  {
+   "q": "Sanitariya so'yish joyi o'rniga ajratilgan sanitariya kamerasi tashkil etishga bir smenada qancha go'sht ishlab chiqaradigan korxonalarda ruxsat beriladi?",
+   "c": "Bir smenada 20 t gacha",
+   "w": [
+    "Bir smenada 2 t gacha",
+    "Bir smenada 200 t gacha",
+    "Bir smenada 50 t gacha"
+   ],
+   "x": "«Bir smenada 20 t gacha go'sht ishlab chiqaradigan korxonalarda sanitariya so'yish joyi o'rniga boshqa sexlardan ajratilgan sanitariya kamerasi tashkil etishga ruxsat beriladi»"
+  },
+  {
+   "q": "Karantin bo'limi va izolyator bir blokda joylashganda ular orasida nima bo'ladi?",
+   "c": "Vestibyul",
+   "w": [
+    "Go'ng maydonchasi",
+    "Sanitariya kamerasi",
+    "Soyabonli maydon"
+   ],
+   "x": "«Karantin bo'limi va izolyator bir blokda joylashganda ular orasida vestibyul bo'ladi»"
+  },
+  {
+   "q": "Sanitariya so'yish joyi yoki kamera bo'lmasa, kasal hayvonlar qachon so'yiladi?",
+   "c": "Maxsus ajratilgan kunlarda yoki smena oxirida",
+   "w": [
+    "Smena boshida, sog'lom hayvonlar so'yilishidan oldin",
+    "Ish kuni davomida barcha hayvonlar bilan birga",
+    "Sog'lom hayvonlar so'yilishidan oldin"
+   ],
+   "x": "«kasal hayvonlar birlamchi ishlov sexida maxsus ajratilgan kunlarda yoki smena oxirida»"
+  },
+  {
+   "q": "Ochiq suv havzalaridan foydalanilsa, bakteriologik tahlil qanchalik tez-tez o'tkaziladi?",
+   "c": "Kamida o'n kunda bir marta",
+   "w": [
+    "Choraklik tartibda kamida bir marta",
+    "Oyiga bir marta",
+    "Kuniga kamida bir marta"
+   ],
+   "x": "«Ochiq suv havzalaridan foydalanilsa, bakteriologik tahlil kamida o'n kunda bir marta o'tkaziladi»"
+  },
+  {
+   "q": "O'z suv manbasidan foydalanilganda suv qanchalik tez-tez kimyoviy va bakteriologik tahlilga yuboriladi?",
+   "c": "Oyiga bir marta",
+   "w": [
+    "Choraklik tartibda kamida bir marta",
+    "Kamida o'n kunda bir marta",
+    "Kuniga kamida bir marta"
+   ],
+   "x": "«o'z manbasidan foydalanilganda oyiga bir marta kimyoviy va bakteriologik tahlilga yuboriladi»"
+  },
+  {
+   "q": "Mahalliy silda nimalar yo'q qilinadi?",
+   "c": "Zararlangan a'zolar yo'q qilinadi",
+   "w": [
+    "Butun tana go'shti va a'zolar yo'q qilinadi",
+    "Tana go'shti yo'q qilinadi, a'zolar saqlanadi",
+    "Butun tana go'shti yo'q qilinadi"
+   ],
+   "x": "«Kuydirgi yoki umumlashgan sil aniqlansa, butun tana go'shti va a'zolar oziq uchun yaroqsiz bo'lib yo'q qilinadi, mahalliy silda esa faqat zararlangan a'zolar yo'q qilinadi»"
+  },
+  {
+   "q": "Qaysi holatda butun tana go'shti va a'zolar yo'q qilinadi?",
+   "c": "Kuydirgi yoki umumlashgan sil aniqlansa",
+   "w": [
+    "Mahalliy sil aniqlansa",
+    "Oqsim va brutsellyoz aniqlansa",
+    "Cho'chqa vabosi aniqlansa"
+   ],
+   "x": "«Kuydirgi yoki umumlashgan sil aniqlansa, butun tana go'shti va a'zolar oziq uchun yaroqsiz bo'lib yo'q qilinadi»"
+  },
+  {
+   "q": "Go'ng va ichak chiqindilarini tashiydigan transport qanchalik tez-tez yuviladi?",
+   "c": "Har kuni yuviladi va dezinfeksiya qilinadi",
+   "w": [
+    "Haftada bir marta yuviladi va dezinfeksiya qilinadi",
+    "Oyda bir marta yuviladi va dezinfeksiya qilinadi",
+    "Yilda bir marta yuviladi va dezinfeksiya qilinadi"
+   ],
+   "x": "«Go'ng va ichak chiqindilarini tashiydigan transport har kuni yuviladi va dezinfeksiya qilinadi»"
+  },
+  {
+   "q": "Kasal yoki kasallikka gumon qilingan qoramollar qayerga o'tkaziladi?",
+   "c": "Karantin, izolyator yoki sanitariya so'yish joyiga",
+   "w": [
+    "So'yishdan oldin saqlash uchun yuboriladigan binoga",
+    "Bazaga qabul qiluvchi soyabonli maydonga",
+    "Go'ng yig'ish maydonchasiga va molxonaga"
+   ],
+   "x": "«kasal yoki kasallikka gumon qilinganlari esa karantin, izolyator yoki sanitariya so'yish joyiga o'tkaziladi»"
+  }
+ ],
+ "083": [
+  {
+   "q": "Xom ashyo sexida havo harorati qancha bo'lishi lozim?",
+   "c": "Havo harorati 12 °C",
+   "w": [
+    "Havo harorati 22 °C",
+    "Havo harorati 2 °C",
+    "Havo harorati 32 °C"
+   ],
+   "x": "«Xom ashyo sexida havo harorati 12 °C, nisbiy namlik 70 foiz bo'lishi»"
+  },
+  {
+   "q": "Tuzlash va qiyma tayyorlashda natriy nitritning eritmasi qanchadan oshmasligi kerak?",
+   "c": "2,5 foizdan oshmagan eritma",
+   "w": [
+    "25 foizdan oshmagan eritma",
+    "0,25 foizdan oshmagan eritma",
+    "5 foizdan oshmagan eritma"
+   ],
+   "x": "«natriy nitritning 2,5 foizdan oshmagan eritmasi qo'shiladi, quruq nitrit esa ishlatilmaydi»"
+  },
+  {
+   "q": "Tayyor go'sht mahsulotlarida natriy nitrit miqdori 100 g da qancha bo'lishi lozim?",
+   "c": "100 g da 3-5 mg",
+   "w": [
+    "100 g da 30-50 mg",
+    "100 g da 0,3-0,5 mg",
+    "100 g da 3-50 mg"
+   ],
+   "x": "«Tayyor go'sht mahsulotlarida natriy nitrit miqdori 100 g da 3-5 mg bo'lishi lozim»"
+  },
+  {
+   "q": "Kesish oxirida qiymaning harorati qancha bo'lishi kerak?",
+   "c": "Qiymaning harorati 18 °C",
+   "w": [
+    "Qiymaning harorati 8 °C",
+    "Qiymaning harorati 28 °C",
+    "Qiymaning harorati 12 °C"
+   ],
+   "x": "«Kesish oxirida qiymaning harorati 18 °C, sexdagi harorat esa 12 °C bo'lishi kerak»"
+  },
+  {
+   "q": "Qaynatiladigan kolbasa, sosiska va sardelkalar qaysi haroratda pishiriladi?",
+   "c": "75-85 °C da pishiriladi",
+   "w": [
+    "35-45 °C da pishiriladi",
+    "10-12 °C da pishiriladi",
+    "68 °C da pishiriladi"
+   ],
+   "x": "«Qaynatiladigan kolbasa, sosiska va sardelkalar 75-85 °C da pishiriladi»"
+  },
+  {
+   "q": "Yarim dudlangan mahsulotlar qaysi haroratgacha pishiriladi?",
+   "c": "68-72 °C da pishiriladi",
+   "w": [
+    "75-85 °C da pishiriladi",
+    "35-45 °C da pishiriladi",
+    "10-12 °C da pishiriladi"
+   ],
+   "x": "«Yarim dudlangan mahsulotlar 68-72 °C, qaynatilgan-dudlanganlar 68 °C, jigarli kolbasalar 72 °C gacha haroratda pishiriladi»"
+  },
+  {
+   "q": "Pishgan mahsulot kameralarda qanday haroratda sovutiladi?",
+   "c": "+10 °C da sovutiladi",
+   "w": [
+    "+1 °C da sovutiladi",
+    "+30 °C da sovutiladi",
+    "+100 °C da sovutiladi"
+   ],
+   "x": "«so'ngra kameralarda +10 °C da sovutiladi»"
+  },
+  {
+   "q": "Xom dudlangan kolbasa 10-12 °C da qancha dudlanadi?",
+   "c": "25-30 kun davomida",
+   "w": [
+    "2-3 kun davomida",
+    "5-6 kun davomida",
+    "18-22 kun davomida"
+   ],
+   "x": "«Xom dudlangan kolbasa 75-78 foiz namlikda 18-22 °C da 2-3 kun, 10-12 °C da esa 25-30 kun davomida dudlanadi»"
+  },
+  {
+   "q": "Xom ashyoni oqartirish qaynoq suvda qancha qaynatish orqali amalga oshiriladi?",
+   "c": "Qaynoq suvda 15-20 daqiqa",
+   "w": [
+    "Qaynoq suvda 1-2 daqiqa",
+    "Qaynoq suvda 1,5-2,5 soat",
+    "Qaynoq suvda 3-5 soat"
+   ],
+   "x": "«Xom ashyoni oqartirish qaynoq suvda 15-20 daqiqa qaynatish»"
+  },
+  {
+   "q": "Jigarli kolbasa, pashtet va kholodets kamida necha kunda bir marta tekshiriladi?",
+   "c": "Kamida uch kunda",
+   "w": [
+    "Kamida besh kunda",
+    "Kamida o'n kunda",
+    "Kamida bir kunda"
+   ],
+   "x": "«jigarli kolbasa, pashtet, kholodets va zelsga o'xshash mahsulotlar kamida uch kunda bir marta tekshiriladi»"
+  }
+ ],
+ "084": [
+  {
+   "q": "Xolesterinning qancha qismi jigarda endogen sintezlanadi?",
+   "c": "Xolesterinning kamida 80 foizi",
+   "w": [
+    "Xolesterinning kamida 8 foizi",
+    "Xolesterinning kamida 20 foizi",
+    "Xolesterinning kamida 50 foizi"
+   ],
+   "x": "«xolesterinning kamida 80 foizi jigarda to'yingan yog' kislotalaridan endogen sintezlanadi»"
+  },
+  {
+   "q": "Ratsion bilan xolesterin tushishining optimal miqdori sutkasiga qancha?",
+   "c": "Sutkasiga 0,3 g",
+   "w": [
+    "Sutkasiga 3 g",
+    "Sutkasiga 0,03 g",
+    "Sutkasiga 30 g"
+   ],
+   "x": "«Ratsion bilan tushishining optimal miqdori sutkasiga 0,3 g, ya'ni 300 mg hisoblanadi»"
+  },
+  {
+   "q": "D3 vitamini terida qaysi moddadan sintezlanadi?",
+   "c": "7-degidroxolesterin asosida sintezlanadi",
+   "w": [
+    "Beta-sitosterin asosida sintezlanadi",
+    "Lipoproteinlar asosida sintezlanadi",
+    "Triglitseridlar asosida sintezlanadi"
+   ],
+   "x": "«7-degidroxolesteringa asoslanib sintezlanadi»"
+  },
+  {
+   "q": "Qaysi vitamin tanqisligida qon zardobida xolesterin va o't pigmentlari ko'payadi?",
+   "c": "Biotin",
+   "w": [
+    "Folat",
+    "Xolin",
+    "Askorbat kislota"
+   ],
+   "x": "«Biotin tanqisligida, masalan xom tuxum ortiqcha iste'mol qilinganda, qon zardobida xolesterin va o't pigmentlari ko'payadi»"
+  },
+  {
+   "q": "E vitamini ta'minlanganligi plazmadagi alfa-tokoferol va xolesterin nisbati bilan baholanganda normada u qancha bo'lishi kerak?",
+   "c": "Kamida 2,22 mkmol/mmol",
+   "w": [
+    "Kamida 22,2 mkmol/mmol",
+    "Kamida 0,22 mkmol/mmol",
+    "Kamida 222 mkmol/mmol"
+   ],
+   "x": "«normada u kamida 2,22 mkmol/mmol bo'lishi kerak»"
+  },
+  {
+   "q": "Qaysi lipoproteinlar eng aterogen hisoblanadi?",
+   "c": "ZPLP va ZJPLP",
+   "w": [
+    "YuZLP",
+    "Triglitseridlar",
+    "Fosfolipidlar"
+   ],
+   "x": "«Zichligi past va juda past lipoproteinlar (ZPLP, ZJPLP) eng aterogen hisoblanadi»"
+  },
+  {
+   "q": "Qaysi yog' kislotasi giperxolesterinemik ta'sirga ega emas?",
+   "c": "Stearin kislotasi",
+   "w": [
+    "Laurin kislotasi",
+    "Miristin kislotasi",
+    "Palmitin kislotasi"
+   ],
+   "x": "«Stearin kislotasi ZPLP hosil bo'lishida ishtirok etmaydi va giperxolesterinemik ta'sirga ega emas»"
+  },
+  {
+   "q": "Beta-sitosterin ichakda nima qiladi?",
+   "c": "Xolesterin bilan hazm bo'lmaydigan komplekslar hosil qiladi",
+   "w": [
+    "Xolesterin so'rilishini oshiradi va ZPLP hosil qiladi",
+    "Stearin kislotasini parchalab, ZPLP konsentratsiyasini oshiradi",
+    "Folatni bog'lab, gomosistein miqdorini oshiradi"
+   ],
+   "x": "«Beta-sitosterin ichakda xolesterin bilan hazm bo'lmaydigan komplekslar hosil qilib, uning so'rilishini kamaytiradi»"
+  },
+  {
+   "q": "Kundalik ratsionga 50 g baliq kiritilishi yurak-qon tomir kasalliklaridan o'lish xavfini qanchaga kamaytiradi?",
+   "c": "Taxminan 50 foizga",
+   "w": [
+    "Taxminan 5 foizga",
+    "Taxminan 15 foizga",
+    "Taxminan 90 foizga"
+   ],
+   "x": "«kundalik ratsionga 50 g baliq kiritilishi yurak-qon tomir kasalliklaridan o'lish xavfini taxminan 50 foizga kamaytiradi»"
+  },
+  {
+   "q": "Ratsionda xolesterin sutkasiga qanchadan oshmasligi kerak?",
+   "c": "300 mg dan oshmasligi kerak",
+   "w": [
+    "30 mg dan oshmasligi kerak",
+    "3000 mg dan oshmasligi kerak",
+    "100 mg dan oshmasligi kerak"
+   ],
+   "x": "«xolesterin sutkasiga 300 mg dan»"
+  },
+  {
+   "q": "To'yingan yog' kislotalari ratsion quvvat qiymatining qanchasidan oshmasligi kerak?",
+   "c": "10 foizidan oshmasligi kerak",
+   "w": [
+    "1 foizidan oshmasligi kerak",
+    "22 foizidan oshmasligi kerak",
+    "3 foizidan oshmasligi kerak"
+   ],
+   "x": "«to'yingan yog' kislotalari esa ratsion quvvat qiymatining 10 foizidan oshmasligi kerak»"
+  }
+ ]
+}

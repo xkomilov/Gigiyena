@@ -1,0 +1,308 @@
+{
+ "079": [
+  {
+   "q": "Tarkibida namlik qancha foizdan ortiq qandolat mahsulotlari tez buziladigan mahsulotlarga kiradi?",
+   "c": "Tarkibida namlik 13 foizdan ortiq",
+   "w": [
+    "Tarkibida namlik 3 foizdan ortiq",
+    "Tarkibida namlik 30 foizdan ortiq",
+    "Tarkibida namlik 50 foizdan ortiq"
+   ],
+   "x": "«tarkibida namlik 13 foizdan ortiq qandolat mahsulotlari»"
+  },
+  {
+   "q": "Muzlatgich kameralarida yuklar polidan qancha balandlikdagi tagliklarda taxlanadi?",
+   "c": "Polidan kamida 8 sm balandlikdagi taglikda",
+   "w": [
+    "Polidan kamida 18 sm balandlikdagi taglikda",
+    "Polidan kamida 0,8 sm balandlikdagi taglikda",
+    "Polidan kamida 80 sm balandlikdagi taglikda"
+   ],
+   "x": "«polidan kamida 8 sm balandlikdagi yog'och panjarali tagliklarda tekis taxlanadi»"
+  },
+  {
+   "q": "Shtabellar devor va sovutish moslamalaridan qancha masofada joylashtiriladi?",
+   "c": "Devordan 30 sm masofada",
+   "w": [
+    "Devordan 3 sm masofada",
+    "Devordan 8 sm masofada",
+    "Devordan 15 sm masofada"
+   ],
+   "x": "«Shtabellar devor va sovutish moslamalaridan 30 sm masofada»"
+  },
+  {
+   "q": "Umumiy ovqatlanish korxonalarida oziq-ovqat mahsulotlari polidan qancha balandlikda saqlanadi?",
+   "c": "Polidan kamida 0,15 m balandlikda",
+   "w": [
+    "Polidan kamida 1,5 m balandlikda",
+    "Polidan kamida 0,015 m balandlikda",
+    "Polidan kamida 15 m balandlikda"
+   ],
+   "x": "«oziq-ovqat mahsulotlari polidan kamida 0,15 m balandlikda saqlanishi talab etiladi»"
+  },
+  {
+   "q": "Umumiy ovqatlanishda olingan sutkalik namunalar qancha saqlanadi?",
+   "c": "Kamida 48 soat",
+   "w": [
+    "Kamida 6 soat",
+    "Kamida 8 soat",
+    "Kamida 2 soat"
+   ],
+   "x": "«sutkalik namunalar kamida 48 soat maxsus sovutgichda»"
+  },
+  {
+   "q": "Sutkalik namunalar qaysi haroratda saqlanadi?",
+   "c": "+2 dan +6 °C gacha haroratda",
+   "w": [
+    "+12 dan +16 °C gacha haroratda",
+    "-2 dan -6 °C gacha haroratda",
+    "+20 dan +26 °C gacha haroratda"
+   ],
+   "x": "«+2 dan +6 °C gacha haroratda saqlanadi»"
+  },
+  {
+   "q": "Sut korxonalarida tayyor mahsulot saqlanadigan xonaning harorati va namligi qancha kuzatiladi?",
+   "c": "Smenada 2-3 marta kuzatiladi",
+   "w": [
+    "Smenada 20-30 marta kuzatiladi",
+    "Smenada 4-5 marta kuzatiladi",
+    "Smenada 12-13 marta kuzatiladi"
+   ],
+   "x": "«laboratoriya tomonidan smenada 2-3 marta kuzatilib»"
+  },
+  {
+   "q": "Issiq faslda sovutgichli yuk mashinalarida yuklash va yetkazib berish muddati qanchadan oshmasligi kerak?",
+   "c": "6 soatdan oshmasligi kerak",
+   "w": [
+    "2 soatdan oshmasligi kerak",
+    "16 soatdan oshmasligi kerak",
+    "60 soatdan oshmasligi kerak"
+   ],
+   "x": "«Issiq faslda sovutgichli yuk mashinalarida yuklash va yetkazib berish muddati 6 soatdan, ixtisoslashtirilgan va bortli transport vositalarida esa 2 soatdan oshmasligi kerak»"
+  },
+  {
+   "q": "Yuklangan kameralarda batareyalarni muzdan mexanik tozalash qachon amalga oshiriladi?",
+   "c": "Saqlanayotgan yuk toza brezent bilan yopilgan holda",
+   "w": [
+    "Yuk ochiq holda qoldirilgan holatda saqlanadi",
+    "Yuk kameradan chiqarilmagan holatda saqlanadi",
+    "Kamera dezinfeksiya qilinmagan holatda saqlanadi"
+   ],
+   "x": "«faqat saqlanayotgan yuk toza brezent bilan yopilgan holda amalga oshiriladi»"
+  },
+  {
+   "q": "Sovutish kameralari qachon yuvilib dezinfeksiya qilinadi?",
+   "c": "Bo'shatilgandan keyin va yangi mahsulot kelishidan oldin",
+   "w": [
+    "Mahsulot kamerada turganda va yuk kelishidan keyin",
+    "Dezinfeksiya qilinmagan inventar kiritilgandan keyin",
+    "Mog'or bilan zararlanmagan devor va shiftlarda"
+   ],
+   "x": "«Kameralar mahsulotdan bo'shatilgandan keyin, yangi mahsulot kelishidan oldin»"
+  }
+ ],
+ "080": [
+  {
+   "q": "Qattiq chiqindi konteynerlari ishlab chiqarish xonalaridan qancha uzoqda turadi?",
+   "c": "Ishlab chiqarish xonalaridan 25 m uzoqda",
+   "w": [
+    "Ishlab chiqarish xonalaridan 2,5 m uzoqda",
+    "Ishlab chiqarish xonalaridan 250 m uzoqda",
+    "Ishlab chiqarish xonalaridan 5 m uzoqda"
+   ],
+   "x": "«Qattiq chiqindi uchun qopqoqli konteynerlar ishlab chiqarish xonalaridan 25 m uzoqda turadi»"
+  },
+  {
+   "q": "Asosiy sex devorlari qanday balandlikda sirlangan plitka bilan qoplanadi?",
+   "c": "Kamida 2,4 m balandlikda",
+   "w": [
+    "Kamida 24 m balandlikda",
+    "Kamida 0,24 m balandlikda",
+    "Kamida 4,2 m balandlikda"
+   ],
+   "x": "«devorlari kamida 2,4 m balandlikda sirlangan plitka bilan qoplanadi»"
+  },
+  {
+   "q": "Pasterizatsiyadan keyin sut zudlik bilan qaysi haroratgacha sovutiladi?",
+   "c": "+4 dan +6 °C gacha",
+   "w": [
+    "+14 dan +16 °C gacha",
+    "+40 dan +60 °C gacha",
+    "-4 dan -6 °C gacha"
+   ],
+   "x": "«sut pasterizatsiyadan keyin zudlik bilan +4 dan +6 °C gacha sovutiladi»"
+  },
+  {
+   "q": "Pasterizatsiyalangan sutni quyishgacha saqlashning eng uzoq muddati qancha?",
+   "c": "Olti soatdan oshmaydi",
+   "w": [
+    "Uch soatdan oshmaydi",
+    "O'n ikki soatdan oshmaydi",
+    "Bir soatdan oshmaydi"
+   ],
+   "x": "«Pasterizatsiyalangan sutni quyishgacha saqlashning eng uzoq muddati olti soatdan oshmaydi»"
+  },
+  {
+   "q": "Bolalar sut mahsulotlari +6 dan +8 °C da quyishdan oldin qancha saqlanadi?",
+   "c": "Ko'pi bilan uch soat",
+   "w": [
+    "Ko'pi bilan olti soat",
+    "Ko'pi bilan bir soat",
+    "Ko'pi bilan o'n soat"
+   ],
+   "x": "«+2 dan +5 °C da olti soat, +6 dan +8 °C da esa ko'pi bilan uch soat saqlanadi»"
+  },
+  {
+   "q": "Jihozlar qaysi haroratdagi ishqoriy eritma bilan yuviladi?",
+   "c": "50-70 °C li ishqoriy eritma",
+   "w": [
+    "5-7 °C li ishqoriy eritma",
+    "60-70 °C li ishqoriy eritma",
+    "35-37 °C li ishqoriy eritma"
+   ],
+   "x": "«so'ng 50-70 °C li ishqoriy eritma bilan yuviladi»"
+  },
+  {
+   "q": "Dezinfeksiya 85-90 °C li suv bilan qancha daqiqa o'tkaziladi?",
+   "c": "10-20 daqiqa",
+   "w": [
+    "1-2 daqiqa",
+    "30-40 daqiqa",
+    "5-6 daqiqa"
+   ],
+   "x": "«85-90 °C li suv (10-20 daqiqa) yoki kimyoviy usul bilan amalga oshiriladi»"
+  },
+  {
+   "q": "Qo'llar tozaligi yod-kraxmal sinamasi bilan qanchalik tez-tez kuzatiladi?",
+   "c": "Haftada bir marta",
+   "w": [
+    "Kuniga bir marta",
+    "Haftada ikki marta",
+    "Haftada uch marta"
+   ],
+   "x": "«Qo'llar tozaligi yod-kraxmal sinamasi bilan haftada bir marta kuzatiladi»"
+  },
+  {
+   "q": "Sovutgichda 4-6 °C da saqlanadigan steril muhitning saqlash muddati qancha?",
+   "c": "14 kundan oshmaydi",
+   "w": [
+    "30 kundan oshmaydi",
+    "4 kundan oshmaydi",
+    "60 kundan oshmaydi"
+   ],
+   "x": "«sovutgichda 4-6 °C da saqlanadigan steril muhitniki 14 kundan oshmaydi»"
+  },
+  {
+   "q": "Shamollatish teshiklari to'rining yacheykasi qanchadan katta bo'lmasligi kerak?",
+   "c": "0,25 x 0,25 sm dan katta bo'lmagan to'r",
+   "w": [
+    "2,5 x 2,5 sm dan katta bo'lmagan to'r",
+    "25 x 25 sm dan katta bo'lmagan to'r",
+    "5 x 5 sm dan katta bo'lmagan to'r"
+   ],
+   "x": "«shamollatish teshiklari yacheykasi 0,25 x 0,25 sm dan katta bo'lmagan to'r bilan to'siladi»"
+  }
+ ],
+ "081": [
+  {
+   "q": "Kolbasa xom ashyo sexida havo harorati qancha bo'lishi lozim?",
+   "c": "Havo harorati 12 °C",
+   "w": [
+    "Havo harorati 22 °C",
+    "Havo harorati 2 °C",
+    "Havo harorati 32 °C"
+   ],
+   "x": "«xom ashyo sexida havo harorati 12 °C, nisbiy namlik 70 foiz bo'lishi lozim»"
+  },
+  {
+   "q": "Qaynatiladigan kolbasa pishirilganda batonning ichida harorat qancha bo'lishi kerak?",
+   "c": "Batonning ichida harorat 70-72 °C",
+   "w": [
+    "Batonning ichida harorat 75-85 °C",
+    "Batonning ichida harorat 12 °C",
+    "Batonning ichida harorat 2,5 °C"
+   ],
+   "x": "«batonning ichida harorat 70-72 °C ga yetishi kerak»"
+  },
+  {
+   "q": "Natriy nitrit eritmasi konsentratsiyasi qanchadan oshmaydi?",
+   "c": "2,5 foizdan oshmaydi",
+   "w": [
+    "25 foizdan oshmaydi",
+    "0,25 foizdan oshmaydi",
+    "5 foizdan oshmaydi"
+   ],
+   "x": "«Eritma kontsentratsiyasi 2,5 foizdan oshmaydi»"
+  },
+  {
+   "q": "Tayyor mahsulotda natriy nitrit miqdori 100 g da qancha bo'lishi kerak?",
+   "c": "100 g da 3-5 mg",
+   "w": [
+    "100 g da 30-50 mg",
+    "100 g da 0,3-0,5 mg",
+    "100 g da 3-50 mg"
+   ],
+   "x": "«tayyor mahsulotda natriy nitrit miqdori 100 g da 3-5 mg bo'lishi kerak»"
+  },
+  {
+   "q": "Qo'llar ishdan oldin necha marta yuviladi va dezinfeksiya qilinadi?",
+   "c": "Ikki marta",
+   "w": [
+    "Bir marta",
+    "Ikki soatda bir marta",
+    "Ikki oyda bir marta"
+   ],
+   "x": "«hojatxonadan so'ng ikki marta yuviladi va dezinfeksiya qilinadi»"
+  },
+  {
+   "q": "Ishlab chiqarish binosiga kirishdan oldin xodim nima qiladi?",
+   "c": "Toza sanitariya kiyimi kiyiladi, sochlar yopiladi",
+   "w": [
+    "Hojatxonaga maxsus kiyimda kirib chiqiladi",
+    "Pichoq etik ustida olib yuriladi va saqlanadi",
+    "Pichoq stol ustida saqlanadi va ishlatiladi"
+   ],
+   "x": "«Ishlab chiqarish binosiga kirishdan oldin toza sanitariya kiyimi kiyiladi, sochlar yopiladi»"
+  },
+  {
+   "q": "Kirish va chiqish joylarida nima tashkil etilishi shart?",
+   "c": "Dezinfeksiyalovchi gilamchalar",
+   "w": [
+    "Sovutgichli kameralar",
+    "Kimyoviy vositalar ombori",
+    "Hasharot va kemiruvchilar"
+   ],
+   "x": "«Kirish va chiqish joylarida dezinfeksiyalovchi gilamchalar»"
+  },
+  {
+   "q": "Xavfsizlik buzilishi aniqlanganda mahsulotlar bilan nima qilinadi?",
+   "c": "Mahsulotlar ajratib qo'yiladi, yaroqsizlari utilizatsiya qilinadi",
+   "w": [
+    "Mahsulotlar ajratib qo'yilmaydi, yaroqsizlari utilizatsiya qilinmaydi",
+    "Mahsulotlar sifatli mahsulotlar bilan birga saqlanadi",
+    "Buzilish sabablari aniqlanmaydi, mahsulot saqlanadi"
+   ],
+   "x": "«Xavfsizlik buzilishi aniqlanganda mahsulotlar ajratib qo'yiladi, yaroqsizlari utilizatsiya qilinadi»"
+  },
+  {
+   "q": "Quruq nitrit qayerda saqlanadi?",
+   "c": "Alohida yopiq xonada yoki qulflangan temir shkafda saqlanadi",
+   "w": [
+    "Ishlab chiqarish sexida ochiq idishda saqlanadi",
+    "Sovutgich kamerasida mahsulot yonida saqlanadi",
+    "Laboratoriya jurnali yonida saqlanadi"
+   ],
+   "x": "«Quruq nitrit boshqa materiallardan alohida yopiq xonada yoki qulflangan temir shkafda saqlanadi»"
+  },
+  {
+   "q": "Nitrit eritmasi qayerda tayyorlanadi?",
+   "c": "Korxona laboratoriyasida",
+   "w": [
+    "Ishlab chiqarish sexida",
+    "Omborxonada",
+    "Sovutgich kamerasida"
+   ],
+   "x": "«eritma esa korxona laboratoriyasida tayyorlanadi»"
+  }
+ ]
+}
