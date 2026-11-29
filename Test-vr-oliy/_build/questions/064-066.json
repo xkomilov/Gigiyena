@@ -1,0 +1,308 @@
+{
+ "064": [
+  {
+   "q": "Kiyim asosan qaysi tolalardan to'qilgan matolardan tikiladi?",
+   "c": "O'simlik, hayvon hamda sun'iy va sintetik tolalardan",
+   "w": [
+    "O'simlik tolalaridan (paxta, zig'ir) va yog'och sellyulozasidan olingan tolalardan",
+    "Viskoza, atsetat va triatsetat tolalaridan, hayvon tolalarisiz",
+    "Neft-gaz va toshko'mir qatronini sintez qilish yo'li bilan olingan tolalardan"
+   ],
+   "x": "«Kiyim asosan o'simlik (paxta, zig'ir), hayvon (jun, ipak) va sun'iy hamda sintetik (kapron, neylon, lavsan, shtapel) tolalardan to'qilgan matolardan tikiladi»"
+  },
+  {
+   "q": "Issiqlik o'tkazmaslik xususiyati jihatidan qaysi tola birinchi o'rinda turadi?",
+   "c": "Jun",
+   "w": [
+    "Zig'ir",
+    "Ipak",
+    "Paxta"
+   ],
+   "x": "«Jun issiqlik o'tkazmaslik xususiyati jihatidan birinchi o'rinda turadi, zig'ir va ipak tolasi undan keyingi o'rinda»"
+  },
+  {
+   "q": "Ip gazlamadan to'qilgan kiyim yuvilganda yoki nam tortganda qanday o'zgaradi?",
+   "c": "O'zining oldingi ko'rinishini yo'qotadi, issiqlik saqlash xususiyati ham kamayadi",
+   "w": [
+    "Dastlabki ko'rinishini saqlaydi, issiqlik saqlash xususiyati ortadi",
+    "Namni kam shimib, elektrostatik zaryad to'playdi",
+    "Namni yaxshi shimib, ancha sekin quriydi"
+   ],
+   "x": "«Ip gazlamadan to'qilgan kiyim yuvilganda yoki nam tortganda o'zining oldingi ko'rinishini yo'qotadi, issiqlik saqlash xususiyati ham kamayadi»"
+  },
+  {
+   "q": "Yangi tug'ilgan bolalar kiyimi nimadan tikiladi?",
+   "c": "Tabiiy to'qima, polotno va trikotajdan, choklar uchun paxta ipdan",
+   "w": [
+    "Sun'iy va sintetik tolalardan, choklar uchun lavsan ipdan",
+    "Kapron va neylondan, tanaga tegadigan bezak detallarida",
+    "Viskoza va atsetatdan, sintetik tikuv iplaridan"
+   ],
+   "x": "«Yangi tug'ilgan bolalar (hayotining dastlabki 28 kuni), shu jumladan muddatidan oldin tug'ilganlar kiyimi faqat tabiiy to'qima, polotno va trikotajdan tikiladi; choklar uchun paxta ip ishlatiladi»"
+  },
+  {
+   "q": "Sun'iy tolalardan tikilgan kiyimlarning asosiy kamchiligi nima?",
+   "c": "Nam tortganda uzoq quriydi va quriyotganda organizmdan issiqlikni ko'p tortib oladi",
+   "w": [
+    "Namni yaxshi shimib, ancha sekin quriydi hamda issiqlikni yaxshi saqlaydi",
+    "Quyosh nuriga chidamsiz bo'lib, issiqlikni ko'p o'tkazadi",
+    "Jun tolasidan uch baravar mustahkam bo'lib, yuvganda o'zgarmaydi"
+   ],
+   "x": "«Sun'iy tolalardan tikilgan kiyimlarning asosiy kamchiligi — nam tortganda uzoq quriydi va quriyotganda organizmdan issiqlikni ko'p tortib oladi»"
+  },
+  {
+   "q": "Kapron qanday xususiyatlarga ega?",
+   "c": "Nam shimmaydi, issiqlikni ko'p o'tkazadi va quyosh nuriga chidamsiz",
+   "w": [
+    "Nam shimadi, issiqlikni kam o'tkazadi va quyosh nuriga chidamli",
+    "Yupqa jun matoga o'xshaydi, namni va havoni yaxshi o'tkazadi",
+    "Jun tolasidan uch baravar mustahkam va yuvganda o'zgarmaydi"
+   ],
+   "x": "«Kapron nam shimmaydi, issiqlikni ko'p o'tkazadi va quyosh nuriga chidamsiz»"
+  },
+  {
+   "q": "Lavsan tolasi jun tolasidan necha baravar mustahkam?",
+   "c": "Uch baravar mustahkam",
+   "w": [
+    "Ikki baravar mustahkam",
+    "Uch baravar yumshoq",
+    "Uch baravar nam shimadigan"
+   ],
+   "x": "«Lavsan tolasi jun tolasidan uch baravar mustahkam, issiqqa, kimyoviy ta'sirga va quyosh nuriga chidamli, yuvganda o'zgarmaydi»"
+  },
+  {
+   "q": "Sanitariya normalarida qaysi tolalar tabiiy xomashyo hisoblanadi?",
+   "c": "Viskoza va sibalon kabi viskoza tarkibli sun'iy tolalar",
+   "w": [
+    "Atsetat va triatsetat kabi sun'iy tolalar buyum o'lchamiga qarab cheklanadigan",
+    "Kapron, lavsan va nitron kabi sintetik tolalar poliamid, poliefir asosidagi",
+    "Poliolefin va poliakrilonitril kabi sintetik tolalar tabiiy xomashyo emas"
+   ],
+   "x": "«Viskoza va sibalon kabi viskoza tarkibli sun'iy tolalar sanitariya normalarida tabiiy xomashyo hisoblanadi»"
+  },
+  {
+   "q": "Bolalar ichki kiyimida 28-o'lchamgacha tabiiy tola ulushi qancha bo'lishi kerak?",
+   "c": "100 foiz",
+   "w": [
+    "50 foiz",
+    "30 foiz",
+    "20 foiz"
+   ],
+   "x": "«ichki kiyimda 28-o'lchamgacha 100 foiz tabiiy tola bo'lishi kerak»"
+  },
+  {
+   "q": "Normalarda ko'rsatilmagan materiallar bolalar kiyimi uchun qachon ishlatilishi mumkin?",
+   "c": "Sanitariya-gigiyenik baholashdan keyin, sanitariya-epidemiologik xizmat ruxsati asosida",
+   "w": [
+    "Sog'liqni saqlash vazirligining xulosasisiz, tabiiy tola ulushi 50 foizdan kam bo'lmaganda",
+    "Baholashsiz, 40-o'lchamdan yuqori kiyimlarda tabiiy tola kamida 30 foiz bo'lganda",
+    "Faqat yasli guruhidagi bolalar kiyimida, sun'iy mo'yna ijobiy xulosa bo'lganda"
+   ],
+   "x": "«Normalarda ko'rsatilmagan materiallar bolalar kiyimi va poyabzali uchun faqat sanitariya-gigiyenik baholashdan keyin va sanitariya-epidemiologik xizmatning ruxsati bilan ishlatilishi mumkin»"
+  }
+ ],
+ "065": [
+  {
+   "q": "Poyabzal oyoqning qaysi tuzilishini saqlashi lozim?",
+   "c": "Bo'ylama va ko'ndalang gumbazni va uning ressorlik vazifasini",
+   "w": [
+    "Oyoq kaftining orqa yuzasidagi tomirlar va paylarni",
+    "Oyoq barmoqlarining tirnoqsimon shaklini",
+    "Tovonning qattiq va yassi shaklini"
+   ],
+   "x": "«Poyabzal gumbazni va uning ressorlik vazifasini saqlashi lozim»"
+  },
+  {
+   "q": "Poyabzalning yana bir muhim vazifasi nima?",
+   "c": "Oyoq atrofida qulay iqlim yaratish",
+   "w": [
+    "Oyoq barmoqlarini qisib turish",
+    "Tovonni sun'iy ko'tarib, oyoqni yassi qilish",
+    "Rezina asosda oyoqni terlatish"
+   ],
+   "x": "«Poyabzalning yana bir muhim vazifasi — oyoq atrofida qulay iqlim yaratish»"
+  },
+  {
+   "q": "Baland poshna va tor poyabzal qanday oqibatlarga olib kelishi mumkin?",
+   "c": "Yassi oyoqlik, barmoqlarning qiyshayishi va bo'g'inlarning yallig'lanishiga",
+   "w": [
+    "Oyoqning ressorlik vazifasi kuchayishi va gumbaz mustahkamlanishiga",
+    "Qon aylanishi va mushaklar faoliyati yaxshilanishiga",
+    "Oyoq tabiiy o'sishining tezlashishiga"
+   ],
+   "x": "«oqibatda yassi oyoqlik, barmoqlarning qiyshayishi va bo'g'inlarning yallig'lanishi paydo bo'lishi mumkin»"
+  },
+  {
+   "q": "Bolalar nechta yosh-jins guruhiga ajratiladi?",
+   "c": "7 ta guruhga",
+   "w": [
+    "3 ta guruhga",
+    "5 ta guruhga",
+    "12 ta guruhga"
+   ],
+   "x": "«Bolalar yetti yosh-jins guruhiga ajratiladi»"
+  },
+  {
+   "q": "Bola poyabzalining ichki uzunligi oyoq uzunligidan qancha ortiq bo'ladi?",
+   "c": "10 mm ortiq (zaxira) bo'ladi",
+   "w": [
+    "5 mm ortiq, ya'ni zaxirasiz bo'ladi",
+    "20 mm ortiq, ya'ni yarim yillik o'sishdan ko'p bo'ladi",
+    "40 mm ortiq, ya'ni zaxira katta bo'ladi"
+   ],
+   "x": "«Bola poyabzalining ichki uzunligi oyoq uzunligidan 10 mm ortiq (zaxira) bo'ladi»"
+  },
+  {
+   "q": "Bolalar poyabzalining har bir o'lchamida nechta to'lalik ko'zda tutiladi?",
+   "c": "Uch xil to'lalik",
+   "w": [
+    "Bir xil to'lalik",
+    "Yetti xil to'lalik",
+    "Har xil to'lalik"
+   ],
+   "x": "«bolalar poyabzalining har bir o'lchamida uch xil to'lalik ko'zda tutiladi»"
+  },
+  {
+   "q": "Ichki taglik qanday bo'lishi kerak?",
+   "c": "Plastik, issiqlik va namni himoya qiluvchi, gigroskopik, shamollatiladigan va tabiiy teridan",
+   "w": [
+    "Qattiq, shamollatilmaydigan, namni o'tkazmaydigan va g'ovak rezinadan bo'lishi kerak",
+    "Haddan yumshoq, gigroskopik bo'lmagan va monolit rezinadan bo'lishi kerak",
+    "Egilmaydigan, issiqlikni o'tkazadigan va sun'iy teridan bo'lishi kerak"
+   ],
+   "x": "«u plastik, issiqlik va namni himoya qiluvchi, gigroskopik, shamollatiladigan va tabiiy teridan bo'lishi kerak»"
+  },
+  {
+   "q": "Maktabgacha yoshdagilar uchun poyabzal tagcharmining egiluvchanlik normasi qancha?",
+   "c": "Maktabgacha yoshdagilar uchun 10 N/sm",
+   "w": [
+    "Gusarik poyabzal uchun 7 N/sm",
+    "O'g'il bolalar maktab poyabzali uchun 9–13 N/sm",
+    "Qizlar uchun 8–10 N/sm"
+   ],
+   "x": "«Egiluvchanlik normasi gusarik poyabzal uchun 7 N/sm, maktabgacha yoshdagilar uchun 10 N/sm»"
+  },
+  {
+   "q": "8–12 yoshli maktab o'quvchilari uchun poshna balandligi qancha dan oshmasligi kerak?",
+   "c": "20 mm dan oshmasligi kerak",
+   "w": [
+    "5–10 mm dan oshmasligi kerak",
+    "30 mm dan oshmasligi kerak",
+    "40 mm dan oshmasligi kerak"
+   ],
+   "x": "«8–12 yoshli maktab o'quvchilari uchun 20 mm dan oshmasligi, 13–17 yoshli o'g'il bolalar uchun 30 mm gacha, qizlar uchun 40 mm gacha bo'lishi mumkin»"
+  },
+  {
+   "q": "Bolalar poyabzali uchun asosiy material qaysi?",
+   "c": "Tabiiy teri",
+   "w": [
+    "Poliuretan",
+    "G'ovak rezina",
+    "Sun'iy teri"
+   ],
+   "x": "«Bolalar poyabzali uchun asosiy material tabiiy teri»"
+  }
+ ],
+ "066": [
+  {
+   "q": "Shaxsiy himoya vositalari (ShHV) chora-tadbirlar tizimida radikallik darajasi bo'yicha nechanchi o'rinda turadi?",
+   "c": "4-o'rinda",
+   "w": [
+    "1-o'rinda",
+    "2-o'rinda",
+    "3-o'rinda"
+   ],
+   "x": "«Shaxsiy himoya vositalari jarohatlanish va kasbiy kasalliklar profilaktikasidagi chora-tadbirlar tizimida radikallik darajasi bo'yicha to'rtinchi o'rinda turadi»"
+  },
+  {
+   "q": "Har kuni butun ish kuni davomida kiyiladigan himoya vositalariga qanday talab qo'yiladi?",
+   "c": "Gaz, issiqlik va namlik almashinuvini kam qiyinlashtirish, ish qobiliyatini 20 foizdan kam pasaytirish",
+   "w": [
+    "Eng yuqori himoya samaradorligiga ega bo'lish, hatto ish qobiliyatini keskin pasaytirsa",
+    "Bir martalik ishlatilib, tozalanmasdan almashtirilish",
+    "Ish haqidagi qonunchilikka qaramasdan, ma'muriyat ixtiyoriga qarab berilish"
+   ],
+   "x": "«Bunday vositalar uchun asosiy talab organizmning gaz, issiqlik va namlik almashinuvini imkon qadar kam qiyinlashtirish va ish qobiliyatini imkon qadar kam (20 foizdan kam) pasaytirish»"
+  },
+  {
+   "q": "Qisqa muddatli, ta'mirlash va avariya ishlarida qo'llanadigan vositalarga birinchi navbatda qanday talab qo'yiladi?",
+   "c": "Yuqori himoya samaradorligiga ega bo'lish",
+   "w": [
+    "Ish qobiliyatini umuman pasaytirmaslik",
+    "Gaz va namlik almashinuvini qiyinlashtirmaslik",
+    "Texnik estetika talablariga javob berish"
+   ],
+   "x": "«Qisqa muddatli, ta'mirlash va avariya ishlarida qo'llanadigan vositalar esa birinchi navbatda yuqori himoya samaradorligiga ega bo'lishi kerak»"
+  },
+  {
+   "q": "Nima uchun himoya vositalarining material va konstruksiyasi ularni ko'p marta samarali tozalash imkonini berishi kerak?",
+   "c": "Ifloslangan ShHV ish joyi havosi va sirtlarining ikkilamchi ifloslanish manbai bo'lishi mumkin",
+   "w": [
+    "Ifloslangan vositalar ish joyi havosini ikkilamchi ifloslanishdan himoya qiladi",
+    "Toza vositalar ishchining individual xususiyatlarini hisobga olmaydi",
+    "Ifloslangan vositalar organizmning hayotiy funksional tizimlariga ta'sir qilmaydi"
+   ],
+   "x": "«Ifloslangan ShHV ish joyi havosi va sirtlarining ikkilamchi ifloslanish manbai bo'lishi mumkin»"
+  },
+  {
+   "q": "Izolyatsiyalovchi kostyumlar qachon qo'llanadi?",
+   "c": "Yuqori zaharli moddalar bilan ifloslangan uskunalarni ta'mirlashda, avariya va qutqaruv ishlarida",
+   "w": [
+    "Kundalik ishlarda chora-tadbirlar kompleksida yordamchi vosita sifatida qo'llanishida",
+    "Shovqinli ish joylarida eshitish a'zosini himoya qiluvchi qistirma va quloqchinlar sifatida",
+    "Tik turib ishlaydigan odamlarning oyog'ini himoya qiluvchi poyabzal sifatida"
+   ],
+   "x": "«Izolyatsiyalovchi kostyumlar ishchini zararli va xavfli omillardan maksimal himoya qiladi; ular yuqori zaharli moddalar bilan ifloslangan uskunalarni ta'mirlashda, avariya ishlarida, to'kilgan zaharli moddalarni yig'ishda, qutqaruv ishlarida va olovni o'chirishda qo'llanadi»"
+  },
+  {
+   "q": "Shlangli izolyatsiyalovchi kostyum uchun nafas olish zonasiga havo miqdori kamida qancha bo'lishi kerak?",
+   "c": "150 l/min dan kam bo'lmasligi kerak",
+   "w": [
+    "31 l/min dan kam bo'lmasligi kerak",
+    "8,5 l/min dan kam bo'lmasligi kerak",
+    "4 l/min dan kam bo'lmasligi kerak"
+   ],
+   "x": "«Shlangli kostyum uchun nafas olish zonasiga havo miqdori 150 l/min dan kam bo'lmasligi va kostyum massasi 4 kg dan, avtonom kostyum uchun 8,5 kg dan oshmasligi kerak»"
+  },
+  {
+   "q": "Maxsus kiyim va oyoq kiyimi himoya xususiyatiga qarab nima bilan belgilanadi?",
+   "c": "Chap yengning yuqori qismiga mahkamlanadigan emblemalar (harfli va grafik belgilar)",
+   "w": [
+    "Eng xavfli omil belgisi qo'yiladigan, ish haqidagi qonunchilikka muvofiq tipik tarmoq normalari",
+    "Mehnatni muhofaza qilish xizmati tomonidan beriladigan va saqlash joylariga yoziladigan belgilar",
+    "Texnik estetika va ergonomika talablariga javob beruvchi ekspluatatsion ko'rsatkichlar belgilari"
+   ],
+   "x": "«ular himoya xususiyatiga qarab emblemalar (harfli va grafik belgilar) bilan belgilanadi; emblema chap yengning yuqori qismiga yoki ko'krak cho'ntagiga mahkamlanadi»"
+  },
+  {
+   "q": "Emblemadagi «Tn» belgisi qaysi omildan himoyani bildiradi?",
+   "c": "Havoning past haroratidan himoyani",
+   "w": [
+    "Iqlimiy yuqori haroratdan himoyani",
+    "Eritilgan metall uchquniidan himoyani",
+    "Elektrostatik maydondan himoyani"
+   ],
+   "x": "«Past haroratlardan himoya: Tn — havoning past haroratiga, Tnv — havo va shamolning past haroratiga qarshi»"
+  },
+  {
+   "q": "Tik turib ish bajaradigan odamlar uchun qanday poyabzal tavsiya etiladi?",
+   "c": "Poshnasi 3 sm bo'lgan tufli yoki botinka",
+   "w": [
+    "Poshnasiz shippak yoki orqasi ochiq poyabzal",
+    "Paypoqsiz rezina kalish",
+    "Baland poshnali va tor tufli"
+   ],
+   "x": "«Tik turib ish bajaradigan odamlar uchun poshnasi 3 sm bo'lgan tufli yoki botinka tavsiya etiladi»"
+  },
+  {
+   "q": "Zararli mehnat sharoitidagi ishchilarga maxsus kiyim va boshqa ShHV qanday beriladi?",
+   "c": "Tipik tarmoq normalari bo'yicha bepul beriladi",
+   "w": [
+    "Faqat avariya va ta'mirlash ishlarida beriladi",
+    "Kasaba uyushmalari texnik inspeksiyasi tomonidan beriladi",
+    "Davlat sanitariya nazorati organlari tomonidan beriladi"
+   ],
+   "x": "«Zararli mehnat sharoitidagi ishchi va xizmatchilarga maxsus kiyim, maxsus oyoq kiyim va boshqa ShHV ish haqidagi qonunchilikka muvofiq tipik tarmoq normalari bo'yicha bepul beriladi»"
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "061": [
+  {
+   "q": "Foydalanish sharoitiga qarab kiyim qanday turlarga bo'linadi?",
+   "c": "Uyda kiyiladigan, ishlik (mehnat) va ko'chalik kiyimlarga",
+   "w": [
+    "Yozgi, bahorgi-kuzgi va qishki kiyimlarga",
+    "Ichki kiyim, ustki kiyim, bosh kiyim va poyabzalga",
+    "Tabiiy, sun'iy va sintetik tolali kiyimlarga"
+   ],
+   "x": "«Foydalanish sharoitiga qarab kiyim uyda kiyiladigan, ishlik (mehnat) va ko'chalik kiyimlarga bo'linadi»"
+  },
+  {
+   "q": "Kiyim faslga qarab qanday turlarga bo'linadi?",
+   "c": "Yozgi, bahorgi-kuzgi va qishki kiyimlarga",
+   "w": [
+    "Uyda kiyiladigan, ishlik va ko'chalik kiyimlarga",
+    "Kundalik, modelli, uy, yo'l, milliy va sport kiyimlarga",
+    "Birinchi, ikkinchi va uchinchi qatlam kiyimlarga"
+   ],
+   "x": "«Kiyimlar faslga qarab yozgi, bahorgi-kuzgi va qishki turlarga bo'linadi»"
+  },
+  {
+   "q": "Bolalar va o'smirlar kiyimi sanitariya normalarida nechta qatlamga bo'linadi?",
+   "c": "Uch qatlamga: ichki kiyim, yengil ustki kiyim va ustki kiyim",
+   "w": [
+    "Ikki qatlamga: ichki kiyim va ustki kiyim",
+    "Uch qatlamga: yozgi, bahorgi-kuzgi va qishki kiyim",
+    "To'rt qatlamga: I, II, III va IV sinf kiyimi"
+   ],
+   "x": "«Bolalar va o'smirlar kiyimi uchun sanitariya normalarida kiyim uch qatlamga bo'linadi»"
+  },
+  {
+   "q": "Bolalar kiyimi xavfsizlik darajasi bo'yicha qaysi uch ko'rsatkich asosida tasniflanadi?",
+   "c": "Terining kiyim bilan tegish maydoni, foydalanuvchining yoshi va uzluksiz kiyish davomiyligi",
+   "w": [
+    "Matoning gigroskopikligi, havo o'tkazuvchanligi va issiqlik o'tkazishi",
+    "Kiyimning fasli, qatlami va foydalanish sharoiti",
+    "Kiyimning fasli, uyda yoki ko'chada kiyilishi va ichki yoki ustki turi"
+   ],
+   "x": "«Bolalar va o'smirlar kiyimi xavfsizlik darajasi bo'yicha uch ko'rsatkich asosida ballar tizimida tasniflanadi: terining kiyim bilan bevosita tegish maydoni, foydalanuvchining yoshi va uzluksiz kiyish davomiyligi»"
+  },
+  {
+   "q": "Tana yuzasining 15 foizi va undan ko'pi bilan tegsa, tegish maydoni bo'yicha necha ball beriladi?",
+   "c": "1 ball beriladi",
+   "w": [
+    "2 ball beriladi",
+    "3 ball beriladi",
+    "5 ball beriladi"
+   ],
+   "x": "«tana yuzasining 15 foizi va undan ko'pi bilan tegsa — 1 ball, 15 foizdan kam bo'lsa — 2 ball, teri bilan bevosita tegmasa — 3 ball beriladi»"
+  },
+  {
+   "q": "Bolalar kiyimi tasniflovchi ko'rsatkichga (TK) qarab nechta sinfga bo'linadi?",
+   "c": "4 ta sinfga",
+   "w": [
+    "2 ta sinfga",
+    "3 ta sinfga",
+    "7 ta sinfga"
+   ],
+   "x": "«Qiymatiga qarab buyumlar to'rt sinfga bo'linadi: I sinf — TK 0,38–0,55; II sinf — 0,56–0,70; III sinf — 0,71–0,92; IV sinf — 0,93–1,25»"
+  },
+  {
+   "q": "Yangi tug'ilganlar va 3 yoshgacha bolalarning ichki kiyimlari qaysi sinfga kiradi?",
+   "c": "I sinfga",
+   "w": [
+    "II sinfga",
+    "III sinfga",
+    "IV sinfga"
+   ],
+   "x": "«yangi tug'ilganlar va 3 yoshgacha bolalarning ichki kiyimlari I sinfga, 16 yoshdan kattalarning ustki kiyimlari odatda IV sinfga to'g'ri keladi»"
+  },
+  {
+   "q": "Kiyim matolari kelib chiqishiga qarab qanday tolalardan tayyorlanadi?",
+   "c": "Tabiiy, sun'iy va sintetik tolalardan",
+   "w": [
+    "Faqat o'simlik va hayvon tolalaridan",
+    "Ip, zig'ir va ipak tolalaridan",
+    "Jun, ipak va viskoza tolalaridan"
+   ],
+   "x": "«Kiyim matolari kelib chiqishiga qarab tabiiy (paxta, zig'ir — o'simlik; jun, ipak — hayvon), sun'iy (viskoza, atsetat) va sintetik (kapron, lavsan, nitron) tolalardan tayyorlanadi»"
+  },
+  {
+   "q": "Qaysi kiyim issiqlikni juda kam o'tkazadi?",
+   "c": "Hayvon terisi va parranda patlaridan tayyorlangan kiyim",
+   "w": [
+    "Ip, zig'ir va ipak matolardan tikilgan kiyim",
+    "Jun va ip gazlamadan tikilgan kiyim",
+    "Kapron va lavsandan tikilgan kiyim"
+   ],
+   "x": "«hayvon terisi va parranda patlaridan tayyorlangan kiyim issiqlikni juda kam o'tkazadi»"
+  },
+  {
+   "q": "Izolyatsiyalovchi kostyumlarga qaysilar kiradi?",
+   "c": "Pnevmokostyumlar, gidroizolyatsiyalovchi kostyumlar va skafandrlar",
+   "w": [
+    "Kombinezonlar, yarim kombinezonlar, kurtkalar, shimlar va kostyumlar",
+    "Fartuklar, jiletlar va yengliklar hamda kurtkalar",
+    "Palto, yarim paltolar va shimlar hamda kostyumlar"
+   ],
+   "x": "«Alohida guruhni izolyatsiyalovchi kostyumlar (pnevmokostyumlar, gidroizolyatsiyalovchi kostyumlar, skafandrlar) tashkil etadi»"
+  }
+ ],
+ "062": [
+  {
+   "q": "Qishki ustki kiyim konstruksiyasiga qanday talab qo'yiladi?",
+   "c": "Ostidagi qatlamlarga yetarli zich tegib turishi va imkon qadar yopiq bo'lishi",
+   "w": [
+    "Imkon qadar ochiq va erkin bo'lib, kiyim ostidagi fazoni shamollatishi",
+    "Tor manjet va rezinkalar bilan tana yuzasini siqib turishi",
+    "Tegib turadigan qismlarida tugma va ilmoqlar bo'lishi"
+   ],
+   "x": "«Qishki ustki kiyim ostidagi qatlamlarga yetarli zich tegib turishi va imkon qadar yopiq konstruksiyaga ega bo'lishi kerak»"
+  },
+  {
+   "q": "Yozgi kiyim konstruksiyasi qanday bo'lishi lozim?",
+   "c": "Imkon qadar ochiq va erkin bo'lib, kiyim ostidagi fazoni yaxshi shamollatishi",
+   "w": [
+    "Yopiq konstruksiyali bo'lib, sovuq havoning kirishini oldini olishi",
+    "Qatlamlari orasida havo almashinmaydigan, zich bo'lishi",
+    "Tor va og'ir bo'lib, tana yuzasini siqib turishi"
+   ],
+   "x": "«Yozgi kiyim, ayniqsa issiq ob-havo uchun, imkon qadar ochiq va erkin bo'lib, kiyim ostidagi fazoni yaxshi shamollatishi lozim»"
+  },
+  {
+   "q": "Yoz oylarida bosh kiyim qanday matodan tikilishi kerak?",
+   "c": "Issiqni kam, havoni yaxshi o'tkazadigan, quyosh nurini ko'proq qaytaradigan matodan",
+   "w": [
+    "Quyosh nurini yutadigan, issiqni yaxshi saqlaydigan va g'ovakligi kam, zich matodan",
+    "Havo o'tkazuvchanligi past, issiqlik saqlash xususiyati yuqori bo'lgan matodan",
+    "Dag'al, terini ta'sirlaydigan va tor bichilgan matodan"
+   ],
+   "x": "«Yoz oylarida bosh kiyim issiqni kam, havoni yaxshi o'tkazadigan, quyosh nurini ko'proq qaytaradigan matodan, yengil va g'ovak qilib tikiladi»"
+  },
+  {
+   "q": "Yangi tug'ilgan bolalar kiyimidagi ulanish choklari qaysi tomonga bajarilishi kerak?",
+   "c": "Tashqi tomonga",
+   "w": [
+    "Ichki tomonga",
+    "Tanaga tegib turadigan tomonga",
+    "Oyoq kafti sohasiga"
+   ],
+   "x": "«barcha ulanish choklari, qirralarni qayirish bilan birga, tashqi tomonga bajarilishi kerak»"
+  },
+  {
+   "q": "Emadigan bolalar kiyimiga tugmachalar o'rniga nima tikiladi?",
+   "c": "Bog'ichlar",
+   "w": [
+    "Ilmoqlar",
+    "Rezinkalar",
+    "Shnurlar"
+   ],
+   "x": "«Emadigan bolalar kiyimiga tugmachalar o'rniga bog'ichlar tikiladi»"
+  },
+  {
+   "q": "Matoning havo o'tkazuvchanligi bilan issiqlik saqlash xususiyati o'rtasida qanday bog'liqlik bor?",
+   "c": "Havo o'tkazuvchanligi qancha yuqori bo'lsa, issiqlik saqlash xususiyati shuncha past bo'ladi",
+   "w": [
+    "Havo o'tkazuvchanligi qancha yuqori bo'lsa, issiqlik saqlash xususiyati shuncha yuqori bo'ladi",
+    "Havo o'tkazuvchanligi issiqlik saqlashga umuman ta'sir qilmaydi",
+    "Havo o'tkazuvchanligi faqat matoning rangiga bog'liq bo'ladi"
+   ],
+   "x": "«Matoning havo o'tkazuvchanligi qancha yuqori bo'lsa, uning issiqlik saqlash xususiyati shuncha past bo'ladi»"
+  },
+  {
+   "q": "Ustki kiyim uchun nam tortish (gigroskopiklik) qanday xossa hisoblanadi?",
+   "c": "Salbiy xossa, ichki kiyim uchun esa ijobiy xossa",
+   "w": [
+    "Ijobiy xossa, ichki kiyim uchun ham ijobiy xossa",
+    "Ijobiy xossa, ichki kiyim uchun esa salbiy xossa",
+    "Salbiy xossa, ichki kiyim uchun ham salbiy xossa"
+   ],
+   "x": "«Shu sababli ustki kiyim uchun nam tortish (gigroskopiklik) salbiy, ichki kiyim uchun ijobiy xossa hisoblanadi»"
+  },
+  {
+   "q": "Bolalar kiyimi matolari uchun havo o'tkazuvchanlik ko'rsatkichi kamida qancha bo'lishi kerak?",
+   "c": "Kamida 100 dm³/(m²·s)",
+   "w": [
+    "Kamida 150 dm³/(m²·s)",
+    "Kamida 200 dm³/(m²·s)",
+    "Kamida 500 dm³/(m²·s)"
+   ],
+   "x": "«Bolalar kiyimi matolari uchun havo o'tkazuvchanlik ko'rsatkichi kamida 100 dm³/(m²·s)»"
+  },
+  {
+   "q": "Gigroskopiklik deb nimaga aytiladi?",
+   "c": "Gazlamalarning havodagi suv bug'larini yutib, ma'lum vaqt saqlab turish qobiliyatiga",
+   "w": [
+    "Namni yaxshi o'tkazadigan matodan tikilgan kiyimning terining bug'lanishiga yordam berish qobiliyatiga",
+    "Kiyim qavatlari orasidagi havoning issiqlikni kam o'tkazib, organizmni himoya qilish qobiliyatiga",
+    "Yupqa va silliq matolarning namni bug'lantirib, organizm haroratini bir me'yorda saqlash qobiliyatiga"
+   ],
+   "x": "«Gigroskopiklik deb gazlamalarning havodagi suv bug'larini yutib, ma'lum vaqt saqlab turish qobiliyatiga aytiladi»"
+  },
+  {
+   "q": "Gigiyenik normalarda gigroskopiklik I sinfda kamida qancha foiz bo'lishi talab etiladi?",
+   "c": "Kamida 14 foiz",
+   "w": [
+    "Kamida 10 foiz",
+    "Kamida 4 foiz",
+    "Kamida 30 foiz"
+   ],
+   "x": "«Gigiyenik normalarda gigroskopiklik I sinfda kamida 14 foiz, II sinfda 10 foiz, III sinfda 4 foiz bo'lishi talab etiladi»"
+  }
+ ],
+ "063": [
+  {
+   "q": "Maishiy kiyim matolarida asosiy e'tibor qaysi xossalarga qaratiladi?",
+   "c": "Gigroskopiklik, havo va bug' o'tkazuvchanlik, issiqlik saqlash, elektrlanish va sanitariya-kimyoviy xavfsizlikka",
+   "w": [
+    "Gaz, issiqlik va namlik almashinuvini qiyinlashtirishga va ishlab chiqarish omillaridan himoyaga",
+    "Matoning faqat rangi, yumshoqligi va yuzasiga, organoleptik baholashga",
+    "Apret va shimdirish ishlatilishiga va matoning og'irligiga hamda qalinligiga"
+   ],
+   "x": "«Maishiy kiyim matolarida asosiy e'tibor gigroskopiklik, havo va bug' o'tkazuvchanlik, issiqlik saqlash, elektrlanish va sanitariya-kimyoviy xavfsizlikka qaratiladi»"
+  },
+  {
+   "q": "Maxsus (himoya) kiyim matolari qanday talabga javob berishi kerak?",
+   "c": "Ishchini zararli va xavfli ishlab chiqarish omillaridan himoya qilishi kerak",
+   "w": [
+    "Yuqori havo o'tkazuvchanlikka ega bo'lib, kichik shamolda ham issiqlikni saqlashi kerak",
+    "Faqat yaxshi gigroskopiklikka ega bo'lib, namlikni yutib saqlashi kerak",
+    "Chang yutishi va ifloslikdan qiyin tozalanishi kerak"
+   ],
+   "x": "«Maxsus (himoya) kiyim matolari ishchini zararli va xavfli ishlab chiqarish omillaridan himoya qilishi kerak»"
+  },
+  {
+   "q": "Nima uchun maxsus kiyim matosi va konstruksiyasi samarali tozalanishga yo'l qo'yishi kerak?",
+   "c": "Ifloslangan himoya vositasi ish joyi havosi va sirtlarining ikkilamchi ifloslanish manbai bo'lishi mumkin",
+   "w": [
+    "Mato qancha quruq bo'lsa, kiyimning issiqlik saqlash xususiyati shuncha yaxshi bo'ladi",
+    "Tozalash natijasida mato elektrostatik zaryadni ko'proq saqlaydi",
+    "Kimyoviy tolalardan tikilgan matolar namlikni yaxshi shimadi"
+   ],
+   "x": "«chunki ifloslangan himoya vositasi ish joyi havosi va sirtlarining ikkilamchi ifloslanish manbai bo'lishi mumkin»"
+  },
+  {
+   "q": "Bolalar va o'smirlar kiyimi uchun buyumlar qaysi ko'rsatkichga qarab sinflarga bo'linadi?",
+   "c": "Tasniflovchi ko'rsatkichga qarab to'rt sinfga",
+   "w": [
+    "Matoning gigroskopikligiga qarab ikki sinfga",
+    "Ichki va ustki kiyim qatlamiga qarab to'rt sinfga",
+    "Kiyimning vazifasiga qarab to'rt sinfga"
+   ],
+   "x": "«Bolalar va o'smirlar kiyimi uchun sanitariya normalarida buyumlar tasniflovchi ko'rsatkichga qarab to'rt sinfga bo'linadi»"
+  },
+  {
+   "q": "Havo o'tkazuvchanlik I, II va III sinfda mos ravishda kamida qancha bo'lishi kerak?",
+   "c": "Kamida 500, 430 va 200 dm³/(m²·s)",
+   "w": [
+    "Kamida 200, 430 va 500 dm³/(m²·s)",
+    "Kamida 14, 10 va 4 dm³/(m²·s)",
+    "Kamida 100, 150 va 500 dm³/(m²·s)"
+   ],
+   "x": "«havo o'tkazuvchanlik esa mos ravishda kamida 500, 430 va 200 dm³/(m²·s) bo'lishi kerak»"
+  },
+  {
+   "q": "Kimyoviy tolalardan tikilgan matolarning namlikni kam shimishi kiyimda nimaga sabab bo'ladi?",
+   "c": "Elektr zaryadlari to'planishiga",
+   "w": [
+    "Kiyim ostidagi namlikning gigroskopik shimilishiga",
+    "Matoning dastlabki ko'rinishini yo'qotishiga",
+    "Kiyimning ifloslikdan oson tozalanishiga"
+   ],
+   "x": "«Kimyoviy tolalardan (viskozadan tashqari) tikilgan matolarning namlikni kam shimishi kiyimda elektr zaryadlari to'planishiga sabab bo'ladi»"
+  },
+  {
+   "q": "Statik zaryadning qaysi qiymati chegara deb qabul qilingan?",
+   "c": "0,3 kV/sm² qiymati chegara",
+   "w": [
+    "0,15 kV/sm² qiymati chegara oldi",
+    "0,003 mg/m³ qiymati chegara",
+    "0,05 mg/l qiymati chegara"
+   ],
+   "x": "«statik zaryadning 0,15 kV/sm² qiymati chegara oldi, 0,3 kV/sm² chegara deb qabul qilingan»"
+  },
+  {
+   "q": "I–II sinf buyumlarida modelli suvli ajratmaning hidi qancha balldan oshmasligi kerak?",
+   "c": "1 balldan oshmasligi kerak",
+   "w": [
+    "2 balldan oshmasligi kerak",
+    "3 balldan oshmasligi kerak",
+    "5 balldan oshmasligi kerak"
+   ],
+   "x": "«I–II sinf buyumlarida modelli suvli ajratmaning hidi 1 balldan, III–IV sinflarda 2 balldan oshmasligi kerak»"
+  },
+  {
+   "q": "Matolardagi formaldegid havoda qancha dan oshmasligi kerak?",
+   "c": "0,003 mg/m³ dan oshmasligi kerak",
+   "w": [
+    "0,1 mg/l dan oshmasligi kerak",
+    "0,05 mg/l dan oshmasligi kerak",
+    "0,005 mg/m³ dan oshmasligi kerak"
+   ],
+   "x": "«formaldegid suvli muhitda 0,1 mg/l va havoda 0,003 mg/m³ dan oshmasligi kerak»"
+  },
+  {
+   "q": "Yosh bolalar uchun ichki kiyim matolarida nima ishlatilishi taqiqlanadi?",
+   "c": "Apret va shimdirish (propitka)",
+   "w": [
+    "Tabiiy mato, polotno va trikotaj",
+    "Paxta ip bilan bajarilgan choklar",
+    "Oldindan yuvish shartligi haqidagi yorliq"
+   ],
+   "x": "«Yosh bolalar uchun ichki kiyim matolarida apret va shimdirish (propitka) ishlatilishi taqiqlanadi»"
+  }
+ ]
+}

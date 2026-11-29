@@ -1,0 +1,308 @@
+{
+ "058": [
+  {
+   "q": "Tebranishning organizmga biologik ta'siri qaysi ko'rsatkichga bog'liq?",
+   "c": "Tebranish amplitudasiga: amplituda qancha katta bo'lsa, ta'sir shuncha kuchli",
+   "w": [
+    "Faqat ish kuni davomidagi ta'sir vaqtiga, boshqa omillarga bog'liq emas",
+    "Tebranish chastotasining pastligiga: chastota qancha past bo'lsa, ta'sir shuncha kuchli",
+    "Mikroiqlim ko'rsatkichlariga: harorat qancha yuqori bo'lsa, ta'sir shuncha kuchli"
+   ],
+   "x": "«Tebranishning organizmga biologik ta'siri uning amplitudasiga bog'liq: amplituda qancha katta bo'lsa, ta'sir shuncha kuchli»"
+  },
+  {
+   "q": "Qaysi omillar tebranish ta'sirini kuchaytiradi?",
+   "c": "Past harorat va ortiqcha statik zo'riqish",
+   "w": [
+    "Yuqori harorat va past statik zo'riqish",
+    "Yuqori namlik va havo harakatining past tezligi",
+    "Ta'sir vaqtining qisqaligi va spektral tarkibning o'zgarishi"
+   ],
+   "x": "«Past harorat va ortiqcha statik zo'riqish tebranish ta'sirini kuchaytiradi»"
+  },
+  {
+   "q": "Past chastotali tebranishga organizmning javob reaksiyasi qanday bo'ladi?",
+   "c": "Vestibulyar apparat holatidagi o'zgarishlar, tana muvozanati turg'unligining buzilishi",
+   "w": [
+    "Qo'l panja terisi haroratining pasayishi va kapillyarlarning torayishi",
+    "Tebranish sezuvchanligining ko'tarilishi va yuqori chastotali tebranishni sezmaslik",
+    "Mushaklar atrofiyasi va suyak-bo'g'im apparatining distrofik buzilishi"
+   ],
+   "x": "«Past chastotali tebranishga javob reaksiyasi organizmning vestibulyar apparati holatidagi o'zgarishlar bo'lib, tana muvozanati turg'unligining buzilishi bilan ifodalanadi»"
+  },
+  {
+   "q": "Umumiy tebranishning uzoq muddat ta'siri ayollarda qanday o'zgarishlarga olib keladi?",
+   "c": "Bachadon devorlarining pastga tushishi va hayz sikli buzilishi",
+   "w": [
+    "Oshqozon sekretsiyasi buzilishi tufayli gastritlar rivojlanishi",
+    "Umurtqalararo disklarning siljishi va umurtqa pog'onasi mikroshikastlanishi",
+    "Qo'l kapillyarlarining torayishi va teri sezuvchanligi pasayishi"
+   ],
+   "x": "«Ayollarda jinsiy a'zolardagi anatomik o'zgarishlar (bachadon devorlarining pastga tushishi) va funksional o'zgarishlar (hayz sikli buzilishi) paydo bo'ladi»"
+  },
+  {
+   "q": "Qaysi chastotadan yuqori tebranish qo'l to'qimalarida so'nib, uzoqqa tarqalmaydi?",
+   "c": "63 Hz dan yuqori chastotali tebranish",
+   "w": [
+    "125 Hz dan yuqori chastotali tebranish",
+    "8 Hz dan yuqori chastotali tebranish",
+    "250 Hz dan past chastotali tebranish"
+   ],
+   "x": "«63 Hz dan yuqori chastotali tebranish qo'l to'qimalarida so'nib, uzoqqa tarqalmaydi»"
+  },
+  {
+   "q": "Mahalliy tebranish ta'sirining dastlabki belgilaridan biri qaysi?",
+   "c": "Qon tomirlar boshqarilishining buzilishi, kapillyarlar torayishi va qo'l panja terisi haroratining pasayishi",
+   "w": [
+    "Mushaklar atrofiyasi va bo'g'im hamda suyak to'qimalarining distrofik buzilishi",
+    "Ko'ngil aynishi, bosh aylanishi va «yashirin chayqalish» sindromi",
+    "Tebranish sezuvchanligi bo'sag'asining pasayishi va og'riq sezuvchanligining oshishi"
+   ],
+   "x": "«Mahalliy tebranish ta'sirining dastlabki belgilaridan biri qon tomirlar boshqarilishining buzilishi, ayniqsa kapillyarlarning torayishi va natijada qo'l panja terisi haroratining pasayishidir»"
+  },
+  {
+   "q": "Teri analizatorining eng erta o'zgarishi qaysi sezuvchanlikda paydo bo'ladi?",
+   "c": "Tebranish sezuvchanligida, ayniqsa yuqori chastotali tebranishda",
+   "w": [
+    "Taktil sezuvchanlikda, ayniqsa past chastotali tebranishda",
+    "Og'riq sezuvchanligida, ayniqsa mushak kuchi pasayganda",
+    "Harorat sezuvchanligida, ayniqsa kapillyarlar deformatsiyasida"
+   ],
+   "x": "«Eng erta o'zgarish tebranish sezuvchanligida, ayniqsa yuqori chastotali tebranishda, eng xavfli diapazon 125–250 Hz da paydo bo'ladi»"
+  },
+  {
+   "q": "Qo'l kapillyarlarini tekshirish usuli nima deb ataladi?",
+   "c": "Kapillyaroskopiya",
+   "w": [
+    "Vibrotester",
+    "Kritik chastotani o'lchash",
+    "Tebranish sezuvchanligini aniqlash"
+   ],
+   "x": "«Tebranish ta'sirining dastlabki belgilarini aniqlashning eng oddiy usullaridan biri qo'l kapillyarlarini tekshirish (kapillyaroskopiya)»"
+  },
+  {
+   "q": "Tebranish sezuvchanligi qaysi asbobda aniqlanadi?",
+   "c": "Vibrotester (VT-2) asbobida",
+   "w": [
+    "KChSZM asbobida",
+    "Kapillyaroskop asbobida",
+    "Barmoq kapillyarlarini tekshirish asbobida"
+   ],
+   "x": "«Tebranish sezuvchanligi vibrotester (VT-2) asbobida aniqlanadi»"
+  },
+  {
+   "q": "Sanitariya normalarida tebranish ruxsat etilgan darajadan qanchaga oshganda ishlashga yo'l qo'yilmaydi?",
+   "c": "Mahalliy tebranishda 12 dB (4 baravar), umumiy tebranishda 24 dB (8 baravar)",
+   "w": [
+    "Mahalliy tebranishda 24 dB (8 baravar), umumiy tebranishda 12 dB (4 baravar)",
+    "Mahalliy tebranishda 6 dB (2 baravar), umumiy tebranishda 12 dB (4 baravar)",
+    "Mahalliy va umumiy tebranishda 12 dB (4 baravar)"
+   ],
+   "x": "«Sanitariya normalarida tebranish ruxsat etilgan darajadan 12 dB (4 baravar, mahalliy) yoki 24 dB (8 baravar, umumiy) ko'p oshganda ishlashga yo'l qo'yilmaydi»"
+  }
+ ],
+ "059": [
+  {
+   "q": "Ishlab chiqarishda shovqinga qarshi kurashning eng samarali yo'li qaysi?",
+   "c": "Shovqinni hosil bo'lish manbasida kamaytirish",
+   "w": [
+    "Shovqinni tarqalish yo'lida yutuvchi materiallar bilan kamaytirish",
+    "Xodimlarga shaxsiy himoya vositalarini berish",
+    "Ish vaqtini qisqartirib, qo'shimcha tanaffuslar kiritish"
+   ],
+   "x": "«Ishlab chiqarishda shovqinga qarshi kurashning eng samarali yo'li uni manbada kamaytirishdir»"
+  },
+  {
+   "q": "Texnologik jarayonni o'zgartirishga misol qaysi?",
+   "c": "Parchinlashni payvandlash bilan, shtamplashni presslash bilan almashtirish",
+   "w": [
+    "Shovqin yutuvchi rezina kigiz va bitum hamda susaytirgichlardan foydalanish",
+    "Shovqin chiqaruvchi sexlarni alohida joylashtirish va sanitariya-himoya zonasiga rioya qilish",
+    "Ogohlantiruvchi belgi va to'siqlardan foydalanib, kam shovqin chiqaradigan uskunalarni tanlash"
+   ],
+   "x": "«almashtirish (parchinlashni payvandlash bilan, shtamplashni presslash bilan) kerak»"
+  },
+  {
+   "q": "Shovqinni tarqalish yo'lida kamaytirish uchun nimalardan foydalaniladi?",
+   "c": "Shovqin yutuvchi materiallar (rezina kigiz, bitum) va susaytirgichlardan",
+   "w": [
+    "Parchinlashni payvandlash bilan, shtamplashni presslash bilan almashtirish",
+    "Quloqchinlar va shovqinga qarshi qistirmalar hamda shlemlar bilan ta'minlash",
+    "Audiometriya o'tkazish va davriy tibbiy ko'rikka yo'naltirish"
+   ],
+   "x": "«Shovqinni tarqalish yo'lida kamaytirish uchun shovqin yutuvchi materiallar (rezina kigiz, bitum va boshqalar) va susaytirgichlardan foydalaniladi»"
+  },
+  {
+   "q": "Me'moriy-rejalashtirish tadbirlariga qaysilar kiradi?",
+   "c": "Shovqin chiqaruvchi sexlarni alohida joylashtirish va sanitariya-himoya zonasiga rioya qilish",
+   "w": [
+    "Kam shovqinli asbob-uskunalarni tanlash va ogohlantiruvchi belgi hamda to'siqlardan foydalanish",
+    "Rezonansning oldini olish va tebranishni so'ndiruvchi yoki izolyatsiyalovchi tizimlarni joriy etish",
+    "Shovqin ta'sir etish vaqtini kamaytirish, kasblarni almashtirish va qo'shimcha tanaffuslar kiritish"
+   ],
+   "x": "«Me'moriy-rejalashtirish tadbirlari: shovqin chiqaruvchi sexlarni alohida joylashtirish, sanitariya-himoya zonasiga rioya qilish, atrofni ko'kalamzorlashtirish va shovqinni yutuvchi daraxtlar ekish»"
+  },
+  {
+   "q": "Tebranishga qarshi kurashda eng samarali choralar qaysilar?",
+   "c": "Yangi mashina va asboblarni loyihalash bosqichida tebranish darajasini ruxsat etilgan qiymatlarga moslashtirish",
+   "w": [
+    "Ishchilarga mahalliy tebranishda qo'llar uchun issiq vannalar, o'z-o'zini massaj qilish va vitaminlar tavsiya etish",
+    "Maxsus poyabzal va qo'lqoplarni tebranish chastotasi hamda darajasiga mos tanlab, shaxsiy himoya vositasi sifatida berish",
+    "Ish kuni davomida kichik pauzalar va mikrotanaffuslar kiritish, kasblarni almashtirib turish"
+   ],
+   "x": "«Tebranishga qarshi kurashda eng samarali choralar yangi mashina va asboblarni loyihalash bosqichida tebranish darajasi ruxsat etilgan qiymatlarga mos bo'lishini nazorat qilishdir»"
+  },
+  {
+   "q": "Ultratovush bilan ishlovchilar uchun qancha vaqtda qanday tanaffus berish tavsiya etiladi?",
+   "c": "Har 1,5 soatda 15 daqiqalik tanaffus",
+   "w": [
+    "Har 15 daqiqada 1,5 soatlik tanaffus",
+    "Har 3 soatda 30 daqiqalik tanaffus",
+    "Har 8 soatda 1 daqiqalik tanaffus"
+   ],
+   "x": "«Ultratovush bilan ishlovchilar uchun har 1,5 soatda 15 daqiqalik tanaffus berish tavsiya etiladi»"
+  },
+  {
+   "q": "Shovqinda qaysi darajadan yuqori ishlovchilar dastlabki eshitish pasayishini aniqlash uchun ko'rikka yo'naltiriladi?",
+   "c": "80 dB dan yuqori",
+   "w": [
+    "135 dB dan yuqori",
+    "12 dB dan yuqori",
+    "50 dB dan yuqori"
+   ],
+   "x": "«Shovqinda 80 dB dan yuqori ishlovchilar ko'rikka dastlabki eshitish pasayishini o'z vaqtida aniqlash uchun yo'naltiriladi»"
+  },
+  {
+   "q": "Mahalliy tebranishda ish kunining birinchi soatida uzilishlar yig'indisi 20 daqiqagacha bo'lsa, koeffitsient qancha?",
+   "c": "Koeffitsient 1 bo'ladi",
+   "w": [
+    "Koeffitsient 2 bo'ladi",
+    "Koeffitsient 3 bo'ladi",
+    "Koeffitsient 4 bo'ladi"
+   ],
+   "x": "«ish kunining birinchi soatida uzilishlar yig'indisi 20 daqiqagacha bo'lsa koeffitsient 1, 20–30 daqiqada 2, 30–40 daqiqada 3, 40 daqiqadan yuqori bo'lsa 4»"
+  },
+  {
+   "q": "Shovqinga qarshi shaxsiy himoya vositalariga nimalar kiradi?",
+   "c": "Shovqinga qarshi qistirmalar, quloqchinlar yoki shlemlar",
+   "w": [
+    "Maxsus poyabzal va qo'lqoplar",
+    "Rezina qo'lqop, yengcha yoki yengliklar",
+    "Himoya ekranlari va shovqin yutuvchi materiallar"
+   ],
+   "x": "«Shovqinga qarshi shaxsiy himoya vositalari — shovqinga qarshi qistirmalar, quloqchinlar yoki shlemlar»"
+  },
+  {
+   "q": "Ultratovush jihozlari intensivlik qancha dan oshganda masofadan boshqariladi?",
+   "c": "135 dB dan yuqori intensivlikda",
+   "w": [
+    "80 dB dan yuqori intensivlikda",
+    "110 dB dan yuqori intensivlikda",
+    "50 dB dan yuqori intensivlikda"
+   ],
+   "x": "«ultratovush jihozlari germetiklanadi, ekranlanadi va 135 dB dan yuqori intensivlikda masofadan boshqariladi»"
+  }
+ ],
+ "060": [
+  {
+   "q": "Kiyim organizmni qanday ta'sirlardan muhofaza qilishi kerak?",
+   "c": "Yozda issiqdan, qishda sovuqdan va turli tashqi ta'sirlardan",
+   "w": [
+    "Faqat qishda sovuqdan va qor-yomg'irdan",
+    "Ichki kiyimning gigroskopikligidan va teri faoliyatidan",
+    "Kayfiyat va estetik talablardan"
+   ],
+   "x": "«Kiyim organizmni yozda issiqdan, qishda sovuqdan va turli tashqi ta'sirlardan asrashi kerak»"
+  },
+  {
+   "q": "Pododejda mikroiqlim nimalar bilan belgilanadi?",
+   "c": "Tana bilan kiyim orasidagi harorat, nisbiy namlik va havo almashinuvi",
+   "w": [
+    "Kiyimlar orasidagi harorat, nisbiy namlik va havo almashinuvi tashqi muhitga moslashishni cheklashi",
+    "Kiyim ostidagi havo harorati ustki kiyimning rangiga va estetik ko'rinishiga bog'liq bo'lishi",
+    "Tashqi havo harorati va shamolning kuchi kiyimning issiqlik saqlash xususiyatiga bog'liq bo'lishi"
+   ],
+   "x": "«Tana bilan kiyim orasidagi ma'lum harorat, nisbiy namlik va havo almashinuvi organizmning tashqi muhit sharoitiga moslashishiga imkon beradi»"
+  },
+  {
+   "q": "Namgarchilikda nima uchun bir necha qavat kiyim kiyish ma'qul?",
+   "c": "Kiyimlar orasidagi havo hisobiga o'ziga xos mikroiqlim hosil bo'ladi",
+   "w": [
+    "Bir necha qavat kiyim tanani siqib, qon aylanishini yaxshilaydi",
+    "Ustki kiyimning havo o'tkazuvchanligi oshib, issiqlik himoyasi kuchayadi",
+    "Kiyimlar orasidagi namlik ko'payib, teri nafas olishini kuchaytiradi"
+   ],
+   "x": "«Namgarchilikda bir necha qavat kiyim kiyish ma'qul, chunki kiyimlar orasidagi havo hisobiga o'ziga xos mikroiqlim hosil bo'ladi»"
+  },
+  {
+   "q": "Ich kiyimga qanday gigiyenik talablar qo'yiladi?",
+   "c": "Namlik va havoni yaxshi o'tkazadigan hamda gigroskopik bo'lishi lozim",
+   "w": [
+    "Havo o'tkazuvchanligi past, issiqlik himoyasi yuqori bo'lishi lozim",
+    "Qora yoki jigarrang matodan tikilib, quyosh nurini yutishi lozim",
+    "Tor va og'ir bo'lib, tanaga yopishib turishi lozim"
+   ],
+   "x": "«Badanga tegib turadigan ich kiyim namlikni va havoni yaxshi o'tkazadigan hamda gigroskopik bo'lishi lozim»"
+  },
+  {
+   "q": "Ustki kiyimda yuqori havo o'tkazuvchanlik nima uchun nomaqbul?",
+   "c": "Kichik shamolda ham issiqlik himoya xossalarini keskin kamaytiradi",
+   "w": [
+    "Terining bug'lanishini to'xtatib, ter chiqarishni buzadi",
+    "Elektrostatik zaryad hosil qilib, badanga yopishtiradi",
+    "Quyosh nurini qaytarib, kiyimni qorayishdan saqlaydi"
+   ],
+   "x": "«ustki kiyimda yuqori havo o'tkazuvchanlik juda nomaqbul: u kichik shamolda ham issiqlik himoya xossalarini keskin kamaytiradi»"
+  },
+  {
+   "q": "Qora va jigarrang matodan tikilgan kiyimlar qaysi fasllarda kiyiladi?",
+   "c": "Yilning sovuq fasllarida, chunki ular quyosh nurini yutadi",
+   "w": [
+    "Yozning issiq kunlarida, chunki ular quyosh nurini qaytaradi",
+    "Bahor va kuzda, chunki ular havoni yaxshi o'tkazadi",
+    "Barcha fasllarda, chunki ular quyosh nurini qaytarib turadi"
+   ],
+   "x": "«Qora va jigarrang matodan tikilgan kiyimlar quyosh nurini yutadi va yilning sovuq fasllarida kiyiladi, oq rang esa nurni qaytaradi»"
+  },
+  {
+   "q": "Markaziy Osiyo sharoitida asosan qanday matodan tikilgan kiyimlar kiyiladi?",
+   "c": "Ochiq rangli ip va ipak matolardan tikilgan kiyimlar",
+   "w": [
+    "Qora va jigarrang yung matolardan tikilgan kiyimlar",
+    "Sintetik, elektrostatik zaryadli matolardan tikilgan kiyimlar",
+    "Dag'al, gigroskopik bo'lmagan matolardan tikilgan kiyimlar"
+   ],
+   "x": "«Shu sababli Markaziy Osiyo sharoitida asosan ochiq rangli ip va ipak matolardan tikilgan kiyimlar kiyiladi»"
+  },
+  {
+   "q": "Tor libos organizmga qanday salbiy ta'sir qiladi?",
+   "c": "Odam erkin harakat qila olmaydi va qon aylanishi buziladi",
+   "w": [
+    "Teri bug'lanishi kuchayib, terning qurishi yengillashadi",
+    "Quyosh nurini qaytarib, teriga ta'sir qilishiga yo'l qo'ymaydi",
+    "Issiqlik himoya xossalari keskin kamayib, havo o'tkazuvchanligi oshadi"
+   ],
+   "x": "«tor libosda odam erkin harakat qila olmaydi va qon aylanishi buziladi»"
+  },
+  {
+   "q": "Yosh bola tanasining har bir kilogrammiga qancha sath to'g'ri keladi?",
+   "c": "704 sm² sath to'g'ri keladi",
+   "w": [
+    "426 sm² sath to'g'ri keladi",
+    "291 sm² sath to'g'ri keladi",
+    "91,3 sm² sath to'g'ri keladi"
+   ],
+   "x": "«Yosh bola tanasining har bir kilogrammiga 704 sm² sath to'g'ri keladi, 6 yoshli bolada 426 sm², kattalarda 291 sm²»"
+  },
+  {
+   "q": "Bolani haddan tashqari o'rab-chirmash qanday oqibatga olib keladi?",
+   "c": "Bola isib ketadi, terlaydi, ichki kiyim nam bo'ladi va shamollab qolishi mumkin",
+   "w": [
+    "Bola sovib ketadi, terisi quriydi va issiqlik ajratishi kamayadi",
+    "Bolaning harakati yengillashadi va ish qobiliyati oshadi",
+    "Tananing har bir kilogrammiga to'g'ri keladigan sath kattalarnikiga tenglashadi"
+   ],
+   "x": "«bola isib ketadi, terlaydi, ichki kiyim nam bo'ladi va u shamollab qolishi mumkin»"
+  }
+ ]
+}
