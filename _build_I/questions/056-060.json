@@ -1,0 +1,512 @@
+{
+  "056": [
+    {
+      "q": "«Reja-topshiriq» qaysi sanitariya tekshiruvi natijalari bo'yicha tuziladi?",
+      "c": "Mukammal sanitariya tekshiruvi",
+      "w": [
+        "Mavzuiy sanitariya tekshiruvi",
+        "Kontrol sanitariya tekshiruvi",
+        "Sinovli sanitariya tekshiruvi"
+      ],
+      "x": "«Reja-topshiriq mukammal sanitariya tekshiruvi natijalari bo'yicha tuziladi»"
+    },
+    {
+      "q": "Reja-topshiriq nima?",
+      "c": "Juda katta mablag' talab qiladigan sog'lomlashtirish chora-tadbirlari kompleksi",
+      "w": [
+        "Korxona ma'muriyati bilan ishchilar tuzadigan kelishuv hujjati",
+        "Tekshiruv natijasini va korxona holatini yozib qo'yadigan hujjat",
+        "Qoidabuzarlikni aniqlaydigan protokol"
+      ],
+      "x": "«Reja-topshiriq juda katta mablag' talab qiladigan sog'lomlashtirish chora-tadbirlari kompleksidir»"
+    },
+    {
+      "q": "Reja-topshiriqni kim tuzadi?",
+      "c": "Mehnat gigiyenasi shifokori",
+      "w": [
+        "Korxona ma'muriyati va muhandis-texnik xodimlar",
+        "Bosh davlat sanitariya vrachi yoki uning o'rinbosari",
+        "Muhandis-texnik xodimlar va sanitariya shifokorlari"
+      ],
+      "x": "«Reja-topshiriqni mehnat gigiyenasi shifokori tuzadi»"
+    },
+    {
+      "q": "Chora-tadbirlarni bajarish muddatlari korxona ma'muriyati bilan mukammal tekshiruvning qaysi bosqichida kelishiladi?",
+      "c": "Oltinchi bosqichda",
+      "w": [
+        "Beshinchi bosqichda",
+        "Yettinchi bosqichda",
+        "Sakkizinchi bosqichda"
+      ],
+      "x": "«Aynan keyingi, oltinchi bosqichda chora-tadbirlarni bajarish muddatlari korxona ma'muriyati bilan kelishiladi va bu kelishuv reja-topshiriq tuzish orqali amalga oshiriladi»"
+    },
+    {
+      "q": "Jamoa shartnomasi kimlar o'rtasida tuziladi?",
+      "c": "Korxona ma'muriyati va ishchilar",
+      "w": [
+        "Mehnat gigiyenasi shifokori va korxona ma'muriyati",
+        "Bosh davlat sanitariya vrachi va ishchilar",
+        "Sanitariya shifokorlari va muhandis-texnik xodimlar"
+      ],
+      "x": "«Jamoa shartnomasi korxona ma'muriyati bilan ishchilar tuzadigan hujjat bo'lib»"
+    },
+    {
+      "q": "Reja-topshiriqdagi bajarish muddatlari qanday belgilanadi?",
+      "c": "U korxonaning imkoniyatini hisobga olgan holda belgilanadi",
+      "w": [
+        "U shifokorning o'zboshimchalik bilan qo'ygan talabi sifatida belgilanadi",
+        "U jamoa shartnomasida ishchilar tomonidan belgilanadi",
+        "U sinovli tekshiruv natijasi asosida belgilanadi"
+      ],
+      "x": "«Muddat shifokorning o'zboshimchalik bilan qo'ygan talabi bo'lmaydi, u korxonaning imkoniyatini hisobga olgan holda belgilanadi»"
+    },
+    {
+      "q": "Kompleks sog'lomlashtirish rejasini tuzishda avval nima belgilanadi?",
+      "c": "Tarkibiy qismi va asosiy vazifalar ro'yxati",
+      "w": [
+        "Sanitariya-texnik va sanitariya-gigiyenik tadbirlar ro'yxati",
+        "Davolash-profilaktika tadbirlari ro'yxati",
+        "Rejaning moddiy ta'minlanishi"
+      ],
+      "x": "«Kompleks rejani tuzishda avval uning tarkibiy qismi va asosiy vazifalar ro'yxati belgilanadi»"
+    },
+    {
+      "q": "Sanitariya holati qoniqarsiz bo'lib, talablar bajarilmasa, qanday choralar ko'rilishi mumkin?",
+      "c": "Ma'muriy choralar, jarima solish, obyekt ekspluatatsiyasini to'xtatish",
+      "w": [
+        "Sinovli tekshiruv o'tkazish, qaydnoma ikki nusxada yozish",
+        "Kompleks rejani qayta tuzish va moddiy ta'minlash",
+        "Jamoa shartnomasiga qo'shimcha kiritish"
+      ],
+      "x": "«Ta'sir ko'rsatuvchi choralarga ma'muriy choralar, jarima solish, obyekt qurilishi yoki ekspluatatsiyasini, uskuna yoki xomashyodan foydalanishni to'xtatish, zarur bo'lganda jinoiy javobgarlikka tortish kiradi»"
+    },
+    {
+      "q": "Mukammal tekshiruv hujjatlaridan qaysi biri nima qilish kerakligini aytadi?",
+      "c": "Reja-topshiriq",
+      "w": [
+        "Qaydnoma",
+        "Omillarni tekshirish protokollari",
+        "Qoidabuzarlik haqidagi protokol"
+      ],
+      "x": "«Reja-topshiriq esa nima qilish kerakligini aytadi»"
+    },
+    {
+      "q": "Reja-topshiriq yil davomida qachon tuziladi?",
+      "c": "Uchinchi chorak oxiri va to'rtinchi chorak boshida",
+      "w": [
+        "Birinchi chorak oxiri va ikkinchi chorak boshida",
+        "Ikkinchi chorak oxiri va uchinchi chorak boshida",
+        "To'rtinchi chorak oxiri va birinchi chorak boshida"
+      ],
+      "x": "«mukammal tekshiruv uchinchi chorak oxiri va to'rtinchi chorak boshida o'tkazilgani sababli reja-topshiriq ham shu davrda tuziladi»"
+    }
+  ],
+  "057": [
+    {
+      "q": "Mehnat gigiyenasi nima?",
+      "c": "Mehnat jarayoni va ishlab chiqarish muhitining ta'sirini o'rganadigan profilaktik fan",
+      "w": [
+        "Kasb kasalliklarini davolash va ish qobiliyatini tiklashga yo'naltirilgan fan",
+        "Ishlab chiqarish texnologiyasi va uskunalarini loyihalashni o'rganadigan fan",
+        "Sanitariya targ'ibotini va sog'lomlashtirish tadbirlarini o'rganadigan fan"
+      ],
+      "x": "«Mehnat gigiyenasi profilaktik fan bo'lib, ishlovchi organizmga mehnat jarayoni va ishlab chiqarish muhitining ta'sirini o'rganadi»"
+    },
+    {
+      "q": "Mehnat gigiyenasining asosiy vazifalari qaysilar?",
+      "c": "Optimal ish sharoitini yaratish, umumiy kasallanishni pasaytirish va mehnat unumdorligini oshirish",
+      "w": [
+        "Ish joyini o'lchash, sharoitni sinflarga bo'lish va tibbiy ko'rik o'tkazish",
+        "Sanitariya targ'ibotini yuritish, norma tasdiqlash va tibbiy ko'rik o'tkazish",
+        "Zararli omillarni guruhlarga ajratish, sinflarga bo'lish va hisobot yuritish"
+      ],
+      "x": "«uning asosiy vazifalari optimal ish sharoitini yaratish, umumiy kasallanishni pasaytirish va kasb kasalliklarining oldini olish hamda mehnat unumdorligini oshirishdir»"
+    },
+    {
+      "q": "Xususiy mehnat gigiyenasi ish sharoitining ta'sirini qanday o'rganadi?",
+      "c": "Ishlab chiqarish obyektlarining turlari va bo'limlari bo'yicha",
+      "w": [
+        "Hamma ishlab chiqarishga xos umumiy qonuniyatlar bo'yicha",
+        "Yetakchi omillarga gigiyenik baho berish bo'yicha",
+        "Sanitariya targ'ibotini yuritish bo'yicha"
+      ],
+      "x": "«Xususiy mehnat gigiyenasi esa ish sharoitining ta'sirini, mehnat va ish jarayonining tashkil etilishini hamda davlat sanitariya nazoratining ahamiyatini ishlab chiqarish obyektlarining turlari va bo'limlari bo'yicha o'rganadi»"
+    },
+    {
+      "q": "Mehnat gigiyenasining asosiy maqsadi nima?",
+      "c": "Mehnat sharoitlarini yaxshilash va ishchilar salomatligini muhofaza qilish chora-tadbirlarini yaratish",
+      "w": [
+        "Kasallik paydo bo'lgandan keyin davolash va ish qobiliyatini tiklash choralarini tashkil etish",
+        "Ishlab chiqarish omillarini o'lchash va sinflarga ajratishni tashkil etish va nazorat qilish",
+        "Ish rejimi va dam olish tartibini belgilash hamda xodimlarni tibbiy ko'rikdan o'tkazish"
+      ],
+      "x": "«Mehnat gigiyenasining asosiy maqsadi mehnat sharoitlarini yaxshilash va ishchilar salomatligini muhofaza qilishga qaratilgan sanitariya-gigiyena va davolash-profilaktika chora-tadbirlari kompleksini yaratishdir»"
+    },
+    {
+      "q": "Optimal sharoit mehnat sharoitlarining nechanchi sinfiga to'g'ri keladi?",
+      "c": "Birinchi sinfiga",
+      "w": [
+        "Ikkinchi sinfiga",
+        "Uchinchi sinfiga",
+        "To'rtinchi sinfiga"
+      ],
+      "x": "«Optimal sharoit mehnat sharoitlarining birinchi sinfiga to'g'ri keladi»"
+    },
+    {
+      "q": "Mehnat sharoitlarining ikkinchi sinfi qanday sharoit hisoblanadi?",
+      "c": "Ruxsat etilgan sharoit",
+      "w": [
+        "Optimal sharoit",
+        "Zararli sharoit",
+        "O'ta xavfli sharoit"
+      ],
+      "x": "«Ikkinchi sinf ruxsat etilgan sharoit hisoblanadi»"
+    },
+    {
+      "q": "Zararli va xavfli ishlab chiqarish omillari tabiatiga ko'ra qaysi guruhlarga bo'linadi?",
+      "c": "Fizik, kimyoviy, biologik va psixofiziologik",
+      "w": [
+        "Fizik, kimyoviy, patogen va reproduktiv",
+        "Optimal, ruxsat etilgan, zararli va xavfli",
+        "Umumiy, xususiy, kimyoviy va biologik"
+      ],
+      "x": "«Zararli va xavfli ishlab chiqarish omillari tabiatiga ko'ra to'rt guruhga bo'linadi: fizik, kimyoviy, biologik va psixofiziologik»"
+    },
+    {
+      "q": "Kasb kasalligi nima?",
+      "c": "Kasbga xos va ish jarayonining zararli ta'siri natijasida orttirilgan kasallik",
+      "w": [
+        "Umumiy kasallanish bilan bog'liq vaqtincha ish qobiliyatini yo'qotish holati",
+        "Ishlab chiqarishdagi shikastlanish natijasida paydo bo'lgan jarohat",
+        "Omil bilan aloqa uzilgach tiklanadigan funksional o'zgarish"
+      ],
+      "x": "«Kasb kasalligi aynan shu kasbga xos bo'lgan va ishlab chiqarish muhiti yoki ish jarayonining zararli va xavfli ta'siri natijasida orttirilgan kasallikdir»"
+    },
+    {
+      "q": "Zararli mehnat sharoitlarining 3.1 darajasi nima bilan tavsiflanadi?",
+      "c": "Funksional o'zgarishlar bo'ladi, lekin omil bilan aloqa uzilgach tiklanadi",
+      "w": [
+        "Vaqtincha ish qobiliyatini yo'qotish bilan bog'liq kasalliklar ko'payadi",
+        "Kasb kasalliklari ish davomida yengil va o'rtacha og'irlikda rivojlanadi",
+        "Kasb kasalliklarining og'ir shakllari kuzatilishi mumkin"
+      ],
+      "x": "«3.1 darajada funksional o'zgarishlar bo'ladi, lekin omil bilan aloqa uzilgach tiklanadi»"
+    },
+    {
+      "q": "Mehnat sharoitlarining to'rtinchi sinfi qanday sharoit hisoblanadi?",
+      "c": "Smena davomida o'limga sabab bo'lishi mumkin bo'lgan omillar bilan tavsiflanadigan o'ta xavfli sharoit",
+      "w": [
+        "Omillar belgilangan gigiyenik normativdan oshmaydigan ruxsat etilgan sharoit",
+        "Gigiyenik normativlardan oshib ketadigan va organizmga salbiy ta'sir qiladigan zararli sharoit",
+        "Xodimlar salomatligi saqlanadigan va ish qobiliyati yuqori bo'lgan optimal sharoit"
+      ],
+      "x": "«To'rtinchi sinf esa smena davomida o'limga sabab bo'lishi mumkin bo'lgan omillar bilan tavsiflanadigan o'ta xavfli sharoitdir»"
+    }
+  ],
+  "058": [
+    {
+      "q": "Mehnat gigiyenasi tekshirishlarining to'rtta asosiy turi qaysilar?",
+      "c": "Sanitar-gigiyenik, fiziologik, eksperimental va statistik",
+      "w": [
+        "Sanitar-gigiyenik, laborator, fiziologik va statistik",
+        "Laborator, eksperimental, ogohlantiruvchi va joriy",
+        "Ogohlantiruvchi, joriy, fiziologik va statistik"
+      ],
+      "x": "«Tekshirishlar turkumini aytganda to'rtta asosiy tur nazarda tutiladi: sanitar-gigiyenik, fiziologik, eksperimental va statistik»"
+    },
+    {
+      "q": "Sanitar-gigiyenik usul nimaga asoslanadi?",
+      "c": "Nazorat qilinayotgan obyektning sanitariya holatini yozib borish va baholashga",
+      "w": [
+        "Omillar miqdorini laboratoriya va asboblar yordamida aniqlashga",
+        "Aholining yashash va xo'jalik sanitariya sharoitini demografiya ma'lumotlari bo'yicha o'rganishga",
+        "Ish va dam olishning oqilona rejimini belgilashga"
+      ],
+      "x": "«Bu usul nazorat qilinayotgan obyektning sanitariya holatini yozib borishga va uni baholashga asoslanadi»"
+    },
+    {
+      "q": "Laborator usul sanitar-gigiyenik tekshiruvda qanday rol o'ynaydi?",
+      "c": "Tekshirishning o'lchov qismini beradi",
+      "w": [
+        "Tekshirishdan ajralgan mustaqil usul bo'ladi",
+        "Aholi darajasidagi natijani isbotlaydi",
+        "Ish va dam olishning oqilona rejimini belgilaydi"
+      ],
+      "x": "«Laborator usul tekshirishning o'lchov qismini beradi»"
+    },
+    {
+      "q": "Fiziologik tekshirishlarning maqsadi nima?",
+      "c": "Mehnat jarayonining odam holatiga va ish qobiliyatiga ta'sirini o'rganish",
+      "w": [
+        "Yangi kimyoviy moddalarning zaharlilik xususiyatlarini o'rganish",
+        "Shamollatish, isitish va yoritish qurilmalarining samaradorligini baholash",
+        "Texnologik jarayonni, xomashyoni va uskunalarni o'rganish"
+      ],
+      "x": "«Fiziologik tekshirishlarning maqsadi mehnat jarayonining odam holatiga va ish qobiliyatiga ta'sirini o'rganishdir»"
+    },
+    {
+      "q": "Eksperimental usul ayniqsa nimani o'rganishda kerak bo'ladi?",
+      "c": "Kimyoviy zaharlarni",
+      "w": [
+        "Fizik omillarni",
+        "Kasallanish dinamikasini",
+        "Ish og'irligini"
+      ],
+      "x": "«Eksperimental usul ayniqsa kimyoviy zaharlarni o'rganishda kerak bo'ladi»"
+    },
+    {
+      "q": "Statistik usul mehnat gigiyenasida nimani aniqlashda ishlatiladi?",
+      "c": "Kasallanish darajasi va dinamikasini korxona, sex yoki ishchilar guruhlari bo'yicha",
+      "w": [
+        "Havodagi zararli aralashmalar miqdorini sex va ish joyi bo'yicha",
+        "Yangi moddalarning ruxsat etilgan konsentratsiyasini ish kuni davomiyligi bo'yicha",
+        "Ish qobiliyatining pasayishini yuqori harorat sharoitida og'ir ish bo'yicha"
+      ],
+      "x": "«Mehnat gigiyenasida bu usul umumiy va kasbiy kasallanishni o'rganishda, kasallanish darajasi va dinamikasini korxona, sex yoki ishchilar guruhlari bo'yicha aniqlashda ishlatiladi»"
+    },
+    {
+      "q": "Ogohlantiruvchi sanitariya nazorati qaysi obyektlar ustidan olib boriladi?",
+      "c": "Qurilayotgan, kengaytirilayotgan va qurilgan obyektlar ustidan",
+      "w": [
+        "Ishlab turgan obyektlar ustidan olib boriladigan nazorat",
+        "Sanitar rejali kontrol ustidan olib boriladigan nazorat",
+        "Mehnat sharoitlari sinfi ustidan olib boriladigan nazorat"
+      ],
+      "x": "«Ogohlantiruvchi sanitariya nazorati qurilayotgan, kengaytirilayotgan va qurilgan ishlab chiqarish obyektlari hamda yangi texnologik jarayonlar, texnika, apparatura va kimyoviy moddalarni qo'llash ustidan olib boriladi»"
+    },
+    {
+      "q": "Joriy sanitariya nazorati nima?",
+      "c": "Ishlab turgan obyektlar ustidan sanitar norma va qonunlarga amal qilish nazorati",
+      "w": [
+        "Qurilayotgan va kengaytirilayotgan obyektlar ustidan olib boriladigan nazorat",
+        "Yangi kimyoviy moddalarni qo'llash ustidan olib boriladigan nazorat",
+        "Tekshiruv natijalarini dalolatnoma ko'rinishida rasmiylashtirish tartibi"
+      ],
+      "x": "«Joriy sanitariya nazorati esa ishlab turgan obyektlar ustidan sanitar norma va qonunlarga amal qilish nazorati bo'lib»"
+    },
+    {
+      "q": "Tekshirishda baho qachon chiqadi?",
+      "c": "O'lchangan miqdor me'yor bilan taqqoslangandan keyin",
+      "w": [
+        "O'lchov natijasi laboratoriyada olingandan keyin",
+        "Tekshiruv dalolatnomasi tuzilgandan keyin",
+        "Sinovli tekshiruv o'tkazilgandan keyin"
+      ],
+      "x": "«o'lchov o'zi baho emas, baho me'yor bilan taqqoslangandan keyin chiqadi»"
+    },
+    {
+      "q": "Mukammal tekshiruvda natijalar qanday hujjatlar bilan rasmiylashtiriladi?",
+      "c": "Qaydnoma, barcha omillarni tekshirish protokollari va reja-topshiriq",
+      "w": [
+        "Dalolatnoma, sanitariya qoidalari buzilganligi to'g'risida protokol va ruxsat bermaslik haqidagi qaror",
+        "Dalolatnoma, jarima solish haqidagi qaror va to'xtatish haqidagi qaror",
+        "Qaydnoma, sanitariya qoidalari buzilganligi to'g'risida protokol va jarima solish haqidagi qaror"
+      ],
+      "x": "«Mukammal tekshiruvda esa natijalar qaydnoma, barcha omillarni tekshirish protokollari va reja-topshiriq bilan rasmiylashtiriladi»"
+    }
+  ],
+  "059": [
+    {
+      "q": "Zararli va xavfli omillar ta'siriga duchor bo'ladigan xodimlar uchun qisqartirilgan ish vaqti haftasiga qancha?",
+      "c": "Haftasiga o'ttiz olti soatdan oshmaydi",
+      "w": [
+        "Haftasiga o'ttiz soatdan oshmaydi",
+        "Haftasiga yigirma to'rt soatdan oshmaydi",
+        "Haftasiga bir yuz yigirma soatdan oshmaydi"
+      ],
+      "x": "«haftasiga o'ttiz olti soatdan oshmaydigan qisqartirilgan ish vaqti belgilanadi»"
+    },
+    {
+      "q": "Noqulay sharoitda ishlovchilarni ish vaqtidan tashqari ishga jalb etish qanday cheklangan?",
+      "c": "Kuniga ikki soatdan va yiliga bir yuz yigirma soatdan oshmasligi kerak",
+      "w": [
+        "Kuniga to'rt soatdan va yiliga o'ttiz olti soatdan oshmasligi kerak",
+        "Kuniga ikki soatdan va yiliga o'ttiz soatdan oshmasligi kerak",
+        "Haftasiga ikki soatdan va yiliga yigirma to'rt soatdan oshmasligi kerak"
+      ],
+      "x": "«bunday ish kuniga ikki soatdan va yiliga bir yuz yigirma soatdan oshmasligi kerak»"
+    },
+    {
+      "q": "O'ta zararli va o'ta xavfli sharoitda ishlovchilar uchun qanday qoida amal qiladi?",
+      "c": "Ish vaqtidan tashqari ishga jalb etish taqiqlanadi, jamlab hisobga olish ham mumkin emas",
+      "w": [
+        "Ish vaqtidan tashqari ishga kuniga ikki soatgacha va yiliga yuz yigirma soatgacha jalb etish mumkin",
+        "Ish vaqtini jamlab hisobga olish majburiy tarzda qo'llaniladi va haq oshiriladi",
+        "Ish haqi to'rt foizdan kam bo'lmagan miqdorda oshiriladi va ta'til beriladi"
+      ],
+      "x": "«bunday xodimlarni ish vaqtidan tashqari ishga jalb etish taqiqlanadi, ish vaqtini jamlab hisobga olishni qo'llashga ham yo'l qo'yilmaydi»"
+    },
+    {
+      "q": "Zararli sharoitdagi ish haqini oshirishning eng kam miqdori qancha?",
+      "c": "Tarif stavkasining to'rt foizi",
+      "w": [
+        "Tarif stavkasining ikki foizi",
+        "Tarif stavkasining olti foizi",
+        "Tarif stavkasining o'ttiz foizi"
+      ],
+      "x": "«Oshirishning eng kam miqdori normal sharoitda ishlarning tarif stavkasining (maoshning) to'rt foizini tashkil etadi»"
+    },
+    {
+      "q": "Ish haqini oshirishning aniq miqdori kim tomonidan belgilanadi?",
+      "c": "Ish beruvchi tomonidan kasaba uyushmasi qo'mitasi bilan kelishilgan holda",
+      "w": [
+        "Sog'liqni saqlash vazirligi tomonidan jamoa shartnomasidan mustaqil holda",
+        "Davlat ekspertlari tomonidan rahbarlardan tushuntirish so'rab",
+        "Xodimning o'zi tomonidan ish beruvchi bilan kelishilgan holda"
+      ],
+      "x": "«Oshirishning aniq miqdori ish beruvchi tomonidan kasaba uyushmasi qo'mitasi bilan kelishilgan holda belgilanadi»"
+    },
+    {
+      "q": "Attestatsiya nima?",
+      "c": "Mehnat sharoitlarining normativ talabga mosligini baholash va zararli omilni aniqlash tadbirlari",
+      "w": [
+        "Xodimlarning dastlabki va davriy majburiy tibbiy ko'rikdan o'tishini tashkil etish tartibi",
+        "Kafolatlar va kompensatsiyalar berilishi ustidan davlat nazorati va tekshiruvi tartibi",
+        "Qo'shimcha ta'til huquqini beradigan ishlar, kasblar va lavozimlar ro'yxatini belgilash tartibi"
+      ],
+      "x": "«Attestatsiya mehnat sharoitlarining, mehnat og'irligi va tig'izligining hamda jarohatlanish xavfining normativ talabga mosligini baholash va zararli yoki xavfli omilni aniqlashga qaratilgan tadbirlar majmuidir»"
+    },
+    {
+      "q": "Qo'shimcha ta'til huquqini beradigan ish stajiga qaysi vaqt kiritiladi?",
+      "c": "Zararli va xavfli sharoitda haqiqatda ishlangan vaqt",
+      "w": [
+        "Oddiy sharoitda ishlangan butun vaqt va ta'til davri",
+        "Yilning oddiy sharoitda ishlangan qismi va ta'til vaqti",
+        "Tibbiy ko'rik o'tkazilgan vaqt va ish haqi saqlangan davr"
+      ],
+      "x": "«Qo'shimcha ta'til huquqini beradigan ish stajiga faqat zararli va xavfli sharoitda haqiqatda ishlangan vaqt kiritiladi»"
+    },
+    {
+      "q": "Noqulay sharoitdagi ishlarda majburiy tibbiy ko'rik ro'yxati va tartibini kim belgilaydi?",
+      "c": "Sog'liqni saqlash vazirligi",
+      "w": [
+        "Ish beruvchi",
+        "Kasaba uyushmasi qo'mitasi",
+        "Mehnatni muhofaza qilish sohasidagi vakolatli davlat organi"
+      ],
+      "x": "«Ko'rik o'tkaziladigan ishlar ro'yxati va ko'rik tartibini Sog'liqni saqlash vazirligi belgilaydi»"
+    },
+    {
+      "q": "Kafolatlarning eng past darajasi qayerda belgilanadi?",
+      "c": "Qonunchilikda",
+      "w": [
+        "Jamoa shartnomasida",
+        "Ish beruvchining ichki hujjatlarida",
+        "Jamoa kelishuvlarida"
+      ],
+      "x": "«Kafolatlarning eng past darajasi qonunchilikda belgilanadi»"
+    },
+    {
+      "q": "Mehnat sharoitlarining davlat ekspertizasi nimani baholash maqsadida o'tkaziladi?",
+      "c": "Attestatsiya o'tkazish sifatini va kompensatsiya berilishining to'g'riligini",
+      "w": [
+        "Xodimlarning dastlabki va davriy tibbiy ko'rik natijalarini",
+        "Qisqartirilgan ish vaqtining davomiyligi va tartibini",
+        "Ish haqiga qo'shimcha miqdori va ta'til davomiyligini"
+      ],
+      "x": "«Davlat ekspertizasi ish o'rinlari attestatsiyasini o'tkazish sifatini, xodimlarga zararli va xavfli sharoitda ishlagani uchun kafolat va kompensatsiya berilishining to'g'riligini hamda xodimlarning haqiqiy mehnat sharoitlarini baholash maqsadida amalga oshiriladi»"
+    }
+  ],
+  "060": [
+    {
+      "q": "Mehnat gigiyenasi shifokori qaysi uch guruh ish bilan shug'ullanadi?",
+      "c": "Tashkiliy-uslubiy ishlar, ogohlantiruvchi va joriy sanitariya nazorati",
+      "w": [
+        "Tashkiliy-uslubiy ishlar, laborator tekshirish va statistik hisobot yuritish",
+        "Ogohlantiruvchi nazorat, fiziologik tekshirish va tajriba o'tkazish ishlari",
+        "Rejalashtirish, malaka oshirish va joriy sanitariya nazorati ishlari"
+      ],
+      "x": "«Mehnat gigiyenasi shifokori faoliyati davomida uch guruh ish bilan shug'ullanadi: tashkiliy-uslubiy ishlar, ogohlantiruvchi sanitariya nazorati va joriy sanitariya nazorati»"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri tashkiliy-uslubiy ishlarga kiradi?",
+      "c": "Sanitariya laboratoriyasi ishini boshqarish",
+      "w": [
+        "Ishlab turgan korxonada shovqinni o'lchash",
+        "Yangi qurilayotgan sexni ko'rib chiqish va baholash",
+        "Ko'rsatma bajarilishini obyektda tekshirish"
+      ],
+      "x": "«o'z faoliyatini tahlil qilishni, sanitariya laboratoriyasi ishini boshqarish va nazorat qilishni»"
+    },
+    {
+      "q": "Yangi qurilayotgan sexni ko'rib chiqish shifokor ishining qaysi guruhiga tegishli?",
+      "c": "Ogohlantiruvchi sanitariya nazoratiga",
+      "w": [
+        "Joriy sanitariya nazoratiga",
+        "Tashkiliy-uslubiy ishlarga",
+        "Hisobot va statistik ishlarga"
+      ],
+      "x": "«Masalan, yangi qurilayotgan sexni ko'rib chiqish ogohlantiruvchi nazoratga, ishlab turgan korxonadagi shovqinni o'lchash joriy nazoratga, yillik reja tuzish esa tashkiliy-uslubiy ishlarga tegishli»"
+    },
+    {
+      "q": "Davlat sanitariya nazorati o'tkaziladigan obyektlar ro'yxati qachon qayta tuziladi va tasdiqlanadi?",
+      "c": "Har yili noyabr oyida",
+      "w": [
+        "Har yili yillik reja tuzilgandan keyin",
+        "Har yarim yil oxirida",
+        "Har yili yanvar oyida"
+      ],
+      "x": "«davlat sanitariya nazorati o'tkaziladigan obyektlar ro'yxati esa har yili noyabr oyida qayta tuziladi va tasdiqlanadi»"
+    },
+    {
+      "q": "Hududda qancha ishlab chiqarish obyekti borligi qayerdan olinadi?",
+      "c": "Hokimiyatning ishlab chiqarish bo'limidan",
+      "w": [
+        "Tarmoq sanitariya markazlaridan",
+        "Hududiy markazning mehnat gigiyenasi bo'linmasidan",
+        "Sanitariya laboratoriyasidan"
+      ],
+      "x": "«Hududda qancha ishlab chiqarish obyekti borligi hokimiyatning ishlab chiqarish bo'limidan olinadi»"
+    },
+    {
+      "q": "Tashkiliy-uslubiy ishlarni olib borishda shifokorning asosiy maqsadlari qaysilar?",
+      "c": "Optimal ish sharoitini yaratish, kasallanishni kamaytirish va ish bajarish qobiliyatini oshirish",
+      "w": [
+        "Obyektlarda o'lchov o'tkazish, ko'rsatmalar bajarilishini tekshirish va protokol tuzish",
+        "Obyektlar ro'yxatini tuzish, hokimiyatdan ma'lumot olish va shtatlarni rejalashtirish",
+        "Yangi sexlarni qabul qilish, tibbiy ko'rik o'tkazish va laboratoriya hayvonlarida tajriba qilish"
+      ],
+      "x": "«Tashkiliy-uslubiy ishlarni olib borishda shifokorning asosiy maqsadi uchta: optimal ish sharoitini yaratish, umumiy va kasb bilan bog'liq kasallanishni kamaytirish va ish bajarish qobiliyatini oshirish»"
+    },
+    {
+      "q": "Quyidagi ishlardan qaysi biri tashkiliy-uslubiy hisoblanmaydi?",
+      "c": "Obyektda o'lchov o'tkazish yoki ko'rsatma ijrosini tekshirish",
+      "w": [
+        "Rejalashtirish va faoliyatni tahlil qilish",
+        "Hisobot yozish va statistik ma'lumotlarni umumlashtirish",
+        "Dalolatnoma tuzish va hujjatlashtirish"
+      ],
+      "x": "«Tashkiliy-uslubiy ish sifatida rejalashtirish, hisobot yozish va dalolatnoma tuzish hisoblanadi, ya'ni obyektda o'lchov o'tkazish yoki ko'rsatma bajarilishini tekshirish emas»"
+    },
+    {
+      "q": "Mehnat gigiyenasi bo'linmasi qaysi hisobotlarni yuritadi?",
+      "c": "Kasb kasalliklari va zaharli ximikatlar bo'yicha hisobotni",
+      "w": [
+        "Sanitariya laboratoriyasi ishi bo'yicha hisobotni",
+        "Tarmoq sanitariya markazlari bo'yicha hisobotni",
+        "Ishlab chiqarish obyektlari ro'yxati bo'yicha hisobotni"
+      ],
+      "x": "«Shuningdek, kasb kasalliklari va kasbiy faoliyatga bog'liq kasalliklar hisobotini, qishloq xo'jaligida ishlatiladigan zaharli ximikatlar bo'yicha hisobotni yuritadi»"
+    },
+    {
+      "q": "Tajriba usulida nima aniqlanadi?",
+      "c": "Kimyoviy zaharli moddalar darajasi va ruxsat etiladigan miqdorlari",
+      "w": [
+        "Organ va tizimlarning funksional holatidagi o'zgarishlar",
+        "Ish og'irligi va tig'izligi darajasi",
+        "Umumiy va kasb kasalliklari bo'yicha ma'lumot"
+      ],
+      "x": "«Tajriba usulida kimyoviy zaharli moddalar darajasi laboratoriya hayvonlarida tajriba o'tkazib aniqlanadi va ruxsat etiladigan miqdorlar belgilanadi»"
+    },
+    {
+      "q": "Nazorat bilan shug'ullanayotgan xodimlarning malakasini oshirish qaysi ishlarni o'z ichiga oladi?",
+      "c": "Yangi qonunchilik hujjatlari bilan tanishtirish va seminarlar tashkil qilish",
+      "w": [
+        "Obyektlar ro'yxatini tuzish va hokimiyatdan ma'lumot olish ishlari",
+        "Statistik ma'lumotlarni to'plash va yuqori turuvchi xizmatga taqdim etish",
+        "Laboratoriya faoliyatini boshqarish va tarmoq markazlari bilan aloqa"
+      ],
+      "x": "«ularni davlat sanitariya nazorati bo'yicha yangi qonunchilik hujjatlari hamda standartlashtirish idoralarining yangi uslubiy hujjatlari bilan tanishtirish, ilmiy-ishlab chiqarish seminarlarini tashkil qilish»"
+    }
+  ]
+}

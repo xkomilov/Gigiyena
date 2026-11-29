@@ -1,0 +1,512 @@
+{
+  "126": [
+    {
+      "q": "Mikrobiologik tahlil uchun sinamalar qanday usulda olinadi?",
+      "c": "aseptik usulda, ya'ni atrof muhitdan mikroblar tushishini istisno qiladigan tarzda",
+      "w": [
+        "nuqtaviy usulda, ya'ni mahsulotning turli joyi va chuqurligidan olinadigan tarzda",
+        "flambirlash usulida, ya'ni asboblar spirtga botirilib alanga ustida kuydiriladigan tarzda",
+        "izotermik usulda, ya'ni muzlagan holda saqlashni ta'minlaydigan tarzda"
+      ],
+      "x": "«Mikrobiologik tahlil uchun sinamalar aseptik usulda, ya'ni mahsulotga atrof muhitdan mikroblar tushishini istisno qiladigan tarzda olinishi shart»"
+    },
+    {
+      "q": "Sinama bilan tegib turadigan idish avtoklavda qanday sterillanadi?",
+      "c": "to'yingan bug' bilan (121 ± 1) °C haroratda 30 daqiqa",
+      "w": [
+        "to'yingan bug' bilan 170–175 °C haroratda 60 daqiqa",
+        "to'yingan bug' bilan 180–185 °C haroratda 15 daqiqa",
+        "to'yingan bug' bilan 160–165 °C haroratda 120 daqiqa"
+      ],
+      "x": "«to'yingan bug' bilan avtoklavda (121 ± 1) °C haroratda 30 daqiqa»"
+    },
+    {
+      "q": "Qaysi tahlil uchun sinamalar boshqalaridan oldin olinadi?",
+      "c": "mikrobiologik tahlil uchun, fizik-kimyoviy va organoleptik tahlildan oldin",
+      "w": [
+        "fizik-kimyoviy tahlil uchun, mikrobiologik va organoleptik tahlildan oldin",
+        "organoleptik tahlil uchun, mikrobiologik va fizik-kimyoviy tahlildan oldin",
+        "sanitariya-kimyoviy tahlil uchun, bakteriologik tekshiruvdan oldin"
+      ],
+      "x": "«Mikrobiologik tahlil uchun sinamalar fizik-kimyoviy va organoleptik tahlil uchun sinama olishdan oldin olinadi»"
+    },
+    {
+      "q": "Dastlabki ko'zdan kechirishda shubhali mahsulot qanday mahsulot hisoblanadi?",
+      "c": "mikrob tufayli ham, kimyoviy va biokimyoviy reaksiyalardan ham kelib chiqishi mumkin bo'lgan og'ish topilgan",
+      "w": [
+        "bombaj, bijg'ish, mog'orlash, chirish kabi aniq nuqsonlar topilgan",
+        "tashqi ko'rinishi me'yorda, mikroorganizmlar rivojlanishidan darak beradigan o'zgarish topilmagan",
+        "o'ramdagi massasi sinama massasidan ortiq bo'lgan"
+      ],
+      "x": "«Ikkinchisi — shubhali mahsulotlar: bunda mikrob tufayli buzilishdan ham, kimyoviy va biokimyoviy reaksiyalardan ham kelib chiqishi mumkin bo'lgan bir yoki bir nechta og'ish topiladi»"
+    },
+    {
+      "q": "Iste'mol idishidagi mahsulot massasi sinama massasiga teng bo'lsa, sinama qanday olinadi?",
+      "c": "uning butun tarkibi olinadi",
+      "w": [
+        "mahsulot idishdagi bir necha birlikdan tuziladi",
+        "mahsulotning turli chuqurligidan nuqtaviy olinadi",
+        "mahsulot aralashtirilib, uch qatlamdan olinadi"
+      ],
+      "x": "«Iste'mol idishidagi mahsulot massasi sinama massasiga teng bo'lsa, uning butun tarkibi olinadi»"
+    },
+    {
+      "q": "Hajmi 1000 sm³ dan katta idishdagi suyuq mahsulotdan sinama qanday olinadi?",
+      "c": "mahsulotning kamida uch qatlamidan, turli chuqurlikdan",
+      "w": [
+        "pipetka yoki metall cho'mich bilan, aralashtirmasdan",
+        "jo'mrakni yuvib, 1–10 sm³ suyuqlik oqizib yuborib",
+        "mikser yoki cho'mich bilan yaxshilab aralashtirib"
+      ],
+      "x": "«Hajmi 1000 sm³ dan katta idishdan sinama mahsulotning kamida uch qatlamidan, turli chuqurlikdan olinadi»"
+    },
+    {
+      "q": "Jo'mrakli rezervuardan sinama olishda jo'mrak qanday tayyorlanadi?",
+      "c": "yuviladi, spirtga namlangan paxta bilan artiladi va alangada kuydiriladi",
+      "w": [
+        "etil spirtiga botirilib, so'ngra alanga ustida kuydiriladi (flambirlanadi)",
+        "to'yingan bug' bilan avtoklavda 30 daqiqa sterillanadi",
+        "metall folgaga o'ralib, polietilen paketga solib qo'yiladi"
+      ],
+      "x": "«jo'mrak avval yuviladi, etil spirtiga namlangan paxta bilan artiladi va alangada kuydiriladi»"
+    },
+    {
+      "q": "Muzlatilgan mahsulot sinamalari tashilganda harorat qancha bo'lishi kerak?",
+      "c": "minus 15 °C dan oshmasligi kerak",
+      "w": [
+        "5 °C dan oshmasligi kerak",
+        "121 °C dan oshmasligi kerak",
+        "180 °C dan oshmasligi kerak"
+      ],
+      "x": "«harorat minus 15 °C dan oshmasligi kerak»"
+    },
+    {
+      "q": "Tez buziladigan mahsulot sinamalari qanday sharoitda tashiladi?",
+      "c": "5 °C haroratda 6 soatdan ko'p bo'lmagan muddat",
+      "w": [
+        "minus 15 °C haroratda 6 soatdan ko'p bo'lmagan muddat",
+        "121 °C haroratda 30 daqiqadan ko'p bo'lmagan muddat",
+        "5 °C haroratda 60 daqiqadan ko'p bo'lmagan muddat"
+      ],
+      "x": "«Tez buziladigan mahsulot sinamalari 5 °C haroratda 6 soatdan ko'p bo'lmagan muddat tashiladi»"
+    },
+    {
+      "q": "Tuz, shakar kabi mahsulotlar namunalari qaysi tekshiruvga yuborilmaydi?",
+      "c": "bakteriologik tekshiruvga",
+      "w": [
+        "sanitariya-kimyoviy tekshiruvga",
+        "patologoanatomik tekshiruvga",
+        "gemokulturaga tekshiruvga"
+      ],
+      "x": "«mikroblar o'sishiga qulay sharoit bo'lmagan mahsulotlar (tuz, shakar va boshqalar) namunalari bakteriologik tekshiruvga yuborilmaydi»"
+    }
+  ],
+  "127": [
+    {
+      "q": "Sanitariya tekshiruvining natijalari nima bilan rasmiylashtiriladi?",
+      "c": "tahlillar ilova qilingan dalolatnoma",
+      "w": [
+        "ro'yxatga olish daftari to'ldirilgan savolnoma",
+        "tekshiruv dasturi nusxasi",
+        "obyekt rahbariga topshirilgan tilxat"
+      ],
+      "x": "«uning natijalari laboratoriya-instrumental tahlillar ilova qilingan dalolatnoma bilan rasmiylashtiriladi»"
+    },
+    {
+      "q": "Tadbirkorlik subyektlarida tekshiruvlar qanday ikki tartibda o'tkaziladi?",
+      "c": "vakolatli organni xabardor etish va u bilan kelishilgan tartibda",
+      "w": [
+        "rejali va rejadan tashqari tekshiruv tartibida",
+        "savolnoma va dalolatnoma bo'yicha tekshiruv tartibida",
+        "tilxat olish va ro'yxatga olish tartibida"
+      ],
+      "x": "«tekshiruvlarni elektron ro'yxatga olishning yagona tizimida ro'yxatdan o'tkazish orqali vakolatli organni xabardor etish tartibida va vakolatli organ bilan kelishilgan tartibda»"
+    },
+    {
+      "q": "Rejadan tashqari tekshiruv qanday asosda o'tkaziladi?",
+      "c": "sanitariya qonunchiligi buzilishi haqidagi murojaatlar asosida",
+      "w": [
+        "tekshiruv haqida 10 ish kuni oldin xabardor qilinganda",
+        "tekshiruvni ro'yxatga olish daftariga yozish asosida",
+        "boshqarma tasdiqlagan reja-jadval asosida"
+      ],
+      "x": "«Rejadan tashqari tekshiruv sanitariya qonunchiligi buzilishi haqidagi murojaatlar asosida»"
+    },
+    {
+      "q": "Tadbirkorlik subyektini tekshirish haqida necha ish kuni oldin xabardor qilingan bo'lishi kerak?",
+      "c": "10 ish kuni oldin",
+      "w": [
+        "1 ish kuni oldin",
+        "2 ish kuni oldin",
+        "1 yil oldin"
+      ],
+      "x": "«tekshiruv haqida 10 ish kuni oldin xabardor qilingan bo'lishi kerak»"
+    },
+    {
+      "q": "Qaysi kun tekshiruv boshlangan kun hisoblanadi?",
+      "c": "nusxasi obyekt rahbariga topshirilgan kun",
+      "w": [
+        "dalolatnoma obyekt rahbari tomonidan imzolangan kun",
+        "tekshiruv dasturi tasdiqlangan kun",
+        "ro'yxatga olish daftariga yozuv kiritilgan kun"
+      ],
+      "x": "«Hujjatlar nusxasi obyekt rahbariga tilxat olingan holda topshirilgan kun tekshiruv boshlangan kun hisoblanadi»"
+    },
+    {
+      "q": "Dalolatnomaning nusxalarini kimlar imzolaydi?",
+      "c": "tekshiruvni o'tkazayotgan mas'ul mutaxassis va obyekt rahbari",
+      "w": [
+        "bo'lim boshlig'i va vakolatli organ mansabdor shaxsi",
+        "laboratoriya mudiri va sanitariya-gigiyena bo'limi",
+        "obyekt rahbari va yuqori turuvchi organ"
+      ],
+      "x": "«Uning nusxalarini tekshiruvni o'tkazayotgan mas'ul mutaxassis va obyekt rahbari imzolaydi»"
+    },
+    {
+      "q": "Dalolatnoma qachongacha rasmiylashtirilishi shart?",
+      "c": "tahlil natijalari olingach, tekshiruv muddatining oxirgi kunidan kechiktirilmay",
+      "w": [
+        "tekshiruv tugagan kunning ertasiga, bir kun ichida",
+        "obyekt rahbari imzolagan zahoti, bir ish kuni ichida",
+        "to'xtatilgan oydan keyingi oyning oxirgi kunidan kechiktirilmay"
+      ],
+      "x": "«Dalolatnoma tahlil natijalari olingach, tekshiruv muddatining oxirgi kunidan kechiktirilmay rasmiylashtirilishi shart»"
+    },
+    {
+      "q": "Sariq belgi berilgan obyektga nisbatan nima qilinadi?",
+      "c": "kamchiliklarni bartaraf etish takliflari beriladi va tekshiruvlar davriyligi ikki baravarga uzaytiriladi",
+      "w": [
+        "faoliyatini tekshirishga yo'l qo'yilmaydi va chora qo'llanilmaydi",
+        "rahbariga nisbatan ma'muriy bayonnoma rasmiylashtiriladi va masala sudga o'tkaziladi",
+        "faoliyati vaqtincha to'xtatiladi va ro'yxatga olish daftari to'ldiriladi"
+      ],
+      "x": "«kamchiliklarni bartaraf etish bo'yicha takliflar beriladi, ro'yxatdan o'tkazish orqali xabardor etish tartibida o'tkaziladigan tekshiruvlar davriyligi ikki baravarga uzaytiriladi»"
+    },
+    {
+      "q": "Qaysi ball olgan obyektga «yashil» belgi beriladi?",
+      "c": "110 va undan yuqori ball",
+      "w": [
+        "76–109 ball",
+        "75 balldan kam ball",
+        "110 balldan kam ball"
+      ],
+      "x": "«110 va undan yuqori ball olgan obyektga»"
+    },
+    {
+      "q": "Qizil belgi berilgan obyektda qayta tekshiruvda belgi o'zgarmasa nima qilinadi?",
+      "c": "faoliyatni vaqtincha to'xtatish haqida qaror chiqariladi va masala sudga o'tkaziladi",
+      "w": [
+        "ma'muriy bayonnoma to'ldirilib, tekshiruv davriyligi ikki baravarga uzaytiriladi",
+        "tekshiruvga yo'l qo'yilmaydi va hech qanday chora qo'llanilmaydi",
+        "belgi 1 yilga yashil belgiga almashtiriladi"
+      ],
+      "x": "«qayta tekshiruvda belgi o'zgarmasa, faoliyatni vaqtincha to'xtatish haqida qaror chiqariladi va masala sudga o'tkaziladi»"
+    }
+  ],
+  "128": [
+    {
+      "q": "Zararli odatlar deb nimaga aytiladi?",
+      "c": "salomatlikka putur yetkazadigan, gigiyena qoidalarini buzish bilan bog'liq odatlarga",
+      "w": [
+        "asab tizimi inert turdagi o'quvchilarda paydo bo'ladigan refleks odatlarga",
+        "kattalardek ko'rinish istagidan paydo bo'ladigan odatlarga",
+        "sog'lom turmush tarzi ko'nikmalarini mustahkamlaydigan odatlarga"
+      ],
+      "x": "«Zararli odatlar salomatlikka putur yetkazadigan, gigiyena qoidalarini buzish bilan bog'liq odatlardir»"
+    },
+    {
+      "q": "Yoshlarni chekishga undaydigan asosiy sabab nima?",
+      "c": "kattalardek ko'rinish istagi",
+      "w": [
+        "nikotinning asab tizimini qo'zg'atishi",
+        "tamaki tutunidagi benzpirenning ta'siri",
+        "organizmning zaharga javoban himoya reaksiyasi"
+      ],
+      "x": "«Yoshlarni chekishga undaydigan asosiy sabab kattalardek ko'rinish»"
+    },
+    {
+      "q": "Nikotin qanday modda?",
+      "c": "odamni chekishga o'rgatib qo'yadigan kuchli zahar",
+      "w": [
+        "xavfli o'sma paydo bo'lishiga olib keladigan modda",
+        "miya po'stlog'ining tormozlovchi faoliyatini susaytiradigan zahar",
+        "o'rganilgan 30 tadan ko'p birikmadan biri"
+      ],
+      "x": "«Nikotin odamni chekishga o'rgatib qo'yadigan kuchli zahar»"
+    },
+    {
+      "q": "Birinchi marta chekib ko'rgan odamning boshi aylanib, yo'tal tutishi nimani bildiradi?",
+      "c": "organizmning zaharga javoban himoya reaksiyasini",
+      "w": [
+        "nikotinning asab tizimini qo'zg'atishi natijasida charchoq yozilishini",
+        "miya tomirlarining torayishi tufayli xotira pasayishini",
+        "alkogolning miya po'stlog'ini tormozlashini"
+      ],
+      "x": "«Birinchi marta chekib ko'rgan odamning boshi aylanib, ko'ngli behuzur bo'lishi va yo'tal tutishi organizmning zaharga javoban ko'rsatgan himoya reaksiyasidir»"
+    },
+    {
+      "q": "Chekish nega charchoqni yozgandek tuyuladi?",
+      "c": "nikotin avval asab tizimini qo'zg'atadi, keyin asab tizimi faoliyati susayadi",
+      "w": [
+        "alkogol miya po'stlog'ining tormozlovchi faoliyatini susaytiradi",
+        "miya tomirlari kengayib, miyaga qon ko'proq keladi",
+        "organizm zaharga o'rganib, himoya reaksiyasi kuchayadi"
+      ],
+      "x": "«Nikotin avval asab tizimini qo'zg'atgani uchun chekish charchoqni yozgandek tuyuladi, bu soxta tasavvur: qo'zg'alishdan keyin asab tizimi faoliyati tez susayib, ko'plab a'zolar faoliyati bo'shashadi»"
+    },
+    {
+      "q": "Alkogol birinchi galda qaysi tizimni zaharlaydi?",
+      "c": "birinchi galda asab tizimini",
+      "w": [
+        "me'da-ichak yo'lini birinchi galda",
+        "yurak-qon tomir tizimini",
+        "endokrin bezlar faoliyatini"
+      ],
+      "x": "«Alkogol odamning butun vujudiga zaharli ta'sir ko'rsatadi, birinchi galda asab tizimini zaharlaydi»"
+    },
+    {
+      "q": "O'smir yoshi qancha kichik bo'lsa, alkogolning ta'siri nima uchun shuncha kuchli bo'ladi?",
+      "c": "o'sib kelayotgan organizmdagi murakkab o'zgarishlar 17–19 yoshda tugaydi",
+      "w": [
+        "alkogol miya po'stlog'ining tormozlovchi faoliyatini susaytiradi",
+        "nikotin miya tomirlarini toraytirib, qon bosimini oshiradi",
+        "kattalarning chekishi o'quvchilar ongini zaharlab, namunani yo'qotadi"
+      ],
+      "x": "«O'smir yoshi qancha kichik bo'lsa, alkogolning halokatli ta'siri shuncha kuchli, chunki o'sib kelayotgan organizmdagi eng murakkab o'zgarishlar bir necha yil ichida bo'lib, 17–19 yoshda tugaydi»"
+    },
+    {
+      "q": "Ko'zni pirpiratish, tirnoq kemirish kabi odatlar qanday paydo bo'ladi?",
+      "c": "inert asab tizimli o'quvchilarda mustahkamlanib qolgan refleks tarzida",
+      "w": [
+        "alkogolning organizmga ta'siri haqidagi soxta tushunchalar tarzida",
+        "chekishga majbur qiladigan arzimas vajlarga ishonish tarzida",
+        "kattalardek ko'rinish va modadan orqada qolmaslik istagi tarzida"
+      ],
+      "x": "«Ular aksari asab tizimi inert turdagi o'quvchilarda tasodifan mustahkamlanib qolgan refleks tarzida paydo bo'ladi»"
+    },
+    {
+      "q": "Ko'zni pirpiratish kabi odatlar bo'lganda nima qilish to'g'riroq?",
+      "c": "shifokorga murojaat qilish",
+      "w": [
+        "intizom choralarini ko'rish",
+        "o'smirni taqiqlash yoki baqirish",
+        "o'smirga jazo berish"
+      ],
+      "x": "«Intizom choralarini ko'rish yaramaydi, chunki o'rniga boshqasi paydo bo'lishi mumkin, shifokorga murojaat qilish to'g'riroq»"
+    },
+    {
+      "q": "Birlamchi profilaktikaning yetakchi elementlari qaysilar?",
+      "c": "fizkultura va sportni targ'ib qilish, sog'lom turmush tarzi ko'nikmalarini mustahkamlash",
+      "w": [
+        "ko'rgazmali targ'ibot vositalari va botanika kursidagi tamaki haqidagi darslar",
+        "chekayotgan o'smirni taqiqlash, baqirish yoki jazo berish",
+        "bitiruvchilarga alkogolning zurriyodga ta'siri haqida ma'lumot berish"
+      ],
+      "x": "«Fizkultura va sportni targ'ib qilish, sog'lom turmush tarzi ko'nikmalarini mustahkamlash birlamchi profilaktikaning yetakchi elementlari hisoblanadi»"
+    }
+  ],
+  "129": [
+    {
+      "q": "Sanitariya maorifining maqsadi nima?",
+      "c": "aholining sanitariya madaniyatini oshirish va gigiyenaga oid bilimlarni berish",
+      "w": [
+        "uzoq umr ko'rish asoslarini tushuntirish va bemorlarni davolash",
+        "ko'rgazmali qurollar va plakatlar tayyorlash",
+        "bolalar infeksion kasalliklarini aniqlash va davolash"
+      ],
+      "x": "«Sanitariya maorifining maqsadi aholining sanitariya madaniyatini oshirish, salomatlikni mustahkamlashda muhim zamin bo'lgan gigiyenaga oid bilimlarni berish va madaniy axloqni shakllantirishdir»"
+    },
+    {
+      "q": "Ma'ruza rejasi nima?",
+      "c": "ma'ruzada ketma-ket yoritiladigan keng savollar ro'yxati",
+      "w": [
+        "lektor uchun esdalik ko'chirmalari, raqamlar va misollar",
+        "bayonni mavzuning mohiyatini ochishdan boshlash",
+        "kirish, asosiy qism va xulosadan iborat tuzilma"
+      ],
+      "x": "«Reja ma'ruzada ketma-ket yoritiladigan keng savollar ro'yxati»"
+    },
+    {
+      "q": "Tezislar nima?",
+      "c": "mavzudagi asosiy fikrlarning qisqacha bayoni",
+      "w": [
+        "tashviqot plakatida yoziladigan qisqa shior",
+        "tinglovchilar savollari yig'iladigan quticha",
+        "ko'rgazmali qurollarga izohlari bo'lgan reja"
+      ],
+      "x": "«Tezislar mavzudagi asosiy fikrlarning qisqacha bayoni»"
+    },
+    {
+      "q": "Konspekt nima?",
+      "c": "lektor uchun esdalik ko'chirmalari va misollari bo'lgan reja",
+      "w": [
+        "ma'ruza oxiridagi ta'sirchan va ko'tarinki ruhdagi xulosa",
+        "dasturning o'zlashtirilishini aniqlaydigan so'rovnoma",
+        "ko'rgazmali qurol sifatida ishlatiladigan plakat, jadval va diagramma"
+      ],
+      "x": "«Konspekt esa lektor uchun esdalik ko'chirmalari, raqamlar, misollar va ko'rgazmali qurollarga izohlari bo'lgan reja»"
+    },
+    {
+      "q": "Har bir ma'ruza qanday qismlardan iborat?",
+      "c": "kirish, asosiy qism va xulosadan",
+      "w": [
+        "reja, tezislar va konspektdan",
+        "model, mulyaj va maketdan",
+        "savol, javob va suhbatdan"
+      ],
+      "x": "«Har bir ma'ruza kirish, asosiy qism va xulosadan iborat»"
+    },
+    {
+      "q": "Guruhli suhbatlar necha kishigacha o'tkaziladi?",
+      "c": "25–30 kishigacha",
+      "w": [
+        "10 kishigacha",
+        "20 kishigacha",
+        "4 kishigacha"
+      ],
+      "x": "«Guruhli suhbatlar 25–30 kishigacha o'tkaziladi»"
+    },
+    {
+      "q": "Suhbat odatda necha daqiqagacha davom etadi?",
+      "c": "20 daqiqagacha davom etadi",
+      "w": [
+        "30 daqiqagacha davom etadi",
+        "10 daqiqagacha davom etadi",
+        "25–30 daqiqagacha davom etadi"
+      ],
+      "x": "«Suhbat odatda 20 daqiqagacha davom etadi»"
+    },
+    {
+      "q": "Tashviqot plakati qanday bo'lishi kerak?",
+      "c": "ochiq rangli bo'lib, salomatlikka tegishli bitta muhim masalani qisqa tushuntiradi",
+      "w": [
+        "mantiqan bog'langan, bir xil mavzudagi eksponatlardan iborat bo'ladi",
+        "model, mulyaj va maketlar bilan birga qo'llanadi",
+        "diafilm va kinofilmlar namoyishi bilan o'tkaziladi"
+      ],
+      "x": "«Tashviqot plakati ochiq rangli bo'lib, salomatlikka tegishli bitta muhim masalani qisqa tushuntiradi»"
+    },
+    {
+      "q": "Ma'ruzaning xulosasi qanday bo'lishi kerak?",
+      "c": "qisqa va imkon qadar ko'tarinki ruhda, ta'sirchan",
+      "w": [
+        "mavzuning qisqacha rejasidan boshlanib, mohiyatini ochadigan",
+        "ko'p raqamli va sitatali, hammabop",
+        "dasturning o'zlashtirilishini so'rovnoma bilan aniqlaydigan"
+      ],
+      "x": "«Xulosa qisqa va imkon qadar ko'tarinki ruhda, ta'sirchan bo'lishi kerak»"
+    },
+    {
+      "q": "Sanitariya maorifining samaradorligi nima bilan baholanadi?",
+      "c": "gigiyena bilimlari va oiladagi turmush tarzi darajasi",
+      "w": [
+        "oyiga 4 soat o'tkazilgan sanitariya-oqartuv ishlari soni",
+        "o'zlashtirilmagan darslar qayta tushuntirilgan mashg'ulotlar soni",
+        "sexlar, oshxonalar va klublarda o'tkazilgan kechalar soni"
+      ],
+      "x": "«Sanitariya maorifining samaradorligi sanitariya madaniyati (ayniqsa bolalar sanitariya madaniyati) darajasi, gigiyena bilimlari, atrof-muhitning sanitariya holati, oiladagi turmush tarzi va maktabning gigienik ta'sir darajasi bilan baholanadi»"
+    }
+  ],
+  "130": [
+    {
+      "q": "Ovqatdan zaharlanishning uchta katta guruhi qaysilar?",
+      "c": "mikrobdan, mikrobga aloqador bo'lmagan va sababi aniqlanmagan zaharlanishlar",
+      "w": [
+        "toksikoinfeksiya, bakterial toksikoz va mikotoksikoz",
+        "o'simlik mahsulotlari, hayvon mahsulotlari va kimyoviy moddalar",
+        "stafilokokk intoksikatsiyasi, botulizm va ergotizm"
+      ],
+      "x": "«Ovqatdan zaharlanishning uchta katta guruhi ajratiladi: mikrobdan zaharlanish (toksikoinfeksiyalar va toksikozlar), mikrobga aloqador bo'lmagan zaharlanishlar (o'simlik va hayvon mahsulotlari, kimyoviy birikmalar) va sababi aniqlanmagan zaharlanishlar (Gaff va Urov kasalliklari)»"
+    },
+    {
+      "q": "Ovqat toksikoinfeksiyasi nima?",
+      "c": "tirik mikroblar ko'p miqdorda tushgan ovqatdan paydo bo'ladigan o'tkir kasallik",
+      "w": [
+        "yashirin davri 4–24 soat bo'lgan, kuchli ich ketish bilan kechadigan kasallik",
+        "qor ostida qolgan g'alladan paydo bo'ladigan kasallik",
+        "ko'kargan va ungan kartoshkadagi solanindan paydo bo'ladigan kasallik"
+      ],
+      "x": "«Ovqat toksikoinfeksiyalari tirik mikroblar ko'p miqdorda tushgan ovqatni iste'mol qilish natijasida o'tkir va o'rtacha o'tkir kechadigan, to'satdan paydo bo'lgan kasalliklardir»"
+    },
+    {
+      "q": "Bakterial toksikozlar nima?",
+      "c": "mikroblar yashash davrida ajratgan maxsus zahar ta'sirida ro'y beradigan og'ir kasallik",
+      "w": [
+        "tirik mikroblar ko'p miqdorda tushgan ovqatdan o'rtacha o'tkir kechadigan kasallik",
+        "qor ostida qolgan g'alladagi zamburug' toksinlaridan paydo bo'ladigan kasallik",
+        "kasal hayvonlar go'shti va sut mahsulotlaridan tarqaladigan kasallik"
+      ],
+      "x": "«Bakterial toksikozlar og'ir kechadigan kasallik bo'lib, ular ovqat mahsulotidagi mikroblar yashash davrida ajratgan maxsus zahar ta'sirida ro'y beradi»"
+    },
+    {
+      "q": "Stafilokokk enterotoksinining qanday xususiyati bor?",
+      "c": "issiqlikka juda chidamli, 30 daqiqa qaynatishga bardosh beradi",
+      "w": [
+        "qaynatilganda bir necha daqiqada parchalanib ketadi",
+        "yashirin davri 48 soatgacha cho'zilib ketadi",
+        "tana haroratini 37,5–39 °C gacha ko'tarib yuboradi"
+      ],
+      "x": "«Toksin 18–20 °C da rivojlanadi, issiqlikka juda chidamli (30 daqiqa qaynatishga bardosh beradi)»"
+    },
+    {
+      "q": "Botulizmda maxsus zardob o'z vaqtida yuborilmasa, o'lim qancha hollarda ro'y beradi?",
+      "c": "70 foiz hollarda",
+      "w": [
+        "95 foiz hollarda",
+        "30 foiz hollarda",
+        "20 foiz hollarda"
+      ],
+      "x": "«maxsus zardob o'z vaqtida yuborilmasa, 70 foiz hollarda o'lim bilan tugaydi»"
+    },
+    {
+      "q": "Marinadda botulizm qo'zg'atuvchisi qachon ko'paymaydi?",
+      "c": "sirka kislota 2 foizdan, pH 4,0 dan past bo'lsa",
+      "w": [
+        "harorat 20–25 °C dan yuqori bo'lib, germetik berkitilgan bo'lsa",
+        "toksin qaynatilganda bir necha daqiqada parchalansa",
+        "qopqog'i ko'tarilgan konserva savdoga chiqarilmasa"
+      ],
+      "x": "«Marinadda sirka kislota 2 foizdan, pH 4,0 dan past bo'lsa, qo'zg'atuvchi ko'paymaydi»"
+    },
+    {
+      "q": "Protey ko'payishi uchun qulay harorat qancha?",
+      "c": "qulay harorat 25–37 °C",
+      "w": [
+        "qulay harorat 18–20 °C",
+        "qulay harorat 20–25 °C",
+        "qulay harorat 120 °C"
+      ],
+      "x": "«Protey uchun qulay harorat 25–37 °C»"
+    },
+    {
+      "q": "Alimentar toksik aleykiya (septik angina) nimadan paydo bo'ladi?",
+      "c": "qor ostida qolgan g'allani iste'mol qilishdan",
+      "w": [
+        "qorakosov bilan zararlangan g'alla unidan",
+        "uy sharoitida germetik berkitilgan konservadan",
+        "qopqog'i ko'tarilgan konservadan"
+      ],
+      "x": "«Alimentar toksik aleykiya (septik angina) qor ostida qolgan g'allani iste'mol qilishdan Fusarium sporotrichiella zamburug'i toksinlari ta'sirida paydo bo'ladi»"
+    },
+    {
+      "q": "Ergotizm nimadan paydo bo'ladi?",
+      "c": "Claviceps purpurea (qorakosov) bilan zararlangan g'alla unidan",
+      "w": [
+        "Fusarium graminea toksini bilan zararlangan achigan nondan",
+        "Fusarium sporotrichiella bilan zararlangan, qor ostida qolgan g'alladan",
+        "Cl. botulinum zahari bilan zaharlangan konservadan"
+      ],
+      "x": "«ergotizm esa Claviceps purpurea (qorakosov) bilan zararlangan g'alla unidan paydo bo'ladigan surunkali zaharlanish bo'lib»"
+    },
+    {
+      "q": "Qanday shaxslar oziq-ovqat bilan ishlashga qo'yilmaydi?",
+      "c": "teri, quloq, ko'z yoki tomog'ida yiringli kasalliklari bor shaxslar",
+      "w": [
+        "mastitli hayvonlar sutini ichgan shaxslar",
+        "qopqog'i ko'tarilgan konservani sotgan shaxslar",
+        "uyda qo'ziqorinni germetik bankalarda tayyorlagan shaxslar"
+      ],
+      "x": "«Teri, quloq, ko'z va tomog'ida yiringli kasalliklari yoki yuqori nafas yo'llari yallig'lanishi bor shaxslar oziq-ovqat bilan ishlashga qo'yilmaydi»"
+    }
+  ]
+}

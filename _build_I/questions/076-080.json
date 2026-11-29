@@ -1,0 +1,512 @@
+{
+  "076": [
+    {
+      "q": "Individual yondashishda mashq turi va kuchi nimalarga qarab tanlanadi?",
+      "c": "organizmi holatiga, jinsi, yoshi va ruhiy-emotsional holatiga",
+      "w": [
+        "tana massasi, qon bosimi va glyukoza almashinuviga",
+        "havo harorati, muolaja muddati va suv haroratiga",
+        "mashq davomiyligi, ochiq havo va ish qobiliyatiga"
+      ],
+      "x": "«mashq turi va kuchi odamning organizmi holatiga, jinsi, yoshi, boshidan o'tkazgan kasalliklariga, ruhiy-emotsional holatiga qarab tanlanadi»"
+    },
+    {
+      "q": "Birlamchi profilaktika uchun yetarli jismoniy yuklama qanday bo'lishi kerak?",
+      "c": "har kuni 30 daqiqalik me'yoriy tezlikdagi mashq",
+      "w": [
+        "har kuni 3–4 daqiqalik suv muolajasi",
+        "har kuni muntazam kompleks chiniqtirish muolajasi",
+        "shifokor belgilaydigan individual harakat faolligi"
+      ],
+      "x": "«birlamchi profilaktika uchun yetarli jismoniy yuklama har kuni 30 daqiqalik me'yoriy tezlikdagi mashq bilan ta'minlanadi»"
+    },
+    {
+      "q": "Chiniqtirishda qaysi uchta qoida qat'iy bajariladi?",
+      "c": "ta'sir kuchini asta-sekin oshirish, muntazam bajarish va kompleks usulda taqsimlash",
+      "w": [
+        "ta'sir kuchini birdan oshirish, tanaffus qilish va muolajani bir marta bajarish",
+        "suv haroratini 30°C dan 15°C gacha tushirish va muolajani 3–4 daqiqa davom ettirish",
+        "sog'liq holati, individual xususiyatlar va muolajaga munosabatni hisobga olish"
+      ],
+      "x": "«ta'sir kuchini asta-sekin oshirish (suv muolajalarini hech bo'lmasa uy haroratidagi suv bilan boshlash), muolajalarni har kuni muntazam bajarish va muolajani kompleks usulda to'g'ri taqsimlash»"
+    },
+    {
+      "q": "Havo vannalari harorat bo'yicha qaysi turlarga bo'linadi?",
+      "c": "iliq, salqin va sovuq turlarga",
+      "w": [
+        "kompleks, individual va muntazam turlarga",
+        "birlamchi, ikkilamchi va kompleks turlarga",
+        "ochiq havo, suv va individual turlarga"
+      ],
+      "x": "«Havo vannalari harorat bo'yicha iliq (20–30°C), salqin (14–20°C) va sovuq (14°C dan past) turlarga bo'linadi»"
+    },
+    {
+      "q": "Havo vannasi vaqtida odam qaltirasa yoki eti uvishsa nima qilinadi?",
+      "c": "muolaja to'xtatiladi yoki isinish uchun chaqqon harakatlar qilinadi",
+      "w": [
+        "muolaja davom ettiriladi va suv harorati asta-sekin pasaytiriladi",
+        "havo vannasi muddati asta-sekin oshiriladi",
+        "muolaja har kuni muntazam takrorlanadi"
+      ],
+      "x": "«Agar vanna vaqtida odam noxush his qilib qaltirasa yoki eti uvishsa, muolaja to'xtatiladi yoki isinish uchun chaqqon harakatlar qilinadi.»"
+    },
+    {
+      "q": "Suv bilan chiniqtirishda suv harorati qanday o'zgartiriladi?",
+      "c": "avval 30°C atrofida bo'lib, asta-sekin 15°C va undan pastgacha tushiriladi",
+      "w": [
+        "avval 15°C bo'lib, asta-sekin 30°C gacha oshiriladi",
+        "avval 14°C dan past bo'lib, har kuni 3–4 daqiqa oshiriladi",
+        "uy haroratida qoldirilib, muolaja davomiyligi oshiriladi"
+      ],
+      "x": "«suv harorati avval 30°C atrofida bo'lib, asta-sekin 15°C va undan pastgacha tushiriladi»"
+    },
+    {
+      "q": "Muntazam sport bilan shug'ullanish modda almashinuviga qanday ta'sir qiladi?",
+      "c": "uglevod almashinuvini rag'batlantiradi",
+      "w": [
+        "ateroskleroz va diabet xavfi oshadi",
+        "insulin retseptorlari sezgirligini kamaytiradi",
+        "tana massasi va arterial bosimni oshiradi"
+      ],
+      "x": "«Muntazam sport bilan shug'ullanish uglevod almashinuvini rag'batlantiradi»"
+    },
+    {
+      "q": "Gipodinamiya (kam harakatlilik) qaysi kasalliklarni rivojlantiradigan omildir?",
+      "c": "yurakning ishemik kasalligi va ateroskleroz",
+      "w": [
+        "gipofiz va qalqonsimon bez kasalliklari",
+        "endokrin tizim zo'riqishi kasalliklari",
+        "bronxlar o'tkazuvchanligi pasayishi kasalliklari"
+      ],
+      "x": "«Gipodinamiya (kam harakatlilik) yurakning ishemik kasalligi va aterosklerozni rivojlantiradigan omildir»"
+    },
+    {
+      "q": "Chiniqtirishning dastlabki bosqichlarida qaysi a'zolar faoliyati kuchayadi?",
+      "c": "gipofiz, buyrak usti bezlari va qalqonsimon bez",
+      "w": [
+        "asab tizimi, analizator tizimlari va nerv jarayonlari",
+        "yurak-qon tomir tizimi va skelet mushaklari",
+        "o'pka, bronxlar va ventilyatsiya samaradorligi"
+      ],
+      "x": "«Chiniqtirishning dastlabki bosqichlarida gipofiz, buyrak usti bezlari va qalqonsimon bez faoliyati kuchayadi»"
+    },
+    {
+      "q": "Qaysi holatda jismoniy yuklama shifokor tomonidan individual belgilanadi?",
+      "c": "kasallik allaqachon bor bo'lganda, ya'ni ikkilamchi profilaktikada",
+      "w": [
+        "birlamchi profilaktikada, ya'ni har kuni me'yoriy tezlikdagi mashq",
+        "chiniqtirish boshlanganda, suv muolajasi vaqtida",
+        "havo vannasidan keyin tetik his qilganda"
+      ],
+      "x": "«ikkilamchi profilaktikada, ya'ni kasallik allaqachon bor bo'lganda, harakat faolligi individual tanlanadi»"
+    }
+  ],
+  "077": [
+    {
+      "q": "Ijtimoiy omillar deb nimaga aytiladi?",
+      "c": "odamning ichishga undaydigan tashqi sharoitiga",
+      "w": [
+        "asab tizimi va miya to'qimalarining zaharlanishiga",
+        "ichkiliksiz tura olmaydigan holatga",
+        "irsiyatga qarshilik zaiflashgan odamga"
+      ],
+      "x": "«Ijtimoiy omillar deb odamning ichishga undaydigan tashqi sharoitiga aytiladi»"
+    },
+    {
+      "q": "Muntazam ichkilik ichib, ichkiliksiz tura olmaydigan holat nima deb ataladi?",
+      "c": "alkogolizm deb ataladi",
+      "w": [
+        "relaksatsiya deb ataladi",
+        "ijtimoiy noqulaylik deb ataladi",
+        "iqtisodiy nazariya deb ataladi"
+      ],
+      "x": "«Muntazam ichkilik ichganda odam ichkiliksiz tura olmaydigan bo'lib qoladi, bu holat alkogolizm deb ataladi»"
+    },
+    {
+      "q": "Relaksatsiya nazariyasiga ko'ra zamonaviy odam nima sababdan ichishga moyil bo'ladi?",
+      "c": "hayot sur'ati va stresslarga dosh bera olmay, tinchlanish yo'lini izlaydi",
+      "w": [
+        "uy-joyi yaxshi va muvaffaqiyatli biznesi bo'lgani sababli ko'proq bo'sh vaqt topadi",
+        "aroq va tamaki sotish davlat uchun foydali bo'lgani sababli ko'proq ichadi",
+        "bo'sh vaqti va moddiy mablag'i ortiqcha bo'lgani sababli jalb bo'ladi"
+      ],
+      "x": "«Relaksatsiya nazariyasiga ko'ra zamonaviy odam hayot sur'ati, axborot ko'pligi va stresslarga dosh bera olmay, tinchlanish yo'lini izlaydi.»"
+    },
+    {
+      "q": "Iqtisodiy nazariya nimani da'vo qiladi?",
+      "c": "aroq va tamaki sotish davlat uchun foydali",
+      "w": [
+        "alkogolizm faqat ijtimoiy jihatdan ta'minlanmagan qatlamga xos",
+        "zamonaviy odam stresslarga dosh bera olmaydi",
+        "ko'proq bo'sh vaqti ortiqcha odamlar jalb bo'ladi"
+      ],
+      "x": "«ya'ni aroq va tamaki sotish davlat uchun foydali degan fikr ham asossiz»"
+    },
+    {
+      "q": "Alkogol miya po'stlog'ining qaysi faoliyatini susaytiradi?",
+      "c": "tormozlovchi faoliyatini",
+      "w": [
+        "xotira va diqqat faoliyatini",
+        "asab hujayralari faoliyatini",
+        "jismoniy rivojlanish faoliyatini"
+      ],
+      "x": "«alkogol miya po'stlog'ining tormozlovchi faoliyatini susaytiradi»"
+    },
+    {
+      "q": "O'smir organizmining eng murakkab o'zgarishlari qaysi yoshga borganda tugallanadi?",
+      "c": "17–19 yoshga borganda",
+      "w": [
+        "9–10 yoshga borganda",
+        "15–16 yoshga borganda",
+        "20–25 yoshga borganda"
+      ],
+      "x": "«eng murakkab o'zgarishlar bir necha yil ichida bo'lib o'tadi va 17–19 yoshga borganda tugallanadi»"
+    },
+    {
+      "q": "Alkogolga qarshi samarali kurash ishlari o'quvchilar bilan qaysi yoshdan boshlanadi?",
+      "c": "9–10 yoshdan boshlanadi",
+      "w": [
+        "17–19 yoshdan boshlanadi",
+        "15–16 yoshdan boshlanadi",
+        "6–7 yoshdan boshlanadi"
+      ],
+      "x": "«Samarali kurash ishlari o'quvchilar bilan 9–10 yoshdan boshlanadi»"
+    },
+    {
+      "q": "Yuqori sinf o'quvchilari bilan alkogolga qarshi qanday ish o'tkaziladi?",
+      "c": "dalil-isbotlar keltirib ochiq suhbat va munozaralar",
+      "w": [
+        "alkogolning nasl-nasabga ta'sirini bilib olish suhbatlari",
+        "bo'sh vaqt va moddiy mablag'ni ko'paytirish",
+        "madaniyat darajasini va shaxsiy irodani oshirish"
+      ],
+      "x": "«Yuqori sinf o'quvchilari bilan dalil-isbotlar keltirib ochiq suhbat va munozaralar o'tkaziladi»"
+    },
+    {
+      "q": "O'smirlik davrida spirtli ichimlik iste'moli asosan nimadan kelib chiqadi?",
+      "c": "zararli an'analar va alkogol haqidagi soxta tushunchalar",
+      "w": [
+        "irsiy zaiflik va asab hujayralarining buzilishi",
+        "stresslar va hayot sur'atiga dosh bera olmaslik",
+        "jamoatchilik fikri va maktab dasturlari"
+      ],
+      "x": "«O'smirlik davrida spirtli ichimlik iste'moli asosan zararli an'analar va alkogolning organizmga ta'siri haqidagi soxta tushunchalar tufayli kelib chiqadi.»"
+    },
+    {
+      "q": "Zararli odatlarga qarshi kurash o'qituvchi va tibbiyot xodimining nimasiga bog'liq?",
+      "c": "shaxsiy namunasiga",
+      "w": [
+        "moddiy imkoniyati va bo'sh vaqtiga",
+        "uy-joyi va bo'sh vaqtiga",
+        "madaniyat darajasiga va oilasiga"
+      ],
+      "x": "«zararli odatlarga qarshi kurash o'qituvchi va tibbiyot xodimining shaxsiy namunasiga bog'liq»"
+    }
+  ],
+  "078": [
+    {
+      "q": "Tamaki tutunida nechta turli kimyoviy modda va birikma bor?",
+      "c": "200 dan ortiq",
+      "w": [
+        "30 dan ortiq",
+        "40 dan ortiq",
+        "4000 dan ortiq"
+      ],
+      "x": "«Tamaki tutunida 200 dan ortiq turli kimyoviy modda va birikma bor»"
+    },
+    {
+      "q": "Nikotin organizmga kirganda qanday ta'sir qiladi?",
+      "c": "dastlab asab tizimini qo'zg'atadi",
+      "w": [
+        "asab faoliyati susayadi",
+        "xotira va ish qobiliyati yaxshilanadi",
+        "qon bosimi va yurak urishi pasayadi"
+      ],
+      "x": "«Nikotin dastlab asab tizimini qo'zg'atgani uchun chekish charchoqni yozadigandek tuyuladi»"
+    },
+    {
+      "q": "Birinchi marta chekkan odamning boshi aylanishi, ko'ngli aynishi va yo'tal tutishi nimaning ifodasi?",
+      "c": "organizmning tutun zahariga javoban himoya reaksiyasi",
+      "w": [
+        "miya to'qimalarining nikotinga o'rganib qolishi",
+        "tamakidagi benzpirenning kanserogen ta'siri",
+        "passiv chekishdan zarar ko'rish belgisi"
+      ],
+      "x": "«Umrida birinchi marta chekkan odamning boshi aylanishi, ko'ngli aynishi va yo'tal tutishi organizmning tutun zahariga javoban himoya reaksiyasidir.»"
+    },
+    {
+      "q": "O'pka saratonidan o'limning necha foizidan ortig'i chekish natijasidir?",
+      "c": "90 foizdan ortig'i",
+      "w": [
+        "80 foizdan ortig'i",
+        "27 foizdan ortig'i",
+        "58 foizdan ortig'i"
+      ],
+      "x": "«chekuvchilarda o'pka saratonidan o'limning 90 foizdan ortig'i chekish natijasidir»"
+    },
+    {
+      "q": "Chekishga qarshi tadbirlar qaysi uch guruhga yo'naltiriladi?",
+      "c": "chekmaydiganlar, chekuvchilar va tashlaganlar",
+      "w": [
+        "o'smirlar, ayollar va erkaklar",
+        "maktab, oila va davlat",
+        "kashandalar, pedagoglar va tibbiyot xodimlari"
+      ],
+      "x": "«Tadbirlar uch guruhga yo'naltiriladi: chekmaydiganlar (profilaktika), chekuvchilar (chekishga qarshi kurash) va tashlaganlar (natijani mustahkamlash)»"
+    },
+    {
+      "q": "Chekishning zarari haqida tushuntirish ishi maktabda qaysi sinf o'quvchilari orasida boshlanadi?",
+      "c": "4–8-sinf o'quvchilari orasida",
+      "w": [
+        "9–10-sinf o'quvchilari orasida",
+        "6–7-sinf o'quvchilari orasida",
+        "15–16 yoshli o'quvchilar orasida"
+      ],
+      "x": "«Chekishning zarari haqida tushuntirish va tarbiyalash ishi 4–8-sinf o'quvchilari orasida tabiatni o'rganish jarayonida boshlanadi»"
+    },
+    {
+      "q": "O'smir chekayotgani aniqlansa, nima voz kechishga olib keladi?",
+      "c": "murabbiyning takroriy samimiy tushuntirishi",
+      "w": [
+        "baqirib jazolash va chekishni qat'iy taqiqlash",
+        "ko'ngli qolgan kattalarga o'chakishib chekish",
+        "ko'rgazmali targ'ibot vositalaridan foydalanish"
+      ],
+      "x": "«Uni e'tiborli murabbiyning chekishning zarari haqidagi takroriy samimiy tushuntirishi voz kechishga olib keladi.»"
+    },
+    {
+      "q": "Chekuvchi doimiy chekish kasallikka olib kelishini bilsa ham, nima sababdan xavfni sezmaydi?",
+      "c": "kasallik uzoq kelajakda ko'rinadi va xavf hissi real sezilmaydi",
+      "w": [
+        "nikotin charchoqni yozadi va miya ishini yengillashtiradi",
+        "ko'ngli qolgan kattalarga o'chakishib chekadi",
+        "faqat shaxsning emas, boshqalarning ham salomatligiga ta'sir qiladi"
+      ],
+      "x": "«kasallik uzoq kelajakda ko'rinadi va xavf hissi real sezilmaydi»"
+    },
+    {
+      "q": "Ayollar asosan nima sababdan cheka boshlaydi?",
+      "c": "davrani qo'llab-quvvatlash va tinchlanish istagi",
+      "w": [
+        "kuchlanishni yengillashtirish istagi",
+        "kattalardek ko'rinish istagi",
+        "nikotinsiz miya ishini yengillashtirish istagi"
+      ],
+      "x": "«ayollar esa asosan davrani qo'llab-quvvatlash va tinchlanish uchun cheka boshlaydi»"
+    },
+    {
+      "q": "Passiv chekishdan kimlar zarar ko'radi?",
+      "c": "chekuvchi bilan bir uyda yashovchi oila a'zolari",
+      "w": [
+        "faqat chekuvchining o'zi va uning tengdoshlari",
+        "chekishni tashlagan va natijani mustahkamlagan odamlar",
+        "sigaret chekuvchi 15–16 yoshli o'quvchilar"
+      ],
+      "x": "«Tamaki tutunidan faqat chekuvchining o'zi emas, u bilan bir uyda yashovchi oila a'zolari ham zarar ko'radi.»"
+    }
+  ],
+  "079": [
+    {
+      "q": "Dalolatnoma qaysi qismlardan iborat?",
+      "c": "kirish qismi, qayd qismi, xulosa qismi va bajarish muddatlari",
+      "w": [
+        "obyekt nomi, manzili, shamol yo'nalishi va namuna turi",
+        "hisobot jadvallari, ogohlantiruvchi nazorat va joriy nazorat",
+        "rejali tekshiruv, rejasiz tekshiruv va takroriy tekshiruv"
+      ],
+      "x": "«Dalolatnomaning to'rt qismi bor: kirish qismi, qayd qismi, xulosa qismi va kerakli sog'lomlashtirish tadbirlarini bajarish muddatlari.»"
+    },
+    {
+      "q": "Rejali tekshiruv qaysi asosda o'tkaziladi?",
+      "c": "Qo'mita va uning hududiy boshqarmalari tasdiqlagan yillik reja-jadvali",
+      "w": [
+        "ilgari o'tkazilgan tekshiruvdagi qonun buzilishlarini bartaraf etish tartibi",
+        "yillik reja-jadvalda belgilanmagan holda tanlangan obyektlar ro'yxati",
+        "aholining shikoyati va 22-SSV hisobot shakli jadvallari"
+      ],
+      "x": "«Rejali tekshiruv Qo'mita va uning hududiy boshqarmalari tasdiqlagan tekshiruvlarning yillik reja-jadvali asosida o'tkaziladi»"
+    },
+    {
+      "q": "Rejadan tashqari tekshiruv qanday o'tkaziladi?",
+      "c": "yillik reja-jadvalda belgilanmagan holda o'tkaziladi",
+      "w": [
+        "yillik reja-jadval asosida o'tkaziladi",
+        "Qo'mita tasdiqlagan jadval asosida o'tkaziladi",
+        "qonun buzilishi bartaraf etilishini tekshirish uchun o'tkaziladi"
+      ],
+      "x": "«rejadan tashqari tekshiruv yillik reja-jadvalda belgilanmagan holda o'tkaziladi»"
+    },
+    {
+      "q": "Ekologik nazoratning asosiy tamoyillari qaysilar?",
+      "c": "qonuniylik, xolislik, mustaqillik va oshkoralik",
+      "w": [
+        "ogohlantirish, joriy nazorat va hisobot",
+        "rejalilik, takroriylik va rejasizlik",
+        "davlat, idoraviy va jamoatchilik nazorati"
+      ],
+      "x": "«Ekologik nazorat tamoyillari qonuniylik, xolislik, mustaqillik, oshkoralik va shaxs, jamiyat hamda davlat huquqlarini himoya qilishdir.»"
+    },
+    {
+      "q": "Ekologik nazorat turlari qaysilar?",
+      "c": "davlat, idoraviy, ishlab chiqarish va jamoatchilik nazorati",
+      "w": [
+        "rejali, rejasiz va nazorat tartibidagi tekshiruv nazorati",
+        "ogohlantiruvchi, joriy, suv va havo bo'yicha nazorat",
+        "suv, havo, tuproq va chiqindilarni tozalash nazorati"
+      ],
+      "x": "«Ekologik nazorat turlari: davlat ekologik nazorati, idoraviy ekologik nazorat, ishlab chiqarish ekologik nazorati va jamoatchilik ekologik nazorati.»"
+    },
+    {
+      "q": "Ekologik nazorat to'g'risidagi qonun Qonunchilik palatasi tomonidan qachon qabul qilingan?",
+      "c": "2013 yil 12 noyabrda",
+      "w": [
+        "2013 yil 12 dekabrda",
+        "2025 yil 12 noyabrda",
+        "2013 yil 9 noyabrda"
+      ],
+      "x": "«Qonun Qonunchilik palatasi tomonidan 2013 yil 12 noyabrda qabul qilingan»"
+    },
+    {
+      "q": "Ekologik nazorat to'g'risidagi qonunning maqsadi nima?",
+      "c": "ekologik nazorat sohasidagi munosabatlarni tartibga solish",
+      "w": [
+        "aholini atrof-muhit o'zgarishlari haqida xabardor qilish",
+        "fuqarolar va nodavlat tashkilotlar ishtirokini ta'minlash",
+        "atrof-muhitni muhofaza qilish faoliyati samaradorligini tekshirish"
+      ],
+      "x": "«Qonunning maqsadi ekologik nazorat sohasidagi munosabatlarni tartibga solishdir»"
+    },
+    {
+      "q": "Dalolatnomaning kirish qismida nima yoziladi?",
+      "c": "obyektning nomi, manzili, qaysi tashkilotga tegishliligi va ishlab chiqarish turi",
+      "w": [
+        "obyekt hududining sanitariya tavsifi va ko'kalamzorlashtirilganligi",
+        "aniqlangan kamchiliklar va ularni bartaraf etish tadbirlari",
+        "har bir tadbirning bajarilish vaqti va muddatlari"
+      ],
+      "x": "«Kirish qismida obyektning nomi, manzili, qaysi tashkilotga tegishliligi, ishlab chiqarish turi va shamol takrorlanishini hisobga olgan holda yashash mintaqasiga nisbatan joylashuvi yoziladi»"
+    },
+    {
+      "q": "Tuproq holati qaysi ko'rsatkichlar bo'yicha baholanadi?",
+      "c": "sanitariya soni, koli-titr, gijja tuxumlari va pashsha g'umbaklari",
+      "w": [
+        "chang, qurum, oltingugurt gazi, azot oksidi va uglerod oksidi",
+        "harorat, namlik, havo harakati, shovqin va radiatsiya",
+        "modda nomi, tahlil natijasi, RUK va shamol yo'nalishi"
+      ],
+      "x": "«Tuproq holati sanitariya soni, koli-titr, anaerob titr, gijja tuxumlari va pashsha g'umbaklari bo'yicha baholanadi»"
+    },
+    {
+      "q": "Kommunal gigiyena bo'limining ishi qaysi hisobot shakli jadvallari bo'yicha olib boriladi?",
+      "c": "22-SSV hisobot shakli",
+      "w": [
+        "9-son nizom hisobot shakli",
+        "yillik reja-jadval hisobot shakli",
+        "dalolatnoma hisobot shakli"
+      ],
+      "x": "«Kommunal gigiyena bo'limi ishi 22-SSV hisobot shakli (2025 yil) jadvallari bo'yicha olib boriladi.»"
+    }
+  ],
+  "080": [
+    {
+      "q": "Havo harorati va namligini aniqlash uchun qaysi asbobdan foydalaniladi?",
+      "c": "aspiratsion psixrometr",
+      "w": [
+        "qanotli anemometr",
+        "kosachali anemometr",
+        "simobli barometr"
+      ],
+      "x": "«Haroratni va namlikni aniqlash uchun aspiratsion psixrometrdan foydalaniladi»"
+    },
+    {
+      "q": "Yopiq xonalarda 0,1–0,2 m/s gacha bo'lgan kichik tezlik qaysi asbob yordamida aniqlanadi?",
+      "c": "katatermometr yordamida",
+      "w": [
+        "qanotli anemometr yordamida",
+        "kosachali anemometr yordamida",
+        "aneroid barometr yordamida"
+      ],
+      "x": "«Yopiq xonalarda 0,1–0,2 m/s gacha bo'lgan kichik tezlik katatermometr bilan aniqlanadi.»"
+    },
+    {
+      "q": "Qanotli anemometr qaysi oraliqdagi tezlikda ishlaydi?",
+      "c": "0,3–12 m/s oralig'ida",
+      "w": [
+        "1–20 m/s oralig'ida",
+        "0,03–5 m/s oralig'ida",
+        "0,2–0,25 m/s oralig'ida"
+      ],
+      "x": "«Asbob 0,3–12 m/s oralig'ida ishlaydi.»"
+    },
+    {
+      "q": "EA-2M termoanemometri qaysi oraliqdagi harakat tezligini aniqlash imkonini beradi?",
+      "c": "0,03 dan 5 m/s gacha",
+      "w": [
+        "0,3 dan 12 m/s gacha",
+        "1 dan 20 m/s gacha",
+        "0,1 dan 0,15 m/s gacha"
+      ],
+      "x": "«EA-2M termoanemometri 0,03 dan 5 m/s gacha bo'lgan harakat tezligini aniqlash imkonini beradi»"
+    },
+    {
+      "q": "Katatermometrda spirtning qaysi haroratdan qaysigacha tushish vaqti sekundlarda o'lchanadi?",
+      "c": "38° dan 35° gacha",
+      "w": [
+        "35° dan 38° gacha",
+        "20° dan 15° gacha",
+        "30° dan 25° gacha"
+      ],
+      "x": "«Asbobning spirti isitilgach, 38° dan 35° gacha tushish vaqti sekundlarda o'lchanadi»"
+    },
+    {
+      "q": "Aneroid barometr qanday ishlaydi?",
+      "c": "yupqa metalldan yasalgan quticha bosim o'zgarganda ko'tarilib yoki puchayib",
+      "w": [
+        "shisha naycha bo'ylab ko'tarilgan simob ustuni balandligi o'zgarishi",
+        "yog'sizlantirilgan soch yoki ot yoli namlikka qarab uzayadi",
+        "shamol qanotlarni aylantirib, siferblatda tezlikni ko'rsatadi"
+      ],
+      "x": "«Aneroidda esa yupqa metalldan yasalgan va ichida bosimni sezadigan bo'shliq hosil qilingan quticha bosim o'zgarganda ko'tarilib yoki puchayib, richag tizimi orqali ko'rsatkichni siljitadi.»"
+    },
+    {
+      "q": "Atmosfera bosimining normal qiymati qancha?",
+      "c": "760 mm simob ustuniga teng",
+      "w": [
+        "755 mm simob ustuniga teng",
+        "752,54 mm simob ustuniga teng",
+        "20 mm simob ustuniga teng"
+      ],
+      "x": "«Atmosfera bosimining normal qiymati 760 mm simob ustuniga teng»"
+    },
+    {
+      "q": "Organizm issiqlikni eng ko'p qaysi yo'l bilan beradi va qancha ulushda?",
+      "c": "nurlanish orqali, 45%",
+      "w": [
+        "konveksiya orqali, 30%",
+        "ter bug'lanishi orqali, 25%",
+        "ter bug'lanishi orqali, 45%"
+      ],
+      "x": "«Organizm issiqlikni nurlanish (45%), konveksiya (30%) va ter bug'lanishi (25%) orqali beradi.»"
+    },
+    {
+      "q": "Turar joyning yashash xonasida havo harorati sovuq davrda qancha bo'lishi kerak?",
+      "c": "sovuq davrda 20–23 °C",
+      "w": [
+        "iliq davrda 26–28 °C",
+        "oshxonada sovuq davrda 18 °C",
+        "vannada sovuq davrda 25 °C"
+      ],
+      "x": "«yashash xonasida sovuq davrda 20–23 °C, iliq davrda 26–28 °C»"
+    },
+    {
+      "q": "Termometr ko'rsatkichini o'qishda ko'z qanday holatda bo'lishi kerak?",
+      "c": "menisk chizig'i bilan bir sathda",
+      "w": [
+        "poldan 1,5 m balandlikda",
+        "shiftdan 15–20 sm pastda",
+        "isitish moslamasidan uzoqroqda"
+      ],
+      "x": "«o'qishda ko'z menisk chizig'i bilan bir sathda turadi»"
+    }
+  ]
+}

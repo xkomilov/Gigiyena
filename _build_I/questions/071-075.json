@@ -1,0 +1,512 @@
+{
+  "071": [
+    {
+      "q": "Kompyuter texnikasida reglamentlangan tanaffussiz uzluksiz ishlash qancha vaqtdan oshmasligi kerak?",
+      "c": "2 soatdan oshmasligi kerak",
+      "w": [
+        "4 soatdan oshmasligi kerak",
+        "15 daqiqadan oshmasligi kerak",
+        "60 daqiqadan oshmasligi kerak"
+      ],
+      "x": "«Kompyuter texnikasida reglamentlangan tanaffussiz uzluksiz ishlash 2 soatdan oshmasligi kerak.»"
+    },
+    {
+      "q": "Kompyuterda ishlashning umumiy davomiyligi necha soatdan oshmaydi?",
+      "c": "4 soatdan oshmaydi",
+      "w": [
+        "2 soatdan oshmaydi",
+        "36 soatdan oshmaydi",
+        "60 daqiqadan oshmaydi"
+      ],
+      "x": "«Kompyuterda ishlashning umumiy davomiyligi 4 soatdan oshmaydi.»"
+    },
+    {
+      "q": "Tungi smenada reglamentlangan tanaffuslarning umumiy davomiyligi necha daqiqaga oshiriladi?",
+      "c": "60 daqiqaga oshiriladi",
+      "w": [
+        "15 daqiqaga oshiriladi",
+        "30 daqiqaga oshiriladi",
+        "50 daqiqaga oshiriladi"
+      ],
+      "x": "«Tungi smenada reglamentlangan tanaffuslarning umumiy davomiyligi 60 daqiqaga oshiriladi.»"
+    },
+    {
+      "q": "Kompyuter texnikasidagi ishlardan A guruhi nimadan iborat?",
+      "c": "ekrandan axborotni oldindan so'rov bilan o'qish",
+      "w": [
+        "kompyuter bilan muloqot rejimidagi ijodiy ish",
+        "sozlash, xatolarni qidirish va muqobil variantlarni tanlash",
+        "nusxa ko'chirish va printer apparatlarini sozlash"
+      ],
+      "x": "«A guruhi ekrandan axborotni oldindan so'rov bilan o'qish, B guruhi axborotni kiritish, V guruhi kompyuter bilan muloqot rejimidagi ijodiy ish»"
+    },
+    {
+      "q": "Operatorlar uchun shovqin darajasi qancha dBA dan oshmasligi kerak?",
+      "c": "50 dBA dan oshmaydi",
+      "w": [
+        "60 dBA dan oshmaydi",
+        "75 dBA dan oshmaydi",
+        "30 dBA dan oshmaydi"
+      ],
+      "x": "«Shovqin darajasi operatorlar uchun 50 dBA dan, o'lchash va sozlash bilan shug'ullanuvchilar xonasida 60 dBA dan, shovqinli apparatlar yonida 75 dBA dan oshmaydi.»"
+    },
+    {
+      "q": "Ish boshlanganidan 2 soat o'tgach reglamentlangan tanaffus qancha davom etadi?",
+      "c": "15 daqiqa davomida",
+      "w": [
+        "60 daqiqa davomida",
+        "4 soat davomida",
+        "30 daqiqa davomida"
+      ],
+      "x": "«Reglamentlangan tanaffuslar ish boshlanganidan 2 soat o'tgach 15 daqiqa davomida, tushlikdan keyin esa har bir ish soatidan keyin belgilanadi»"
+    },
+    {
+      "q": "Ko'z uchun gimnastika nechta mashqdan iborat va ulardan nechtasi bajariladi?",
+      "c": "6 mashqdan iborat, 3 tasi bajariladi",
+      "w": [
+        "4 mashqdan iborat, 2 tasi bajariladi",
+        "3 mashqdan iborat, 6 tasi bajariladi",
+        "6 mashqdan iborat, 4 tasi bajariladi"
+      ],
+      "x": "«Ko'z uchun gimnastika alohida, 6 mashqdan iborat bo'lib, ulardan 3 tasi bajariladi»"
+    },
+    {
+      "q": "Psixofiziologik yengillashtirish seansining ikkinchi davri qanday va unda qanday yorug'lik ishlatiladi?",
+      "c": "tinchlantiruvchi davr, yashil yorug'lik",
+      "w": [
+        "faollashtiruvchi davr, qizil yorug'lik",
+        "ish muhitidan chalg'itish, sekin musiqa",
+        "faollashtiruvchi davr, shiddatli musiqa"
+      ],
+      "x": "«ikkinchi davr tinchlantiruvchi: tabiat rasmlari va tinchlantiruvchi autogen mashq iboralari, yashil yorug'lik.»"
+    },
+    {
+      "q": "Kompyuterda ishlovchilar davriy tibbiy ko'rikdan qanchalik tez-tez o'tadi?",
+      "c": "yiliga bir marta",
+      "w": [
+        "yiliga ikki marta",
+        "ishga kirishda bir marta",
+        "har bir smenada bir marta"
+      ],
+      "x": "«Kompyuterda ishlovchilar ishga kirishda dastlabki tibbiy ko'rikdan, keyin yiliga bir marta davriy tibbiy ko'rikdan o'tadi.»"
+    },
+    {
+      "q": "Monitor bilan ishlashda xavfsiz mehnat sharoitlari uchun mas'uliyat kimga yuklanadi?",
+      "c": "tashkilot ma'muriyatiga",
+      "w": [
+        "davlat sanitariya xizmati organlariga",
+        "ish joyidagi xodimning o'ziga",
+        "davriy ko'rikda ishtirok etuvchi terapevtga"
+      ],
+      "x": "«Monitor bilan ishlashda xavfsiz mehnat sharoitlari va sanitariya talablarining bajarilishi uchun mas'uliyat idoraviy mansubligi va mulkchilik shaklidan qat'i nazar tashkilot ma'muriyatiga yuklanadi.»"
+    }
+  ],
+  "072": [
+    {
+      "q": "Ekspertlarning xulosasiga ko'ra, salomatlikning 50 foizdan ko'prog'i nimaga bog'liq?",
+      "c": "odamning turmush tarziga",
+      "w": [
+        "tibbiy xizmatga va irsiyatga",
+        "atrof-muhitga va irsiyatga",
+        "davlat ahamiyatiga ega masalalarga"
+      ],
+      "x": "«50 foizdan ko'prog'i esa turmush tarziga, ya'ni odamning o'ziga bog'liq»"
+    },
+    {
+      "q": "Jahon sog'liqni saqlash tashkiloti salomatlikni qanday ta'riflaydi?",
+      "c": "to'liq jismoniy, ruhiy, aqliy va ijtimoiy xotirjamlik holati",
+      "w": [
+        "organizmda faqat kasallik va jismoniy nuqsonlarning yo'qligi",
+        "kasallikka qarshi kuchli immun tizimi mavjudligi holati",
+        "mehnat va dam olishning mutanosib tashkil etilishi"
+      ],
+      "x": "«Jahon sog'liqni saqlash tashkiloti salomatlikni organizmda faqat kasallik va jismoniy nuqsonlarning yo'qligi emas, balki to'liq jismoniy, ruhiy, aqliy va ijtimoiy xotirjamlik holati deb ta'riflaydi.»"
+    },
+    {
+      "q": "Gigiyena nimaga qaratilgan tadbirlar majmuasidir?",
+      "c": "inson tanasi, kiyimi, turar joyi va oshxonasining ozodaligini saqlashga",
+      "w": [
+        "tana a'zolari, kiyim va shaxsiy buyumlar ozodaligini muntazam ta'minlashga",
+        "aholiga qo'l yuvish vaqtlari va kiyim almashtirish muddatini yetkazishga",
+        "oilani kasalliklardan himoya qilishning eng yaxshi vositasiga"
+      ],
+      "x": "«Gigiyena inson tanasi, kiyimi, turar joyi, oshxonasi, suv manbalari, hammomi va hojatxonasining ozodaligini saqlashga qaratilgan tadbirlar majmuasidir.»"
+    },
+    {
+      "q": "Tirnoq qanday muddatda olib turiladi?",
+      "c": "har 7–10 kunda olib turiladi",
+      "w": [
+        "haftada kamida bir marta olib turiladi",
+        "yozda kuniga ikki marta olib turiladi",
+        "har kuni ertalab olib turiladi"
+      ],
+      "x": "«Tirnoq tagida kasallik qo'zg'atuvchilari va gijja tuxumlari to'planishi mumkin, shuning uchun tirnoq har 7–10 kunda olib turiladi»"
+    },
+    {
+      "q": "Ichki kiyim qanday muddatda almashtiriladi?",
+      "c": "haftada kamida bir marta, yozda ikki marta",
+      "w": [
+        "haftada kamida ikki marta, yozda bir marta",
+        "kuniga kamida bir marta, yozda ikki marta",
+        "har 7–10 kunda, yozda ikki marta"
+      ],
+      "x": "«u haftada kamida bir marta, yozda ikki marta almashtiriladi va dazmollanadi»"
+    },
+    {
+      "q": "Tish qachon pasta bilan yuviladi?",
+      "c": "ertalab nonushtadan va kechqurun ovqatdan keyin",
+      "w": [
+        "kunduzi har ovqatdan keyin va uyqudan oldin",
+        "ertalab ovqatdan oldin va kechqurun nonushtadan keyin",
+        "hojatxonadan chiqqandan so'ng va ovqatlanishdan oldin"
+      ],
+      "x": "«Tish ertalab nonushtadan va kechqurun ovqatdan keyin pasta bilan yuviladi, kunduzi har ovqatdan keyin suv bilan chayiladi.»"
+    },
+    {
+      "q": "Ichimlik suvi ko'zga toza ko'rinsa ham ishlatishdan oldin nima qilinadi?",
+      "c": "qaynatiladi va toza, og'zi yopiq idishda saqlanadi",
+      "w": [
+        "sovunlab yuviladi va qaynagan suv bilan chayiladi",
+        "ko'zga toza ko'rinsa ham ochiq idishda saqlanadi",
+        "sut va tuxum bilan birga qaynatib iste'mol qilinadi"
+      ],
+      "x": "«ishlatishdan oldin qaynatiladi va toza, og'zi yopiq idishda saqlanadi»"
+    },
+    {
+      "q": "Artezian quduq hojatxonadan kamida necha metr uzoqda bo'lishi kerak?",
+      "c": "kamida 50 m uzoqda",
+      "w": [
+        "kamida 25 m uzoqda",
+        "kamida 40 m uzoqda",
+        "kamida 20 m uzoqda"
+      ],
+      "x": "«Artezian quduq hojatxonadan kamida 50 m va og'ildan 40 m uzoqda bo'lishi kerak»"
+    },
+    {
+      "q": "Harakat yetishmasa qanday xavf oshadi?",
+      "c": "semizlik va unga bog'liq yurak-qon tomir kasalliklari xavfi",
+      "w": [
+        "gijja va ichterlama kabi yuqumli ichak kasalliklari xavfi",
+        "paradontoz va milk yallig'lanishi kasalliklari xavfi",
+        "raxit va o'pka sili kabi kasalliklar xavfi"
+      ],
+      "x": "«Harakat yetishmasa, semizlik va unga bog'liq yurak-qon tomir kasalliklari xavfi oshadi»"
+    },
+    {
+      "q": "Sog'lom ovqatlanishda tarkibida nima ko'p bo'lgan mahsulotlar me'yoridan ortiq iste'mol qilinmaydi?",
+      "c": "tuz, qand va yog'",
+      "w": [
+        "meva va sabzavot",
+        "go'sht, baliq va tuxum",
+        "sut va sut mahsulotlari"
+      ],
+      "x": "«tarkibida tuz, qand va yog' ko'p bo'lgan, shuningdek xamirli taom va shirinliklar, non mahsulotlari me'yoridan ortiq iste'mol qilinmaydi»"
+    }
+  ],
+  "073": [
+    {
+      "q": "Chaqaloqda 6 oygacha ratsiondagi energiyaning asosiy ulushini nima tashkil etadi?",
+      "c": "yog'lar tashkil etadi",
+      "w": [
+        "oqsillar tashkil etadi",
+        "uglevodlar tashkil etadi",
+        "mineral moddalar tashkil etadi"
+      ],
+      "x": "«6 oygacha ratsiondagi energiyaning asosiy ulushini yog'lar tashkil etadi»"
+    },
+    {
+      "q": "Aralash va sun'iy ovqatlantirish qachon tayinlanadi?",
+      "c": "sut yetishmasligi yoki ona yoki bola kasalligi kabi tibbiy sabablar bo'lganda",
+      "w": [
+        "bola 1 yoshdan 3 yoshgacha hamma bilan birga ovqatlana boshlaganda",
+        "homiladorlikning ikkinchi yarmida energiyaga talab oshganda",
+        "qo'shimcha ovqatga temir va vitaminlar ehtiyoji oshganda"
+      ],
+      "x": "«Aralash va sun'iy ovqatlantirish faqat sut yetishmasligi (gipogalaktiya) yoki ona yoki bola kasalligi kabi tibbiy sabablar bo'lganda tayinlanadi.»"
+    },
+    {
+      "q": "Bolalar ovqatlanishining ikkinchi kritik davri qaysi yoshga to'g'ri keladi?",
+      "c": "1 yoshdan 3 yoshgacha",
+      "w": [
+        "3 yoshdan 6 yoshgacha",
+        "6 yoshdan 17 yoshgacha",
+        "11 yoshdan 13 yoshgacha"
+      ],
+      "x": "«Bolalar ovqatlanishining ikkinchi kritik davri 1 yoshdan 3 yoshgacha bo'lib, bu vaqtda bola hamma bilan birga ovqatlana boshlaydi va ovqat tanlashning dinamik stereotipi shakllanadi.»"
+    },
+    {
+      "q": "Homiladorlikning ikkinchi yarmida sutkalik energiya va oqsil ehtiyojiga qancha qo'shiladi?",
+      "c": "+350 kkal energiya va +30 g oqsil",
+      "w": [
+        "+500 kkal energiya va +40 g oqsil",
+        "+450 kkal energiya va +30 g oqsil",
+        "+350 kkal energiya va +40 g oqsil"
+      ],
+      "x": "«Sutkalik energiya ehtiyojiga +350 kkal, oqsilga +30 g qo'shiladi.»"
+    },
+    {
+      "q": "Emizikli ayolning sutkalik energiya me'yoriga birinchi 6 oyda qancha qo'shiladi?",
+      "c": "+500 kkal",
+      "w": [
+        "+350 kkal",
+        "+450 kkal",
+        "+300 kkal"
+      ],
+      "x": "«sutkalik energiya me'yoriga birinchi 6 oyda +500 kkal, 7–12 oyda +450 kkal qo'shiladi»"
+    },
+    {
+      "q": "Ikkinchi trimestrdan boshlab qand sutkasiga qancha gramdan oshmasligi kerak?",
+      "c": "40–50 g dan oshmasligi kerak",
+      "w": [
+        "25–30 g dan oshmasligi kerak",
+        "300–350 g dan oshmasligi kerak",
+        "30–40 g dan oshmasligi kerak"
+      ],
+      "x": "«qand sutkasiga 40–50 g dan oshmasligi kerak»"
+    },
+    {
+      "q": "Keksa odamlar ovqatlanishida ovqat tolalari sutkasiga qancha bo'lishi kerak?",
+      "c": "sutkasiga 25–30 g",
+      "w": [
+        "sutkasiga 40–50 g",
+        "sutkasiga 300–350 g",
+        "sutkasiga 5–6 g"
+      ],
+      "x": "«ovqat tolalari sutkasiga 25–30 g»"
+    },
+    {
+      "q": "Keksa odamlar ovqatlanishi qaysi ko'rsatkichlar bo'yicha cheklanadi?",
+      "c": "kaloriyaliligi, hayvon yog'lari va osh tuzi",
+      "w": [
+        "aminokislotalar, ovqat tolalari va vitaminlar",
+        "o'simlik sterinlari va ovqat tolalari",
+        "vitaminlar va mineral moddalar"
+      ],
+      "x": "«keksa odamlar ovqatlanishi bir tomondan kaloriyaliligi, hayvon yog'lari, mono- va disaxaridlar hamda osh tuzi bo'yicha cheklanadi»"
+    },
+    {
+      "q": "Ona sutining himoya omillariga qaysilar kiradi?",
+      "c": "fermentlar, gormonlar, immunoglobulinlar va leykotsitlar",
+      "w": [
+        "temir, vitaminlar, ovqat tolalari va mikroelementlar",
+        "oqsil, yog' va uglevodlarning kattalar ehtiyojiga yaqin nisbati",
+        "moslashtirilgan sut aralashmalari va qo'shimcha ovqat"
+      ],
+      "x": "«biologik faol moddalar va himoya omillari (fermentlar, gormonlar, immunoglobulinlar, laktoferrinlar, leykotsitlar)»"
+    },
+    {
+      "q": "Bolalar ovqatlanishi energetik qiymati va nechta nutrient bo'yicha me'yorlanadi?",
+      "c": "25 ta nutrient bo'yicha",
+      "w": [
+        "11 ta nutrient bo'yicha",
+        "8 ta nutrient bo'yicha",
+        "14 ta nutrient bo'yicha"
+      ],
+      "x": "«Bolalar ovqatlanishi energetik qiymati va 25 ta nutrient bo'yicha me'yorlanadi.»"
+    }
+  ],
+  "074": [
+    {
+      "q": "Ratsional ovqatlanish qaysi uch talab bilan belgilanadi?",
+      "c": "ratsion, tartib va sharoit",
+      "w": [
+        "energiya sarfi, koeffitsiyent va xronometraj",
+        "oqsil, yog' va uglevodlar nisbati",
+        "aqliy, jismoniy va sport mehnati"
+      ],
+      "x": "«Ratsional ovqatlanish ratsion, tartib va sharoitga qo'yiladigan uch talab bilan belgilanadi»"
+    },
+    {
+      "q": "Aqliy mehnat xodimlari qaysi jismoniy faollik koeffitsiyenti guruhiga kiradi?",
+      "c": "birinchi guruh, JFK 1,4",
+      "w": [
+        "ikkinchi guruh, JFK 1,6",
+        "uchinchi guruh, JFK 1,9",
+        "beshinchi guruh, JFK 2,5"
+      ],
+      "x": "«Birinchi guruh JFK 1,4: ilmiy xodimlar, talabalar, pedagoglar, mansabdorlar, ya'ni asosan aqliy mehnat xodimlari.»"
+    },
+    {
+      "q": "Beshinchi guruh JFK 2,5 ga qaysi kasb egalari kiradi?",
+      "c": "yuk tashuvchilar, o'rmon kesuvchilar va beton quyuvchilar",
+      "w": [
+        "qurilish va qishloq xo'jaligi ishchilari, metallurglar",
+        "konveyerda va xizmat sohasida ishlovchilar",
+        "ilmiy xodimlar, talabalar, pedagoglar va mansabdorlar"
+      ],
+      "x": "«Beshinchi guruh JFK 2,5: yuk tashuvchilar, o'rmon kesuvchilar, tog'-kon ishchilari, beton quyuvchilar, yer qazuvchilar, ya'ni mexanizatsiyalashmagan og'ir mehnat bilan band ishchilar»"
+    },
+    {
+      "q": "Energiya yetishmasa, tana massasi qaysi hisobiga kamayadi?",
+      "c": "yog' va mushak oqsili yo'qolishi hisobiga",
+      "w": [
+        "kalsiy va temir yo'qolishi hisobiga",
+        "vitamin va mineral moddalar yo'qolishi hisobiga",
+        "karotin va aminokislotalar yo'qolishi hisobiga"
+      ],
+      "x": "«Energiya yetishmasa, haftalar va oylar davomida yog' va mushak oqsili yo'qolishi hisobiga tana massasi kamayadi.»"
+    },
+    {
+      "q": "Mashq va musobaqa davrida erkak sportchilar ratsionining energetik qiymati sutkasiga qancha bo'ladi?",
+      "c": "sutkasiga 4500–5000 kkal",
+      "w": [
+        "sutkasiga 3500–4000 kkal",
+        "sutkasiga 2000–2500 kkal",
+        "sutkasiga 1800–2000 kkal"
+      ],
+      "x": "«mashq va musobaqa davrida erkak sportchilar uchun ratsionning energetik qiymati sutkasiga 4500–5000 kkal, ayollar uchun 3500–4000 kkal.»"
+    },
+    {
+      "q": "Fitogemagglyutininni faolsizlantirish uchun harorat kamida qancha bo'lishi kerak?",
+      "c": "80°C ga yetishi kerak",
+      "w": [
+        "50°C ga yetishi kerak",
+        "100°C ga yetishi kerak",
+        "30°C ga yetishi kerak"
+      ],
+      "x": "«uni faolsizlantirish uchun harorat albatta 80°C ga yetishi kerak»"
+    },
+    {
+      "q": "Qizil loviyada fitogemagglyutinin miqdori oq loviyadagidan necha baravar ko'p?",
+      "c": "uch baravar ko'p",
+      "w": [
+        "10–20 baravar ko'p",
+        "50–100 baravar ko'p",
+        "4–5 baravar ko'p"
+      ],
+      "x": "«qizil loviyada oq loviyadagidan uch baravar, boshqa keng tarqalgan turlardagidan 10–20 baravar ko'p»"
+    },
+    {
+      "q": "Qovoq urug'ida qancha yog' va oqsil bor?",
+      "c": "50 foiz yog' va 35 foiz oqsil",
+      "w": [
+        "35 foiz yog' va 50 foiz oqsil",
+        "25 foiz yog' va 55 foiz oqsil",
+        "68 foiz yog' va 70 foiz oqsil"
+      ],
+      "x": "«Qovoq urug'ida 50 foiz yog' va 35 foiz oqsil bor»"
+    },
+    {
+      "q": "Odamning sutkalik energiya sarfi qanday topiladi?",
+      "c": "har bir faoliyat turiga ketadigan energiyani qo'shib",
+      "w": [
+        "aktivlik koeffitsiyentlarini sutkalik ovqat energiyasiga bo'lib",
+        "ovqat tarkibidagi oqsil va yog' energiyasini qo'shib",
+        "faqat ovqatlanish va yurish vaqtini qo'shib"
+      ],
+      "x": "«Odamning sutkalik energiya sarfi hayot davomida bajaradigan har bir faoliyat turiga ketadigan energiyani qo'shib topiladi.»"
+    },
+    {
+      "q": "JFK 1,9 bo'lgan uchinchi guruhga qaysi kasb egalari kiradi?",
+      "c": "dastgohda ishlovchilar, avtotransport haydovchilari va temiryo'lchilar",
+      "w": [
+        "qurilish va qishloq xo'jaligi ishchilari, metallurglar",
+        "konveyerda va xizmat ko'rsatish sohasida ishlovchilar",
+        "ilmiy xodimlar, talabalar, pedagoglar va mansabdorlar"
+      ],
+      "x": "«Uchinchi guruh JFK 1,9: dastgohda ishlovchilar, avtotransport haydovchilari, temiryo'lchilar»"
+    }
+  ],
+  "075": [
+    {
+      "q": "Odamning ish qobiliyati qaysi omillarga bog'liq?",
+      "c": "mashq, emotsional holat, toliqish va muhit sharoiti",
+      "w": [
+        "katexolaminlar, qon bosimi va yurak urishi",
+        "stress-koronar shaxs tipi va ambitsiya darajasi",
+        "psixofiziologik yengillashtirish, rang va musiqa"
+      ],
+      "x": "«Odamning ish qobiliyati bir necha omilga bog'liq: trenirovka va mashq, emotsional holat, toliqish va atrofdagi muhit sharoiti.»"
+    },
+    {
+      "q": "Yaxshi emotsional holat ish qobiliyatiga qanday ta'sir qiladi?",
+      "c": "ish qobiliyatining ko'tarilishiga olib keladi",
+      "w": [
+        "ish qobiliyatining pasayishiga olib keladi",
+        "toliqish va stressni oshirishga olib keladi",
+        "katexolaminlar chiqishini kamaytirishga olib keladi"
+      ],
+      "x": "«yaxshi emotsional holat ish qobiliyatining ko'tarilishiga, salbiy emotsional holat esa pasayishiga olib keladi»"
+    },
+    {
+      "q": "Katexolaminlar ko'p chiqqanda yurak-qon tomir tizimida nima sodir bo'ladi?",
+      "c": "miokardning kislorodga ehtiyoji, yurak urishi va arterial bosim ortadi",
+      "w": [
+        "miokardning kislorodga ehtiyoji kamayadi va qon bosimi pasayadi",
+        "yurak urishi sekinlashadi, qonning koagulyatsion faolligi pasayadi",
+        "yurak urishi tezlashadi, lekin arterial bosim pasayadi"
+      ],
+      "x": "«Natijada miokardning kislorodga ehtiyoji ortadi, yurak urishi tezlashadi, arterial bosim va qonning koagulyatsion faolligi oshadi.»"
+    },
+    {
+      "q": "Stress-koronar shaxs tipiga qaysi xususiyatlar kiradi?",
+      "c": "g'azab, depressiya, tashvish, agressivlik va haddan tashqari ambitsiya",
+      "w": [
+        "o'zaro tushunish, xotirjam hayot va oilaviy qo'llab-quvvatlash",
+        "toliqish, monotoniya va majburiy ish holati",
+        "gipodinamiya, noratsional ovqatlanish va zararli odatlar"
+      ],
+      "x": "«stress-koronar shaxs tipi ham kiradi: g'azab, depressiya, tashvish, agressivlik, haddan tashqari ambitsiya kabi xususiyatlar.»"
+    },
+    {
+      "q": "Psixofiziologik yengillashtirish usuli nimaga asoslangan?",
+      "c": "avtogen trenirovka elementlariga",
+      "w": [
+        "ishlab chiqarish gimnastikasiga va funksional musiqaga",
+        "psixosotsial stress omillarini aniqlashga",
+        "vitaminlar bilan ta'minlash tizimiga"
+      ],
+      "x": "«Usul avtogen trenirovka elementlariga asoslangan»"
+    },
+    {
+      "q": "Psixofiziologik yengillashtirish seansining birinchi davrida qanday vositalar qo'llanadi?",
+      "c": "ish muhitidan chalg'itish, sekin musiqa va qush ovozi",
+      "w": [
+        "tinchlantiruvchi iboralar va yashil yorug'lik",
+        "faollashtiruvchi qizil yorug'lik va tetik musiqa",
+        "gullagan o'tloq tasvirlari va tinch musiqa"
+      ],
+      "x": "«Birinchi davr — ish muhitidan chalg'itish (qoldiq qo'zg'alish fazasi): sekin musiqa, qush ovozi, xonaning rang-bar bezagi.»"
+    },
+    {
+      "q": "Seansning uchinchi davri qaysi faza bilan mos keladi?",
+      "c": "yuqori qo'zg'aluvchanlik fazasi",
+      "w": [
+        "qoldiq qo'zg'alish fazasi",
+        "tiklanuvchi tormozlanish fazasi",
+        "ruhiy o'z-o'zini boshqarish fazasi"
+      ],
+      "x": "«Uchinchi davr faollashtiruvchi (yuqori qo'zg'aluvchanlik fazasi): qizil yorug'lik, tetik musiqa va tetiklik va yaxshi kayfiyat haqidagi safarbar etuvchi iboralar.»"
+    },
+    {
+      "q": "Mehnatdagi ruhiy zo'riqish qanday ko'rinishlarda bo'ladi?",
+      "c": "aqliy zo'riqish, mehnat monotonligi va emotsional zo'riqish",
+      "w": [
+        "psixosotsial stress, gipodinamiya va zararli odatlar",
+        "ish va dam olish rejimi, tanaffus va dam olish xonasi",
+        "charchash, o'ta charchash va qon-tomir tizimidagi o'zgarishlar"
+      ],
+      "x": "«Mehnat jarayonida ruhiy zo'riqish bir necha ko'rinishda bo'ladi: aqliy zo'riqish, analizatorlar zo'riqishi, mehnat monotonligi va emotsional zo'riqish.»"
+    },
+    {
+      "q": "Masofadan boshqaruv pulti yonidagi operatorlarda qanday holatlar yuzaga keladi?",
+      "c": "charchash va o'ta charchash holatlari",
+      "w": [
+        "yurak ishemik kasalligi va gipodinamiya holatlari",
+        "qoldiq qo'zg'alish va yuqori qo'zg'aluvchanlik holatlari",
+        "ish qobiliyatining oshishi va tetiklik holatlari"
+      ],
+      "x": "«Masofadan boshqaruv sharoitida, masalan boshqaruv pulti yonida mas'uliyat hissi kuchli bo'lgan operatorlarda charchash va o'ta charchash holatlari yuzaga keladi»"
+    },
+    {
+      "q": "Vitaminlar bilan ta'minlanish yetarli bo'lmaganda organizmning nimaga chidamliligi pasayadi?",
+      "c": "shamollash va yuqumli kasalliklarga hamda stressga",
+      "w": [
+        "ish va dam olish rejimiga hamda tanaffuslarga",
+        "ijobiy emotsional omillar va dam olishga",
+        "oilaviy qo'llab-quvvatlash va o'zaro tushunishga"
+      ],
+      "x": "«Vitaminlar bilan ta'minlanish yetarli bo'lmaganda organizmning shamollash va yuqumli kasalliklarga, psixoemotsional stressga hamda zararli omillar ta'siriga chidamliligi pasayadi»"
+    }
+  ]
+}

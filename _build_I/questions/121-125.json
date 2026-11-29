@@ -1,0 +1,512 @@
+{
+  "121": [
+    {
+      "q": "Havo harakatining tezligi qanday birlikda ifodalanadi?",
+      "c": "sekundiga metrlarda (m/s)",
+      "w": [
+        "sekundlarda ifodalanadi",
+        "mkal/sm²/s da ifodalanadi",
+        "foiz hisobida ifodalanadi"
+      ],
+      "x": "«Havo harakatining tezligi sekundiga metrlarda (m/s) ifodalanadi»"
+    },
+    {
+      "q": "SanQvaN bo'yicha turar joy xonalarida sovuq davrda havo harakati tezligi qancha bo'lishi kerak?",
+      "c": "havo tezligi 0,1–0,15 m/s",
+      "w": [
+        "havo tezligi 0,2–0,25 m/s",
+        "havo tezligi 0,2–0,4 m/s oralig'ida",
+        "havo tezligi 0,5 m/s gacha"
+      ],
+      "x": "«sovuq davrda nisbiy namlik 30–45 foiz, havo tezligi 0,1–0,15 m/s»"
+    },
+    {
+      "q": "Qanotli anemometr yordamida qanday tezlikdagi havo harakatini aniqlash mumkin?",
+      "c": "0,3 dan 12 m/s gacha",
+      "w": [
+        "1 dan 20 m/s gacha",
+        "0,1–0,2 m/s gacha",
+        "1–1,5 m/s gacha"
+      ],
+      "x": "«Qanotli anemometr yordamida tezligi 0,3 dan 12 m/s gacha bo'lgan havo harakatini aniqlash mumkin»"
+    },
+    {
+      "q": "Kosachali anemometr qanotli anemometrdan nimasi bilan farq qiladi?",
+      "c": "aylanuvchi o'qqa qanotlar o'rniga kosachalar o'rnatilishida",
+      "w": [
+        "spirtning 38° dan 35° ga tushish vaqti o'lchanishida",
+        "diafragma teshigining diametri tanlanishida",
+        "siferblatdagi son sekundlarda ifodalangan vaqtga bo'linishida"
+      ],
+      "x": "«Kosachali anemometr qanotli anemometrdan aylanuvchi o'qqa qanotlar o'rniga kosachalar o'rnatilishi bilan farq qiladi»"
+    },
+    {
+      "q": "Katatermometr qaysi vazifada ishlatiladi?",
+      "c": "yopiq xonalarda havoning kichik harakat tezligini aniqlashda",
+      "w": [
+        "shamolning yo'nalishini rumblar bo'yicha aniqlashda",
+        "atmosfera havosidan sanitariya namunasi olishda",
+        "xonadagi nisbiy namlikni foizlarda aniqlashda"
+      ],
+      "x": "«Yopiq xonalarda havoning kichik harakat tezligini (0,1–0,2 m/s gacha) aniqlash uchun katatermometr ishlatiladi»"
+    },
+    {
+      "q": "H = F/a formulasida a nimani bildiradi?",
+      "c": "spirtning 38° dan 35° gacha tushish vaqtini, sekundlarda",
+      "w": [
+        "katatermometr omilini (o'zgarmas kattalik)",
+        "odamning tana harorati bilan tashqi muhit harorati orasidagi farqni",
+        "quruq katatermometrning sovish tezligini"
+      ],
+      "x": "«a — spirtning 38° dan 35° gacha tushish vaqti, sekundlarda»"
+    },
+    {
+      "q": "Shamollar guli nima?",
+      "c": "muayyan joyda shamol takrorlanishining grafik tasviri",
+      "w": [
+        "shamolning esayotgan dunyo tomoni bilan aniqlanadigan yo'nalishi",
+        "havoning sovitish xususiyatini ifodalaydigan kattalik",
+        "atmosfera havosining o'z-o'zidan tozalanish jarayoni"
+      ],
+      "x": "«Muayyan joyda shamol takrorlanishining grafik tasviri shamollar guli deyiladi»"
+    },
+    {
+      "q": "Turar joy mavzelari sanoat korxonalariga nisbatan qayerda joylashtirilishi kerak?",
+      "c": "sanoat korxonalariga nisbatan shamol esadigan tomonda",
+      "w": [
+        "shamolning hukmron yo'nalishi bo'ylab korxonalar tomonida",
+        "shamol yo'nalishidan qat'i nazar ventilatsiya yaxshi joyda",
+        "shamol havoni ifloslantiruvchi manbadan tekshiruvchi tomonga esadigan joyda"
+      ],
+      "x": "«Turar joy mavzelari sanoat korxonalariga nisbatan shamol esadigan tomonda joylashtirilishi kerak»"
+    },
+    {
+      "q": "Havo harorati yuqori bo'lganda shamol organizmga qanday ta'sir qiladi?",
+      "c": "ortiqcha issiqlikning chiqarilishiga yordam beradi va foydali ta'sir ko'rsatadi",
+      "w": [
+        "issiqlik ko'p chiqarilgani tufayli sovib ketish xavfini oshiradi",
+        "kayfiyatni yomonlashtirib, nafas olishni qiyinlashtiradi",
+        "konveksiyani to'xtatib, kiyim ostidagi qizigan havoni saqlab qoladi"
+      ],
+      "x": "«Havo harorati yuqori bo'lganda shamol ortiqcha issiqlikning chiqarilishiga yordam beradi va foydali ta'sir ko'rsatadi»"
+    },
+    {
+      "q": "Yangi tug'ilgan bolalar uchun havo harakati tezligi qancha bo'lgani ma'qul?",
+      "c": "0,1–0,2 m/s atrofida",
+      "w": [
+        "0,3–12 m/s oralig'ida",
+        "0,2–0,25 m/s atrofida",
+        "1–1,5 m/s atrofida"
+      ],
+      "x": "«Yangi tug'ilgan bolalar uchun havo harakati tezligi 0,1–0,2 m/s atrofida bo'lgani ma'qul»"
+    }
+  ],
+  "122": [
+    {
+      "q": "Atmosfera bosimining normal qiymati qanday?",
+      "c": "balandligi 760 mm simob ustuniga teng vertikal havo ustuni bosimi",
+      "w": [
+        "har 10,3 m chuqurlikda 1 atm ga ortadigan bosim",
+        "8–10 km balandlikda kislorodning parsial bosimi",
+        "shaharlarda ochiq joylardagiga qaraganda pastroq bosim"
+      ],
+      "x": "«Dengiz sathida har bir santimetr kvadrat yer yuzasiga 1,033 kg ga yoki balandligi 760 mm simob ustuniga teng bo'lgan vertikal havo ustuni bosib turadi, bu normal bosim hisoblanadi»"
+    },
+    {
+      "q": "Balandlik kasalligi nima sababdan paydo bo'ladi?",
+      "c": "bosim pasayganda kislorodning parsial bosimi kamayishidan",
+      "w": [
+        "azot to'qimalarda pufakchalar hosil qilib ajralishidan",
+        "qonda erigan azot miqdorining oshishidan",
+        "eritrotsitlar va gemoglobin sonining oshishidan"
+      ],
+      "x": "«Bosim pasayganda kislorodning parsial bosimi kamayadi va balandlik kasalligi paydo bo'lishi mumkin»"
+    },
+    {
+      "q": "Gaz emboliyasi (kesson kasalligi) qachon kelib chiqishi mumkin?",
+      "c": "bosim pasayganda azot to'qimalarda pufakchalar hosil qilib ajralsa",
+      "w": [
+        "bosim pasayganda kislorodning parsial bosimi kamaysa",
+        "organizm moslashib, eritrotsitlar sonini oshirsa",
+        "ob-havo o'zgarishi oldidan eski jarohatlar og'risa"
+      ],
+      "x": "«Bosim tez pasayganda azot to'qimalarda pufakchalar hosil qilib ajraladi va gaz emboliyasi (kesson kasalligi) kelib chiqishi mumkin»"
+    },
+    {
+      "q": "Kesson kasalligining profilaktikasi nimadan iborat?",
+      "c": "ish vaqtini me'yorlash va dekompressiya rejimiga rioya qilishdan",
+      "w": [
+        "uchish skafandrlarda yoki germetik kabinali samolyotlarda amalga oshirishdan",
+        "barometr ko'rsatkichini harorat bo'yicha tuzatishdan",
+        "nafas olishni tezlashtirib, gemoglobin sonini oshirishdan"
+      ],
+      "x": "«Profilaktika ish vaqtini me'yorlash va dekompressiya rejimiga rioya qilishdan iborat»"
+    },
+    {
+      "q": "Simobli barometr ko'rsatkichiga tuzatish qanday topiladi?",
+      "c": "0,000163 koeffitsientni barometr va termometr ko'rsatkichiga ko'paytirib",
+      "w": [
+        "barometr ko'rsatkichini normal bosim 760 mm simob ustuniga bo'lib",
+        "termometr ko'rsatkichini 0,50 ga va barometr bosimiga ko'paytirib",
+        "nam termometr ko'rsatkichini barometr bosimiga va 755 ga bo'lib"
+      ],
+      "x": "«Tuzatish simobning kengayish koeffitsienti 0,000163 ni barometr ko'rsatkichiga va termometr ko'rsatkichiga ko'paytirish bilan topiladi»"
+    },
+    {
+      "q": "Metall barometr (aneroid) qanday tuzilgan?",
+      "c": "devorlari yupqa metalldan yasalgan, ichida bosimni sezadigan bo'shliq hosil qilingan quticha shaklida",
+      "w": [
+        "ustki qismi berk, pastki qismi simob solingan kosachaga tutashtirilgan shisha naycha shaklida",
+        "yog'sizlantirilgan ayol sochi yoki ot yolidan iborat asosiy qismli asbob shaklida",
+        "quruq va nam termometrdan iborat o'rnatilgan moslama shaklida"
+      ],
+      "x": "«Metall barometr (aneroid) devorlari yupqa metalldan yasalgan quticha shaklida bo'lib, uning ichida bosimni sezadigan bo'shliq hosil qilingan»"
+    },
+    {
+      "q": "Absolyut namlik nima?",
+      "c": "simob ustuni millimetrlarida o'lchangan suv bug'larining elastikligi",
+      "w": [
+        "muayyan haroratda havo suv bug'lari bilan to'liq to'yingandagi elastiklik",
+        "quruq termometr harorati bo'yicha maksimal namlik",
+        "nam termometr ko'rsatkichi bo'yicha jadvaldan olinadigan maksimal namlik"
+      ],
+      "x": "«Absolyut namlik tekshirish paytida simob ustuni millimetrlarida o'lchangan suv bug'larining elastikligi yoki 1 litr havodagi suv bug'ining grammlardagi miqdori»"
+    },
+    {
+      "q": "Nisbiy namlik qanday kattalik?",
+      "c": "absolyut namlikning maksimal namlikka nisbati, foizlarda ifodalanadi",
+      "w": [
+        "1 litr havodagi suv bug'ining grammlardagi miqdori",
+        "muayyan haroratda havo to'liq to'yingandagi bug' miqdori",
+        "tekshirish vaqtidagi barometr bosimining nisbati"
+      ],
+      "x": "«Nisbiy namlik absolyut namlikning maksimal namlikka nisbati bo'lib, foizlarda ifodalanadi»"
+    },
+    {
+      "q": "Aspiratsion psixrometr statik psixrometrdan nimasi bilan farq qiladi?",
+      "c": "havoni bir tekis harakatlantirib, termometrlarni nurlanish ta'siridan himoya qiladi",
+      "w": [
+        "namlik o'zgarishini soat mexanizmi bilan qog'oz lentaga uzluksiz chizadi",
+        "havo harakati sezilmaydigan xonalarda stansion ko'rsatkich bo'yicha ishlaydi",
+        "simob ustunini maxsus ventil yordamida «0» ko'rsatkichga tenglaydi"
+      ],
+      "x": "«Aspiratsion psixrometr statik psixrometrdan farqli o'laroq, o'rnatilgan moslama orqali termometr ko'rsatkichlarini olishdan oldin havoni bir tekis harakatlantiradi va termometrlarni nurlanish ta'siridan himoya qiladi»"
+    },
+    {
+      "q": "Gigrografning asosiy qismi nimadan iborat?",
+      "c": "yog'sizlantirilgan ayol sochi yoki ot yolidan",
+      "w": [
+        "metall qutichalar va richag tizimidan",
+        "simob solingan kosachaga tutashgan shisha naychadan",
+        "quruq va nam termometrdan"
+      ],
+      "x": "«Uning asosiy qismi yog'sizlantirilgan ayol sochi yoki ot yolidir»"
+    }
+  ],
+  "123": [
+    {
+      "q": "Bakteriologik tahlil uchun laboratoriyada tayyorlanadigan asboblar qanday bo'ladi?",
+      "c": "sterillangan: alangada kuydirilgan flakon, steril pipetka, Petri idishi",
+      "w": [
+        "500 ml li kolba, soda va alyuminiy sulfat bilan tayyorlangan",
+        "keng og'izli kolba, uchdan ikki qismigacha suv solingan",
+        "kaliy yodid va xlorid kislota bilan aralashtirilgan flakon"
+      ],
+      "x": "«Laboratoriya tomonidan tayyorlanadigan asboblar sterillangan bo'ladi: alangada kuydirilgan flakon, steril pipetka, Petri idishi»"
+    },
+    {
+      "q": "Koli-indeks nimani bildiradi?",
+      "c": "1 dm³ suvdagi ichak tayoqchasi guruhi",
+      "w": [
+        "1 cm³ suvdagi umumiy mikroblar sonini",
+        "100 ml suvda gaz hosil bo'lishi darajasini",
+        "300 cm³ suvdagi esherixiyalar miqdorini"
+      ],
+      "x": "«koli-indeks (1 dm³ suvdagi ichak tayoqchasi guruhi bakteriyalari)»"
+    },
+    {
+      "q": "Umumiy mikroblar sonini aniqlashda ekilgan idish qanday ushlanadi?",
+      "c": "teskari qilinib, termostatda 37°C da 24 soat",
+      "w": [
+        "Endo muhitida 16–18 soat",
+        "eritilgan agar bilan 45°C gacha sovitilib",
+        "tiosulfat bilan 30 daqiqa"
+      ],
+      "x": "«qotgach idish teskari qilinib termostatda 37°C da 24 soat ushlanadi»"
+    },
+    {
+      "q": "Glyukoza-peptonli muhitda nima ichak tayoqchasi borligidan dalolat beradi?",
+      "c": "loyqalanish va gaz hosil bo'lishi",
+      "w": [
+        "oksidaza testining ijobiy bo'lishi",
+        "koloniyalarning sektorlarga bo'linishi",
+        "muhitda cho'kma hosil bo'lishi"
+      ],
+      "x": "«Loyqalanish va gaz hosil bo'lishi ichak tayoqchasi borligidan dalolat beradi»"
+    },
+    {
+      "q": "Endo muhitida ichak tayoqchasini nima tasdiqlaydi?",
+      "c": "to'q qizil metallsimon koloniyalar o'sishi va oksidaza testining salbiy bo'lishi",
+      "w": [
+        "metallsimon koloniyalar bo'lmasligi va oksidaza testining ijobiy bo'lishi",
+        "loyqalik va gaz hosil bo'lmasligi, tayoqchalar topilmasligi",
+        "gramnegativ koloniyalarning agarda 4, 8 yoki 16 sektorga bo'linishi"
+      ],
+      "x": "«16–18 soatdan keyin to'q qizil metallsimon koloniyalar o'sishi, Gram bo'yog'ida gramnegativ tayoqchalar topilishi va oksidaza testi salbiy bo'lishi ichak tayoqchasini tasdiqlaydi»"
+    },
+    {
+      "q": "Azot-ammiak, nitrit va nitratlarni aniqlashdan oldin suv bilan nima qilinadi?",
+      "c": "suv koagulyatsiya qilinadi",
+      "w": [
+        "suv xlorid kislota bilan titrlanadi",
+        "suv alangada kuydirib sterillanadi",
+        "suv tiosulfat eritmasi bilan aralashtiriladi"
+      ],
+      "x": "«azot-ammiak, nitrit va nitratlarning miqdorini aniqlashdan oldin suv koagulyatsiya qilinadi»"
+    },
+    {
+      "q": "Xlorlangan suvdan bakteriologik sinama olinganda, suv xlor bilan 30 daqiqa aloqada bo'lgach, unga nima qo'shiladi?",
+      "c": "1 foizli tiosulfat eritmasidan 1 ml qo'shiladi",
+      "w": [
+        "10 foizli kaliy yodid eritmasidan 1 ml qo'shiladi",
+        "1 foizli soda eritmasidan 1 ml qo'shiladi",
+        "5 foizli alyuminiy sulfat eritmasidan 1 ml qo'shiladi"
+      ],
+      "x": "«suv xlor bilan 30 daqiqa aloqada bo'lgandan keyin unga 1 foizli tiosulfat eritmasidan 1 ml qo'shiladi»"
+    },
+    {
+      "q": "Qoldiq xlorni aniqlash uchun qancha xlorlangan suv olinadi?",
+      "c": "200 ml xlorlangan suv",
+      "w": [
+        "100 ml xlorlangan suv",
+        "500 ml xlorlangan suv",
+        "10 ml xlorlangan suv"
+      ],
+      "x": "«Qoldiq xlorni aniqlash uchun esa 200 ml xlorlangan suv 10 foizli kaliy yodid va xlorid kislota (1:4) bilan aralashtiriladi»"
+    },
+    {
+      "q": "Ichimlik suvida umumiy mikroblar soni 1 cm³ da nechadan oshmasligi kerak?",
+      "c": "100 dan oshmasligi kerak",
+      "w": [
+        "3 dan oshmasligi kerak",
+        "45 dan oshmasligi kerak",
+        "300 dan oshmasligi kerak"
+      ],
+      "x": "«umumiy mikroblar soni 1 cm³ da 100 dan, koli-indeks 1 dm³ da 3 dan oshmasligi kerak»"
+    },
+    {
+      "q": "Birinchi quduqda koli-titr 111 dan ko'p deb baholanishi qaysi holatga asoslangan?",
+      "c": "glyukoza-peptonli muhitda loyqalik va gaz hosil bo'lmagan",
+      "w": [
+        "100, 10 va 1 ml hajmlarda gaz va loyqalik hosil bo'lgan",
+        "ikkinchi quduq aholi ichak faoliyatini buzilishi bilan bog'liq bo'lgan",
+        "umumiy mikroblar soni 1 cm³ da 100 dan oshgan"
+      ],
+      "x": "«birinchi quduqda glyukoza-peptonli muhitda loyqalik va gaz hosil bo'lmagani uchun koli-titr 111 dan ko'p deb baholangan»"
+    }
+  ],
+  "124": [
+    {
+      "q": "Zaharli qo'ziqorinlarga qaysilar kiradi?",
+      "c": "oq poganka, muxomor, struchki",
+      "w": [
+        "tuyaqorin, kampirchopon, kakra",
+        "sassiq alaf, mingdevona, belladonna",
+        "amigdalin, solanin, sianid kislota"
+      ],
+      "x": "«Zaharli qo'ziqorinlarga oq poganka, muxomor, struchki va boshqalar kiradi»"
+    },
+    {
+      "q": "Oq pogankadan zaharlanishda yashirin davr qancha davom etadi?",
+      "c": "7–20 soatlik yashirin davr",
+      "w": [
+        "1–4 soatlik yashirin davr",
+        "6–10 soatlik yashirin davr",
+        "1–5 soatlik yashirin davr"
+      ],
+      "x": "«Kasallik 7–20 soatlik (o'rtacha 12 soat) yashirin davrdan keyin o'tkir qorin og'rig'i bilan boshlanadi»"
+    },
+    {
+      "q": "Muxomordan zaharlanish nima uchun juda kam uchraydi?",
+      "c": "uni iste'mol qilsa bo'ladigan qo'ziqorinlardan ajratish oson",
+      "w": [
+        "yashirin davri 1–4 soat, bemor terlaydi",
+        "u faqat Toshkent, Sirdaryo va Jizzax viloyatlarida uchraydi",
+        "uning zahari 26 foiz hollarda o'lim bilan tugaydi"
+      ],
+      "x": "«Muxomordan zaharlanish juda kam uchraydi, chunki uni iste'mol qilsa bo'ladigan qo'ziqorinlardan ajratish oson»"
+    },
+    {
+      "q": "Tuyaqorin urug'i aralashgan undan zaharlanish nimada namoyon bo'ladi?",
+      "c": "jigarning o'tkir zaharlanishida",
+      "w": [
+        "ensefalit va meningoensefalit belgilarida",
+        "diafragma va nafas mushaklarining zararlanishida",
+        "uzunchoq miyaga ta'sir qilib, o'lim bilan tugashida"
+      ],
+      "x": "«Tuyaqorin bilan zaharlanish 3–4 kundan so'ng jigarning o'tkir zaharlanishi bilan namoyon bo'ladi, 20–30 foizi o'lim bilan tugaydi»"
+    },
+    {
+      "q": "Randak urug'ida qanday zaharli moddalar bor?",
+      "c": "6,5 foizgacha zaharli saponin va gitarin",
+      "w": [
+        "zaharli alkaloidlar paxikarpin, sofokarpin va sofokarpidin",
+        "giossiamin va skopolamin",
+        "silutoksin va konin"
+      ],
+      "x": "«Randak urug'ida 6,5 foizgacha zaharli saponin va gitarin bor»"
+    },
+    {
+      "q": "Belladonna mevasidan zaharlanganda qanday belgilar paydo bo'ladi?",
+      "c": "ko'ngil aynishi, alahlash, ko'rish susayishi, qorachiq kengayishi",
+      "w": [
+        "es-xush xiralashishi, asab qo'zg'alishi, gallyusinatsiya",
+        "talvasa va nafas markazi falaji",
+        "uzunchoq miyaga ta'sir va ko'pincha o'lim"
+      ],
+      "x": "«Belladonna mevasida atropin bor: 3–4 dona mevadan keyin ko'ngil aynishi, alahlash, ko'rish susayishi, qorachiq kengayishi paydo bo'ladi»"
+    },
+    {
+      "q": "Amigdalin gidrolizda qaysi zaharli modda hosil qiladi?",
+      "c": "sianid kislota",
+      "w": [
+        "paxikarpin alkaloidi",
+        "silutoksin zahari",
+        "konin zahari"
+      ],
+      "x": "«gidrolizda sianid kislota hosil bo'lib»"
+    },
+    {
+      "q": "Danakli mevalarning qiyomi va murabbosidan nima uchun zaharlanmaydi?",
+      "c": "qaynatilganda amigdalin parchalanadi",
+      "w": [
+        "ularda solanin miqdori 0,002–0,01 foizdan oshmaydi",
+        "ular po'chog'i bilan iste'mol qilinmaydi",
+        "ular sianid kislota hosil qilmaydigan mevalardan tayyorlanadi"
+      ],
+      "x": "«Danakli mevalarning qiyomi va murabbosidan zaharlanmaydi, chunki qaynatilganda amigdalin parchalanadi»"
+    },
+    {
+      "q": "Ko'kargan va ungan kartoshkaning o'simtalarida solanin necha foizgacha oshadi?",
+      "c": "0,42–0,73 foizgacha",
+      "w": [
+        "0,002–0,01 foiz",
+        "0,03–0,064 foiz",
+        "6,5 foizgacha"
+      ],
+      "x": "«ochiqda saqlanib ko'kargan va ungan kartoshkaning o'simtalarida 0,42–0,73 foizgacha oshadi»"
+    },
+    {
+      "q": "Xlororganik pestitsidlar qanday xususiyatga ega?",
+      "c": "tashqi muhitda zaharlilik xususiyatini yo'qotmaydi va sut orqali o'tadi",
+      "w": [
+        "qaynatilganda parchalanib, zaharlilik xususiyatini yo'qotadi",
+        "kutish muddatidan keyin organizmda to'planmaydi",
+        "tashqi muhitda parchalanib, sut orqali o'tmaydi"
+      ],
+      "x": "«Xlororganik pestitsidlar tashqi muhitda zaharlilik xususiyatini yo'qotmaydi, kumulyativ xususiyatga ega, sut orqali o'tadi»"
+    }
+  ],
+  "125": [
+    {
+      "q": "Qaysi ko'rsatkichlar organoleptik ko'rsatkichlarga kiradi?",
+      "c": "hid, ta'm, rang va loyqalik",
+      "w": [
+        "tiniqlik, turg'unlik va pH",
+        "ishqoriylik, qattiqlik va minerallanish",
+        "oksidlanuvchanlik, azot birikmalari va og'ir metallar"
+      ],
+      "x": "«Organoleptik ko'rsatkichlarga hid, ta'm, rang va loyqalik kiradi»"
+    },
+    {
+      "q": "Ichimlik suvida hid va ta'm besh ballik tizimda necha balldan oshmasligi kerak?",
+      "c": "2 balldan oshmasligi kerak",
+      "w": [
+        "3 balldan oshmasligi kerak",
+        "5 balldan oshmasligi kerak",
+        "1 balldan oshmasligi kerak"
+      ],
+      "x": "«Hid va ta'm besh ballik tizimda baholanadi va ichimlik suvida 2 balldan oshmasligi kerak»"
+    },
+    {
+      "q": "Suv rangi qanday aniqlanadi va me'yori qancha?",
+      "c": "platina-kobalt shkalasi bilan solishtirilib, 20° gacha",
+      "w": [
+        "mg/dm³ da o'lchanib, 1,5 gacha",
+        "Snellen silindrida o'lchanib, 20 sm gacha",
+        "potensiometr bilan o'lchanib, 6–9 oralig'ida"
+      ],
+      "x": "«Rang platina-kobalt shkalasi bilan solishtirilib graduslarda ifodalanadi (me'yor 20° gacha)»"
+    },
+    {
+      "q": "Tiniqlik qanday o'lchanadi?",
+      "c": "Snellen silindrida santimetrda",
+      "w": [
+        "platina-kobalt shkalasida graduslarda",
+        "vodorod ko'rsatkichi bo'yicha potensiometrda",
+        "FEK-M da optik zichlik bo'yicha"
+      ],
+      "x": "«Tiniqlik Snellen silindrida santimetrda o'lchanadi»"
+    },
+    {
+      "q": "Turg'unlik qaysi holatda baholanadi?",
+      "c": "tiniqlik 20 sm yoki undan kam bo'lganda",
+      "w": [
+        "suv 24 soat tinch qoldirilganda",
+        "tiniqlik 20 sm yoki undan ko'p bo'lsa",
+        "suv tubidagi shrift aniq ko'ringanda"
+      ],
+      "x": "«Tiniqlik 20 sm yoki undan kam bo'lsa, turg'unlik ham baholanadi»"
+    },
+    {
+      "q": "Suvning pH ko'rsatkichi qanday aniqlanadi?",
+      "c": "lakmus qog'ozi, universal indikator yoki potensiometr yordamida",
+      "w": [
+        "Snellen silindrida shrift ko'ringuncha suv to'kish yordamida",
+        "platina-kobalt shkalasi bilan solishtirish yordamida",
+        "qaynatish yoki kimyoviy usul yordamida"
+      ],
+      "x": "«pH lakmus qog'ozi, universal indikator yoki potensiometr bilan aniqlanadi»"
+    },
+    {
+      "q": "Ishqoriylik qanday aniqlanadi?",
+      "c": "100 ml suvni metiloranj indikatori bilan titrlab",
+      "w": [
+        "100 ml suvni Kubel usulida kaliy permanganat bilan titrlab",
+        "100 ml suvni xromat indikatori ishtirokida titrlab",
+        "100 ml suvni Nessler reaktivi bilan titrlab"
+      ],
+      "x": "«Ishqoriylik 100 ml suvni metiloranj indikatori bilan 0,1 N xlorid kislota bilan titrlab aniqlanadi»"
+    },
+    {
+      "q": "Azot-ammiak va nitritni aniqlashda qaysi reaktivlar ishlatiladi?",
+      "c": "azot-ammiak uchun Nessler reaktivi, nitrit uchun Gris reaktivi",
+      "w": [
+        "azot-ammiak uchun Gris reaktivi, nitrit uchun Nessler reaktivi",
+        "azot-ammiak uchun disulfofenol usuli, nitrit uchun Kubel usuli",
+        "azot-ammiak uchun xromat indikatori, nitrit uchun metiloranj"
+      ],
+      "x": "«azot-ammiak Nessler reaktivi bilan, nitrit Gris reaktivi bilan»"
+    },
+    {
+      "q": "Qattiqlikning qaysi turi qaynatish bilan yo'qoladi?",
+      "c": "vaqtinchalik qattiqlik qaynatish bilan yo'qoladi",
+      "w": [
+        "doimiy qattiqlik qaynatish bilan yo'qoladi",
+        "umumiy qattiqlik 7 mg-ekv/dm³ gacha yo'qoladi",
+        "ishqoriylik qaynatish bilan yo'qoladi"
+      ],
+      "x": "«vaqtinchalik qattiqlik qaynatish bilan yo'qoladi, doimiy qattiqlik yo'qolmaydi»"
+    },
+    {
+      "q": "Mishyak uchun toksikologik belgi bo'yicha me'yor qancha?",
+      "c": "mishyak me'yori 0,05 mg/dm³",
+      "w": [
+        "mishyak me'yori 0,03 mg/dm³",
+        "mishyak me'yori 0,7 mg/dm³",
+        "mishyak me'yori 0,0005 mg/dm³"
+      ],
+      "x": "«mishyak 0,05, qo'rg'oshin 0,03, nitrat 45, nitrit 3,0, ammiak 2,0, ftor 0,7, simob 0,0005 mg/dm³»"
+    }
+  ]
+}

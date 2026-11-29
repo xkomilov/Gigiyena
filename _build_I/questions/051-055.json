@@ -1,0 +1,512 @@
+{
+  "051": [
+    {
+      "q": "Davlat sanitariya-epidemiologiya xizmatini kim boshqaradi?",
+      "c": "Prezident tayinlaydigan rais, ya'ni Bosh davlat sanitariya vrachi",
+      "w": [
+        "Vazirlar Mahkamasi tayinlaydigan birinchi o'rinbosar, ya'ni moliya vaziri",
+        "Sog'liqni saqlash vaziri taqdimnomasi bilan tayinlanadigan mansabdor shaxs",
+        "Tuman bo'limining bosh davlat sanitariya vrachi va uning o'rinbosari"
+      ],
+      "x": "«davlat sanitariya-epidemiologiya xizmatini Prezident tayinlaydigan rais, ya'ni Bosh davlat sanitariya vrachi boshqaradi»"
+    },
+    {
+      "q": "Rais nechta o'rinbosarga tayanadi va ularni kim tayinlaydi?",
+      "c": "Vazirlar Mahkamasi tayinlaydigan uch nafar o'rinbosarga",
+      "w": [
+        "Prezident tayinlaydigan ikki nafar o'rinbosarga",
+        "Sog'liqni saqlash vaziri tayinlaydigan besh nafar o'rinbosarga",
+        "Bosh davlat sanitariya vrachi tayinlaydigan to'rt nafar o'rinbosarga"
+      ],
+      "x": "«Rais Vazirlar Mahkamasi tomonidan tayinlanadigan uch nafar o'rinbosarga tayanadi»"
+    },
+    {
+      "q": "Sanepidqo'm qaysi vazirlik huzurida ishlaydi?",
+      "c": "Sog'liqni saqlash vazirligi huzurida",
+      "w": [
+        "Adliya vazirligi huzurida",
+        "Mudofaa vazirligi huzurida",
+        "Ichki ishlar vazirligi huzurida"
+      ],
+      "x": "«Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi (qisqacha Sanepidqo'm) Sog'liqni saqlash vazirligi huzurida ishlaydi»"
+    },
+    {
+      "q": "Sanepidqo'mning o'z vakolati doirasidagi qarorlari qaysi tashkilotlar va shaxslar uchun majburiy?",
+      "c": "Davlat boshqaruv organlari, xo'jalik birlashmalari va fuqarolar",
+      "w": [
+        "Sog'liqni saqlash vazirligi tizimidagi hududiy tashkilotlar",
+        "Mudofaa vazirligi va Ichki ishlar vazirligi bo'linmalari",
+        "Adliya vazirligi va Milliy gvardiya hududiy bo'linmalari"
+      ],
+      "x": "«Muhim jihat shuki, Sanepidqo'mning o'z vakolati doirasida qabul qilgan qarorlarini davlat boshqaruv organlari, xo'jalik birlashmalari, mahalliy hokimiyat, mulkchilik shaklidan qat'i nazar boshqa tashkilotlar va fuqarolar bajarishi majburiy»"
+    },
+    {
+      "q": "Sanitariya qoidalari, normalari va gigiyena normativlarini kim tasdiqlaydi?",
+      "c": "Bosh davlat sanitariya vrachi",
+      "w": [
+        "Adliya vazirligining ekspertiza bo'limi",
+        "Sog'liqni saqlash vaziri va uning o'rinbosarlari",
+        "Vazirlar Mahkamasi tayinlagan birinchi o'rinbosar"
+      ],
+      "x": "«Ularni Bosh davlat sanitariya vrachi tasdiqlaydi»"
+    },
+    {
+      "q": "Osoyishtalik deganda nima tushuniladi?",
+      "c": "Odamga yashash muhitining zararli ta'siri yo'q va hayoti uchun qulay sharoit ta'minlangan holat",
+      "w": [
+        "Sanitariya normalari joriy etilishini ta'minlovchi hududiy boshqarmalar va bo'limlar tizimi",
+        "Aholining sanitariya madaniyatini oshirishga qaratilgan davlat dasturlari majmuasi",
+        "Yuridik va jismoniy shaxslarning sanitariya qoidalariga rioya qilishini tekshirish tartibi"
+      ],
+      "x": "«Osoyishtalik deganda esa odamga yashash muhitining zararli ta'siri yo'q va uning hayoti uchun qulay sharoit ta'minlangan holat tushuniladi»"
+    },
+    {
+      "q": "Birinchi o'rinbosar qaysi masalalarga mas'ul?",
+      "c": "Sanitariya-gigiyena masalalariga",
+      "w": [
+        "Moliya-iqtisod masalalariga",
+        "Epidemiologiya va jamoat salomatligi masalalariga",
+        "Laboratoriyalar ishini yo'lga qo'yish masalalariga"
+      ],
+      "x": "«Birinchi o'rinbosar sanitariya-gigiyena masalalariga mas'ul»"
+    },
+    {
+      "q": "Karantinli va xavfli yuqumli kasalliklar tarqalish xavfi bo'lganda profilaktik emlash kimning qaroriga asosan joriy etiladi?",
+      "c": "Bosh davlat sanitariya vrachining qaroriga asosan",
+      "w": [
+        "Sog'liqni saqlash vazirining taqdimnomasiga asosan",
+        "Vazirlar Mahkamasi tayinlagan o'rinbosarning qaroriga asosan",
+        "Adliya vazirligining ijobiy xulosasiga asosan"
+      ],
+      "x": "«Masalan, karantinli va odam uchun xavfli yuqumli kasalliklar tarqalish xavfi bo'lganda profilaktik emlash aynan Bosh davlat sanitariya vrachining qaroriga asosan joriy etiladi»"
+    },
+    {
+      "q": "Sanitariya normalari ro'yxatga qo'yilishi uchun qanday shart bajariladi?",
+      "c": "Adliya vazirligida majburiy huquqiy ekspertizadan o'tib, ijobiy xulosa olinadi",
+      "w": [
+        "Mudofaa vazirligida majburiy sanitariya ekspertizasidan o'tib, hay'at majlisida eshitiladi",
+        "Prezident tomonidan lavozimga tayinlangan raisning qarori olinadi",
+        "Tuman bo'limlarida majburiy sanitariya ekspertizasidan o'tib, xulosa olinadi"
+      ],
+      "x": "«Adliya vazirligida majburiy huquqiy ekspertizadan o'tgach, ijobiy xulosa olinganidan keyingina ular ro'yxatga qo'yiladi»"
+    },
+    {
+      "q": "Mudofaa vazirligi va boshqa idoralarning sanitariya bo'linmalari ishiga kim uslubiy rahbarlik qiladi?",
+      "c": "Sanepidqo'mning xizmati",
+      "w": [
+        "Bosh davlat sanitariya vrachining o'rinbosari",
+        "Tuman (shahar) bo'limlari",
+        "Adliya vazirligi"
+      ],
+      "x": "«lekin ularning ishiga Sanepidqo'mning xizmati uslubiy rahbarlik qiladi va muvofiqlashtirib boradi»"
+    }
+  ],
+  "052": [
+    {
+      "q": "Uslubiy hujjat nimani aniqlashtirish va konkretlashtirish uchun tuziladi?",
+      "c": "Sanitariya qonunchiligining ayrim masalalarini",
+      "w": [
+        "Sanitariya qoidalarining majburiy talablarini",
+        "Sanitariya qoidalarining ro'yxatga olingan yilini",
+        "Hududiy boshqarmalarning yuridik shaxs maqomini"
+      ],
+      "x": "«Uslubiy hujjat sanitariya qonunchiligining ayrim masalalarini aniqlashtirish va konkretlashtirish uchun tuziladi»"
+    },
+    {
+      "q": "Uslubiy hujjat qaysi masalalarni yoritadi?",
+      "c": "O'lchash tartibi, namuna olish usuli va baholash mezoni",
+      "w": [
+        "Majburiy talablar va ularni tasdiqlovchi mansabdor shaxs",
+        "Sanitariya qonunchiligining asosini belgilovchi qonunlar",
+        "Standartning ro'yxatga olingan yili va tartib raqami"
+      ],
+      "x": "«o'lchash tartibi, namuna olish usuli, baholash mezoni, hisoblash formulasi, himoya choralarini tanlash tartibi»"
+    },
+    {
+      "q": "Uslubiy ko'rsatmalar nimani bosqichma-bosqich bayon etadi?",
+      "c": "O'lchash, baholash va tekshirish tartibini",
+      "w": [
+        "Alohida ishlab chiqarish yoki ish turi uchun talablarni",
+        "Aniq ishni bajarish tartibini",
+        "Sanitariya qonunchiligining muayyan masalasini oydinlashtirishni"
+      ],
+      "x": "«Ikkinchisi uslubiy ko'rsatmalar, ular o'lchash, baholash va tekshirish tartibini bosqichma-bosqich bayon etadi»"
+    },
+    {
+      "q": "Mehnat gigiyenasida uslubiy tavsiyalarni kimlar tuzadi?",
+      "c": "Ilmiy tadqiqot olib boradigan gigiyenistlar hamda ilmiy-tadqiqot va loyiha institutlari",
+      "w": [
+        "Adliya vazirligi va Bosh davlat sanitariya vrachi",
+        "Davlat organlari, yuridik va jismoniy shaxslar",
+        "Hududiy boshqarmalarning mehnat gigiyenasi bo'linmalari va laboratoriyalari"
+      ],
+      "x": "«Mehnat gigiyenasida uslubiy tavsiyalarni odatda shu sohada ilmiy tadqiqot olib boradigan gigiyenistlar va tegishli tarmoqning ilmiy-tadqiqot hamda loyiha institutlari birgalikda tuzadi»"
+    },
+    {
+      "q": "Majburiy talablarni davlat organlari, yuridik va jismoniy shaxslar uchun nima belgilaydi?",
+      "c": "Sanitariya qoidalari va normalari",
+      "w": [
+        "Uslubiy tavsiyalar",
+        "Tushuntirish xizmat xatlari",
+        "Uslubiy ko'rsatmalar"
+      ],
+      "x": "«Sanitariya qoidalari, normalari va gigiyena normativlari davlat organlari, yuridik va jismoniy shaxslar uchun majburiy talablarni belgilaydigan hujjatlardir»"
+    },
+    {
+      "q": "Uslubiy hujjat majburiy talabga nisbatan nima qiladi?",
+      "c": "Mavjud talabni bajarish yo'lini tushuntiradi",
+      "w": [
+        "Majburiy talabni o'zi yaratadi",
+        "Qonun va sanitariya qoidasi o'rnini bosadi",
+        "Normativ hujjatga zid ravishda talabni o'zgartiradi"
+      ],
+      "x": "«Uslubiy hujjat esa majburiy talabni o'zi yaratmaydi: u mavjud talabni bajarish yo'lini tushuntiradi»"
+    },
+    {
+      "q": "Standart raqamining oxirgi ikki raqami nimani bildiradi?",
+      "c": "Standart ro'yxatga olingan yilini",
+      "w": [
+        "Standartning tartib raqamini",
+        "Himoya vositalarini sinash usulini",
+        "Xavfsizlik me'yorlari guruhini"
+      ],
+      "x": "«Standart raqamining oxirgi ikki raqami uning ro'yxatga olingan yilini, undan oldingi raqamlar esa standart raqamini bildiradi»"
+    },
+    {
+      "q": "Sanitariya normalari o'zgarganda unga bog'liq uslubiy hujjat bilan nima qilinadi?",
+      "c": "U ham qayta ko'rib chiqiladi",
+      "w": [
+        "U majburiy talabni o'zi yaratadi",
+        "U sanitariya qoidasi o'rnini bosadi",
+        "U Adliya vazirligida ekspertizadan o'tadi"
+      ],
+      "x": "«Sanitariya normalari o'zgarganda, unga bog'liq uslubiy hujjat ham qayta ko'rib chiqiladi»"
+    },
+    {
+      "q": "Uslub noto'g'ri tanlansa, qanday oqibat bo'ladi?",
+      "c": "O'lchov xato chiqadi va natija tekshiruvda e'tirozga sabab bo'ladi",
+      "w": [
+        "Sanitariya qoidasi o'z kuchini yo'qotadi va qayta ko'rib chiqiladi",
+        "Normativ hujjat uslubiy tavsiya bilan almashtiriladi",
+        "Natija Adliya vazirligida ekspertizadan o'tadi"
+      ],
+      "x": "«Agar uslub noto'g'ri tanlansa, o'lchov xato chiqadi va natija tekshiruvda e'tirozga sabab bo'ladi»"
+    },
+    {
+      "q": "Mehnat gigiyenasi hujjatlari tizimining eng yuqorisida nima turadi?",
+      "c": "Qonunlar, ular sanitariya qonunchiligining asosini belgilaydi",
+      "w": [
+        "Standartlar, sanitariya qoidalari va normalari, ya'ni davlat hujjatlari",
+        "Uslubiy ko'rsatmalar va tushuntirish xizmat xatlari, ya'ni eng quyi pog'ona",
+        "Uslubiy tavsiyalar va xizmat xatlari, ya'ni zinapoyaning quyi pog'onasi"
+      ],
+      "x": "«Eng yuqorida qonunlar turadi, ular sanitariya qonunchiligining asosini belgilaydi»"
+    }
+  ],
+  "053": [
+    {
+      "q": "Mehnatni muhofaza qilish deb nimaga aytiladi?",
+      "c": "Inson hayoti, sog'ligi va ish qobiliyatini saqlashga qaratilgan huquqiy, tashkiliy va texnik tadbirlar tizimiga",
+      "w": [
+        "Xavfli va zararli omillar ta'siri istisno qilinadigan mehnat sharoitlari holatiga",
+        "Ish beruvchi mablag'lari hisobidan shaxsiy himoya vositalari bilan ta'minlash tizimiga",
+        "Kasaba uyushmalari tomonidan ish joylarida olib boriladigan jamoatchilik nazorati tizimiga"
+      ],
+      "x": "«Mehnatni muhofaza qilish deb mehnat jarayonida inson xavfsizligi, hayoti, sog'ligi va ish qobiliyatini saqlashga qaratilgan huquqiy, ijtimoiy-iqtisodiy, tashkiliy, texnik, sanitariya-gigiyena, davolash-profilaktika va reabilitatsiya tadbirlari va vositalari tizimiga aytiladi»"
+    },
+    {
+      "q": "Mehnat xavfsizligi va gigiyenasi qanday sharoitlar holatini bildiradi?",
+      "c": "Xavfli va zararli omillar ta'siri istisno qilinadigan mehnat sharoitlari holatini",
+      "w": [
+        "Inson hayoti va ish qobiliyatini saqlashga qaratilgan huquqiy va texnik tadbirlar tizimini",
+        "Xodim ish beruvchi mablag'lari hisobidan himoya vositalari bilan ta'minlanadigan holatni",
+        "Xodim hayoti va sog'ligi uchun xavf tasdiqlangan holatni"
+      ],
+      "x": "«Mehnat xavfsizligi va gigiyenasi esa xodim uchun xavfli va zararli ishlab chiqarish omillari ta'siri istisno qilinadigan mehnat sharoitlari holati hamda ularning inson salomatligi va funksional holatiga ta'siri profilaktikasiga qaratilgan choralar tizimidir»"
+    },
+    {
+      "q": "Xodim xavfli ishdan qachon bosh tortishga haqli?",
+      "c": "Xavf davlat nazorati va tekshiruvini amalga oshiruvchi organlar tomonidan tasdiqlangan bo'lsa",
+      "w": [
+        "Xodim shaxsiy himoya vositalarini o'zi sotib olishni talab qilgan bo'lsa",
+        "Ish beruvchi xodimni intizomiy javobgarlikka tortgan bo'lsa",
+        "Xodim navbatdan tashqari tibbiy ko'rik o'tkazilishini talab qilgan bo'lsa"
+      ],
+      "x": "«Shart shuki, bunday holatlar davlat nazorati va tekshiruvini amalga oshiruvchi organlar tomonidan tasdiqlangan bo'lishi kerak»"
+    },
+    {
+      "q": "Majburiy tibbiy ko'rik vaqtida xodim uchun nima saqlanadi?",
+      "c": "Ish joyi (lavozimi) va o'rtacha oylik ish haqi",
+      "w": [
+        "Imtiyoz va kompensatsiyalar hamda qayta tayyorgarlik",
+        "Shaxsiy himoya vositalari va qayta tayyorgarlik",
+        "Kasaba uyushmasi vakili va ikki soat ish vaqti"
+      ],
+      "x": "«Ko'rik vaqtida xodimning ish joyi (lavozimi) va o'rtacha oylik ish haqi saqlanadi»"
+    },
+    {
+      "q": "Mehnatni muhofaza qilish bo'yicha vakil etilgan shaxsga qancha ish vaqti ajratiladi?",
+      "c": "Har haftada kamida ikki soat",
+      "w": [
+        "Har kuni kamida ikki soat",
+        "Har oyda kamida ikki soat",
+        "Har haftada kamida o'n sakkiz soat"
+      ],
+      "x": "«Mehnatni muhofaza qilish bo'yicha vakil etilgan shaxsga har haftada kamida ikki soat ish vaqti ajratiladi»"
+    },
+    {
+      "q": "Ish beruvchi qaysi xodimlarning majburiy tibbiy ko'rikdan o'tishini tashkil etishi shart?",
+      "c": "O'n sakkiz yoshga to'lmaganlar va nogironligi bo'lgan shaxslarning",
+      "w": [
+        "Ishdan bosh tortgan xodimlar va kasaba uyushmalari vakillarining",
+        "Baxtsiz hodisada mayib bo'lgan xodimlar va ularning vakillarining",
+        "Mast holatda aniqlangan xodimlar va qoidabuzar xodimlarning"
+      ],
+      "x": "«Ish beruvchi o'n sakkiz yoshga to'lmaganlar, umumiy pensiya yoshiga yetganlar, nogironligi bo'lgan shaxslar hamda bir qator kasb va ishlab chiqarishlar xodimlarining ishga kirishda va ish davomida majburiy tibbiy ko'rikdan o'tishini tashkil etishi shart»"
+    },
+    {
+      "q": "Xodim ish beruvchidan qaysi masalalar haqida ma'lumot olishga haqli?",
+      "c": "Mehnat sharoitlari va kasb kasalliklariga chalinish ehtimoli haqida",
+      "w": [
+        "Nazorat organlarining qarori va sudga shikoyat qilish tartibi haqida",
+        "Boshqa xodimlarning ish haqi va intizomiy javobgarligi haqida",
+        "Ish beruvchining mablag'lari va ijtimoiy sug'urta hisobi haqida"
+      ],
+      "x": "«Xodim ish beruvchidan mehnat sharoitlari to'g'risida, shu jumladan kasb kasalliklari va boshqa kasalliklarga chalinish ehtimoli haqida ma'lumot olishga haqli»"
+    },
+    {
+      "q": "Xodim shaxsiy himoya vositalari bilan kimning mablag'lari hisobidan ta'minlanadi?",
+      "c": "Ish beruvchi mablag'lari hisobidan",
+      "w": [
+        "Xodimning o'z mablag'lari hisobidan",
+        "Kasaba uyushmasi mablag'lari hisobidan",
+        "Nazorat organi mablag'lari hisobidan"
+      ],
+      "x": "«Xodim mehnatni muhofaza qilishga oid normalar va talablarga muvofiq ish beruvchi mablag'lari hisobidan shaxsiy himoya vositalari bilan ta'minlanish huquqiga ega»"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri ish beruvchining majburiyati emas, huquqi hisoblanadi?",
+      "c": "Nazorat organlari qarori ustidan sudga yoki yuqori organga shikoyat qilish",
+      "w": [
+        "Xodimlarni majburiy ijtimoiy sug'urtalash",
+        "Baxtsiz hodisa va kasb kasalliklarini tekshirish va hisobini yuritish",
+        "Nazorat organlarining ko'rsatmasini bajarish"
+      ],
+      "x": "«nazorat organlari qarori ustidan sudga yoki yuqori organga shikoyat qilishga va talablarga rioya qilganlarni rag'batlantirishga haqli»"
+    },
+    {
+      "q": "Mehnatni muhofaza qilish talablari buzilishi tufayli xodimning ish o'rni tugatilsa, nima bo'ladi?",
+      "c": "U ish beruvchi hisobidan qayta tayyorgarlikdan o'tadi",
+      "w": [
+        "U ish beruvchi hisobidan majburiy ijtimoiy sug'urtaga olinadi",
+        "U nazorat organiga so'rovnoma berib, sudga murojaat etadi",
+        "U ishdan bosh tortib, vakil etilgan shaxsga murojaat qiladi"
+      ],
+      "x": "«Mehnatni muhofaza qilishga oid talablar buzilishi tufayli uning ish o'rni tugatilsa, ish beruvchi hisobidan qayta tayyorgarlikdan o'tadi»"
+    }
+  ],
+  "054": [
+    {
+      "q": "Mehnat muhofazasi va sharoitlari uchun asosiy javobgar shaxs kim?",
+      "c": "Ish beruvchi, ya'ni xodim bilan mehnat shartnomasi tuzgan yuridik yoki jismoniy shaxs",
+      "w": [
+        "Bosh muhandis, ya'ni xavfsiz texnologiyalarni joriy etishni tashkil etuvchi mansabdor shaxs",
+        "Sex boshlig'i, ya'ni bo'linma doirasida talablarga rioya etilishini ta'minlovchi mansabdor shaxs",
+        "Yuridik xizmat, ya'ni qoidabuzar xodimlar bo'yicha huquqiy xulosa beruvchi mutaxassis"
+      ],
+      "x": "«Asosiy javobgar shaxs ish beruvchi, ya'ni xodim bilan mehnat shartnomasi tuzgan yuridik yoki jismoniy shaxsdir»"
+    },
+    {
+      "q": "Bosh muhandis bo'linmalarda mehnat sharoitini, uskunalar va saqlagich qurilmalar sozligini qanchalik tez-tez tekshiradi?",
+      "c": "Kamida har chorakda",
+      "w": [
+        "Kamida har haftada",
+        "Kamida har haftada ikki soat",
+        "Kamida har chorakda ikki marta"
+      ],
+      "x": "«kamida har chorakda bo'linmalarda mehnat sharoitini, uskunalar va saqlagich qurilmalar sozligini tekshiradi»"
+    },
+    {
+      "q": "Tashkilot rahbari mehnat muhofazasi bo'yicha javobgarlikni boshqa shaxsga o'tkazsa, nima bo'ladi?",
+      "c": "Rahbar mutaxassisga vazifa topshirishi mumkin, lekin javobgarlikni o'zida saqlaydi",
+      "w": [
+        "Mutaxassisga vazifa topshirsa, javobgarlik unga to'liq o'tadi",
+        "Bo'linma rahbariga vazifa topshirsa, javobgarlik bo'linma rahbariga o'tadi",
+        "Xizmat mutaxassisi javobgarlikni to'liq o'z zimmasiga oladi"
+      ],
+      "x": "«rahbar mutaxassisga vazifa topshirishi mumkin, lekin javobgarlikni o'zida saqlaydi»"
+    },
+    {
+      "q": "Rahbar sog'lom va xavfsiz mehnat sharoitlarini yaxshilash bo'yicha chora-tadbirlar rejasining bajarilishini qanchalik tez-tez ko'rib chiqadi?",
+      "c": "Kamida har chorakda bir marta",
+      "w": [
+        "Kamida har yili bir marta",
+        "Kamida har haftada bir marta",
+        "Kamida har kuni bir marta"
+      ],
+      "x": "«Rejaning bajarilishini kamida har chorakda bir marta ko'rib chiqadi»"
+    },
+    {
+      "q": "Mehnatni muhofaza qilish xizmati mutaxassisi qanday huquqqa ega?",
+      "c": "Qoidabuzarlarni javobgarlikka tortish bo'yicha rahbarga taqdimnoma kiritish huquqiga",
+      "w": [
+        "Xodimlarni majburiy ijtimoiy sug'urtalash va hisobini yuritish huquqiga",
+        "Chora-tadbirlar rejasini tasdiqlash va ularni moliyalashtirish huquqiga",
+        "Kasaba uyushmasi takliflarini ko'rib chiqish va javob berish huquqiga"
+      ],
+      "x": "«Xizmat mutaxassisi me'yor talablariga rioya etilishini nazorat qiladi, ijrosi majburiy ko'rsatmalar beradi va qoidabuzarlarni javobgarlikka tortish bo'yicha rahbarga taqdimnoma kiritish huquqiga ega»"
+    },
+    {
+      "q": "Yuridik xizmat tashkilotga yetgan zarar bo'yicha nimani aniqlaydi?",
+      "c": "Xavfsizlik qoidalari buzilishidan yetgan zararning regress qiymatini",
+      "w": [
+        "Chora-tadbirlar rejasi uchun kerakli mablag'ni va uning sarflanishini",
+        "Baxtsiz hodisa va kasb kasalliklarini tekshirish hisobini",
+        "Yangi texnologik jarayonlarning xavfsizlik darajasini va sozligini"
+      ],
+      "x": "«Yuridik xizmat esa qoidabuzar xodimlarni javobgarlikka tortish bo'yicha huquqiy xulosa beradi va xavfsizlik qoidalari buzilishi tufayli tashkilotga yetgan zararning regress qiymatini aniqlaydi»"
+    },
+    {
+      "q": "Mehnatni muhofaza qilish talablariga rioya etilishi ustidan davlat nazoratini qaysi organ amalga oshiradi?",
+      "c": "Kambag'allikni qisqartirish va bandlik vazirligi",
+      "w": [
+        "Mehnatni muhofaza qilish xizmati va uning bo'linmalari",
+        "Kasaba uyushmalari va xodimlarning vakillari",
+        "Tashkilot rahbari va bosh muhandis"
+      ],
+      "x": "«maxsus vakolatli davlat organi, ya'ni Kambag'allikni qisqartirish va bandlik vazirligi va uning hududiy bo'linmalari»"
+    },
+    {
+      "q": "Zararli sharoitda ishlovchilarga ish beruvchi nima berilishini ta'minlaydi?",
+      "c": "Sut yoki unga teng ovqat mahsulotlari",
+      "w": [
+        "Kasaba uyushmasi takliflari asosida qo'shimcha ish haqi",
+        "Qayta tayyorgarlikdan o'tish uchun mablag'",
+        "Xavfsizlik standartlari bo'yicha o'qish kursi"
+      ],
+      "x": "«Zararli sharoitda ishlovchilarga sut yoki unga teng ovqat mahsulotlari berilishini ta'minlaydi»"
+    },
+    {
+      "q": "Bosh muhandis yangi yoki qayta qurilgan obyektlarni foydalanishga qabul qilishda nimani nazorat qiladi?",
+      "c": "Me'yor talablariga rioya etilishini",
+      "w": [
+        "Mablag'larning to'g'ri sarflanishini",
+        "Xodimlarning ijtimoiy sug'urtalanishini",
+        "Zararli sharoitda sut berilishini"
+      ],
+      "x": "«yangi yoki qayta qurilgan obyektlarni foydalanishga qabul qilishda me'yor talablariga rioya etilishini nazorat qiladi»"
+    },
+    {
+      "q": "Mehnat muhofazasi bo'yicha javobgarlik tashkilotda qanday taqsimlangan?",
+      "c": "Yuqoridan pastga qarab taqsimlangan",
+      "w": [
+        "Pastdan yuqoriga qarab taqsimlangan",
+        "Faqat tashkilot rahbariga yuklangan",
+        "Xodimning o'ziga to'liq o'tkazilgan"
+      ],
+      "x": "«Demak, javobgarlik yuqoridan pastga qarab taqsimlangan»"
+    }
+  ],
+  "055": [
+    {
+      "q": "Mukammal sanitariya tekshiruvi yil davomida qachon o'tkaziladi?",
+      "c": "Uchinchi chorakning oxirida va to'rtinchi chorakning boshida",
+      "w": [
+        "Birinchi chorakning oxirida va ikkinchi chorakning boshida",
+        "Ikkinchi chorakning oxirida va uchinchi chorakning boshida",
+        "To'rtinchi chorakning oxirida va birinchi chorakning boshida"
+      ],
+      "x": "«Mukammal sanitariya tekshiruvi rejali tekshiruv hisoblanadi va uchinchi chorakning oxirida hamda to'rtinchi chorakning boshida o'tkaziladi»"
+    },
+    {
+      "q": "Mavzuiy tekshiruv nimaga qaratiladi?",
+      "c": "Bitta masalaga",
+      "w": [
+        "Obyektni keng qamrab olishga",
+        "Avval berilgan ko'rsatmalar bajarilganini tekshirishga",
+        "Yillik ish rejasini tuzishga"
+      ],
+      "x": "«mavzuiy tekshiruv bitta masalaga qaratiladi»"
+    },
+    {
+      "q": "Mukammal tekshiruvda qaydnoma necha nusxada yoziladi?",
+      "c": "Ikki nusxada",
+      "w": [
+        "Uch nusxada",
+        "To'rt nusxada",
+        "Bir nusxada"
+      ],
+      "x": "«Yettinchida qaydnoma ikki nusxada yoziladi»"
+    },
+    {
+      "q": "Tekshiruv yakunida olingan ma'lumotlar tuzilishi nechta qismdan iborat dalolatnomada aks ettiriladi?",
+      "c": "To'rt qismdan iborat",
+      "w": [
+        "Uch qismdan iborat",
+        "Sakkiz qismdan iborat",
+        "Ikki qismdan iborat"
+      ],
+      "x": "«Tekshiruv yakunida olingan ma'lumotlar tuzilishi to'rt qismdan iborat bo'lgan dalolatnomada aks ettiriladi»"
+    },
+    {
+      "q": "Sinovli tekshiruvning asosiy maqsadi nima?",
+      "c": "Takliflar qachon va qanday bajarilganini aniqlash",
+      "w": [
+        "Korxona uchun sanitariya pasportini tuzish va yangilash",
+        "Xodimlarning mehnat qobiliyati guruhlarini aniqlash va hisobga olish",
+        "Hududlar va yordamchi xonalarni yozma ta'riflash"
+      ],
+      "x": "«Sinovli tekshiruvning asosiy maqsadi takliflar qachon va qanday bajarilganini hamda ularning samaradorligini aniqlashdir»"
+    },
+    {
+      "q": "Mukammal sanitariya tekshiruvini kim o'tkazadi?",
+      "c": "Mehnat gigiyenasi shifokori va uning yordamchisi",
+      "w": [
+        "Tor mutaxassislar va sanitariya militsiyasi xodimlari",
+        "Hokimiyat va kommunal xo'jalik xodimlari",
+        "Korxona ma'muriyati va muhandis-texnik xodimlar"
+      ],
+      "x": "«Tekshiruvni mehnat gigiyenasi shifokori va uning yordamchisi o'tkazadi»"
+    },
+    {
+      "q": "Mukammal sanitariya tekshiruvi nima maqsadda o'tkaziladi?",
+      "c": "Obyektlarning sanitariya holatini chuqur tahlil qilish",
+      "w": [
+        "Korxonada kundalik sanitariya nazoratini yuritish va hisobot tuzish",
+        "Sanitariya qoidalari buzilganda ma'muriy jarima solish",
+        "Aholi shikoyatlarini o'rganish va tahlil qilish"
+      ],
+      "x": "«Mukammal sanitariya tekshiruvi ishlab chiqarish obyektlarining sanitariya holatini chuqur tahlil qilish uchun o'tkaziladi»"
+    },
+    {
+      "q": "Biologik omillarga nimalar kiradi?",
+      "c": "Patogen mikroblar, ulardan hosil bo'luvchi moddalar",
+      "w": [
+        "Havo harorati, namligi va havo harakati",
+        "Zaharli, qichishtiruvchi va kanserogen moddalar",
+        "Jismoniy va asab-ruhiy zo'riqish hamda ish monotonligi"
+      ],
+      "x": "«Biologik omillarga patogen mikroblar, ulardan hosil bo'luvchi moddalar, o'simlik va hayvon qismlarining ta'siri kiradi»"
+    },
+    {
+      "q": "Rejalidan tashqari tekshiruv qachon o'tkazilishi mumkin?",
+      "c": "Muammoli vaziyat paydo bo'lganda yoki holat yomonlashganda",
+      "w": [
+        "Reja-topshiriq tuzilgandan keyin muddatlar kelishilganda",
+        "Qaydnoma ikki nusxada yozilganda",
+        "Sinovli tekshiruv natijalari tasdiqlanganda"
+      ],
+      "x": "«Muammoli vaziyat paydo bo'lganda yoki sanitariya-epidemiologik holat yomonlashganda tekshiruv o'tkazilishi mumkin»"
+    },
+    {
+      "q": "Mukammal tekshiruvda gigiyenik baho nimaga tayanadi?",
+      "c": "Laboratoriya tekshiruvlari va o'lchov asboblari natijalariga",
+      "w": [
+        "Faqat ko'rish yoki so'rov orqali olingan ma'lumotga",
+        "Korxona ma'muriyati bilan kelishilgan muddatlarga",
+        "Sanitariya pasporti va hokimiyat ma'lumotlariga"
+      ],
+      "x": "«Tekshiruv davomida olinadigan barcha ma'lumot albatta laboratoriya tekshiruvlariga va o'lchov asboblari yordamida olingan natijalarga asoslanadi»"
+    }
+  ]
+}
