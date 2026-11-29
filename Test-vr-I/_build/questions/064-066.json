@@ -1,0 +1,338 @@
+{
+ "064": [
+  {
+   "q": "Mahsulotlar sifati bo'yicha nechta toifaga bo'linadi?",
+   "c": "Mahsulotlar sifati bo'yicha olti toifaga bo'linadi",
+   "w": [
+    "Mahsulotlar sifati bo'yicha uch toifaga bo'linadi",
+    "Mahsulotlar sifati bo'yicha to'rt toifaga bo'linadi",
+    "Mahsulotlar sifati bo'yicha besh toifaga bo'linadi"
+   ],
+   "x": "«Mahsulotlar sifati bo'yicha olti toifaga bo'linadi»"
+  },
+  {
+   "q": "Ozuqaviy qiymati pasaygan mahsulotga qaysilar kiradi?",
+   "c": "Namligi yuqori non, yog'liligi kamaytirilgan qaymoq yoki yog'i pasaytirilgan sut",
+   "w": [
+    "Yaroqlilik muddati o'tgan, tarkibi va ishlab chiqaruvchisi noma'lum mahsulot",
+    "Ruxsat etilgan darajadan ortiq pestitsid, qo'rg'oshin va mishyak bor mahsulot",
+    "Smetanaga tvorog, qatiq yoki kraxmal aralashtirilgan soxta mahsulot"
+   ],
+   "x": "«Bunga namligi yuqori non, yog'liligi kamaytirilgan qaymoq yoki yog'i pasaytirilgan sut kiradi»"
+  },
+  {
+   "q": "40 sm2 maydonda qanday finnali go'sht shartli yaroqli hisoblanadi?",
+   "c": "Uchtadan kam finnasi bo'lgan go'sht",
+   "w": [
+    "Uchtadan ko'p finnasi bo'lgan go'sht",
+    "Beshtadan kam finnasi bo'lgan go'sht",
+    "Bitta ham finnasi yo'q go'sht"
+   ],
+   "x": "«40 sm2 maydonda uchtadan kam finnasi bo'lgan go'sht kiradi»"
+  },
+  {
+   "q": "Finnali go'shtni ochiq qozonda qancha vaqt qaynatiladi?",
+   "c": "Ochiq qozonda 3 soat",
+   "w": [
+    "Ochiq qozonda 2,5 soat",
+    "Ochiq qozonda 2 soat",
+    "Ochiq qozonda 1 soat"
+   ],
+   "x": "«Qayta ishlash korxonasida ochiq qozonda 3 soat, 0,5 MPa dan yuqori bosimli yopiq qozonda 2,5 soat ishlanadi»"
+  },
+  {
+   "q": "Finnali go'sht zararsiz hisoblanishi uchun bo'lak ichida harorat qancha bo'lishi kerak?",
+   "c": "Bo'lak ichida harorat kamida 80 °C bo'lsa",
+   "w": [
+    "Bo'lak ichida harorat kamida 40 °C bo'lsa",
+    "Bo'lak ichida harorat kamida 20 °C bo'lsa",
+    "Bo'lak ichida harorat kamida 120 °C bo'lsa"
+   ],
+   "x": "«bo'lak ichida harorat kamida 80 °C bo'lsa, go'sht zararsiz hisoblanadi»"
+  },
+  {
+   "q": "Kofe surrogati tarkibida nimalar bo'lmaydi?",
+   "c": "Kofein va teobromin kabi tonuslovchi moddalar",
+   "w": [
+    "Qovurilgan arpa donidan olingan moddalar",
+    "Tabiiy kofening yorlig'i va nomi",
+    "Sintetik shirinlatgich va xushbo'ylagich"
+   ],
+   "x": "«kofe surrogati tabiiy kofeni eslatadi, ammo kofein va teobromin kabi tonuslovchi moddalarni tutmaydi»"
+  },
+  {
+   "q": "Qanday zichlikdagi sut suv qo'shilgan yoki kasal sigirdan olingan hisoblanadi?",
+   "c": "Zichligi 1027 g/dm3 dan past sut",
+   "w": [
+    "Zichligi 1127 g/dm3 dan past sut",
+    "Zichligi 127 g/dm3 dan past sut",
+    "Zichligi 1027 g/dm3 dan yuqori sut"
+   ],
+   "x": "«Zichligi 1027 g/dm3 dan past sut suv qo'shilgan yoki kasal sigirdan olingan hisoblanadi»"
+  },
+  {
+   "q": "Sutda soda bo'lsa, rozol kislota eritmasi qo'shilganda sut qanday rangga kiradi?",
+   "c": "Sut pushti yoki zarg'aldoq rangga kiradi",
+   "w": [
+    "Sut ko'k rangga kirib, kraxmal borligini bildiradi",
+    "Sut och havorang tusga kirib, soxtalashtirishni bildiradi",
+    "Sut ivib, kislotalilik oshganini bildiradi"
+   ],
+   "x": "«soda bo'lsa, sut pushti yoki zarg'aldoq rangga kiradi»"
+  },
+  {
+   "q": "Kraxmal qaysi eritma bilan aniqlanadi?",
+   "c": "Lyugol eritmasi",
+   "w": [
+    "Rozol kislota eritmasi",
+    "Ammoniy molibdat eritmasi",
+    "Natriy atsetat eritmasi"
+   ],
+   "x": "«Kraxmal Lyugol eritmasi bilan ko'karish orqali topiladi»"
+  },
+  {
+   "q": "Shartli yaroqli go'sht ishlovsiz iste'mol qilinsa qaysi kasallik rivojlanadi?",
+   "c": "Teniidoz",
+   "w": [
+    "Trixinellyoz",
+    "Xavfli kamqonlik",
+    "Zaharlanish va yuqumli kasallik"
+   ],
+   "x": "«Shartli yaroqli go'sht ishlovsiz iste'mol qilinsa, tasmasimon chuvalchang finnalari orqali teniidoz rivojlanadi»"
+  },
+  {
+   "q": "Shartli yaroqli go'sht va submahsulotlardan qayerda foydalanish taqiqlanadi?",
+   "c": "Go'daklar oziq-ovqatini tayyorlashda",
+   "w": [
+    "Kasalxonalar va bolalar jamoalarida",
+    "Bolalar jamoalarida",
+    "Qayta ishlash korxonasida"
+   ],
+   "x": "«Go'daklar oziq-ovqatini tayyorlashda shartli yaroqli go'sht va submahsulotlardan foydalanish taqiqlanadi»"
+  }
+ ],
+ "065": [
+  {
+   "q": "Sog'lom hayvon go'shtiga qanday tamg'a bosiladi?",
+   "c": "Binafsha tamg'a",
+   "w": [
+    "Qizil tamg'a",
+    "Qizil tamg'a va shtamp",
+    "Shtampsiz tamg'a"
+   ],
+   "x": "«Sog'lom hayvon go'shtiga binafsha tamg'a bosiladi»"
+  },
+  {
+   "q": "Go'sht tanasidan olinadigan butun bo'lakning massasi kamida qancha bo'lishi kerak?",
+   "c": "Massasi kamida 200 g bo'lgan butun bo'lak",
+   "w": [
+    "Massasi kamida 2 g bo'lgan butun bo'lak",
+    "Massasi kamida 20 g bo'lgan butun bo'lak",
+    "Massasi kamida 2 kg bo'lgan butun bo'lak"
+   ],
+   "x": "«Go'sht tanasi yoki uning qismidan massasi kamida 200 g bo'lgan butun bo'lak olinadi»"
+  },
+  {
+   "q": "Uchuvchi yog' kislotalari qancha bo'lsa go'sht shubhali hisoblanadi?",
+   "c": "100 g go'shtga 4 dan 9 mg gacha",
+   "w": [
+    "100 g go'shtga 4 mg gacha",
+    "100 g go'shtga 9 mg dan yuqori",
+    "100 g go'shtga 40 dan 90 mg gacha"
+   ],
+   "x": "«Go'sht 4 mg gacha yangi, 4 dan 9 mg gacha shubhali, 9 mg dan oshsa yangi emas hisoblanadi»"
+  },
+  {
+   "q": "Bulyon tayyorlash uchun qancha qiyma va suv olinadi?",
+   "c": "20 g qiyma va 60 ml distillangan suv",
+   "w": [
+    "2 g qiyma va 6 ml distillangan suv",
+    "200 g qiyma va 600 ml distillangan suv",
+    "60 g qiyma va 20 ml distillangan suv"
+   ],
+   "x": "«Bulyon uchun 20 g qiyma 60 ml distillangan suv bilan qaynoq suv hammomiga qo'yiladi»"
+  },
+  {
+   "q": "Trixinelloskopiyada diafragma oyoqchalaridan qancha namuna olinadi?",
+   "c": "60 g dan ikkita namuna",
+   "w": [
+    "6 g dan ikkita namuna",
+    "600 g dan ikkita namuna",
+    "60 g dan bitta namuna"
+   ],
+   "x": "«Diafragma oyoqchalaridan, ular bo'lmasa qovurg'a qismidan, qovurg'alararo yoki bo'yin mushaklaridan 60 g dan ikkita namuna olinadi»"
+  },
+  {
+   "q": "Trixinelloskopiyada har namunadan nechta kesma tayyorlanadi?",
+   "c": "Har namunadan 12 ta kesma",
+   "w": [
+    "Har namunadan 2 ta kesma",
+    "Har namunadan 24 ta kesma",
+    "Har namunadan 60 ta kesma"
+   ],
+   "x": "«Har namunadan suli donidan katta bo'lmagan 12 ta kesma tayyorlanib, 24 bo'limli kompressoriumga joylanadi»"
+  },
+  {
+   "q": "Cho'chqa go'shtini muzlatib zararsizlantirishda qanday rejim qo'llanadi?",
+   "c": "-12 °C da 10 kun ushlanadi",
+   "w": [
+    "-12 °C da 4 kun ushlanadi",
+    "-13 °C da 10 kun ushlanadi",
+    "-18 °C da 3 kun ushlanadi"
+   ],
+   "x": "«Cho'chqa go'shtida mushaklar harorati -10 °C ga yetkazilib, -12 °C da 10 kun yoki -13 °C da 4 kun ushlanadi»"
+  },
+  {
+   "q": "Kuchli tuzlash usulida mushak qalinligida tuz qancha bo'lishi va go'sht qancha turishi lozim?",
+   "c": "Kamida 7 foiz tuz va 20 kun sho'r suvda",
+   "w": [
+    "Kamida 70 foiz tuz va 2 kun sho'r suvda",
+    "Kamida 1 foiz tuz va 20 kun sho'r suvda",
+    "Kamida 7 foiz tuz va 2 kun sho'r suvda"
+   ],
+   "x": "«Kuchli tuzlashda mushak qalinligida tuz kamida 7 foiz bo'lishi va go'sht 20 kun sho'r suvda turishi lozim»"
+  },
+  {
+   "q": "Prion profilaktikasi uchun necha oydan katta hayvonlarning bosh suyagi va miyasi ovqatga ishlatilmaydi?",
+   "c": "12 oydan katta",
+   "w": [
+    "1 oydan katta",
+    "2 oydan katta",
+    "24 oydan katta"
+   ],
+   "x": "«12 oydan katta qoramol, echki va qo'yning bosh suyagi, miyasi, ko'zi, orqa miyasi hamda umurtqa ustuni ovqatga ishlatilmaydi»"
+  },
+  {
+   "q": "Natriy nitrit kolbasaga qanday holda qo'shiladi?",
+   "c": "2,5 foizdan oshmaydigan eritma holida",
+   "w": [
+    "25 foizdan oshmaydigan eritma holida",
+    "0,25 foizdan oshmaydigan eritma holida",
+    "Quruq holida"
+   ],
+   "x": "«Natriy nitrit faqat 2,5 foizdan oshmaydigan eritma holida qo'shiladi, quruq nitrit ishlatilmaydi»"
+  },
+  {
+   "q": "Baliq namunasida laboratoriya uchun o'rtacha namuna qancha qilib tuziladi?",
+   "c": "Kamida 400 g qilib tuziladi",
+   "w": [
+    "Kamida 40 g qilib tuziladi",
+    "Kamida 4 kg qilib tuziladi",
+    "Kamida 1,5 kg qilib tuziladi"
+   ],
+   "x": "«laboratoriya uchun o'rtacha namuna kamida 400 g qilib tuziladi»"
+  }
+ ],
+ "066": [
+  {
+   "q": "Go'sht va baliq orqali yuqadigan kasalliklar qaysi uch guruhga bo'linadi?",
+   "c": "Zoonoz infeksiyalar, gelmintozlar va mikrob zaharlanishlari",
+   "w": [
+    "Gelmintozlar, bruselloz va sil kasalliklari",
+    "Teri, shilliq parda va nafas yo'li kasalliklari",
+    "Kuydirgi, bruselloz va sil"
+   ],
+   "x": "«Go'sht va baliq orqali yuqadigan kasalliklar umumiy tarzda uch guruhga bo'linadi: kasal hayvondan o'tadigan zoonoz infeksiyalar, to'qimalardagi lichinkalardan rivojlanadigan gelmintozlar hamda saqlash va tayyorlash qoidalari buzilganda ko'payadigan mikroblar keltirib chiqaradigan zaharlanishlar»"
+  },
+  {
+   "q": "Kuydirgi sporalari avtoklavda 110 °C dan yuqori haroratda qancha vaqtda nobud bo'ladi?",
+   "c": "40-60 daqiqada nobud bo'ladi",
+   "w": [
+    "4-6 daqiqada nobud bo'ladi",
+    "4-6 soatda nobud bo'ladi",
+    "40-60 soatda nobud bo'ladi"
+   ],
+   "x": "«avtoklavda 110 °C dan yuqori haroratda 40-60 daqiqada nobud bo'ladi»"
+  },
+  {
+   "q": "Kuydirgining teri shakli qancha holatni tashkil qiladi?",
+   "c": "Teri shakli 98 foiz holatni tashkil etadi",
+   "w": [
+    "Teri shakli 9,8 foiz holatni tashkil etadi",
+    "Teri shakli 50 foiz holatni tashkil etadi",
+    "Teri shakli 2 foiz holatni tashkil etadi"
+   ],
+   "x": "«Kasallikning teri shakli 98 foiz holatni tashkil etadi»"
+  },
+  {
+   "q": "Bruselloz qo'zg'atuvchilari sutda qancha saqlanadi?",
+   "c": "Sutda 40 kungacha",
+   "w": [
+    "Sutda 20 kungacha",
+    "Sutda 4 kungacha",
+    "Sutda 14 kungacha"
+   ],
+   "x": "«xom go'shtda 20 kungacha, sutda 40 kungacha»"
+  },
+  {
+   "q": "Bruselloz yashirin davri qancha davom etadi?",
+   "c": "Yashirin davri 7 kundan 30 kungacha davom etadi",
+   "w": [
+    "Yashirin davri 1 kundan 5 kungacha davom etadi",
+    "Yashirin davri 45 kundan 90 kungacha davom etadi",
+    "Yashirin davri 6 kundan 30 soatgacha davom etadi"
+   ],
+   "x": "«yashirin davri 7 kundan 30 kungacha davom etadi»"
+  },
+  {
+   "q": "Tuxumlarning yutilishi qaysi kasallikni keltirib chiqaradi?",
+   "c": "Sistitserkozni",
+   "w": [
+    "Teniarinxozni",
+    "Opistorxozni",
+    "Difillobotriozni"
+   ],
+   "x": "«Tuxumlarning yutilishi esa miya, ko'z va jigarni zararlaydigan sistitserkozni keltirib chiqaradi»"
+  },
+  {
+   "q": "Trixinellyozning yashirin davri qancha davom etadi?",
+   "c": "5 kundan 45 kungacha",
+   "w": [
+    "1 kundan 3 kungacha",
+    "50 kundan 90 kungacha",
+    "100 kundan 450 kungacha"
+   ],
+   "x": "«Yashirin davr 5 kundan 45 kungacha, ko'pchilikda 15-25 kun davom etadi»"
+  },
+  {
+   "q": "Exinokokkning voyaga yetgan shakli qaysi hayvonlar ichagida yashaydi?",
+   "c": "It, bo'ri va tulki",
+   "w": [
+    "Qoramol, mayda shoxli hayvonlar va cho'chqa",
+    "Mushuk va karp baliqlari",
+    "Shchuka, okun va ersh"
+   ],
+   "x": "«Exinokokkning voyaga yetgan shakli it, bo'ri va tulki ichagida yashaydi»"
+  },
+  {
+   "q": "Difillobotrioz qo'zg'atuvchisi uzunligi qancha bo'lishi mumkin?",
+   "c": "Parazit uzunligi 10 m dan oshishi mumkin",
+   "w": [
+    "Parazit uzunligi 1 m dan oshishi mumkin",
+    "Parazit uzunligi 10 mm dan oshishi mumkin",
+    "Parazit uzunligi 100 m dan oshishi mumkin"
+   ],
+   "x": "«Parazit uzunligi 10 m dan oshishi mumkin»"
+  },
+  {
+   "q": "Opistorxozda voyaga yetgan gijja uzunligi qancha bo'ladi?",
+   "c": "Gijja uzunligi 4-13 mm bo'ladi",
+   "w": [
+    "Gijja uzunligi 4-13 sm bo'ladi",
+    "Gijja uzunligi 40-130 mm bo'ladi",
+    "Gijja uzunligi 0,4-1,3 mm bo'ladi"
+   ],
+   "x": "«Voyaga yetgan gijja uzunligi 4-13 mm bo'ladi»"
+  },
+  {
+   "q": "70 °C da salmonellalar qancha vaqtda halok bo'ladi?",
+   "c": "70 °C da salmonellalar 30 daqiqada halok bo'ladi",
+   "w": [
+    "70 °C da salmonellalar 1 soatda halok bo'ladi",
+    "70 °C da salmonellalar 10 daqiqada halok bo'ladi",
+    "70 °C da salmonellalar 3 soatda halok bo'ladi"
+   ],
+   "x": "«60 °C da salmonellalar 1 soatda, 70 °C da 30 daqiqada, 80 °C da 10 daqiqada»"
+  }
+ ]
+}

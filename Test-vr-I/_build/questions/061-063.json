@@ -1,0 +1,338 @@
+{
+ "061": [
+  {
+   "q": "Qaysi ovqat statusi ekstremal sharoitlarga yuqori chidamlilik uchun mo'ljallangan maxsus ratsionlar bilan shakllanadi?",
+   "c": "Optimal status",
+   "w": [
+    "Ortiqcha status",
+    "Yetishmaydigan status",
+    "Premorbid status"
+   ],
+   "x": "«Optimal status esa ekstremal sharoitlarga yuqori chidamlilik uchun mo'ljallangan maxsus ratsionlar bilan shakllanadi»"
+  },
+  {
+   "q": "Premorbid statusda nima kuzatiladi?",
+   "c": "Funksional imkoniyatlar kamayadi, biokimyoviy ko'rsatkichlar o'zgaradi va mikrobelgilar paydo bo'ladi",
+   "w": [
+    "Moslashuv imkoniyatlari pasayadi, ammo alimentar yetishmovchilik belgilari hali yo'q",
+    "Alimentar yetishmovchilikning aniq belgilari kuzatiladi",
+    "Tuzilma va vazifalarning ifodalangan buzilishi kuzatiladi"
+   ],
+   "x": "«Premorbid statusda funksional imkoniyatlar kamayadi, biokimyoviy ko'rsatkichlar o'zgaradi va mikrobelgilar paydo bo'ladi»"
+  },
+  {
+   "q": "Kattalarda tana vazni indeksi qaysi oraliqda maqbul hisoblanadi?",
+   "c": "18,5-25 oralig'ida maqbul",
+   "w": [
+    "30 dan yuqori bo'lsa maqbul",
+    "18,5 dan past bo'lsa maqbul",
+    "25 dan yuqori bo'lsa maqbul"
+   ],
+   "x": "«Kattalarda tana vazni indeksi 18,5-25 oralig'ida maqbul»"
+  },
+  {
+   "q": "2024-yilda jahon miqyosida kattalarning qancha qismi semizlikka chalingan?",
+   "c": "Kattalarning 16 foizi semizlikka chalingan",
+   "w": [
+    "Kattalarning 45 foizi semizlikka chalingan",
+    "Kattalarning 68 foizi semizlikka chalingan",
+    "Kattalarning 32 foizi semizlikka chalingan"
+   ],
+   "x": "«Jahon miqyosida 2024-yilda kattalarning 45 foizi ortiqcha vaznli, 16 foizi semizlikka chalingan»"
+  },
+  {
+   "q": "Kattalar semizligi 1990-yildan beri qanday o'zgargan?",
+   "c": "Ikki baravardan ko'p oshgan",
+   "w": [
+    "Ikki baravardan ko'p kamaygan",
+    "Ikki baravardan kam oshgan",
+    "Deyarli o'zgarmagan"
+   ],
+   "x": "«Kattalar semizligi 1990-yildan beri ikki baravardan ko'p oshgan»"
+  },
+  {
+   "q": "Yevropa va Shimoliy Amerika ratsionida mono- va disaxaridlar qanchaga o'zgargan?",
+   "c": "10-20 barobar ko'paygan",
+   "w": [
+    "2-3 barobar ko'paygan",
+    "10-20 barobar kamaygan",
+    "2-3 marta kamaygan"
+   ],
+   "x": "«mono- va disaxaridlar 10-20 barobar ko'paygan»"
+  },
+  {
+   "q": "Besh yoshgacha bolalarning qancha qismi yoshiga nisbatan past bo'yli bo'lgan?",
+   "c": "Besh yoshgacha bolalarning 23,2 foizi",
+   "w": [
+    "Besh yoshgacha bolalarning 6,6 foizi",
+    "Besh yoshgacha bolalarning 51 foizi",
+    "Besh yoshgacha bolalarning 43 foizi"
+   ],
+   "x": "«2024-yilda dunyoda besh yoshgacha bolalarning 23,2 foizi yoshiga nisbatan past bo'yli»"
+  },
+  {
+   "q": "Temir tanqisligi alimentar kamqonliklarning qancha qismini tashkil etadi?",
+   "c": "Alimentar kamqonliklarning taxminan 80 foizini",
+   "w": [
+    "Alimentar kamqonliklarning taxminan 20 foizini",
+    "Alimentar kamqonliklarning taxminan 10 foizini",
+    "Alimentar kamqonliklarning taxminan 51 foizini"
+   ],
+   "x": "«alimentar kamqonliklarning taxminan 80 foizini tashkil etadi»"
+  },
+  {
+   "q": "Temir o'simlik ratsionidan qancha foiz o'zlashtiriladi?",
+   "c": "Temir o'simlik ratsionidan 1 foiz o'zlashtiriladi",
+   "w": [
+    "Temir o'simlik ratsionidan 10-25 foiz o'zlashtiriladi",
+    "Temir o'simlik ratsionidan 80 foiz o'zlashtiriladi",
+    "Temir o'simlik ratsionidan 50 foiz o'zlashtiriladi"
+   ],
+   "x": "«Temir o'simlik ratsionidan 1 foiz, go'sht iste'molida 10-25 foiz o'zlashtiriladi»"
+  },
+  {
+   "q": "O'zbekistonda tana massasi past bolalar ulushi qanday o'zgargan?",
+   "c": "4 foizdan 1,8 foizgacha kamaygan",
+   "w": [
+    "73,5 yoshdan 67 yoshgacha uzaygan",
+    "2,5 foizdan 4 foizgacha kamaygan",
+    "4 foizdan 18 foizgacha oshgan"
+   ],
+   "x": "«tana massasi past bolalar ulushi 4 foizdan 1,8 foizgacha kamaygan»"
+  },
+  {
+   "q": "O'zbekistonda o'rtacha umr qanday o'zgargan?",
+   "c": "67 yoshdan 73,5 yoshgacha uzaygan",
+   "w": [
+    "73,5 yoshdan 67 yoshgacha uzaygan",
+    "67 yoshdan 80 yoshgacha uzaygan",
+    "60 yoshdan 67 yoshgacha uzaygan"
+   ],
+   "x": "«O'rtacha umr 67 yoshdan 73,5 yoshgacha uzaygan»"
+  }
+ ],
+ "062": [
+  {
+   "q": "Kvashiorkor qaysi yoshdagi bolalarda uchraydi?",
+   "c": "2-3 yoshli bolalarda",
+   "w": [
+    "Hayotning birinchi yilidagi bolalarda",
+    "Maktab yoshidagi bolalarda",
+    "Katta yoshli odamlarda"
+   ],
+   "x": "«Kvashiorkor 2-3 yoshli bolalarda uchraydi»"
+  },
+  {
+   "q": "Qaysi belgi bo'lmasa kvashiorkor istisno etiladi?",
+   "c": "Shish",
+   "w": [
+    "Mushak gipotoniyasi",
+    "Soch rangining o'zgarishi",
+    "Apatiya"
+   ],
+   "x": "«shish (bu belgi bo'lmasa kvashiorkor istisno etiladi)»"
+  },
+  {
+   "q": "Alimentar marazm ko'proq qaysi yoshdagi bolalarda kuzatiladi?",
+   "c": "Hayotning birinchi yilidagi bolalarda kuzatiladi",
+   "w": [
+    "2-3 yoshli bolalarda kuzatiladi",
+    "Maktab yoshidagi bolalarda kuzatiladi",
+    "Katta yoshli odamlarda kuzatiladi"
+   ],
+   "x": "«lekin ko'proq hayotning birinchi yilidagi bolalarda kuzatiladi»"
+  },
+  {
+   "q": "Marazmda tana vazni yoshga nisbatan qanchaga orqada qoladi?",
+   "c": "Marazmda tana vazni yoshga nisbatan 60 foizgacha orqada qoladi",
+   "w": [
+    "Marazmda tana vazni yoshga nisbatan 6 foizgacha orqada qoladi",
+    "Marazmda tana vazni yoshga nisbatan 16 foizgacha orqada qoladi",
+    "Marazmda tana vazni yoshga nisbatan 90 foizgacha orqada qoladi"
+   ],
+   "x": "«Marazmda tana vazni yoshga nisbatan 60 foizgacha orqada qoladi»"
+  },
+  {
+   "q": "O'zbekistonda 1-3 yoshli bolalar uchun kunlik oqsil qancha?",
+   "c": "Kunlik oqsil 53 g",
+   "w": [
+    "Kunlik oqsil 68 g",
+    "Kunlik oqsil 37 g",
+    "Kunlik oqsil 44 g"
+   ],
+   "x": "«O'zbekistonda 1-3 yoshli bolalar uchun kunlik oqsil 53 g, shundan hayvon oqsili 37 g, 4-6 yoshda esa 68 g va 44 g hisoblanadi»"
+  },
+  {
+   "q": "Emadigan bolalarda oqsil tana massasining 1 kg ga qancha bo'ladi?",
+   "c": "Tana massasining 1 kg ga 2,2-2,9 g",
+   "w": [
+    "Tana massasining 1 kg ga 0,6 g",
+    "Tana massasining 1 kg ga 0,8-1,2 g",
+    "Tana massasining 1 kg ga 22-29 g"
+   ],
+   "x": "«Emadigan bolalarda oqsil tana massasining 1 kg ga 2,2-2,9 g ni tashkil etadi»"
+  },
+  {
+   "q": "Avitaminoz nima?",
+   "c": "Vitamin zaxiralarining to'liq tugashi",
+   "w": [
+    "Muayyan vitamin miqdorining keskin kamayishi",
+    "Vitaminlarning ortiqcha tushishi",
+    "Faqat biokimyoviy o'zgarishlar bilan namoyon bo'ladigan chegaraviy yetishmovchilik"
+   ],
+   "x": "«Avitaminoz vitamin zaxiralarining to'liq tugashi, gipovitaminoz esa muayyan vitamin miqdorining keskin kamayishi bilan farqlanadi»"
+  },
+  {
+   "q": "A vitamini yetishmovchiligi maktabgacha yoshdagi bolalarda nima bilan namoyon bo'ladi?",
+   "c": "Kserooftalmiya, shom ko'rligi va teri giperkeratozi",
+   "w": [
+    "Raxit, osteoporoz va osteomalyatsiya hamda mushak sustligi",
+    "Beri-beri polinevritlari va mushak sustligi",
+    "Burchak stomatiti, xeyloz va seboreyali dermatit"
+   ],
+   "x": "«A vitamini yetishmovchiligi maktabgacha yoshdagi bolalarda ko'z konyunktivasi va shox pardasi zararlanishi (kserooftalmiya), shom ko'rligi va teri giperkeratozi bilan namoyon bo'ladi»"
+  },
+  {
+   "q": "B1 vitamini yetishmovchiligining og'ir shakli qanday ataladi?",
+   "c": "Beri-beri polinevritlari",
+   "w": [
+    "Raxit, osteoporoz va osteomalyatsiya",
+    "Burchak stomatiti, xeyloz va dermatit",
+    "Megaloblast kamqonlik va homilada nuqsonlar"
+   ],
+   "x": "«B1 vitamini yetishmovchiligi rafinadlangan uglevodlar ko'p ratsionda rivojlanadi, bosh og'rig'i, charchoq, uyqu buzilishi va mushak sustligi bilan boshlanadi, og'ir shakli beri-beri polinevritlaridir»"
+  },
+  {
+   "q": "A gipervitaminozi fiziologik ehtiyojdan qancha baravar ortiq doza bilan paydo bo'ladi?",
+   "c": "Taxminan 10 baravar ortiq doza",
+   "w": [
+    "Taxminan 2 baravar ortiq doza",
+    "Taxminan 5 baravar ortiq doza",
+    "Taxminan 1 baravar ortiq doza"
+   ],
+   "x": "«A gipervitaminozi fiziologik ehtiyojdan taxminan 10 baravar ortiq dozani uzoq qabul qilishda paydo bo'ladi»"
+  },
+  {
+   "q": "Ayollarda bel aylanasi qanchadan oshmasligi lozim?",
+   "c": "Ayollarda bel aylanasi 88 sm dan oshmasligi lozim",
+   "w": [
+    "Ayollarda bel aylanasi 102 sm dan oshmasligi lozim",
+    "Ayollarda bel aylanasi 8,8 sm dan oshmasligi lozim",
+    "Ayollarda bel aylanasi 120 sm dan oshmasligi lozim"
+   ],
+   "x": "«bel aylanasi erkaklarda 102 sm, ayollarda 88 sm dan oshmasligi lozim»"
+  }
+ ],
+ "063": [
+  {
+   "q": "Partiya deb ishlab chiqarish sanalari nechtadan oshmaydigan mahsulot miqdori hisoblanadi?",
+   "c": "Ishlab chiqarish sanalari beshtadan oshmaydigan",
+   "w": [
+    "Ishlab chiqarish sanalari uchtadan oshmaydigan",
+    "Ishlab chiqarish sanalari o'ntadan oshmaydigan",
+    "Ishlab chiqarish sanalari ikkitadan oshmaydigan"
+   ],
+   "x": "«ishlab chiqarish sanalari beshtadan oshmaydigan mahsulot miqdori hisoblanadi»"
+  },
+  {
+   "q": "Kattaroq partiyada o'ramlarning qancha qismi ochiladi?",
+   "c": "O'ramlarning 5-10 foizi ochiladi",
+   "w": [
+    "O'ramlarning 50-60 foizi ochiladi",
+    "O'ramlarning 1-2 foizi ochiladi",
+    "O'ramlarning 100 foizi ochiladi"
+   ],
+   "x": "«kattaroq partiyada o'ramlarning 5-10 foizi ochiladi»"
+  },
+  {
+   "q": "Laboratoriya tekshiruvi uchun namuna miqdori odatda qancha bo'ladi?",
+   "c": "Namuna miqdori odatda 400 g dan 3 kg gacha bo'ladi",
+   "w": [
+    "Namuna miqdori odatda 40 g dan 300 g gacha bo'ladi",
+    "Namuna miqdori odatda 4 kg dan 30 kg gacha bo'ladi",
+    "Namuna miqdori odatda 1 g dan 10 g gacha bo'ladi"
+   ],
+   "x": "«Namuna miqdori to'liq tahlilga yetarli bo'lishi uchun, odatda, 400 g dan 3 kg gacha bo'ladi»"
+  },
+  {
+   "q": "Qaysi mahsulotdan namuna olinmaydi?",
+   "c": "Bombajli konserva va singan shisha idish",
+   "w": [
+    "Sifat guvohnomasi bor konserva va butun idish",
+    "Sertifikatlangan go'sht va toza baliq",
+    "Qadog'i butun un va shakar"
+   ],
+   "x": "«Yaqqol buzilgan mahsulotdan namuna olinmaydi: bombajli konserva, singan shisha idish, ho'llangan un va shakar»"
+  },
+  {
+   "q": "Go'shtda qaysi parazitlar bo'lishiga yo'l qo'yilmaydi?",
+   "c": "Finna, trixinella, exinokokk lichinkalari va toksoplazma",
+   "w": [
+    "Trematoda, sestoda va nematoda turlarining tirik lichinkalari",
+    "Aflatoksin B1, patulin va zearalenon",
+    "Qo'rg'oshin, kadmiy va simob"
+   ],
+   "x": "«Go'sht va go'sht mahsulotlarida finna, trixinella va exinokokk lichinkalari, sista, sarkotsista hamda toksoplazma qo'zg'atuvchilari bo'lishiga yo'l qo'yilmaydi»"
+  },
+  {
+   "q": "Qoramol, qo'y, cho'chqa va parranda go'shtida qo'rg'oshinning ruxsat etilgan eng yuqori miqdori qancha?",
+   "c": "Qo'rg'oshin 0,10 mg/kg",
+   "w": [
+    "Qo'rg'oshin 0,05 mg/kg",
+    "Qo'rg'oshin 0,3 mg/kg",
+    "Qo'rg'oshin 0,50 mg/kg"
+   ],
+   "x": "«Qoramol, qo'y, cho'chqa va parranda go'shtida qo'rg'oshinning ruxsat etilgan eng yuqori miqdori 0,10 mg/kg»"
+  },
+  {
+   "q": "Kartoshkada nitratlarning ruxsat etilgan eng yuqori miqdori qancha?",
+   "c": "Kartoshkada 250 mg/kg",
+   "w": [
+    "Kartoshkada 1400 mg/kg",
+    "Kartoshkada 80 mg/kg",
+    "Kartoshkada 60 mg/kg"
+   ],
+   "x": "«kartoshkada 250, lavlagida 1400, piyozda 80, qovunda 90, tarvuzda 60 mg/kg»"
+  },
+  {
+   "q": "Ochiq tuproqdagi bodringda nitratlarning ruxsat etilgan miqdori qancha?",
+   "c": "Ochiq tuproqda 150 mg/kg",
+   "w": [
+    "Ochiq tuproqda 400 mg/kg",
+    "Ochiq tuproqda 250 mg/kg",
+    "Ochiq tuproqda 90 mg/kg"
+   ],
+   "x": "«Bodringda yopiq tuproqda 400, ochiq tuproqda 150 mg/kg qabul qilinadi»"
+  },
+  {
+   "q": "Bevosita iste'mol qilinadigan yeryong'oqda aflatoksin B1 qancha bilan cheklanadi?",
+   "c": "2,0 mkg/kg",
+   "w": [
+    "8,0 mkg/kg",
+    "0,10 mkg/kg",
+    "20 mkg/kg"
+   ],
+   "x": "«bevosita iste'mol qilinadigan yeryong'oqda 2,0, saralanishi kerak bo'lgan yeryong'oqda 8,0 mkg/kg bilan cheklanadi»"
+  },
+  {
+   "q": "Omborlarda psixrometr qanday balandlikda joylashadi?",
+   "c": "Poldan 1,6 m balandlikda",
+   "w": [
+    "Poldan 0,6 m balandlikda",
+    "Poldan 16 m balandlikda",
+    "Poldan 6 m balandlikda"
+   ],
+   "x": "«u eshik yonida, poldan 1,6 m balandlikda joylashadi»"
+  },
+  {
+   "q": "Partiya bo'yicha ekspertiza xulosasi qanday ko'rinishlarda bo'ladi?",
+   "c": "Iste'molga cheklovsiz yaroqli, shartli yaroqli yoki yaroqsiz",
+   "w": [
+    "Rejali, rejadan tashqari yoki nazorat tartibida",
+    "Sifat guvohnomasi bor, import yoki sertifikatlangan",
+    "Maqbul, ruxsat etilgan yoki zararli"
+   ],
+   "x": "«Partiya bo'yicha xulosa uch xil bo'ladi: iste'molga cheklovsiz yaroqli, ma'lum shartda yaroqli yoki iste'molga yaroqsiz»"
+  }
+ ]
+}
