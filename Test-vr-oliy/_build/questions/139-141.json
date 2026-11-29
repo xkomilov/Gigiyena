@@ -1,0 +1,308 @@
+{
+ "139": [
+  {
+   "q": "Rentgen bo'limi (xonasi) qaysi binolarda joylashtirilmaydi?",
+   "c": "Turar-joy binolarida va bolalar muassasalarida",
+   "w": [
+    "Statsionar va ambulatoriya-poliklinika muassasasining tutash joyida",
+    "Shifoxona yoki poliklinikaga xizmat ko'rsatuvchi binoning yon qismida",
+    "Radiologiya binosi va boshqa xo'jalik binolari yonida"
+   ],
+   "x": "«Rentgen bo'limi (xonasi) turar-joy binolarida va bolalar muassasalarida joylashtirilmaydi»"
+  },
+  {
+   "q": "Turar-joy binolarida qanday quvvatli dental rentgenlar joylashtirilishi mumkin?",
+   "c": "Quvvati 60 kilovattdan ortiq bo'lmagan",
+   "w": [
+    "Quvvati 40 kilovattdan ortiq bo'lmagan",
+    "Quvvati 20 kilovattdan ortiq bo'lmagan",
+    "Quvvati 10 kilovattdan ortiq bo'lmagan"
+   ],
+   "x": "«quvvati 60 kilovattdan ortiq bo'lmagan dental rentgenlar bundan mustasno»"
+  },
+  {
+   "q": "Rentgen xonasi va muolaja xonasi derazalari qanday o'rnatilishi kerak?",
+   "c": "Piyodalar o'tmaydigan joyga qaratib",
+   "w": [
+    "Kasalxona korpuslari tomoniga qaratib",
+    "Turar-joy binolari tomoniga qaratib",
+    "Piyodalar o'tmaydigan joyga qaratmasdan"
+   ],
+   "x": "«derazalari piyodalar o'tmaydigan joyga, kasalxona korpuslari va turar-joy binolari tomoniga qaramaydigan qilib o'rnatilishi kerak»"
+  },
+  {
+   "q": "Bitta protsedura stoli uchun rentgendiagnostika xonasi maydoni qancha?",
+   "c": "Bitta stol uchun 30–35 m²",
+   "w": [
+    "Bitta stol uchun 45–48 m²",
+    "Bitta stol uchun 20 m²",
+    "Bitta stol uchun 10–12 m²"
+   ],
+   "x": "«Bitta protsedura stoli uchun rentgendiagnostika xonasi 30–35 m²»"
+  },
+  {
+   "q": "Ikkita protsedura stoli uchun rentgendiagnostika xonasi maydoni qancha?",
+   "c": "Ikkita stol uchun 45–48 m²",
+   "w": [
+    "Ikkita stol uchun 30–35 m²",
+    "Ikkita stol uchun 34 m²",
+    "Ikkita stol uchun 20 m²"
+   ],
+   "x": "«ikkita stol uchun 45–48 m²»"
+  },
+  {
+   "q": "Moslashtirilmagan rentgen xonasi qaysi xonalardan iborat?",
+   "c": "Muolaja xonasi, pult xonasi va fotolaboratoriya",
+   "w": [
+    "Muolaja xonasi, yechinish xonasi va kutish zali",
+    "Pult xonasi, vrach xonasi va suratxona",
+    "Boshqaruv xonasi, hojatxona va yechinish xonasi"
+   ],
+   "x": "«Rentgen xonasi (moslashtirilmagan) 3 xonadan iborat: muolaja xonasi (34 m²), pult xonasi (10 m²) va fotolaboratoriya (10 m²)»"
+  },
+  {
+   "q": "Muolaja xonasi eshigi yonidagi tablo poldan qancha balandlikda o'rnatiladi?",
+   "c": "Poldan 1,6 m balandlikda",
+   "w": [
+    "Poldan 0,5 m balandlikda",
+    "Poldan 2 m balandlikda",
+    "Poldan 1 m balandlikda"
+   ],
+   "x": "«eshik yonida poldan 1,6 m balandlikda apparat ishga tushganda avtomatik yonadigan»"
+  },
+  {
+   "q": "Rentgen xonalarida yorug'lik koeffitsiyenti qancha bo'lishi kerak?",
+   "c": "Yorug'lik koeffitsiyenti 1:10–1:12",
+   "w": [
+    "Yorug'lik koeffitsiyenti 1:5–1:6",
+    "Yorug'lik koeffitsiyenti 1:8–1:10",
+    "Yorug'lik koeffitsiyenti 1:2–1:4"
+   ],
+   "x": "«yorug'lik koeffitsiyenti himoya va ekspluatatsiya sharoitiga bog'liq holda 1:10–1:12 bo'lishi kerak»"
+  },
+  {
+   "q": "Havo so'ruvchi shkaflar havoni soatiga necha marta almashtirishi kerak?",
+   "c": "Soatiga 3 marta",
+   "w": [
+    "Soatiga 1 marta",
+    "Soatiga 6 marta",
+    "Soatiga 10 marta"
+   ],
+   "x": "«havo so'ruvchi shkaflar havoni soatiga 3 marta almashtirishi kerak»"
+  },
+  {
+   "q": "Rentgen xonasi loyihasi ekspertiza xulosasini kim tuzadi?",
+   "c": "Radiatsion gigiyena shifokori",
+   "w": [
+    "Bosh shifokor",
+    "Dozimetriya xizmati xodimi",
+    "Rentgen laboranti"
+   ],
+   "x": "«xulosani radiatsion gigiyena shifokori tuzadi va bosh shifokor tasdiqlaydi»"
+  }
+ ],
+ "140": [
+  {
+   "q": "Tez tibbiy yordam stansiyasi aholisi qancha dan ortiq shaharlarda tashkil etiladi?",
+   "c": "Aholisi 50 mingdan ortiq shaharlarda",
+   "w": [
+    "Aholisi 12 mingdan ortiq shaharlarda",
+    "Aholisi 15 mingdan ortiq shaharlarda",
+    "Aholisi 6 mingdan ortiq shaharlarda"
+   ],
+   "x": "«Tez tibbiy yordam stansiyasi aholisi 50 mingdan ortiq shaharlarda tashkil etiladi»"
+  },
+  {
+   "q": "Tez tibbiy yordam avtotransporti turargohidan turar-joy uylarigacha masofa kamida qancha?",
+   "c": "Kamida 50 m",
+   "w": [
+    "Kamida 15 m",
+    "Kamida 25 m",
+    "Kamida 12 m"
+   ],
+   "x": "«turargohidan turar-joy uylarigacha bo'lgan masofa kamida 50 m bo'lishi kerak»"
+  },
+  {
+   "q": "Avtotransport uchun usti yopiq turargoh (boks) maydoni bitta avtomobil uchun qancha?",
+   "c": "Bitta avtomobil uchun 15 m²",
+   "w": [
+    "Bitta avtomobil uchun 12 m²",
+    "Bitta avtomobil uchun 50 m²",
+    "Bitta avtomobil uchun 6 m²"
+   ],
+   "x": "«bitta avtomobil uchun 15 m² maydonda ko'zda tutiladi»"
+  },
+  {
+   "q": "Dispetcher xonasi maydoni bitta ish joyi uchun qancha?",
+   "c": "Bitta ish joyi uchun 6 m²",
+   "w": [
+    "Bitta ish joyi uchun 4 m²",
+    "Bitta ish joyi uchun 12 m²",
+    "Bitta ish joyi uchun 3 m²"
+   ],
+   "x": "«dispetcher xonasi bitta ish joyi uchun 6 m²»"
+  },
+  {
+   "q": "Narkotik va psixotrop dori vositalarini saqlash xonasi maydoni qancha?",
+   "c": "Saqlash xonasi 4 m²",
+   "w": [
+    "Saqlash xonasi 12 m²",
+    "Saqlash xonasi 6 m²",
+    "Saqlash xonasi 3 m²"
+   ],
+   "x": "«narkotik va psixotrop dori vositalarini saqlash xonasi 4 m²»"
+  },
+  {
+   "q": "Tibbiy xodimlar dam olish xonasi maydoni qancha?",
+   "c": "Bitta ish joyi uchun 4 m², umumiy 12 m² dan kam emas",
+   "w": [
+    "Bitta ish joyi uchun 6 m², umumiy 3 m² dan kam emas",
+    "Bitta ish joyi uchun 3 m², umumiy 12 m² dan ko'p",
+    "Bitta ish joyi uchun 10 m², umumiy 6 m² dan kam emas"
+   ],
+   "x": "«tibbiy xodimlar dam olish xonasi (erkaklar va ayollar uchun alohida) bitta ish joyi uchun 4 m², lekin umumiy maydon 12 m² dan kam emas»"
+  },
+  {
+   "q": "Dush va kiyinish xonasi maydoni bitta dush uchun qancha?",
+   "c": "Bitta dush uchun 6 m²",
+   "w": [
+    "Bitta dush uchun 3 m²",
+    "Bitta dush uchun 4 m²",
+    "Bitta dush uchun 12 m²"
+   ],
+   "x": "«bitta dush uchun 6 m²»"
+  },
+  {
+   "q": "Sterilizatsiya xonasida bitta avtoklavga maydon qancha?",
+   "c": "Bitta avtoklavga 9 m²",
+   "w": [
+    "Bitta avtoklavga 6 m²",
+    "Bitta avtoklavga 12 m²",
+    "Bitta avtoklavga 3 m²"
+   ],
+   "x": "«sterilizatsiya xonasi (bitta avtoklavga 9 m², lekin umumiy maydon 12 m² dan kam emas)»"
+  },
+  {
+   "q": "Markaziy sterilizatsiya bo'limida yuvish xonasi maydoni qancha?",
+   "c": "Yuvish xonasi 12 m²",
+   "w": [
+    "Yuvish xonasi 6 m²",
+    "Yuvish xonasi 9 m²",
+    "Yuvish xonasi 3 m²"
+   ],
+   "x": "«yuvish xonasi (12 m²)»"
+  },
+  {
+   "q": "Ekspertiza natijasida loyiha qachon qayta ishlashga qaytariladi?",
+   "c": "Belgilangan talablarga mos kelmaydigan holatlar aniqlansa",
+   "w": [
+    "Xonalar maydoni normadan 15 foizgacha chetga chiqsa",
+    "Sanitariya-epidemiologiya rejimiga rioya qilinsa",
+    "Tibbiy texnika qo'llanishga ruxsat etilgan bo'lsa"
+   ],
+   "x": "«loyihada belgilangan talablarga mos kelmaydigan holatlar»"
+  }
+ ],
+ "141": [
+  {
+   "q": "Muolaja xonalari qaysi bemorlar palatalari bilan tutash bo'lmasligi kerak?",
+   "c": "Bolalar va homilador ayollar palatalari",
+   "w": [
+    "Muolaja xonalari va nur terapiyasi palatalari",
+    "Yuqumli kasalliklar va akusherlik palatalari",
+    "Radiologik va patologoanatomiya palatalari"
+   ],
+   "x": "«Muolaja xonalari bolalar va homilador ayollar palatalari bilan tutash bo'lmasligi kerak»"
+  },
+  {
+   "q": "Radiologik bo'limni sanitariya tekshiruvi qaysi normativ hujjat asosida olib boriladi?",
+   "c": "SanQvaM 0029-94",
+   "w": [
+    "SanQvaN 0020-22",
+    "SanQvaM 0029-22",
+    "SanQvaN 0029-94"
+   ],
+   "x": "«radiatsion xavfsizlik bo'yicha amal qiluvchi normativ hujjat — SanQvaM 0029-94 asosida olib boriladi»"
+  },
+  {
+   "q": "Radioizotop laboratoriyada ish xonasida bitta ishchi uchun maydon qancha bo'lishi kerak?",
+   "c": "Bitta ishchi uchun kamida 10 m²",
+   "w": [
+    "Bitta ishchi uchun kamida 6 m²",
+    "Bitta ishchi uchun kamida 20 m²",
+    "Bitta ishchi uchun kamida 3 m²"
+   ],
+   "x": "«Ish xonasida bitta ishchi uchun kamida 10 m² maydon bo'lishi kerak»"
+  },
+  {
+   "q": "Ochiq radioaktiv izotoplar bilan ishlanadigan xonalarda nimalar taqiqlanadi?",
+   "c": "Chekish, kosmetika ishlatish va ovqat yeyish",
+   "w": [
+    "Dezaktivatsiya eritmalarini saqlash",
+    "Radiometrik nazorat o'tkazish",
+    "Dozimetrik nazorat punktida ishlash"
+   ],
+   "x": "«chekish, kosmetika ishlatish va ovqat yeyish taqiqlanadi»"
+  },
+  {
+   "q": "Qisqa yashovchi izotoplar chiqindilari necha yarim yemirilish davri davomida ushlab turiladi?",
+   "c": "10 yarim yemirilish davri",
+   "w": [
+    "15 yarim yemirilish davri",
+    "2 yarim yemirilish davri",
+    "200 yarim yemirilish davri"
+   ],
+   "x": "«chiqindilar 10 yarim yemirilish davri davomida ushlab turiladi»"
+  },
+  {
+   "q": "Kuniga qancha litrdan ko'p suyuq radioaktiv chiqindi hosil bo'lsa, maxsus kanalizatsiya kerak?",
+   "c": "200 litrdan ko'p",
+   "w": [
+    "10 litrdan ko'p",
+    "15 litrdan ko'p",
+    "2 litrdan ko'p"
+   ],
+   "x": "«kuniga 200 litrdan ko'p suyuq radioaktiv chiqindi hosil bo'ladigan muassasalarda»"
+  },
+  {
+   "q": "Qisqa yashovchi izotoplarning yarim yemirilish davri qancha?",
+   "c": "Yarim yemirilish davri 15 kungacha",
+   "w": [
+    "Yarim yemirilish davri 10 kungacha",
+    "Yarim yemirilish davri 200 kungacha",
+    "Yarim yemirilish davri 2 kungacha"
+   ],
+   "x": "«qisqa yashovchi (yarim yemirilish davri 15 kungacha)»"
+  },
+  {
+   "q": "Radioaktiv birikmalar havoga tushishi mumkin bo'lgan ishlar qayerda bajariladi?",
+   "c": "Boks, kamera, so'rib oluvchi shkafda",
+   "w": [
+    "Umumiy muolaja xonasida va koridorda",
+    "Palatalar bo'limida va radiologik binoda",
+    "Radiometrik nazorat punktida"
+   ],
+   "x": "«Radioaktiv birikmalar havoga tushishi mumkin bo'lgan barcha ishlar boks, kamera, so'rib oluvchi shkaf kabi tegishli himoyaga ega joylarda bajariladi»"
+  },
+  {
+   "q": "Radiometrik nazorat punktida nimaning ifloslanishi ruxsat etilgan darajadan oshmasligi lozim?",
+   "c": "Ishchi yuza, xodim qo'llari va maxsus kiyim",
+   "w": [
+    "Dezaktivatsiya eritmalari va tozalash inventari",
+    "Izotoplar ombori va seyf himoyasi",
+    "Ventilyatsiya va suv ta'minoti tizimi"
+   ],
+   "x": "«ishchi yuza, xodim qo'llari va maxsus kiyim ifloslanishi ruxsat etilgan darajadan oshmasligi lozim»"
+  },
+  {
+   "q": "Radiodiagnostika laboratoriyasi tarkibida qaysi xonalar bo'ladi?",
+   "c": "Ishlash xonasi, yuvinish xonasi va radiatsion nazorat punkti",
+   "w": [
+    "Ishlash xonasi, izotoplar ombori va izotoplar seyfi",
+    "Yuvinish xonasi, dezaktivatsiya xonasi va palata bo'limi",
+    "Radiometrik nazorat punkti, seyf va dezaktivatsiya eritmalari xonasi"
+   ],
+   "x": "«uning tarkibida ishlash xonasi, yuvinish xonasi va kirishda radiatsion nazorat o'tkaziladigan punkt bo'ladi»"
+  }
+ ]
+}
