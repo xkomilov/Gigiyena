@@ -1,0 +1,308 @@
+{
+ "121": [
+  {
+   "q": "Mikrobli zaharlanishlar qaysi guruhlarga bo'linadi?",
+   "c": "Toksikoinfeksiyalar, toksikozlar va aralash etiologiyali zaharlanishlar",
+   "w": [
+    "Toksikoinfeksiyalar, toksikozlar va tashuvchilar ajratmalari bilan zaharlanishlar",
+    "Toksikoinfeksiyalar, koliformlar va aralash etiologiyali sanitariya buzilishlari",
+    "Toksikozlar, streptokokklar va birlamchi ifloslanishdan zaharlanishlar"
+   ],
+   "x": "«Mikrobli zaharlanishlar uch guruhga bo'linadi: toksikoinfeksiyalar, toksikozlar va aralash etiologiyali zaharlanishlar»"
+  },
+  {
+   "q": "Koliformlar guruhiga qaysi bakteriyalar kiradi?",
+   "c": "E. coli, Citrobacter, Enterobacter, Klebsiella va Serratia",
+   "w": [
+    "Proteus vulgaris, P. mirabilis, S. pyogenes va S. faecalis",
+    "S. faecium, S. durans, S. avium va S. bovis",
+    "E. coli, Proteus vulgaris, S. pyogenes va Serratia"
+   ],
+   "x": "«Koliformlar guruhiga E. coli, Citrobacter, Enterobacter, Klebsiella va Serratia kiradi»"
+  },
+  {
+   "q": "Koliformlardan zaharlanishda belgilar qachon paydo bo'ladi?",
+   "c": "Belgilar 12–24 soatdan keyin paydo bo'ladi",
+   "w": [
+    "Belgilar 4–36 soatdan keyin paydo bo'ladi",
+    "Belgilar 2–4 soatdan keyin paydo bo'ladi",
+    "Belgilar 12–72 soatdan keyin paydo bo'ladi"
+   ],
+   "x": "«Belgilar 12–24 soatdan keyin paydo bo'ladi»"
+  },
+  {
+   "q": "Proteus qaysi haroratda yo'qotilishi kafolatlanadi?",
+   "c": "75 °C dan yuqori haroratda",
+   "w": [
+    "65 °C gacha haroratda",
+    "85 °C da 10 daqiqada",
+    "6 °C dan past haroratda"
+   ],
+   "x": "«uni yo'qotish faqat 75 °C dan yuqori haroratda kafolatlanadi»"
+  },
+  {
+   "q": "Proteusli zaharlanishning inkubatsion davri qancha?",
+   "c": "Inkubatsion davr 4–36 soat",
+   "w": [
+    "Inkubatsion davr 12–72 soat",
+    "Inkubatsion davr 2–4 soat",
+    "Inkubatsion davr 8–22 soat"
+   ],
+   "x": "«Inkubatsion davr 4–36 soat»"
+  },
+  {
+   "q": "Ovqat orqali tushishi mumkin streptokokklar qaysi guruhlarga kiradi?",
+   "c": "A va D guruhlari",
+   "w": [
+    "B va C guruhlari",
+    "A va B guruhlari",
+    "C va D guruhlari"
+   ],
+   "x": "«ovqat orqali faqat A va D guruhlari tushishi mumkin»"
+  },
+  {
+   "q": "A guruhi streptokokklari keltirib chiqargan zaharlanishning inkubatsion davri qancha?",
+   "c": "Inkubatsion davri 12–72 soat",
+   "w": [
+    "Inkubatsion davri 2–36 soat",
+    "Inkubatsion davri 4–36 soat",
+    "Inkubatsion davri 8–22 soat"
+   ],
+   "x": "«inkubatsion davri 12–72 soat bo'lgan o'tkir kasallik»"
+  },
+  {
+   "q": "Streptokokklar saqlash harorati qanchadan baland bo'lganda ko'payadi?",
+   "c": "10 °C dan baland",
+   "w": [
+    "6 °C dan baland",
+    "65 °C dan baland",
+    "85 °C dan baland"
+   ],
+   "x": "«saqlash harorati 10 °C dan baland bo'lganda ko'payadi»"
+  },
+  {
+   "q": "Taomlarni qanday haroratdan yuqori issiqlik ishlovidan o'tkazish kerak?",
+   "c": "75 °C dan yuqori",
+   "w": [
+    "6 °C dan yuqori",
+    "15 °C dan yuqori",
+    "45 °C dan yuqori"
+   ],
+   "x": "«taomlarni yetarlicha issiqlik ishlovidan o'tkazish (75 °C dan yuqori)»"
+  },
+  {
+   "q": "Tez ayniydigan mahsulotlarni xavfli harorat oralig'ida qancha vaqtdan ortiq qoldirmaslik kerak?",
+   "c": "Xavfli oraliqda 2 soatdan ortiq",
+   "w": [
+    "Xavfli oraliqda 6 soatdan ortiq",
+    "Xavfli oraliqda 12 soatdan ortiq",
+    "Xavfli oraliqda 15 soatdan ortiq"
+   ],
+   "x": "«xavfli harorat oralig'ida (15–45 °C) 2 soatdan ortiq qoldirmaslik»"
+  }
+ ],
+ "122": [
+  {
+   "q": "C. perfringens toksikoinfeksiyasida inkubatsion davr qancha?",
+   "c": "Inkubatsion davr 8–22 soat",
+   "w": [
+    "Inkubatsion davr 2–4 soat",
+    "Inkubatsion davr 5–6 soat",
+    "Inkubatsion davr 4–72 soat"
+   ],
+   "x": "«inkubatsion davr 8–22 soat»"
+  },
+  {
+   "q": "Klostridiya sporalarini qaysi usul yo'qotadi?",
+   "c": "Giperbarik sterilizatsiya",
+   "w": [
+    "Pasterizatsiya va qaynatish",
+    "Muzlatish va tuzlash",
+    "Pasterizatsiya va muzlatish"
+   ],
+   "x": "«ularni faqat konserva sanoatida ishlatiladigan giperbarik sterilizatsiya yo'qotadi»"
+  },
+  {
+   "q": "Bacillus cereus ning kasallik shakllari qaysilar?",
+   "c": "Diareyali va qayt qildiradigan",
+   "w": [
+    "Yarali va ichak shakllari",
+    "Nekrotik va yengil shakllari",
+    "Sepsis va yarali shakllari"
+   ],
+   "x": "«diareyali va toksikozsimon (qayt qildiradigan)»"
+  },
+  {
+   "q": "Vibrio parahaemolyticus ning tabiiy yashash muhiti qaysi?",
+   "c": "Dengiz va ko'rfaz suvlari, baliq",
+   "w": [
+    "Tuproq, maishiy chiqindilar va inson",
+    "Sut, go'sht va parranda mahsulotlari",
+    "Hayvon va inson ichagi"
+   ],
+   "x": "«tabiiy yashash muhiti dengiz va ko'rfaz suvlari, baliq va molluskalar»"
+  },
+  {
+   "q": "Botulotoksinning qancha miqdori o'limga olib keladi?",
+   "c": "35 mkg o'limga olib keladi",
+   "w": [
+    "1 mkg o'limga olib keladi",
+    "12 mkg o'limga olib keladi",
+    "125 mkg o'limga olib keladi"
+   ],
+   "x": "«35 mkg o'limga olib keladi»"
+  },
+  {
+   "q": "Botulizmni davolash nimadan boshlanadi?",
+   "c": "Polivalent botulizmga qarshi zardob kiritish",
+   "w": [
+    "Ikkilamchi issiqlik ishlovi bilan zararsizlantirish",
+    "Toksinni oq sichqonlarda neytrallash",
+    "Mahsulotni qaynatib iste'mol qilish"
+   ],
+   "x": "«darhol polivalent botulizmga qarshi zardob kiritishdan boshlanadi»"
+  },
+  {
+   "q": "Botulizmning mumtoz shaklida inkubatsion davr o'rtacha qancha?",
+   "c": "O'rtacha 12–36 soat",
+   "w": [
+    "O'rtacha 2–4 soat",
+    "O'rtacha 4–72 soat",
+    "O'rtacha 8–22 soat"
+   ],
+   "x": "«inkubatsion davr o'rtacha 12–36 soat»"
+  },
+  {
+   "q": "Stafilokokkli toksikozda inkubatsion davr qancha?",
+   "c": "Inkubatsion davr 2–4 soat",
+   "w": [
+    "Inkubatsion davr 12–36 soat",
+    "Inkubatsion davr 8–22 soat",
+    "Inkubatsion davr 4–72 soat"
+   ],
+   "x": "«Inkubatsion davr qisqa — 2–4 soat»"
+  },
+  {
+   "q": "Stafilokokk toksini qanday xususiyatga ega?",
+   "c": "Bir soat qaynatishga ham chidaydi",
+   "w": [
+    "Qaynatishda 15 daqiqada parchalanadi",
+    "80 °C da 10 daqiqada o'ladi",
+    "Pasterizatsiyada darhol o'ladi"
+   ],
+   "x": "«Toksin juda issiqqa bardoshli, bir soat qaynatishga ham chidaydi»"
+  },
+  {
+   "q": "Stafilokokk enterotoksini ifloslangan sutda qancha vaqt saqlanganda to'planadi?",
+   "c": "6–8 soat saqlangan ifloslangan sutda enterotoksin to'planadi",
+   "w": [
+    "2–4 soat saqlangan ifloslangan sutda enterotoksin to'planadi",
+    "24–48 soat saqlangan ifloslangan sutda enterotoksin to'planadi",
+    "15 daqiqa saqlangan ifloslangan sutda enterotoksin to'planadi"
+   ],
+   "x": "«xona haroratida 6–8 soat saqlangan ifloslangan sutda enterotoksin to'planadi»"
+  }
+ ],
+ "123": [
+  {
+   "q": "Qaysi mikotoksinlar kanserogenlik yo'naltirilganlikka ega?",
+   "c": "Aflatoksin, zearalenon, patulin, okratoksin va fumonizin",
+   "w": [
+    "Zearalenon, patulin, okratoksin, ergotizm va aflatoksikoz",
+    "Aspergillus, Penicillium, Fusarium, soya va yeryong'oq hamda kakao",
+    "Fumonizin, fuzariotoksikoz, ergotizm, makkajo'xori va boshoqlilar"
+   ],
+   "x": "«Aflatoksin, zearalenon, patulin, okratoksin va fumonizin kanserogenlik yo'naltirilganlikka ega»"
+  },
+  {
+   "q": "Mikotoksinlar issiqlikka qanday chidamlilikka ega?",
+   "c": "100 °C va undan yuqori haroratga bardosh beradi",
+   "w": [
+    "100 °C dan past haroratda parchalanadi",
+    "Texnologik ishlovda ishonchli yo'qotiladi",
+    "Pazandalik ishlovida batamom yo'qoladi"
+   ],
+   "x": "«mikotoksinlar issiqlikka juda chidamli — 100 °C va undan yuqori haroratga bardosh beradi»"
+  },
+  {
+   "q": "Ergotizmni qaysi zamburug' keltirib chiqaradi?",
+   "c": "Claviceps purpurea",
+   "w": [
+    "Aspergillus flavus",
+    "Fusarium",
+    "Penicillium"
+   ],
+   "x": "«ergotizm (Claviceps purpurea)»"
+  },
+  {
+   "q": "Aflatoksin hosil bo'lishi uchun boshoqli donning optimal namligi qancha?",
+   "c": "Boshoqli don uchun 18 foiz",
+   "w": [
+    "Boshoqli don uchun 15 foiz",
+    "Boshoqli don uchun 8–9 foiz",
+    "Boshoqli don uchun 10 foiz"
+   ],
+   "x": "«boshoqli don uchun 18 foiz (suv faolligi 0,85)»"
+  },
+  {
+   "q": "Aflatoksin hosil bo'lishi qaysi haroratda to'xtaydi?",
+   "c": "12 °C dan past va 40 °C dan yuqori",
+   "w": [
+    "24 °C dan past va 35 °C dan yuqori",
+    "12 °C dan yuqori va 40 °C dan past",
+    "35 °C dan past va 24 °C dan yuqori"
+   ],
+   "x": "«harorat 12 °C dan past va 40 °C dan yuqori bo'lganda toksin hosil bo'lishi to'xtaydi»"
+  },
+  {
+   "q": "Sutdagi aflatoksin M₁ miqdori yem bilan tushgan B₁ ning o'rtacha necha foizini tashkil qiladi?",
+   "c": "B₁ ning o'rtacha 1–2 foizi",
+   "w": [
+    "B₁ ning o'rtacha 25–30 foizi",
+    "B₁ ning o'rtacha 10 foizi",
+    "B₁ ning o'rtacha 80 foizi"
+   ],
+   "x": "«sutdagi M₁ miqdori yem bilan tushgan B₁ ning o'rtacha 1–2 foizini tashkil qiladi»"
+  },
+  {
+   "q": "B va C gepatit viruslari bilan birga ta'sir qilganda aflatoksin jigar saratoni xavfini necha marta oshiradi?",
+   "c": "25–30 marta oshadi",
+   "w": [
+    "1–2 marta oshadi",
+    "5–10 marta oshadi",
+    "80 marta oshadi"
+   ],
+   "x": "«jigar saratoni xavfi 25–30 marta oshadi»"
+  },
+  {
+   "q": "O'simlik mahsulotlarida aflatoksinning qoldiq miqdori qancha bo'lishi kerak?",
+   "c": "O'simlik mahsulotlarida 5 mkg/kg",
+   "w": [
+    "O'simlik mahsulotlarida 0,5 mkg/kg",
+    "O'simlik mahsulotlarida 50 mkg/kg",
+    "O'simlik mahsulotlarida 1 mkg/kg"
+   ],
+   "x": "«o'simlik mahsulotlarida 5 mkg/kg, sutda 0,5 mkg/kg»"
+  },
+  {
+   "q": "Saqlashda mahsulot namligi qanchadan oshmasligi kerak?",
+   "c": "10 foizdan oshmasligi",
+   "w": [
+    "18 foizdan oshmasligi",
+    "25 foizdan oshmasligi",
+    "50 foizdan oshmasligi"
+   ],
+   "x": "«namlik 10 foizdan oshmasligi, harorat pasttroq bo'lishi kerak»"
+  },
+  {
+   "q": "Yeryong'oqda toksinning necha foizi mayda va burishgan mevalarda to'planadi?",
+   "c": "Toksinning 80 foizi",
+   "w": [
+    "Toksinning 10 foizi",
+    "Toksinning 25 foizi",
+    "Toksinning 50 foizi"
+   ],
+   "x": "«yeryong'oqda toksinning 80 foizi mayda va burishgan mevalarda to'planadi»"
+  }
+ ]
+}
