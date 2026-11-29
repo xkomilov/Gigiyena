@@ -1,0 +1,328 @@
+{
+ "076": [
+  {
+   "q": "Probiotiklar tarkibida nima bo'ladi?",
+   "c": "Tirik mikroorganizmlar yoki ularning metabolitlari",
+   "w": [
+    "Peptid bioregulyatorlar",
+    "Qo'shimcha nutriyent manbalari",
+    "Fiziologik chegarada organ faolligini qo'llab-quvvatlovchi moddalar"
+   ],
+   "x": "«Probiotiklar tarkibida tirik mikroorganizmlar yoki ularning metabolitlari bo'lib»"
+  },
+  {
+   "q": "Sitaminlar nimani saqlaydi?",
+   "c": "Hayvon organ va to'qimalaridan ajratilgan peptid bioregulyatorlarni",
+   "w": [
+    "Tirik mikroorganizmlar va ularning metabolitlarini",
+    "Oziq tarkibini to'g'rilovchi qo'shimcha nutriyentlarni",
+    "Suv o'tlari va achitqilar asosidagi moddalarni"
+   ],
+   "x": "«Sitaminlar hayvon organ va to'qimalaridan ajratilgan peptid bioregulyatorlarni saqlaydi»"
+  },
+  {
+   "q": "Nutritsevtiklar nima?",
+   "c": "Oziq tarkibini to'g'rilovchi qo'shimcha nutriyent manbalari",
+   "w": [
+    "Tirik mikroorganizmlar yoki ularning metabolitlari",
+    "Hayvon to'qimalaridan ajratilgan peptid bioregulyatorlar",
+    "Organ faolligini qo'llab-quvvatlovchi vositalar"
+   ],
+   "x": "«Nutritsevtiklar oziq tarkibini to'g'rilovchi qo'shimcha nutriyent manbalaridir»"
+  },
+  {
+   "q": "Qo'shimchalar yorlig'ida qanday yozuv bo'lishi shart?",
+   "c": "Mahsulot dori vositasi emasligi",
+   "w": [
+    "Mahsulot davolovchi xususiyatga ega ekanligi",
+    "Mahsulot ekologik toza ekanligi",
+    "Mahsulot profilaktik xususiyatga ega ekanligi"
+   ],
+   "x": "«Yorliqda mahsulot dori vositasi emasligi yozilishi shart, davolovchi yoki profilaktik xususiyatlar haqidagi axborot esa taqiqlanadi»"
+  },
+  {
+   "q": "Yorliqda qaysi axborot taqiqlanadi?",
+   "c": "Davolovchi yoki profilaktik xususiyatlar haqidagi axborot",
+   "w": [
+    "Ishlab chiqarilgan sana haqidagi axborot",
+    "Saqlash shartlari haqidagi axborot",
+    "Ro'yxatdan o'tganlik raqami haqidagi axborot"
+   ],
+   "x": "«davolovchi yoki profilaktik xususiyatlar haqidagi axborot esa taqiqlanadi»"
+  },
+  {
+   "q": "Tirik mikroorganizmlar bilan ishlash uchun nima ajratiladi?",
+   "c": "Alohida xonalar ajratiladi",
+   "w": [
+    "Alohida yer uchastkalari ajratiladi",
+    "Yerto'la qavatlari ajratiladi",
+    "Tsokol qavatlari ajratiladi"
+   ],
+   "x": "«Tirik mikroorganizmlar bilan ishlash uchun alohida xonalar ajratiladi»"
+  },
+  {
+   "q": "Termometr va psixrometrlar polidan qanday balandlikda osiladi?",
+   "c": "Polidan 1,5-1,7 m balandlikda",
+   "w": [
+    "Polidan 15-17 m balandlikda",
+    "Polidan 0,5-0,7 m balandlikda",
+    "Polidan 2,5-3,7 m balandlikda"
+   ],
+   "x": "«polidan 1,5-1,7 m balandlikda va eshikdan kamida 3 m masofada osiladi»"
+  },
+  {
+   "q": "Qo'shimchalarni ishlab chiqarish va olib kirishga ruxsat berish qaysi qarorga muvofiq amalga oshiriladi?",
+   "c": "2016-yil 30-apreldagi 131-son qarorga",
+   "w": [
+    "2006-yil 30-apreldagi 131-son qarorga",
+    "2016-yil 3-apreldagi 311-son qarorga",
+    "2016-yil 30-martdagi 11-son qarorga"
+   ],
+   "x": "«Vazirlar Mahkamasining 2016-yil 30-apreldagi 131-son qaroriga muvofiq»"
+  },
+  {
+   "q": "Qaysi qo'shimcha falsifikatsiya qilingan hisoblanadi?",
+   "c": "Qasddan o'zgartirilgan yoki axboroti ishonchsiz qo'shimcha",
+   "w": [
+    "Sifat guvohnomasi bilan tasdiqlangan qo'shimcha",
+    "Sovutgichli transportda tashilgan qo'shimcha",
+    "Yaroqlilik muddati yozilgan qo'shimcha"
+   ],
+   "x": "«Qasddan o'zgartirilgan yoki xususiyati va sifati haqidagi axborot to'liq bo'lmagan yoki ishonchsiz qo'shimcha falsifikatsiya qilingan hisoblanadi»"
+  },
+  {
+   "q": "2014-yilgi tadqiqotda kattalarning qancha qismi sabzavot va mevani tavsiya etilgan miqdordan kam iste'mol qilgan?",
+   "c": "Kattalarning taxminan 67,2 foizi",
+   "w": [
+    "Kattalarning taxminan 37 foizi",
+    "Kattalarning taxminan 6,72 foizi",
+    "Kattalarning taxminan 20,2 foizi"
+   ],
+   "x": "«2014-yilgi tadqiqotda kattalarning taxminan 67,2 foizi sabzavot va mevani Jahon sog'liqni saqlash tashkiloti tavsiya etgan miqdordan kam»"
+  }
+ ],
+ "077": [
+  {
+   "q": "Organizmdagi ftorning qancha qismi qattiq to'qimalarda yig'iladi?",
+   "c": "Taxminan 99 foizi qattiq to'qimalarda yig'iladi",
+   "w": [
+    "Taxminan 9 foizi qattiq to'qimalarda yig'iladi",
+    "Taxminan 50 foizi qattiq to'qimalarda yig'iladi",
+    "Taxminan 75 foizi qattiq to'qimalarda yig'iladi"
+   ],
+   "x": "«Organizmdagi ftorning taxminan 99 foizi qattiq to'qimalarda yig'iladi»"
+  },
+  {
+   "q": "Alimentar ftorning qancha qismi ichimlik suvi bilan tushadi?",
+   "c": "Alimentar ftorning taxminan 75 foizi",
+   "w": [
+    "Alimentar ftorning taxminan 7,5 foizi",
+    "Alimentar ftorning taxminan 99 foizi",
+    "Alimentar ftorning taxminan 25 foizi"
+   ],
+   "x": "«Alimentar ftorning taxminan 75 foizi ichimlik suvi, ichimliklar va suyuq ovqat bilan»"
+  },
+  {
+   "q": "Issiq hududlarda ichimlik suvidagi ftor miqdori qancha normallashtiriladi?",
+   "c": "Issiq hududlarda 0,7 mg/l",
+   "w": [
+    "Issiq hududlarda 1,1-1,5 mg/l",
+    "Issiq hududlarda 0,3 mg/l",
+    "Issiq hududlarda 2 mg/l"
+   ],
+   "x": "«Sovuq va mo'tadil iqlim hududlarida ichimlik suvidagi ftor miqdori 1,1-1,5 mg/l, issiq hududlarda esa 0,7 mg/l darajasida normallashtiriladi»"
+  },
+  {
+   "q": "Suvdagi ftorning optimal konsentratsiyasi qancha?",
+   "c": "Optimal konsentratsiya 0,7-1,1 mg/l",
+   "w": [
+    "Optimal konsentratsiya 0,3-0,7 mg/l",
+    "Optimal konsentratsiya 1,6-1,8 mg/l",
+    "Optimal konsentratsiya 2,5 mg/l"
+   ],
+   "x": "«Optimal konsentratsiya 0,7-1,1 mg/l»"
+  },
+  {
+   "q": "Suvda ftor 0,3 mg/l gacha bo'lsa, kariesga chalinish qanday bo'ladi?",
+   "c": "Kariesga chalinish 3-4 marta yuqori bo'ladi",
+   "w": [
+    "Kariesga chalinish 2-3 marta yuqori bo'ladi",
+    "Kariesga chalinish 3-4 marta past bo'ladi",
+    "Kariesga chalinish 10-20 marta yuqori bo'ladi"
+   ],
+   "x": "«Suvda ftor 0,3 mg/l gacha bo'lsa kariesga chalinish optimal konsentratsiyadagiga nisbatan 3-4 marta»"
+  },
+  {
+   "q": "Ftorli-yodli tuzda 1 g osh tuzida qancha ftor bo'ladi?",
+   "c": "1 g osh tuzida 0,25 mg ftor",
+   "w": [
+    "1 g osh tuzida 2,5 mg ftor",
+    "1 g osh tuzida 0,025 mg ftor",
+    "1 g osh tuzida 25 mg ftor"
+   ],
+   "x": "«1 g osh tuzida 0,25 mg ftor bo'lgan ftorli-yodli tuz»"
+  },
+  {
+   "q": "Ichimlik suvida ftor qancha bo'lganda simmetrik tishlarda bo'rsimon dog'lar paydo bo'ladi?",
+   "c": "Ftor 1,6-1,8 mg/l bo'lganda",
+   "w": [
+    "Ftor 0,3-0,7 mg/l bo'lganda",
+    "Ftor 1,1-1,5 mg/l bo'lganda",
+    "Ftor 10 mg/l bo'lganda"
+   ],
+   "x": "«Ichimlik suvida ftor 1,6-1,8 mg/l bo'lganda simmetrik tishlarda bo'rsimon»"
+  },
+  {
+   "q": "10 mg/l va undan yuqori ftor konsentratsiyasida qancha iste'mol qilinsa skelet deformatsiyasi rivojlanadi?",
+   "c": "10-20 yil iste'mol qilinsa",
+   "w": [
+    "1-2 yil iste'mol qilinsa",
+    "2-2,5 yil iste'mol qilinsa",
+    "100-200 yil iste'mol qilinsa"
+   ],
+   "x": "«10 mg/l va undan yuqori konsentratsiyada 10-20 yil iste'mol qilinsa bo'g'imlarda og'riq va skelet deformatsiyasi rivojlanadi»"
+  },
+  {
+   "q": "Flyuoroz tishlar shakllanayotgan bolalik davrida qancha davomida rivojlanadi?",
+   "c": "Taxminan 2-2,5 yil davomida",
+   "w": [
+    "Taxminan 20-25 yil davomida",
+    "Taxminan 2-2,5 oy davomida",
+    "Taxminan 5-10 yil davomida"
+   ],
+   "x": "«Flyuoroz faqat tishlar shakllanayotgan bolalik davrida, taxminan 2-2,5 yil davomida rivojlanadi»"
+  },
+  {
+   "q": "Katta yoshdagi sog'lom odam uchun ftor tushishining sutkalik yo'l qo'yiladigan darajasi qancha?",
+   "c": "Sutkalik daraja 10 mg",
+   "w": [
+    "Sutkalik daraja 1 mg",
+    "Sutkalik daraja 100 mg",
+    "Sutkalik daraja 0,3 mg"
+   ],
+   "x": "«ftor tushishining sutkalik yo'l qo'yiladigan darajasi 10 mg hisoblanadi»"
+  },
+  {
+   "q": "Sochdagi ftor konsentratsiyasi qancha bo'lsa giperftorozning biomarkeri hisoblanadi?",
+   "c": "Sochdagi ftor 480-830 mg/kg bo'lsa",
+   "w": [
+    "Sochdagi ftor 53-72 mg/kg bo'lsa",
+    "Sochdagi ftor 4,8-8,3 mg/kg bo'lsa",
+    "Sochdagi ftor 48-83 mg/kg bo'lsa"
+   ],
+   "x": "«Sochdagi ftor konsentratsiyasi 480-830 mg/kg bo'lsa giperftorozning biomarkeri hisoblanadi, normada esa 53-72 mg/kg»"
+  }
+ ],
+ "078": [
+  {
+   "q": "Sanitariya ekspertizasi nechta ketma-ket bosqichdan iborat?",
+   "c": "Ekspertiza oltita ketma-ket bosqichdan iborat",
+   "w": [
+    "Ekspertiza uchta ketma-ket bosqichdan iborat",
+    "Ekspertiza to'rtta ketma-ket bosqichdan iborat",
+    "Ekspertiza beshta ketma-ket bosqichdan iborat"
+   ],
+   "x": "«Ekspertiza oltita ketma-ket bosqichdan iborat»"
+  },
+  {
+   "q": "Vakuum qo'llanganda qaynatilgan kolbasa qancha kun saqlanadi?",
+   "c": "Vakuum qo'llanganda 30 kun saqlanadi",
+   "w": [
+    "Vakuum qo'llanganda 7-14 kun saqlanadi",
+    "Vakuum qo'llanganda 14 kun saqlanadi",
+    "Vakuum qo'llanganda 60 kun saqlanadi"
+   ],
+   "x": "«Qaynatilgan kolbasa vakuum yoki o'zgartirilgan atmosfera qo'llanmaganda 0 dan +6 darajagacha 7-14 kun, qo'llanganda 30 kun saqlanadi»"
+  },
+  {
+   "q": "Texnik hujjatlar ekspertizasi muddati qancha?",
+   "c": "Hujjatlar kelgan kundan 7 ish kuni",
+   "w": [
+    "Hujjatlar kelgan kundan 70 ish kuni",
+    "Hujjatlar kelgan kundan 3 ish kuni",
+    "Hujjatlar kelgan kundan 30 ish kuni"
+   ],
+   "x": "«Ekspertiza muddati hujjatlar kelgan kundan 7 ish kuni, toksikologik tadqiqotlar kerak bo'lsa 3 oydan oshmaydi»"
+  },
+  {
+   "q": "Tajriba-sanoat partiyasi uchun xat amal qilish muddati qanchadan oshmaydi?",
+   "c": "5 yildan oshmaydi",
+   "w": [
+    "50 yildan oshmaydi",
+    "15 yildan oshmaydi",
+    "3 yildan oshmaydi"
+   ],
+   "x": "«tajriba-sanoat partiyasi uchun esa 5 yildan oshmaydi»"
+  },
+  {
+   "q": "Haqiqiy bombaj nima tufayli yuzaga keladi?",
+   "c": "Mikroorganizmlar gazi yoki kislotaning metallga ta'siri tufayli",
+   "w": [
+    "Ortiqcha to'ldirilgan idishda gaz to'planishi tufayli",
+    "Qizdirilgan yoki muzlatilgan idish kengayishi tufayli",
+    "Deformatsiyalangan idish zanglashi tufayli"
+   ],
+   "x": "«Haqiqiy bombaj mikroorganizmlar chiqargan gaz yoki kislotaning metallga ta'siri tufayli yuzaga keladi»"
+  },
+  {
+   "q": "Soxta bombaj qachon paydo bo'ladi?",
+   "c": "Idish ortiqcha to'ldirilganda, qizdirilganda yoki muzlatilganda",
+   "w": [
+    "Mikroorganizmlar chiqargan gaz tufayli bo'lganda",
+    "Kislotaning metallga ta'siri tufayli bo'lganda",
+    "Idish zanglashi va deformatsiyasi tufayli bo'lganda"
+   ],
+   "x": "«soxta bombaj esa idish ortiqcha to'ldirilganda, qizdirilganda yoki muzlatilganda paydo bo'ladi»"
+  },
+  {
+   "q": "Oddiy omborda konserva uchun namlik qanchadan oshmasligi talab etiladi?",
+   "c": "75 foizdan oshmaydigan namlik",
+   "w": [
+    "5 foizdan oshmaydigan namlik",
+    "95 foizdan oshmaydigan namlik",
+    "35 foizdan oshmaydigan namlik"
+   ],
+   "x": "«Oddiy omborda 0 dan 20 darajagacha harorat va 75 foizdan oshmaydigan namlik talab etiladi»"
+  },
+  {
+   "q": "Sochiluvchan mahsulotdan namuna maxsus shchup bilan qaysi qatlamlardan olinadi?",
+   "c": "Yuqori, o'rta va pastki qatlamdan",
+   "w": [
+    "Yuqori qatlamdan va pastki qismdan",
+    "O'rta qatlamdan bitta joydan",
+    "Pastki qatlamdan aralashtirib"
+   ],
+   "x": "«sochiluvchan mahsulot maxsus shchup bilan yuqori, o'rta va pastki qatlamdan»"
+  },
+  {
+   "q": "Rejadan tashqari ekspertiza qachon o'tkaziladi?",
+   "c": "Oziq-ovqatdan zaharlanish yoki o'tkir ichak infeksiyasi gumon qilinganda",
+   "w": [
+    "Ogohlantiruvchi sanitariya nazorati doirasida nazoratdagi korxonalarda",
+    "Joriy sanitariya nazorati doirasida rejali tekshiruvda",
+    "Monitoring doirasidagi rejali tanlashda o'tkaziladi"
+   ],
+   "x": "«Rejadan tashqari ekspertiza oziq-ovqatdan zaharlanish yoki o'tkir ichak infeksiyasi gumon qilinganda»"
+  },
+  {
+   "q": "Yangi mikrobiologik tartib e'lon qilingandan necha oy o'tgach kuchga kiradi?",
+   "c": "24 oy o'tgach",
+   "w": [
+    "2 oy o'tgach",
+    "12 oy o'tgach",
+    "42 oy o'tgach"
+   ],
+   "x": "«Tartib e'lon qilingandan 24 oy o'tgach kuchga kiradi»"
+  },
+  {
+   "q": "Yangi mahsulotni ishlab chiqarishga joriy etishdan oldin qaysi ekspertiza o'tkaziladi?",
+   "c": "Toksikologiya-gigiyena ekspertizasi",
+   "w": [
+    "Fitosanitariya ekspertizasi",
+    "Veterinariya-sanitariya ekspertizasi",
+    "Hakamlik ekspertizasi"
+   ],
+   "x": "«Yangi mahsulotni ishlab chiqarishga joriy etishdan oldin toksikologiya-gigiyena ekspertizasi o'tkazilib, gigiyena sertifikati olinadi»"
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "073": [
+  {
+   "q": "Mikrobga aloqador bo'lmagan zaharlanishlarning uchinchi guruhi qaysi?",
+   "c": "Mahsulotga aralashgan zaharli kimyoviy moddalardan zaharlanish",
+   "w": [
+    "Qo'ziqorin, zaharli o'simlik va g'alla urug'laridan zaharlanish",
+    "Baliq, asal, buyrak usti va me'da osti bezlaridan zaharlanish",
+    "Tabiatan zaharli mahsulotlardan zaharlanish"
+   ],
+   "x": "«Uchinchisi mahsulotga aralashgan zaharli kimyoviy moddalardan zaharlanishdir»"
+  },
+  {
+   "q": "Oq pogankada yashirin davr qancha?",
+   "c": "Oq pogankada yashirin davr 7-20 soat",
+   "w": [
+    "Oq pogankada yashirin davr 1-4 soat",
+    "Oq pogankada yashirin davr 6-10 soat",
+    "Oq pogankada yashirin davr 2-3 soat"
+   ],
+   "x": "«Oq poganka (Amanita phalloides) iyuldan oktabrgacha o'sadi. Kasallik 7-20 soatlik, o'rtacha 12 soatlik yashirin davrdan keyin»"
+  },
+  {
+   "q": "Muxomor bilan zaharlanishda yashirin davr qancha?",
+   "c": "Yashirin davri 1-4 soat",
+   "w": [
+    "Yashirin davri 7-20 soat",
+    "Yashirin davri 6-10 soat",
+    "Yashirin davri 10-40 soat"
+   ],
+   "x": "«Muxomor bilan zaharlanish kam uchraydi, yashirin davri 1-4 soat»"
+  },
+  {
+   "q": "Struchki zaharlanishi qancha foizda o'lim bilan tugaydi?",
+   "c": "Struchki zaharlanishi 26 foizda o'lim bilan tugaydi",
+   "w": [
+    "Struchki zaharlanishi 2,6 foizda o'lim bilan tugaydi",
+    "Struchki zaharlanishi 60 foizda o'lim bilan tugaydi",
+    "Struchki zaharlanishi 6 foizda o'lim bilan tugaydi"
+   ],
+   "x": "«Struchki (Gyromitra esculenta) zaharlanishi 6-10 soatdan keyin namoyon bo'ladi va 26 foizda o'lim bilan tugaydi»"
+  },
+  {
+   "q": "Tuyaqorin bilan zaharlanishda kasallik qachon boshlanadi?",
+   "c": "Tuyaqorin bilan zaharlanishda kasallik 3-4 kundan keyin boshlanadi",
+   "w": [
+    "Tuyaqorin bilan zaharlanishda kasallik 1-4 soatdan keyin boshlanadi",
+    "Tuyaqorin bilan zaharlanishda kasallik 7-20 soatdan keyin boshlanadi",
+    "Tuyaqorin bilan zaharlanishda kasallik 30 kundan keyin boshlanadi"
+   ],
+   "x": "«Tuyaqorin bilan zaharlanishda kasallik 3-4 kundan keyin boshlanadi, jigar zararlanadi»"
+  },
+  {
+   "q": "Kampirchopon (Trichodesma) bilan zaharlanishda o'lim qanchagacha yetadi?",
+   "c": "O'lim 35 foizgacha yetadi",
+   "w": [
+    "O'lim 3,5 foizgacha yetadi",
+    "O'lim 75 foizgacha yetadi",
+    "O'lim 5 foizgacha yetadi"
+   ],
+   "x": "«o'lim 35 foizgacha yetadi»"
+  },
+  {
+   "q": "Randak urug'ida taxminan qancha zaharli saponin bo'ladi?",
+   "c": "Taxminan 6,5 foiz zaharli saponin",
+   "w": [
+    "Taxminan 0,65 foiz zaharli saponin",
+    "Taxminan 65 foiz zaharli saponin",
+    "Taxminan 1,5 foiz zaharli saponin"
+   ],
+   "x": "«randak urug'ida taxminan 6,5 foiz zaharli saponin bo'ladi»"
+  },
+  {
+   "q": "Achchiq bodomda amigdalin qancha foizgacha yetadi?",
+   "c": "Amigdalin 2-8 foizgacha yetadi",
+   "w": [
+    "Amigdalin 2-6 foizgacha yetadi",
+    "Amigdalin 0,002-0,01 foizgacha yetadi",
+    "Amigdalin 20-80 foizgacha yetadi"
+   ],
+   "x": "«Achchiq bodomda amigdalin 2-8 foizgacha, o'rik va shaftoli danagida 2-6 foizgacha yetadi»"
+  },
+  {
+   "q": "Solanin kartoshkaning o'simtalarida qancha bo'ladi?",
+   "c": "0,42-0,73 foizgacha",
+   "w": [
+    "0,002-0,01 foiz",
+    "0,03-0,064 foiz",
+    "4,2-7,3 foizgacha"
+   ],
+   "x": "«toza kartoshkada 0,002-0,01 foiz, po'stlog'ida 0,03-0,064 foiz, o'simtalarida 0,42-0,73 foizgacha»"
+  },
+  {
+   "q": "Margimushning qancha miqdori o'limga olib keladi?",
+   "c": "Margimushning 0,15 g miqdori",
+   "w": [
+    "Margimushning 1,5 g miqdori",
+    "Margimushning 0,5 g miqdori",
+    "Margimushning 15 g miqdori"
+   ],
+   "x": "«Margimushning 0,15 g miqdori o'limga olib keladi»"
+  },
+  {
+   "q": "Ismaloq uchun nitratlarning REMD qancha?",
+   "c": "Ismaloq uchun REMD 3500 mg/kg",
+   "w": [
+    "Ismaloq uchun REMD 5000 mg/kg",
+    "Ismaloq uchun REMD 350 mg/kg",
+    "Ismaloq uchun REMD 35 000 mg/kg"
+   ],
+   "x": "«Ismaloq uchun REMD 3500 mg/kg, salat bargi uchun 5000 mg/kg gacha»"
+  }
+ ],
+ "074": [
+  {
+   "q": "Parhez muolajasi qaysi uch bo'g'indan iborat?",
+   "c": "Simptomatik, organospesifik va metabolik bo'g'inlardan iborat",
+   "w": [
+    "Mexanik, kimyoviy va termik ayashdan iborat",
+    "Enteral, parenteral va aralash ovqatlanishdan iborat",
+    "Ayovchi, yuklama va maxsus ratsionlardan iborat"
+   ],
+   "x": "«Parhez muolajasi uch bo'g'indan iborat: kasallik belgilarini bartaraf etuvchi simptomatik, shikastlangan a'zo yoki tizimni hisobga oluvchi organospesifik va almashinuv buzilishlariga moslashtiruvchi metabolik»"
+  },
+  {
+   "q": "Parhez ovqatlanishi bo'yicha kengash yotoq soni qancha bo'lgan davolash muassasasida tuziladi?",
+   "c": "Yotoq soni 100 va undan ko'p bo'lgan",
+   "w": [
+    "Yotoq soni 10 va undan ko'p bo'lgan",
+    "Yotoq soni 1000 va undan ko'p bo'lgan",
+    "Yotoq soni 15 va undan ko'p bo'lgan"
+   ],
+   "x": "«Yotoq soni 100 va undan ko'p bo'lgan davolash muassasasida parhez ovqatlanishi bo'yicha kengash tuziladi»"
+  },
+  {
+   "q": "Barcha davolash-profilaktika muassasalarida kamida necha martalik ovqatlanish tartibi o'rnatiladi?",
+   "c": "Kamida to'rt martalik",
+   "w": [
+    "Kamida bir martalik",
+    "Kamida ikki martalik",
+    "Kamida uch martalik"
+   ],
+   "x": "«kamida to'rt martalik ovqatlanish tartibi (nonushta, tushlik, tushki choy, kechki ovqat) o'rnatiladi»"
+  },
+  {
+   "q": "Kimyoviy tarkib va energetik qiymat hisobi qanchalik tez-tez o'tkaziladi?",
+   "c": "10 kunda bir marta o'tkaziladi",
+   "w": [
+    "10 soatda bir marta o'tkaziladi",
+    "1 yilda bir marta o'tkaziladi",
+    "3 oyda bir marta o'tkaziladi"
+   ],
+   "x": "«Kimyoviy tarkib va energetik qiymat hisobi 10 kunda bir marta, mahsulot yoki taom almashtirilgan kunlarda ham o'tkaziladi»"
+  },
+  {
+   "q": "Termik ayash taomni qaysi haroratda tayyorlashni nazarda tutadi?",
+   "c": "Termik ayash taomni 15-60 °C haroratda tayyorlashni nazarda tutadi",
+   "w": [
+    "Termik ayash taomni 5-10 °C haroratda tayyorlashni nazarda tutadi",
+    "Termik ayash taomni 75-85 °C haroratda tayyorlashni nazarda tutadi",
+    "Termik ayash taomni 100 °C haroratda tayyorlashni nazarda tutadi"
+   ],
+   "x": "«Termik ayash taomni 15-60 °C haroratda tayyorlashni nazarda tutadi»"
+  },
+  {
+   "q": "Qandli diabetda qaysi parhez stoli buyuriladi?",
+   "c": "№ 9 stol",
+   "w": [
+    "№ 1 stol",
+    "№ 5 stol",
+    "№ 7 stol"
+   ],
+   "x": "«№ 1 oshqozon va o'n ikki barmoqli ichak yarasi, № 5 jigar va o't yo'llari, № 7 buyrak kasalliklari, № 8 semizlik, № 9 qandli diabet, № 15 umumiy stol»"
+  },
+  {
+   "q": "Jigar va o't yo'llari kasalliklari uchun qaysi parhez stoli qo'llanadi?",
+   "c": "№ 5 stol",
+   "w": [
+    "№ 1 stol",
+    "№ 7 stol",
+    "№ 15 stol"
+   ],
+   "x": "«№ 1 oshqozon va o'n ikki barmoqli ichak yarasi, № 5 jigar va o't yo'llari, № 7 buyrak kasalliklari, № 8 semizlik, № 9 qandli diabet, № 15 umumiy stol»"
+  },
+  {
+   "q": "Enteral ovqatlanishda ozuqa moddalari qanday kiritiladi?",
+   "c": "Peroral yoki oshqozon ichi zondi orqali",
+   "w": [
+    "Tomir orqali yuboriladi",
+    "Ozuqa aralashmasi tomir ichiga yuboriladi",
+    "Nafas yo'llari orqali kiritiladi"
+   ],
+   "x": "«enteral ovqatlanish bo'lib, ozuqa moddalari peroral yoki oshqozon ichi zondi orqali kiritiladi»"
+  },
+  {
+   "q": "Idish yuvishda chayish uchun suv harorati qanchadan kam bo'lmasligi kerak?",
+   "c": "Kamida 65 °C suvda chayiladi",
+   "w": [
+    "Kamida 5 °C suvda chayiladi",
+    "Kamida 25 °C suvda chayiladi",
+    "Kamida 100 °C suvda chayiladi"
+   ],
+   "x": "«kamida 65 °C suvda chayish, quritish ketma-ketligi saqlanadi»"
+  },
+  {
+   "q": "Ikkinchi taom tarqatishda harorat qancha bo'lishi kerak?",
+   "c": "Ikkinchi taom kamida 65 °C",
+   "w": [
+    "Ikkinchi taom kamida 75 °C",
+    "Ikkinchi taom kamida 45 °C",
+    "Ikkinchi taom 7-14 °C"
+   ],
+   "x": "«Birinchi taom va issiq ichimlik tarqatishda kamida 75 °C, ikkinchi taom kamida 65 °C, sovuq taom 7-14 °C bo'ladi»"
+  },
+  {
+   "q": "Birinchi va uchinchi taomlar yil bo'yi qancha C vitamini bilan boyitiladi?",
+   "c": "Kattalarga 80 mg",
+   "w": [
+    "Kattalarga 75 mg",
+    "Kattalarga 65 mg",
+    "Kattalarga 100 mg"
+   ],
+   "x": "«Birinchi va uchinchi taomlar yil bo'yi C vitamini bilan boyitiladi, kattalarga 80 mg»"
+  }
+ ],
+ "075": [
+  {
+   "q": "Davolash-profilaktik ovqatlanishni berish Mehnat kodeksining qaysi moddasiga asoslanadi?",
+   "c": "Mehnat kodeksining 217-moddasiga",
+   "w": [
+    "Mehnat kodeksining 127-moddasiga",
+    "Mehnat kodeksining 71-moddasiga",
+    "Mehnat kodeksining 21-moddasiga"
+   ],
+   "x": "«Uni berish Mehnat kodeksining 217-moddasi»"
+  },
+  {
+   "q": "Davolash-profilaktik ovqatlanish Vazirlar Mahkamasining qaysi qaroriga asoslanadi?",
+   "c": "1999-yil 5-fevraldagi 54-son qarorga",
+   "w": [
+    "1999-yil 5-fevraldagi 45-son qarorga",
+    "1990-yil 5-fevraldagi 54-son qarorga",
+    "1999-yil 25-fevraldagi 154-son qarorga"
+   ],
+   "x": "«Vazirlar Mahkamasining 1999-yil 5-fevraldagi 54-son qaroriga asoslanadi»"
+  },
+  {
+   "q": "O'zbekistonda davolash-profilaktik ovqatlanishning qaysi ratsionlari qo'llanadi?",
+   "c": "№ 1, 2, 2A, 3, 4 va 5 ratsionlari",
+   "w": [
+    "№ 1, 3, 4, 7 va 9 ratsionlari",
+    "№ 2, 5, 8, 10 va 15 ratsionlari",
+    "№ 1, 2, 3 va 15 ratsionlari"
+   ],
+   "x": "«O'zbekistonda davolash-profilaktik ovqatlanishning № 1, 2, 2A, 3, 4 va 5 ratsionlari qo'llanadi»"
+  },
+  {
+   "q": "Ratsion № 1 qanday xususiyatga ega?",
+   "c": "Radiatsion himoya xususiyatiga ega",
+   "w": [
+    "Qo'rg'oshin birikmalaridan himoya qiladi",
+    "Asab tizimini himoya qiladi",
+    "Giposensibilizatsiyaga yo'naltirilgan"
+   ],
+   "x": "«Ratsion № 1 radiatsion himoya xususiyatiga ega»"
+  },
+  {
+   "q": "Ratsion № 3 qaysi zaharlardan himoya qiladi?",
+   "c": "Qo'rg'oshin birikmalaridan",
+   "w": [
+    "Radioaktiv tuzlardan",
+    "Xrom angidridi va xromli bo'yoqlardan",
+    "Fosfor kislotasi va monoxlorsirka kislotasidan"
+   ],
+   "x": "«Ratsion № 3 qo'rg'oshin birikmalaridan himoya qiladi»"
+  },
+  {
+   "q": "Qaysi ratsion asab tizimini himoya qiladi?",
+   "c": "Ratsion № 5",
+   "w": [
+    "Ratsion № 1",
+    "Ratsion № 3",
+    "Ratsion № 4"
+   ],
+   "x": "«Ratsion № 5 asab tizimini himoya qiladi»"
+  },
+  {
+   "q": "Ratsion № 2A qaysi yo'nalishga ega?",
+   "c": "Giposensibilizatsiyaga yo'naltirilgan",
+   "w": [
+    "Radiatsion himoya xususiyatiga ega",
+    "Qon yaratish tizimi va jigarni himoya qiladi",
+    "Qo'rg'oshin birikmalaridan himoya qiladi"
+   ],
+   "x": "«Ratsion № 2A giposensibilizatsiyaga yo'naltirilgan»"
+  },
+  {
+   "q": "Ratsion № 2 uchun sutkalik tavsiya etiladigan to'plamda go'sht qancha?",
+   "c": "150 g go'sht",
+   "w": [
+    "130 g go'sht",
+    "100 g go'sht",
+    "250 g go'sht"
+   ],
+   "x": "«ratsion № 1 uchun 130 g, ratsion № 2 uchun 150 g go'sht»"
+  },
+  {
+   "q": "Ratsionning energiya qiymati ishchilar sutkalik energiya sarfining qancha qismini qoplashi lozim?",
+   "c": "Kamida 40 foizini",
+   "w": [
+    "Kamida 4 foizini",
+    "Kamida 80 foizini",
+    "Kamida 14 foizini"
+   ],
+   "x": "«Ratsionning energiya qiymati ishchilar sutkalik energiya sarfining kamida 40 foizini qoplashi lozim»"
+  },
+  {
+   "q": "Davolash-profilaktik taom qaysi kunlarda berilmaydi?",
+   "c": "Dam olish, ta'til va xizmat safari kunlarida",
+   "w": [
+    "Zararli sharoitda ishlangan kunlarda",
+    "Kasbiy kasallik sabab vaqtincha mehnat qobiliyati yo'qolgan kunlarda",
+    "Uskunani tozalash va ta'mirga tayyorlash kunlarida"
+   ],
+   "x": "«Dam olish, ta'til, xizmat safari va ishlab chiqarishdan ajralgan holda o'qish kunlarida taom berilmaydi»"
+  },
+  {
+   "q": "Davolash-profilaktik taom qanday beriladi?",
+   "c": "Maxsus talon bo'yicha",
+   "w": [
+    "O'tgan davr uchun jamlab",
+    "Bepul sut bilan birga qo'shimcha",
+    "Mehnat sharoitlari bo'yicha pulda"
+   ],
+   "x": "«Pulli kompensatsiya va o'tgan davr uchun berish taqiqlanadi, taom maxsus talon bo'yicha beriladi»"
+  }
+ ]
+}
