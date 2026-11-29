@@ -1,0 +1,512 @@
+{
+  "126": [
+    {
+      "q": "Jismoniy tarbiya darslarini haftalik jadvalda qaysi kunlarga qo'yish ma'qul?",
+      "c": "Chorshanba va payshanbaga",
+      "w": [
+        "Kunning birinchi va oxirgi soatlariga",
+        "Oxirgi darslar qatoriga",
+        "Kunning birinchi soatlariga"
+      ],
+      "x": "«haftalik jadvalda ularni bolalar ish qobiliyati pasaya boshlaydigan kunlarga, chorshanba va payshanbaga, qo'yish ma'qul.»"
+    },
+    {
+      "q": "Qo'shaloq jismoniy tarbiya darslari qaysi holatda ruxsat etiladi?",
+      "c": "Chang'i tayyorgarligi va suzish",
+      "w": [
+        "Sport o'yini va yengil yugurish",
+        "Nafas mashqlari va yurish",
+        "Maxsus tibbiy guruh va stadion"
+      ],
+      "x": "«Qo'shaloq jismoniy tarbiya darslari ruxsat etilmaydi, faqat chang'i tayyorgarligi va suzish bundan mustasno.»"
+    },
+    {
+      "q": "Jismoniy tarbiya darsining yakunlovchi qismi necha daqiqa davom etadi?",
+      "c": "3-5 daqiqa",
+      "w": [
+        "5-10 daqiqa",
+        "25-30 daqiqa",
+        "30 daqiqa"
+      ],
+      "x": "«Yakunlovchi qism 3-5 daqiqa bo'lib, yurish, nafas mashqlari va darsning yakunlanishini o'z ichiga oladi.»"
+    },
+    {
+      "q": "Jismoniy tarbiya darsining motor zichligi nima?",
+      "c": "Bola harakat bajarishga sarflagan vaqtning darsning umumiy davomiyligiga foiz nisbati",
+      "w": [
+        "Bola yurak urish chastotasini o'lchashga sarflagan vaqtning darsning umumiy davomiyligiga foiz nisbati",
+        "Bola dam olishga sarflagan vaqtning darsning umumiy davomiyligiga foiz nisbati",
+        "Bola kiyim almashtirishga sarflagan vaqtning darsning umumiy davomiyligiga foiz nisbati"
+      ],
+      "x": "«Bolalar uchun yuklamaning yetarliligi jismoniy tarbiya darsining motor zichligi bilan aniqlanadi: bola harakat bajarishga sarflagan vaqtning darsning umumiy davomiyligiga foiz nisbati.»"
+    },
+    {
+      "q": "SanPiN 0341-16 bo'yicha motor zichlik qancha bo'lishi kerak?",
+      "c": "Kamida 70 foiz",
+      "w": [
+        "Kamida 60 foiz",
+        "Kamida 80 foiz",
+        "Kamida 30 foiz"
+      ],
+      "x": "«U 60-80 foiz, SanPiN 0341-16 bo'yicha esa kamida 70 foiz, bo'lishi kerak.»"
+    },
+    {
+      "q": "Yurak urish chastotasining fiziologik egri chizig'i dars davomida qanday bo'lishi kerak?",
+      "c": "Asta-sekin ortib, asosiy qism oxirida eng yuqori darajaga yetishi",
+      "w": [
+        "Kirish qismi oxirida eng yuqori darajaga yetib, keyin pasayishi",
+        "Yakunlovchi qism oxirida eng yuqori darajaga yetishi",
+        "Asosiy qism boshida eng yuqori darajaga yetib, asta-sekin pasayishi"
+      ],
+      "x": "«Organizmning funksional holati, ayniqsa yurak urish chastotasining fiziologik egri chizig'i, dars tuzilmasiga mos bo'lishi kerak: asta-sekin ortib, asosiy qism oxirida eng yuqori darajaga yetishi lozim.»"
+    },
+    {
+      "q": "Tashqi harorat 5 daraja issiqdan yuqori va shamol tezligi 2 m/s dan oshmaganda sport zalida nima qilinadi?",
+      "c": "Bir-ikki deraza ochiladi",
+      "w": [
+        "1-3 ta fortochka ochiladi",
+        "Zal shamollatilmaydi, deraza yopiladi",
+        "Mashg'ulot maxsus joyda o'tkaziladi"
+      ],
+      "x": "«Zal yaxshi shamollatiladigan bo'lishi lozim: tashqi harorat 5 daraja issiqdan yuqori, shamol tezligi 2 m/s dan oshmaganda bir-ikki deraza ochiladi, past haroratda 1-3 ta fortochka ochiladi.»"
+    },
+    {
+      "q": "Qaysi bolalar maxsus tibbiy guruhga kiritiladi?",
+      "c": "Sog'lig'ida ozgina og'ishlari bor bolalar",
+      "w": [
+        "Sog'lig'i yaxshi, jismoniy yuklamasi katta bolalar",
+        "Sport maydonchasida shug'ullanadigan bolalar",
+        "Sinflar bo'yicha yig'ilgan o'quvchilar"
+      ],
+      "x": "«Sog'lig'ida ozgina og'ishlari bor bolalar maxsus tibbiy guruhga kiritiladi»"
+    },
+    {
+      "q": "Maxsus tibbiy guruhda kamida nechta o'quvchi bo'lishi kerak?",
+      "c": "Kamida 10 o'quvchi",
+      "w": [
+        "Kamida 14 o'quvchi",
+        "Kamida 30 o'quvchi",
+        "Kamida 7 o'quvchi"
+      ],
+      "x": "«Guruhda kamida 10 o'quvchi bo'lishi kerak, ularni sinflar bo'yicha yig'ish maqsadga muvofiq.»"
+    },
+    {
+      "q": "Zotiljamdan keyin jismoniy tarbiya bilan shug'ullanish muddati qancha?",
+      "c": "30-60 kun",
+      "w": [
+        "14-28 kun",
+        "7-21 kun",
+        "30-90 kun"
+      ],
+      "x": "«O'tkir kasalliklardan keyin jismoniy tarbiya bilan shug'ullanish muddati kasallikka bog'liq: angina 14-28 kun, o'tkir bronxit 7-21 kun, zotiljam 30-60 kun, gripp 14-28 kun, suyak sinishi 30-90 kun.»"
+    }
+  ],
+  "127": [
+    {
+      "q": "Bufet qanday obyekt sifatida baholanadi?",
+      "c": "Ovqat tarqatish obyekti sifatida",
+      "w": [
+        "Oddiy savdo joyi sifatida",
+        "Mahsulot saqlash ombori sifatida",
+        "Taom tayyorlash xonasi sifatida"
+      ],
+      "x": "«Shu sababli bufet oddiy savdo joyi emas, ovqat tarqatish obyekti sifatida baholanadi.»"
+    },
+    {
+      "q": "Oziq-ovqat xom ashyosi saqlanadigan javon va tagliklar poldan kamida qancha balandlikda bo'lishi lozim?",
+      "c": "Kamida 15 sm balandlikda",
+      "w": [
+        "Kamida 5 sm balandlikda",
+        "Kamida 10 sm balandlikda",
+        "Kamida 75 sm balandlikda"
+      ],
+      "x": "«Oziq-ovqat xom ashyosi va mahsulotlari, idish-tovoq hamda inventar saqlanadigan javon va tagliklar poldan kamida 15 sm balandlikda bo'lishi lozim.»"
+    },
+    {
+      "q": "Mahsulot saqlanadigan omborxonalarda qaysi termometrlar ishlatilmaydi?",
+      "c": "Simobli termometrlar",
+      "w": [
+        "Nazorat termometrlari",
+        "Havo haroratini o'lchaydigan asboblar",
+        "Nisbiy namlikni o'lchaydigan asboblar"
+      ],
+      "x": "«simobli termometrlar ishlatilmaydi.»"
+    },
+    {
+      "q": "Suv tashib keltiriladigan muassasalarda har bir o'quvchiga kuniga necha litr suv sarfi hisobga olinadi?",
+      "c": "5 litr",
+      "w": [
+        "10 litr",
+        "15 litr",
+        "2 litr"
+      ],
+      "x": "«Suv tashib keltiriladigan muassasalarda har bir o'quvchiga kuniga 5 litr suv sarfi hisobga olinib maxsus sig'im quriladi.»"
+    },
+    {
+      "q": "Qo'l yuvish chig'anoqlari va idish yuvish vannalarida nima yuvilmaydi?",
+      "c": "Xom ashyo, tozalanmagan sabzavot, xom go'sht va baliq",
+      "w": [
+        "Oshxona ichida ishlatiladigan idishlar va inventar",
+        "Iste'mol uchun ishlatiladigan idishlar va probkalar",
+        "Stol, sovutgich, taxtakach va pichoqlar"
+      ],
+      "x": "«Qo'l yuvish chig'anoqlari va idish yuvish vannalari xom ashyo, tozalanmagan sabzavot, xom go'sht va baliqni yuvish uchun ishlatilmaydi.»"
+    },
+    {
+      "q": "Sutkalik namuna qanday olinadi va saqlanadi?",
+      "c": "1 porsiya maxsus idishda muzlatkichda saqlanadi",
+      "w": [
+        "10 porsiya maxsus idishda muzlatkichda saqlanadi",
+        "1 porsiya maxsus idishda 75 daraja haroratda saqlanadi",
+        "1 porsiya idish-tovoqda xonada saqlanadi"
+      ],
+      "x": "«Har kuni taomlardan 1 porsiya sutkalik namuna sifatida maxsus idishda olinib, muzlatkichda saqlanadi.»"
+    },
+    {
+      "q": "Taom tarqatish vaqtida issiq taomning harorati qancha bo'lishi kerak?",
+      "c": "Kamida 75 daraja",
+      "w": [
+        "Kamida 15 daraja",
+        "Kamida 70 daraja",
+        "Kamida 5 daraja"
+      ],
+      "x": "«Taom tarqatish vaqtida issiq taomning harorati kamida 75 daraja bo'lishi kerak.»"
+    },
+    {
+      "q": "Qaysi xodim ishga qo'yilmaydi?",
+      "c": "Ichak infeksiyasi bilan kasallangan xodim",
+      "w": [
+        "Maxsus kiyim bilan ta'minlangan xodim",
+        "Sanitariya minimumi kursida o'qitilgan xodim",
+        "Shaxsiy tibbiy kitobchasi bor xodim"
+      ],
+      "x": "«Ichak infeksiyasi bilan kasallangan xodim ishga qo'yilmaydi.»"
+    },
+    {
+      "q": "Oshxonada o'quvchilar xizmat ko'rsatilayotgan paytda qanday ishlar o'tkazilmasligi lozim?",
+      "c": "Kosmetik ta'mir va uskunalarni sozlash",
+      "w": [
+        "Takroriy tekshirish va xodimlar ko'rigi",
+        "Taomlarni tarqatish va organoleptik baholash",
+        "Idish yuvish va xodimlar kiyimini yuvish"
+      ],
+      "x": "«Oshxona ishida ta'lim muassasasida o'quvchilar xizmat ko'rsatilayotgan paytda ta'mirlash ishlari, ya'ni kosmetik ta'mir, sanitariya-texnik va texnologik uskunalarni sozlash, o'tkazilmasligi lozim.»"
+    },
+    {
+      "q": "Kamchiliklar bartaraf etilgach, nima o'tkaziladi?",
+      "c": "Takroriy tekshirish o'tkaziladi",
+      "w": [
+        "Texnik nazorat o'tkaziladi",
+        "Tibbiy ko'rik o'tkaziladi",
+        "Dalolatnoma tuziladi"
+      ],
+      "x": "«Kamchiliklar bartaraf etilgach, takroriy tekshirish o'tkaziladi.»"
+    }
+  ],
+  "128": [
+    {
+      "q": "R. Kox Hindistonda suv saqlanadigan idishlardan nimani topgan?",
+      "c": "Vabo vibrionini",
+      "w": [
+        "Ich terlama tayoqchasini",
+        "Leptospiroz qo'zg'atuvchisini",
+        "Ichburug' tayoqchasini"
+      ],
+      "x": "«R. Kox esa Hindistonda suv saqlanadigan idishlardan vabo vibrionini topgan.»"
+    },
+    {
+      "q": "Bolalarda organizmdagi suv molekulalari necha kun ichida to'liq yangilanadi?",
+      "c": "3-5 kun",
+      "w": [
+        "15 kun",
+        "10 kun",
+        "1-3 kun"
+      ],
+      "x": "«kattalarda 15 kun, bolalarda 3-5 kun ichida suv molekulalari to'liq yangilanadi.»"
+    },
+    {
+      "q": "Ichimlik suv qanday organoleptik xususiyatlarga ega bo'lishi kerak?",
+      "c": "Tiniq, rangsiz, ta'msiz va hidsiz",
+      "w": [
+        "Tiniq, rangsiz, ta'msiz va hidli",
+        "Xira, rangsiz, ta'msiz va hidsiz",
+        "Tiniq, rangli, ta'msiz va hidsiz"
+      ],
+      "x": "«tiniq, rangsiz, ta'msiz va hidsiz bo'lishi»"
+    },
+    {
+      "q": "Qaysi kasalliklar suv orqali yuqadi?",
+      "c": "Ich terlama, ichburug', vabo, leptospiroz",
+      "w": [
+        "Flyuoroz, endemik buqoq, tish kariyesi",
+        "Nitrat metgemoglobinemiya, nur kasalligi, flyuoroz",
+        "Flyuoroz, ich terlama, nur kasalligi"
+      ],
+      "x": "«Ich terlama, ichburug', vabo, leptospiroz, tulyaremiya, brutsellyoz, Botkin kasalligi va boshqa enteroviruslar suv orqali yuqadi.»"
+    },
+    {
+      "q": "Flyuoroz suv tarkibida ftor miqdori qancha bo'lgan joylarda uchraydi?",
+      "c": "1,5 mg/l dan ortiq",
+      "w": [
+        "0,5 mg/l dan kam",
+        "10 mg/l dan oshgan",
+        "1,5 mg/l dan kam"
+      ],
+      "x": "«Flyuoroz suv tarkibida ftor miqdori 1,5 mg/l dan ortiq bo'lgan joylarda uchraydi, ftor 0,5 mg/l dan kam bo'lganda esa tish kariyesi ko'payadi.»"
+    },
+    {
+      "q": "Suv tarkibida nitratlar 10 mg/l dan oshganda ko'krak yoshidagi bolalarda qaysi kasallik kelib chiqadi?",
+      "c": "Nitrat metgemoglobinemiya",
+      "w": [
+        "Endemik buqoq kasalligi",
+        "Tish kariyesi ko'payishi",
+        "Nur kasalligi"
+      ],
+      "x": "«Suv tarkibida nitratlar 10 mg/l dan oshganda ko'krak yoshidagi bolalarda nitrat metgemoglobinemiya kelib chiqishi aniqlangan.»"
+    },
+    {
+      "q": "1 dm3 suvda ichak tayoqchalari guruhi bakteriyalari, ya'ni koli-indeks, ko'pi bilan nechta bo'lishi kerak?",
+      "c": "Ko'pi bilan 3",
+      "w": [
+        "Ko'pi bilan 100",
+        "Ko'pi bilan 300",
+        "Ko'pi bilan 200"
+      ],
+      "x": "«O'zMSt 133:2024 bo'yicha 1 cm3 suvda umumiy mikroblar soni ko'pi bilan 100, 1 dm3 suvda ichak tayoqchalari guruhi bakteriyalari, ya'ni koli-indeks, ko'pi bilan 3 bo'lishi kerak, 300 cm3 suvda esherixiyalar va 200 cm3 suvda kolifaglar bo'lmasligi lozim.»"
+    },
+    {
+      "q": "Parazitologik jihatdan 25 dm3 suvda nimalar bo'lmasligi kerak?",
+      "c": "Patogen sodda jonivorlar sistalari, gelmint tuxumlari va lichinkalari",
+      "w": [
+        "Ichak tayoqchalari guruhi bakteriyalari, esherixiyalar va kolifaglar",
+        "Esherixiyalar, kolifaglar, ichak tayoqchalari va umumiy mikroblar",
+        "Radioaktiv moddalar, nitratlar, ftor va umumiy mikroblar"
+      ],
+      "x": "«Parazitologik jihatdan 25 dm3 suvda ichakning patogen sodda jonivorlari sistalari, gelmint tuxumlari va lichinkalari bo'lmasligi kerak.»"
+    },
+    {
+      "q": "Suvni zararsizlantirishning hozirgi kunda keng tarqalgan va ishonchli usuli qaysi?",
+      "c": "Suvni xlorlash",
+      "w": [
+        "Suv olish inshootlarini tekshirish",
+        "Oqava suvni tozalash",
+        "Suv manbalarining sanitariya muhofazasi"
+      ],
+      "x": "«Hozirgi kunda suvni xlorlash keng tarqalgan va ishonchli usul hisoblanadi.»"
+    },
+    {
+      "q": "Suv manbasi atrofini sanitariya-topografik tekshirishda nimalar bajariladi?",
+      "c": "Suv olish inshootlari tekshiriladi, namuna olinadigan joy belgilanadi",
+      "w": [
+        "Koli-indeks va umumiy mikroblar soni aniqlanadi",
+        "Suvning organoleptik va radioaktiv ko'rsatkichlari aniqlanadi",
+        "Oqava suv tozalanadi, suv zararsizlantiriladi"
+      ],
+      "x": "«Bunda ifloslovchi manbalar aniqlanadi, suv olish inshootlari tekshiriladi, laboratoriya uchun namuna olinadigan joy belgilanadi.»"
+    }
+  ],
+  "129": [
+    {
+      "q": "Barcha xodimlar tibbiy ko'rikdan qachon o'tishi shart?",
+      "c": "Ishga kirishdan oldin va keyinchalik muntazam",
+      "w": [
+        "Faqat kasallik belgilari paydo bo'lganda",
+        "Har bir ish faoliyatini almashtirganda",
+        "Har kuni ish boshlashdan oldin"
+      ],
+      "x": "«Barcha xodimlar ishga kirishdan oldin va keyinchalik muntazam, o'rnatilgan tartibda, tibbiy ko'rikdan o'z vaqtida o'tishi shart.»"
+    },
+    {
+      "q": "Qo'l yuvish uchun ishlab chiqarish sexlarida nima o'rnatilishi kerak?",
+      "c": "Issiq va sovuq suvli, aralashtirish moslamasi bor chig'anoqlar",
+      "w": [
+        "Sovuq suvli, bir martalik sochiqli chig'anoqlar",
+        "Issiq suvli, ishlab chiqarish vannalari bor chig'anoqlar",
+        "Sovun va sochiq bilan jihozlangan yuvish vannalari"
+      ],
+      "x": "«Qo'l yuvish uchun barcha ishlab chiqarish sexlarida issiq va sovuq suv o'tkazilishi, ularni aralashtirish moslamasi bo'lgan chig'anoqlar o'rnatilishi kerak.»"
+    },
+    {
+      "q": "Ishchi qo'lni sovun bilan qaysi holatlarda yuvadi?",
+      "c": "Ish boshlashdan oldin, hojatxonaga borib kelgandan keyin",
+      "w": [
+        "Tirnoqlarni lak bilan bo'yagandan keyin, ovqatlanishdan oldin",
+        "Tirnoqlarni qisqa olgandan keyin, ish kiyimini kiygandan keyin",
+        "Maishiy xonada kiyingandan keyin, kiyimni almashtirgandan keyin"
+      ],
+      "x": "«ish boshlashdan oldin, hojatxonaga borib kelgandan keyin va har safar ish faoliyatini almashtirganda qo'lni sovun bilan yuvish»"
+    },
+    {
+      "q": "Oshxonaning har bir ishchisi necha komplekt maxsus ish kiyimi bilan ta'minlanishi kerak?",
+      "c": "Uch komplektdan kam bo'lmagan miqdorda",
+      "w": [
+        "Ikki komplektdan kam bo'lmagan miqdorda",
+        "Bir komplektdan kam bo'lmagan miqdorda",
+        "To'rt komplektdan kam bo'lmagan miqdorda"
+      ],
+      "x": "«Oshxonaning har bir ishchisi uch komplektdan kam bo'lmagan miqdorda, muntazam almashtirish uchun, maxsus ish kiyimi bilan ta'minlanishi kerak»"
+    },
+    {
+      "q": "Maxsus ish kiyimida nima taqiqlanadi?",
+      "c": "Ko'chaga chiqish va hojatxonaga borish",
+      "w": [
+        "Garderobda shaxsiy shkafdan foydalanish",
+        "Sochlarni shapkacha tagiga olish",
+        "Ish kiyimini kir bo'lishi bilan almashtirish"
+      ],
+      "x": "«Maxsus ish kiyimida ko'chaga chiqish va hojatxonaga borish taqiqlanadi, ish joyida ovqatlanish va chekish qat'iyan man etiladi.»"
+    },
+    {
+      "q": "Qaysi holatda xodim vaqtincha ishga qo'yilmaydi?",
+      "c": "Ichak infeksiyasi yoki teri yiringlashi bo'lsa",
+      "w": [
+        "Qo'l tirnoqlari qisqa olingan bo'lsa",
+        "Sanitariya minimumi kursidan o'tgan bo'lsa",
+        "Maxsus kiyim bilan ta'minlangan bo'lsa"
+      ],
+      "x": "«Ichak infeksiyasi, teri yiringlashi, yuqori nafas yo'llarining yallig'lanish kasalliklari bo'lsa yoki biror joyi kuygan yoki kesilgan bo'lsa, xodim vaqtincha ishga qo'yilmaydi.»"
+    },
+    {
+      "q": "Kasallikdan tuzalgan xodimga ishlashga qachon ruxsat beriladi?",
+      "c": "Tibbiy ko'rik va shifokor xulosasiga qarab",
+      "w": [
+        "Ma'muriyat ogohlantirilgandan keyin darhol",
+        "Dorixona qutisi to'ldirilgandan keyin",
+        "Jurnalga yozib qo'yilgandan keyin"
+      ],
+      "x": "«Faqat tuzalgandan keyin tibbiy ko'rik va shifokor xulosasiga qarab ishlashiga ruxsat beriladi.»"
+    },
+    {
+      "q": "Shaxsiy tibbiy kitobchaga nimalar kiritiladi?",
+      "c": "Tibbiy ko'riklar va laboratoriya tahlillari natijalari",
+      "w": [
+        "Maxsus kiyim komplektlari va yuvish jadvali",
+        "Taom namunalari va brakeraj natijalari",
+        "Mahsulot sifati va saqlash harorati"
+      ],
+      "x": "«Unga tibbiy ko'riklar va laboratoriya tahlillari natijalari, yuqumli kasalliklar haqidagi ma'lumotlar, kasbiy gigiyenik tayyorgarlik to'g'risidagi belgilar kiritiladi.»"
+    },
+    {
+      "q": "Xodimlarning gigiyenik tayyorgarligi qaysi dastur bo'yicha tashkil etiladi?",
+      "c": "Gigiyenik o'qishlar dasturi, ya'ni sanitariya minimumi",
+      "w": [
+        "Sanitariya-ma'rifiy ish dasturi, ya'ni ma'ruza va suhbatlar",
+        "Tibbiy ko'riklar dasturi, ya'ni shaxsiy tibbiy kitobcha",
+        "Attestatsiya dasturi, ya'ni brakeraj komissiyasi"
+      ],
+      "x": "«Xodimlarning gigiyenik tayyorgarligi gigiyenik o'qishlar dasturi, ya'ni sanitariya minimumi, bo'yicha tashkil etiladi va qayta tayyorlanadi.»"
+    },
+    {
+      "q": "Sutkalik namunani kim oladi va uning olinishini kim nazorat qiladi?",
+      "c": "Oshpaz oladi, tibbiyot xodimi nazorat qiladi",
+      "w": [
+        "Tibbiyot xodimi oladi, oshpaz nazorat qiladi",
+        "Sanitariya vrachi oladi, oshpaz nazorat qiladi",
+        "Oshpaz oladi, sanitariya vrachi nazorat qiladi"
+      ],
+      "x": "«Har bir tayyor taom partiyasidan sutkalik namuna olinadi, uni oshxona xodimi, ya'ni oshpaz, oladi, uning to'g'ri olinishi va saqlanishini tibbiyot xodimi nazorat qiladi.»"
+    }
+  ],
+  "130": [
+    {
+      "q": "Namunaviy taomnoma kamida necha kunga tuziladi?",
+      "c": "Kamida 10 kunga",
+      "w": [
+        "Kamida 1 kunga",
+        "Kamida 5 kunga",
+        "Kamida 14 kunga"
+      ],
+      "x": "«Namunaviy taomnoma kamida 10 kunga tuziladi.»"
+    },
+    {
+      "q": "Namunaviy taomnoma qaysi omillarni hisobga olib tuziladi?",
+      "c": "Yil mavsumi, yosh, kunlik taom quvvati va oziq moddalar miqdori",
+      "w": [
+        "Mahsulot ta'minoti, uskunalar holati va taom tayyorlash imkoniyati",
+        "Ta'lim muassasasida bo'lish vaqti, ota-onalar fikri va uskunalar holati",
+        "Brakeraj komissiyasi, sutkalik namuna va menyu-taqsimot"
+      ],
+      "x": "«Namunaviy taomnoma yil mavsumini, o'quvchilarning yoshini, talab etiladigan kunlik taom quvvatini va asosiy oziq moddalarning zarur miqdorini hisobga olib tuziladi.»"
+    },
+    {
+      "q": "Namunaviy taomnomaga qanday hujjat ilova qilinadi?",
+      "c": "Mahsulotlar ro'yxati yozilgan menyu-taqsimot",
+      "w": [
+        "Sutkalik namunalar yozilgan brakeraj jurnali",
+        "Oziq-ovqat mahsulotlarini almashtirish jadvali",
+        "Ovqatlanishni nazorat qilish hisoboti"
+      ],
+      "x": "«Unga taomlar retseptura bo'yicha mahsulotlar ro'yxati yozilgan menyu-taqsimot, ya'ni menyu-raskladka, ilova qilinadi.»"
+    },
+    {
+      "q": "Taom va issiq ichimliklarning harorati tarqatish vaqtida kamida qancha bo'lishi kerak?",
+      "c": "Kamida 75 daraja",
+      "w": [
+        "Kamida 65 daraja",
+        "Kamida 14 daraja",
+        "Kamida 5 daraja"
+      ],
+      "x": "«Taom va issiq ichimliklarning harorati tarqatish vaqtida kamida 75 darajada, ikkinchi taom va garnir 65 darajadan kam bo'lmasligi, sovuq sho'rva va ichimlik 14 darajadan oshmasligi kerak.»"
+    },
+    {
+      "q": "Har bir ovqat uchun kaloriya me'yoridan necha foizgacha farq yo'l qo'yiladi?",
+      "c": "5 foizgacha farq yo'l qo'yiladi",
+      "w": [
+        "10 foizgacha farq yo'l qo'yiladi",
+        "14 foizgacha farq yo'l qo'yiladi",
+        "65 foizgacha farq yo'l qo'yiladi"
+      ],
+      "x": "«Har bir ovqat uchun kaloriya me'yoridan 5 foizgacha farq yo'l qo'yiladi.»"
+    },
+    {
+      "q": "Taomnoma ishlab chiqishda sovigan taomga nisbatan qanday talab hisobga olinadi?",
+      "c": "Qayta termik ishlov berilmasligi",
+      "w": [
+        "Qayta termik ishlov berilishi",
+        "Ikkinchi taom sifatida tarqatilishi",
+        "Sutkalik namuna sifatida saqlanishi"
+      ],
+      "x": "«Ta'lim muassasasi o'quvchilari uchun taomnoma ishlab chiqishda taomlarning yangi tayyorlanishi, sovigan taomga qayta termik ishlov berilmasligi hisobga olinadi.»"
+    },
+    {
+      "q": "Vitamin va mikroelementlar tanqisligi bo'yicha amalga oshirilayotgan ishlar haqida kim xabardor qilinishi shart?",
+      "c": "Ota-onalar xabardor qilinadi",
+      "w": [
+        "Brakeraj komissiyasi xabardor qilinadi",
+        "Sanitariya vrachi xabardor qilinadi",
+        "Oshxona rahbari xabardor qilinadi"
+      ],
+      "x": "«Ta'lim muassasasi rahbariyati vitamin va mikroelementlar tanqisligi bo'yicha amalga oshirilayotgan ishlar haqida ota-onalarni xabardor qilishi shart.»"
+    },
+    {
+      "q": "Taomnomada mahsulot almashtirish qanday mahsulot bilan bajariladi?",
+      "c": "Qiymati teng mahsulot",
+      "w": [
+        "Oziqaviy qiymati kam mahsulot",
+        "Boshqa guruhdagi yangi mahsulot",
+        "Retseptura to'plamida yo'q mahsulot"
+      ],
+      "x": "«Almashtirish faqat qiymati teng mahsulot bilan bajariladi va yozib boriladi.»"
+    },
+    {
+      "q": "Ovqatlanishni nazorat qilish hisoboti qanday shaklda yuritiladi?",
+      "c": "Tibbiy xodim tavsiya etgan shaklda",
+      "w": [
+        "Oshxona rahbari tavsiya etgan shaklda",
+        "Sanitariya vrachi tavsiya etgan shaklda",
+        "Ta'lim muassasasi rahbari tavsiya etgan shaklda"
+      ],
+      "x": "«tibbiy xodim tomonidan tavsiya etilgan shaklda ovqatlanishni nazorat qilish hisoboti yuritiladi.»"
+    },
+    {
+      "q": "Taomnoma nima sababdan har bir yosh guruhi uchun alohida tuziladi?",
+      "c": "Bolalarning ehtiyoji yoshiga qarab farqlanadi",
+      "w": [
+        "Bolalarning ta'lim muassasasida bo'lish vaqti farqlanadi",
+        "Mahsulotlar ta'minoti yoshiga qarab farqlanadi",
+        "Taom retsepturasi yosh guruhiga qarab o'zgaradi"
+      ],
+      "x": "«Taomnoma har bir yosh guruhi uchun alohida tuziladi, chunki bolalarning ehtiyoji yoshiga qarab farqlanadi.»"
+    }
+  ]
+}
