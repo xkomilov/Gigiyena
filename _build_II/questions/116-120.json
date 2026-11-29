@@ -1,0 +1,512 @@
+{
+ "116": [
+  {
+   "q": "Shabadalatish nima?",
+   "c": "Xonada oyna va eshiklarni ochish yo'li bilan havoni almashtirish",
+   "w": [
+    "Maxsus tashkil etilgan, boshqariladigan tabiiy havo almashinuvi",
+    "Xonadan olingan havoni xonaga qayta yo'naltirish usuli",
+    "Havoni tayyorlash moslamasida tozalab isitish jarayoni"
+   ],
+   "x": "«xonada oyna va eshiklarni ochish yo'li bilan havoni almashtirish shabadalatish deyiladi»"
+  },
+  {
+   "q": "Ventilyatsiya deb qanday havo almashinuviga aytiladi?",
+   "c": "Boshqariladigan, maxsus tashkil etilgan havo almashinuviga",
+   "w": [
+    "Boshqarib bo'lmaydigan, tasodifiy tabiiy havo almashinuviga",
+    "Xonadagi havo muvozanatini aniqlovchi hajmlar nisbatiga",
+    "Havoni tayyorlash moslamasida tozalash va isitish jarayoniga"
+   ],
+   "x": "«Ventilyatsiya boshqariladigan, maxsus tashkil etilgan havo almashinuvi bo'lib»"
+  },
+  {
+   "q": "Aeratsiya qaysi sexlarda qo'llaniladi?",
+   "c": "Ortiqcha issiqlik ajraladigan sexlarda",
+   "w": [
+    "Gaz, bug' va chang ko'p ajraladigan sexlarda",
+    "Mahalliy havo almashinuvi tashkil etiladigan sexlarda",
+    "Ish kuni davomida havo hajmi o'zgaradigan sexlarda"
+   ],
+   "x": "«aeratsiya ortiqcha issiqlik ajraladigan sexlarda (metallni eritish, quyish, qizdirish) qo'llaniladi»"
+  },
+  {
+   "q": "Aeratsiya tashkil etilishi uchun bino balandligi qanday bo'lishi kerak?",
+   "c": "12 m dan past bo'lmasligi kerak",
+   "w": [
+    "1,5 m dan past bo'lmasligi kerak",
+    "5 m dan past bo'lmasligi kerak",
+    "8 m dan past bo'lmasligi kerak"
+   ],
+   "x": "«bino balandligi 12 m dan past bo'lmasligi»"
+  },
+  {
+   "q": "Aeratsiyaning kamchiligi qaysi?",
+   "c": "Tashqaridan keladigan havoni isitish, sovutish, tozalash, namlash imkoni yo'qligi",
+   "w": [
+    "Katta moddiy sarf va boshqarishda maxsus mutaxassislar ishtiroki",
+    "Shovqin, tebranish va ortiqcha issiqlik manbai bo'lishi",
+    "Havo quvurlarining ish sathlari yoritilishiga to'sqinlik qilishi"
+   ],
+   "x": "«tashqaridan keladigan havoni isitish, sovutish, tozalash, namlash imkoni yo'qligi»"
+  },
+  {
+   "q": "Retsirkulyatsiya nima?",
+   "c": "Xonadan olingan havoni xonaga qayta yo'naltirish",
+   "w": [
+    "Tashqaridan olingan havoni tozalab xonaga yo'naltirish",
+    "Xonadan olingan havoni atmosferaga chiqarib yuborish",
+    "Ish kuni davomida havo hajmini o'zgartirish"
+   ],
+   "x": "«retsirkulyatsiya (xonadan olingan havoni xonaga qayta yo'naltirish)»"
+  },
+  {
+   "q": "Umumiy olib keluvchi ventilyatsiyada havo olish joyi qanday balandlikda joylashtiriladi?",
+   "c": "Yer sathidan 1,5–2 m balandlikda",
+   "w": [
+    "Bino tomining eng baland qismidan 2–3 m balandlikda",
+    "Yer sathidan 1,8–2 m balandlikda",
+    "Yer sathidan 4–4,5 m balandlikda"
+   ],
+   "x": "«havo olish joyi tashqarida yer sathidan 1,5–2 m balandlikda joylashtiriladi»"
+  },
+  {
+   "q": "Havo olish va chiqarish joylari orasidagi masofa qancha bo'lishi kerak?",
+   "c": "5–8 m bo'lishi kerak",
+   "w": [
+    "2–3 m bo'lishi kerak",
+    "1,5–2 m bo'lishi kerak",
+    "0,5–1,5 m bo'lishi kerak"
+   ],
+   "x": "«havo olish va chiqarish joylari orasidagi masofa 5–8 m bo'lishi kerak»"
+  },
+  {
+   "q": "Mahalliy havo olib ketish moslamalaridan eng yuqori samarani havo tortuvchi shkaf beradi. Buning sababi nima?",
+   "c": "Uch tomoni yopiq, bir tomonini kerak bo'lganda yopish mumkin",
+   "w": [
+    "Uch tomoni ochiq, bir tomonini kerak bo'lganda yopish mumkin",
+    "Havo tezligi 0,5–1,5 m/s dan oshmasligi kerak",
+    "Havo markazdan qochma kuch asosida ishlaydigan ventilyator bilan tortiladi"
+   ],
+   "x": "«Eng yuqori samarani havo tortuvchi shkaf beradi, chunki uning uch tomoni yopiq, bir tomonini kerak bo'lganda yopish mumkin»"
+  },
+  {
+   "q": "Havo tortuvchi shkaflarda so'rish tezligi qanday bo'lishi kerak?",
+   "c": "0,5–1,5 m/s dan kam bo'lmasligi kerak",
+   "w": [
+    "1,1–1,2 m/s dan kam bo'lmasligi kerak",
+    "5–8 m/s dan kam bo'lmasligi kerak",
+    "2–3 m/s dan kam bo'lmasligi kerak"
+   ],
+   "x": "«havo tortuvchi shkaflarda u so'riladigan modda zaharliligiga qarab 0,5–1,5 m/s dan kam bo'lmasligi kerak»"
+  }
+ ],
+ "117": [
+  {
+   "q": "Changni tortib olish joyidagi havo tezligi qanday bo'lishi kerak?",
+   "c": "1,5–4 m/s dan kam bo'lmasligi",
+   "w": [
+    "0,5–1,5 m/s dan kam bo'lmasligi",
+    "5–8 m/s dan kam bo'lmasligi",
+    "1,1–1,2 m/s dan kam bo'lmasligi"
+   ],
+   "x": "«Changni tortib olish joyidagi havo tezligi 1,5–4 m/s dan kam bo'lmasligi kerak»"
+  },
+  {
+   "q": "Changga qarshi kurashda asosiy sanitariya-texnik chora qaysi?",
+   "c": "Mahalliy va umumiy ventilyatsiya",
+   "w": [
+    "Ko'mir qatlamlarida suvli parmalash",
+    "Quymani qum bilan tozalash",
+    "Ishga qabul qilishdan oldingi tibbiy ko'riklar"
+   ],
+   "x": "«Mahalliy va umumiy ventilyatsiya changga qarshi kurashda asosiy sanitariya-texnik chora hisoblanadi»"
+  },
+  {
+   "q": "Ko'mir qatlamlarida suvli parmalash joriy etilganda chang bilan nima sodir bo'ladi?",
+   "c": "Hosil bo'lgan chang namlanib cho'kadi va havoga qo'shilmaydi",
+   "w": [
+    "Chang manbaning o'zida so'rilib, qobiq orqali chiqariladi",
+    "Manbaning o'zida so'rilib, havo muvozanati saqlanadi",
+    "Respirator orqali ushlanib, havo muvozanati buziladi"
+   ],
+   "x": "«hosil bo'lgan chang namlanib cho'kadi va havoga qo'shilmaydi»"
+  },
+  {
+   "q": "Mashinasozlikda silikoz xavfini yo'qotadigan texnologik almashtirish qaysi?",
+   "c": "Quymani qum bilan tozalashni suv bilan tozalashga almashtirish",
+   "w": [
+    "Quymani suv bilan tozalashni qum bilan tozalashga almashtirish",
+    "Ko'mir qatlamlarida suvli parmalashni quruq parmalashga almashtirish",
+    "Havo dushlarini issiq havo pardalariga almashtirish"
+   ],
+   "x": "«quymani qum bilan tozalashni suv bilan tozalashga almashtirish silikoz xavfini yo'qotadi»"
+  },
+  {
+   "q": "Havo dushlari qaysi ish joylarida o'rnatiladi?",
+   "c": "Infraqizil nurlanish 350 Vt/m² dan ortiq bo'lgan ish joylarida",
+   "w": [
+    "Infraqizil nurlanish 350 Vt/m² dan kam bo'lgan ish joylarida",
+    "Yilning sovuq davrida eshik va darvozalar atrofidagi ish joylarida",
+    "Chang miqdori 1–10 mg/m³ dan ortiq bo'lgan ish joylarida"
+   ],
+   "x": "«havo dushlari infraqizil nurlanish 350 Vt/m² dan ortiq bo'lgan ish joylarida o'rnatiladi»"
+  },
+  {
+   "q": "Issiq havo pardalarining vazifasi nima?",
+   "c": "Xonaning sovuq davrda sovib ketishining oldini oladi",
+   "w": [
+    "Ish joyida infraqizil nurlanishni kamaytiradi",
+    "Chang manbaning o'zida yo'qotib, havo muvozanatini saqlaydi",
+    "Havo harakat tezligini oshirib, ishlovchining issiqlik holatini yaxshilaydi"
+   ],
+   "x": "«Issiq havo pardalari xonaning sovuq davrda sovib ketishining oldini oladi»"
+  },
+  {
+   "q": "Nima uchun ba'zan musbat muvozanat (1,1–1,2) ataylab tashkil etiladi?",
+   "c": "Zararli omillar chiqishini cheklash maqsadida",
+   "w": [
+    "Havo olish va chiqarish joylari orasidagi masofani kamaytirish maqsadida",
+    "Eshik, deraza va tirqishlardan havo so'rilishini ko'paytirish maqsadida",
+    "Mahalliy olib ketuvchi ventilyatsiya hajmini kamaytirish maqsadida"
+   ],
+   "x": "«Zararli omillar chiqishini cheklash uchun ba'zan musbat muvozanat (1,1–1,2) ataylab tashkil etiladi»"
+  },
+  {
+   "q": "Ishlab chiqarish xonalarida manfiy muvozanat nima uchun maqsadga muvofiq emas?",
+   "c": "Eshik, deraza va tirqishlardan tashkil etilmagan havo oqimi zararli omillarni olib kiradi",
+   "w": [
+    "Xonada havo hajmi ortib, qo'shni xonalarga zararli omillar chiqib ketadi",
+    "Havo olish joyi ifloslanib, ventilyator quvvati pasayadi",
+    "Havo quvurlari ezilib, ichki sathi ifloslanadi"
+   ],
+   "x": "«eshik, deraza va tirqishlardan tashkil etilmagan havo oqimi qo'shni xonalar yoki tashqi havodagi zararli omillarni olib kiradi»"
+  },
+  {
+   "q": "Chang hosil bo'ladigan ish joylarida davriy tibbiy ko'riklar changning turiga qarab qanday muddatda o'tkaziladi?",
+   "c": "12–24 oyda bir marta",
+   "w": [
+    "6–12 oyda bir marta",
+    "1–3 oyda bir marta",
+    "24–36 oyda bir marta"
+   ],
+   "x": "«Davriy tibbiy ko'riklar changning turiga qarab 12–24 oyda bir marta o'tkaziladi»"
+  },
+  {
+   "q": "Ishlab chiqarishdagi meteorologik omil deb nimaga aytiladi?",
+   "c": "Ish sharoitida ishlovchilarning issiqlik holatiga ta'sir etuvchi fizik omillar yig'indisiga",
+   "w": [
+    "Ish sharoitida havoning kimyoviy tarkibiga ta'sir etuvchi gaz va bug'lar yig'indisiga",
+    "Ish joylarida ishlovchilarning shikoyati va tibbiy ko'riklar natijalari yig'indisiga",
+    "Ishlab chiqarish xonalariga kirayotgan va chiqayotgan havo hajmlari yig'indisiga"
+   ],
+   "x": "«Ishlab chiqarishdagi meteorologik omil deb ish sharoitida ishlovchilarning issiqlik holatiga ta'sir etuvchi fizik omillar yig'indisiga aytiladi»"
+  }
+ ],
+ "118": [
+  {
+   "q": "Havo so'ruvchi moslamaning ish quvvati kamida qancha bo'lishi tekshiriladi?",
+   "c": "Kamida 50–100 l/min",
+   "w": [
+    "Kamida 10–20 l/min",
+    "Kamida 150–200 l/min",
+    "Kamida 1–2 l/min"
+   ],
+   "x": "«havo so'ruvchi moslamaning ish quvvati (kamida 50–100 l/min)»"
+  },
+  {
+   "q": "Namuna olishda filtr orqali qancha havo o'tkaziladi?",
+   "c": "3000 litr havo",
+   "w": [
+    "1000 litr havo",
+    "150 litr havo",
+    "100 litr havo"
+   ],
+   "x": "«Filtr orqali 3000 litr havo o'tkaziladi»"
+  },
+  {
+   "q": "Ishonchlilik uchun bir vaqtning o'zida nechta namuna olinadi?",
+   "c": "Kamida 2 ta namuna",
+   "w": [
+    "Kamida 5 ta namuna",
+    "Kamida 10 ta namuna",
+    "Kamida 1 ta namuna"
+   ],
+   "x": "«Ishonchlilik uchun bir vaqtning o'zida kamida 2 ta namuna olinadi»"
+  },
+  {
+   "q": "Chang konsentratsiyasi qaysi usulda aniqlanadi?",
+   "c": "Og'irlik (vazn) usulida",
+   "w": [
+    "Loyqalanish intensivligini solishtirish usulida",
+    "Filtr qog'ozining qorayishiga asoslangan usulda",
+    "Indikator kukun rangi o'zgarishiga asoslangan usulda"
+   ],
+   "x": "«Chang og'irlik (vazn) usuli bilan aniqlanadi»"
+  },
+  {
+   "q": "Chang aniqlashda filtrning og'irligi qanday aniqlikda o'lchanadi?",
+   "c": "Analitik tarozida 0,1–0,2 mg aniqlikda",
+   "w": [
+    "Analitik tarozida 5–10 mg aniqlikda",
+    "Analitik tarozida 1–2 mg aniqlikda",
+    "Analitik tarozida 50–100 mg aniqlikda"
+   ],
+   "x": "«filtrning og'irligi analitik tarozida 0,1–0,2 mg aniqlikda o'lchanadi»"
+  },
+  {
+   "q": "Qurum aniqlash usuli nimaga asoslangan?",
+   "c": "Filtr qog'ozining qurum ta'sirida qorayishiga",
+   "w": [
+    "Kaliy yodid eritmasida qurum yutilishiga",
+    "Bariy sulfat cho'kmasi hosil bo'lishiga",
+    "Indikator kukun rangi o'zgarishiga"
+   ],
+   "x": "«Qurum aniqlash filtr qog'ozining qurum ta'sirida qorayishiga asoslangan»"
+  },
+  {
+   "q": "Azot (IV) oksidining nitrit ioni qaysi reaktiv yordamida aniqlanadi?",
+   "c": "Gris–Ilosvay reaktivi",
+   "w": [
+    "Bariy xlorid eritmasi",
+    "Natriy sulfit eritmasi",
+    "Kaliy xlorat eritmasi"
+   ],
+   "x": "«nitrit ionining Gris–Ilosvay reaktivi bilan aniqlanishiga asoslangan»"
+  },
+  {
+   "q": "Oltingugurt gazi konsentratsiyasiga nima to'g'ri proporsional?",
+   "c": "Loyqalanish intensivligi",
+   "w": [
+    "Eritma rangining intensivligi",
+    "Filtrning rang intensivligi",
+    "Kukun uzunligining intensivligi"
+   ],
+   "x": "«Loyqalanish intensivligi oltingugurt gazi konsentratsiyasiga to'g'ri proporsionaldir»"
+  },
+  {
+   "q": "Uglerod oksidi qaysi asbobda ekspress usulda aniqlanadi?",
+   "c": "UG-2 universal gazoanalizatorida",
+   "w": [
+    "AM-5 universal aspiratorida",
+    "Kosachali anemometr moslamasida",
+    "Flyuger universal moslamasida"
+   ],
+   "x": "«Uglerod oksidi UG-2 universal gazoanalizatorida aniqlanadi»"
+  },
+  {
+   "q": "Flyuger yordamida namuna olish nuqtalari shamol yo'nalishiga nisbatan qanday tanlanadi?",
+   "c": "Shamol ifloslantiruvchi manbadan tekshiruvchi tomonga esadigan qilib",
+   "w": [
+    "Shamol tekshiruvchidan ifloslantiruvchi manba tomonga esadigan qilib",
+    "Shamol tezligi eng yuqori bo'lgan qurilish chizig'idan tanlab",
+    "Avtomagistral yaqinidagi qurilish chizig'iga qaratib"
+   ],
+   "x": "«namuna olish nuqtalari shamol ifloslantiruvchi manbadan tekshiruvchi tomonga esadigan qilib tanlanadi»"
+  }
+ ],
+ "119": [
+  {
+   "q": "Aspirator yoqilganda havo sarfi qanday qiymatlarga sozlanadi?",
+   "c": "50, 100 yoki 150 l/min",
+   "w": [
+    "10, 20 yoki 30 l/min",
+    "1, 2 yoki 3 l/min",
+    "20, 30 yoki 60 l/min"
+   ],
+   "x": "«havo sarfi 50, 100 yoki 150 l/min ga sozlanadi»"
+  },
+  {
+   "q": "Havo sarfi 50 l/min bo'lganda 3000 litr havo o'tkazish qancha vaqt davom etadi?",
+   "c": "60 daqiqa davom etadi",
+   "w": [
+    "30 daqiqa davom etadi",
+    "10 daqiqa davom etadi",
+    "20 daqiqa davom etadi"
+   ],
+   "x": "«50 l/min da bu 60 daqiqa davom etadi»"
+  },
+  {
+   "q": "Namuna olish tugagach filtr bilan nima qilinadi?",
+   "c": "Old tomoni bilan to'rtga buklanib, maxsus qog'oz xaltaga solinadi",
+   "w": [
+    "Patronda qoldirilib, charm shlang bilan aspiratorga ulanadi",
+    "Analitik tarozida tortilib, shtativga mahkamlanadi",
+    "Shtativga mahkamlanib, ifloslantiruvchi manba tomonga yo'naltiriladi"
+   ],
+   "x": "«filtr olinadi, old tomoni bilan to'rtga buklanadi va maxsus qog'oz xaltaga solinadi»"
+  },
+  {
+   "q": "Chang konsentratsiyasi qaysi qiymatlar farqidan topiladi?",
+   "c": "Namuna olishdan oldingi va keyingi filtr og'irligi farqidan",
+   "w": [
+    "Filtr orqali o'tgan havo hajmi va harorati farqidan",
+    "Aspirator quvvati va shamol tezligi farqidan",
+    "Yutuvchi eritma va standart qator rangi farqidan"
+   ],
+   "x": "«a — namuna olishdan oldingi, b — keyingi filtr og'irligi (mg)»"
+  },
+  {
+   "q": "Qurumning bir martalik konsentratsiyasi uchun havo qanday tezlikda va qancha vaqt so'riladi?",
+   "c": "1 l/min tezlikda 20–30 daqiqa",
+   "w": [
+    "0,25 l/min tezlikda 30 daqiqa",
+    "2 l/min tezlikda 30 daqiqa",
+    "50 l/min tezlikda 60 daqiqa"
+   ],
+   "x": "«havo patrondagi filtr qog'oz orqali 1 l/min tezlikda 20–30 daqiqa so'riladi»"
+  },
+  {
+   "q": "Azot oksidi uchun havo qanday yutuvchi moslamalar orqali so'riladi?",
+   "c": "Har biriga 6 ml 0,5 N KI eritmasi solingan ketma-ket ulangan ikkita moslama",
+   "w": [
+    "Har biriga 5 ml 0,1 N xlorid kislota solingan ketma-ket ulangan ikkita moslama",
+    "Har biriga 6 ml yutuvchi eritma solingan №1 plastinkali bitta moslama",
+    "Har biriga 10 ml 0,01 N natriy sulfit solingan ketma-ket ulangan ikkita moslama"
+   ],
+   "x": "«har biriga 6 ml 0,5 N KI eritmasi solingan ketma-ket ulangan ikkita yutuvchi moslama orqali so'riladi»"
+  },
+  {
+   "q": "Fotoelektrokalorimetrda azot oksidini aniqlashda qanday filtr ishlatiladi?",
+   "c": "To'lqin uzunligi 500 nm bo'lgan filtr",
+   "w": [
+    "To'lqin uzunligi 660 nm bo'lgan filtr",
+    "To'lqin uzunligi 550 nm bo'lgan filtr",
+    "To'lqin uzunligi 700 nm bo'lgan filtr"
+   ],
+   "x": "«to'lqin uzunligi 500 nm bo'lgan filtr ishlatiladi»"
+  },
+  {
+   "q": "Magistral bo'yicha sanitariya xulosasida nimalar ko'rsatiladi?",
+   "c": "Transport oqimining intensivligi, tarkibi va tezligi",
+   "w": [
+    "Namuna olish nuqtasining chiqindi chiqishiga nisbatan joylashuvi",
+    "Mo'rilar balandligi va diametri hamda tozalash koeffitsiyenti",
+    "Xom ashyo tavsifi, hajmi va saqlash sharoiti"
+   ],
+   "x": "«transport oqimining intensivligi, tarkibi va tezligi»"
+  },
+  {
+   "q": "So'rilgan havo hajmi qanday me'yoriy sharoitga keltiriladi?",
+   "c": "0 °C va 760 mm simob ustuni",
+   "w": [
+    "20 °C va 760 mm simob ustuni",
+    "0 °C va 273 mm simob ustuni",
+    "273 °C va 1000 mm simob ustuni"
+   ],
+   "x": "«So'rilgan havo hajmi me'yoriy sharoitga (0 °C va 760 mm simob ustuni) keltiriladi»"
+  },
+  {
+   "q": "Laboratoriyaga olib kelingan filtr qancha turgach tortiladi?",
+   "c": "Kamida 60 daqiqa turgach",
+   "w": [
+    "Kamida 10 daqiqa turgach",
+    "Kamida 30 daqiqa turgach",
+    "Kamida 20 daqiqa turgach"
+   ],
+   "x": "«Laboratoriyaga olib kelingan filtr kamida 60 daqiqa turgach, tortiladi»"
+  }
+ ],
+ "120": [
+  {
+   "q": "Ichimlik suvida hid va ta'm qancha balldan oshmasligi kerak?",
+   "c": "2 balldan oshmasligi kerak",
+   "w": [
+    "5 balldan oshmasligi kerak",
+    "3 balldan oshmasligi kerak",
+    "1 balldan oshmasligi kerak"
+   ],
+   "x": "«Ichimlik suvida ikkalasi 2 balldan oshmasligi kerak»"
+  },
+  {
+   "q": "Suvning rangi qaysi shkala bilan aniqlanadi?",
+   "c": "Platina-kobalt shkalasi",
+   "w": [
+    "Snellen silindri shkalasi",
+    "Beylis tizimi shkalasi",
+    "Kubel usuli shkalasi"
+   ],
+   "x": "«Rang platina-kobalt shkalasi bilan graduslarda (me'yor 20° gacha) aniqlanadi»"
+  },
+  {
+   "q": "Suvning tiniqligi qanday aniqlanadi?",
+   "c": "Snellen silindrida santimetrda",
+   "w": [
+    "Beylis tizimida mg/l da aniqlanadi",
+    "Platina-kobalt shkalasida graduslarda",
+    "Lakmus qog'ozida pH ko'rsatkichida"
+   ],
+   "x": "«tiniqlik Snellen silindrida santimetrda»"
+  },
+  {
+   "q": "Ichimlik suvida pH qanday bo'lishi kerak?",
+   "c": "6–9 bo'lishi kerak",
+   "w": [
+    "5–7 bo'lishi kerak",
+    "9–12 bo'lishi kerak",
+    "1–4 bo'lishi kerak"
+   ],
+   "x": "«ichimlik suvida 6–9 bo'lishi kerak»"
+  },
+  {
+   "q": "Suv loyqaligi Beylis tizimida aniqlanganda me'yor qanday?",
+   "c": "Me'yor 1,5 mg/l gacha",
+   "w": [
+    "Me'yor 20 mg/l gacha",
+    "Me'yor 2,0 mg/l gacha",
+    "Me'yor 250 mg/l gacha"
+   ],
+   "x": "«loyqalik esa Beylis tizimida mg/l da (me'yor 1,5 mg/l gacha)»"
+  },
+  {
+   "q": "Quduq suvi qachon zararsizlantiriladi?",
+   "c": "Ishlatishdan oldin, to'liq ta'mirdan keyin va epidemiologik xavf davrida",
+   "w": [
+    "Quduq suvi hajmi va debiti aniqlanib, patron to'ldirilganda",
+    "Qoldiq xlor hidi kuchli bo'lganda va hid kamayguncha",
+    "Patron 3–5 soat suvda ushlanib, to'ldirilganda"
+   ],
+   "x": "«Quduq suvi ishlatishdan oldin, to'liq ta'mirdan keyin va epidemiologik xavf davrida zararsizlantiriladi»"
+  },
+  {
+   "q": "Quduq debitini hisoblashda t qanday kattalikni bildiradi?",
+   "c": "Suv avvalgi holatiga qaytgunicha o'tgan vaqtni",
+   "w": [
+    "Quduqdan olib tashlangan suv hajmini",
+    "Suv ustuni balandligi va ko'ndalang kesimini",
+    "Quduq suvining xlor yutuvchanligini"
+   ],
+   "x": "«t — suv avvalgi holatiga qaytgunicha o'tgan vaqt (daqiqa)»"
+  },
+  {
+   "q": "Quduqning suvli qismi 1 litr suvga qancha faol xlor hisobida dezinfeksiya qilinadi?",
+   "c": "100–150 mg faol xlor hisobida",
+   "w": [
+    "10–15 mg faol xlor hisobida",
+    "0,2–0,5 mg faol xlor hisobida",
+    "350–500 mg faol xlor hisobida"
+   ],
+   "x": "«Quduqning suvli qismi esa 1 litr suvga 100–150 mg faol xlor hisobida dezinfeksiya qilinadi»"
+  },
+  {
+   "q": "To'liq xulosa uchun qoldiq xlor necha soatdan keyin aniqlanadi?",
+   "c": "6 soatdan keyin",
+   "w": [
+    "2 soatdan keyin",
+    "3–4 soatdan keyin",
+    "30 daqiqadan keyin"
+   ],
+   "x": "«to'liq xulosa uchun 6 soatdan keyin qoldiq xlor aniqlanadi»"
+  },
+  {
+   "q": "Toza suv rezervuaridan keyin erkin qoldiq xlor qancha bo'lishi kerak?",
+   "c": "0,2–0,5 mg/dm³ bo'lishi kerak",
+   "w": [
+    "0,5–1,5 mg/dm³ bo'lishi kerak",
+    "2,0–3,0 mg/dm³ bo'lishi kerak",
+    "100–150 mg/dm³ bo'lishi kerak"
+   ],
+   "x": "«Toza suv rezervuaridan keyin erkin qoldiq xlor 0,2–0,5 mg/dm³ bo'lishi kerak»"
+  }
+ ]
+}
