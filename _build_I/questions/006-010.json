@@ -1,0 +1,512 @@
+{
+  "006": [
+    {
+      "q": "Qo'lda yuvishda ikkinchi bo'limda idish qanday suvda chayiladi?",
+      "c": "kamida 65 gradusli issiq suvda chayiladi",
+      "w": [
+        "kamida 40 gradusli issiq suvda chayiladi",
+        "kamida 100 gradusli issiq suvda chayiladi",
+        "kamida 10 gradusli issiq suvda chayiladi"
+      ],
+      "x": "«Tartib quyidagicha: avval ovqat qoldig'i mexanik usulda tozalanadi, vannaning birinchi bo'limida idish kamida 40 gradusli issiq suvda yog'sizlantiruvchi va dezinfeksiyalovchi vosita bilan birga yuviladi, ikkinchi bo'limda kamida 65 gradusli issiq suvda chayiladi, so'ngra panjarali javonda quritiladi.»"
+    },
+    {
+      "q": "Yuvilgan idishlar qayerda quritiladi?",
+      "c": "panjarali javonda",
+      "w": [
+        "patnislarda sochilgan holda",
+        "ikkinchi vannada chayib turgan holda",
+        "filtr qog'ozda"
+      ],
+      "x": "«Tartib quyidagicha: avval ovqat qoldig'i mexanik usulda tozalanadi, vannaning birinchi bo'limida idish kamida 40 gradusli issiq suvda yog'sizlantiruvchi va dezinfeksiyalovchi vosita bilan birga yuviladi, ikkinchi bo'limda kamida 65 gradusli issiq suvda chayiladi, so'ngra panjarali javonda quritiladi.»"
+    },
+    {
+      "q": "Qaysi korxonalarda bitta bo'limli idish yuvish vannasiga ruxsat beriladi?",
+      "c": "xodimlar qo'li uchun alohida rakovina o'rnatilgan kafe va kafeteriyalarda",
+      "w": [
+        "idish yuvish mashinasi bo'lmagan kafe va kafeteriyalarda",
+        "idish yuvish xonasi ajratilmagan kafe va kafeteriyalarda",
+        "tushlikda eng yuklangan paytda ishlaydigan kafe va kafeteriyalarda"
+      ],
+      "x": "«Xodimlar qo'lini yuvish uchun alohida rakovina o'rnatilgan kafe va kafeteriyalarda bitta bo'limli idish yuvish vannasiga ruxsat beriladi.»"
+    },
+    {
+      "q": "Suv harorati necha gradusgacha darajalangan termometr bilan o'lchanadi?",
+      "c": "100 gradusgacha darajalangan termometr",
+      "w": [
+        "65 gradusgacha darajalangan termometr",
+        "40 gradusgacha darajalangan termometr",
+        "10 gradusgacha darajalangan termometr"
+      ],
+      "x": "«Suv harorati 100 gradusgacha darajalangan termometr bilan, korxona eng yuklangan paytda, ya'ni tushlikda, yarim soat ichida besh marta yoki bir soat ichida o'n marta, har 6 daqiqada o'lchanadi.»"
+    },
+    {
+      "q": "Suv harorati yarim soat ichida necha marta o'lchanadi?",
+      "c": "besh marta",
+      "w": [
+        "o'n marta",
+        "bir marta",
+        "6 marta"
+      ],
+      "x": "«Suv harorati 100 gradusgacha darajalangan termometr bilan, korxona eng yuklangan paytda, ya'ni tushlikda, yarim soat ichida besh marta yoki bir soat ichida o'n marta, har 6 daqiqada o'lchanadi.»"
+    },
+    {
+      "q": "Suv haroratining birinchi o'lchashi qanday bajariladi?",
+      "c": "ogohlantirishsiz, to'satdan",
+      "w": [
+        "korxona rahbari ishtirokida, oldindan",
+        "laboratoriyada, ikki nusxada",
+        "blankaga yozilgandan keyin, imzolab"
+      ],
+      "x": "«Birinchi o'lchash ogohlantirishsiz, to'satdan bajariladi, shunda idish qanday haroratda yuvilayotgani aniq ko'rinadi.»"
+    },
+    {
+      "q": "Ishqor konsentratsiyasining pastki chegarasi qancha?",
+      "c": "0,5 foizdan kam",
+      "w": [
+        "1 foizdan kam",
+        "0,1 foizdan kam",
+        "10 foizdan kam"
+      ],
+      "x": "«Eritma probirkadagi pastki belgidan pastda rangsizlansa, ishqor konsentratsiyasi pastki chegara, ya'ni 0,5 foizdan kam bo'ladi.»"
+    },
+    {
+      "q": "Soda eritmasi konsentratsiyasini aniqlashda eritma nima bilan rangsizlangunicha tomchilab qo'shiladi?",
+      "c": "0,1 mol/l xlorid kislotasi",
+      "w": [
+        "1 foizli fenolftalein",
+        "0,1 foizli peptonli suv",
+        "15x15 millimetrli filtr qog'ozi"
+      ],
+      "x": "«Uni aniqlash uchun darajalangan probirkaga 10 mililitr eritma solinadi, 1 foizli fenolftalein qo'shiladi va eritma rangsizlangunicha 0,1 mol/l xlorid kislotasi tomchilab qo'shiladi.»"
+    },
+    {
+      "q": "Suvdagi xlor mavjudligi qanday indikator bilan tekshiriladi?",
+      "c": "yodli kaliy kraxmalli indikator qog'ozi",
+      "w": [
+        "1 foizli fenolftalein qog'ozi",
+        "sudan III bo'yog'i shimdirilgan qog'oz",
+        "darajalangan probirka"
+      ],
+      "x": "«Xlorli vosita ishlatilsa, suvdagi xlor mavjudligi yodli kaliy kraxmalli indikator qog'ozi bilan tekshiriladi: qog'oz ikkinchi vanna suvida qoramtir ko'k rangga kirsa, xlor bor.»"
+    },
+    {
+      "q": "Balashov usulida yog' qoldig'i qaysi reaktiv bilan aniqlanadi?",
+      "c": "sudan III bo'yog'i",
+      "w": [
+        "1 foizli fenolftalein",
+        "yodli kaliy kraxmal",
+        "0,1 foizli peptonli suv"
+      ],
+      "x": "«Idish sifatini tez aniqlashda sudan III bo'yog'i qo'llanadi.»"
+    }
+  ],
+  "007": [
+    {
+      "q": "Tekshiruv boshlangan kun qaysi kun hisoblanadi?",
+      "c": "nusxalar tilxat olingan holda topshirilgan kun",
+      "w": [
+        "dalolatnoma imzolangan kun",
+        "laboratoriya natijalari kelgan kun",
+        "obyekt rahbari e'tiroz bildirgan kun"
+      ],
+      "x": "«Nusxalar tilxat olingan holda topshirilgan kun tekshiruv boshlangan kun hisoblanadi.»"
+    },
+    {
+      "q": "Rahbar hujjatlarni olishdan bosh tortsa nima bo'ladi?",
+      "c": "tekshiruvni bekor qilishga asos bo'lmaydi",
+      "w": [
+        "tekshiruvni davom ettirishga asos bo'lmaydi",
+        "toifa belgisini berishga asos bo'lmaydi",
+        "jarima solishga asos bo'lmaydi"
+      ],
+      "x": "«Rahbar hujjatlarni olishdan bosh tortsa, bu tekshiruvni bekor qilishga asos bo'lmaydi, shu holatda mansabdor shaxs va obyekt rahbari imzolaydigan dalolatnoma tuziladi.»"
+    },
+    {
+      "q": "Umumiy ovqatlanish korxonalari qoidalari qaysi obyektlarning oshxonalariga tatbiq etilmaydi?",
+      "c": "shifoxonalar va sanatoriylarning",
+      "w": [
+        "restoran, kafe va kafeteriylarning",
+        "choyxona, bar va keytering xizmatining",
+        "oshxona, bar va choyxonalarning"
+      ],
+      "x": "«Biroq ushbu qoidalar maktabgacha ta'lim, umumiy o'rta, o'rta maxsus va oliy ta'lim muassasalari, shifoxonalar, sanatoriylar va boshqa ijtimoiy obyektlarning oshxonalariga tatbiq etilmaydi.»"
+    },
+    {
+      "q": "Konditer sexlari qaysi qoidalar bilan tartibga solinadi?",
+      "c": "non va qandolat mahsulotlari sanitariya qoidalari",
+      "w": [
+        "davolash-profilaktika muassasalari sanitariya qoidalari",
+        "umumiy ovqatlanish korxonalari sanitariya qoidalari",
+        "savdo korxonalari sanitariya qoidalari"
+      ],
+      "x": "«Konditer sexlari esa non va qandolat mahsulotlari sanitariya qoidalari bilan tartibga solinadi.»"
+    },
+    {
+      "q": "Oshxonada mukammal tozalash va dezinfeksiya qanday davriylikda bajariladi?",
+      "c": "oyiga kamida bir marta",
+      "w": [
+        "yilda kamida bir marta",
+        "oyiga kamida ikki marta",
+        "kunda kamida bir marta"
+      ],
+      "x": "«Ishlab chiqarish va yordamchi xonalar, jumladan omborxona, mijozlar xonasi va maishiy xonalar sanitariya qoidalariga mos bo'lishi, xonalarda kundalik tozalash o'tkazilishi, oyiga kamida bir marta mukammal tozalash va dezinfeksiya bajarilib yozib borilishi lozim.»"
+    },
+    {
+      "q": "Kasalxona oshxonasida yuvish vannalari oqova suv tarmog'iga qancha havo uzilishi bilan ulanadi?",
+      "c": "kamida 20 millimetr",
+      "w": [
+        "kamida 6 millimetr",
+        "kamida 4 millimetr",
+        "kamida 35 millimetr"
+      ],
+      "x": "«Barcha qozon va idish yuvish joylarida, shu jumladan taqsimlash xonalarida suv isitish uchun zaxira isitgichlar o'rnatiladi, yuvish vannalari oqova suv tarmog'iga kamida 20 millimetr havo uzilishi bilan ulanadi.»"
+    },
+    {
+      "q": "Yuqumli kasalliklar bo'limi uchun ekspeditsiya xonasi kamida qancha bo'lishi kerak?",
+      "c": "kamida 6 kvadrat metrli",
+      "w": [
+        "kamida 20 kvadrat metrli",
+        "kamida 15 kvadrat metrli",
+        "kamida 45 kvadrat metrli"
+      ],
+      "x": "«Yuqumli kasalliklar bo'limi uchun kamida 6 kvadrat metrli ekspeditsiya xonasi ajratiladi.»"
+    },
+    {
+      "q": "Necha o'ringacha bo'lgan shifoxonalarda bitta shartli bo'lingan xonadan foydalanish mumkin?",
+      "c": "15 o'ringacha",
+      "w": [
+        "6 o'ringacha",
+        "20 o'ringacha",
+        "45 o'ringacha"
+      ],
+      "x": "«15 o'ringacha bo'lgan shifoxonalarda ovqat tayyorlash, idish yuvish va mahsulot saqlash hududlariga shartli bo'lingan bitta xonadan foydalanish mumkin.»"
+    },
+    {
+      "q": "Tuxum massasi uchun ishlatilgan kichik jihozlar yuvishdan keyin necha daqiqa qaynatiladi?",
+      "c": "30 daqiqa",
+      "w": [
+        "35 daqiqa",
+        "65 daqiqa",
+        "12 daqiqa"
+      ],
+      "x": "«Tuxum massasi uchun ishlatilgan kichik jihozlar yuvishdan keyin 30 daqiqa qaynatiladi.»"
+    },
+    {
+      "q": "Tekshiruv dalolatnomasi qaysi shaklda tuziladi?",
+      "c": "224-x/sh shaklidagi dalolatnoma",
+      "w": [
+        "363-x/sh shaklidagi dalolatnoma",
+        "224-son shaklidagi dalolatnoma",
+        "2020-x/sh shaklidagi dalolatnoma"
+      ],
+      "x": "«Sog'liqni saqlash vazirining 2020 yil 31 dekabrdagi 363-son buyrug'i bilan tasdiqlangan 224-x/sh shaklidagi dalolatnoma nusxalarini mas'ul mutaxassis va obyekt rahbari imzolaydi, bir nusxa sanasi ko'rsatilib rahbarga topshiriladi.»"
+    }
+  ],
+  "008": [
+    {
+      "q": "Taqdimnoma qanday shaklda obyekt rahbariga yo'llanadi?",
+      "c": "yozma ko'rsatma shaklida",
+      "w": [
+        "tushuntirish xati shaklida",
+        "jarima qarori shaklida",
+        "ma'muriy bayonnoma shaklida"
+      ],
+      "x": "«Amaliyotda taqdimnoma yozma ko'rsatma shaklida obyekt rahbariga yo'llanadi, unda dalolatnomada aniqlangan kamchiliklar, ularni tugatish choralari va muddatlari ko'rsatiladi.»"
+    },
+    {
+      "q": "Taqdimnomadagi har bir talab nimaga tayanadi?",
+      "c": "dalolatnomadagi aniq kamchilikka",
+      "w": [
+        "obyekt rahbarining e'tiroziga",
+        "laboratoriya natijalari ilova qilinishiga",
+        "huquqbuzarning tushuntirish xati nusxasiga"
+      ],
+      "x": "«Har bir talab dalolatnomadagi aniq kamchilikka tayanadi, sanitariya qoidalarining tegishli bandiga bog'lanadi va bajarish muddati belgilanadi.»"
+    },
+    {
+      "q": "Taqdimnomada kamchiliklar qanday tartiblanadi?",
+      "c": "bandlar bo'yicha",
+      "w": [
+        "sana bo'yicha",
+        "ballar bo'yicha",
+        "mahsulotlar bo'yicha"
+      ],
+      "x": "«Kamchiliklar bandlar bo'yicha tartiblanadi, shunda rahbar har bir bandga alohida javob berishi mumkin.»"
+    },
+    {
+      "q": "Taqdimnomani bajarish muddati qaysi sanadan hisoblanadi?",
+      "c": "qabul qilingan sanadan",
+      "w": [
+        "dalolatnoma tuzilgan sanadan",
+        "tekshiruv boshlangan sanadan",
+        "jarima to'langan sanadan"
+      ],
+      "x": "«Qabul qilingan sana yozib qo'yiladi, chunki bajarish muddati shu sanadan hisoblanadi.»"
+    },
+    {
+      "q": "Takroriy tekshiruvda kamchilik tugatilmagan bo'lsa nima qo'llanadi?",
+      "c": "toifa belgisiga mos ma'muriy choralar",
+      "w": [
+        "yangi tavsiyalar bilan dalolatnoma",
+        "yashil toifa belgisi",
+        "tushuntirish xati talabi"
+      ],
+      "x": "«Kamchilik tugatilgani aniqlansa, taklif bajarilgan hisoblanadi, tugatilmagan bo'lsa, toifa belgisiga mos ma'muriy choralar qo'llanadi.»"
+    },
+    {
+      "q": "Sariq toifada qayta tekshiruvda kamchiliklar tugatilmagan bo'lsa nima to'ldiriladi?",
+      "c": "ma'muriy bayonnoma",
+      "w": [
+        "tushuntirish xati",
+        "tilxat nusxasi",
+        "pasport nusxasi"
+      ],
+      "x": "«76 dan 109 gacha ball sariq toifa, bunda takliflar beriladi va qayta tekshiruvda kamchiliklar tugatilmagan bo'lsa, ma'muriy bayonnoma to'ldiriladi.»"
+    },
+    {
+      "q": "Ma'muriy huquqbuzarlik hujjatlari tekshiruv tugagandan keyin qancha muddatda ro'yxatga olinadi?",
+      "c": "bir kun ichida",
+      "w": [
+        "uch kun ichida",
+        "15 kun ichida",
+        "30 kun ichida"
+      ],
+      "x": "«Ma'muriy huquqbuzarlik hujjatlari tekshiruv tugagandan keyin bir kun ichida sanitariya-gigiyena bo'limi tomonidan ro'yxatga olinadi va ma'muriy amaliyot bo'limiga topshiriladi.»"
+    },
+    {
+      "q": "Ma'muriy huquqbuzarlik hujjatlari necha ish kuni ichida ko'rib chiqiladi?",
+      "c": "o'n besh ish kuni ichida",
+      "w": [
+        "uch ish kuni ichida",
+        "bir ish kuni ichida",
+        "o'n ish kuni ichida"
+      ],
+      "x": "«Olingan ma'muriy huquqbuzarlik hujjatlari ma'muriy javobgarlik kodeksining 305-moddasiga muvofiq o'n besh ish kuni ichida boshliq yoki uning o'rinbosari rahbarligida ko'rib chiqiladi.»"
+    },
+    {
+      "q": "Jarima qarori necha kun ichida to'lanadi?",
+      "c": "topshirilgan kundan boshlab 30 kun ichida",
+      "w": [
+        "topshirilgan kundan boshlab uch kun ichida",
+        "topshirilgan kundan boshlab 15 kun ichida",
+        "topshirilgan kundan boshlab bir yil ichida"
+      ],
+      "x": "«Jarima qarori topshirilgan kundan boshlab 30 kun ichida to'lanadi, to'lanmasa, qaror majburiy ijroga yuboriladi.»"
+    },
+    {
+      "q": "Yakka tartibdagi tadbirkorlar huquqbuzarligi bo'yicha ish qanday ko'rib chiqiladi?",
+      "c": "ish ko'rib chiqish uchun hujjatlar sudga yuboriladi",
+      "w": [
+        "jarimani tashkilot rahbari yoki uning o'rinbosarlari qo'llaydi",
+        "boshliq o'rinbosari rahbarligida bir kunda ko'riladi",
+        "bo'lim boshlig'i tomonidan nazoratda ko'riladi"
+      ],
+      "x": "«Tadbirkorlik faoliyati chog'ida yakka tartibdagi tadbirkorlar va yuridik shaxs xodimlari tomonidan sodir etilgan huquqbuzarliklar bo'yicha ish ko'rib chiqish uchun ma'muriy hujjatlar sudga yuboriladi.»"
+    }
+  ],
+  "009": [
+    {
+      "q": "Ishlab chiqarishda katta massadan necha grammcha namuna olinadi?",
+      "c": "200 grammcha",
+      "w": [
+        "250 grammcha",
+        "70 grammcha",
+        "45 grammcha"
+      ],
+      "x": "«Ishlab chiqarishda katta massadan, ya'ni qozondan yoki katta bo'lakdan 200 grammcha namuna olinadi, suyuq taom yaxshilab aralashtirilgach, qattiq taom esa bo'lak ichidan turli joylardan olinadi.»"
+    },
+    {
+      "q": "Namunani ikki kishi olganda yordamchi nima qiladi?",
+      "c": "idishni ushlab turadi va qopqog'ini ochadi",
+      "w": [
+        "qoshiq yoki pinset bilan materialni ko'chiradi",
+        "idish bo'g'zini olov ustida kuydiradi",
+        "namunani muhrlab plombalaydi"
+      ],
+      "x": "«Namunani ikki kishi olgani ma'qul: yordamchi idishni ushlab turadi va qopqog'ini ochadi, namuna oluvchi esa qoshiq yoki pinset bilan materialni ko'chiradi.»"
+    },
+    {
+      "q": "Namuna olishdan oldin mahsulot qanday uch guruhga ajratiladi?",
+      "c": "oddiy ko'rinishdagi, shubhali va buzilgan",
+      "w": [
+        "xom, yarim tayyor va tayyor",
+        "sovitilgan, muzlatilgan va qadoqlangan",
+        "yaroqli, shartli yaroqli va muddati o'tgan"
+      ],
+      "x": "«Namuna olishdan oldin qadoq birliklari yoki mahsulot tashqi ko'rinishiga qarab uch guruhga ajratiladi: oddiy ko'rinishdagi, shubhali va buzilgan.»"
+    },
+    {
+      "q": "Mikrobiologik tahlil namunalari qaysi namunalardan oldin olinadi?",
+      "c": "fizik-kimyoviy va organoleptik tahlil namunalaridan",
+      "w": [
+        "dalolatnoma, yorliq va muhr namunalaridan",
+        "shubhali va buzilgan mahsulot namunalaridan",
+        "surtma, qadoq, yorliq va muhr namunalaridan"
+      ],
+      "x": "«Mikrobiologik tahlil uchun namunalar fizik-kimyoviy va organoleptik tahlil namunalaridan oldin olinadi.»"
+    },
+    {
+      "q": "Qaysi namunalar muhrlanadi va plombalanadi?",
+      "c": "ishlab chiqaruvchi korxonadan tashqarida tahlil qilinadigan namunalar",
+      "w": [
+        "ishlab chiqaruvchi korxonada tahlil qilinadigan namunalar",
+        "tarqatish xonasida olingan taom namunalari",
+        "oddiy ko'rinishdagi mahsulot namunalari"
+      ],
+      "x": "«Ishlab chiqaruvchi korxonadan tashqarida tahlil qilinadigan namunalar muhrlanadi va plombalanadi.»"
+    },
+    {
+      "q": "Namunalarni yetkazish muddati necha soatdan oshmasligi kerak?",
+      "c": "2 soatdan",
+      "w": [
+        "5 soatdan",
+        "12 soatdan",
+        "72 soatdan"
+      ],
+      "x": "«Namunalar sovituvchi qo'shimchasi bor termokonteynerlarda yetkaziladi, yetkazish muddati 2 soatdan oshmasligi kerak, aks holda natijaning ishonchliligi kamayadi.»"
+    },
+    {
+      "q": "Do'konda javonlar va ishchi yuzalar poldan kamida qancha balandlikda joylashadi?",
+      "c": "kamida 45 santimetr",
+      "w": [
+        "kamida 70 santimetr",
+        "kamida 25 santimetr",
+        "kamida 20 santimetr"
+      ],
+      "x": "«Javonlar, shkaflar va mahsulot turadigan ishchi yuzalar poldan kamida 45 santimetr balandlikda joylashadi.»"
+    },
+    {
+      "q": "Do'kon xonasi kuniga kamida necha marta tozalanadi?",
+      "c": "kamida 3 marta",
+      "w": [
+        "kamida 2 marta",
+        "kamida 4 marta",
+        "kamida 5 marta"
+      ],
+      "x": "«Xom va tayyor mahsulot alohida saqlanadi va sotiladi, xona kuniga kamida 3 marta tozalanadi.»"
+    },
+    {
+      "q": "Qadoqlanmagan mahsulot qanday beriladi?",
+      "c": "toza qisqich, qoshiq, sanchqi bilan yoki bir martalik qo'lqopda",
+      "w": [
+        "sotuvchining qo'li bilan yoki qadoqni puflab ochib",
+        "qog'oz pul ushlagan xodim qo'li orqali",
+        "qog'oz pul ushlagan qo'l bilan yoki qo'lqopsiz"
+      ],
+      "x": "«Qadoqlanmagan mahsulot toza qisqich, qoshiq, sanchqi bilan yoki bir martalik qo'lqopda beriladi.»"
+    },
+    {
+      "q": "Dehqon bozorida chiqindi maydonchasi savdo hududidan kamida qancha uzoqda bo'ladi?",
+      "c": "kamida 25 metr",
+      "w": [
+        "kamida 20 metr",
+        "kamida 250 metr",
+        "kamida 45 metr"
+      ],
+      "x": "«Chiqindi konteyneri har 250 kvadrat metr maydonga bitta o'rnatiladi, chiqindi maydonchasi savdo hududidan kamida 25 metr uzoqda bo'ladi, konteynerlar kuniga kamida bir marta bo'shatiladi.»"
+    }
+  ],
+  "010": [
+    {
+      "q": "Baholash qaysi tamoyilga mos olib boriladi?",
+      "c": "xatarlar tahlili va kritik nazorat nuqtalari",
+      "w": [
+        "ballar va toifa",
+        "sanitariya madaniyati va resurslar",
+        "harorat va vaqt monitoringi"
+      ],
+      "x": "«Baholash xatarlar tahlili va kritik nazorat nuqtalari tamoyiliga mos olib boriladi.»"
+    },
+    {
+      "q": "Kritik nazorat nuqtalarida qaysi ko'rsatkichlar monitoring qilinadi?",
+      "c": "harorat, vaqt, qadoq butunligi, mikrobiologik ko'rsatkichlar",
+      "w": [
+        "toifa, ball, davriylik, muddat va dalolatnoma nusxasi",
+        "yaroqlilik muddati, namlik, ballar, toifa va hujjatlar",
+        "surtma, dalolatnoma, nusxa, haroratni qayd etish va jurnal"
+      ],
+      "x": "«Kritik nazorat nuqtalari aniq belgilanadi va ularda doimiy monitoring o'rnatiladi: harorat, vaqt, qadoq butunligi, mikrobiologik ko'rsatkichlar.»"
+    },
+    {
+      "q": "Saqlash xonalarida qaysi mahsulotlar yonma-yon qo'yilmaydi?",
+      "c": "xom va tayyor, allergen va allergen bo'lmagan mahsulot",
+      "w": [
+        "sovitilgan va muzlatilgan, qadoqlangan mahsulot",
+        "buzilgan, muddati o'tgan va qadoqlangan mahsulot",
+        "yaroqli va sifatli, muddati o'tmagan mahsulot"
+      ],
+      "x": "«Saqlash xonalarida xom va tayyor, allergen va allergen bo'lmagan mahsulot yonma-yon qo'yilmaydi, mahsulot poldan kamida 0,15 metr balandlikda turadi, buzilgan yoki muddati o'tgan mahsulot alohida ajratiladi.»"
+    },
+    {
+      "q": "Saqlash baholanganda eng muhim obyektiv belgi nima?",
+      "c": "harorat ko'rsatkichi",
+      "w": [
+        "qadoq butunligi",
+        "yaroqlilik muddati",
+        "yozuvlar sanalari"
+      ],
+      "x": "«Harorat ko'rsatkichi eng muhim obyektiv belgidir: tez buziladigan mahsulot ko'pincha 2 dan 4 gradusgacha, savdo korxonasida sovutgich 4 gradusdan, muzlatgich minus 18 gradusdan yuqori emas.»"
+    },
+    {
+      "q": "Sho'rva va issiq taom tayyorlangandan keyin marmitda necha soatdan ko'p turmaydi?",
+      "c": "3 soatdan",
+      "w": [
+        "6 soatdan",
+        "12 soatdan",
+        "48 soatdan"
+      ],
+      "x": "«Sho'rva va issiq taom tayyorlangandan keyin 3 soatdan ko'p bo'lmagan muddatda marmitda turadi.»"
+    },
+    {
+      "q": "Ommaviy tadbirlarda sutkalik namuna qancha va qanday haroratda saqlanadi?",
+      "c": "48 soat 2 dan 6 gradusgacha",
+      "w": [
+        "24 soat 2 dan 4 gradusgacha",
+        "3 soat 2 dan 6 gradusgacha",
+        "12 soat 0 dan 4 gradusgacha"
+      ],
+      "x": "«Ommaviy tadbirlarda taomning sifati ustidan qo'shimcha nazoratda sutkalik namuna olinadi: porsiyali taom to'liq hajmda, salat, birinchi va uchinchi taom, garnir kamida 100 grammdan, ular 48 soat 2 dan 6 gradusgacha saqlanadi.»"
+    },
+    {
+      "q": "Issiq faslda ixtisoslashgan va bortli transportda tashish muddati necha soatdan oshmasligi kerak?",
+      "c": "2 soatdan oshmasligi kerak",
+      "w": [
+        "18 soatdan oshmasligi kerak",
+        "24 soatdan oshmasligi kerak",
+        "72 soatdan oshmasligi kerak"
+      ],
+      "x": "«Issiq faslda sovutgichli mashinada tashish muddati 6 soatdan, ixtisoslashgan va bortli transportda 2 soatdan oshmasligi kerak.»"
+    },
+    {
+      "q": "Surtmada ichak tayoqchasi guruhi bakteriyalari topilishi nimani bildiradi?",
+      "c": "sanitariya rejimi buzilganini",
+      "w": [
+        "mahsulot yaroqlilik muddati o'tganini",
+        "tashish transport vositasi mosligini",
+        "qadoq butunligi saqlanganini"
+      ],
+      "x": "«Surtmada ichak tayoqchasi guruhi bakteriyalari topilishi sanitariya rejimi buzilganini bildiradi, namuna esa tegishli mikrobiologik ko'rsatkichlarga mos bo'lishi kerak.»"
+    },
+    {
+      "q": "Yashil toifadagi obyekt faoliyatini tekshirishga yo'l qo'yilmaydi, qaysi holat bundan mustasno?",
+      "c": "ommaviy zaharlanish va guruh kasalliklari",
+      "w": [
+        "muddati o'tgan mahsulot va sifatsizlik belgilari",
+        "harorat jurnali va yozuvlar yo'qligi",
+        "qizil toifa va ma'muriy bayonnoma"
+      ],
+      "x": "«110 va undan ko'p ball yashil toifa, bunday obyekt faoliyatini tekshirishga yo'l qo'yilmaydi, ommaviy zaharlanish va guruh kasalliklari mustasno.»"
+    },
+    {
+      "q": "Taklifning bajarilishi takroriy tekshiruvda nima orqali tasdiqlanadi?",
+      "c": "surtma, harorat o'lchovi va yozuvlar tahlili orqali",
+      "w": [
+        "dalolatnoma, ball va toifa tahlili orqali",
+        "hujjatlar, jarima va qaror tahlili orqali",
+        "namuna, surtma va ko'rsatkichlar tahlili orqali"
+      ],
+      "x": "«Taklif bajarilishi takroriy tekshiruvda surtma, harorat o'lchovi va yozuvlar tahlili orqali tasdiqlanadi.»"
+    }
+  ]
+}

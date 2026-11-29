@@ -1,0 +1,512 @@
+{
+  "026": [
+    {
+      "q": "Sedimentatsion usul nima uchun ishlatiladi?",
+      "c": "Yer birlik yuzasiga radioaktiv moddalar tushishini nazorat qilish",
+      "w": [
+        "Filtr orqali o'tkazilgan havo hajmidagi zarrachalarni yig'ish",
+        "Radon yemirilishining qisqa yashovchi mahsulotlarini aniqlash",
+        "Havoning hajm birligidagi aerozol konsentratsiyasini topish"
+      ],
+      "x": "«Sedimentatsion usul yer birlik yuzasiga radioaktiv moddalar tushishini nazorat qilish uchun ishlatiladi.»"
+    },
+    {
+      "q": "Kuvetalar tubiga glitserinning yupqa qatlami nima uchun surtiladi?",
+      "c": "Tushgan zarrachalarning idishdan qayta uchib ketishiga yo'l qo'ymaydi",
+      "w": [
+        "Yog'ingarchilik qoldiqlarini chinni idishga quyishga imkon beradi",
+        "Kuveta sirtini ammiak eritmasi bilan artishni osonlashtiradi",
+        "Natijani kvadrat kilometrga bekkerelda ifodalashga imkon beradi"
+      ],
+      "x": "«bunda glitserin tushgan zarrachalarning idishdan qayta uchib ketishiga yo'l qo'ymaydi.»"
+    },
+    {
+      "q": "Kuvetalar qancha muddatga qoldiriladi?",
+      "c": "24 soatdan 30 kungacha muddatga",
+      "w": [
+        "4 sutkadan 30 kungacha muddatga",
+        "24 soatdan 4 sutkagacha muddatga",
+        "3 soatdan 4 sutkagacha muddatga"
+      ],
+      "x": "«Kuvetalar gorizontal sirtga 3-3,5 metr balandlikda o'rnatiladi va 24 soatdan 30 kungacha muddatga qoldiriladi.»"
+    },
+    {
+      "q": "Aspiratsion usul nimaga asoslangan?",
+      "c": "Havoni aerozol filtri orqali haydaganda zarrachalar filtrda ushlanib qolishiga",
+      "w": [
+        "Zarrachalarning kuvetaga cho'kib, glitserinning yupqa qatlamida qolishiga",
+        "Havoning ma'lum hajmi ionizatsion kameralarga olinib o'lchanishiga",
+        "Havo namunasini 3 soat davomida kamerada ushlab turib o'lchashga"
+      ],
+      "x": "«U tekshirilayotgan havoni aerozol filtri orqali haydaganda radioaktiv zarrachalarning filtrda ushlanib qolishiga asoslanadi»"
+    },
+    {
+      "q": "Zarrachalarni gazdan ajratish asosan nimalarga asoslanadi?",
+      "c": "Cho'ktirish, filtrlash, inersion va elektr cho'ktirishga",
+      "w": [
+        "Glitserin, ammiak, filtr va kameraga",
+        "Haydash, kuydirish, bug'latish, yuvish va kulga aylantirishga",
+        "Spektrometriya, fon sanash va kalibrovkaga"
+      ],
+      "x": "«Zarrachalarni gazdan ajratish asosan cho'ktirish, filtrlash, inersion va elektr cho'ktirishga asoslanadi.»"
+    },
+    {
+      "q": "AFA turidagi tolali filtrlar zarrachalarni qanday ushlaydi?",
+      "c": "G'alvirlamaydi, tolalarga yopishtirib ushlaydi",
+      "w": [
+        "Elektr zaryadi bilan kaskadlarga ajratadi",
+        "Glitserin qatlamida cho'ktirib ushlaydi",
+        "Sorbent qatlamida yutib ushlaydi"
+      ],
+      "x": "«Ular perxlorvinil, atsetilsellyuloza kabi ingichka tolalardan tayyorlanadi va zarrachalarni g'alvirlamaydi, balki tolalarga yopishtirib ushlaydi.»"
+    },
+    {
+      "q": "Impaktorlar qanday vazifani bajaradi?",
+      "c": "Aerozol zarrachalarini o'lchamiga qarab kaskadlarga ajratadi",
+      "w": [
+        "Kichik qarshilikka ega, katta tezlikda namuna olishga imkon beradi",
+        "Katta qarshilik tufayli ko'p havo o'tkazmaydi",
+        "Issiqqa chidamli bo'lib, issiq sexlarda tanlanadi"
+      ],
+      "x": "«Impaktorlar esa aerozol zarrachalarini o'lchamiga qarab kaskadlarga ajratadi va ularning aerodinamik diametrini baholashga imkon beradi.»"
+    },
+    {
+      "q": "Havo namunasi qancha davomida olinadi?",
+      "c": "30 daqiqa davomida",
+      "w": [
+        "5 daqiqa davomida",
+        "4 sutka davomida",
+        "3 soat davomida"
+      ],
+      "x": "«Havo namunasi 30 daqiqa davomida olinadi va bu vaqt ichida filtr orqali 4000-5000 litr havo o'tkazilishi uchun haydash tezligi tanlanadi.»"
+    },
+    {
+      "q": "AFA filtrlaridan 10-20 litr daqiqa tezlikda havo o'tkazilganda sizib o'tish koeffitsiyenti qancha qabul qilinadi?",
+      "c": "5-10 foiz",
+      "w": [
+        "90-95 foiz",
+        "10-20 foiz",
+        "20 foiz"
+      ],
+      "x": "«aerozollarning sizib o'tish koeffitsiyenti 5-10 foiz deb qabul qilinadi»"
+    },
+    {
+      "q": "Radon yemirilishining qisqa yashovchi mahsulotlarini aniqlash uchun havo qanday haydaladi?",
+      "c": "5 daqiqa davomida, daqiqada 10-15 litr tezlikda",
+      "w": [
+        "30 daqiqa davomida, daqiqada 10-20 litr tezlikda",
+        "3 soat davomida, daqiqada 10-15 litr tezlikda",
+        "5 daqiqa davomida, daqiqada 0,58 litr tezlikda"
+      ],
+      "x": "«havo aspirator yordamida filtr orqali 5 daqiqa davomida daqiqada 10-15 litr tezlik bilan haydaladi.»"
+    }
+  ],
+  "027": [
+    {
+      "q": "Radiometrda preparatning sanash samaradorligi qanday aniqlanadi?",
+      "c": "Etalon yordamida oldindan aniqlanadi",
+      "w": [
+        "Fon sanash tezligidan keyin hisoblanadi",
+        "Filtr orqali o'tgan havo hajmiga bo'linadi",
+        "Namuna massasiga ko'paytirilib topiladi"
+      ],
+      "x": "«Sanash samaradorligi etalon yordamida oldindan aniqlanadi va tekshirilayotgan preparat etalon bilan bir xil sharoitda, bir xil geometriyada o'lchanadi.»"
+    },
+    {
+      "q": "Haqiqiy sanash tezligi qanday topiladi?",
+      "c": "Preparat bilan o'lchangan qiymatdan fonni ayirish orqali",
+      "w": [
+        "Fon sanash tezligini preparat qiymatiga qo'shish orqali",
+        "Preparat qiymatini 60 ga ko'paytirish orqali",
+        "Etalon faolligini sanash samaradorligiga bo'lish orqali"
+      ],
+      "x": "«Haqiqiy sanash tezligi preparat bilan o'lchangan qiymatdan fonni ayirish orqali topiladi»"
+    },
+    {
+      "q": "Sedimentatsion usulda doka tamponlar muffel pechda qanday haroratda kulga aylantiriladi?",
+      "c": "400-500 daraja haroratda",
+      "w": [
+        "100 daraja haroratda",
+        "60 daraja haroratda",
+        "30 daraja haroratda"
+      ],
+      "x": "«tamponlar kuydiriladi va 400-500 daraja haroratda muffel pechda kul holiga keltiriladi»"
+    },
+    {
+      "q": "Qayta ishlangan namunaning umumiy og'irligi va tekshirish uchun olingan qismi nima sababdan tortiladi?",
+      "c": "Hisoblashda ikkala massa ishlatiladi",
+      "w": [
+        "Sanash samaradorligi massalar bo'yicha aniqlanadi",
+        "Fon sanash tezligi massalar yordamida ayriladi",
+        "Namuna kuvetadan massa bo'yicha ajratib olinadi"
+      ],
+      "x": "«so'ngra uning tekshirish uchun olingan qismi ham tortiladi, chunki hisoblashda ikkala massa ishlatiladi.»"
+    },
+    {
+      "q": "Sedimentatsion namuna faolligi formulasida 60 nimani ta'minlaydi?",
+      "c": "Impuls daqiqadan soniyaga o'tishni",
+      "w": [
+        "Bekkerelni kvadrat kilometrga o'tkazishni",
+        "Filtrning ushlab qolish samaradorligini hisobga olishni",
+        "Fon sanash tezligini ayirishni"
+      ],
+      "x": "«Bunda 60 impuls daqiqadan soniyaga o'tishni ta'minlaydi.»"
+    },
+    {
+      "q": "Aspiratsion usulda ikkinchi o'lchash qachon va qancha davomida o'tkaziladi?",
+      "c": "4 sutkadan keyin 30 daqiqa davomida",
+      "w": [
+        "4 sutkadan keyin 5 daqiqa davomida",
+        "30 daqiqadan keyin 4 sutka davomida",
+        "3 soatdan keyin 30 daqiqa davomida"
+      ],
+      "x": "«Ikkinchi o'lchash 4 sutkadan keyin 30 daqiqa davomida o'tkaziladi va uzoq yashovchi alfa hamda beta-izotoplar borligini aniqlaydi»"
+    },
+    {
+      "q": "Sizib o'tish koeffitsiyenti qanday topiladi?",
+      "c": "Ikkinchi filtr sanash tezligining ikkala filtr yig'indisiga nisbati sifatida",
+      "w": [
+        "Birinchi filtr sanash tezligining fon sanash tezligiga nisbati sifatida",
+        "Ikkala filtr yig'indisining havo hajmiga nisbati sifatida",
+        "Fon sanash tezligining sanash samaradorligiga nisbati sifatida"
+      ],
+      "x": "«koeffitsiyent ikkinchi filtr sanash tezligining ikkala filtr yig'indisiga nisbati sifatida topiladi.»"
+    },
+    {
+      "q": "Hisoblash formulalariga filtrning ushlab qolish samaradorligi qanday kiritiladi?",
+      "c": "Birdan sizib o'tish koeffitsiyentini ayirgandagi qiymat",
+      "w": [
+        "Sizib o'tish koeffitsiyentining o'zi",
+        "Sizib o'tish koeffitsiyentini ikkiga ko'paytirgandagi qiymat",
+        "Birdan fon sanash tezligini ayirgandagi qiymat"
+      ],
+      "x": "«filtrning aerozollarni ushlab qolish samaradorligi, ya'ni birdan sizib o'tish koeffitsiyentini ayirgandagi qiymat kiritiladi.»"
+    },
+    {
+      "q": "7-dan 10-daqiqagacha olingan sanash tezligi nimani baholash uchun ishlatiladi?",
+      "c": "Alfa-nurlantirgichlarning yig'indi yashirin energiyasini",
+      "w": [
+        "Radiy A, radiy B va radiy C konsentratsiyalarini",
+        "Kameraning fon sanash tezligini va samaradorligini",
+        "Filtr orqali o'tgan havo hajmini va massasini"
+      ],
+      "x": "«7-dan 10-daqiqagacha olingan sanash tezligi esa nafas olish a'zolarida ajraladigan alfa-nurlantirgichlarning yig'indi energiyasini, ya'ni yashirin energiyani, baholash uchun ishlatiladi.»"
+    },
+    {
+      "q": "Muvozanatga erishish uchun radonometr kamerasi qancha ushlab turiladi?",
+      "c": "3 soat",
+      "w": [
+        "5 daqiqa",
+        "4 sutka",
+        "30 daqiqa"
+      ],
+      "x": "«muvozanatga erishish uchun kamera 3 soat ushlab turiladi»"
+    }
+  ],
+  "028": [
+    {
+      "q": "Yer osti suvlarining radioaktivlik darajasi yer usti suvlariga qaraganda qanday bo'ladi?",
+      "c": "Odatda yuqori bo'ladi",
+      "w": [
+        "Odatda past bo'ladi",
+        "Doimo bir xil bo'ladi",
+        "Faqat kaliy-40 bilan belgilanadi"
+      ],
+      "x": "«Yer osti suvlarining radioaktivlik darajasi odatda yer usti suvlariga qaraganda yuqori bo'lib, kaliy-40, radiy-226 va radon-222 mavjudligi bilan aniqlanadi»"
+    },
+    {
+      "q": "Suvning tabiiy radioaktivligi odatda qaysi oraliqda o'zgaradi?",
+      "c": "0,3-0,6 bekkerel litr oralig'ida",
+      "w": [
+        "37 bekkerel litr oralig'ida",
+        "207 bekkerel litr oralig'ida",
+        "0,37 bekkerel litr oralig'ida"
+      ],
+      "x": "«Suvning tabiiy radioaktivligi odatda 0,3-0,6 bekkerel litr oralig'ida o'zgaradi»"
+    },
+    {
+      "q": "Ochiq suv havzasida ifloslanish manbai bo'lsa, namunalar qayerlardan olinadi?",
+      "c": "Nazorat nuqtasida, tushish joyining o'zida va oqim bo'ylab 250, 500 va 1000 metr pastda",
+      "w": [
+        "Nazorat nuqtasida, tushish joyining o'zida va oqim bo'ylab 2-3, 10 va 15 metr pastda",
+        "Qirg'oq bo'yida, o'rtada va batometr yordamida turli chuqurliklardan",
+        "Burg'ulangan quduqdan, suv quvuridan va kran to'liq ochiq holatda"
+      ],
+      "x": "«namunalar oqava suvlar tushadigan joydan yuqorida, ya'ni nazorat nuqtasida, tushish joyining o'zida va oqim bo'ylab 250, 500 va 1000 metr pastda olinadi»"
+    },
+    {
+      "q": "Suv quvuridan namuna qachon olinadi?",
+      "c": "Kran to'liq ochiq holatda 10 daqiqa suv oqizilgandan keyin",
+      "w": [
+        "Kran yarim ochiq holatda 2-3 daqiqa suv oqizilgandan keyin",
+        "Quduqdagi suv ustuni hajmining 2-3 baravari chiqarib tashlangandan keyin",
+        "Kran to'liq ochiq holatda 3 soat suv oqizilgandan keyin"
+      ],
+      "x": "«suv quvuridan esa kran to'liq ochiq holatda 10 daqiqa suv oqizilgandan keyin namuna olinadi.»"
+    },
+    {
+      "q": "Radiokimyoviy tahlil uchun qancha suv olinadi?",
+      "c": "10 litr",
+      "w": [
+        "2 litr",
+        "1 litr",
+        "0,7 litr"
+      ],
+      "x": "«Radiometrik va spektrometrik tekshiruv uchun kamida 2 litr, radiokimyoviy tahlil uchun 10 litr suv olinadi.»"
+    },
+    {
+      "q": "Konservantsiz suv namunasi qancha muddatdan oshmasdan tahlil qilinadi?",
+      "c": "1-2 sutkadan oshmasdan",
+      "w": [
+        "Ikki haftadan oshmasdan",
+        "3-7 sutkadan oshmasdan",
+        "2-3 soatdan oshmasdan"
+      ],
+      "x": "«konservantsiz namuna esa 1-2 sutkadan oshmasdan tahlil qilinadi.»"
+    },
+    {
+      "q": "Suv namunasi dastlab qanday bug'latiladi?",
+      "c": "1 litr namuna 90 darajadan oshmagan haroratda 100-150 millilitrgacha bug'latiladi",
+      "w": [
+        "1 litr namuna 105 darajada 250 millilitrgacha bug'latiladi",
+        "1 litr namuna 350 darajada 100-150 millilitrgacha bug'latiladi",
+        "1 litr namuna 90 darajadan oshmagan haroratda 1 soat bug'latiladi"
+      ],
+      "x": "«Suv namunasini aralashtirib, 1 litr o'lchab olinadi va 90 darajadan oshmagan haroratda 100-150 millilitrgacha bug'latiladi»"
+    },
+    {
+      "q": "Bug'latish va kuydirish usulida qaysi uchuvchan radionuklidlar o'lchanmaydi?",
+      "c": "Radioaktiv yod va tritiy",
+      "w": [
+        "Kaliy-40 va radiy-226",
+        "Uran va seziy-137",
+        "Seziy-134 va uglerod-14"
+      ],
+      "x": "«Bug'latish va kuydirish usulida uchuvchan radionuklidlar, ya'ni radioaktiv yod va tritiy, o'lchanmaydi, radon-222 esa butunlay chiqib ketadi.»"
+    },
+    {
+      "q": "Oziq-ovqat mahsulotlarining tabiiy radioaktivligi asosan qaysi izotop bilan belgilanadi?",
+      "c": "Kaliy-40 izotopi",
+      "w": [
+        "Seziy-137 izotopi",
+        "Yod-131 izotopi",
+        "Radon-222 izotopi"
+      ],
+      "x": "«Oziq-ovqat mahsulotlarining tabiiy radioaktivligi asosan kaliy-40 bilan, juda kichik darajada esa uran, radiy va uglerod-14 bilan belgilanadi.»"
+    },
+    {
+      "q": "Oziq-ovqat namunasining umumiy massasi qancha bo'lishi kerak?",
+      "c": "Taxminan 1000 gramm bo'lishi kerak",
+      "w": [
+        "10 gramm, maydalanadi va kulga aylantiriladi",
+        "200-700 gramm namuna chinni qozonchada",
+        "250 gramm, analitik tarozida tortiladi"
+      ],
+      "x": "«Namunaning umumiy massasi taxminan 1000 gramm bo'lishi kerak.»"
+    }
+  ],
+  "029": [
+    {
+      "q": "Radioaktiv moddalar ifloslangan obyektlardan xodim organizmiga qaysi yo'llar bilan tushishi mumkin?",
+      "c": "Nafas olish yo'li, ifloslangan teri yoki ifloslangan qo'l orqali",
+      "w": [
+        "Faqat nafas olish yo'li va ifloslangan havo orqali",
+        "Tashqi nurlanish, asbob va jihozlar, xona devori va poli orqali",
+        "Effektiv doza, ichki nurlanish va ruxsat etilgan daraja orqali"
+      ],
+      "x": "«Bu obyektlardan radioaktiv moddalar xodim organizmiga nafas olish yo'li bilan, ifloslangan teri orqali yoki ifloslangan qo'l bilan og'iz orqali tushishi mumkin.»"
+    },
+    {
+      "q": "Qo'l va tananing boshqa qismlari uchun ruxsat etilgan daraja nima sababdan boshqa yuzalarnikidan past bo'lishi kerak?",
+      "c": "Moddaning organizmga tushish ehtimoli bu yerda yuqoriroq",
+      "w": [
+        "Alfa-faol moddalar beta-faollarga qaraganda xavfsizroq",
+        "Asbob sezgirligi qo'l yuzasida boshqacha aniqlanadi",
+        "Tashqi nurlanish dozasi qo'lda doimo yuqori bo'ladi"
+      ],
+      "x": "«chunki moddaning organizmga tushish ehtimoli bu yerda yuqoriroq.»"
+    },
+    {
+      "q": "UIM2-1M statsionar radiometri qanday asbob?",
+      "c": "Poddiapazonlarni avtomatik almashtiradigan sanash tezligi o'lchagichi",
+      "w": [
+        "Alfa va beta-zarrachalar oqimi zichligini o'lchaydigan radiometr-dozimetr",
+        "Yuzalar ifloslanishini to'g'ridan-to'g'ri o'lchaydigan ko'chma radiometr",
+        "Qo'l terisi ifloslanishini qayd etuvchi chegaraviy signalizator"
+      ],
+      "x": "«UIM2-1M statsionar radiometri poddiapazonlarni avtomatik almashtiradigan sanash tezligi o'lchagichidir.»"
+    },
+    {
+      "q": "UIM2-1M radiometriga ulanadigan BDZA2-01 bloki nimani nazorat qiladi?",
+      "c": "Qo'l va maxsus kiyimning alfa-faol moddalar bilan ifloslanishini",
+      "w": [
+        "Qo'l va maxsus kiyimning beta-faol moddalar bilan ifloslanishini",
+        "Gamma va neytron nurlanishining ekvivalent doza quvvatini",
+        "Alfa va beta-zarrachalar oqimi zichligini va flyuensni"
+      ],
+      "x": "«Unga BDZA2-01 bloki, ya'ni qo'l va maxsus kiyimning alfa-faol moddalar bilan ifloslanishini nazorat qilish uchun, hamda BDB2 bloki, ya'ni beta-faol moddalar uchun, ulanadi»"
+    },
+    {
+      "q": "Alyuminiy filtr bilan o'lchashning mohiyati nima?",
+      "c": "Filtr beta-nurlanishni yutadi, ikki o'lchash farqi beta-ifloslanishni ko'rsatadi",
+      "w": [
+        "Filtr alfa-nurlanishni yutadi, ikki o'lchash farqi alfa-ifloslanishni ko'rsatadi",
+        "Filtr fon sanash tezligini oshiradi, farq sezgirlikni ko'rsatadi",
+        "Filtr geometriyani o'zgartiradi, farq etalon faolligini ko'rsatadi"
+      ],
+      "x": "«bu filtr beta-nurlanishni yutadi. Ikki o'lchash orasidagi farq beta-ifloslanishni ko'rsatadi»"
+    },
+    {
+      "q": "Yuza ifloslanishining darajasi qanday topiladi?",
+      "c": "Sanash tezliklari farqini detektor yuzasi va asbobning sezgirligi ko'paytmasiga bo'lish orqali",
+      "w": [
+        "Sanash tezliklari farqini fon sanash tezligi va detektor yuzasiga ko'paytirish orqali",
+        "Sezgirlikni detektor yuzasiga ko'paytirib, fon sanash tezligiga bo'lish orqali",
+        "Fon sanash tezligini asbobning sezgirligi va detektor yuzasiga qo'shish orqali"
+      ],
+      "x": "«filtrsiz o'lchangan sanash tezligidan filtr bilan o'lchangan sanash tezligi ayirilib, natijani detektor yuzasi va asbobning sezgirligi ko'paytmasiga bo'lish orqali topiladi.»"
+    },
+    {
+      "q": "Asbobning sezgirligi qanday topiladi?",
+      "c": "Etalon sanash tezligi bilan fon ayirmasini etalonning pasportdagi faolligiga bo'lish orqali",
+      "w": [
+        "Etalon faolligini sanash tezligi bilan fon yig'indisiga bo'lish orqali",
+        "Fon sanash tezligini detektor yuzasiga bo'lish orqali",
+        "Preparat sanash tezligini surtma olish koeffitsiyentiga ko'paytirish orqali"
+      ],
+      "x": "«Sezgirlik etalon manbadan olingan sanash tezligi bilan fon sanash tezligi ayirmasini etalonning pasportdagi faolligiga bo'lish orqali topiladi.»"
+    },
+    {
+      "q": "Dezaktivatsiya deganda nima tushuniladi?",
+      "c": "Ifloslangan yuzalardan radioaktiv moddalarni yo'qotish yoki ularning faolligini kamaytirish",
+      "w": [
+        "Radioaktiv moddalarni tamponga olib, faolligini alohida o'lchash",
+        "Yuzaning ifloslanish darajasini ruxsat etilgan daraja bilan solishtirish",
+        "Asbob sezgirligini etalon yordamida oldindan aniqlash"
+      ],
+      "x": "«Dezaktivatsiya deganda tashqi muhit obyektlari va ifloslangan yuzalardan radioaktiv moddalarni yo'qotish yoki ularning faolligini kamaytirish tushuniladi.»"
+    },
+    {
+      "q": "Dezaktivatsiyaning kimyoviy usuli nimaga asoslanadi?",
+      "c": "Maxsus moddalar yordamida radioaktiv moddalarni ifloslangan obyektdan chiqarib olishga",
+      "w": [
+        "Tabiiy yemirilish hisobiga faollikning kamayishiga",
+        "Ifloslangan qatlamni olib tashlashga yoki aralashtirish orqali konsentratsiyani kamaytirishga",
+        "Radioaktiv moddalarni paxta yoki doka yordamida olishga"
+      ],
+      "x": "«kimyoviy usul esa maxsus moddalar yordamida radioaktiv moddalarni ifloslangan obyektdan chiqarib olishga asoslanadi.»"
+    },
+    {
+      "q": "Ifloslanish ruxsat etilgan darajadan oshgan bo'lsa, qanday ish tutiladi?",
+      "c": "Yuza dezaktivatsiya qilinadi, so'ngra ifloslanish qayta o'lchanadi",
+      "w": [
+        "Ifloslanish qayta o'lchanadi, so'ngra yuza dezaktivatsiya qilinadi",
+        "Asbob sezgirligi etalon bilan qayta aniqlanadi va nazorat to'xtatiladi",
+        "Xodimlarning qo'li va kiyimi tekshiriladi, so'ngra norma almashtiriladi"
+      ],
+      "x": "«Ruxsat etilgan darajadan oshgan holda yuza dezaktivatsiya qilinadi, so'ngra ifloslanish qayta o'lchanadi.»"
+    }
+  ],
+  "030": [
+    {
+      "q": "Surtma deb nimaga aytiladi?",
+      "c": "Ifloslangan yuzalardan radioaktiv moddalarni paxta, tampon, doka yoki filtrlovchi qog'oz yordamida olishga",
+      "w": [
+        "Yuza shakli murakkab bo'lganda detektorni yuzaga tutib sanash tezligini o'lchashga",
+        "Ifloslangan yuzadan namunani kulga aylantirib spektrometrda o'lchashga",
+        "Yuzalarni nitrat kislota eritmasi bilan dezaktivatsiya qilishga"
+      ],
+      "x": "«Surtma deb ifloslangan yuzalardan radioaktiv moddalarni paxta, tampon, doka yoki filtrlovchi qog'oz yordamida olish tushuniladi.»"
+    },
+    {
+      "q": "Surtma usuli qaysi hollarda qo'llanadi?",
+      "c": "Yuza shakli murakkab bo'lsa yoki gamma-fon yuqori bo'lsa",
+      "w": [
+        "Yuza shakli oddiy bo'lsa yoki gamma-fon past bo'lsa",
+        "Tamponlar toza bo'lmasa yoki fon hisobga olinmasa",
+        "Asbobning tekshiruv muddati o'tgan bo'lsa"
+      ],
+      "x": "«Yuza shakli murakkab bo'lsa yoki gamma-fon yuqori bo'lib, beta-ifloslanishni baholashga xalaqit bersa, ifloslangan yuzadan namuna olinadi va uni alohida o'lchash usuli, ya'ni surtma usuli, qo'llanadi.»"
+    },
+    {
+      "q": "1-1,5 foizli nitrat kislotada namlangan tampon bilan surtma olish koeffitsiyenti qancha?",
+      "c": "90 foiz",
+      "w": [
+        "20 foiz",
+        "60 foiz",
+        "90-100 foiz"
+      ],
+      "x": "«1-1,5 foizli nitrat kislotada namlangan tampon bilan 90 foiz»"
+    },
+    {
+      "q": "Surtma olish koeffitsiyenti qanday aniqlanadi?",
+      "c": "Tamponning umumiy faolligini artilgan yuzaning umumiy faolligiga bo'lish orqali",
+      "w": [
+        "Artilgan yuzaning umumiy faolligini tamponning umumiy faolligiga bo'lish orqali",
+        "Tamponning sanash tezligidan fonni ayirib, yuzaga ko'paytirish orqali",
+        "Surtma olingan yuzani samaradorlikka bo'lib, yuzga ko'paytirish orqali"
+      ],
+      "x": "«Olish koeffitsiyenti ma'lum ifloslanish darajasidagi yuzani surtib, tamponning umumiy faolligini artilgan yuzaning umumiy faolligiga bo'lish orqali aniqlanadi.»"
+    },
+    {
+      "q": "1-1,5 foizli nitrat kislota eritmasi qanday tayyorlanadi?",
+      "c": "1 litr suvga 70 kubsantimetr konsentrlangan kislota aralashtiriladi",
+      "w": [
+        "1 litr suvga 150 kubsantimetr konsentrlangan kislota aralashtiriladi",
+        "70 litr suvga 1 kubsantimetr konsentrlangan kislota aralashtiriladi",
+        "1 litr suvga 20 kubsantimetr konsentrlangan kislota aralashtiriladi"
+      ],
+      "x": "«bunda 1 litr suvga 70 kubsantimetr konsentrlangan kislota aralashtiriladi.»"
+    },
+    {
+      "q": "Ho'l surtma uchun tamponlar qanday o'lchamda tayyorlanadi?",
+      "c": "4 x 5 santimetr o'lchamli, qalinligi 1-1,5 santimetr",
+      "w": [
+        "4 x 5 santimetr o'lchamli, qalinligi 2-3 santimetr",
+        "20 x 60 santimetr o'lchamli, qalinligi 1-1,5 santimetr",
+        "150 x 150 santimetr o'lchamli, qalinligi 2-3 santimetr"
+      ],
+      "x": "«o'lchami 4 x 5 santimetr va qalinligi 1-1,5 santimetr bo'lgan tamponlar tayyorlanadi»"
+    },
+    {
+      "q": "Ish yuzalari va uskunalardan surtma kamida qancha yuzadan olinadi?",
+      "c": "150 kvadrat santimetr",
+      "w": [
+        "4 kvadrat santimetr",
+        "20 kvadrat santimetr",
+        "60 kvadrat santimetr"
+      ],
+      "x": "«Ish yuzalari va uskunalardan surtma kamida 150 kvadrat santimetr yuzadan olinadi.»"
+    },
+    {
+      "q": "Yopiq radioaktiv manbalarning ifloslanishi tekshirilganda paxta tampon qanday namlanadi?",
+      "c": "Suvda namlanadi, chunki kislotalar manba materialiga ta'sir qilishi mumkin",
+      "w": [
+        "Nitrat kislotada namlanadi, chunki kislota sezgirlikni oshiradi",
+        "Quruq holda ishlatiladi, chunki suv manbani ifloslantiradi",
+        "Filtrlovchi qog'ozda namlanadi, chunki doka manba materialiga yopishadi"
+      ],
+      "x": "«bunda paxta tampon suvda namlanadi, chunki kislotalar manba materialiga ta'sir qilishi mumkin.»"
+    },
+    {
+      "q": "Uch martalik surtma uchun qanday tamponlar tayyorlanadi?",
+      "c": "Ikkitasi 1-1,5 foizli nitrat kislotada namlangan, bittasi quruq",
+      "w": [
+        "Uchalasi 1-1,5 foizli nitrat kislotada namlangan",
+        "Bittasi nitrat kislotada namlangan, ikkitasi quruq",
+        "Ikkitasi suvda namlangan, bittasi filtrlovchi qog'oz"
+      ],
+      "x": "«Buning uchun uchta tampon tayyorlanadi: ikkitasi 1-1,5 foizli nitrat kislotada namlangan, bittasi quruq.»"
+    },
+    {
+      "q": "Surtma usulida yuza faolligi qanday hisoblanadi?",
+      "c": "Fonsiz sanash tezligi olish koeffitsiyenti, yuza va samaradorlik ko'paytmasiga bo'linadi",
+      "w": [
+        "Fonsiz sanash tezligi surtma yuzasiga ko'paytirilib, samaradorlikka bo'linadi",
+        "Sanash tezligi fon sanash tezligi va koeffitsiyent yig'indisiga bo'linadi",
+        "Surtma yuzasi sanash tezligi va fon ko'paytmasiga bo'linadi"
+      ],
+      "x": "«preparatdan olingan sanash tezligidan fon ayriladi, hosil bo'lgan farq surtma olish koeffitsiyenti, surtma olingan yuza va qurilma sanash samaradorligi ko'paytmasiga bo'linadi va yuzga ko'paytiriladi.»"
+    }
+  ]
+}

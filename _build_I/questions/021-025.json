@@ -1,0 +1,512 @@
+{
+  "021": [
+    {
+      "q": "Yopiq manba deb qanday manbalarga aytiladi?",
+      "c": "Xodim nurlanish olishi mumkin, ammo radioaktiv birikmalar organizmga tushmaydigan manbalarga",
+      "w": [
+        "Xodim nurlanish olmaydi, ammo radioaktiv birikmalar organizmga tushadigan manbalarga",
+        "Faqat rentgen apparatlari va zaryadlangan zarracha tezlatgichlariga",
+        "Beta, neytron nurlari va gamma-uskunalarning hammasiga, ularning faolligidan qat'i nazar"
+      ],
+      "x": "«Yopiq manba deb ishlash jarayonida xodim nurlanish olishi mumkin, ammo radioaktiv birikmalar oddiy ish sharoitida organizmga tushmaydigan manbalarga aytiladi.»"
+    },
+    {
+      "q": "Sanitariya tekshiruvining asosiy maqsadi nima?",
+      "c": "Xavfsiz va optimal ishlash sharoitini ta'minlash bo'yicha asoslangan takliflar tuzish",
+      "w": [
+        "Manbalarning faolligini yillik inventarizatsiya bilan hisobga olish",
+        "Xodimlarning tibbiy ko'rik xulosalarini xonalar tavsifi bilan solishtirish",
+        "Himoya bloki sirtidagi doza quvvatini xodim sog'lig'i bilan solishtirish"
+      ],
+      "x": "«Sanitariya tekshiruvining asosiy maqsadi xavfsiz va optimal ishlash sharoitini ta'minlash bo'yicha asoslangan takliflar tuzishdir.»"
+    },
+    {
+      "q": "Yopiq manba bilan ishlashga ruxsat beruvchi sanitariya-epidemiologik xulosa qancha muddatga amal qiladi?",
+      "c": "Uch yildan oshmagan muddatga amal qiladi",
+      "w": [
+        "Besh yildan oshmagan muddatga amal qiladi",
+        "Bir yildan oshmagan muddatga amal qiladi",
+        "Ikki yildan oshmagan muddatga amal qiladi"
+      ],
+      "x": "«Xulosa uch yildan oshmagan muddatga amal qiladi va ish faqat xulosada nomi bor xonalarda olib boriladi.»"
+    },
+    {
+      "q": "Ruxsat hujjatlari bo'yicha qaysi holatlar jiddiy kamchilik hisoblanadi?",
+      "c": "Muddati o'tgan xulosa, boshqa xonada ishlash yoki litsenziyasizlik",
+      "w": [
+        "Xulosa raqami va berilgan sanasining bayonnomada yozilishi",
+        "Ombordagi joylashuvning xarita-sxema bilan tasdiqlanishi",
+        "Radiatsiyaviy xavfsizlikka javobgar shaxsning tayinlanishi"
+      ],
+      "x": "«Muddati o'tgan xulosa, boshqa xonada ishlash yoki litsenziyasizlik jiddiy kamchilik hisoblanib, tekshiruv natijasiga bevosita ta'sir qiladi.»"
+    },
+    {
+      "q": "Yopiq manba qaysi ko'rsatkichlar bo'yicha hisobga olinadi?",
+      "c": "Radionuklid, preparat nomi, qadoq va faollik bo'yicha",
+      "w": [
+        "Xona, ombor, seyf va konteyner bo'yicha",
+        "Tibbiy ko'rik, instruktaj va dozimetr bo'yicha",
+        "Doza quvvati, yutilgan doza va balandlik bo'yicha"
+      ],
+      "x": "«Manbalar radionuklid, preparat nomi, qadoq va faollik bo'yicha hisobga olinadi, kirim-chiqim jurnali yuritiladi, yillik inventarizatsiya komissiya tomonidan o'tkaziladi.»"
+    },
+    {
+      "q": "Faolligi yuqori manbalarda qaysi talab qo'yiladi?",
+      "c": "Masofaviy boshqaruv, boshqaruv pulti alohida xonada bo'lishi",
+      "w": [
+        "Ombordagi joylashuvni xarita-sxema bilan tasdiqlash",
+        "Individual dozimetrik nazoratni har yili kartochkaga yozish",
+        "Xodimlarni tibbiy ko'rik va instruktajdan o'tkazish"
+      ],
+      "x": "«Faolligi yuqori manbalarda masofaviy boshqaruv zarur, boshqaruv pulti alohida xonada bo'ladi, manba joylashgan xona eshigi bloklanadi.»"
+    },
+    {
+      "q": "Manba bilan ishlovchi xodim yoshi kamida nechada bo'lishi shart?",
+      "c": "18 yoshdan kam bo'lmasligi",
+      "w": [
+        "50 yoshdan kam bo'lmasligi",
+        "60 yoshdan kam bo'lmasligi",
+        "75 yoshdan kam bo'lmasligi"
+      ],
+      "x": "«Xodim 18 yoshdan kam bo'lmasligi, tibbiy qarshi ko'rsatmasi yo'qligi, ishga kirishdan oldin va har yili tibbiy ko'rikdan o'tishi, o'qitilishi va instruktaj olishi shart.»"
+    },
+    {
+      "q": "Xodim homilador bo'lsa, qanday harakat qilinadi?",
+      "c": "Ma'muriyatni xabardor qiladi va ishlashdan ozod etiladi",
+      "w": [
+        "Ma'muriyatni xabardor qilib, individual dozimetr bilan ishlashda davom etadi",
+        "Hududiy markazni xabardor qiladi va xulosa muddati uzaytiriladi",
+        "Tibbiy ko'rikdan o'tib, A toifadan chiqariladi"
+      ],
+      "x": "«Xodim homilador bo'lsa, ma'muriyatni xabardor qiladi va manbalar bilan ishlashdan ozod etiladi.»"
+    },
+    {
+      "q": "Individual dozimetrik nazorat natijalari qancha muddat saqlanadi?",
+      "c": "Individual kartochkada 50 yil saqlanadi",
+      "w": [
+        "Kirim-chiqim jurnalida 50 yil saqlanadi",
+        "Dalolatnomada 3 yil saqlanadi",
+        "Bayonnomada 2 yil saqlanadi"
+      ],
+      "x": "«Individual dozimetrik nazorat A toifa xodimlari uchun doimiy olib boriladi, natijalar chorakda yoziladi va individual kartochkada 50 yil saqlanadi.»"
+    },
+    {
+      "q": "Dalolatnomani kimlar imzolaydi?",
+      "c": "Tekshiruvchi va obyektda radiatsion xavfsizlikka javobgar xodim",
+      "w": [
+        "Tekshiruvchi va hududiy markaz radiologiya laboratoriyasi",
+        "Manbalarni hisobga olish uchun mas'ul shaxs va komissiya",
+        "Muassasa ma'muriyati va A toifa xodimlari"
+      ],
+      "x": "«Dalolatnomani tekshiruvchi va obyektda radiatsion xavfsizlikka javobgar xodim imzolaydi.»"
+    }
+  ],
+  "022": [
+    {
+      "q": "Qayd etish usullaridan qaysi biri avariya paytida olingan dozani baholashda ishlatiladi?",
+      "c": "Biologik usul",
+      "w": [
+        "Fotografik usul",
+        "Kalorimetrik usul",
+        "Sintillyatsion usul"
+      ],
+      "x": "«Biologik usul avariya paytida olingan dozani baholashda ishlatiladi, ammo murakkab va doza haqida aniq ma'lumot bermasligi mumkin.»"
+    },
+    {
+      "q": "Ionizatsion usul nimaga asoslangan?",
+      "c": "Geyger-Myuller hisoblagichini to'ldiradigan gazning ionlanishini qayd etishga",
+      "w": [
+        "Ayrim moddalarning nurlanish ta'sirida chaqnashini qayd etishga",
+        "Nurlanish energiyasining issiqlikka aylanishidan foydalanishga",
+        "Fotoqog'ozning qorayishini qayd etishga"
+      ],
+      "x": "«Ionizatsion usul Geyger-Myuller hisoblagichini to'ldiradigan gazning ionlanishini qayd etishga asoslangan, sintillyatsion usul esa ayrim moddalarning nurlanish ta'sirida chaqnashiga asoslanadi va fotoelektron ko'paytirgich orqali elektr tokiga aylantiriladi.»"
+    },
+    {
+      "q": "Dozimetr qanday funksional bloklardan iborat?",
+      "c": "Detektor va elektron hisoblash bloki",
+      "w": [
+        "Qabul qiluvchi qism va signal taxtasi",
+        "Boshqaruv bloki va qizdirish bloki",
+        "Detektor va kompensatsiya tugmasi"
+      ],
+      "x": "«Dozimetr ikki funksional blokdan iborat: detektor va elektron hisoblash bloki.»"
+    },
+    {
+      "q": "Radiometr nima uchun mo'ljallangan?",
+      "c": "Yadroning alohida zarrachalari va nurlanish kvantlarini sanash uchun mo'ljallangan",
+      "w": [
+        "Nurlanish dozasi yoki doza quvvatini o'lchash uchun mo'ljallangan",
+        "Shaxsiy doza yuklamasini fotoplyonkada qayd etish uchun mo'ljallangan",
+        "Ovozli signal bilan doza quvvatini taxminiy aniqlash uchun mo'ljallangan"
+      ],
+      "x": "«Radiometr radioaktiv modda miqdorini uning nurlanishini qayd etish orqali ko'rsatadi, yadroning alohida zarrachalari va nurlanish kvantlarini sanash uchun mo'ljallangan.»"
+    },
+    {
+      "q": "DRG-05 bilan ishlashda stakan yopiq holatda rejim qanday doza quvvatiga qo'yiladi?",
+      "c": "100 millirentgen soniyaga qo'yiladi",
+      "w": [
+        "1000 millirentgen soniyaga qo'yiladi",
+        "3000 millirentgen soniyaga qo'yiladi",
+        "300 millirentgen soniyaga qo'yiladi"
+      ],
+      "x": "«sintillyatsion hisoblagich stakani yopiq holatda rejim 100 millirentgen soniyaga qo'yiladi»"
+    },
+    {
+      "q": "Kompensatsiya tugmasi qanday vazifani bajaradi?",
+      "c": "Dozimetrning xususiy fonini hisobga oladi",
+      "w": [
+        "Hisoblagichga ishchi kuchlanish beradi",
+        "Stakan ochiq va yopiq holatni almashtiradi",
+        "Beta nurlanishni to'g'ridan-to'g'ri hisoblaydi"
+      ],
+      "x": "«Kompensatsiya tugmasi dozimetrning xususiy fonini hisobga olish uchun xizmat qiladi.»"
+    },
+    {
+      "q": "Indikator turidagi asboblar nima maqsadda ishlatiladi?",
+      "c": "Tezkor baholash va doza quvvatini taxminiy aniqlash",
+      "w": [
+        "Individual doza yuklamasini kvartal davomida yig'ish",
+        "Radioaktiv gaz va aerozollarni statsionar o'lchash",
+        "Qayd etuvchi qism va raqamli indikatorni almashtirish"
+      ],
+      "x": "«Radiatsion holatni tezkor baholash, nurlanishni topish va doza quvvatini taxminiy aniqlash uchun ovozli signal va raqamli indikatorli asboblar ishlatiladi.»"
+    },
+    {
+      "q": "Termolyuminessent dozimetriyada detektor qizdirilganda nima sodir bo'ladi?",
+      "c": "Yutilgan energiya yorug'lik shaklida ajralib chiqadi",
+      "w": [
+        "Fotoqog'oz qorayadi va densitometrda o'lchanadi",
+        "Gazning ionlanishi elektr impulsiga aylanadi",
+        "Nurlanish energiyasi issiqlikka aylanib qayd etiladi"
+      ],
+      "x": "«Detektor qizdirilganda yutilgan energiya yorug'lik shaklida ajralib chiqadi va yorug'lik miqdori yutilgan dozaga proporsional bo'ladi.»"
+    },
+    {
+      "q": "PSO-2-2eM tipidagi asbobda toza taglik ostida fon qancha sanaladi?",
+      "c": "3-5 daqiqa sanaladi",
+      "w": [
+        "2-3 soniya sanaladi",
+        "1-2 daqiqa sanaladi",
+        "10-15 daqiqa sanaladi"
+      ],
+      "x": "«hisoblagich ostiga toza taglik qo'yilib fon 3-5 daqiqa sanaladi»"
+    },
+    {
+      "q": "Individual doza natijalari qanday yoziladi va saqlanadi?",
+      "c": "Jurnalga, so'ngra individual kartochkaga yoziladi va 50 yil saqlanadi",
+      "w": [
+        "Asbob pasportiga yoziladi va 5 yil saqlanadi",
+        "Signal taxtasiga yoziladi va kvartal davomida saqlanadi",
+        "Jurnalga yoziladi va asbob ko'rsatmasi bilan saqlanadi"
+      ],
+      "x": "«Individual doza natijalari jurnalga, so'ngra individual kartochkaga yoziladi va 50 yil saqlanadi.»"
+    }
+  ],
+  "023": [
+    {
+      "q": "Ekspozitsion doza nima?",
+      "c": "Nur dastasi o'tayotgan havo hajmi yoki massa birligida yutilgan energiya miqdori",
+      "w": [
+        "To'qimalarda yutilgan va rad yoki greyda o'lchanadigan energiya miqdori",
+        "Yutilgan dozani nurlanishning sifat koeffitsiyentiga ko'paytirib topilgan kattalik",
+        "Vaqt birligida olingan doza, mikrorentgen soniyada o'lchanadi"
+      ],
+      "x": "«Ekspozitsion doza nur dastasi o'tayotgan havo hajmi yoki massa birligida yutilgan energiya miqdori bo'lib, uni havo dozasi deb ham ataydilar.»"
+    },
+    {
+      "q": "Ekspozitsion dozaning birligi qaysi?",
+      "c": "Rentgen, uning ulushlari millirentgen va mikrorentgen",
+      "w": [
+        "Zivert, 1 zivert 100 BER ga teng",
+        "Grey, 1 greyda 100 rad bor",
+        "Kiloelektronvolt, fotonlar energiyasi birligi"
+      ],
+      "x": "«Uning birligi rentgen, uning ulushlari millirentgen va mikrorentgen.»"
+    },
+    {
+      "q": "SI tizimida ekspozitsion doza birligi nimaga teng?",
+      "c": "Kulon kilogrammga teng",
+      "w": [
+        "Zivertga teng, 1 zivert 100 BER",
+        "Greyga teng, 1 greyda 100 rad bor",
+        "Rad va greyda o'lchanadi"
+      ],
+      "x": "«SI tizimida ekspozitsion doza birligi kulon kilogrammga teng, 1 rentgen 2,58 marta 10 ning minus 4-darajasi kulon kilogrammga mos.»"
+    },
+    {
+      "q": "Yutilgan doza qanday topiladi?",
+      "c": "Rentgenda ifodalangan havo dozasini 0,85 dan 0,97 gacha koeffitsiyentga ko'paytirib",
+      "w": [
+        "Ekvivalent dozani nurlanishning sifat koeffitsiyentiga bo'lib",
+        "Ekspozitsion doza quvvatini nurlanish vaqtiga ko'paytirib",
+        "Alohida a'zolar ekvivalent dozalarini xavf koeffitsiyentiga qo'shib"
+      ],
+      "x": "«Yutilgan doza rentgenda ifodalangan havo dozasini 0,85 dan 0,97 gacha koeffitsiyentga ko'paytirib topiladi: suv va mushaklar uchun 0,93, yog' uchun 0,97, suyak uchun 0,88.»"
+    },
+    {
+      "q": "Notekis nurlanishda ishlatiladigan effektiv doza nima?",
+      "c": "Alohida a'zolar ekvivalent dozalarining xavf koeffitsiyentiga ko'paytmalari yig'indisi",
+      "w": [
+        "Yutilgan dozaning nurlanishning sifat koeffitsiyentiga ko'paytmasi, birligi zivert",
+        "Havo dozasining to'qima koeffitsiyentiga ko'paytmasi, yog' uchun 0,97",
+        "Doza quvvatining nurlanish vaqtiga ko'paytmasi, birligi rentgen"
+      ],
+      "x": "«Notekis nurlanishda effektiv doza ishlatiladi: u alohida a'zolar ekvivalent dozalarining ularning xavf koeffitsiyentiga ko'paytmalari yig'indisi.»"
+    },
+    {
+      "q": "Ish joyi va tutash xonalarda o'lchovlar pol sathidan qaysi balandliklarda olinishi tavsiya etiladi?",
+      "c": "160-170, 120-130 va 60-75 santimetr",
+      "w": [
+        "160-170, 120-130 va 250 santimetr",
+        "120-130, 60-75 va 200 santimetr",
+        "250, 150 va 75 santimetr"
+      ],
+      "x": "«Ish joyi va tutash xonalarda rentgen, gamma va neytron nurlari o'lchovlari pol sathidan 160-170, 120-130 va 60-75 santimetr balandliklarda olinishi tavsiya etiladi.»"
+    },
+    {
+      "q": "Rentgen kabinetida o'lchovlar anod toki qanday bo'lganda o'tkaziladi?",
+      "c": "Kamida 2 mA bo'lganda",
+      "w": [
+        "Kamida 250 mA bo'lganda",
+        "Kamida 150 mA bo'lganda",
+        "Kamida 75 mA bo'lganda"
+      ],
+      "x": "«Rentgen kabinetida o'lchovlar standart anod kuchlanishida, anod toki kamida 2 mA bo'lganda va apparat bilan berilgan filtrlar bilan o'tkaziladi»"
+    },
+    {
+      "q": "Hisoblash usuli dozani kamaytirishning qaysi tamoyillariga asoslanadi?",
+      "c": "Faollik, vaqt, masofa va ekran",
+      "w": [
+        "Faollik, vaqt, zichlik va filtr",
+        "Energiya, vaqt, masofa va fon",
+        "Vaqt, masofa, zichlik va kalibrovka"
+      ],
+      "x": "«Hisoblash usuli dozani kamaytirishning to'rt tamoyiliga asoslanadi: faollik, vaqt, masofa va ekran.»"
+    },
+    {
+      "q": "Yarim kuchsizlantirish qavati nima?",
+      "c": "Doza quvvatini ikki marta kamaytiradigan ekran qalinligi",
+      "w": [
+        "Doza quvvatini to'rt marta kamaytiradigan ekran qalinligi",
+        "Ruxsat etilgan doza quvvatiga teng ekran qalinligi",
+        "Qo'rg'oshin qalinligining zichliklar nisbatiga teng qismi"
+      ],
+      "x": "«Yarim kuchsizlantirish qavati doza quvvatini ikki marta kamaytiradigan ekran qalinligi hisoblanadi.»"
+    },
+    {
+      "q": "SRP-68-01 kabi asboblar past energiyali nurlanishda qanday xato berishi mumkin?",
+      "c": "Haqiqiy qiymatdan 2-10 marta yuqori bo'lishi mumkin",
+      "w": [
+        "Haqiqiy qiymatdan 2-10 marta past bo'lishi mumkin",
+        "Haqiqiy qiymatga teng bo'lib, tuzatish talab qilinmaydi",
+        "Energiyaga bog'liqlik yo'qoladi va tuzatish kerak bo'lmaydi"
+      ],
+      "x": "«SRP-68-01 kabi asboblarning ko'rsatkichi past energiyali nurlanishda, ya'ni 0,05-0,3 megaelektronvoltda, haqiqiy qiymatdan 2-10 marta yuqori bo'lishi mumkin»"
+    }
+  ],
+  "024": [
+    {
+      "q": "Radiatsion nazoratda o'lchov natijasi qachon hujjat kuchiga ega bo'ladi?",
+      "c": "Bayonnoma bilan rasmiylashtirilgandagina",
+      "w": [
+        "Asbob ko'rsatkichi yozib olinganda",
+        "Ruxsat etilgan qiymat bilan solishtirilganda",
+        "Takroriy o'lchov o'tkazilganda"
+      ],
+      "x": "«Radiatsion nazoratda o'lchov natijasi faqat bayonnoma bilan rasmiylashtirilgandagina hujjat kuchiga ega bo'ladi.»"
+    },
+    {
+      "q": "Rentgen kabinetining texnik pasportida qaysi bayonnomalar saqlanishi shart?",
+      "c": "Dozimetrik o'lchash, parametrlarni nazorat qilish va himoya vositalarini sinash",
+      "w": [
+        "Xodimlarning individual doza kartochkalari, tibbiy ko'rik va instruktaj bayonnomalari",
+        "Namuna olish pasporti, suv namunasi va ish yuzalarining ifloslanishi bayonnomalari",
+        "Akkreditatsiya guvohnomasi, ekspluatatsiya filtrlari va fantom o'lchami bayonnomalari"
+      ],
+      "x": "«Kabinetning texnik pasportida dozimetrik o'lchash bayonnomalari, apparat parametrlarini nazorat qilish bayonnomalari hamda shaxsiy va ko'chma himoya vositalarini sinash bayonnomalari saqlanishi shart bo'lgan hujjatlar qatoriga kiradi.»"
+    },
+    {
+      "q": "Bayonnomada asbob haqida qaysi ma'lumotlar albatta yoziladi?",
+      "c": "Asbobning turi, zavod raqami, tekshiruv guvohnomasining raqami va amal qilish muddati",
+      "w": [
+        "Asbobning turi, anod toki, fantom o'lchami va filtr turi",
+        "Asbobning ish qobiliyati, o'lchash nuqtalari va hisoblash formulasi",
+        "Asbobning o'lchash nuqtalari, xodimlar haftalik ish vaqti va nusxalar soni"
+      ],
+      "x": "«Shu sababli bayonnomada asbobning turi, zavod raqami, tekshiruv guvohnomasining raqami va amal qilish muddati albatta yoziladi, muddati o'tgan asbob natijani yaroqsiz qiladi.»"
+    },
+    {
+      "q": "Radiometr bilan ishlanganda fon namuna o'lchashdan oldin qancha o'lchanadi?",
+      "c": "3-5 daqiqa davomida",
+      "w": [
+        "60 daqiqa davomida",
+        "50 daqiqa davomida",
+        "20 daqiqa davomida"
+      ],
+      "x": "«namuna o'lchashdan oldin 3-5 daqiqa davomida o'lchanadi»"
+    },
+    {
+      "q": "Umumiy rentgenodiagnostika apparatlari uchun fantom o'lchami qanday?",
+      "c": "250 x 250 x 150 millimetr",
+      "w": [
+        "250 x 250 x 75 millimetr",
+        "250 x 250 x 200 millimetr",
+        "diametri 150 va balandligi 200 millimetr"
+      ],
+      "x": "«Umumiy rentgenodiagnostika, rentgenoterapiya va ko'chma apparatlar uchun fantom 250 x 250 x 150 millimetr»"
+    },
+    {
+      "q": "Xodimlarning ish joylarida o'lchash qaysi balandliklarda bajariladi?",
+      "c": "160, 120, 80 va 30 santimetr",
+      "w": [
+        "80 va 120 santimetr",
+        "160, 120, 80 va 20 santimetr",
+        "60, 80, 120 va 160 santimetr"
+      ],
+      "x": "«bosh, ko'krak, qorin pastki qismi va oyoq sathlariga mos 160, 120, 80 va 30 santimetr balandliklarda»"
+    },
+    {
+      "q": "Rentgen xonasi bilan tutash xonalarda effektiv doza quvvati hisoblanganda qaysi koeffitsiyent olinadi?",
+      "c": "Havodagi yutilgan doza quvvatidan 0,5 koeffitsiyent",
+      "w": [
+        "Yutilgan doza quvvatidan 0,3 koeffitsiyent",
+        "Doza quvvatidan 0,15 koeffitsiyent",
+        "Tok kuchidan 0,05 koeffitsiyent"
+      ],
+      "x": "«Rentgen xonasi bilan tutash xonalarda effektiv doza quvvati E havodagi yutilgan doza quvvatidan 0,5 koeffitsiyent bilan hisoblanadi»"
+    },
+    {
+      "q": "Radiatsion xavfsizlik normalarida aholi uchun yillik effektiv doza chegarasi qancha?",
+      "c": "1 millizivert",
+      "w": [
+        "20 millizivert",
+        "0,5 millizivert",
+        "50 millizivert"
+      ],
+      "x": "«Yillik effektiv doza chegarasi Radiatsion xavfsizlik normalarida xodimlar uchun besh yil davomida o'rtacha 20 millizivert, aholi uchun 1 millizivertdir.»"
+    },
+    {
+      "q": "Bayonnomaning ikki nusxasi qayerda saqlanadi?",
+      "c": "Nazoratni o'tkazgan tashkilotda va rentgen kabinetida",
+      "w": [
+        "Texnik pasportda va xodimning individual kartochkasida",
+        "Akkreditatsiyadan o'tgan muassasada va bemorda",
+        "Xodimning yangi ish joyida va kabinet pasportida"
+      ],
+      "x": "«bir nusxasi nazoratni o'tkazgan tashkilotda, ikkinchisi rentgen kabinetida saqlanadi»"
+    },
+    {
+      "q": "Doza kartochkasining nusxasi muassasada qancha muddat saqlanadi?",
+      "c": "Xodim ishdan bo'shaganidan keyin 50 yil",
+      "w": [
+        "Xodim ishdan bo'shaganidan keyin 30 yil",
+        "Xodim ishdan bo'shaganidan keyin 20 yil",
+        "Xodim ishdan bo'shaganidan keyin 1 yil"
+      ],
+      "x": "«kartochka nusxasi esa muassasada xodim ishdan bo'shaganidan keyin 50 yil saqlanadi»"
+    }
+  ],
+  "025": [
+    {
+      "q": "Radiometrning sanash samaradorligi nima?",
+      "c": "Sanash tezligining yemirilish tezligiga nisbati",
+      "w": [
+        "Preparat faolligining sanash tezligiga nisbati",
+        "Fonning etalon sanash tezligiga nisbati",
+        "Etalon faolligining detektor sezgirligiga nisbati"
+      ],
+      "x": "«asbobning sanash samaradorligi, ya'ni sanash tezligining yemirilish tezligiga nisbati, oldindan aniqlanadi»"
+    },
+    {
+      "q": "Sanash samaradorligi nimalarga bog'liq?",
+      "c": "Detektor turiga, masofaga, taglik materialiga va namuna qalinligiga",
+      "w": [
+        "Etalon massasiga, fon davomiyligiga va tarozi aniqligiga",
+        "Kaliy ulushiga, yarim yemirilish davriga va molekulyar massaga",
+        "Yemirilish sxemasiga, o'lik vaqtga va fazoviy burchakka"
+      ],
+      "x": "«Samaradorlik detektor turiga, preparat bilan hisoblagich orasidagi masofaga, taglik materialiga va namuna qalinligiga bog'liq»"
+    },
+    {
+      "q": "Mutlaq usulda samaradorlik qanday topiladi?",
+      "c": "Bir qator tuzatish koeffitsiyentlarining ko'paytmasi sifatida",
+      "w": [
+        "Etalon sanash tezligining faollikka nisbati sifatida",
+        "Fon sanash tezligining sanash vaqtiga nisbati sifatida",
+        "Kaliy-40 yemirilishlari sonining yig'indisi sifatida"
+      ],
+      "x": "«Mutlaq usulda samaradorlik bir qator tuzatish koeffitsiyentlarining ko'paytmasi sifatida topiladi»"
+    },
+    {
+      "q": "Sanitariya-gigiyena amaliyotida ko'pincha qaysi usul qo'llanadi?",
+      "c": "Nisbiy usul, ya'ni etalon preparatlar usuli",
+      "w": [
+        "Mutlaq usul, ya'ni tuzatish koeffitsiyentlari usuli",
+        "Fonni ayirish usuli, ya'ni sanash tezligini o'lchash usuli",
+        "Taglikdan qaytish usuli, ya'ni preparat faolligini hisoblash usuli"
+      ],
+      "x": "«Sanitariya-gigiyena amaliyotida ko'pincha nisbiy usul, ya'ni etalon preparatlar usuli, qo'llanadi.»"
+    },
+    {
+      "q": "Hisoblash samaradorligi qanday formula bilan topiladi?",
+      "c": "Etalondan olingan sanash tezligini etalonning ma'lum faolligiga bo'lib, yuzga ko'paytirib",
+      "w": [
+        "Etalonning ma'lum faolligini sanash tezligiga bo'lib, yuzga ko'paytirib",
+        "Preparat sanash tezligidan fonni ayirib, etalon faolligiga qo'shib",
+        "Fon sanash tezligini taglik qalinligiga bo'lib, yuzga ko'paytirib"
+      ],
+      "x": "«Hisoblash samaradorligi etalondan olingan sanash tezligini etalonning ma'lum faolligiga, ikkalasi ham daqiqadagi impulslarda, bo'lib va yuzga ko'paytirib topiladi.»"
+    },
+    {
+      "q": "Etalon manbaning nurlanish turi va energiyasi qanday bo'lishi kerak?",
+      "c": "Preparat nurlanishiga yaqin bo'lishi kerak",
+      "w": [
+        "Preparat nurlanishidan yuqori bo'lishi kerak",
+        "Har bir o'lchashda o'zgarib turishi kerak",
+        "Fon sanash tezligiga teng bo'lishi kerak"
+      ],
+      "x": "«uning nurlanish turi va energiyasi preparat nurlanishiga yaqin bo'ladi»"
+    },
+    {
+      "q": "Tabiiy kaliyda radioaktiv kaliy-40 izotopi qancha ulushni tashkil etadi?",
+      "c": "0,0119 foizni tashkil etadi",
+      "w": [
+        "0,000119 foizni tashkil etadi",
+        "0,015589 foizni tashkil etadi",
+        "88 foizni tashkil etadi"
+      ],
+      "x": "«Tabiiy kaliyda bu izotop 0,0119 foizni tashkil etadi»"
+    },
+    {
+      "q": "Kaliy xloridi etalon uchun avval qanday tayyorlanadi?",
+      "c": "120-130 daraja haroratda 2 soat davomida toblanadi",
+      "w": [
+        "120-130 daraja haroratda 3-5 daqiqa davomida toblanadi",
+        "250 daraja haroratda 2 soat davomida toblanadi",
+        "Chinni havonchada ezilib, so'ngra analitik tarozida toblanadi"
+      ],
+      "x": "«kimyoviy sof kaliy xloridi 120-130 daraja haroratda 2 soat davomida toblanadi, so'ngra chinni havonchada ezilib maydalanadi.»"
+    },
+    {
+      "q": "Etalon uchun analitik tarozida qancha kaliy xloridi tortib olinadi?",
+      "c": "250 milligramm",
+      "w": [
+        "131 milligramm",
+        "206 milligramm",
+        "234 milligramm"
+      ],
+      "x": "«Undan analitik tarozida 0,5 milligramm aniqlik bilan 250 milligramm tortib olinadi»"
+    },
+    {
+      "q": "Qaysi holatda radiometr etalon yordamida qayta tekshiriladi?",
+      "c": "Asbob ta'mirlangandan yoki detektori almashtirilgandan keyin",
+      "w": [
+        "Preparat faolligi bekkerelga o'tkazilgandan keyin",
+        "Fon 3-5 daqiqa davomida o'lchangandan keyin",
+        "Kaliy xloridi analitik tarozida tortib olingandan keyin"
+      ],
+      "x": "«Shu sababli ko'rsatkichlar vaqti-vaqti bilan, shuningdek asbob ta'mirlangandan yoki detektori almashtirilgandan keyin, etalon yordamida qayta tekshiriladi.»"
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "001": [
+    {
+      "q": "Savdo korxonasida sovutgichdagi harorat necha gradusdan yuqori bo'lmasligi kerak?",
+      "c": "4 gradusdan yuqori bo'lmasligi kerak",
+      "w": [
+        "2 gradusdan yuqori bo'lmasligi kerak",
+        "18 gradusdan yuqori bo'lmasligi kerak",
+        "12 gradusdan yuqori bo'lmasligi kerak"
+      ],
+      "x": "«Savdo korxonasida sovutgichdagi harorat 4 gradusdan, muzlatgichdagi harorat minus 18 gradusdan yuqori bo'lmasligi kerak.»"
+    },
+    {
+      "q": "Mahsulot polga yaqin qo'yilmasa, bu qanday foyda beradi?",
+      "c": "kemiruvchilardan himoya qiladi va polni namli usulda tozalashga imkon beradi",
+      "w": [
+        "mikroblar ko'payishini to'xtatadi va haroratni nazorat qilishga imkon beradi",
+        "allergenlardan himoya qiladi va muddatni o'zgartirishga imkon beradi",
+        "ifloslanishni yo'qotadi va qadoq butunligini baholashga imkon beradi"
+      ],
+      "x": "«Bunday joylashtirish kemiruvchilardan himoya qiladi va polni namli usulda tozalashga imkon beradi.»"
+    },
+    {
+      "q": "Haroratni qayd etuvchi termometr qancha vaqtda kamida bir marta qiyoslanadi?",
+      "c": "12 oyda kamida bir marta",
+      "w": [
+        "6 oyda kamida bir marta",
+        "24 oyda kamida bir marta",
+        "48 soatda kamida bir marta"
+      ],
+      "x": "«Haroratni qayd etuvchi termometr xaridorga ko'rinadigan joyda turadi va 12 oyda kamida bir marta qiyoslanadi.»"
+    },
+    {
+      "q": "Umumiy ovqatlanish korxonalarida qanday asbobdan foydalanish mumkin emas?",
+      "c": "simobli termometrlardan foydalanish mumkin emas",
+      "w": [
+        "psixrometrdan foydalanish mumkin emas",
+        "sovutgich termometridan foydalanish mumkin emas",
+        "harorat o'lchagichdan foydalanish mumkin emas"
+      ],
+      "x": "«Umumiy ovqatlanish korxonalarida simobli termometrlardan foydalanish mumkin emas.»"
+    },
+    {
+      "q": "Qaysi mahsulot yaroqlilik muddati 48 soat?",
+      "c": "suyaksiz yarim tayyor bifshteks va langet",
+      "w": [
+        "savdo va umumiy ovqatlanish shahobchalaridagi qiyma",
+        "qo'shimchasiz xom sabzavot salati",
+        "qo'shimchali salat"
+      ],
+      "x": "«Muddatlar mahsulot turiga qarab keskin farq qiladi: suyaksiz yarim tayyor bifshteks va langet 48 soat, savdo va umumiy ovqatlanish shahobchalaridagi qiyma 12 soat saqlanadi.»"
+    },
+    {
+      "q": "Qaysi ball oralig'i sariq toifani bildiradi?",
+      "c": "76 dan 109 gacha ball",
+      "w": [
+        "110 va undan yuqori ball",
+        "75 balldan kam ball",
+        "75 dan 110 gacha ball"
+      ],
+      "x": "«Obyektga to'plangan ballarga qarab toifa beriladi: 110 va undan yuqori ball yashil, 76 dan 109 gacha sariq, 75 balldan kam qizil toifani bildiradi.»"
+    },
+    {
+      "q": "Sariq toifa berilganda keyingi tekshiruvlar davriyligi qanday o'zgaradi?",
+      "c": "ikki baravar uzaytiriladi",
+      "w": [
+        "ikki baravar uzaytirilmaydi",
+        "o'zgartirilmaydi va saqlanadi",
+        "bir yilga uzaytiriladi"
+      ],
+      "x": "«Sariq toifa berilganda kamchiliklarni tugatish bo'yicha takliflar beriladi, keyingi tekshiruvlar davriyligi ikki baravar uzaytiriladi, qayta tekshiruvda kamchiliklar tugatilmagan bo'lsa ma'muriy bayonnoma to'ldiriladi.»"
+    },
+    {
+      "q": "Dalolatnomani kimlar imzolaydi?",
+      "c": "tekshiruvchi va obyekt rahbari",
+      "w": [
+        "savdo xodimlari va obyekt rahbari",
+        "mas'ul shaxs va korxona rahbari",
+        "laboratoriya va savdo xodimlari"
+      ],
+      "x": "«Dalolatnoma kamida ikki nusxada tuziladi, tekshiruvchi va obyekt rahbari imzolaydi, laboratoriya natijalari unga ilova qilinadi.»"
+    },
+    {
+      "q": "Buzilish belgisi bor yoki muddati o'tgan mahsulot qanday saqlanadi?",
+      "c": "hisobga olinadi va yo'q qilinguncha alohida turadi",
+      "w": [
+        "hisobga olinadi va sifatli mahsulot bilan birga turadi",
+        "hisobga olinmaydi va xom mahsulot ustida turadi",
+        "yaroqlilik muddatigacha tayyor mahsulot bilan turadi"
+      ],
+      "x": "«Bunday mahsulot hisobga olinadi va qayta ishlanguncha yoki yo'q qilinguncha alohida turadi.»"
+    },
+    {
+      "q": "Qayta tekshiruvda qizil toifa o'zgarmasa nima qilinadi?",
+      "c": "faoliyatni vaqtincha to'xtatish haqida qaror chiqariladi",
+      "w": [
+        "keyingi tekshiruvlar davriyligi ikki baravar uzaytiriladi",
+        "kamchiliklarni tugatish bo'yicha tavsiyalar muddati yoziladi",
+        "yangi dalolatnoma tuzilmaydi va sariq toifa beriladi"
+      ],
+      "x": "«Qayta tekshiruvda qizil toifa o'zgarmasa, yana bayonnoma tuziladi, faoliyatni vaqtincha to'xtatish haqida qaror chiqariladi va ish sudga topshiriladi.»"
+    }
+  ],
+  "002": [
+    {
+      "q": "Tez buziladigan mahsulotlar qanday transportda tashiladi?",
+      "c": "sovutgichli yoki izotermik transportda",
+      "w": [
+        "oddiy bortli mashinalarda",
+        "faqat nooziq-ovqat tashiydigan transportda",
+        "yuk bo'limi yoriqli transportda"
+      ],
+      "x": "«Tez buziladigan mahsulotlar o'z xususiyatini yo'qotmasligi uchun zarur haroratni ta'minlaydigan sovutgichli yoki izotermik transportda, ya'ni muzlatgichli yuk mashinalarida tashiladi.»"
+    },
+    {
+      "q": "Issiq faslda sovutgichli yuk mashinalarida tez buziladigan mahsulot necha soatdan oshmagan muddatda yetkaziladi?",
+      "c": "6 soatdan oshmagan muddatda",
+      "w": [
+        "2 soatdan oshmagan muddatda",
+        "12 soatdan oshmagan muddatda",
+        "24 soatdan oshmagan muddatda"
+      ],
+      "x": "«Issiq faslda tez buziladigan mahsulotlar va sut mahsulotlari sovutgichli yuk mashinalarida 6 soatdan, ixtisoslashgan va bortli transport vositalarida esa 2 soatdan oshmagan muddatda yetkazib berilishi kerak.»"
+    },
+    {
+      "q": "Tashish harorati qanday bo'lishi lozim?",
+      "c": "2 dan 4 gradusgacha",
+      "w": [
+        "2 dan 6 gradusgacha",
+        "0 dan 4 gradusgacha",
+        "3 dan 12 gradusgacha"
+      ],
+      "x": "«Tashish harorati 2 dan 4 gradusgacha bo'lishi lozim.»"
+    },
+    {
+      "q": "Aralash yuk taqiqi qaysi xavfning oldini oladi?",
+      "c": "ikkilamchi ifloslanishning oldini oladi",
+      "w": [
+        "yo'l qaydlari yo'qolishini oldini oladi",
+        "idish tamg'asi ifloslanishini oldini oladi",
+        "tashish muddati oshishini oldini oladi"
+      ],
+      "x": "«Bu taqiq ikkilamchi ifloslanishning oldini oladi.»"
+    },
+    {
+      "q": "Transport yuk bo'limining ichki yuzasi qanday materialdan tayyorlanadi?",
+      "c": "zaharli bo'lmagan materialdan",
+      "w": [
+        "yog' izi va zang qoldiradigan materialdan",
+        "hid va chiqindi qoldig'i bor materialdan",
+        "yoriqli va ifloslik to'planadigan materialdan"
+      ],
+      "x": "«Transport vositasi va konteyner yuk bo'limining ichki yuzasi zaharli bo'lmagan materialdan tayyorlanadi, uni tozalash va yuvish imkoniyati bo'lishi kerak.»"
+    },
+    {
+      "q": "Dezinfeksiyalovchi vositalar almashtirib turilishining sababi nima?",
+      "c": "mikroblar ularga bardosh bermaydi",
+      "w": [
+        "yuza suv bilan chayilmaydi",
+        "hid, zang va yog' izi baholanadi",
+        "idishlar tamg'alanmaydi"
+      ],
+      "x": "«Dezinfeksiyalovchi vositalar vaqti-vaqti bilan almashtirib turiladi, shunda mikroblar ularga bardosh bermaydi.»"
+    },
+    {
+      "q": "Kimyoviy usulda tozalangandan keyin yuza nima qilinadi?",
+      "c": "suv bilan chayiladi",
+      "w": [
+        "dezinfeksiyalovchi eritma bilan artiladi",
+        "yozma tartib-qoidaga muvofiq yoziladi",
+        "ish tugagach tamg'alanadi"
+      ],
+      "x": "«Kimyoviy usulda tozalangandan keyin yuza suv bilan chayiladi, shunda eritma qoldig'i mahsulotga o'tmaydi.»"
+    },
+    {
+      "q": "Qaysi xodimning ishlashiga vaqtincha ruxsat berilmaydi?",
+      "c": "diareya yoki ko'rinadigan teri yarasi bor xodim",
+      "w": [
+        "himoya kiyimi almashtirilgan xodim",
+        "tibbiy ko'rikdan o'tgan xodim",
+        "shaxsiy gigiyenaga rioya qiladigan xodim"
+      ],
+      "x": "«Diareya, qayt qilish, isitma bilan tomoq og'rishi, ko'rinadigan teri yaralari bo'lgan xodimning ishlashiga vaqtincha ruxsat berilmaydi.»"
+    },
+    {
+      "q": "Qo'l yuvish rakovinasidan nima taqiqlanadi?",
+      "c": "idishlarni yuvish uchun foydalanish",
+      "w": [
+        "kuzovni tozalash uchun foydalanish",
+        "konteynerni chayish uchun foydalanish",
+        "eritma tayyorlash uchun foydalanish"
+      ],
+      "x": "«Qo'l yuvish rakovinasidan idishlarni yuvish uchun foydalanish taqiqlanadi.»"
+    },
+    {
+      "q": "Dalolatnomaga nima ilova qilinadi?",
+      "c": "laboratoriya natijalari",
+      "w": [
+        "yetkazib beruvchining yo'l qaydlari",
+        "tozalash qaydlari",
+        "idish tamg'asi qaydlari"
+      ],
+      "x": "«Dalolatnomaga laboratoriya natijalari ilova qilinadi, bir nusxasi obyekt rahbariga imzo qo'ydirib topshiriladi.»"
+    }
+  ],
+  "003": [
+    {
+      "q": "Sanitariya pasporti nimani tasdiqlaydi?",
+      "c": "transport vositasi sanitariya talablariga javob berishini",
+      "w": [
+        "xodimning tibbiy ko'rikdan va sanitariya minimumidan o'tganini",
+        "mahsulotning yaroqlilik muddati o'zgartirilmaganini va tamg'alanganini",
+        "ishlab chiqaruvchining sifat va xavfsizlik guvohnomasi berilganini"
+      ],
+      "x": "«Pasport transport vositasi sanitariya talablariga javob berishining tasdig'i bo'lib xizmat qiladi.»"
+    },
+    {
+      "q": "Sanitariya pasportini kim beradi?",
+      "c": "sanitariya-epidemiologiya xizmati",
+      "w": [
+        "transport parki rahbari va ma'muriyati",
+        "korxona ma'muriyati va mas'ul shaxs",
+        "ishlab chiqaruvchi korxona rahbari"
+      ],
+      "x": "«Sanitariya pasportini sanitariya-epidemiologiya xizmati beradi.»"
+    },
+    {
+      "q": "Avtotransport vositasini boshqarish uchun berilgan ruxsatnoma necha oyga amal qiladi?",
+      "c": "12 oyga amal qiladi",
+      "w": [
+        "6 oyga amal qiladi",
+        "2 oyga amal qiladi",
+        "4 oyga amal qiladi"
+      ],
+      "x": "«Avtotransport vositasini boshqarish uchun berilgan ruxsatnoma 12 oyga amal qiladi, shundan keyin transport vositasi qayta tekshiruvga taqdim etiladi.»"
+    },
+    {
+      "q": "Har bir mahsulot partiyasiga qanday hujjatlar to'plami ilova qilinadi?",
+      "c": "yo'l varaqalari, pasport nusxasi, sifat va xavfsizlik guvohnomasi",
+      "w": [
+        "shaxsiy sanitariya daftarchasi, tibbiy ko'rik yozuvi, kombinezon",
+        "tozalash qaydlari, mas'ul shaxs tayinlanishi, kuzov tamg'asi",
+        "ekspeditor ma'lumoti, haydovchi ko'rigi, sovutish jihozi"
+      ],
+      "x": "«Har bir mahsulot partiyasiga hujjatlar to'plami ilova qilinadi: unga yo'l varaqalari, transport vositasi sanitariya pasportining nusxasi, ishlab chiqaruvchining sifat va xavfsizlik guvohnomasi kiradi.»"
+    },
+    {
+      "q": "To'liq hujjatlar to'plami bo'lmagan mahsulot partiyasi qanday deb topiladi?",
+      "c": "potensial xavfli deb topiladi",
+      "w": [
+        "muddati o'tgan deb topiladi",
+        "ikkilamchi ifloslangan deb topiladi",
+        "ixtisoslashgan deb topiladi"
+      ],
+      "x": "«To'liq hujjatlar to'plami bo'lmagan mahsulot partiyasi potensial xavfli deb topiladi.»"
+    },
+    {
+      "q": "Oldin pestitsid, benzin yoki kerosin tashilgan transportda nima taqiqlanadi?",
+      "c": "oziq-ovqat tashish",
+      "w": [
+        "tozalash va dezinfeksiya qilish",
+        "sovutish uskunasini ishga tushirish",
+        "yuklashdan oldin ko'zdan kechirish"
+      ],
+      "x": "«Oldin pestitsid, benzin, kerosin yoki boshqa kuchli hidli, zaharli moddalar tashilgan transportda oziq-ovqat tashish taqiqlanadi.»"
+    },
+    {
+      "q": "Non tashiydigan transport qancha vaqtda kamida bir marta dezinfeksiya qilinadi?",
+      "c": "kamida besh kunda bir marta",
+      "w": [
+        "kamida ikki kunda bir marta",
+        "kamida 12 oyda bir marta",
+        "kamida 6 soatda bir marta"
+      ],
+      "x": "«Non tashiydigan transport yuklashdan oldin tekshiriladi va tozalanadi, ish oxirida issiq suv bilan yuviladi, kamida besh kunda bir marta avtotransport korxonasida dezinfeksiya qilinadi.»"
+    },
+    {
+      "q": "Transportning sanitariya holati uchun kim javobgar bo'ladi?",
+      "c": "transport parki rahbari va korxona ma'muriyati",
+      "w": [
+        "ekspeditor, haydovchi va yuk tushiruvchi shaxslar",
+        "sanitariya-epidemiologiya xizmati va tekshiruvchi",
+        "mas'ul shaxs, tekshiruvchi va obyekt rahbari"
+      ],
+      "x": "«Transportning sanitariya holati va xodimlarning sanitariya savodxonligi uchun transport parki rahbari hamda korxona ma'muriyati javobgar bo'ladi.»"
+    },
+    {
+      "q": "Transportda ishlovchi shaxslar qanday hujjatga ega bo'lishi kerak?",
+      "c": "shaxsiy sanitariya daftarchasiga",
+      "w": [
+        "yo'l varaqasi nusxasi va qaydlariga",
+        "tozalash qaydlari va tamg'asiga",
+        "pasport nusxasi va qaydlariga"
+      ],
+      "x": "«Transportda ishlovchi, mahsulotni ortuvchi va tushiruvchi shaxslar sanitariya kiyimida bo'lishi, tibbiy ko'rikdan va sanitariya minimumidan o'tgani haqida yozuvga hamda shaxsiy sanitariya daftarchasiga ega bo'lishi kerak.»"
+    },
+    {
+      "q": "Pasportsiz transportda mahsulot tashish dalolatnomada qanday yoziladi?",
+      "c": "alohida kamchilik yoziladi va tugatilishi talab qilinadi",
+      "w": [
+        "ballarga qarab yashil toifa sifatida yoziladi va baholanadi",
+        "laboratoriya natijalariga ilova qilinadi va yoziladi",
+        "mas'ul shaxs va tuzatish muddati belgilanadi"
+      ],
+      "x": "«Pasportsiz transportda mahsulot tashish mumkin emas, bu kamchilik dalolatnomada alohida yoziladi va tugatilishi talab qilinadi.»"
+    }
+  ],
+  "004": [
+    {
+      "q": "Xom va tayyor mahsulot oqimlari qanday bo'lishi kerak?",
+      "c": "bir-biri bilan kesishmasligi kerak",
+      "w": [
+        "bitta xonada aralashishi kerak",
+        "bir xil jihozda ishlanishi kerak",
+        "umumiy stolda joylashishi kerak"
+      ],
+      "x": "«Xom va tayyor mahsulot oqimlari bir-biri bilan kesishmasligi kerak.»"
+    },
+    {
+      "q": "Ish stollari va jihozlarni tamg'alash uchun nimadan foydalaniladi?",
+      "c": "rang yoki harf",
+      "w": [
+        "sana yoki soat",
+        "harorat yoki vaqt",
+        "tuxum yoki krem"
+      ],
+      "x": "«Ish stollari maqsadiga qarab belgilanadi, jihozlar sabzavot, xom, yarim pishgan va pishgan mahsulotlar uchun alohida bo'lib, rang yoki harf bilan tamg'alanadi.»"
+    },
+    {
+      "q": "Qovurilgan tuxumning saqlash muddati ishlab chiqarilgan kundan boshlab necha kundan ko'p bo'lmasligi kerak?",
+      "c": "yetti kundan ko'p bo'lmasligi",
+      "w": [
+        "12 kundan ko'p bo'lmasligi",
+        "24 kundan ko'p bo'lmasligi",
+        "48 kundan ko'p bo'lmasligi"
+      ],
+      "x": "«Qovurilgan tuxum parhez tuxumidan tayyorlanadi, uning saqlash muddati ishlab chiqarilgan kundan boshlab yetti kundan ko'p bo'lmasligi kerak.»"
+    },
+    {
+      "q": "Qandolatda tuxum qaysi eritma bilan yuviladi?",
+      "c": "1-2 foizli kalsiylangan soda eritmasi",
+      "w": [
+        "dezinfeksiyalovchi vosita eritmasi",
+        "iliq ichimlik yoki suv eritmasi",
+        "qaynatilgan krem va suv eritmasi"
+      ],
+      "x": "«Qandolatda ham tuxum 1-2 foizli kalsiylangan soda eritmasi bilan yuviladi, yorilgan, sinib oqayotgan tuxum ishlatilmaydi.»"
+    },
+    {
+      "q": "Non qo'shilgan kotlet yarim tayyor mahsulot sifatida necha soat saqlanadi?",
+      "c": "36 soat",
+      "w": [
+        "48 soat",
+        "24 soat",
+        "12 soat"
+      ],
+      "x": "«Non qo'shilmagan suyaksiz bifshteks va langet 48 soat, non qo'shilgan kotlet 36 soat, marinadlangan va sousli go'sht 24 soat, savdo hamda umumiy ovqatlanish shahobchalaridagi qiyma 12 soat saqlanadi.»"
+    },
+    {
+      "q": "Kremli mahsulotlar ishlab chiqarilgandan keyin necha gradusgacha sovitiladi?",
+      "c": "4 gradusgacha",
+      "w": [
+        "2 gradusgacha",
+        "12 gradusgacha",
+        "18 gradusgacha"
+      ],
+      "x": "«Kremli mahsulotlar ishlab chiqarilgandan keyin va sotishdan oldin 4 gradusgacha sovitiladi, bezak uchun yarim tayyor mahsulotlar 6 gradusdan oshmaydigan haroratda yorliqli yopiq idishlarda saqlanadi.»"
+    },
+    {
+      "q": "Kremli qandolat mahsulotlarini ishlab chiqarish qanday xonalarda bajariladi?",
+      "c": "bakteritsid lampalar bilan jihozlangan alohida xonalarda",
+      "w": [
+        "bakteritsid lampalar bilan jihozlangan umumiy xonalarda",
+        "sovutish uskunalari bilan jihozlangan ochiq hududlarda",
+        "marmit bilan jihozlangan alohida xonalarda"
+      ],
+      "x": "«Kremli qandolat mahsulotlarini ishlab chiqarish bakteritsid lampalar bilan jihozlangan alohida xonalarda bajariladi.»"
+    },
+    {
+      "q": "Tayyor sho'rva va issiq taomlar marmitda necha soatdan ko'p turmasligi kerak?",
+      "c": "3 soatdan",
+      "w": [
+        "6 soatdan",
+        "24 soatdan",
+        "72 soatdan"
+      ],
+      "x": "«Tayyor sho'rvalar va issiq taomlar tayyorlangan paytdan boshlab 3 soatdan ko'p bo'lmagan muddatda marmit yoki issiq plitada turishi mumkin.»"
+    },
+    {
+      "q": "Fritürda yog'ning bir porsiyasi uzluksiz necha soatdan ortiq ishlatilmaydi?",
+      "c": "12 soatdan",
+      "w": [
+        "18 soatdan",
+        "36 soatdan",
+        "48 soatdan"
+      ],
+      "x": "«Fritürda 160 gradusda qovurishda yog'ning bir porsiyasi uzluksiz 12 soatdan ortiq ishlatilmaydi, qovurish boshlanganidan 6 soat o'tgach yog' sifati nazorat qilinadi.»"
+    },
+    {
+      "q": "Polga tushgan yoki ifloslangan mahsulot qanday yig'iladi?",
+      "c": "maxsus germetik belgili idishda alohida",
+      "w": [
+        "ochiq varaq yoki laganda bilan alohida",
+        "yorliqli yopiq idishlarda sovutgichda",
+        "bir martalik qo'lqopda tayyor taom ustida"
+      ],
+      "x": "«Polga tushgan yoki boshqa sabablarga ko'ra ifloslangan mahsulot maxsus germetik belgili idishda alohida yig'iladi.»"
+    }
+  ],
+  "005": [
+    {
+      "q": "Xavf deganda nima tushuniladi?",
+      "c": "biologik, kimyoviy va fizik omillarning iste'molchilar sog'lig'iga salbiy ta'sir ko'rsatish ehtimoli",
+      "w": [
+        "xom ashyo, suv va jihozlarning iste'molchilar sog'lig'iga salbiy ta'sir ko'rsatish ehtimoli",
+        "xodimlar, chiqindi va zararkunandalarning iste'molchilar sog'lig'iga salbiy ta'sir ko'rsatish ehtimoli",
+        "harorat, namlik va muddatning iste'molchilar sog'lig'iga salbiy ta'sir ko'rsatish ehtimoli"
+      ],
+      "x": "«Xavf deganda oziq-ovqat mahsulotida mavjud biologik, kimyoviy va fizik omillarning iste'molchilar hayoti va sog'lig'iga salbiy ta'sir ko'rsatish ehtimoli tushuniladi.»"
+    },
+    {
+      "q": "Ikki bo'limli vannaning birinchi bo'limida suv harorati qancha bo'lishi kerak?",
+      "c": "kamida 40 gradusli iliq suvda",
+      "w": [
+        "kamida 65 gradusli iliq suvda",
+        "kamida 160 gradusli iliq suvda",
+        "kamida 4 gradusli iliq suvda"
+      ],
+      "x": "«Qo'lda yuvishda ikki bo'limli vanna ishlatiladi: birinchisida kamida 40 gradusli iliq suvda yuvish vositasi bilan, ikkinchisida kamida 65 gradusli suvda chayish.»"
+    },
+    {
+      "q": "Surtmada ichak tayoqchalari guruhi bakteriyalarining aniqlanishi nimani bildiradi?",
+      "c": "sanitariya rejimining buzilishini",
+      "w": [
+        "mahsulot muddati o'tganini",
+        "xodim tibbiy ko'rikdan o'tmaganini",
+        "muddati o'tgan mahsulot qoldig'ini"
+      ],
+      "x": "«Surtmada ichak tayoqchalari guruhi bakteriyalarining aniqlanishi sanitariya rejimining buzilishini bildiradi.»"
+    },
+    {
+      "q": "Katta jihozdan surtma qancha yuzadan olinadi?",
+      "c": "100 kvadrat santimetr yuzadan",
+      "w": [
+        "25 kvadrat santimetr yuzadan",
+        "20 kvadrat santimetr yuzadan",
+        "200 kvadrat santimetr yuzadan"
+      ],
+      "x": "«Surtma katta jihozdan 100 kvadrat santimetr yuzadan olinadi, buning uchun 25 kvadrat santimetrli shablon to'rt marta qo'yiladi.»"
+    },
+    {
+      "q": "Surtma namunalari laboratoriyaga necha soat ichida yetkaziladi?",
+      "c": "ikki soat ichida",
+      "w": [
+        "uch soat ichida",
+        "to'rt soat ichida",
+        "bir soat ichida"
+      ],
+      "x": "«Namunalar sovutgichli idishda ikki soat ichida laboratoriyaga yetkaziladi.»"
+    },
+    {
+      "q": "Chiqindi maydonchasi turar joy va o'yin maydonchalaridan kamida qancha uzoqda joylashadi?",
+      "c": "kamida 20 metr uzoqda",
+      "w": [
+        "kamida 0,2 metr uzoqda",
+        "kamida 25 metr uzoqda",
+        "kamida 40 metr uzoqda"
+      ],
+      "x": "«Chiqindi maydonchasi turar joy va o'yin maydonchalaridan kamida 20 metr uzoqda joylashadi.»"
+    },
+    {
+      "q": "Ovqatdan zaharlanish holatida qaysi kunlardagi menyu-raskladkalar o'rganiladi?",
+      "c": "2-3 kun oldingi",
+      "w": [
+        "5-6 kun oldingi",
+        "1-2 kun oldingi",
+        "3-4 kun oldingi"
+      ],
+      "x": "«Ovqatdan zaharlanish holati bo'lsa, sanitariya-epidemiologiya tekshiruvi darhol o'tkaziladi, 2-3 kun oldingi menyu-raskladkalar o'rganiladi, boshqa korxonalardan olib kelingan mahsulot hujjatlari tekshiriladi, gumon qilingan mahsulot qoldig'i muomaladan olinadi va laboratoriyaga yuboriladi.»"
+    },
+    {
+      "q": "Ishlab chiqarish zonasida nima mumkin emas?",
+      "c": "zargarlik buyumlari taqish va chekish",
+      "w": [
+        "qo'llarni yuvish va dezinfeksiya qilish",
+        "sanitariya kiyimida ishlash",
+        "tibbiy ko'rikdan o'tish"
+      ],
+      "x": "«Zargarlik buyumlari, soat taqish, uzun yoki lakli tirnoq, chekish, ovqatlanish ishlab chiqarish zonasida mumkin emas.»"
+    },
+    {
+      "q": "Qaysi go'sht va tuxum umumiy ovqatlanish korxonasida qabul qilinmaydi?",
+      "c": "muzdan eritilib qayta muzlatilgan va uyda tayyorlangani",
+      "w": [
+        "veterinariya-sanitariya xulosasi bor va qadog'i butun bo'lgani",
+        "yaroqlilik muddati o'tmagan va sovitilgani",
+        "tibbiy xulosa olingan va yuvilgani"
+      ],
+      "x": "«Muzdan eritilib qayta muzlatilgan, muddati o'tgan, uyda tayyorlangan, veterinariya-sanitariya xulosasi bo'lmagan go'sht va tuxum qabul qilinmaydi.»"
+    },
+    {
+      "q": "Qizil toifada nima qilinadi?",
+      "c": "obyekt rahbariga nisbatan ma'muriy bayonnoma tuziladi",
+      "w": [
+        "obyekt rahbariga yashil toifa belgisi beriladi",
+        "obyekt rahbariga tibbiy xulosa beriladi",
+        "laboratoriya natijalari dalolatnomadan olib tashlanadi"
+      ],
+      "x": "«Qizil toifada kamchiliklarni tugatish bo'yicha takliflar beriladi va obyekt rahbariga nisbatan ma'muriy bayonnoma tuziladi.»"
+    }
+  ]
+}
