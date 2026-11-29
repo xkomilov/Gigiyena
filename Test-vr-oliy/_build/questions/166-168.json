@@ -1,0 +1,308 @@
+{
+ "166": [
+  {
+   "q": "Maktab yoshidagi bolalarda aqliy ish qobiliyatining bioritmologik optimumi qaysi soatlarga to'g'ri keladi?",
+   "c": "Soat 10–12 oralig'iga",
+   "w": [
+    "Soat 8–9 oralig'iga",
+    "Soat 14–16 oralig'iga",
+    "Soat 18–20 oralig'iga"
+   ],
+   "x": "«aqliy ish qobiliyatining bioritmologik optimumi soat 10–12 oralig'iga to'g'ri keladi»"
+  },
+  {
+   "q": "Eng katta o'quv yuklamasi haftaning qaysi kunlariga to'g'ri keladi?",
+   "c": "Seshanba va chorshanbaga",
+   "w": [
+    "Dushanba va juma kunlariga",
+    "Payshanba va shanba kunlariga",
+    "Dushanba va payshanba kunlariga"
+   ],
+   "x": "«eng katta hajm seshanba va (yoki) chorshanbaga to'g'ri keladi»"
+  },
+  {
+   "q": "Dushanba kuni nima uchun ish qobiliyati optimal darajaga yetmaydi?",
+   "c": "O'quvchilar o'quv faoliyatiga asta-sekin kiradi",
+   "w": [
+    "Charchoq to'planib bo'lgan bo'ladi",
+    "Nazorat ishlari ko'p bo'ladi",
+    "Dam olish kutilishi ijobiy ta'sir qiladi"
+   ],
+   "x": "«Dushanba kuni o'quvchilar o'quv faoliyatiga asta-sekin kiradi, shu sababli ish qobiliyati bu kuni optimal darajaga yetmaydi»"
+  },
+  {
+   "q": "Haftaning qaysi kunida charchoq eng yaqqol bo'ladi?",
+   "c": "Juma kuni",
+   "w": [
+    "Dushanba kuni",
+    "Seshanba kuni",
+    "Chorshanba kuni"
+   ],
+   "x": "«Juma kuni charchoq eng yaqqol bo'ladi»"
+  },
+  {
+   "q": "Jismoniy tarbiya darslarini qanday rejalashtirish tavsiya etiladi?",
+   "c": "Oxirgi darslar qatorida",
+   "w": [
+    "Birinchi darslar qatorida",
+    "Faqat yozma topshiriqdan oldin",
+    "Nazorat ishlaridan keyin"
+   ],
+   "x": "«Jismoniy tarbiya darslarini oxirgi darslar qatorida rejalashtirish tavsiya etiladi»"
+  },
+  {
+   "q": "1–4-sinflar uchun qiyinlik shkalasida matematika necha ball?",
+   "c": "8 ball",
+   "w": [
+    "7 ball",
+    "6 ball",
+    "3 ball"
+   ],
+   "x": "«1–4-sinflar uchun: matematika — 8 ball»"
+  },
+  {
+   "q": "1–4-sinflar uchun qiyinlik shkalasida jismoniy tarbiya necha ball?",
+   "c": "Jismoniy tarbiya — 1 ball",
+   "w": [
+    "Jismoniy tarbiya — 2 ball",
+    "Jismoniy tarbiya — 3 ball",
+    "Jismoniy tarbiya — 5 ball"
+   ],
+   "x": "«rasm va musiqa — 3; mehnat — 2; jismoniy tarbiya — 1»"
+  },
+  {
+   "q": "Boshlang'ich yoshda eng charchatuvchi fan qaysi?",
+   "c": "O'qish",
+   "w": [
+    "Rasm",
+    "Musiqa",
+    "Jismoniy tarbiya"
+   ],
+   "x": "«boshlang'ich yoshda eng charchatuvchi — o'qish»"
+  },
+  {
+   "q": "Fakultativ mashg'ulotlar majburiy darslar qaysi kunlarda qo'yiladi?",
+   "c": "Majburiy darslar eng kam bo'lgan kunlarga",
+   "w": [
+    "Majburiy darslar eng ko'p bo'lgan kunlarga",
+    "Seshanba va chorshanbaga",
+    "Birinchi darslar o'rtasiga"
+   ],
+   "x": "«fakultativ mashg'ulotlar majburiy darslar eng kam bo'lgan kunlarga qo'yiladi»"
+  },
+  {
+   "q": "Smenalar orasidagi tanaffus kamida qancha bo'ladi?",
+   "c": "Kamida 30 daqiqa",
+   "w": [
+    "Kamida 10 daqiqa",
+    "Kamida 45 daqiqa",
+    "Kamida 60 daqiqa"
+   ],
+   "x": "«Smenalar orasidagi tanaffus kamida 30 daqiqa»"
+  }
+ ],
+ "167": [
+  {
+   "q": "II tur muassasalar qaysi bolalar uchun?",
+   "c": "Zaif eshituvchi va keyin kar bo'lib qolgan bolalar",
+   "w": [
+    "Zaif ko'ruvchi va keyin ko'zi ojiz bo'lib qolgan bolalar",
+    "Og'ir nutq buzilishlari bor bolalar",
+    "Ruhiy rivojlanishi kechikkan bolalar"
+   ],
+   "x": "«II tur — zaif eshituvchi va keyin kar bo'lib qolgan bolalar uchun»"
+  },
+  {
+   "q": "I tur maktab-internatlar qaysi bolalar uchun?",
+   "c": "I tur — kar bolalar maktab-internatlari",
+   "w": [
+    "II tur — zaif eshituvchi bolalar uchun maktab-internatlar",
+    "III tur — ko'zi ojiz bolalar uchun maktab-internatlar",
+    "VI tur — tayanch-harakat apparati buzilgan bolalar maktablari"
+   ],
+   "x": "«I tur — kar (eshitmaydigan) bolalar uchun maktab-internatlar»"
+  },
+  {
+   "q": "III tur muassasalar qaysi bolalar uchun?",
+   "c": "III tur — ko'zi ojiz bolalar muassasalari",
+   "w": [
+    "I tur — kar bolalar muassasalari",
+    "IV tur — zaif ko'ruvchi bolalar muassasalari",
+    "V tur — og'ir nutq buzilishlari bor bolalar muassasalari"
+   ],
+   "x": "«III tur — ko'zi ojiz (ko'rmaydigan) bolalar uchun»"
+  },
+  {
+   "q": "VIII tur muassasalar qaysi bolalar uchun?",
+   "c": "VIII tur — aqli zaif bolalar maktablari",
+   "w": [
+    "VII tur — ruhiy rivojlanishi kechikkan bolalar maktab-internatlari",
+    "VI tur — tayanch-harakat apparati buzilgan bolalar maktablari",
+    "I tur — kar bolalar maktab-internatlari"
+   ],
+   "x": "«VIII tur — aqli zaif bolalar uchun maktablar va maktab-internatlar»"
+  },
+  {
+   "q": "Kar bolalar sinflarida yuqori sinflarda o'quvchilar soni nechtagacha?",
+   "c": "10 o'quvchigacha",
+   "w": [
+    "8 o'quvchigacha",
+    "12 o'quvchigacha",
+    "16 o'quvchigacha"
+   ],
+   "x": "«kar bolalar sinflarida boshlang'ich sinflarda 8, yuqori sinflarda 10 o'quvchigacha»"
+  },
+  {
+   "q": "Murakkab nuqsonli bolalar sinflarida boshlang'ich sinflarda o'quvchilar soni qancha?",
+   "c": "Murakkab nuqsonli bolalar uchun 6 va 8 o'quvchi",
+   "w": [
+    "Murakkab nuqsonli bolalar uchun 8 va 10 o'quvchi",
+    "Murakkab nuqsonli bolalar uchun 12 va 16 o'quvchi",
+    "Murakkab nuqsonli bolalar uchun 10 va 12 o'quvchi"
+   ],
+   "x": "«murakkab nuqsonli (ikki va undan ortiq nuqson) bolalar uchun 6 va 8»"
+  },
+  {
+   "q": "Maktab-internatning sig'imi qancha bo'ladi?",
+   "c": "72–120 o'rin",
+   "w": [
+    "20–30 o'rin",
+    "10–15 o'rin",
+    "30–72 o'rin"
+   ],
+   "x": "«Maktab-internatning sig'imi mahalliy sharoitga va loyihalash topshirig'iga qarab belgilanadi (72–120 o'rin)»"
+  },
+  {
+   "q": "O'quv xonalari maydoni aqli zaif va ruhiy rivojlanishi kechikkan bolalar uchun bitta o'quvchiga qancha?",
+   "c": "Xona maydoni 4 m²",
+   "w": [
+    "Xona maydoni 2,2 m²",
+    "Xona maydoni 3,5 m²",
+    "Xona maydoni 6 m²"
+   ],
+   "x": "«yakka mashg'ulotlar uchun bitta tarbiyalanuvchiga kamida 4 m² xona»"
+  },
+  {
+   "q": "Yakka mashg'ulotlar uchun bitta tarbiyalanuvchiga qancha xona ko'zda tutiladi?",
+   "c": "Kamida 4 m²",
+   "w": [
+    "Kamida 2,2 m²",
+    "Kamida 3,5 m²",
+    "Kamida 6 m²"
+   ],
+   "x": "«yakka mashg'ulotlar uchun bitta tarbiyalanuvchiga kamida 4 m² xona»"
+  },
+  {
+   "q": "Ixtisoslashtirilgan muassasalarda ovqatlantirish kuniga necha mahal bo'lishi kerak?",
+   "c": "4–5 mahal",
+   "w": [
+    "2 mahal",
+    "3 mahal",
+    "6 mahal"
+   ],
+   "x": "«ovqatlantirish kuniga 4–5 mahal bo'lishi kerak»"
+  }
+ ],
+ "168": [
+  {
+   "q": "Mehribonlik uyiga qaysi yoshdagi bolalar qabul qilinadi?",
+   "c": "3 yoshdan 16 yoshgacha",
+   "w": [
+    "7 yoshdan 11 yoshgacha",
+    "11 yoshdan 14 yoshgacha",
+    "0 yoshdan 3 yoshgacha"
+   ],
+   "x": "«Mehribonlik uyiga 3 yoshdan 16 yoshgacha (ba'zi hollarda 18 yoshgacha) yetim va ota-ona qaramog'isiz qolgan bolalar qabul qilinadi»"
+  },
+  {
+   "q": "Ijtimoiy yordamga muhtoj bolalar uchun maxsus muassasaga qaysi yoshdagi bolalar yo'naltiriladi?",
+   "c": "11 yoshdan 14 yoshgacha",
+   "w": [
+    "3 yoshdan 7 yoshgacha",
+    "7 yoshdan 11 yoshgacha",
+    "14 yoshdan 18 yoshgacha"
+   ],
+   "x": "«ijtimoiy yordam va reabilitatsiyaga muhtoj bolalar uchun maxsus ta'lim muassasasiga 11 yoshdan 14 yoshgacha bolalar yo'naltiriladi»"
+  },
+  {
+   "q": "Aralash yoshdagi maktabgacha guruhda bolalar soni qancha?",
+   "c": "10 nafar",
+   "w": [
+    "8 nafar",
+    "12 nafar",
+    "17 nafar"
+   ],
+   "x": "«aralash yoshdagi guruhda 10 nafar»"
+  },
+  {
+   "q": "Maktab guruhlarida 1–9-sinf o'quvchilari soni qancha?",
+   "c": "17 nafar",
+   "w": [
+    "8 nafar",
+    "10 nafar",
+    "12 nafar"
+   ],
+   "x": "«maktab guruhlarida 1–9-sinf o'quvchilari 17 nafar»"
+  },
+  {
+   "q": "Internat muassasasi magistral yo'llardan kamida qancha uzoqlikda joylashadi?",
+   "c": "Kamida 30 m",
+   "w": [
+    "Kamida 5 m",
+    "Kamida 50 m",
+    "Kamida 100 m"
+   ],
+   "x": "«magistral yo'llardan kamida 30 m uzoqlikda»"
+  },
+  {
+   "q": "Internat uchastkasining to'siq balandligi kamida qancha bo'lishi kerak?",
+   "c": "Kamida 1,6 m",
+   "w": [
+    "Kamida 5 m",
+    "Kamida 10 m",
+    "Kamida 3 m"
+   ],
+   "x": "«uchastka balandligi kamida 1,6 m bo'lgan to'siq bilan o'ralishi»"
+  },
+  {
+   "q": "Ko'kalamzorlashtirish maydoni kamida necha foiz bo'lishi kerak?",
+   "c": "Kamida 50 foiz",
+   "w": [
+    "Kamida 10 foiz",
+    "Kamida 25 foiz",
+    "Kamida 80 foiz"
+   ],
+   "x": "«ko'kalamzorlashtirish maydoni kamida 50 foiz»"
+  },
+  {
+   "q": "Kichik guruhlarda tungi uyqu kamida necha soat bo'lishi kerak?",
+   "c": "Kamida 12 soat",
+   "w": [
+    "Kamida 10 soat",
+    "Kamida 2 soat 30 daqiqa",
+    "Kamida 8 soat"
+   ],
+   "x": "«tungi uyqu kichik guruhlarda kamida 12 soat, qolganlarida 10 soat»"
+  },
+  {
+   "q": "Ovqat qabullari orasidagi tanaffus qancha soatdan oshmaydi?",
+   "c": "4 soatdan",
+   "w": [
+    "2 soatdan",
+    "6 soatdan",
+    "8 soatdan"
+   ],
+   "x": "«ovqat qabullari orasidagi tanaffus 4 soatdan oshmaydi»"
+  },
+  {
+   "q": "7–16 yoshdagi bolalar harakat faolligi kunlik vaqt byudjetining necha foizigacha bo'lishi kerak?",
+   "c": "40 foizigacha",
+   "w": [
+    "10 foizigacha",
+    "20 foizigacha",
+    "60 foizigacha"
+   ],
+   "x": "«harakat faolligi kunlik vaqt byudjetining 40 foizigacha bo'lishi kerak»"
+  }
+ ]
+}
