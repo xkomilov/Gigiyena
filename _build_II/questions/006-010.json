@@ -1,0 +1,512 @@
+{
+  "006": [
+    {
+      "q": "Bola tug'ilgandan keyin umurtqa pog'onasida nechta fiziologik egilma hosil bo'ladi?",
+      "c": "4 ta fiziologik egilma",
+      "w": [
+        "3 ta fiziologik egilma",
+        "2 ta fiziologik egilma",
+        "6 ta fiziologik egilma"
+      ],
+      "x": "«Bola tug'ilgandan keyin umurtqa pog'onasida 4 ta fiziologik egilma hosil bo'ladi»"
+    },
+    {
+      "q": "Birinchi fiziologik egilma qachon va qayerda hosil bo'ladi?",
+      "c": "bola boshini ko'tara boshlaganda bo'yin qismining oldinga egilishida",
+      "w": [
+        "bola o'tira boshlaganda ko'krak qismining orqaga egilishida",
+        "bola yura boshlaganda bel qismining oldinga egilishida",
+        "bola o'tira boshlaganda dumg'aza qismining orqaga egilishida"
+      ],
+      "x": "«Birinchisi bola 6–7 haftalik bo'lib, boshini ko'tara boshlaganda bo'yin qismining oldinga egilishida»"
+    },
+    {
+      "q": "Bel qismining oldinga egilishi qachon hosil bo'ladi?",
+      "c": "bola yura boshlaganda",
+      "w": [
+        "bola boshini ko'tara boshlaganda",
+        "bola 6 oylik bo'lib o'tira boshlaganda",
+        "bola 7–9 yashar bo'lganda"
+      ],
+      "x": "«to'rtinchisi bola yura boshlaganda bel qismining oldinga qarab egilishida hosil bo'ladi»"
+    },
+    {
+      "q": "Bolaning partada yoki stolda noto'g'ri o'tirishi umurtqa pog'onasida nimaga olib keladi?",
+      "c": "umurtqa pog'onasining yon tomoniga qarab egilishiga",
+      "w": [
+        "ko'krak qismining orqaga qarab jadal egilishiga",
+        "bel qismining oldinga qarab o'zgarishiga",
+        "dumg'aza qismidagi disklarning suyakka aylanishiga"
+      ],
+      "x": "«umurtqa pog'onasining yon tomoniga qarab egilishiga olib keladi»"
+    },
+    {
+      "q": "Kifoz nima?",
+      "c": "ko'krak qismidagi fiziologik egilmaning orqaga qarab jadal egilishi",
+      "w": [
+        "bel qismidagi fiziologik egilmaning oldinga qarab o'zgarishi",
+        "umurtqa pog'onasining yon tomoniga qarab egilishi",
+        "ko'kragi yassi yoki ichiga kirgan shakl"
+      ],
+      "x": "«kifoz (ko'krak qismidagi fiziologik egilmaning orqaga qarab jadal egilishi)»"
+    },
+    {
+      "q": "Dumg'aza umurtqalarining suyaklanishi qachon tugallanadi?",
+      "c": "30 yoshga borib",
+      "w": [
+        "20 yoshga borib",
+        "25 yoshga borib",
+        "22 yoshga borib"
+      ],
+      "x": "«dumg'aza umurtqalarining suyaklanishi 30 yoshga borib tugallanadi»"
+    },
+    {
+      "q": "Umurtqa pog'onasining qaysi qismi eng harakatchan?",
+      "c": "bo'yin qismi",
+      "w": [
+        "bel qismi",
+        "ko'krak qismi",
+        "dumg'aza qismi"
+      ],
+      "x": "«Umurtqa pog'onasining bo'yin qismi eng harakatchan, undan keyin bel qismi, ko'krak qismi esa eng kam harakatchan bo'ladi»"
+    },
+    {
+      "q": "Uzoq vaqt tik turish oqibatida nima yuz berishi mumkin?",
+      "c": "umurtqalar orasidagi disklar ezilib, bolaning bo'yi kelgusida 6 sm gacha pasayishi mumkin",
+      "w": [
+        "umurtqalar orasidagi disklar suyakka aylanib, bu qism harakatchanligini yo'qotadi",
+        "hayotning 6–7-yilida bo'yning o'sishi ancha ortib, yiliga 8–10 sm gacha bo'ladi",
+        "chanoq suyaklari 14–16 yoshda birlashib, muttasil chanoq hosil qiladi"
+      ],
+      "x": "«uzoq vaqt tik turish oqibatida umurtqalar orasidagi disklar ezilib, bolaning bo'yi kelgusida 6 sm gacha pasayishi mumkin»"
+    },
+    {
+      "q": "Maktabgacha tarbiya yoshidagi bola skeleti nimadan iborat bo'lgani uchun yomon sharoitlarda oson o'zgaradi?",
+      "c": "ko'p darajada tog'ay to'qimasidan iborat",
+      "w": [
+        "ko'p darajada suyak to'qimasidan iborat",
+        "ko'p darajada mustahkam boylam va paylardan iborat",
+        "ko'p darajada dumg'aza disklaridan iborat"
+      ],
+      "x": "«Maktabgacha tarbiya yoshidagi bolaning skeleti ko'p darajada tog'ay to'qimasidan iborat bo'ladi»"
+    },
+    {
+      "q": "Bolalar 4–5 yoshda o'sish o'rta hisobda yiliga necha sm bo'ladi?",
+      "c": "o'rta hisobda yiliga 4–6 sm",
+      "w": [
+        "o'rta hisobda yiliga 8–10 sm",
+        "o'rta hisobda yiliga 2–3 sm",
+        "o'rta hisobda yiliga 6–7 sm"
+      ],
+      "x": "«o'sish o'rta hisobda yiliga 4–6 sm bo'ladi»"
+    }
+  ],
+  "007": [
+    {
+      "q": "Muassasa uchastkasi chegarasidan yo'lgacha masofa kamida qancha bo'lishi kerak?",
+      "c": "kamida 25 m",
+      "w": [
+        "kamida 15 m",
+        "kamida 20 m",
+        "kamida 3 m"
+      ],
+      "x": "«Muassasa uchastkasi chegarasidan yo'lgacha masofa kamida 25 m bo'lishi kerak»"
+    },
+    {
+      "q": "Muassasalarni qurishda shaharlarda piyoda yetib borish radiusi qancha masofadan oshmasligi kerak?",
+      "c": "radiusi 300 m",
+      "w": [
+        "radiusi 500 m",
+        "radiusi 1 km",
+        "radiusi 25 m"
+      ],
+      "x": "«piyoda yetib borish radiusi shaharlarda 300 m dan, qishloq aholi punktlarida va kichik shaharlarda bir va ikki qavatli qurilishda 500 m dan oshmasligi kerak»"
+    },
+    {
+      "q": "Daraxtlar muassasa binosidan qancha masofaga ekiladi?",
+      "c": "kamida 15 m",
+      "w": [
+        "kamida 5 m",
+        "kamida 3 m",
+        "kamida 20 m"
+      ],
+      "x": "«Daraxtlar binodan kamida 15 m, butalar kamida 5 m masofaga ekiladi»"
+    },
+    {
+      "q": "Muassasa hududida yer sathida sun'iy yoritilganlik qancha bo'lishi kerak?",
+      "c": "kamida 10 lk",
+      "w": [
+        "kamida 3 lk",
+        "kamida 15 lk",
+        "kamida 50 lk"
+      ],
+      "x": "«yer sathida sun'iy yoritilganlik kamida 10 lk ni tashkil etishi kerak»"
+    },
+    {
+      "q": "Hududda qaysi funksional zonalar ajratiladi?",
+      "c": "ikkita: o'yin zonasi va xo'jalik zonasi",
+      "w": [
+        "ikkita: o'yin zonasi va chiqindi yig'ish zonasi",
+        "uchta: o'yin, xo'jalik va jismoniy tarbiya zonasi",
+        "ikkita: o'yin zonasi va sayr zonasi"
+      ],
+      "x": "«Hududda ikkita funksional zona ajratiladi: o'yin zonasi va xo'jalik zonasi»"
+    },
+    {
+      "q": "Guruh maydonchasi maktabgacha yoshdagi bitta bolaga kamida qancha hisobida ajratiladi?",
+      "c": "kamida 9,0 m²",
+      "w": [
+        "kamida 2 m²",
+        "kamida 3 m²",
+        "kamida 1,5 m²"
+      ],
+      "x": "«maktabgacha yoshdagi bitta bolaga kamida 9,0 m² hisobida ajratiladi»"
+    },
+    {
+      "q": "Guruh maydonchalarida insolyatsiya davomiyligi qanday bo'lishi kerak?",
+      "c": "maydonning kamida 50 foizi uchun kamida 3 soat",
+      "w": [
+        "maydonning kamida 10 foizi uchun kamida 1 soat",
+        "maydonning kamida 50 foizi uchun kamida 2 soat",
+        "maydonning kamida 15 foizi uchun kamida 5 soat"
+      ],
+      "x": "«maydonning kamida 50 foizi uchun insolyatsiya davomiyligi kamida 3 soat bo'lishi kerak»"
+    },
+    {
+      "q": "Soya soyaboni maydoni bitta bolaga kamida qancha hisobida quriladi?",
+      "c": "kamida 2 m² hisobida",
+      "w": [
+        "kamida 9,0 m² hisobida",
+        "kamida 1,5 m² hisobida",
+        "kamida 15 m² hisobida"
+      ],
+      "x": "«uning maydoni bitta bolaga kamida 2 m² hisobida, devor bilan uch tomondan o'ralgan»"
+    },
+    {
+      "q": "O'yin maydonchalaridagi qum qachon almashtiriladi?",
+      "c": "har yili bahorda to'liq almashtiriladi",
+      "w": [
+        "har kuni ertalab to'liq almashtiriladi",
+        "har yili faqat bir marta tozalanadi",
+        "bolalar kelishidan 1–2 soat oldin almashtiriladi"
+      ],
+      "x": "«O'yin maydonchalaridagi qum har yili bahorda to'liq almashtiriladi»"
+    },
+    {
+      "q": "Muassasa hududida chiqindi yig'ish maydonchasi qanday bo'ladi?",
+      "c": "binodan kamida 20 m masofada, qattiq qoplamali",
+      "w": [
+        "binodan kamida 3 m masofada, o'tli qoplamali",
+        "binodan kamida 15 m masofada, changsiz tuproqli",
+        "guruh maydonchasidan kamida 9,0 m masofada, qumli"
+      ],
+      "x": "«Chiqindi yig'ish maydonchasi binodan kamida 20 m masofada, qattiq qoplamali bo'lib»"
+    }
+  ],
+  "008": [
+    {
+      "q": "Kompyuter sinfida deyarli tinch havo uchun optimal harorat qancha?",
+      "c": "harorat 19–20 °C",
+      "w": [
+        "harorat 18–22 °C",
+        "harorat 17–20 °C",
+        "harorat 15–17 °C"
+      ],
+      "x": "«Deyarli tinch havo uchun optimal harorat 19–20 °C, ruxsat etilgan harorat 18–22 °C»"
+    },
+    {
+      "q": "Tabiiy yorug'lik koeffitsienti (TYoK) kamida qancha bo'lishi kerak?",
+      "c": "kamida 1,1 foiz",
+      "w": [
+        "kamida 1 foiz",
+        "kamida 0,5 foiz",
+        "kamida 10 foiz"
+      ],
+      "x": "«Tabiiy yorug'lik koeffitsienti (TYoK) kamida 1,1 foiz bo'lishi kerak»"
+    },
+    {
+      "q": "Tabiiy yorug'likning asosiy oqimi qaysi tomondan tushishi kerak?",
+      "c": "chap tomondan",
+      "w": [
+        "o'ng tomondan",
+        "old tomondan",
+        "o'ng va old tomondan"
+      ],
+      "x": "«Tabiiy yorug'likning asosiy oqimi chap tomondan tushishi kerak»"
+    },
+    {
+      "q": "O'quvchilarning ko'rish maydonidagi yorqinlik nisbati ish joyida qancha oralig'ida bo'lishi kerak?",
+      "c": "3:1 oralig'ida",
+      "w": [
+        "10:1 oralig'ida",
+        "0,5:1 oralig'ida",
+        "1:1 oralig'ida"
+      ],
+      "x": "«O'quvchilarning ko'rish maydonidagi yorqinlik nisbati ish joyida 3:1 oralig'ida»"
+    },
+    {
+      "q": "Kompyuter sinfi devorlari qanday ranglarda bo'yaladi?",
+      "c": "sovuq ranglarda",
+      "w": [
+        "to'q ranglarda",
+        "qora ranglarda",
+        "tabiiy yog'och ranglarda"
+      ],
+      "x": "«Devorlar sovuq ranglarda — och ko'k, och yashil, och kulrang ranglarda bo'yaladi»"
+    },
+    {
+      "q": "Lyuminestsent lampalar bilan yoritish tizimi loyihalanganda zaxira koeffitsienti nechaga teng olinadi?",
+      "c": "1,4 ga teng olinadi",
+      "w": [
+        "0,7 ga teng olinadi",
+        "1,1 ga teng olinadi",
+        "10 ga teng olinadi"
+      ],
+      "x": "«zaxira koeffitsienti 1,4 ga teng olinadi»"
+    },
+    {
+      "q": "Spektral tarkibi bo'yicha eng maqbul rang harorati qancha?",
+      "c": "3500–4200 K",
+      "w": [
+        "6000–6500 K",
+        "3500–6500 K",
+        "4200–6000 K"
+      ],
+      "x": "«spektral tarkibi bo'yicha eng maqbul rang harorati 3500–4200 K»"
+    },
+    {
+      "q": "Sinf doskasi (vertikal tekislik) uchun yoritilganlik kamida qancha bo'lishi kerak?",
+      "c": "yoritilganlik 500 lk",
+      "w": [
+        "yoritilganlik 400 lk",
+        "yoritilganlik 200–300 lk",
+        "yoritilganlik 10 lk"
+      ],
+      "x": "«sinf doskasi (vertikal tekislik) uchun 500 lk»"
+    },
+    {
+      "q": "Uskunalar ishlamayotganda kompyuter sinfidagi shovqin darajasi qancha dan oshmasligi kerak?",
+      "c": "shovqin 40 dBA dan oshmasligi kerak",
+      "w": [
+        "shovqin 35 dBA dan oshmasligi kerak",
+        "shovqin 50 dBA dan oshmasligi kerak",
+        "shovqin 15 dBA dan oshmasligi kerak"
+      ],
+      "x": "«Uskunalar ishlamayotganda kompyuter sinfidagi shovqin darajasi 40 dBA dan»"
+    },
+    {
+      "q": "Ta'lim muassasalari binolarida havoning nisbiy namligi qancha oralig'ida bo'lishi kerak?",
+      "c": "30–45 foiz oralig'ida",
+      "w": [
+        "62–55 foiz oralig'ida",
+        "39–31 foiz oralig'ida",
+        "30–55 foiz oralig'ida"
+      ],
+      "x": "«Ta'lim muassasalari binolarida havoning nisbiy namligi 30–45 foiz oralig'ida bo'lishi kerak»"
+    }
+  ],
+  "009": [
+    {
+      "q": "Hududni tozalash qachon o'tkaziladi?",
+      "c": "har kuni ertalab, bolalar kelishidan 1–2 soat oldin",
+      "w": [
+        "har yili bahorda, bolalar bo'lmaganda to'liq",
+        "kuniga kamida 2 marta, quruq va issiq havoda",
+        "har kuni kunduzgi uyqudan keyin, ifloslanishiga qarab"
+      ],
+      "x": "«Hududni tozalash har kuni ertalab, bolalar kelishidan 1–2 soat oldin va ifloslanishiga qarab o'tkaziladi»"
+    },
+    {
+      "q": "Qishda birinchi qavatdagi guruh xonalarida pol harorati kamida qancha bo'lishi kerak?",
+      "c": "pol harorati kamida 22 °C",
+      "w": [
+        "pol harorati kamida 24 °C",
+        "pol harorati kamida 15 °C",
+        "pol harorati kamida 10 °C"
+      ],
+      "x": "«Qishda birinchi qavatdagi guruh xonalarida pol harorati kamida 22 °C»"
+    },
+    {
+      "q": "Bolalar bo'lgan xonalarda havoning nisbiy namligi qancha bo'lishi kerak?",
+      "c": "nisbiy namlik 40–60 foiz oralig'ida",
+      "w": [
+        "nisbiy namlik 70 foizdan oshmasligi",
+        "nisbiy namlik 22–24 foiz oralig'ida",
+        "nisbiy namlik 22 foizdan oshmasligi"
+      ],
+      "x": "«Bolalar bo'lgan xonalarda havoning nisbiy namligi 40–60 foiz oralig'ida»"
+    },
+    {
+      "q": "Teshib o'tuvchi shamollatish qanchalik tez-tez o'tkaziladi?",
+      "c": "har 1,5 soatda kamida 10 daqiqa",
+      "w": [
+        "har 2 soatda kamida 30 daqiqa",
+        "har 3 soatda kamida 20 daqiqa",
+        "har 10 daqiqada kamida 1,5 soat"
+      ],
+      "x": "«Teshib o'tuvchi shamollatish har 1,5 soatda kamida 10 daqiqa o'tkaziladi»"
+    },
+    {
+      "q": "Shamollatish qachon tugallanadi?",
+      "c": "bolalar sayr yoki mashg'ulotdan qaytishidan 30 daqiqa oldin",
+      "w": [
+        "bolalar sayrga chiqishidan 1–2 soat oldin",
+        "darslar boshlanishidan oldin va har akademik soatdan keyin",
+        "bolalar kelishidan 1–2 soat oldin"
+      ],
+      "x": "«bolalar sayr yoki mashg'ulotdan qaytishidan 30 daqiqa oldin tugallanadi»"
+    },
+    {
+      "q": "Yotoq xonalaridagi pardalar qachon yopiladi?",
+      "c": "faqat bolalar uyqusi vaqtida yopiladi",
+      "w": [
+        "kun davomida doimo yopiladi",
+        "bolalar kelishidan oldin yopiladi",
+        "lampalar almashtirilganda yopiladi"
+      ],
+      "x": "«Yotoq xonalaridagi pardalar faqat bolalar uyqusi vaqtida yopiladi, boshqa vaqtda insolyatsiyani ta'minlash uchun ochiladi»"
+    },
+    {
+      "q": "Kasallikdan keyin yoki 3 kundan ortiq qatnashmagan bolalar qaysi hujjat asosida qabul qilinadi?",
+      "c": "tuman shifokori (pediatr) ma'lumotnomasi",
+      "w": [
+        "tarbiyachining ota-onalardan so'rovi",
+        "tibbiyot xodimining filtr daftari",
+        "poliklinika bilan tuzilgan shartnoma"
+      ],
+      "x": "«faqat tuman shifokori (pediatr) ma'lumotnomasi bilan qabul qilinadi»"
+    },
+    {
+      "q": "3–7 yoshli bolalarning uzluksiz uyg'oq bo'lish davomiyligi qancha dan oshmasligi kerak?",
+      "c": "5,5–6 soatdan oshmasligi kerak",
+      "w": [
+        "4–4,5 soatdan oshmasligi kerak",
+        "12–12,5 soatdan oshmasligi kerak",
+        "2–2,5 soatdan oshmasligi kerak"
+      ],
+      "x": "«3–7 yoshli bolalarning uzluksiz uyg'oq bo'lish davomiyligi 5,5–6 soatdan oshmasligi kerak»"
+    },
+    {
+      "q": "Maktabgacha yoshdagi bolalar kunlik uyqusining umumiy davomiyligi qancha?",
+      "c": "12–12,5 soat",
+      "w": [
+        "5,5–6 soat",
+        "4–4,5 soat",
+        "2–2,5 soat"
+      ],
+      "x": "«Maktabgacha yoshdagi bolalar kunlik uyqusining umumiy davomiyligi 12–12,5 soat»"
+    },
+    {
+      "q": "Kompyuter bilan mashg'ulotda 6–7 yoshli bolalar uchun uzluksiz ish qancha dan oshmaydi?",
+      "c": "15 daqiqadan oshmaydi",
+      "w": [
+        "10 daqiqadan oshmaydi",
+        "25 daqiqadan oshmaydi",
+        "30 daqiqadan oshmaydi"
+      ],
+      "x": "«uzluksiz ish 5 yoshda 10 daqiqadan, 6–7 yoshda 15 daqiqadan oshmaydi»"
+    }
+  ],
+  "010": [
+    {
+      "q": "Izolyator zonasi hududning qolgan qismidan nima yordamida ajratiladi?",
+      "c": "yashil daraxtlar",
+      "w": [
+        "metall to'r",
+        "sanitariya uzellari",
+        "yotoq korpuslari"
+      ],
+      "x": "«Izolyator zonasi hududning qolgan qismidan yashil daraxtlar bilan ajratiladi»"
+    },
+    {
+      "q": "Sanatoriy uchastkasining maydoni bitta o'ringa kamida qancha bo'lishi kerak?",
+      "c": "kamida 200 m²",
+      "w": [
+        "kamida 5 m²",
+        "kamida 9 m²",
+        "kamida 22 m²"
+      ],
+      "x": "«bitta o'ringa kamida 200 m² ni tashkil etadi»"
+    },
+    {
+      "q": "Karantin bo'limi sanatoriy umumiy sig'imining kamida qancha qismi hisobida bo'ladi?",
+      "c": "kamida 8 foizi",
+      "w": [
+        "kamida 5 foizi",
+        "kamida 25 foizi",
+        "kamida 3 foizi"
+      ],
+      "x": "«karantin bo'limi sanatoriy umumiy sig'imining kamida 8 foizi hisobida bo'lib»"
+    },
+    {
+      "q": "Karantin bo'limi qanday palatalardan iborat bo'ladi?",
+      "c": "maydoni kamida 9 m² bo'lgan boksli palatalardan",
+      "w": [
+        "maydoni kamida 22 m² bo'lgan gips-bog'lov xonalaridan",
+        "maydoni kamida 6 m² bo'lgan sanitariya xonalaridan",
+        "maydoni 5 m² hisobidagi o'yin maydonchalaridan"
+      ],
+      "x": "«har birining maydoni kamida 9 m² bo'lgan boksli palatalardan iborat bo'ladi»"
+    },
+    {
+      "q": "Sanatoriyning eng maqbul sig'imi qancha?",
+      "c": "250 o'rin",
+      "w": [
+        "500 o'rin",
+        "200 o'rin",
+        "25 o'rin"
+      ],
+      "x": "«Eng maqbul sig'im 250 o'rin, eng ko'pi 500 o'rin»"
+    },
+    {
+      "q": "Izolyator sanatoriy sig'imining qancha qismi hisobida loyihalanadi?",
+      "c": "sanatoriy sig'imining 5 foizi hisobida",
+      "w": [
+        "izolyator sig'imining 25–30 foizi hisobida",
+        "sanatoriy umumiy sig'imining 8 foizi hisobida",
+        "sanatoriy sig'imining 22 foizi hisobida"
+      ],
+      "x": "«Izolyator sanatoriy sig'imining 5 foizi hisobida loyihalanadi»"
+    },
+    {
+      "q": "Izolyatordagi boksli o'rinlar soni qancha bo'lishi kerak?",
+      "c": "izolyator sig'imining 25–30 foizini",
+      "w": [
+        "sanatoriy sig'imining 5 foizini",
+        "sanatoriy umumiy sig'imining 8 foizini",
+        "izolyator sig'imining 50 foizini"
+      ],
+      "x": "«Izolyatordagi boksli o'rinlar soni izolyator sig'imining 25–30 foizini tashkil etishi kerak»"
+    },
+    {
+      "q": "Rakovinalarga beriladigan suvning chiqishdagi harorati qancha dan yuqori bo'lmasligi kerak?",
+      "c": "chiqishda harorati 37 °C dan yuqori bo'lmaydi",
+      "w": [
+        "chiqishda harorati 35 °C dan yuqori bo'lmaydi",
+        "chiqishda harorati 25 °C dan yuqori bo'lmaydi",
+        "chiqishda harorati 18 °C dan yuqori bo'lmaydi"
+      ],
+      "x": "«Suv rakovinalarga aralashtirgich orqali beriladi va chiqishda harorati 37 °C dan yuqori bo'lmaydi»"
+    },
+    {
+      "q": "O'quv va yotoq xonalarida sovuq davrda havo harakati tezligi qancha bo'lishi kerak?",
+      "c": "havo harakati tezligi 0,07–0,1 m/s",
+      "w": [
+        "havo harakati tezligi 0,1–0,2 m/s",
+        "havo harakati tezligi 0,07–0,2 m/s",
+        "havo harakati tezligi 30–60 m/s"
+      ],
+      "x": "«havo harakati tezligi sovuq davrda 0,07–0,1 m/s»"
+    },
+    {
+      "q": "Yotoqxonalar qanchalik tez-tez tozalanadi?",
+      "c": "kuniga 2 marta tungi va kunduzgi uyqudan keyin",
+      "w": [
+        "kuniga 1 marta bolalar chiqishidan 1–2 soat oldin",
+        "kuniga 2 marta yotib davolanuvchilar palatalarida",
+        "kuniga 2 marta hududni sug'orish orqali"
+      ],
+      "x": "«yotoqxonalar kuniga 2 marta (tungi va kunduzgi uyqudan keyin, bolalar bo'lmaganda) tozalanadi»"
+    }
+  ]
+}

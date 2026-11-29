@@ -1,0 +1,512 @@
+{
+  "036": [
+    {
+      "q": "Mahsulotlarning suvli ekstraktining pH o'zgarishi qancha qiymatdan oshmasligi kerak?",
+      "c": "±1,0 dan oshmasligi",
+      "w": [
+        "±0,15 dan oshmasligi",
+        "±0,3 dan oshmasligi",
+        "±10 dan oshmasligi"
+      ],
+      "x": "«Mahsulotlarning suvli ekstraktining pH o'zgarishi ±1,0 dan oshmasligi»"
+    },
+    {
+      "q": "3-qavatdagi kiyimlarda zararli moddalar qaysi muhitda aniqlanadi?",
+      "c": "Havo muhitida",
+      "w": [
+        "Suv muhitida",
+        "Suv va havo muhitlarida",
+        "Suvli ekstrakt muhitida"
+      ],
+      "x": "«Zararli moddalar 1- va 2-qavatdagi kiyimlarda suv muhitida, 3-qavatdagi kiyimlarda havo muhitida aniqlanadi»"
+    },
+    {
+      "q": "Charmning bo'yog'i nam ishqalanishga kamida necha ball chidamli bo'lishi kerak?",
+      "c": "Kamida 3 ball",
+      "w": [
+        "Kamida 4 ball",
+        "Kamida 15 ball",
+        "Kamida 10 ball"
+      ],
+      "x": "«charmning bo'yog'i quruq ishqalanishga kamida 4 ball, nam ishqalanishga kamida 3 ball chidamli bo'lishi»"
+    },
+    {
+      "q": "Kimyoviy gazlamalardan tikilgan kiyimda elektr zaryadlari nima sababdan to'planadi?",
+      "c": "Namlikni past darajada singdirishi tufayli",
+      "w": [
+        "Havoni yaxshi o'tkazishi tufayli",
+        "Quyosh nurini qaytarishi tufayli",
+        "Namni sekin bug'lantirishi tufayli"
+      ],
+      "x": "«Kimyoviy gazlamalar (viskozlardan tashqari) namlikni past darajada singdirgani uchun kiyimda elektr zaryadlari to'planadi»"
+    },
+    {
+      "q": "Statik zaryadning qaysi qiymati chegara kattalik deb qabul qilingan?",
+      "c": "0,3 kV/sm² qiymati",
+      "w": [
+        "0,15 kV/sm² qiymati",
+        "15 kV/m qiymati",
+        "0,3 kV/m qiymati"
+      ],
+      "x": "«statik zaryadning 0,15 kV/sm² qiymati chegara oldi, 0,3 kV/sm² qiymati chegara kattalik deb qabul qilingan»"
+    },
+    {
+      "q": "Matoning havo o'tkazuvchanligi qancha yuqori bo'lsa, uning issiqlik saqlash xususiyati qanday bo'ladi?",
+      "c": "Shuncha past bo'ladi",
+      "w": [
+        "Shuncha yuqori bo'ladi",
+        "Mato qalinligiga bog'liq bo'ladi",
+        "Tolasining yo'g'on-ingichkaligiga teng bo'ladi"
+      ],
+      "x": "«Matoning havo o'tkazuvchanligi qancha yuqori bo'lsa, uning issiqlik saqlash xususiyati shuncha past bo'ladi»"
+    },
+    {
+      "q": "Jundan to'qilgan kiyimlar paxta tolasidan to'qilganlarga nisbatan namni qanday bug'lantiradi?",
+      "c": "Sekin bug'lantiradi",
+      "w": [
+        "Yupqa va silliq matolar kabi bug'lantiradi",
+        "Bir xil tezlikda bug'lantiradi",
+        "Organizm haroratini bir me'yorda saqlamaydi"
+      ],
+      "x": "«jundan to'qilgan kiyimlar esa paxta tolasidan to'qilganlarga nisbatan namni sekin bug'lantiradi va organizm haroratini bir me'yorda saqlaydi»"
+    },
+    {
+      "q": "Sun'iy tolalar o'tgan asrda birinchi marta nimadan olingan?",
+      "c": "Yog'och sellyulozasidan",
+      "w": [
+        "Neft va toshko'mir qatronidan",
+        "Etanol va benzoldan",
+        "Paxta va zig'ir tolasidan"
+      ],
+      "x": "«Sun'iy tolalar o'tgan asrda birinchi marta yog'och sellyulozasidan olingan»"
+    },
+    {
+      "q": "Lavsan jun tolasiga nisbatan qanday xususiyatga ega?",
+      "c": "Jun tolasidan uch barobar mustahkam",
+      "w": [
+        "Jun tolasidan uch barobar yupqa",
+        "Jun tolasiga qaraganda quyosh nuriga chidamsiz",
+        "Jun tolasiga qaraganda namni ko'p tutadi"
+      ],
+      "x": "«jun tolasidan uch barobar mustahkam, issiqqa, kimyoviy ta'sirlarga va quyosh nuriga chidamli»"
+    },
+    {
+      "q": "Kapronning gigiyenik xususiyati qanday?",
+      "c": "Nam shimmaydi, issiqlikni ko'p o'tkazadi",
+      "w": [
+        "Namni yaxshi shimadi va sekin quriydi",
+        "Elektrostatik zaryadlarni kam tutadi",
+        "Quyosh nuriga chidamli va issiqlikni kam o'tkazadi"
+      ],
+      "x": "«Kapron nam shimmaydi, issiqlikni ko'p o'tkazadi va quyosh nuriga chidamsiz»"
+    }
+  ],
+  "037": [
+    {
+      "q": "Gazlamaning gigroskopikligi deb nimaga aytiladi?",
+      "c": "Havo tarkibidagi suv bug'larini o'ziga adsorbsiyalash xususiyatiga",
+      "w": [
+        "Gazlamaning namni o'tkazib yuborish xususiyatiga",
+        "Gazlama g'ovaklaridagi suvni o'zida ushlab turish xususiyatiga",
+        "Suvning yuqoriga shimilish balandligiga"
+      ],
+      "x": "«Gazlamaning gigroskopikligi deb uning havo tarkibidagi suv bug'larini o'ziga adsorbsiyalash xususiyatiga aytiladi»"
+    },
+    {
+      "q": "Gigroskopik xususiyat ichki va ustki kiyimlar uchun qanday hisoblanadi?",
+      "c": "Ichki kiyimlar uchun ijobiy, ustki kiyimlar uchun salbiy",
+      "w": [
+        "Ichki kiyimlar uchun salbiy, ustki kiyimlar uchun ijobiy",
+        "Ikkala kiyim uchun ham ijobiy",
+        "Ikkala kiyim uchun ham salbiy"
+      ],
+      "x": "«Bu xususiyat ichki kiyimlar uchun ijobiy, ustki kiyimlar uchun esa salbiy hisoblanadi»"
+    },
+    {
+      "q": "1 g ter bug'langanda organizm qancha issiqlik sarflaydi?",
+      "c": "0,6 kkal issiqlik sarflaydi",
+      "w": [
+        "0,3 kkal issiqlik sarflaydi",
+        "0,15 kkal issiqlik sarflaydi",
+        "1 kkal issiqlik sarflaydi"
+      ],
+      "x": "«1 g ter bug'langanda organizm 0,6 kkal issiqlik sarflaydi»"
+    },
+    {
+      "q": "Junli matoda gigroskopiklik qancha foizni tashkil etadi?",
+      "c": "25–30 foiz",
+      "w": [
+        "11–14 foiz",
+        "17–20 foiz",
+        "20–25 foiz"
+      ],
+      "x": "«Yupqa paxta tolali gazlamada gigroskopiklik 11–14 foiz, qalin paxta tolali gazlamada 17–20 foiz, ipak tolali gazlamada 18–20 foiz, junli matoda 25–30 foiz, tabiiy mo'ynada 20–25 foiz»"
+    },
+    {
+      "q": "Maksimal gigroskopiklikni aniqlashda quritilgan namunalar qayerga joylashtiriladi?",
+      "c": "100 foiz namlikli eksikator havosiga",
+      "w": [
+        "Quritish shkafiga",
+        "Distillangan suvli Petri kosachasiga",
+        "Soda qo'shilgan issiq suvga"
+      ],
+      "x": "«So'ngra namunalar 100 foiz namlikli eksikator havosiga joylashtiriladi»"
+    },
+    {
+      "q": "Gigroskopiklik formulasida M_quruq nimani bildiradi?",
+      "c": "Namunaning doimiy og'irligi",
+      "w": [
+        "100 foiz namlik sharoitidagi namunaning og'irligi",
+        "Namunaning quritilgan yuzasi",
+        "Gazlamaning o'rtacha zichligi"
+      ],
+      "x": "«bunda M_quruq — namunaning doimiy og'irligi, M_nam — 100 foiz namlik sharoitidagi namunaning og'irligi»"
+    },
+    {
+      "q": "Suv ushlash xususiyatini aniqlashda namuna distillangan suvli Petri kosachasiga necha soatga solinadi?",
+      "c": "2 soatga",
+      "w": [
+        "1 soatga",
+        "24 soatga",
+        "3 soatga"
+      ],
+      "x": "«2 soatga distillangan suvli Petri kosachasiga solinadi»"
+    },
+    {
+      "q": "Kapillyarlilik qanday aniqlanadi?",
+      "c": "Suvning yuqoriga shimilish balandligi (mm) o'lchanishi",
+      "w": [
+        "Namunaning doimiy og'irligi aniqlanishi",
+        "Gazlamaning havo o'tkazish vaqti o'lchanishi",
+        "Namunaning quritilgan og'irligi tortilishi"
+      ],
+      "x": "«1 soatdan keyin suvning yuqoriga shimilish balandligi (mm) o'lchanishi bilan aniqlanadi»"
+    },
+    {
+      "q": "Kiyim massasi tana massasining necha foizidan ortmasligi kerak?",
+      "c": "10 foizidan ortmasligi",
+      "w": [
+        "50 foizidan ortmasligi",
+        "70 foizidan ortmasligi",
+        "100 foizidan ortmasligi"
+      ],
+      "x": "«massasi katta bo'lmasligi (tana massasining 10 foizidan ortmasligi)»"
+    },
+    {
+      "q": "Havo harorati +35–36 °C ga yetganda issiqlik qanday yo'l orqali chiqadi?",
+      "c": "Faqat terning bug'lanishi orqali",
+      "w": [
+        "Konveksiya yo'li orqali",
+        "Kiyim qavatlari orasidagi havo orqali",
+        "Gigroskopik ich kiyim orqali"
+      ],
+      "x": "«konveksiya yo'li bilan issiqlik chiqishi to'xtaydi va issiqlik faqat terning bug'lanishi orqali chiqadi»"
+    }
+  ],
+  "038": [
+    {
+      "q": "Matoning havo o'tkazuvchanligi nima?",
+      "c": "Gazlama g'ovaklari orqali havoni o'tkazish xususiyati",
+      "w": [
+        "Gazlama g'ovaklari orqali namni bug'lantirish xususiyati",
+        "Gazlamaning ter bug'lanishini boshqarish xususiyati",
+        "Gazlama orqali issiqlikni o'tkazish xususiyati"
+      ],
+      "x": "«Havo o'tkazuvchanlik — gazlama g'ovaklari orqali havoni o'tkazish xususiyati.»"
+    },
+    {
+      "q": "1-qavat kiyimlarida 1 yoshgacha bolalar uchun havo o'tkazuvchanligi eng kamida qancha bo'lishi kerak?",
+      "c": "Kamida 150 dm³/m²·s",
+      "w": [
+        "Kamida 100 dm³/m²·s",
+        "Kamida 70 dm³/m²·s",
+        "Kamida 10 dm³/m²·s"
+      ],
+      "x": "«Bolalar kiyimining havo o'tkazuvchanligi dm³/m²·s hisobida kamida quyidagicha bo'lishi kerak: 1-qavat kiyimlarida (ich kiyim, yotoq choyshablari, yozgi bosh kiyimlar, to'qimachilik va trikotaj kiyimlar) 1 yoshgacha va 1–3 yoshda 150, 3–7 yoshda 100»"
+    },
+    {
+      "q": "Go'daklar kiyimining 3-qavatiga kiruvchi kiyim-kechaklar havo o'tkazuvchanligi qanday bo'lgan materiallardan tayyorlanishi kerak?",
+      "c": "10 dm³/m²·s dan past",
+      "w": [
+        "70 dm³/m²·s dan past",
+        "100 dm³/m²·s dan past",
+        "150 dm³/m²·s dan past"
+      ],
+      "x": "«havo o'tkazuvchanligi 10 dm³/m²·s dan past bo'lgan materiallardan tayyorlanishi»"
+    },
+    {
+      "q": "Yupqa paxta tolali gazlamada g'ovaklilik qancha bo'ladi?",
+      "c": "45 foizdan kam",
+      "w": [
+        "50–70 foiz",
+        "78–92 foizgacha",
+        "94–96 foizgacha"
+      ],
+      "x": "«Yupqa paxta tolali gazlamada g'ovaklilik 45 foizdan kam, qalin paxtada 50–70 foiz, junli matoda 78–92 foizgacha, tabiiy mo'ynada 94–96 foizgacha bo'ladi»"
+    },
+    {
+      "q": "Qaysi gazlama uchun 1 l havo o'tishiga ketgan vaqt 0,3–0,5 s ni tashkil etadi?",
+      "c": "Yupqa paxta tolali gazlama",
+      "w": [
+        "Qalin paxta tolali gazlama",
+        "Ipakdan to'qilgan gazlama",
+        "Junli mato"
+      ],
+      "x": "«yupqa paxta tolali gazlamada havo o'tkazish 0,3–0,5 s, qalin paxtada 40–70 s, ipakda 0,2–0,3 s, junli matoda 3–18 s»"
+    },
+    {
+      "q": "Normal sharoitda terdan bug'lanish issiqlik chiqarishning necha foizini tashkil etadi?",
+      "c": "10 foizini",
+      "w": [
+        "6 foizini",
+        "11 foizini",
+        "50 foizini"
+      ],
+      "x": "«Normal sharoitda terdan bug'lanish issiqlik chiqarishning 10 foizini tashkil etadi»"
+    },
+    {
+      "q": "Juda og'ir ish va yuqori haroratda ter ajralishi sutkada qancha litrga yetadi?",
+      "c": "6–10 litrga yetadi",
+      "w": [
+        "9–11 litrga yetadi",
+        "3–18 litrga yetadi",
+        "50–70 litrga yetadi"
+      ],
+      "x": "«juda og'ir ish va yuqori haroratda ter ajralishi sutkada 6–10 litrga yetadi»"
+    },
+    {
+      "q": "Nima sababdan choyshab va yostiq jildlarini kraxmallash tavsiya etilmaydi?",
+      "c": "Ohorlangan matolar havoni kam o'tkazadi",
+      "w": [
+        "Ohorlangan matolar issiqlikni kam o'tkazadi",
+        "Ohorlangan matolar bug'lanishga yordam beradi",
+        "Ohorlangan matolar namni yaxshi shimadi"
+      ],
+      "x": "«Ohorlangan (kraxmallangan) matolar havoni kam o'tkazadi va namlikni yaxshi shimmaydi»"
+    },
+    {
+      "q": "Ich kiyimda 6 kundan keyin necha foiz kir yig'iladi?",
+      "c": "4–5 foiz",
+      "w": [
+        "11 foiz",
+        "9–11 foiz",
+        "45 foiz"
+      ],
+      "x": "«Ich kiyimda 6 kundan keyin 4–5 foiz, 10 kunda esa 11 foizgacha kir yig'iladi»"
+    },
+    {
+      "q": "Havo o'tkazuvchanlik koeffitsienti formulasida R nimani bildiradi?",
+      "c": "Gazlama qalinligi (mm)",
+      "w": [
+        "Namuna yuzasi (sm²)",
+        "O'tkazilgan havo hajmi (sm³)",
+        "Havoning gazlamadan o'tish vaqti"
+      ],
+      "x": "«t — havoning gazlamadan o'tish vaqti, S — namuna yuzasi (sm²), V — o'tkazilgan havo hajmi (sm³), R — gazlama qalinligi (mm)»"
+    }
+  ],
+  "039": [
+    {
+      "q": "Tayyor ovqat mahsulotlarining kaloriyaliligi laboratoriya usulida qachon tekshiriladi?",
+      "c": "Ovqatdan zaharlanishga shubha tug'ilganda",
+      "w": [
+        "Har kuni kundalik nazorat usulida",
+        "Haftasiga bir marta tayyorlangan taomlardan",
+        "Taomnoma tuzilganda hisob ±10 foizga farq qilganda"
+      ],
+      "x": "«u ovqatdan zaharlanishga shubha tug'ilganda, sifatsiz ovqatlantirish natijasida tana vazni kamayganda, ovqatda begona ta'm yoki hid, begona aralashmalar aniqlanganda»"
+    },
+    {
+      "q": "Kunlik sinamada birinchi taom, garnirlar va uchinchi taomlar qancha miqdorda olinadi?",
+      "c": "Kamida 100 g miqdorda",
+      "w": [
+        "Kamida 200 g miqdorda",
+        "Kamida 50 g miqdorda",
+        "Kamida 300 g miqdorda"
+      ],
+      "x": "«birinchi taom, garnirlar va uchinchi taomlar kamida 100 g miqdorda»"
+    },
+    {
+      "q": "Noxush epidemik vaziyatlarda olingan sinamalar qopqoqli idishlarda necha soat davomida +2...+6 °C haroratda saqlanadi?",
+      "c": "24 soat davomida",
+      "w": [
+        "48 soat davomida",
+        "12 soat davomida",
+        "6 soat davomida"
+      ],
+      "x": "«qopqoqli idishlarda (garnir va salatlar alohida) 24 soat davomida +2...+6 °C haroratda saqlanadi»"
+    },
+    {
+      "q": "Bakteriologik tekshiruvlar uchun namunalar og'zi keng shisha idishlarga qancha hajmda olinadi?",
+      "c": "Idishlarga 200–300 ml hajmda",
+      "w": [
+        "Namunadan 10 g hajmda",
+        "Qopqoqli idishda 50 ml hajmda",
+        "Idishda 100 g hajmda"
+      ],
+      "x": "«Bakteriologik tekshiruvlar uchun namunalar og'zi keng shisha idishlarga 200–300 ml hajmda olinib»"
+    },
+    {
+      "q": "Qaysi mahsulotlar namunalari bakteriologik tekshiruvga yuborilmaydi?",
+      "c": "Mikroblar o'sishiga qulay sharoit bo'lmagan mahsulotlar",
+      "w": [
+        "Sabzavotli ovqatlar, uchinchi taom va mevalar",
+        "Porsiyali taomlar to'liq hajmda olingan namunalar",
+        "Salatlar va birinchi taomlar namunalari"
+      ],
+      "x": "«mikroblar o'sishiga qulay sharoit bo'lmagan mahsulotlar (tuz, shakar va boshqalar) namunalari bakteriologik tekshiruvga yuborilmaydi»"
+    },
+    {
+      "q": "Tayyor ovqatlarning C vitamini miqdori qanchalik tez-tez tekshiriladi?",
+      "c": "Oyda bir marta",
+      "w": [
+        "Haftasiga bir marta",
+        "Kuniga bir marta",
+        "Har 24 soatda bir marta"
+      ],
+      "x": "«Oyda bir marta tayyor ovqatlarning C vitamini miqdori tekshiriladi»"
+    },
+    {
+      "q": "C vitamini miqdorini aniqlashda ezilgan 10 g namunaga nima qo'shiladi?",
+      "c": "50 ml xlorid kislotaning 2 foizli eritmasi",
+      "w": [
+        "15 ml distillangan suv",
+        "Tilmans bo'yog'ining 0,001 n eritmasi",
+        "Sirka kislotasi bilan nordonlashtirilgan suv"
+      ],
+      "x": "«50 ml xlorid kislotaning 2 foizli eritmasi qo'shiladi»"
+    },
+    {
+      "q": "Ovqatni C vitamini bilan boyitishda 1 kishiga qancha askorbin kislotasi hisoblanadi?",
+      "c": "50 mg hisobidan",
+      "w": [
+        "30–50 g hisobidan",
+        "70 mg hisobidan",
+        "140 ml hisobidan"
+      ],
+      "x": "«(1 kishiga 50 mg hisobidan)»"
+    },
+    {
+      "q": "Askorbin kislotasi eritmasi ovqatga qachon va qaysi taomga qo'shiladi?",
+      "c": "Tarqatishdan 20–30 daqiqa oldin uchinchi taomga",
+      "w": [
+        "Tarqatishdan 1–2 soat oldin birinchi taomga",
+        "Tarqatishdan 10 daqiqa keyin uchinchi taomga",
+        "Tayyorlashdan oldin sabzavotlarga"
+      ],
+      "x": "«tarqatishdan 20–30 daqiqa oldin uchinchi taomga qo'shib»"
+    },
+    {
+      "q": "Odamning C vitaminiga kunlik ehtiyoji qancha?",
+      "c": "Kunlik ehtiyoji 70 mg",
+      "w": [
+        "Kunlik ehtiyoji 50 mg",
+        "Kunlik ehtiyoji 140 mg",
+        "Kunlik ehtiyoji 30 mg"
+      ],
+      "x": "«Odamning C vitaminiga kunlik ehtiyoji 70 mg»"
+    }
+  ],
+  "040": [
+    {
+      "q": "Mahalliy tebranish qaysi yo'l bilan uzatiladi?",
+      "c": "Qo'l asboblari orqali qo'l kafti va barmoqlariga",
+      "w": [
+        "Transport vositalari orqali haydovchi tanasiga",
+        "Statsionar mashinalar orqali o'tirgan kishi tanasiga",
+        "Pnevmatik bolg'alar orqali kishi tanasiga"
+      ],
+      "x": "«Mahalliy tebranish qo'l asboblari (pnevmatik bolg'alar, parmalar, arralar) orqali qo'l kafti va barmoqlariga uzatiladi»"
+    },
+    {
+      "q": "Vibratsion sezuvchanlikda eng erta o'zgarishlar qaysi diapazonda paydo bo'ladi?",
+      "c": "125–250 Gts diapazonda",
+      "w": [
+        "31,5 va 63 Gts diapazonda",
+        "63–2000 Gts diapazonda",
+        "63 Gts dan past diapazonda"
+      ],
+      "x": "«eng xavfli diapazon yuqori chastotali tebranish, ayniqsa 125–250 Gts, chunki eng erta o'zgarishlar aynan shu diapazonda vibratsion sezuvchanlikda paydo bo'ladi»"
+    },
+    {
+      "q": "Chastota oshgan sari tebranish qo'l to'qimalarida qanday o'zgaradi?",
+      "c": "Yaxshi so'nadi",
+      "w": [
+        "Yelkagacha uzatiladi",
+        "Boshgacha uzatiladi",
+        "Mushaklar tarangligini oshiradi"
+      ],
+      "x": "«Chastota oshgan sari tebranish ta'siri cheklanadi va qo'l to'qimalarida yaxshi so'nadi (63 Gts dan yuqori)»"
+    },
+    {
+      "q": "Muntazam uzilishlar jami 1-soatda 20 daqiqagacha bo'lsa, mahalliy tebranish uchun qaysi koeffitsient qabul qilinadi?",
+      "c": "Koeffitsient 1",
+      "w": [
+        "Koeffitsient 2",
+        "Koeffitsient 3",
+        "Koeffitsient 4"
+      ],
+      "x": "«muntazam uzilishlar jami 1-soatda 20 daqiqagacha bo'lsa mahalliy tebranish uchun koeffitsient 1, 20–30 daqiqada 2, 30–40 daqiqada 3, 40 daqiqadan ortiq bo'lsa 4 qabul qilinadi»"
+    },
+    {
+      "q": "Qaysi omillar tebranish ta'sirini kuchaytiradi?",
+      "c": "Past harorat va haddan tashqari statik zo'riqish",
+      "w": [
+        "Tebranishni yutuvchi materiallar qo'llanishi",
+        "Shaxsiy himoya vositalarining mavjudligi",
+        "Mehnat va dam olish tartibining to'g'riligi"
+      ],
+      "x": "«past harorat va haddan tashqari statik zo'riqish ta'sirini kuchaytiradi»"
+    },
+    {
+      "q": "Ishchi mushaklari qanchalik qattiq tarang bo'lsa, tebranish qo'l va yelka bo'ylab qanday tarqaladi?",
+      "c": "Shuncha uzoqqa tarqaladi",
+      "w": [
+        "Shuncha past chastotada so'nadi",
+        "Asbobning og'irligiga teng bo'ladi",
+        "Ish vaqti uzilishlariga bog'liq bo'ladi"
+      ],
+      "x": "«ishchi mushaklari qanchalik qattiq tarang bo'lsa, tebranish qo'l va yelka bo'ylab shuncha uzoqqa tarqaladi»"
+    },
+    {
+      "q": "Vibratsion kasallikning rivojlanishida dastlabki bosqichda nima sodir bo'ladi?",
+      "c": "Qon tomirlar boshqarilishi buziladi",
+      "w": [
+        "Mushak atrofiyasi rivojlanadi",
+        "Suyak-bo'g'im apparatidagi o'zgarishlar boshlanadi",
+        "Vibratsion sezuvchanlik pasayadi"
+      ],
+      "x": "«Dastlabki bosqichda qon tomirlar boshqarilishi buziladi»"
+    },
+    {
+      "q": "Umumiy tebranishda qanday o'zgarishlar paydo bo'ladi?",
+      "c": "Vestibulyar apparat holati o'zgaradi, tana muvozanati buziladi",
+      "w": [
+        "Kapillyarlar torayadi, qo'l panja terisining harorati pasayadi",
+        "Mushaklar kuchi va tonusi kamayadi, atrofiya rivojlanadi",
+        "Teri analizatorining sezuvchanligi pasayadi"
+      ],
+      "x": "«Umumiy tebranishda vestibulyar apparat holati o'zgaradi, tana muvozanati buziladi»"
+    },
+    {
+      "q": "Mahalliy tebranishni o'lchashda qabul qilgich qayerga mahkamlanadi?",
+      "c": "Qo'lning tebranayotgan yuzasiga",
+      "w": [
+        "Statsionar jihozlar yonidagi o'rindiqqa",
+        "Ishchining tirnoq yotog'iga",
+        "Ish joyidagi maydonchaga"
+      ],
+      "x": "«mahalliy tebranishda qabul qilgich qo'lning tebranayotgan yuzasiga, umumiy tebranishda statsionar jihozlar yonidagi ish joyida maydoncha yoki o'rindiqqa mahkamlanadi»"
+    },
+    {
+      "q": "Vibrotester VT-2 yordamida nima aniqlanadi?",
+      "c": "Vibratsion sezuvchanlik bo'sag'asi",
+      "w": [
+        "Sezuvchanlikning kritik chastotasi",
+        "Tirnoq yotog'i kapillyarlari holati",
+        "Tebranish spektral tarkibi"
+      ],
+      "x": "«vibratsion sezuvchanlik bo'sag'asini aniqlash (vibrotester VT-2)»"
+    }
+  ]
+}
