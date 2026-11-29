@@ -1,0 +1,308 @@
+{
+ "109": [
+  {
+   "q": "Nutriyentlar (ozuqa moddalari) qanday moddalarga bo'linadi?",
+   "c": "Essensial moddalarga hamda almashtiriladigan moddalarga",
+   "w": [
+    "Plastik moddalarga hamda nafas oluvchi moddalarga",
+    "Oqsillarga hamda yog'lar va uglevodlarga",
+    "Vitaminlarga hamda mineral moddalarga"
+   ],
+   "x": "«essensial moddalarga hamda almashtiriladigan moddalarga bo'linadi»"
+  },
+  {
+   "q": "Essensial nutriyentlarga qaysilar kiradi?",
+   "c": "Ayrim aminokislotalar, to'yinmagan yog' kislotalari, vitaminlar va mineral moddalar",
+   "w": [
+    "Ozuqa mahsulotlari, ichimliklar, saqichlar va moddalar tayyorlash vositalari",
+    "Ovqat tolalari bilan birga ishlatiladigan almashtiriladigan moddalar",
+    "Ratsionni tayyorlashda ishlatiladigan har qanday qayta ishlangan moddalar"
+   ],
+   "x": "«Essensial nutriyentlarga ayrim aminokislotalar, ba'zi to'yinmagan yog' kislotalari, ovqat tolalari, barcha vitaminlar, mineral moddalar va mikroelementlar kiradi»"
+  },
+  {
+   "q": "Ovqatlanish ratsioni qaysi talablarga javob berishi kerak?",
+   "c": "Nutriyent tarkibi, mutanosiblik va sanitar-epidemiologik xavfsizlik talablariga",
+   "w": [
+    "Ma'lum davomiylik, son va intervalga ega ovqat qabuli va ovqatlanish tartibi talablariga",
+    "Xonaning interyeri, stol servirovkasi, mikroiqlim va xizmat ko'rsatish qulayliklari talablariga",
+    "Quvvat muvozanati, makronutriyentlar muvozanati va mikronutriyentlar nisbati talablariga"
+   ],
+   "x": "«nutriyent tarkibi, mutanosiblik, organoleptik xususiyatlar va sanitar-epidemiologik xavfsizlik talablariga javob berishi»"
+  },
+  {
+   "q": "Ovqatlanish biokimyosiga kim asos solgan?",
+   "c": "Nemis kimyogari Yu. Libix",
+   "w": [
+    "Fiziolog K. Foyt",
+    "Kimyogar M. Rubner",
+    "Kimyogar A. N. Dobroslavin"
+   ],
+   "x": "«nemis kimyogari Yu. Libix ovqatlanish biokimyosiga asos soldi»"
+  },
+  {
+   "q": "K. Foyt 1881-yilda kattalar ehtiyojini qanday aniqlagan?",
+   "c": "Kattalar uchun sutkasiga 118 g oqsil, 56 g yog' va 500 g uglevod",
+   "w": [
+    "Kattalar uchun sutkasiga 56 g oqsil, 118 g yog' va 500 g uglevod",
+    "Kattalar uchun sutkasiga 118 g oqsil, 500 g yog' va 56 g uglevod",
+    "Kattalar uchun sutkasiga 4,1 g oqsil, 9,3 g yog' va 4,1 g uglevod"
+   ],
+   "x": "«kattalar uchun sutkasiga 118 g oqsil, 56 g yog' va 500 g uglevod»"
+  },
+  {
+   "q": "M. Rubner yog'lar uchun quvvatlilikni qancha ekanini ko'rsatgan?",
+   "c": "Yog'lar uchun 9,3 kkal",
+   "w": [
+    "Yog'lar uchun 4,1 kkal",
+    "Yog'lar uchun 118 kkal",
+    "Yog'lar uchun 56 kkal"
+   ],
+   "x": "«oqsil va uglevodlar uchun 4,1 kkal, yog'lar uchun 9,3 kkal»"
+  },
+  {
+   "q": "Ratsional ovqatlanish nazariyasi konsepsiyasiga kim asos solgan?",
+   "c": "1930-yilda M. N. Shaternikov",
+   "w": [
+    "1964-yilda A. A. Pokrovskiy",
+    "1881-yilda K. Foyt",
+    "1916-yilda G. V. Xlopin"
+   ],
+   "x": "«1930-yilda M. N. Shaternikov asos solgan»"
+  },
+  {
+   "q": "Muvozanatlashtirilgan ovqatlanish konsepsiyasini kim shakllantirgan?",
+   "c": "1964-yilda A. A. Pokrovskiy",
+   "w": [
+    "1930-yilda M. N. Shaternikov",
+    "1881-yilda K. Foyt",
+    "1916-yilda G. V. Xlopin"
+   ],
+   "x": "«1964-yilda A. A. Pokrovskiy tomonidan shakllantirilgan»"
+  },
+  {
+   "q": "Muvozanatlashtirilganlikning birinchi darajasi nima?",
+   "c": "Quvvat muvozanati",
+   "w": [
+    "Makronutriyentlar muvozanati",
+    "Mikronutriyentlar muvozanati",
+    "Ovqatlanish tartibi muvozanati"
+   ],
+   "x": "«birinchisi — quvvat muvozanati»"
+  },
+  {
+   "q": "Muvozanatlashtirilgan ovqatlanishda oqsillar ulushi qancha bo'lishi kerak?",
+   "c": "Oqsillar 10–15 foiz",
+   "w": [
+    "Oqsillar 30 foiz",
+    "Oqsillar 55–65 foiz",
+    "Oqsillar 25 foiz"
+   ],
+   "x": "«oqsillar 10–15 foiz (o'rtacha 12 foiz)»"
+  }
+ ],
+ "110": [
+  {
+   "q": "1-guruh (asosan aqliy mehnat) uchun sutkalik quvvat sarfi qancha?",
+   "c": "Sutkalik quvvat sarfi 1800–2450 kkal",
+   "w": [
+    "Sutkalik quvvat sarfi 2100–2800 kkal",
+    "Sutkalik quvvat sarfi 2500–3300 kkal",
+    "Sutkalik quvvat sarfi 3750–4200 kkal"
+   ],
+   "x": "«1-guruh — asosan aqliy mehnat (jismoniy faollik koeffitsiyenti 1,4), sutkalik quvvat sarfi 1800–2450 kkal»"
+  },
+  {
+   "q": "O'ta og'ir jismoniy mehnat (5-guruh) uchun sutkalik quvvat sarfi qancha?",
+   "c": "O'ta og'ir mehnat uchun 3750–4200 kkal",
+   "w": [
+    "O'ta og'ir mehnat uchun 2850–3850 kkal",
+    "O'ta og'ir mehnat uchun 2500–3300 kkal",
+    "O'ta og'ir mehnat uchun 1800–2450 kkal"
+   ],
+   "x": "«5-guruh — o'ta og'ir jismoniy mehnat (2,4), 3750–4200 kkal»"
+  },
+  {
+   "q": "Oqsil, yog' va uglevodlarning gramm hisobidagi sutkalik optimal nisbati qanday?",
+   "c": "Nisbati 1 : 1 : 4,8",
+   "w": [
+    "Nisbati 1 : 2 : 6",
+    "Nisbati 1 : 1 : 2,5",
+    "Nisbati 2 : 1 : 4,8"
+   ],
+   "x": "«sutkalik optimal nisbati 1 : 1 : 4,8»"
+  },
+  {
+   "q": "Umumiy oqsil ichida hayvon oqsillari qancha foiz bo'lishi lozim?",
+   "c": "Hayvon oqsillari 55 foiz",
+   "w": [
+    "Hayvon oqsillari 12 foiz",
+    "Hayvon oqsillari 30 foiz",
+    "Hayvon oqsillari 80 foiz"
+   ],
+   "x": "«umumiy oqsil ichida hayvon oqsillari 55 foiz bo'lishi lozim»"
+  },
+  {
+   "q": "Xolesterin ovqat bilan qanchadan ortiq tushmasligi kerak?",
+   "c": "Xolesterin 300 mg dan ortiq tushmasligi",
+   "w": [
+    "Xolesterin 10 mg dan ortiq tushmasligi",
+    "Xolesterin 500 mg dan ortiq tushmasligi",
+    "Xolesterin 1000 mg dan ortiq tushmasligi"
+   ],
+   "x": "«xolesterin ovqat bilan 300 mg dan ortiq tushmasligi»"
+  },
+  {
+   "q": "Omega-3 ning omega-6 ga qanday nisbati optimal hisoblanadi?",
+   "c": "Optimal nisbati 1 : 6–10",
+   "w": [
+    "Optimal nisbati 1 : 1",
+    "Optimal nisbati 1 : 2–3",
+    "Optimal nisbati 6–10 : 1"
+   ],
+   "x": "«omega-3 ning omega-6 ga nisbati 1 : 6–10 optimal hisoblanadi»"
+  },
+  {
+   "q": "1000 kkal ratsiondagi ovqat tolalari miqdori qancha bo'lishi kerak?",
+   "c": "Ovqat tolalari 11–14 g",
+   "w": [
+    "Ovqat tolalari 1–2 g",
+    "Ovqat tolalari 25 g",
+    "Ovqat tolalari 50–70 g"
+   ],
+   "x": "«1000 kkal ratsiondagi ovqat tolalari miqdori 11–14 g»"
+  },
+  {
+   "q": "Ovqatlanishlar soni odatda kuniga kamida necha marta bo'lishi kerak?",
+   "c": "To'rt martadan kam bo'lmasligi",
+   "w": [
+    "Besh martadan kam bo'lmasligi",
+    "Olti martadan kam bo'lmasligi",
+    "Uch martadan kam bo'lmasligi"
+   ],
+   "x": "«kuniga to'rt martadan kam bo'lmasligi»"
+  },
+  {
+   "q": "Ovqatlanishlar orasidagi tanaffus qanchadan oshmasligi kerak?",
+   "c": "3–4 soatdan oshmasligi",
+   "w": [
+    "1–2 soatdan oshmasligi",
+    "30 daqiqadan oshmasligi",
+    "10–15 soatdan oshmasligi"
+   ],
+   "x": "«tanaffus 3–4 soatdan oshmasligi kerak»"
+  },
+  {
+   "q": "Yodlangan tuz kuniga qanchadan oshmasligi kerak?",
+   "c": "Kuniga 5 g dan oshmasligi",
+   "w": [
+    "Kuniga 25 g dan oshmasligi",
+    "Kuniga 0,15 g dan oshmasligi",
+    "Kuniga 15 g dan oshmasligi"
+   ],
+   "x": "«yodlangan tuz (kuniga 5 g dan oshmasligi kerak)»"
+  }
+ ],
+ "111": [
+  {
+   "q": "Ovqat quvvatining tanqisligi asosan qaysi mamlakatlar aholisida kuzatiladi?",
+   "c": "Iqtisodiy zaif rivojlangan mamlakatlar aholisida",
+   "w": [
+    "Yevropaliklar va shimoliy amerikaliklar aholisida",
+    "Taraqqiy etgan mamlakatlar aholisida",
+    "Reproduktiv yoshdagi ayollar aholisida"
+   ],
+   "x": "«asosan iqtisodiy zaif rivojlangan mamlakatlar aholisida»"
+  },
+  {
+   "q": "Quvvat tanqisligida bolalarda qaysi holat rivojlanadi?",
+   "c": "Alimentar distrofiya",
+   "w": [
+    "Alimentar semizlik",
+    "Gipervitaminoz",
+    "Peshob-tosh kasalligi"
+   ],
+   "x": "«bolalarda alimentar distrofiya rivojlanadi»"
+  },
+  {
+   "q": "Oqsil tushishining ishonchli minimal darajasi qancha?",
+   "c": "Sutkasiga 1 kg tana massasiga 0,6 g to'laqonli protein",
+   "w": [
+    "Sutkasiga 1 kg tana massasiga 0,8–1,2 g to'laqonli protein",
+    "Sutkasiga 1 kg tana massasiga 2–20 g to'laqonli protein",
+    "Sutkasiga 1 kg tana massasiga 1,5 g to'laqonli protein"
+   ],
+   "x": "«sutkasiga 1 kg tana massasiga 0,6 g to'laqonli protein»"
+  },
+  {
+   "q": "Ratsionda oqsil uzoq vaqt ortiqcha bo'lsa, qaysi xavf ortadi?",
+   "c": "Peshob-tosh kasalligi, podagra va semizlik",
+   "w": [
+    "Singa, pellagra va beri-beri",
+    "Alimentar distrofiya va kamqonlik",
+    "Endemik bo'qoq va raxit"
+   ],
+   "x": "«peshob-tosh kasalligi, podagra va semizlik xavfi ortadi»"
+  },
+  {
+   "q": "Har bir gramm ortiqcha oqsil qancha kalsiy yo'qotilishiga olib keladi?",
+   "c": "2–20 mg kalsiy",
+   "w": [
+    "0,6 mg kalsiy",
+    "0,8–1,2 mg kalsiy",
+    "5–10 mg kalsiy"
+   ],
+   "x": "«har bir gramm ortiqcha oqsil 2–20 mg kalsiy yo'qotilishiga olib keladi»"
+  },
+  {
+   "q": "Yog' ratsion kaloriyaliligining necha foizini tashkil etganda aterogen profil shakllanadi?",
+   "c": "30–35 foizini tashkil etganda",
+   "w": [
+    "10–15 foizini tashkil etganda",
+    "5–10 foizini tashkil etganda",
+    "40–60 foizini tashkil etganda"
+   ],
+   "x": "«ratsion kaloriyaliligining 30–35 foizini tashkil etganda»"
+  },
+  {
+   "q": "Qaysi yog' kislotalari eng aterogen hisoblanadi?",
+   "c": "Miristin va palmitin kislotalari",
+   "w": [
+    "Ko'p to'yinmagan yog' kislotalari",
+    "Mono to'yinmagan yog' kislotalari",
+    "Trans-shakl yog' kislotalari"
+   ],
+   "x": "«miristin va palmitin kislotalari eng aterogen»"
+  },
+  {
+   "q": "O'zbekistonda ovqat tarkibidagi biologik yetishmovchilik aholining necha foizida temir tanqisligiga sabab bo'lmoqda?",
+   "c": "80 foizida temir tanqisligi",
+   "w": [
+    "60 foizida temir tanqisligi",
+    "53,1 foizida temir tanqisligi",
+    "26 foizida temir tanqisligi"
+   ],
+   "x": "«80 foizida temir tanqisligiga va kamqonlikka sabab bo'lmoqda»"
+  },
+  {
+   "q": "Yog'da eriydigan vitaminlar (A, D) qancha ortiqcha tushganda gipervitaminoz rivojlanadi?",
+   "c": "Fiziologik me'yordan 5–10 barobar ortiqcha",
+   "w": [
+    "Fiziologik me'yordan 2–3 barobar ortiqcha",
+    "Fiziologik me'yordan 10–20 barobar ortiqcha",
+    "Fiziologik me'yordan 50 barobar ortiqcha"
+   ],
+   "x": "«fiziologik me'yordan 5–10 barobar ortiqcha uzoq tushib turganda»"
+  },
+  {
+   "q": "Ovqatlanish bilan bog'liq kasalliklar qaysi guruhlarga bo'linadi?",
+   "c": "Yuqumli kasalliklar hamda bevosita ovqat disbalansi bilan bog'liq kasalliklar",
+   "w": [
+    "Yuqumli kasalliklar hamda mikrobli etiologiyali ovqat zaharlanishlari",
+    "Alimentar distrofiya hamda alimentar semizlik kasalliklari",
+    "Gipovitaminozlar hamda avitaminozlar kasalliklari"
+   ],
+   "x": "«yuqumli kasalliklar (o'ta xavfli kasalliklar, o'tkir ichak infeksiyalari va mikrobli etiologiyali ovqat zaharlanishlari) hamda bevosita ovqat disbalansi bilan bog'liq»"
+  }
+ ]
+}
