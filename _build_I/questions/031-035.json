@@ -1,0 +1,512 @@
+{
+  "031": [
+    {
+      "q": "Suv radioaktivligini baholashda nima sababdan suv bilan birga o'tlar, plankton, bentos va cho'kmalardan ham namuna olinadi?",
+      "c": "Ular radionuklidlarni uzoq muddat ushlab turishi mumkin",
+      "w": [
+        "Ular suv havzasining debitini aniqlashga imkon beradi",
+        "Ular namuna massasini o'lchashni osonlashtiradi",
+        "Ular konservant turini idishga yozishga yordam beradi"
+      ],
+      "x": "«Shu sababli suv radioaktivligini baholashda suv bilan birga o'tlar, plankton, bentos va suv osti cho'kmalaridan namuna olinadi, chunki ular radionuklidlarni uzoq muddat ushlab turishi mumkin.»"
+    },
+    {
+      "q": "Oqim bo'ylab pastda namuna olish nuqtalari ifloslantiruvchi manbadan qanday masofalarda belgilanadi?",
+      "c": "250, 500 va 1000 metr masofalarda",
+      "w": [
+        "400, 500 va 1000 metr masofalarda",
+        "0,5, 250 va 500 metr masofalarda",
+        "4-5, 10 va 105 metr masofalarda"
+      ],
+      "x": "«Shu asosda namuna olish nuqtalari belgilanadi: ifloslantiruvchi manbadan yuqorida nazorat nuqtasi, manbaning o'zida hamda oqim bo'ylab pastda 250, 500 va 1000 metr masofalarda.»"
+    },
+    {
+      "q": "Chuqur havzalarda namuna qanday olinadi?",
+      "c": "Turli chuqurliklardan batometr yordamida",
+      "w": [
+        "Faqat qirg'oq bo'yidan pichoq yordamida",
+        "Suv yuzasidan maxsus to'rlar yordamida",
+        "Bitta chuqurlikdan stratometr yordamida"
+      ],
+      "x": "«Har bir nuqtada namuna bir necha joydan, qirg'oq bo'yidan va havzaning o'rtasidan, odatda 0,5 metr chuqurlikdan olinadi, chuqur havzalarda esa turli chuqurliklardan batometr yordamida.»"
+    },
+    {
+      "q": "Suv osti cho'kmalari qaysi asbob bilan olinadi?",
+      "c": "Stratometr deb ataladigan asbob yordamida",
+      "w": [
+        "Maxsus to'rlar yordamida",
+        "Pichoq yordamida tegishli yuzadan qirib",
+        "Batometr yordamida turli chuqurliklardan"
+      ],
+      "x": "«Bentos pichoq yordamida tegishli yuzadan qirib olinadi, suv osti cho'kmalari esa stratometr deb ataladigan asbob bilan olinadi.»"
+    },
+    {
+      "q": "Cho'kma namunasi chuqurligi va qatlam qalinligi nuqtalarda bir xil bo'lmasa, nima bo'ladi?",
+      "c": "Nuqtalar natijalarini solishtirib bo'lmaydi",
+      "w": [
+        "Namuna massasini o'lchab bo'lmaydi",
+        "Idishni toza saqlab bo'lmaydi",
+        "Suv havzasining debitini hisoblab bo'lmaydi"
+      ],
+      "x": "«Cho'kma namunasi har bir nuqtada xuddi shu asbob bilan olinadi, bunda namuna olingan chuqurlik va qatlam qalinligi bir xil bo'lishi kerak, aks holda nuqtalar natijalarini bir-biri bilan solishtirib bo'lmaydi.»"
+    },
+    {
+      "q": "O'tlar, plankton, bentos va cho'kma namunalari laboratoriyaga yetkazilgunga qadar buzilmasligi uchun nima bilan konservatsiyalanadi?",
+      "c": "4-5 foizli formalin eritmasi bilan konservatsiyalanadi",
+      "w": [
+        "Suv namunalari uchun alohida konservant qo'llanadi",
+        "Muffel pechda 400-500 darajada kuydiriladi",
+        "Quritish shkafida 105 daraja haroratda quritiladi"
+      ],
+      "x": "«Olingan o'tlar, plankton, bentos va cho'kma namunalari 4-5 foizli formalin eritmasi bilan konservatsiyalanadi, shu orqali ular laboratoriyaga yetkazilgunga qadar buzilmaydi.»"
+    },
+    {
+      "q": "Namuna pasportida qaysi ma'lumotlar yoziladi?",
+      "c": "Namuna raqami, olingan sana va vaqt, ob-havo sharoiti va namuna hajmi",
+      "w": [
+        "Fon sanash tezligi, kul massasi va qurilmaning sanash samaradorligi",
+        "Konservant turi, formalin miqdori va idishning ifloslanishi",
+        "Nazorat nuqtasi, stratometr turi va pichoq o'lchami"
+      ],
+      "x": "«Namuna olinganda pasport tuziladi: unda namuna raqami, olingan sana va vaqt, suv manbasining nomi, namuna olingan nuqta, qirg'oqqacha masofa, chuqurlik, ob-havo sharoiti, namuna hajmi va namunani olgan shaxsning familiyasi ko'rsatiladi.»"
+    },
+    {
+      "q": "Laboratoriyada namuna muffel pechda qanday haroratda kulga aylantiriladi?",
+      "c": "400-500 darajadan yuqori bo'lmagan haroratda",
+      "w": [
+        "105 darajadan yuqori bo'lmagan haroratda",
+        "10 darajadan yuqori bo'lmagan haroratda",
+        "4-5 darajadan yuqori bo'lmagan haroratda"
+      ],
+      "x": "«Olingan namuna maydalanadi, 105 daraja haroratda quritish shkafida quritiladi, elektroplitkada qoraytiriladi va muffel pechda 400-500 darajadan yuqori bo'lmagan haroratda kulga aylantiriladi.»"
+    },
+    {
+      "q": "Spektrometrik tekshiruvdan keyin nisbatlar yig'indisi qanday bo'lishi kerak?",
+      "c": "Birdan oshmasligi kerak",
+      "w": [
+        "Namuna massasiga teng bo'lishi kerak",
+        "Fon sanash tezligidan past bo'lishi kerak",
+        "Konsentratsiyaning ruxsat etilgan qiymatiga teng bo'lishi kerak"
+      ],
+      "x": "«Nisbatlar yig'indisi birdan oshmasligi kerak, aks holda suv ifloslangan deb baholanadi va tegishli choralar ko'riladi.»"
+    },
+    {
+      "q": "Baliq namunasi qanday olinadi va tekshiriladi?",
+      "c": "Odatdagi usulda ovlanadi va alohida namuna sifatida tekshiriladi",
+      "w": [
+        "Plankton to'ri yordamida tutilib, cho'kma bilan aralashtiriladi",
+        "Pichoq yordamida qirib olinib, formalin bilan aralashtiriladi",
+        "Batometr yordamida olinib, suv namunasi bilan birga tekshiriladi"
+      ],
+      "x": "«Baliq odatdagi usulda ovlanadi va alohida namuna sifatida tekshiriladi.»"
+    }
+  ],
+  "032": [
+    {
+      "q": "Mahsulotni kulga aylantirish nima uchun kerak?",
+      "c": "Ularni kichik massada to'playdi, ya'ni konsentrlaydi",
+      "w": [
+        "Namuna massasini ko'paytirib, faollikni pasaytiradi",
+        "Kaliy-40 ta'sirini to'liq yo'qotadi",
+        "Fon sanash tezligini o'lchashni bekor qiladi"
+      ],
+      "x": "«Mahsulotni kulga aylantirish radionuklidlarni konsentrlaydi, ya'ni ularni kichik massada to'playdi, natijada past faollikni ham ishonchli o'lchash mumkin bo'ladi.»"
+    },
+    {
+      "q": "Kulga aylantirilgan yupqa qatlamli preparatlarda tabiiy mahsulotlarga qaraganda necha marta past faollikni aniqlash mumkin?",
+      "c": "50-100 marta",
+      "w": [
+        "7-12 marta",
+        "12-20 marta",
+        "3-5 marta"
+      ],
+      "x": "«Kulga aylantirilgan yupqa qatlamli preparatlarda tabiiy mahsulotlarga qaraganda 50-100 marta past faollikni aniqlash mumkin.»"
+    },
+    {
+      "q": "Namunaning umumiy massasi taxminan qancha bo'lishi kerak?",
+      "c": "1000 gramm",
+      "w": [
+        "200-700 gramm",
+        "30 grammgacha",
+        "200-300 gramm"
+      ],
+      "x": "«Namunaning umumiy massasi taxminan 1000 gramm bo'lishi kerak.»"
+    },
+    {
+      "q": "Qoraytirilgan namuna muffel pechda qanday sharoitda ushlab turiladi?",
+      "c": "400-500 daraja haroratda oq yoki kulrang-oq kul hosil bo'lguncha",
+      "w": [
+        "100-120 daraja haroratda to'liq qoraygunicha",
+        "3-5 daqiqa davomida oq kul hosil bo'lguncha",
+        "200-300 daraja haroratda to'liq oq kul hosil bo'lguncha"
+      ],
+      "x": "«Qoraytirilgan namuna muffel pechga joylashtirilib, 400-500 daraja haroratda oq yoki kulrang-oq kul hosil bo'lguncha ushlab turiladi.»"
+    },
+    {
+      "q": "Kul chiqish koeffitsiyenti nima?",
+      "c": "Kulning xom mahsulot massasiga nisbati",
+      "w": [
+        "Preparat va fon sanash tezliklarining ayirmasi",
+        "Kul tortimining milligrammdagi massasi",
+        "Qurilma sanash samaradorligining nisbati"
+      ],
+      "x": "«Kulning xom mahsulot massasiga nisbati, ya'ni kul chiqish koeffitsiyenti, har bir mahsulot turi uchun alohida aniqlanadi va hisoblashda ishlatiladi.»"
+    },
+    {
+      "q": "Preparat tayyorlash uchun hosil bo'lgan kuldan qancha tortib olinadi?",
+      "c": "200-300 milligramm",
+      "w": [
+        "200-700 gramm tortim",
+        "30 grammgacha bo'lak",
+        "1000 gramm namuna"
+      ],
+      "x": "«Hosil bo'lgan kuldan 200-300 milligramm tarozida tortib olinadi, toza taglikka joylashtiriladi, tekislanadi va zichlanadi.»"
+    },
+    {
+      "q": "Preparat qatlami bir xil bo'lishi nima sababdan muhim?",
+      "c": "O'z-o'zidan yutilish va qaytish ta'sirini o'zgartirib, sanash tezligini noto'g'ri ko'rsatadi",
+      "w": [
+        "Kaliy-40 ta'sirini kamaytirib, kul chiqish koeffitsiyentini noto'g'ri ko'rsatadi",
+        "Fon sanash tezligini oshirib, kul massasini noto'g'ri ko'rsatadi",
+        "Taglik o'lchamini o'zgartirib, etalon zichligini noto'g'ri ko'rsatadi"
+      ],
+      "x": "«Preparat qatlami bir xil bo'lishi kerak, chunki notekis qatlam o'z-o'zidan yutilish va qaytish ta'sirini o'zgartirib, sanash tezligini noto'g'ri ko'rsatadi.»"
+    },
+    {
+      "q": "Faollikni hisoblashda ishlatiladigan 250 soni nimani bildiradi?",
+      "c": "Tekshirish uchun olingan kul tortimining milligrammdagi massasini",
+      "w": [
+        "Preparatdan sanash tezligining daqiqalardagi davomiyligini",
+        "Qurilma sanash samaradorligining foizdagi qiymatini",
+        "Bir kilogramm mahsulotdan olingan kul massasini"
+      ],
+      "x": "«Bunda 250 tekshirish uchun olingan kul tortimining milligrammdagi massasidir.»"
+    },
+    {
+      "q": "Kaliy-40 miqdori dukkaklilarda sutga nisbatan taxminan necha marta ko'p?",
+      "c": "7 marta",
+      "w": [
+        "12 marta",
+        "20 marta",
+        "3 marta"
+      ],
+      "x": "«Tabiiy muhit va ayrim mahsulotlarda kaliy-40 hisobiga radioaktivlik mavjud: uning miqdori dukkaklilarda sutga nisbatan taxminan 7 marta, soyada 12 marta, qora nonda 20 marta ko'p.»"
+    },
+    {
+      "q": "Go'sht namunasi kulga aylantirilganda uning tarkibiga qaysi qismlar kiritiladi?",
+      "c": "Mushak, suyaklar va jigar",
+      "w": [
+        "Mushak, jabra va ichki a'zolar",
+        "Po'stloq va iste'mol qilinmaydigan qismlar",
+        "Mushak, umurtqa pog'onasi va jabra"
+      ],
+      "x": "«Go'sht namunasi kulga aylantirilganda uning tarkibiga nafaqat mushak, balki suyaklar va jigar ham kiritilishi hisobga olinadi, baliqda esa jabra va ichki a'zolar ham qo'shiladi.»"
+    }
+  ],
+  "033": [
+    {
+      "q": "Kasbiy zaharlanish nima?",
+      "c": "Ishlab chiqarishda zaharli moddalar ta'sirida yuzaga keladigan o'tkir yoki surunkali kasallik",
+      "w": [
+        "Davriy ko'rik natijasida kasb kasalligi xavfi yuqori deb topilgan xodimlar guruhi",
+        "Ish joyi havosini nazorat qilish uchun belgilangan ruxsat etilgan konsentratsiya",
+        "Xodimning o'z sog'lig'idagi birinchi o'zgarishlarni vrachdan yashirishi"
+      ],
+      "x": "«Kasbiy zaharlanish ishlab chiqarishda zaharli moddalar ta'sirida yuzaga keladigan o'tkir yoki surunkali kasallik bo'lib, uning oldini olishda texnik va tibbiy tadbirlar bilan birga xodimlarning o'zi ham ishtirok etishi zarur.»"
+    },
+    {
+      "q": "Xodim xavfni tushunmasa, texnik tadbirlar nima sababdan to'liq samara bermaydi?",
+      "c": "Himoya vositalaridan foydalanish va gigiena qoidalariga rioya qilish xodimning o'ziga bog'liq",
+      "w": [
+        "Texnologik jarayonni germetiklash va ventilyatsiya qilish xodimning shaxsiy qaroriga bog'liq",
+        "Ruxsat etilgan konsentratsiyani belgilash va ish joyi havosini nazorat qilish xodimning o'ziga bog'liq",
+        "Kiyim almashtirish xonalari va dushxonalar soni xodimning o'ziga bog'liq"
+      ],
+      "x": "«Xodim xavfni tushunmasa, texnik tadbirlar ham to'liq samara bermaydi, chunki himoya vositalaridan foydalanish va shaxsiy gigiena qoidalariga rioya qilish xodimning o'ziga bog'liq.»"
+    },
+    {
+      "q": "Og'ir metallar bilan zaharlanish umumiy zaharlanishlarning qancha qismini tashkil etadi?",
+      "c": "Umumiy zaharlanishlarning 70-75 foizini tashkil etadi",
+      "w": [
+        "Surunkali zaharlanishlarning 20-25 foizini tashkil etadi",
+        "Kasbiy kasalliklarning 40-45 foizini tashkil etadi",
+        "Xodimlarning 50-55 foizini tashkil etadi"
+      ],
+      "x": "«Og'ir metallar bilan zaharlanish surunkali kasbiy zaharlanishlar orasida yetakchi o'rinni egallaydi va umumiy zaharlanishlarning 70-75 foizini tashkil etadi.»"
+    },
+    {
+      "q": "Simob bilan ishlovchilar uchun davriy ko'riklarda qaysi mutaxassislar ishtirok etishi zarur?",
+      "c": "Stomatolog, ginekolog va dermatolog",
+      "w": [
+        "Mehnat gigiyenasi vrachi, stomatolog va kasaba uyushmasi vakili",
+        "Ginekolog, dermatolog va sanitariya vrachi yordamchisi",
+        "Korxona tibbiyot xodimlari, stomatolog va mehnat muhofazasi mutaxassisi"
+      ],
+      "x": "«Simob bilan ishlovchilar uchun davriy ko'riklarda stomatolog, ginekolog va dermatolog ishtirok etishi zarurligi, sanitariya-maorif ishlarini o'z vaqtida o'tkazish lozimligi aytiladi.»"
+    },
+    {
+      "q": "Davriy ko'rik natijasiga ko'ra qaysi xodimlar D2 guruhiga kiradi?",
+      "c": "Kasb kasalligi xavfi yuqori bo'lganlar",
+      "w": [
+        "Zararli omillar ta'siri belgilari bo'lmaganlar",
+        "Kasb kasalligi aniqlangan bemorlar",
+        "Ruxsat etilgan konsentratsiyadan oshgan xodimlar"
+      ],
+      "x": "«Davriy ko'rik natijasiga ko'ra xodimlar D1, D2, D3 guruhlariga ajratiladi: D1 zararli omillar ta'siri belgilari bo'lmaganlar, D2 kasb kasalligi xavfi yuqori bo'lganlar, D3 kasb kasalligi aniqlangan bemorlar.»"
+    },
+    {
+      "q": "Ishlovchilar orasida sanitariya-maorif ishi qaysi shakllarda olib boriladi?",
+      "c": "Suhbatlar va ma'ruzalar, mahalliy radio va televideniye ko'rsatuvlari",
+      "w": [
+        "Hisobotlar, statistik ma'lumotlar va kasaba uyushmasi yig'ilishlari",
+        "Tibbiy ko'riklar, dushxonalar va kiyim almashtirish xonalari",
+        "Maxsus ovqat, sut va vitaminlar bilan ta'minlash"
+      ],
+      "x": "«Ishlovchilar orasida suhbatlar va ma'ruzalar o'tkaziladi, mahalliy radio va televideniye ko'rsatuvlaridan foydalaniladi.»"
+    },
+    {
+      "q": "Mehnat gigiyenasi vrachi sanitariya-maorif ishini kimlar bilan hamkorlikda tashkil etadi?",
+      "c": "Korxona tibbiyot xodimlari, mehnat muhofazasi mutaxassislari va kasaba uyushmasi",
+      "w": [
+        "Mahalliy radio, televideniye va kasaba uyushmasi vakillari",
+        "Xotin-qizlar xonalari va kir yuvish xonalari mutaxassislari",
+        "Maxsus ovqatlanish, sut va vitaminlar bilan ta'minlovchi xodimlar"
+      ],
+      "x": "«Bu ishni mehnat gigiyenasi vrachi hamda uning yordamchisi korxona tibbiyot xodimlari, mehnat muhofazasi mutaxassislari va kasaba uyushmasi bilan hamkorlikda tashkil etadi.»"
+    },
+    {
+      "q": "Xodimlar davriy tibbiy ko'riklarning tartibi va ahamiyati haqida xabardor qilinsa, bu ularni nimaga undaydi?",
+      "c": "Ko'rikdan bosh tortmaslikka va birinchi o'zgarishlarni yashirmasdan vrachga murojaat qilishga",
+      "w": [
+        "Dam olish xonalaridan ko'proq foydalanishga va maxsus kiyimni almashtirib turishga",
+        "Texnologik jarayonni mexanizatsiyalash va germetiklashni mustaqil amalga oshirishga",
+        "Zaharli moddalarni kam xavflilariga almashtirishga va konsentratsiyani oshirishga"
+      ],
+      "x": "«Bu ularni ko'rikdan bosh tortmaslikka, o'z sog'lig'idagi birinchi o'zgarishlarni yashirmasdan vrachga murojaat qilishga undaydi.»"
+    },
+    {
+      "q": "Sanitariya-maorif ishining samarasi nimalar bilan baholanadi?",
+      "c": "Kasbiy zaharlanishlar soni va himoya vositalaridan foydalanish nazorati",
+      "w": [
+        "Ish vaqtining davomiyligi va dam olish xonalari soni",
+        "Ma'ruzalar soni va radio ko'rsatuvlari davomiyligi",
+        "Maxsus ovqat, sut va vitaminlar bilan ta'minlash darajasi"
+      ],
+      "x": "«Sanitariya-maorif ishining samarasi kasbiy zaharlanishlar soni, ruxsat etilgan konsentratsiyadan oshgan o'lchash natijalari, himoya vositalaridan foydalanish nazorati va xodimlar bilimini tekshirish bilan baholanadi.»"
+    },
+    {
+      "q": "Sanitariya-maorif ishlaridagi qaysi holat kamchilik hisoblanadi?",
+      "c": "Ta'limning faqat ishga qabul qilinganda o'tkazilishi",
+      "w": [
+        "Har bir uchrashuvning yozib borilishi",
+        "Ish rejasining tuzilishi",
+        "Ishtirokchilar soni va mavzusining yozib borilishi"
+      ],
+      "x": "«Sanitariya-maorif ishlarida tez uchraydigan kamchiliklar: ta'limning faqat ishga qabul qilinganda o'tkazilishi, mavzularning korxona xavfiga mos kelmasligi, amaliy mashg'ulotning yo'qligi, o'tkazilgan ishlarning yozib borilmasligi va natijasining baholanmasligi.»"
+    }
+  ],
+  "034": [
+    {
+      "q": "Nizom ilovalarida majburiy ko'rik o'tishi shart bo'lgan ishlar nechta ro'yxat bilan berilgan?",
+      "c": "Uch ro'yxat",
+      "w": [
+        "Ikki ro'yxat",
+        "To'rt ro'yxat",
+        "Bir ro'yxat"
+      ],
+      "x": "«Nizomning ilovalarida majburiy ko'rik o'tishi shart bo'lgan ishlar uch ro'yxat bilan berilgan.»"
+    },
+    {
+      "q": "Uchinchi ro'yxat qaysi xodimlarni qamrab oladi?",
+      "c": "Oziq-ovqat sanoati, savdo va xizmat ko'rsatish xodimlarini hamda bolalar bilan ishlovchi pedagoglarni",
+      "w": [
+        "Xavfli va zararli kimyoviy moddalar ta'sirida ishlovchi xodimlarni hamda bolalar bilan ishlovchi pedagoglarni",
+        "Mehnat sharoiti noqulay boshqa ishlarda ishlovchi xodimlarni hamda savdo va xizmat ko'rsatish xodimlarini",
+        "Tibbiy komissiya a'zolarini hamda oziq-ovqat sanoati xodimlarini va kasaba uyushmasi vakillarini"
+      ],
+      "x": "«Birinchi ro'yxat xavfli va zararli kimyoviy moddalar va ularning ta'sirida ishlovchi xodimlarni, ikkinchi ro'yxat mehnat sharoiti noqulay boshqa ishlarni, uchinchi ro'yxat esa oziq-ovqat sanoati, savdo va xizmat ko'rsatish xodimlarini hamda bolalar bilan ishlovchi pedagoglarni qamrab oladi.»"
+    },
+    {
+      "q": "Kontingentni aniqlashda xodim haqida qaysi belgilar aniqlanadi?",
+      "c": "Qaysi omil ta'sirida ishlashi, ishi ro'yxatning qaysi bandiga to'g'ri kelishi va omil ta'sirida qancha ishlagani",
+      "w": [
+        "Qaysi kasaba uyushmasiga a'zo ekani, qaysi hududda yashashi va qaysi tibbiy karta yuritilgani",
+        "Qaysi vrach bilan ishlashi, dalolatnoma nechta nusxada tuzilgani va qaysi sexda ishlagani",
+        "Qaysi tashkilot yo'llanma bergani, pasporti borligi va ko'rikdan bosh tortgan-tortmagani"
+      ],
+      "x": "«Demak kontingentni aniqlashda xodim qaysi omil ta'sirida ishlashi, ishi ro'yxatning qaysi bandiga to'g'ri kelishi va omil ta'sirida qancha ishlagani aniqlanadi.»"
+    },
+    {
+      "q": "Aldegidlar ta'sirida ishlovchilar qanday davriylikda ko'rikdan o'tadi?",
+      "c": "Yilda bir marta",
+      "w": [
+        "Ikki yilda bir marta",
+        "Uch yilda bir marta",
+        "Yilda ikki marta"
+      ],
+      "x": "«Davriylik moddaga yoki omilga bog'liq: masalan, azotning noorganik birikmalari ta'sirida ishlovchilar ikki yilda bir marta, aldegidlar ta'sirida ishlovchilar esa yilda bir marta ko'rikdan o'tadi.»"
+    },
+    {
+      "q": "Ish beruvchi tibbiy ko'rikdan o'tishi shart bo'lgan xodimlar kontingentini qaysi muddatgacha aniqlaydi?",
+      "c": "Har kalendar yilning 1-dekabrigacha",
+      "w": [
+        "Har kalendar yilning 1-yanvarigacha",
+        "Har kalendar yilning oxirigacha",
+        "Mehnat shartnomasi tuzilgandan keyin"
+      ],
+      "x": "«Ish beruvchi hududiy davlat sanitariya-epidemiologiya nazorati markazi va tashkilot kasaba uyushmasi qo'mitasi bilan birgalikda har kalendar yilning 1-dekabrigacha tibbiy ko'rikdan o'tkazilishi shart bo'lgan xodimlarning lavozim bo'yicha kontingentini aniqlaydi va bu haqda dalolatnoma tuzadi.»"
+    },
+    {
+      "q": "Xodimlarni tibbiy ko'rikdan o'tkazishning kalendar rejasini kim tuzadi?",
+      "c": "Ko'rikni o'tkazuvchi muassasa rahbari hududiy markaz bilan kelishib",
+      "w": [
+        "Ish beruvchi kasaba uyushmasi qo'mitasi bilan kelishib",
+        "Tibbiy komissiya raisi hududiy markaz bilan kelishib",
+        "Mehnat gigiyenasi bo'limi xodimlar bilan kelishib"
+      ],
+      "x": "«Ko'rikni o'tkazuvchi muassasa rahbari hududiy markaz bilan kelishib, xodimlarni tibbiy ko'rikdan o'tkazishning kalendar rejasini tuzadi.»"
+    },
+    {
+      "q": "Tibbiy komissiya raisi kim bo'lishi shart?",
+      "c": "Kasb kasalliklari yoki profpatologiya bo'yicha tayyorgarlikdan o'tgan vrach",
+      "w": [
+        "Mehnat gigiyenasi bo'limi boshlig'i bo'lgan sanitariya vrachi",
+        "Terapevt yoki nevropatologdan iborat kasaba uyushmasi vakili",
+        "Ko'rikni o'tkazuvchi muassasa rahbari tayinlagan jarroh"
+      ],
+      "x": "«Ko'rik uchun ko'rikni o'tkazuvchi muassasa rahbarining buyrug'i bilan tibbiy komissiya tuziladi, uning raisi kasb kasalliklari yoki profpatologiya bo'yicha tayyorgarlikdan o'tgan vrach bo'lishi shart.»"
+    },
+    {
+      "q": "Xodim xavfli va zararli omillar ostida ishlashga yaroqsiz deb topilsa, xulosa nusxasi necha kun ichida tashkilotga yuboriladi?",
+      "c": "Uch kun ichida",
+      "w": [
+        "Bir kun ichida",
+        "To'rt kun ichida",
+        "Ikki kun ichida"
+      ],
+      "x": "«Xodim xavfli va zararli omillar ostida ishlashga yaroqsiz deb topilsa, unga shu haqda tibbiy-maslahat komissiyasining xulosasi beriladi va uning nusxasi uch kun ichida xodim ishlaydigan tashkilotga yuboriladi.»"
+    },
+    {
+      "q": "Davriy ko'rik natijasi bo'yicha dalolatnoma necha nusxada tuziladi?",
+      "c": "To'rt nusxada",
+      "w": [
+        "Uch nusxada",
+        "Ikki nusxada",
+        "Bir nusxada"
+      ],
+      "x": "«Davriy ko'rik natijasi bo'yicha to'rt nusxada dalolatnoma tuziladi va hududiy markazga, xodim ishlaydigan tashkilotga, kasaba uyushmasi qo'mitasiga yuboriladi, bir nusxasi ko'rikni o'tkazgan muassasada qoladi.»"
+    },
+    {
+      "q": "Ruhiy kasalliklar mavjudligi xodimning qaysi vrachi tomonidan tekshiriladi?",
+      "c": "Yashash joyidagi vrach-psixiatr",
+      "w": [
+        "Ish joyidagi terapevt",
+        "Tibbiy komissiya a'zosi nevropatolog",
+        "Hududiy markaz dermatovenerologi"
+      ],
+      "x": "«Ruhiy kasalliklar mavjudligi xodimning yashash joyidagi vrach-psixiatr tomonidan tekshiriladi, shuning uchun xodimga vrach-psixiatr imzosi bilan belgilangan namunadagi ma'lumotnoma beriladi.»"
+    }
+  ],
+  "035": [
+    {
+      "q": "Mehnat gigiyenasi vrachi ishlovchilar kasallanishi haqidagi ma'lumotni qaysi manbalardan oladi?",
+      "c": "Tibbiy yordamga murojaat sabablari, tibbiy ko'riklar natijalari va o'lim sabablari",
+      "w": [
+        "Kasallik varaqasi, shaxsiy hisob varaqasi va sex hisoboti",
+        "Ishlovchilar soni, ishsizlik kunlari va kasallik guruhlari",
+        "Kasallanish ko'rsatkichlari, grafik tasvirlar va ishonchlilik chegaralari"
+      ],
+      "x": "«Mehnat gigiyenasi vrachi ishlovchilar kasallanishi haqidagi ma'lumotni uch manbadan oladi: tibbiy yordamga murojaat sabablari, tibbiy ko'riklar natijalari va o'lim sabablari.»"
+    },
+    {
+      "q": "Nisbiy qiymatlar qanday turlarga bo'linadi?",
+      "c": "Intensiv, ekstensiv, aloqadorlik va yaqqollik ko'rsatkichlari",
+      "w": [
+        "Chastota, og'irlik, yo'qotish va intensiv ko'rsatkichlari",
+        "Chiziqli, ustunli, sektorli va radial ko'rsatkichlari",
+        "Absolyut, ekstensiv, dinamik va ishonchlilik ko'rsatkichlari"
+      ],
+      "x": "«Nisbiy qiymatlar to'rt xil: intensiv, ekstensiv, aloqadorlik va yaqqollik ko'rsatkichlari.»"
+    },
+    {
+      "q": "Intensiv ko'rsatkich nimani bildiradi?",
+      "c": "Hodisaning o'z muhitida qanchalik tarqalganini",
+      "w": [
+        "Qismning butunga nisbatini, ya'ni tarkibni",
+        "Hodisaning u bilan bevosita bog'liq bo'lmagan muhitdagi tarqalishini",
+        "Bir qiymat 100 deb olinib, boshqalarining unga nisbatini"
+      ],
+      "x": "«Intensiv ko'rsatkich hodisaning o'z muhitida qanchalik tarqalganini bildiradi va hodisa sonini muhit soniga bo'lib, 100, 1000, 10000 yoki 100000 ga ko'paytirish bilan topiladi.»"
+    },
+    {
+      "q": "Chastota koeffitsiyenti nimani ko'rsatadi?",
+      "c": "Aniq davrda 1000 ishchiga to'g'ri keladigan baxtsiz hodisalar sonini",
+      "w": [
+        "Bitta baxtsiz hodisaga to'g'ri keladigan layoqatsizlikning o'rtacha davomiyligini",
+        "1000 ishchiga to'g'ri keladigan layoqatsizlik kunlari sonini",
+        "100 ishchiga to'g'ri keladigan kasallanish holatlari sonini"
+      ],
+      "x": "«Chastota koeffitsiyenti Kch aniq davrda 1000 ishchiga to'g'ri keladigan baxtsiz hodisalar soni bo'lib, 1000 ni hodisalar soniga ko'paytirib, ishchilar ro'yxat sonidan bo'lish bilan topiladi.»"
+    },
+    {
+      "q": "Og'irlik koeffitsiyenti qanday topiladi?",
+      "c": "Layoqatsizlik kunlarining umumiy soni hodisalar soniga bo'linadi",
+      "w": [
+        "Hodisalar soni ishchilar ro'yxat soniga bo'linadi",
+        "Ishchilar ro'yxat soni hodisalar soniga ko'paytiriladi",
+        "Layoqatsizlik kunlari 1000 ishchiga ko'paytiriladi"
+      ],
+      "x": "«Og'irlik koeffitsiyenti Ok bitta baxtsiz hodisaga to'g'ri keladigan mehnatga layoqatsizlikning o'rtacha davomiyligini ko'rsatadi, ya'ni layoqatsizlik kunlarining umumiy soni hodisalar soniga bo'linadi.»"
+    },
+    {
+      "q": "Tibbiy tadqiqotlarda ishonch mezoni t odatda nechaga teng deb olinadi?",
+      "c": "2 ga teng",
+      "w": [
+        "3 ga teng",
+        "1 ga teng",
+        "4 ga teng"
+      ],
+      "x": "«Tibbiy tadqiqotlarda t odatda 2 ga teng deb olinadi, bu ko'rsatkichni taxminan 95 foiz aniqlikda baholashga imkon beradi, t 3 bo'lganda ishonchlilik yanada yuqori bo'ladi.»"
+    },
+    {
+      "q": "Zotiljamdan o'lim 3 foiz, xato 1 foiz bo'lsa, ishonch chegarasi qanday oraliqni tashkil etadi?",
+      "c": "2 foizdan 4 foizgacha oraliqni",
+      "w": [
+        "1 foizdan 3 foizgacha oraliqni",
+        "3 foizdan 4 foizgacha oraliqni",
+        "2 foizdan 3 foizgacha oraliqni"
+      ],
+      "x": "«Misol sifatida shifoxonalarda bir yoshli bolalar zotiljam bilan o'limi 3 foiz bo'lib, xato 1 foiz bo'lsa, ishonch chegarasi 2 foizdan 4 foizgacha oraliqni tashkil etadi.»"
+    },
+    {
+      "q": "Qaysi diagramma ekstensiv ko'rsatkichlarni, ya'ni tarkibni ko'rsatish uchun qo'llanadi?",
+      "c": "Sektorli diagramma",
+      "w": [
+        "Chiziqli diagramma",
+        "Ustunli diagramma",
+        "Figurali diagramma"
+      ],
+      "x": "«Sektorli diagramma ekstensiv ko'rsatkichlar, ya'ni tarkib, uchun qo'llanadi: aylana yoki lenta qismlarga bo'linib, kasallik guruhlarining ulushi ko'rsatiladi.»"
+    },
+    {
+      "q": "Ustunli diagramma nimani ko'rsatish uchun qo'llanadi?",
+      "c": "Qiymatlarni turli davr yoki hududlar bo'yicha solishtirishni",
+      "w": [
+        "Hodisaning vaqt bo'yicha dinamikasini",
+        "Kasallik guruhlarining ulushini",
+        "Kasallanishning yil fasllari bo'yicha o'zgarishini"
+      ],
+      "x": "«Ustunli diagramma esa dinamikani emas, balki qiymatlarni turli davr yoki hududlar bo'yicha solishtirish uchun qo'llanadi, shu sababli bir yil ichida sexlar kasallanishi ustunlar bilan ko'rsatiladi.»"
+    },
+    {
+      "q": "Radial diagrammada aylana nechta bo'lakka bo'linadi?",
+      "c": "Oylar soniga qarab 12 bo'lakka",
+      "w": [
+        "Kunlar soniga qarab 30 bo'lakka",
+        "Sexlar soniga qarab 10 bo'lakka",
+        "Kasalliklar soniga qarab 7 bo'lakka"
+      ],
+      "x": "«Radial diagramma kasallanishning yil fasllari, kunlar yoki oylar bo'yicha o'zgarishini ko'rsatadi, aylana oylar soniga qarab 12 bo'lakka bo'linadi va radius yillik o'rtacha qiymatga teng olinadi.»"
+    }
+  ]
+}

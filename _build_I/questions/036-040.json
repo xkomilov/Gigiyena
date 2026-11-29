@@ -1,0 +1,522 @@
+{
+  "036": [
+    {
+      "q": "Ishlovchilar kasallanishiga ta'sir etuvchi omillar qaysi guruhlarga bo'linadi?",
+      "c": "Biologik, tibbiy-ijtimoiy, murojaat etishga ta'sir etuvchi va ishlab chiqarish omillari",
+      "w": [
+        "Fizikaviy, kimyoviy, biologik va ruhiy-fiziologik omillar hamda ish og'irligi va zo'riqishi",
+        "Texnik-texnologik, sanitariya-texnik va tashkiliy omillar hamda tibbiy ko'riklar",
+        "Optimal, yo'l qo'yiladigan, zararli va xavfli omillar hamda ish sharoiti sinflari"
+      ],
+      "x": "«Ishlovchilar kasallanishiga ta'sir etuvchi omillar to'rt guruhga bo'linadi: biologik, tibbiy-ijtimoiy, tibbiy yordamga murojaat etishga ta'sir etuvchi va ishlab chiqarish omillari.»"
+    },
+    {
+      "q": "Ish sharoitlari qanday sinflarga bo'linadi?",
+      "c": "Optimal, yo'l qo'yiladigan, zararli va xavfli sinflarga",
+      "w": [
+        "Biologik, tibbiy-ijtimoiy, zararli va xavfli sinflarga",
+        "Fizikaviy, kimyoviy, optimal va yo'l qo'yiladigan sinflarga",
+        "Biologik, fizikaviy, zararli va xavfli sinflarga"
+      ],
+      "x": "«Ish sharoitlari to'rt sinfga bo'linadi: birinchi sinf optimal, ikkinchi sinf yo'l qo'yiladigan, uchinchi sinf zararli va to'rtinchi sinf xavfli.»"
+    },
+    {
+      "q": "Kasb kasalliklari nechta guruhga ajratiladi?",
+      "c": "Yetti guruhga",
+      "w": [
+        "To'rt guruhga",
+        "Uch guruhga",
+        "Ikki guruhga"
+      ],
+      "x": "«Kasb kasalliklari yetti guruhga ajratiladi: toksik-kimyoviy omillar, sanoat aerozollari va changlar, fizik omillar, jismoniy zo'riqish, biologik omillar, allergik kasalliklar va o'smalar.»"
+    },
+    {
+      "q": "Hozirgi davrda kasb kasalliklari orasida oldingi o'rinda qaysi omillar turadi?",
+      "c": "Fizik omillar",
+      "w": [
+        "Kimyoviy omillar",
+        "Changli omillar",
+        "Biologik omillar"
+      ],
+      "x": "«Hozirgi davrda fizik omillar, ya'ni shovqin, tebranish, elektromagnit va ionlashtiruvchi nurlanish, oldingi o'rinda, kimyoviy etiologiyali kasalliklar ikkinchi, changli omillar uchinchi o'rinda turadi.»"
+    },
+    {
+      "q": "Shaxsiy hisob varaqasi qanday ma'lumot beradi?",
+      "c": "Sex, uchastka, kasb, yosh va jins bo'yicha ma'lumot",
+      "w": [
+        "Chorak, yarim yil, 9 oy va yil bo'yicha layoqatsizlik sabablari",
+        "Zararli sharoitdagi xodimlar haqida to'liq ma'lumot",
+        "Tashxis va ish qobiliyati yo'qotilgan kunlar haqida ma'lumot"
+      ],
+      "x": "«Shaxsiy hisob varaqasi esa sex, uchastka, kasb, yosh va jins bo'yicha ma'lumot beradi, tibbiy ko'rik natijalari esa zararli sharoitdagi xodimlar haqida to'liq ma'lumot hisoblanadi.»"
+    },
+    {
+      "q": "Zararli omil yuqori bo'lgan ish joylarida kasallanish ham yuqori bo'lsa, nima haqida xulosa qilish mumkin?",
+      "c": "Omil va kasallanish o'rtasidagi bog'lanish haqida",
+      "w": [
+        "Tarmoq xususiyati va kasb stajining pasayishi haqida",
+        "Tibbiy yordamning mavjudligi va sifati haqida",
+        "Biologik va ijtimoiy omillarning ahamiyatsizligi haqida"
+      ],
+      "x": "«Zararli omil yuqori bo'lgan ish joylarida kasallanish ham yuqori bo'lsa, ular o'rtasidagi bog'lanish haqida xulosa qilish mumkin.»"
+    },
+    {
+      "q": "Ishlab chiqarish omillari guruhida omil turi bo'yicha qaysilar ko'riladi?",
+      "c": "Fizikaviy, kimyoviy, biologik, ruhiy-fiziologik",
+      "w": [
+        "Biologik, tibbiy-ijtimoiy va murojaat omillari",
+        "Optimal, yo'l qo'yiladigan, zararli va xavfli",
+        "Yosh, jins va antropometrik ko'rsatkichlar"
+      ],
+      "x": "«Ishlab chiqarish omillari guruhida omil turi, ya'ni fizikaviy, kimyoviy, biologik, ruhiy-fiziologik, uning miqdori va ta'sir vaqti, ish og'irligi va zo'riqishi, ish kunining davomiyligi, mehnat va dam olish tartibi, ish bajarish usuli hamda kasb staji ko'rib chiqiladi.»"
+    },
+    {
+      "q": "Sanitariya-texnik tadbirlarga qaysilar kiradi?",
+      "c": "Germetiklash, ekranlash va ventilyatsiya",
+      "w": [
+        "Mexanizatsiya, avtomatlashtirish va masofadan boshqarish",
+        "Ish og'irligini kamaytirish va dam olishni tashkil qilish",
+        "Umumiy va maxsus tibbiy ko'riklar"
+      ],
+      "x": "«Sanitariya-texnik tadbirlar, ya'ni germetiklash, ekranlash, ventilyatsiya, ishlovchiga ta'sir miqdorini kamaytiradi.»"
+    },
+    {
+      "q": "Tog'-kon sanoatida kasallanishda qaysi kasalliklar yetakchi o'rinda turadi?",
+      "c": "Chang tufayli nafas yo'llari kasalliklari",
+      "w": [
+        "Teri va nafas yo'llari kasalliklari",
+        "O'tkir respirator kasalliklar, gripp va qon aylanish kasalliklari",
+        "Bel-dumg'aza radikuliti va asab tizimi kasalliklari"
+      ],
+      "x": "«tog'-kon sanoatida chang tufayli nafas yo'llari kasalliklari»"
+    },
+    {
+      "q": "Tadbirlar bajarilgach, ularning samarasi qanday baholanadi?",
+      "c": "Keyingi davr ko'rsatkichlari oldingisi bilan solishtirilib baholanadi",
+      "w": [
+        "Ish joylari sinflari o'lchovlarsiz qayta tasdiqlanadi",
+        "Ishlovchilar soni ikki mutaxassis tomonidan qayta sanaladi",
+        "Omillar guruhlari tarmoq xususiyatisiz solishtiriladi"
+      ],
+      "x": "«Tadbirlar bajarilgach, keyingi davr ko'rsatkichlari oldingisi bilan solishtirilib, kasallanish holatlari, ishsizlik kunlari va shikastlanishning kamayishi baholanadi.»"
+    }
+  ],
+  "037": [
+    {
+      "q": "Ishlab chiqarishda shikastlanish deganda nima tushuniladi?",
+      "c": "Tashqi omillar bexosdan va birdaniga ta'sir etib, a'zo va to'qimalar butunligi buzilishi",
+      "w": [
+        "Zararli omilning uzoq va ko'p marta ta'siri natijasida kasb kasalligi yuzaga kelishi",
+        "Ish beruvchining ko'rikdan o'tmaganlarni ishga qo'yishi natijasida yetkazilgan zarar",
+        "Texnologik jarayonning mehnatni muhofaza qilish qoidalariga mos kelmasligi natijasi"
+      ],
+      "x": "«Ishlab chiqarishda shikastlanish deganda tashqi omillarning ishlab chiqarish sharoitida bexosdan va birdaniga ta'siri natijasida a'zo va to'qimalarning butunligi yoki fiziologik faoliyati buzilishi tushuniladi.»"
+    },
+    {
+      "q": "Ishlab chiqarish shikasti qanday turlarda bo'ladi?",
+      "c": "Mexanik, kimyoviy, termik va elektr turlarda",
+      "w": [
+        "Monografik, statistik, topografik va iqtisodiy turlarda",
+        "Texnik, sanitariya-texnik, tashkiliy va tibbiy turlarda",
+        "Tashkiliy, texnik, maishiy va elektr turlarda"
+      ],
+      "x": "«Shikast mexanik, kimyoviy, termik va elektr turida bo'ladi: mexanik jarohatlarga yumshoq to'qima zararlanishi, yaralar, suyak sinishi, boylam uzilishi, kimyoviy turga ko'z va teri zararlanishi, termik turga muzlash va kuyish, elektr turiga elektrotravma kiradi.»"
+    },
+    {
+      "q": "Baxtsiz hodisa bo'yicha tuziladigan dalolatnoma necha nusxada tuziladi?",
+      "c": "4 nusxada",
+      "w": [
+        "3 nusxada",
+        "1 nusxada",
+        "24 nusxada"
+      ],
+      "x": "«Bosh muhandis sabablarni aniqlash maqsadida 24 soat ichida tekshiruv o'tkazadi va dalolatnoma tuzadi, u 4 nusxada tuziladi va bosh muhandis hamda kasaba uyushmasiga beriladi.»"
+    },
+    {
+      "q": "Sex boshlig'i mehnat qobiliyatini yo'qotish bilan kechgan baxtsiz hodisa haqida kimga xabar beradi?",
+      "c": "Korxona bosh muhandisiga",
+      "w": [
+        "Mahalliy kasaba uyushmasiga",
+        "Texnik inspektorga",
+        "Korxona tibbiy punktiga"
+      ],
+      "x": "«Sex boshlig'i mehnat qobiliyatini yo'qotish bilan kechadigan baxtsiz hodisa haqida bir kundan kechiktirmay korxona bosh muhandisiga xabar beradi.»"
+    },
+    {
+      "q": "Monografik usulning kamchiligi nima?",
+      "c": "Qimmat va ko'p mutaxassis hamda uzoq vaqtni talab qiladi",
+      "w": [
+        "Hodisalarni faqat vaqt, ish turi va kasb bo'yicha guruhlaydi",
+        "Ishchilar soni kam korxonalarda ishlatiladi",
+        "Tadbirlarning iqtisodiy samarasini hisoblay olmaydi"
+      ],
+      "x": "«Monografik usul har bir hodisaga ta'sir qilgan barcha omillarni har tomonlama ko'radi, ammo qimmat va ko'p mutaxassis hamda uzoq vaqtni talab qiladi, shu sababli u ishchilar soni ko'p korxonalarda qo'llanadi.»"
+    },
+    {
+      "q": "Shikastlanishni tahlil qilishda eng keng qo'llaniladigan usul qaysi?",
+      "c": "Statistik tahlil",
+      "w": [
+        "Monografik tahlil",
+        "Topografik tahlil",
+        "Iqtisodiy tahlil"
+      ],
+      "x": "«Eng keng qo'llaniladigan usul statistik tahlil bo'lib, unda chastota koeffitsiyenti, ya'ni 1000 ishchiga to'g'ri keladigan baxtsiz hodisalar soni, va og'irlik koeffitsiyenti, ya'ni bitta hodisaga to'g'ri keladigan layoqatsizlikning o'rtacha davomiyligi, hisoblanadi.»"
+    },
+    {
+      "q": "Topografik usulda nima belgilanadi?",
+      "c": "Korxona rejasida hodisa joyi, sababi va zararlangan tana qismi",
+      "w": [
+        "Hodisa vaqti, ish turi, jabrlanuvchi kasbi va yoshi",
+        "Tadbirlarning iqtisodiy samarasi",
+        "Barcha usullarning birlashgan natijasi"
+      ],
+      "x": "«topografik usul esa korxona rejasida hodisa joyi, sababi va zararlangan tana qismini belgilab, xavfli nuqtalarni aniqlaydi.»"
+    },
+    {
+      "q": "Texnika xavfsizligi nuqtai nazaridan qurilmalarning qaysi kamchiligi shikastlanishga sabab bo'ladi?",
+      "c": "Harakatlanuvchi qismlarning to'silmaganligi",
+      "w": [
+        "Kranlarning muntazam texnik nazoratdan o'tkazilishi",
+        "Xavfli zonalarning to'silishi",
+        "Yoritilganlikning yaxshilanishi"
+      ],
+      "x": "«Texnika xavfsizligi nuqtai nazaridan qurilmalarning konstruktiv kamchiliklari, ya'ni harakatlanuvchi qismlarning to'silmaganligi, mashinani tez to'xtatuvchi qurilmaning yo'qligi, qo'l asboblarining tok o'tkazuvchi qismi izolyatsiyalanmaganligi kiradi.»"
+    },
+    {
+      "q": "Kimyoviy kuyishlarning oldini olish uchun kislotali ballonlar qanday tashiladi?",
+      "c": "Savatli idishlarga solib tashiladi",
+      "w": [
+        "Metall bort o'rnatilgan aravachalarda tashiladi",
+        "Kranlar yordamida zanjir va kanatlarda tashiladi",
+        "Yuk o'zi tushmaydigan moslamali aravachada tashiladi"
+      ],
+      "x": "«Ko'taruvchi kranlarni muntazam texnik nazoratdan o'tkazish, zanjir, kanat va ushlab turuvchi qurilmalarni davriy tekshirish, burilishlarda transport vositalariga balandligi 120-130 santimetr bo'lgan metall bort o'rnatish, kimyoviy kuyishlarni oldini olish uchun kislotali ballonlarni savatli idishlarga solib tashish ham chora-tadbirlar qatoriga kiradi.»"
+    },
+    {
+      "q": "Ishchilarga har bir baxtsiz hodisani darhol sex boshlig'iga bildirish zarurligi nima sababdan tushuntiriladi?",
+      "c": "Hisobga olinmagan hodisalar tahlilni kambag'allashtiradi",
+      "w": [
+        "Maishiy shikastlanish ishlab chiqarish shikastiga aylanadi",
+        "Texnik inspektor hisobotni chorakda bir marta tuzadi",
+        "Chastota koeffitsiyenti hodisalar soniga bo'linadi"
+      ],
+      "x": "«chunki hisobga olinmagan hodisalar tahlilni kambag'allashtiradi.»"
+    }
+  ],
+  "038": [
+    {
+      "q": "Sog'liqni saqlash qonunining asosiy vazifalaridan biri qaysi?",
+      "c": "Sog'lom turmush tarzini shakllantirish",
+      "w": [
+        "Birlamchi tibbiy-sanitariya yordamini tashkil etish",
+        "Epidemiologik monitoring o'tkazish",
+        "Davlat tizimini boshqarish"
+      ],
+      "x": "«Qonunning asosiy vazifalari uchta: fuqarolarning sog'liqni saqlashga doir huquqlarini davlat tomonidan kafolatlashni ta'minlash, sog'lom turmush tarzini shakllantirish va davlat organlari, korxonalar, muassasalar, tashkilotlar hamda jamoat birlashmalarining sog'liqni saqlash sohasidagi faoliyatini huquqiy tartibga solish.»"
+    },
+    {
+      "q": "Qaysi biri sog'liqni saqlashning asosiy tamoyillaridan?",
+      "c": "Profilaktika chora-tadbirlarining ustunligi",
+      "w": [
+        "Davlat tizimining xususiy tizimdan ustunligi",
+        "Pullik xizmatlarning bepul yordamdan ustunligi",
+        "Tibbiy ko'riklarning ixtiyoriyligi"
+      ],
+      "x": "«Asosiy tamoyillar: sog'liqni saqlash sohasida inson huquqlariga rioya etilishi, aholining barcha qatlamlari tibbiy yordamdan foydalana olishi, profilaktika chora-tadbirlarining ustunligi, sog'lig'ini yo'qotgan fuqarolarning ijtimoiy himoyasi va tibbiyot fanining amaliyot bilan birligi.»"
+    },
+    {
+      "q": "O'zbekistonda qanday sog'liqni saqlash tizimi amal qiladi?",
+      "c": "Davlat, xususiy va boshqa tizimlar yig'indisidan iborat yagona tizim",
+      "w": [
+        "Sug'urta va maqsadli fondlar mablag'laridan iborat yagona tizim",
+        "Davlat va xususiy tizimlarga bo'ysunmaydigan mustaqil tizim",
+        "Vazirlik va viloyat boshqarmalaridan iborat yagona tizim"
+      ],
+      "x": "«O'zbekistonda davlat, xususiy va boshqa tizimlar yig'indisidan iborat yagona sog'liqni saqlash tizimi amal qiladi.»"
+    },
+    {
+      "q": "Davlat tizimi muassasalari aholiga qanday hajmda tibbiy yordam ko'rsatadi?",
+      "c": "Davlat kafolatlagan hajmda bepul",
+      "w": [
+        "Fuqarolar badallari hajmida pullik",
+        "Sug'urta mablag'lari hajmida ixtiyoriy",
+        "Litsenziya olingan hajmda shartnoma asosida"
+      ],
+      "x": "«Davlat tizimi muassasalari aholiga davlat kafolatlagan hajmda bepul tibbiy yordam ko'rsatadi.»"
+    },
+    {
+      "q": "Qaysi manba sog'liqni saqlashni moliyalashtirish manbalariga kiradi?",
+      "c": "Maqsadli fondlar mablag'lari",
+      "w": [
+        "Mahalliy hokimiyat jarimalari mablag'lari",
+        "Dori ishlab chiqaruvchilar soliqlari mablag'lari",
+        "Davlat sanitariya nazorati jarimalari mablag'lari"
+      ],
+      "x": "«Sog'liqni saqlash moliyalashtirish manbalari bir nechta: davlat byudjeti mablag'lari, tibbiy sug'urta mablag'lari, maqsadli fondlar, kafolatdan ortiq va pullik xizmatlar uchun olingan mablag'lar, korxona, tashkilot va fuqarolarning ixtiyoriy va xayriya badallari hamda bank kreditlari.»"
+    },
+    {
+      "q": "Qonunda tibbiy yordamning asosiy turlaridan qaysi biri alohida modda bilan yoritilgan?",
+      "c": "Ixtisoslashgan tibbiy yordam",
+      "w": [
+        "Sud-tibbiy ekspertiza yordami",
+        "Farmatsevtika xizmati yordami",
+        "Dori ishlab chiqaruvchilar yordami"
+      ],
+      "x": "«Qonunda tibbiy yordamning asosiy turlari alohida moddalarda yoritilgan: birlamchi tibbiy-sanitariya yordami, shoshilinch va tez tibbiy yordam hamda ixtisoslashgan tibbiy yordam.»"
+    },
+    {
+      "q": "Davlat sanitariya nazoratini kim amalga oshiradi?",
+      "c": "Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati",
+      "w": [
+        "Sog'liqni saqlash vazirligi huzuridagi maqsadli fondlar xizmati",
+        "Mahalliy ijro etuvchi hokimiyat organlarining sanitariya xizmati",
+        "Viloyat sog'liqni saqlashni boshqarish organlarining nazorat xizmati"
+      ],
+      "x": "«Davlat sanitariya nazoratini O'zbekiston Respublikasi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati amalga oshiradi.»"
+    },
+    {
+      "q": "Sanitariya-epidemiologiya xizmati qo'mitasining raisi kim hisoblanadi va uni kim tayinlaydi?",
+      "c": "Bosh davlat sanitariya vrachi, uni Prezident tayinlaydi",
+      "w": [
+        "Sog'liqni saqlash vaziri, uni Vazirlar Mahkamasi tayinlaydi",
+        "Hududiy boshqarma boshlig'i, uni qo'mita tayinlaydi",
+        "Tuman bo'limi bosh vrachi, uni hokimiyat tayinlaydi"
+      ],
+      "x": "«uning raisi bir vaqtning o'zida Bosh davlat sanitariya vrachi bo'lib, Prezident tomonidan tayinlanadi»"
+    },
+    {
+      "q": "Qaysi biri fuqarolarning sog'liqni saqlash sohasidagi huquqlariga kiradi?",
+      "c": "Oilaviy shifokor tanlash huquqi",
+      "w": [
+        "Sog'liqni saqlash siyosatini tasdiqlash huquqi",
+        "Dori ishlab chiqaruvchilarni litsenziyalash huquqi",
+        "Tibbiy ko'rikni o'tkazuvchi muassasani tanlash huquqi"
+      ],
+      "x": "«Har bir oila oilaviy shifokor tanlash huquqiga ega, voyaga yetmaganlar esa dispanser nazoratida bo'lish va davolanish, sanitariya-gigiyena ta'limi olish huquqiga ega.»"
+    },
+    {
+      "q": "Sog'liqni saqlash siyosati va dasturlarini kim tasdiqlaydi va moliyalashtiradi?",
+      "c": "Vazirlar Mahkamasi",
+      "w": [
+        "Sog'liqni saqlash vazirligi",
+        "Mahalliy ijro etuvchi hokimiyat organlari",
+        "Bosh davlat sanitariya vrachi"
+      ],
+      "x": "«Vazirlar Mahkamasi sog'liqni saqlash siyosati va dasturlarini tasdiqlaydi va moliyalashtiradi, davlat tizimini boshqaradi, sanitariya-epidemiologik nazoratni ta'minlaydi.»"
+    }
+  ],
+  "039": [
+    {
+      "q": "Sanitariya-epidemiologiya xizmati tizimi Sog'liqni saqlash vazirligi huzurida qanday shaklda tashkil etilgan?",
+      "c": "Qo'mita shaklida",
+      "w": [
+        "Vazirlik shaklida",
+        "Boshqarma shaklida",
+        "Bo'lim shaklida"
+      ],
+      "x": "«Tizim Sog'liqni saqlash vazirligi huzuridagi qo'mita shaklida tashkil etilgan, uning raisi Bosh davlat sanitariya vrachi hisoblanadi.»"
+    },
+    {
+      "q": "Tuman va shahar bo'limlari kimga bo'ysunadi va kimning oldida hisobdor bo'ladi?",
+      "c": "Hududiy boshqarmalarga",
+      "w": [
+        "Bevosita qo'mitaga",
+        "Sog'liqni saqlash vazirligiga",
+        "Bosh davlat sanitariya vrachiga"
+      ],
+      "x": "«Hududiy boshqarmalar bevosita qo'mitaga bo'ysunadi, tuman va shahar bo'limlari esa hududiy boshqarmalarga bo'ysunadi va ularning oldida hisobdor bo'ladi.»"
+    },
+    {
+      "q": "Xizmatning asosiy vazifalaridan biri qaysi?",
+      "c": "Xavfli omillarni boshqarish va monitoring qilish",
+      "w": [
+        "Mudofaa vazirligi bo'linmalarini boshqarish",
+        "Ma'muriy javobgarlik choralarini bekor qilish",
+        "Dezinfeksiya, dezinseksiya va deratizatsiyani to'xtatish"
+      ],
+      "x": "«Sanitariya-epidemiologiya xizmatining asosiy vazifalari: sanitariya-epidemiologiya sohasidagi xavf-xatarlarni aniqlash va baholash, yuqumli kasalliklarning tabiiy o'choqlari ustidan epidemiologik monitoring va epidemiyaga qarshi profilaktik tadbirlar majmuini amalga oshirish, laboratoriyalar faoliyatini yo'lga qo'yish, xavfli omillarni boshqarish va monitoring qilish hamda jamoat salomatligi bo'yicha davlat siyosatini amalga oshirish.»"
+    },
+    {
+      "q": "Davlat sanitariya nazorati nima?",
+      "c": "Qonunchilik buzilishlarining oldini olish, ularni aniqlash va bartaraf etishga doir faoliyat",
+      "w": [
+        "Laboratoriya faoliyatini yo'lga qo'yish va natijalarini muvofiqlashtirishga doir faoliyat",
+        "Sog'lom turmush tarzini targ'ib qilish va tibbiy profilaktikaga doir faoliyat",
+        "Ommaviy zaharlanishlarni ro'yxatga olish bazasini yuritishga doir faoliyat"
+      ],
+      "x": "«Davlat sanitariya nazorati qonunchilik buzilishlarining oldini olish, ularni aniqlash va bartaraf etishga doir faoliyat hisoblanadi.»"
+    },
+    {
+      "q": "Aniqlangan huquqbuzarliklarni bartaraf etish uchun qanday muddat belgilanadi?",
+      "c": "Oltmish kundan ortiq bo'lmagan muddat",
+      "w": [
+        "O'n kundan ortiq bo'lmagan muddat",
+        "Bir yildan ortiq bo'lmagan muddat",
+        "Yetmish kundan ortiq bo'lmagan muddat"
+      ],
+      "x": "«Aniqlangan huquqbuzarliklarni bartaraf etish uchun yuridik va jismoniy shaxslarga oltmish kundan ortiq bo'lmagan muddat belgilanadi.»"
+    },
+    {
+      "q": "Nazorat mansabdor shaxslarining huquqlaridan biri qaysi?",
+      "c": "Obyektlar faoliyatini vaqtincha to'xtatish va taqiqlash",
+      "w": [
+        "Fuqarolarga bepul tibbiy yordam ko'rsatishni tashkil etish",
+        "Milliy referens laboratoriyani boshqarish va muvofiqlashtirish",
+        "Sanitariya qoidalarini o'zgartirish va yangilarini tasdiqlash"
+      ],
+      "x": "«Nazorat mansabdor shaxslari qonunchilik buzilishlarini bartaraf etishni talab qilish, qurilish va rekonstruksiya loyihalarini ko'rib chiqish va xulosa berish, obyektlarga kirish, xodimlarni ishdan chetlashtirish bo'yicha taklif kiritish, obyektlar faoliyatini vaqtincha to'xtatish va taqiqlash huquqiga ega.»"
+    },
+    {
+      "q": "Milliy referens laboratoriya nima qiladi?",
+      "c": "Respublikadagi laboratoriyalari natijalarini muvofiqlashtiradi va amaliy-uslubiy yordam ko'rsatadi",
+      "w": [
+        "Tekshiruv obyektlari ro'yxatini tuzadi va ularga majburiy ko'rsatmalar berib, ijrosini nazorat qiladi",
+        "Oziq-ovqatdan zaharlanishlarni ro'yxatga olib, aybdorlarga ma'muriy choralarni qo'llaydi",
+        "Xodimlarni majburiy tibbiy ko'riklardan o'tkazadi va ularga ma'lumotnoma berib boradi"
+      ],
+      "x": "«Milliy referens laboratoriya respublikadagi sanitariya-gigiyena, radiologiya, toksikologiya, bakteriologiya, parazitologiya va virusologiya laboratoriyalari natijalarini muvofiqlashtiradi va ularga amaliy-uslubiy yordam ko'rsatadi.»"
+    },
+    {
+      "q": "Mehnat gigiyenasi, toksikologiya va zaharli ximikatlar gigiyenasi bo'limi nimani nazorat qiladi?",
+      "c": "Kasb kasalliklari yuzaga kelishi holatlari ustidan nazorat",
+      "w": [
+        "Oziq-ovqat xom ashyosi importi holatlari ustidan nazorat",
+        "Ommaviy zaharlanishlarni ro'yxatga olish bazasi ustidan nazorat",
+        "Yuqumli kasalliklarning tabiiy o'choqlari ustidan nazorat"
+      ],
+      "x": "«kasb kasalliklari yuzaga kelishi holatlari ustidan nazorat qiladi.»"
+    },
+    {
+      "q": "Yuqumli va parazitar kasallik manbai bo'lgan shaxslarni vaqtincha ishdan chetlashtirish haqida kimga taqdimnoma kiritiladi?",
+      "c": "Ish beruvchilarga taqdimnoma kiritiladi",
+      "w": [
+        "Tuman va shahar bo'limlariga taqdimnoma kiritiladi",
+        "Mahalliy hokimiyatga taqdimnoma kiritiladi",
+        "Hududiy boshqarmaga taqdimnoma kiritiladi"
+      ],
+      "x": "«Yuqumli va parazitar kasallik manbai bo'lgan, shuningdek tibbiy ko'rikdan o'z vaqtida o'tmagan shaxslarni vaqtincha ishdan chetlashtirish haqida ish beruvchilarga taqdimnoma kiritiladi.»"
+    },
+    {
+      "q": "Yuridik shaxslar va yakka tartibdagi tadbirkorlarning majburiyati qaysi?",
+      "c": "Avariya va texnologik buzilishlar haqida ishonchli axborot berish",
+      "w": [
+        "Qurilish va rekonstruksiya loyihalarini ko'rib chiqish",
+        "Nazorat obyektlari ro'yxatini tuzish",
+        "Tibbiyot statistikasiga uslubiy rahbarlik qilish"
+      ],
+      "x": "«avariya va texnologik buzilishlar haqida mahalliy hokimiyat va nazorat organlariga ishonchli axborot berishi shart.»"
+    },
+    {
+      "q": "Xizmat qaysi laboratoriyalar faoliyatini yo'lga qo'yadi?",
+      "c": "Sanitariya-gigiyena, radiatsion gigiyena va fizik omillar laboratoriyalari",
+      "w": [
+        "Maxsus ovqat, bepul sut va xodimlar kasallanishi laboratoriyalari",
+        "Hududiy boshqarma, tuman bo'limi va qo'mita laboratoriyalari",
+        "Kasaba uyushmasi, ish beruvchi va mansabdor shaxslar laboratoriyalari"
+      ],
+      "x": "«Xizmat sanitariya-gigiyena, radiatsion gigiyena, fizik omillar, bakteriologiya, virusologiya, parazitologiya va o'ta xavfli kasalliklar tashxisi bo'yicha laboratoriyalar faoliyatini yo'lga qo'yadi.»"
+    }
+  ],
+  "040": [
+    {
+      "q": "Uch yoshgacha bola statsionarda davolanganda ota yoki onaga nima beriladi?",
+      "c": "Mehnatga layoqatsizlik varaqasi",
+      "w": [
+        "Davriy tibbiy ko'rik dalolatnomasi",
+        "Tug'ruq haqidagi tibbiy guvohnoma",
+        "Davriy ko'rik natijasi varaqasi"
+      ],
+      "x": "«Uch yoshgacha bolalar hamda qo'shimcha qarovga muhtoj og'ir kasal katta yoshdagi bolalar statsionarda davolanganda ota yoki ona, yoxud boshqa parvarishlovchi bolasi yonida bo'lishi uchun sharoit yaratiladi va mehnatga layoqatsizlik varaqasi beriladi.»"
+    },
+    {
+      "q": "Generativ funksiyaga xavf tug'diruvchi omillarga qaysilar kiradi?",
+      "c": "Tebranish, qorin sohasiga bosim, og'irlik ko'tarish va tik turib ishlash",
+      "w": [
+        "Shovqin, mikroiqlim, majburiy ish holati va jismoniy zo'riqish",
+        "Elektromagnit nurlanish, mikroiqlim va majburiy ish holati",
+        "Shaxsiy gigiena xonalari, alohida mehnat rejimlari va ish holatini o'zgartirish"
+      ],
+      "x": "«Generativ funksiyaga xavf tug'diruvchi omillarga tebranish, qorin sohasiga bosim, og'irlik ko'tarish, tik turib ishlash, ionlashtiruvchi nurlanish va ayrim kimyoviy moddalar kiradi.»"
+    },
+    {
+      "q": "Kasb bilan bog'liq zararlar nechta guruhga bo'linadi?",
+      "c": "Uch guruhga",
+      "w": [
+        "To'rt guruhga",
+        "Ikki guruhga",
+        "Bir guruhga"
+      ],
+      "x": "«Kasb bilan bog'liq zararlar uch guruhga bo'linadi: ayol va erkakka bir xil ta'sir qiluvchi omillar, ayolga kuchliroq ta'sir qiluvchi omillar va generativ funksiyaga xavf soluvchi omillar.»"
+    },
+    {
+      "q": "Ayollar mehnatini muhofaza qilishda ish joylarini tashkil etishda qanday ishga yo'l qo'yilmaydi?",
+      "c": "Kichik tos sohasida qizitadigan yuzalar bilan ishlashga",
+      "w": [
+        "Ayollar uchun shaxsiy gigiena xonalarini tashkil etishga",
+        "Ish holatlarini vaqti-vaqti bilan o'zgartirib turishga",
+        "Alohida mehnat rejimlari yaratib berishga"
+      ],
+      "x": "«Profilaktika texnik, texnologik va sanitar-texnik tadbirlardan iborat: ish joylarini tashkil etishda qorin va kichik tos sohasida qizitadigan yuzalar bilan ishlashga yo'l qo'yilmaydi, ish holatlari tez-tez o'zgartirilib turiladi, ayollar uchun alohida mehnat rejimlari yaratiladi, ularga shaxsiy gigiena xonalari tashkil etiladi.»"
+    },
+    {
+      "q": "Ayollar yilda kamida necha marta akusher-ginekolog ko'rigidan o'tishi shart?",
+      "c": "Yilda kamida bir marta",
+      "w": [
+        "Ikki yilda kamida bir marta",
+        "Uch yilda kamida bir marta",
+        "Yilda kamida uch marta"
+      ],
+      "x": "«Ayollar dastlabki va davriy tibbiy ko'riklardan o'tishi hamda yilda kamida bir marta akusher-ginekolog ko'rigidan o'tishi shart.»"
+    },
+    {
+      "q": "Jismoniy yoki psixik rivojlanishida nuqsoni bo'lgan tarbiyalanuvchilar guruhi qanday davriylikda ko'rikdan o'tadi?",
+      "c": "Yilda kamida ikki marta ko'riladi",
+      "w": [
+        "Yilda bir marta ko'riladi",
+        "Uch yilda bir marta ko'riladi",
+        "Dastlabki ko'rikda bir marta ko'riladi"
+      ],
+      "x": "«Tarbiyalanuvchilar tuman yoki shahar tibbiyot birlashmasi tasdiqlagan reja asosida tibbiy ko'rikdan o'tadi, ularning jismoniy yoki psixik rivojlanishida nuqsoni bo'lgan guruhi yilda kamida ikki marta ko'riladi.»"
+    },
+    {
+      "q": "Qaysi yoshdagi voyaga yetmaganlar tibbiy aralashuvga rozilik berish yoki rad etish huquqiga ega?",
+      "c": "O'n to'rt yoshdan oshgan voyaga yetmaganlar",
+      "w": [
+        "O'n yoshdan oshgan voyaga yetmaganlar",
+        "Uch yoshdan oshgan voyaga yetmaganlar",
+        "Bir yoshdan oshgan voyaga yetmaganlar"
+      ],
+      "x": "«O'n to'rt yoshdan oshgan voyaga yetmaganlar ma'lumot asosida tibbiy aralashuvga rozilik berish yoki rad etish huquqiga ega.»"
+    },
+    {
+      "q": "Bir yoshgacha bolalar o'limi bir yilda kamaysa, kamayish qachon haqiqiy hisoblanadi?",
+      "c": "Kamida uch yil davomida bir xil saqlansagina",
+      "w": [
+        "Kamida ikki yil davomida bir xil saqlansagina",
+        "Kamida bir yil davomida bir xil saqlansagina",
+        "Kamida uch oy davomida bir xil saqlansagina"
+      ],
+      "x": "«kamayish kamida uch yil davomida bir xil saqlansagina u haqiqiy hisoblanadi.»"
+    },
+    {
+      "q": "Tug'ilgan chaqaloqlar qancha muddat ichida ro'yxatga olinadi?",
+      "c": "Bir oy ichida",
+      "w": [
+        "Bir yil ichida",
+        "Uch yil ichida",
+        "Ikki oy ichida"
+      ],
+      "x": "«chaqaloqlar bir oy ichida ro'yxatga olinadi.»"
+    },
+    {
+      "q": "Bir yoshgacha bolalar kasallanishiga qaysi omillar ta'sir qiladi?",
+      "c": "Tug'ilishdagi vazni, tug'ruq davridagi salomatligi va oziqlantirish xarakteri",
+      "w": [
+        "Ota-onaning yoshi, yashash sharoiti, oilaviy ahvoli va tibbiy yordamning mavjudligi",
+        "Ona mehnatining og'irligi, tebranish, ish holati va qorin sohasiga bosim",
+        "Emlash ishlari, dispanser nazorati, muassasadagi mebel va yoritilganlik darajasi"
+      ],
+      "x": "«Bir yoshgacha bolalar kasallanishiga chaqaloqning tug'ilishdagi vazni, tug'ruq davridagi salomatligi va ularni bir yoshgacha oziqlantirish xarakteri ta'sir qiladi»"
+    }
+  ]
+}
