@@ -1,0 +1,308 @@
+{
+ "004": [
+  {
+   "q": "Ichimlik suvining bir kub santimetrida mikroblarning umumiy soni nechadan oshmasligi kerak?",
+   "c": "Umumiy mikroblar soni 100 dan oshmasligi",
+   "w": [
+    "Umumiy mikroblar soni 3 dan oshmasligi",
+    "Umumiy mikroblar soni 200 dan oshmasligi",
+    "Umumiy mikroblar soni 25 dan oshmasligi"
+   ],
+   "x": "«mikroblarning umumiy soni 100 dan, bir kub detsimetrda ichak tayoqchalari guruhi bakteriyalari (koli-indeks) 3 dan oshmasligi kerak»"
+  },
+  {
+   "q": "25 dm3 suvda nimalar bo'lmasligi shart?",
+   "c": "Sodda jonivorlar sistalari va gelmint tuxumlari",
+   "w": [
+    "Esherixiyalar va kolifaglar",
+    "Ichak tayoqchalari guruhi bakteriyalari",
+    "Koli-indeks va umumiy mikroblar"
+   ],
+   "x": "«25 dm3 suvda ichak patogen sodda jonivorlari sistalari hamda gelmint tuxumlari bo'lmasligi shart»"
+  },
+  {
+   "q": "Toza suv rezervuaridan keyin erkin qoldiq xlor qancha bo'lishi kerak?",
+   "c": "Erkin qoldiq xlor 0,2-0,5 mg/dm3",
+   "w": [
+    "Erkin qoldiq xlor 0,8-1,2 mg/dm3",
+    "Erkin qoldiq xlor 0,1-0,3 mg/dm3",
+    "Erkin qoldiq xlor 3,0 mg/dm3"
+   ],
+   "x": "«erkin qoldiq xlor 0,2-0,5 mg/dm3 bo'lishi»"
+  },
+  {
+   "q": "Suv aminlanganda bog'langan xlor miqdori qancha bo'lishi kerak?",
+   "c": "Bog'langan xlor miqdori 0,8-1,2 mg/dm3",
+   "w": [
+    "Bog'langan xlor miqdori 0,2-0,5 mg/dm3",
+    "Bog'langan xlor miqdori 0,1-0,3 mg/dm3",
+    "Bog'langan xlor miqdori 3,0 mg/dm3"
+   ],
+   "x": "«bog'langan xlor bo'yicha baholanadi: uning miqdori 0,8-1,2 mg/dm3»"
+  },
+  {
+   "q": "Ozon aralashtirish kamerasida kamida qancha ta'sir ettiriladi?",
+   "c": "Kamida 12 daqiqa",
+   "w": [
+    "Kamida 30 daqiqa",
+    "Kamida 60 daqiqa",
+    "Kamida 3 daqiqa"
+   ],
+   "x": "«aralashtirish kamerasida kamida 12 daqiqa ta'sir ettiriladi»"
+  },
+  {
+   "q": "Shaxta quduqlari qaysi qatlamdan suv oladi?",
+   "c": "Birinchi bosimsiz suv qatlamidan",
+   "w": [
+    "Qatlamlararo bosimli qatlamdan",
+    "Tuproq suvi qatlamidan",
+    "Artezian qatlamidan"
+   ],
+   "x": "«Shaxta quduqlari birinchi bosimsiz suv qatlamidan suv oladi»"
+  },
+  {
+   "q": "Quduq ifloslanish manbalaridan yer osti suvi oqimi bo'yicha kamida qancha yuqorida joylashtiriladi?",
+   "c": "Kamida 50 m yuqorida",
+   "w": [
+    "Kamida 20 m yuqorida",
+    "Kamida 30 m yuqorida",
+    "Kamida 25 m yuqorida"
+   ],
+   "x": "«kanalizatsiya qurilmalari va korxonalardan kamida 50 m yuqorida joylashtirish kerak»"
+  },
+  {
+   "q": "Qaysi yer osti suvlari eng barqaror va ishonchli hisoblanadi?",
+   "c": "Qatlamlararo suvlar",
+   "w": [
+    "Tuproq suvlari, ya'ni verxovodka",
+    "Grunt suvlari birinchi suv qatlamida",
+    "Buloqlar odatda sifatli suvlar"
+   ],
+   "x": "«Qatlamlararo suvlar suv o'tkazmaydigan qatlamlar orasida joylashgani uchun sanitariya-epidemiologik jihatdan eng barqaror va ishonchlidir»"
+  },
+  {
+   "q": "Himoyalangan yer osti suvida birinchi kamar suv olish joyidan kamida qancha masofada o'rnatiladi?",
+   "c": "Kamida 30 m",
+   "w": [
+    "Kamida 50 m",
+    "Kamida 100 m",
+    "Kamida 200 m"
+   ],
+   "x": "«Yer osti suvi himoyalangan bo'lsa, birinchi kamar suv olish joyidan kamida 30 m»"
+  },
+  {
+   "q": "Oqar suvlarda birinchi kamar suv olishdan yuqoriga qancha masofada o'rnatiladi?",
+   "c": "Yuqoriga kamida 200 m",
+   "w": [
+    "Yuqoriga kamida 100 m",
+    "Yuqoriga kamida 50 m",
+    "Yuqoriga kamida 25 m"
+   ],
+   "x": "«Oqar suvlarda u suv olishdan yuqoriga kamida 200 m, pastga 100 m»"
+  }
+ ],
+ "005": [
+  {
+   "q": "Vodoprovod suvining necha foizi ochiq suv havzalaridan olinadi?",
+   "c": "Taxminan 85 foizi",
+   "w": [
+    "Taxminan 99 foizi",
+    "Taxminan 30 foizi",
+    "Taxminan 50 foizi"
+   ],
+   "x": "«Vodoprovod suvining taxminan 85 foizi ochiq suv havzalaridan olinadi»"
+  },
+  {
+   "q": "Tindirgichlarda suv qancha vaqt turadi?",
+   "c": "Taxminan 4-8 soat",
+   "w": [
+    "Taxminan 30-60 soat",
+    "Taxminan 10-15 soat",
+    "Taxminan 1-2 soat"
+   ],
+   "x": "«suv ular orqali juda sekin oqadi va taxminan 4-8 soat turadi»"
+  },
+  {
+   "q": "Sekin ishlaydigan filtrda suv qanday tezlikda o'tadi?",
+   "c": "Sekin filtrda tezlik 0,3 m/soat",
+   "w": [
+    "Sekin filtrda tezlik 5-8 m/soat",
+    "Sekin filtrda tezlik 9-12 m/soat",
+    "Sekin filtrda tezlik 1000 m3/soat"
+   ],
+   "x": "«suv 0,3 m/soat tezlikda 1 m qalinlikdagi mayda qum qatlamidan o'tadi»"
+  },
+  {
+   "q": "Koagulyant sarfi 1 litr suvga qancha?",
+   "c": "Koagulyant sarfi 30 mg dan 200 mg gacha",
+   "w": [
+    "Koagulyant sarfi 0,5-1 mg gacha",
+    "Koagulyant sarfi 10-20 mg gacha",
+    "Koagulyant sarfi 1-2 mg gacha"
+   ],
+   "x": "«Koagulyant sarfi 1 litr suvga 30 mg dan 200 mg gacha»"
+  },
+  {
+   "q": "Poliakrilamid flokulyanti 1 litrga qancha qo'shiladi?",
+   "c": "1 litrga 0,5-1 mg",
+   "w": [
+    "1 litrga 30 mg",
+    "1 litrga 10-20 mg",
+    "1 litrga 200 mg"
+   ],
+   "x": "«1 litrga 0,5-1 mg miqdorida qo'shilganda»"
+  },
+  {
+   "q": "Tezkor filtrdan suv qancha tezlikda o'tadi?",
+   "c": "5-8 m/soat tezlikda",
+   "w": [
+    "0,3 m/soat tezlikda",
+    "9-12 m/soat tezlikda",
+    "1000 m3/soat tezlikda"
+   ],
+   "x": "«suv tezkor filtrdan 5-8 m/soat tezlikda o'tadi»"
+  },
+  {
+   "q": "Xlorli ohakda odatda qancha faol xlor bo'ladi?",
+   "c": "Xlorli ohakda 20-25 foiz faol xlor",
+   "w": [
+    "Xlorli ohakda 50-52 foiz faol xlor",
+    "Xlorli ohakda 99 foiz faol xlor",
+    "Xlorli ohakda 85 foiz faol xlor"
+   ],
+   "x": "«Xlorli ohakda odatda 20-25 foiz faol xlor bo'ladi»"
+  },
+  {
+   "q": "Giperxlorlashda 1 litrga qancha xlor qo'shiladi?",
+   "c": "1 litrga 10-20 mg xlor",
+   "w": [
+    "1 litrga 0,3-0,5 mg xlor",
+    "1 litrga 0,5-1 mg xlor",
+    "1 litrga 200 mg xlor"
+   ],
+   "x": "«1 litrga 10-20 mg xlor qo'shiladigan giperxlorlash»"
+  },
+  {
+   "q": "Ozonning oksidlanish potensiali qancha?",
+   "c": "Ozonning potensiali +1,9 V",
+   "w": [
+    "Ozonning potensiali +1,36 V",
+    "Ozonning potensiali +0,5 V",
+    "Ozonning potensiali +7,2 V"
+   ],
+   "x": "«uning oksidlanish potensiali +1,9 V bo'lib»"
+  },
+  {
+   "q": "Ultrabinafsha nurlashda vegetativ shakllar qancha vaqtda qirilib ketadi?",
+   "c": "1-2 daqiqalik nurlashda",
+   "w": [
+    "3-5 daqiqalik nurlashda",
+    "12 daqiqalik nurlashda",
+    "30 daqiqalik nurlashda"
+   ],
+   "x": "«1-2 daqiqalik nurlashda patogen mikroblarning vegetativ shakllari qirilib ketadi»"
+  }
+ ],
+ "006": [
+  {
+   "q": "Manba zonasining birinchi belbog'i qanday ataladi?",
+   "c": "Qat'iy rejimli belbog'",
+   "w": [
+    "Cheklov belbog'i",
+    "Kuzatuv belbog'i",
+    "Sanitariya himoya yo'lagi"
+   ],
+   "x": "«birinchisi qat'iy rejimli belbog', ikkinchisi cheklov belbog'i, uchinchisi kuzatuv belbog'i deb ataladi»"
+  },
+  {
+   "q": "Manba zonasining uchinchi belbog'i qanday ataladi?",
+   "c": "Kuzatuv belbog'i",
+   "w": [
+    "Qat'iy rejimli belbog'",
+    "Cheklov belbog'i",
+    "Sanitariya himoya yo'lagi"
+   ],
+   "x": "«ikkinchisi cheklov belbog'i, uchinchisi kuzatuv belbog'i deb ataladi»"
+  },
+  {
+   "q": "Ikkinchi belbog' qaysi ifloslanishdan himoya qilishga yo'naltirilgan?",
+   "c": "Mikrob ifloslanishidan",
+   "w": [
+    "Kimyoviy ifloslanishdan",
+    "Tasodifiy ifloslanishdan",
+    "Qasddan ifloslanishdan"
+   ],
+   "x": "«Ikkinchi belbog' mikrob, uchinchisi kimyoviy ifloslanishdan himoya qilishga yo'naltirilgan»"
+  },
+  {
+   "q": "Uchinchi belbog' qaysi ifloslanishdan himoya qilishga yo'naltirilgan?",
+   "c": "Kimyoviy ifloslanishdan",
+   "w": [
+    "Mikrob ifloslanishidan",
+    "Tasodifiy ifloslanishdan",
+    "Qasddan ifloslanishdan"
+   ],
+   "x": "«Ikkinchi belbog' mikrob, uchinchisi kimyoviy ifloslanishdan himoya qilishga yo'naltirilgan»"
+  },
+  {
+   "q": "Yetarli himoyalanmagan yer osti suvlarida birinchi belbog' qancha masofada o'rnatiladi?",
+   "c": "Kamida 50 m",
+   "w": [
+    "Kamida 30 m",
+    "Kamida 15 m",
+    "Kamida 100 m"
+   ],
+   "x": "«yetarli himoyalanmagan suvlarda kamida 50 m masofada o'rnatiladi»"
+  },
+  {
+   "q": "Birinchi belbog' masofalari sanitariya xizmati bilan kelishib qancha gacha qisqartirilishi mumkin?",
+   "c": "Masofa 15 va 25 m gacha qisqartirilishi mumkin",
+   "w": [
+    "Masofa 30 va 50 m gacha qisqartirilishi mumkin",
+    "Masofa 100 va 200 m gacha qisqartirilishi mumkin",
+    "Masofa 3 va 5 m gacha qisqartirilishi mumkin"
+   ],
+   "x": "«15 va 25 m gacha qisqartirilishi mumkin»"
+  },
+  {
+   "q": "Uchinchi belbog' chegarasi kimyoviy ifloslanish yetib bormaydigan eng kam vaqt qancha?",
+   "c": "Kamida 25 yil",
+   "w": [
+    "Kamida 3-5 sutka",
+    "Kamida 10 yil",
+    "Kamida 100 yil"
+   ],
+   "x": "«kamida 25 yildan oldin yetmasligi sharti bilan hisoblanadi»"
+  },
+  {
+   "q": "Oqar suvli joyda birinchi belbog' suv olish joyidan yuqoriga qancha masofada o'rnatiladi?",
+   "c": "Yuqoriga kamida 200 m",
+   "w": [
+    "Yuqoriga kamida 100 m",
+    "Yuqoriga kamida 50 m",
+    "Yuqoriga kamida 500 m"
+   ],
+   "x": "«suv olish joyidan yuqoriga kamida 200 m, pastga kamida 100 m»"
+  },
+  {
+   "q": "Yer usti manbasida ikkinchi belbog' uchun mikrobli o'z-o'zini tozalash vaqti qancha?",
+   "c": "Kamida 3-5 sutka",
+   "w": [
+    "Kamida 25 yil",
+    "Kamida 100 sutka",
+    "Kamida 60 sutka"
+   ],
+   "x": "«mikrobli o'z-o'zini tozalash uchun kamida 3-5 sutka bo'ladigan masofaga»"
+  },
+  {
+   "q": "Diametri 1000 mm gacha suv o'tkazgichlar uchun yer osti suvi bo'lmaganda himoya yo'lagi qancha?",
+   "c": "Kamida 10 m",
+   "w": [
+    "Kamida 20 m",
+    "Kamida 50 m",
+    "Kamida 100 m"
+   ],
+   "x": "«diametri 1000 mm gacha quvurlar uchun kamida 10 m, undan yo'g'onlari uchun kamida 20 m»"
+  }
+ ]
+}

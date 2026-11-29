@@ -1,0 +1,308 @@
+{
+ "007": [
+  {
+   "q": "Ftorlash boshqa maxsus usullardan nimasi bilan farq qiladi?",
+   "c": "Suvga modda qo'shadi, qolganlari chiqaradi",
+   "w": [
+    "Suvdan modda chiqaradi, qolganlari qo'shadi",
+    "Suvni zararsizlantiradi, qolganlari tindiradi",
+    "Suvni yumshatadi, qolganlari rangsizlantiradi"
+   ],
+   "x": "«u suvga modda qo'shadi, qolganlari esa chiqaradi»"
+  },
+  {
+   "q": "Temirsizlantirishda suv qaysi qurilmalarda sepiladi?",
+   "c": "Gradirnya deb ataladigan qurilmalarda",
+   "w": [
+    "Tindirgich qurilmalarda",
+    "Filtr qurilmalarda",
+    "Reagent xo'jaligi qurilmalarda"
+   ],
+   "x": "«u gradirnya deb ataladigan maxsus qurilmalarda sepiladi»"
+  },
+  {
+   "q": "Reagentli temirsizlantirishdan keyin suvdagi temir miqdori qanchadan oshmasligi kerak?",
+   "c": "Temir 0,3 mg/l dan oshmasligi",
+   "w": [
+    "Temir 5 mg/l dan oshmasligi",
+    "Temir 0,0005 mg/l dan oshmasligi",
+    "Temir 10 mg/l dan oshmasligi"
+   ],
+   "x": "«suvdagi temir miqdori esa 0,3 mg/l dan oshmasligi kerak»"
+  },
+  {
+   "q": "Suv tozalashda qaysi xavflilik sinfidagi reagentlarga ruxsat beriladi?",
+   "c": "3-4-xavflilik sinfidagi reagentlarga",
+   "w": [
+    "1-2-xavflilik sinfidagi reagentlarga",
+    "2B guruhdagi reagentlarga",
+    "1-4-xavflilik sinfidagi reagentlarga"
+   ],
+   "x": "«Faqat 3-4-xavflilik sinfidagi reagentlarga ruxsat beriladi»"
+  },
+  {
+   "q": "Poliakrilamid flokulyantlaridagi akrilamidning suvdagi ruxsat etilgan miqdori qancha?",
+   "c": "Akrilamid 0,0005 mg/l",
+   "w": [
+    "Akrilamid 0,05 mg/l",
+    "Akrilamid 0,3 mg/l",
+    "Akrilamid 5 mg/l"
+   ],
+   "x": "«suvdagi ruxsat etilgan miqdori 0,0005 mg/l ga teng»"
+  },
+  {
+   "q": "Teskari osmosda suv qanday bosimda membranadan o'tadi?",
+   "c": "50-100 atmosfera bosimida",
+   "w": [
+    "4-5 atmosfera bosimida",
+    "65-70 atmosfera bosimida",
+    "2-3 atmosfera bosimida"
+   ],
+   "x": "«Teskari osmosda suv 50-100 atmosfera bosimida»"
+  },
+  {
+   "q": "Ion almashinuvi qanday suvga mos keladi?",
+   "c": "Tuzi 2-3 g/l gacha bo'lgan suvga",
+   "w": [
+    "Tuzi 50-100 g/l gacha bo'lgan suvga",
+    "Tuzi 30-40 g/l gacha bo'lgan suvga",
+    "Tuzi 65-70 g/l gacha bo'lgan suvga"
+   ],
+   "x": "«ion almashinuvi esa tuzi 2-3 g/l gacha bo'lgan suvga mos keladi»"
+  },
+  {
+   "q": "Chuchuklantirilgan suvda mineralizatsiya kamida qancha bo'lishi kerak?",
+   "c": "Kamida 100 mg/l",
+   "w": [
+    "Kamida 200 mg/l",
+    "Kamida 500 mg/l",
+    "Kamida 30 mg/l"
+   ],
+   "x": "«mineralizatsiya kamida 100 mg/l bo'lishi kerak»"
+  },
+  {
+   "q": "Deftorlash qachon ko'rsatiladi?",
+   "c": "Ftor 1,5 mg/l dan oshganda",
+   "w": [
+    "Ftor 0,7 mg/l dan kam bo'lganda",
+    "Ftor 0,4 mg/l dan oshganda",
+    "Ftor 2,5 mg/l dan kam bo'lganda"
+   ],
+   "x": "«Deftorlash suvdagi ftor miqdori 1,5 mg/l dan oshganda»"
+  },
+  {
+   "q": "Ftorlangan suvda ftor miqdori qaysi oraliqda saqlanadi?",
+   "c": "0,7-1,5 mg/l oralig'ida",
+   "w": [
+    "1,5-2,0 mg/l oralig'ida",
+    "0,2-0,5 mg/l oralig'ida",
+    "3-4 mg/l oralig'ida"
+   ],
+   "x": "«ya'ni 0,7-1,5 mg/l oralig'ida saqlanadi»"
+  }
+ ],
+ "008": [
+  {
+   "q": "0083-24-son SanQvaN nechta ilovadan iborat?",
+   "c": "11 ta ilovadan",
+   "w": [
+    "5 ta ilovadan",
+    "7 ta ilovadan",
+    "26 ta ilovadan"
+   ],
+   "x": "«Qoidalar 11 ta ilovadan iborat»"
+  },
+  {
+   "q": "0083-24-son SanQvaN Adliya vazirligida qachon ro'yxatga olingan?",
+   "c": "2024-yil 13-dekabrda",
+   "w": [
+    "2024-yil 22-noyabrda",
+    "2019-yil 11-dekabrda",
+    "2020-yil 25-iyulda"
+   ],
+   "x": "«U 2024-yil 13-dekabrda Adliya vazirligida 321 raqami bilan ro'yxatga olindi»"
+  },
+  {
+   "q": "Sanitariya-muhofaza zonalarini belgilash Vazirlar Mahkamasining qaysi qaroriga asoslanadi?",
+   "c": "981-son qaroriga",
+   "w": [
+    "26-son qaroriga",
+    "321-son qaroriga",
+    "6035-son qaroriga"
+   ],
+   "x": "«Vazirlar Mahkamasining 2019-yil 11-dekabrdagi 981-son qaroriga asosida»"
+  },
+  {
+   "q": "Moddalar konsentratsiyalarining ruxsat etilgan qiymatiga nisbatlari yig'indisi qanchadan katta bo'lmasligi kerak?",
+   "c": "1,0 dan katta bo'lmasligi",
+   "w": [
+    "2,0 dan katta bo'lmasligi",
+    "0,5 dan katta bo'lmasligi",
+    "4,0 dan katta bo'lmasligi"
+   ],
+   "x": "«ruxsat etilgan qiymatiga nisbatlari yig'indisi 1,0 dan katta bo'lmasligi»"
+  },
+  {
+   "q": "Yer usti suvlarida quruq qoldiq mineralizatsiyasi qanchadan oshmasligi kerak?",
+   "c": "Quruq qoldiq 1000 mg/dm3",
+   "w": [
+    "Quruq qoldiq 20 mg/dm3",
+    "Quruq qoldiq 500 mg/dm3",
+    "Quruq qoldiq 4,0 mg/dm3"
+   ],
+   "x": "«yer usti suvlarida quruq qoldiq mineralizatsiyasi 1000 mg/dm3 dan oshmasligi»"
+  },
+  {
+   "q": "Yer usti suvida erigan kislorod qanchadan kam bo'lmasligi kerak?",
+   "c": "4,0 mg O2/dm3 dan kam bo'lmasligi",
+   "w": [
+    "2,0 mg O2/dm3 dan kam bo'lmasligi",
+    "20 mg O2/dm3 dan kam bo'lmasligi",
+    "0,5 mg O2/dm3 dan kam bo'lmasligi"
+   ],
+   "x": "«erigan kislorod 4,0 mg O2/dm3 dan kam bo'lmasligi»"
+  },
+  {
+   "q": "Oqmaydigan suv havzalarida birinchi poyas akvatoriya bo'yicha hamma yo'nalishda qancha masofada ajratiladi?",
+   "c": "Kamida 100 m",
+   "w": [
+    "Kamida 50 m",
+    "Kamida 200 m",
+    "Kamida 500 m"
+   ],
+   "x": "«akvatoriya bo'yicha hamma yo'nalishda kamida 100 m ajratiladi»"
+  },
+  {
+   "q": "Uchinchi poyasning yon chegarasi suv ayirg'ich chizig'i bo'ylab qancha masofada o'tadi?",
+   "c": "Suv ayirg'ich chizig'i bo'ylab 3-5 km",
+   "w": [
+    "Suv ayirg'ich chizig'i bo'ylab 500 m",
+    "Suv ayirg'ich chizig'i bo'ylab 100 m",
+    "Suv ayirg'ich chizig'i bo'ylab 300 m"
+   ],
+   "x": "«yon chegarasi suv ayirg'ich chizig'i bo'ylab 3-5 km o'tadi»"
+  },
+  {
+   "q": "Suv inshootlari birinchi poyasi filtrlar va nasos stansiyasidan qancha masofada o'rnatiladi?",
+   "c": "Kamida 30 m",
+   "w": [
+    "Kamida 10 m",
+    "Kamida 15 m",
+    "Kamida 300 m"
+   ],
+   "x": "«birinchi poyas rezerv sig'imlar, filtrlar va nasos stansiyasidan kamida 30 m, suv minorasidan kamida 10 m»"
+  },
+  {
+   "q": "Xlor ombori bo'lsa, turar joy binolarigacha masofa qancha bo'lishi kerak?",
+   "c": "Kamida 300 m",
+   "w": [
+    "Kamida 30 m",
+    "Kamida 100 m",
+    "Kamida 500 m"
+   ],
+   "x": "«turar joy binolarigacha masofa 300 m dan kam bo'lmasligi kerak»"
+  }
+ ],
+ "009": [
+  {
+   "q": "Qaysi tuproq sanitariya nazoratining asosiy obyekti hisoblanadi?",
+   "c": "Madaniy qatlam",
+   "w": [
+    "Tabiiy tuproq",
+    "Asfalt qoplama",
+    "Beton qoplama"
+   ],
+   "x": "«madaniy qatlam esa sanitariya nazoratining asosiy obyektidir»"
+  },
+  {
+   "q": "Tarkibida 90 foiz qum va 10 foiz loy bo'lgan tuproq nima deyiladi?",
+   "c": "Qumloq",
+   "w": [
+    "Loytuproq",
+    "Torfli tuproq",
+    "Qumli tuproq"
+   ],
+   "x": "«Tuproqda 90 foiz qum va 10 foiz loy bo'lsa u qumloq»"
+  },
+  {
+   "q": "Biologik va kimyoviy tozalanish uchun eng qulay g'ovaklik qancha?",
+   "c": "Eng qulay g'ovaklik 60-65 foiz",
+   "w": [
+    "Eng qulay g'ovaklik 40 foiz",
+    "Eng qulay g'ovaklik 82 foiz",
+    "Eng qulay g'ovaklik 10-30 foiz"
+   ],
+   "x": "«eng qulay g'ovaklik 60-65 foiz atrofidagi qiymatdir»"
+  },
+  {
+   "q": "Torfli tuproqda g'ovaklik qancha foizga yetadi?",
+   "c": "Torfli tuproqda g'ovaklik 82 foiz",
+   "w": [
+    "Torfli tuproqda g'ovaklik 40 foiz",
+    "Torfli tuproqda g'ovaklik 65 foiz",
+    "Torfli tuproqda g'ovaklik 23 foiz"
+   ],
+   "x": "«qumli tuproqda u taxminan 40 foiz, torfli tuproqda esa 82 foizga yetadi»"
+  },
+  {
+   "q": "Havo o'tkazuvchanlik nimaga bog'liq?",
+   "c": "G'ovaklar kattaligiga",
+   "w": [
+    "Umumiy g'ovaklikka",
+    "Namlik sig'imiga",
+    "Kapillyarlikka"
+   ],
+   "x": "«Havo o'tkazuvchanlik faqat g'ovaklar kattaligiga bog'liq bo'lib, umumiy g'ovaklikka bog'liq emas»"
+  },
+  {
+   "q": "Mayda zarrachali loyli tuproqlarda suv qanday ko'tariladi?",
+   "c": "Sekin, lekin baland ko'tariladi",
+   "w": [
+    "Yuqori, ammo past ko'tariladi",
+    "Baland va yuqori ko'tariladi",
+    "Sekin va past ko'tariladi"
+   ],
+   "x": "«Mayda zarrachali loyli tuproqlarda suv sekin, lekin baland ko'tariladi»"
+  },
+  {
+   "q": "Mineral moddalarning qancha qismini kvars tashkil qiladi?",
+   "c": "Mineral moddalarning 60-80 foizi",
+   "w": [
+    "Mineral moddalarning 90 foizi",
+    "Mineral moddalarning 10-30 foizi",
+    "Mineral moddalarning 3-4 foizi"
+   ],
+   "x": "«Mineral moddalarning 60-80 foizini kristalli kremnezem yoki kvars tashkil qiladi»"
+  },
+  {
+   "q": "Toza tuproqda Xlebnikov sanitariya soni qancha?",
+   "c": "Toza tuproqda 0,98-1",
+   "w": [
+    "Toza tuproqda 0,85-0,86",
+    "Toza tuproqda 0,70",
+    "Toza tuproqda 2-3"
+   ],
+   "x": "«Toza tuproqda u 0,98-1 ga teng»"
+  },
+  {
+   "q": "Nitrifikatsiyada Nitrosomonas nimani oksidlaydi?",
+   "c": "Ammiakni nitritga",
+   "w": [
+    "Nitritni nitratga",
+    "Nitratni azotga",
+    "Siydikchilni ammiakka"
+   ],
+   "x": "«Nitrosomonas ammiakni nitritga, Nitrobacter esa nitritni nitratga oksidlaydi»"
+  },
+  {
+   "q": "Tuproq ifloslanmagan hisoblanishi uchun biokimyoviy ko'rsatkichlar qanchadan ortiq o'zgarmasligi kerak?",
+   "c": "25 foizdan ortiq o'zgarmasligi",
+   "w": [
+    "50 foizdan ortiq o'zgarmasligi",
+    "10 foizdan ortiq o'zgarmasligi",
+    "3-4 foizdan ortiq o'zgarmasligi"
+   ],
+   "x": "«biokimyoviy ko'rsatkichlar 25 foizdan ortiq o'zgarmasa»"
+  }
+ ]
+}

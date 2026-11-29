@@ -1,0 +1,308 @@
+{
+ "016": [
+  {
+   "q": "Markazlashgan tizimda barcha funksional bo'linmalar qayerda joylashadi?",
+   "c": "Bitta ko'p qavatli binoda",
+   "w": [
+    "Bir, ikki yoki uch qavatli binolarda tarqoq",
+    "Bitta bosh binoda va alohida binolarda",
+    "O'tish yo'llari bilan birlashtirilgan bloklarda"
+   ],
+   "x": "«Markazlashgan tizimda barcha funksional bo'linmalar bitta ko'p qavatli binoda joylashadi»"
+  },
+  {
+   "q": "Tarqoq tizimning kamchiliklaridan biri qaysi?",
+   "c": "Ovqatni tashib kelish tufayli uning sifati pasayishi",
+   "w": [
+    "Bemorlarni ajratish va osoyishtalikni saqlash yomonlashishi",
+    "Quyosh nuri va toza havodan foydalanish kamayishi",
+    "Asbob-uskunalardan oqilona foydalanish qiyinlashishi"
+   ],
+   "x": "«ovqatni tashib kelish tufayli uning sifati pasayishidadir»"
+  },
+  {
+   "q": "O'zbekistonda qaysi tizim eng ko'p tarqalgan?",
+   "c": "Aralash tizim eng ko'p tarqalgan",
+   "w": [
+    "Markazlashgan tizim eng ko'p tarqalgan",
+    "Markazlashmagan tizim eng ko'p tarqalgan",
+    "Blokli tizim eng ko'p tarqalgan"
+   ],
+   "x": "«O'zbekistonda eng ko'p tarqalgan tizim aralash tizimdir»"
+  },
+  {
+   "q": "Yuqumli kasalliklar shifoxonasida o'rinlarning qancha qismi bokslarda bo'ladi?",
+   "c": "20 foizi bokslarda",
+   "w": [
+    "40 foizi bokslarda",
+    "70 foizi bokslarda",
+    "50 foizi bokslarda"
+   ],
+   "x": "«o'rinlarning 20 foizi bokslarda, 40 foizi yarim bokslarda, 40 foizi palatalarda bo'ladi»"
+  },
+  {
+   "q": "Bokslar va yarim bokslarda o'rinlar soni qanchadan oshmaydi?",
+   "c": "O'rinlar soni 2 tadan oshmaydi",
+   "w": [
+    "O'rinlar soni 3 tadan oshmaydi",
+    "O'rinlar soni 4 tadan oshmaydi",
+    "O'rinlar soni 7 tadan oshmaydi"
+   ],
+   "x": "«bokslar va yarim bokslarda o'rinlar soni 2 tadan oshmaydi»"
+  },
+  {
+   "q": "Bolalar bo'limlari qaysi qavatdan yuqori bo'lmagan qismda joylashadi?",
+   "c": "Beshinchi qavatdan yuqori bo'lmagan qismda",
+   "w": [
+    "Ikkinchi qavatdan yuqori bo'lmagan qismda",
+    "Uchinchi qavatdan yuqori bo'lmagan qismda",
+    "Birinchi qavatdan yuqori bo'lmagan qismda"
+   ],
+   "x": "«Bolalar bo'limlari beshinchi qavatdan yuqori bo'lmagan qismda»"
+  },
+  {
+   "q": "Yangi va qayta qurilayotgan shifoxonalarda 1 va 2 o'rinli palatalar qancha foizni tashkil etishi kerak?",
+   "c": "1 va 2 o'rinli palatalar 70 foizni tashkil etishi kerak",
+   "w": [
+    "1 va 2 o'rinli palatalar 50 foizni tashkil etishi kerak",
+    "1 va 2 o'rinli palatalar 40 foizni tashkil etishi kerak",
+    "1 va 2 o'rinli palatalar 60 foizni tashkil etishi kerak"
+   ],
+   "x": "«1 va 2 o'rinli palatalar 70 foizni tashkil etishi, qolganlari 3 o'rinli bo'lishi kerak»"
+  },
+  {
+   "q": "Yuqumli bo'lmagan kasalliklar palatasida bitta o'ringa qancha maydon ajratiladi?",
+   "c": "Bitta o'ringa 7 kvadrat metr",
+   "w": [
+    "Bitta o'ringa 25 kvadrat metr",
+    "Bitta o'ringa 12 kvadrat metr",
+    "Bitta o'ringa 3 kvadrat metr"
+   ],
+   "x": "«Yuqumli bo'lmagan kasalliklar palatasida bitta o'ringa 7 kvadrat metr maydon ajratiladi»"
+  },
+  {
+   "q": "Xo'jalik hovlisi asosiy davolash binosidan qanday masofada va qaysi tomonda joylashtiriladi?",
+   "c": "Kamida 30 metr uzoqda, shamolga teskari tomonda",
+   "w": [
+    "Kamida 15 metr uzoqda, shamolga teskari tomonda",
+    "Kamida 30 metr uzoqda, shamol tomonda",
+    "Kamida 25 metr uzoqda, shamol tomonda"
+   ],
+   "x": "«asosiy davolash binosidan kamida 30 metr uzoqda, shamolga teskari tomonda joylashtiriladi»"
+  },
+  {
+   "q": "Blokli tizimda alohida turgan bino-bloklar nima bilan birlashtiriladi?",
+   "c": "O'tish yo'llari orqali birlashtiriladi",
+   "w": [
+    "Umumiy ertola qavat orqali birlashtiriladi",
+    "Palata va yo'lak orqali birlashtiriladi",
+    "Umumiy ventilyatsiya orqali birlashtiriladi"
+   ],
+   "x": "«alohida turgan bino-bloklar o'tish yo'llari bilan birlashtiriladi»"
+  }
+ ],
+ "017": [
+  {
+   "q": "Gigiyena so'zi qaysi tildan va qaysi so'zdan olingan?",
+   "c": "Yunoncha hugienos so'zidan",
+   "w": [
+    "Lotincha hugienos so'zidan",
+    "Yunoncha sanitas so'zidan",
+    "Lotincha sanitas so'zidan"
+   ],
+   "x": "«Gigiyena yunoncha hugienos so'zidan olingan»"
+  },
+  {
+   "q": "Sanitariya so'zi qaysi tildan va qaysi so'zdan kelib chiqqan?",
+   "c": "Lotincha sanitas, ya'ni sog'liq so'zidan",
+   "w": [
+    "Yunoncha sanitas, ya'ni sog'liq so'zidan",
+    "Lotincha hugienos, ya'ni sog'liq so'zidan",
+    "Yunoncha hugienos, ya'ni sog'liq so'zidan"
+   ],
+   "x": "«Sanitariya lotincha sanitas, ya'ni sog'liq so'zidan kelib chiqqan»"
+  },
+  {
+   "q": "Gigiyenik normalashning nechta tamoyili bor?",
+   "c": "Normalashning to'rt tamoyili bor",
+   "w": [
+    "Normalashning uch tamoyili bor",
+    "Normalashning ikki tamoyili bor",
+    "Normalashning besh tamoyili bor"
+   ],
+   "x": "«Normalashning to'rt tamoyili bor»"
+  },
+  {
+   "q": "Sanitariya nazorati qanday ikki shaklda olib boriladi?",
+   "c": "Ogohlantiruvchi va joriy nazorat",
+   "w": [
+    "Rejali va rejadan tashqari nazorat",
+    "Laboratoriya va statistik nazorat",
+    "Ekspertiza va kuzatuv nazorati"
+   ],
+   "x": "«Nazorat ikki shaklda olib boriladi: yangi obyektlarni joylashtirish, loyihalash va foydalanishga qabul qilishdagi ogohlantiruvchi nazorat hamda ishlab turgan obyektlardagi joriy nazorat»"
+  },
+  {
+   "q": "Loyihalash va qurishdagi nazorat nechta bosqichdan iborat?",
+   "c": "Nazorat to'rt bosqichdan iborat",
+   "w": [
+    "Nazorat uch bosqichdan iborat",
+    "Nazorat ikki bosqichdan iborat",
+    "Nazorat besh bosqichdan iborat"
+   ],
+   "x": "«Loyihalash va qurishdagi nazorat to'rt bosqichdan iborat»"
+  },
+  {
+   "q": "Gigiyenik ekspertiza nechta bosqichda o'tadi?",
+   "c": "Ekspertiza uch bosqichda o'tadi",
+   "w": [
+    "Ekspertiza to'rt bosqichda o'tadi",
+    "Ekspertiza ikki bosqichda o'tadi",
+    "Ekspertiza besh bosqichda o'tadi"
+   ],
+   "x": "«Gigiyenik ekspertiza uch bosqichda o'tadi»"
+  },
+  {
+   "q": "Atmosferani ifloslantiruvchi obyektlar uchun zona masofasi xavflilik sinfiga qarab qancha o'zgaradi?",
+   "c": "Zona masofasi 50 dan 1000 metrgacha o'zgaradi",
+   "w": [
+    "Zona masofasi 100 dan 500 metrgacha o'zgaradi",
+    "Zona masofasi 50 dan 300 metrgacha o'zgaradi",
+    "Zona masofasi 300 dan 3000 metrgacha o'zgaradi"
+   ],
+   "x": "«Zona masofasi xavflilik sinfiga qarab 50 dan 1000 metrgacha o'zgaradi»"
+  },
+  {
+   "q": "Choraklik rejada tekshiruv muddati qanchadan oshmaydi?",
+   "c": "Tekshiruv muddati 10 kundan oshmaydi",
+   "w": [
+    "Tekshiruv muddati 5 kundan oshmaydi",
+    "Tekshiruv muddati 30 kundan oshmaydi",
+    "Tekshiruv muddati 2 kundan oshmaydi"
+   ],
+   "x": "«Choraklik rejada tekshiruv muddati 10 kundan oshmaydi»"
+  },
+  {
+   "q": "Tekshiruv buyrug'iga ilova qilingan savollar ro'yxati mas'ul mutaxassisga qachon topshiriladi?",
+   "c": "Muddatdan kamida 2 kun oldin",
+   "w": [
+    "Muddatdan kamida 10 kun oldin",
+    "Muddatdan kamida 30 kun oldin",
+    "Muddatdan kamida 5 kun oldin"
+   ],
+   "x": "«muddatdan kamida 2 kun oldin mas'ul mutaxassisga topshiriladi»"
+  },
+  {
+   "q": "Retrospektiv kuzatuv qaysi yo'nalishda boradi?",
+   "c": "Kasallikdan sababga qarab",
+   "w": [
+    "Omildan salomatlikka qarab",
+    "Sababdan kasallikka qarab",
+    "Kasallikdan salomatlikka qarab"
+   ],
+   "x": "«retrospektiv kuzatuv esa kasallikdan sababga qarab boradi»"
+  }
+ ],
+ "018": [
+  {
+   "q": "Gigiyena amaliyotidagi barcha usullar shartli ravishda nechta guruhga bo'linadi?",
+   "c": "Shartli ravishda ikki guruhga bo'linadi",
+   "w": [
+    "Shartli ravishda uch guruhga bo'linadi",
+    "Shartli ravishda to'rt guruhga bo'linadi",
+    "Shartli ravishda besh guruhga bo'linadi"
+   ],
+   "x": "«Gigiyena amaliyotidagi barcha usullar shartli ravishda ikki guruhga bo'linadi»"
+  },
+  {
+   "q": "Gigiyenik tekshiruvning eng qadimgi usuli qaysi?",
+   "c": "Sanitariya tavsifiy usul",
+   "w": [
+    "Laboratoriya-instrumental usul",
+    "Gigiyenik tajriba usuli",
+    "Sanitariya ekspertizasi usuli"
+   ],
+   "x": "«Sanitariya tavsifiy usul gigiyenik tekshiruvning eng qadimgi usuli bo'lib»"
+  },
+  {
+   "q": "Joyni tavsiflashda nimalar o'rganiladi?",
+   "c": "Relyef, yog'in suvlarining oqib ketishi va yashil o'simlik qoplami",
+   "w": [
+    "Fizik, kimyoviy, fiziologik va mikrobiologik tekshirish uslublari",
+    "Kasallanish, demografik ko'rsatkichlar va nogironlik darajasi",
+    "Laboratoriya hayvonlari organizmiga ta'sir yo'llari va mexanizmlari"
+   ],
+   "x": "«Joyni tavsiflashda relyef, yog'in suvlarining oqib ketishi, dunyo tomonlariga yo'nalish, ustun shamolga nisbatan joylashuv, tabiiy yoritilganlik va yashil o'simlik qoplami o'rganiladi»"
+  },
+  {
+   "q": "Laboratoriya-instrumental usullar qanday natija beradi?",
+   "c": "Ular obyektiv, miqdoriy va takrorlanadigan natija beradi",
+   "w": [
+    "Ular tashqi belgilarga qarab sifat baholashni beradi",
+    "Ular laboratoriya hayvonlarida sinash natijasini beradi",
+    "Ular aholi salomatligi ko'rsatkichlarini hisoblab beradi"
+   ],
+   "x": "«ular obyektiv, miqdoriy va takrorlanadigan natija beradi»"
+  },
+  {
+   "q": "Tajriba usulida laboratoriya sharoitida nima sun'iy yaratiladi?",
+   "c": "Muhitning kimyoviy va fizikaviy omillari",
+   "w": [
+    "Odamlarning haqiqiy hayot sharoiti",
+    "Yuqumli kasallik qo'zg'atuvchilari",
+    "Laboratoriya hayvonlarining organizmi"
+   ],
+   "x": "«Tajriba usulida laboratoriya sharoitida muhitning kimyoviy va fizikaviy omillari sun'iy yaratiladi»"
+  },
+  {
+   "q": "Salomatlik ko'rsatkichlari qaysi to'rt guruhga bo'linadi?",
+   "c": "Kasallanish, demografik, jismoniy rivojlanish va nogironlik",
+   "w": [
+    "Kasallanish, demografik, fizik va kimyoviy ko'rsatkichlar",
+    "Fizik, kimyoviy, biologik va radiologik ko'rsatkichlar",
+    "Jismoniy rivojlanish, kasallanish, ish qobiliyati va akklimatizatsiya"
+   ],
+   "x": "«Salomatlik ko'rsatkichlari to'rt guruhga bo'linadi: kasallanish, demografik, jismoniy rivojlanish va nogironlik»"
+  },
+  {
+   "q": "Havo uchun bir martalik ruxsat etilgan miqdor qancha vaqtlik tahlilda aniqlanadi?",
+   "c": "20-30 daqiqalik tahlilda",
+   "w": [
+    "5-10 daqiqalik tahlilda",
+    "50-60 daqiqalik tahlilda",
+    "30-40 daqiqalik tahlilda"
+   ],
+   "x": "«bir martalik miqdor 20-30 daqiqalik tahlilda aniqlanadi»"
+  },
+  {
+   "q": "Chiniqtirish nima?",
+   "c": "Organizmning himoya kuchlarini mashq qildiradigan tadbirlar majmuasi",
+   "w": [
+    "Muhitning omillarini sun'iy yaratadigan tadbirlar majmuasi",
+    "Zararli omillarning xavfsiz darajasini belgilaydigan tadbirlar majmuasi",
+    "Obyektning sanitariya holatini baholaydigan tadbirlar majmuasi"
+   ],
+   "x": "«Chiniqtirish organizmning himoya kuchlarini mashq qildiradigan va tashqi muhit omillariga chidamliligini oshiradigan tadbirlar majmuasidir»"
+  },
+  {
+   "q": "Chiniqtirishning qaysi usuli eng yengil hisoblanadi?",
+   "c": "Eng yengil usul havo vannalari",
+   "w": [
+    "Eng yengil usul quyinish muolajalari",
+    "Eng yengil usul yuvinish muolajalari",
+    "Eng yengil usul suv muolajalari"
+   ],
+   "x": "«Havo vannalari eng yengil, yuvinish va quyinish suv muolajalari esa keng ishlatiladigan usullardir»"
+  },
+  {
+   "q": "Akklimatizatsiyaning dastlabki davrida nima kuzatiladi?",
+   "c": "Fiziologik faoliyat zo'riqadi va ish qobiliyati pasayadi",
+   "w": [
+    "Fiziologik faoliyat tiklanadi va ish qobiliyati oshadi",
+    "Moddalar almashinuvi o'zgarmaydi va bioritm saqlanadi",
+    "Kasallanish kamayadi va chidamlilik sezilarli oshadi"
+   ],
+   "x": "«Dastlab fiziologik faoliyat zo'riqadi va ish qobiliyati pasayadi»"
+  }
+ ]
+}

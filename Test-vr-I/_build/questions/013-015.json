@@ -1,0 +1,328 @@
+{
+ "013": [
+  {
+   "q": "Shahar aholisi ijtimoiy ishlab chiqarishdagi ishtirokiga qarab nechta guruhga bo'linadi?",
+   "c": "Ishtirokiga qarab uch guruhga bo'linadi",
+   "w": [
+    "Ishtirokiga qarab ikki guruhga bo'linadi",
+    "Ishtirokiga qarab besh guruhga bo'linadi",
+    "Ishtirokiga qarab to'rt guruhga bo'linadi"
+   ],
+   "x": "«Shahar aholisi ijtimoiy ishlab chiqarishdagi ishtirokiga qarab uch guruhga bo'linadi»"
+  },
+  {
+   "q": "Qaysi shaharlar eng yirik hisoblanadi?",
+   "c": "Aholisi 1 mln dan yuqori shaharlar",
+   "w": [
+    "Aholisi 250 mingdan 1 mlngacha shaharlar",
+    "Aholisi 100 mingdan 250 minggacha shaharlar",
+    "Aholisi 50 mingdan kam shaharlar"
+   ],
+   "x": "«Shaharlar aholisi 1 mln dan yuqori bo'lsa eng yirik»"
+  },
+  {
+   "q": "Qishloq aholi punktlari qachon yirik guruhga kiradi?",
+   "c": "Aholisi 5 mingdan ko'p bo'lsa",
+   "w": [
+    "Aholisi 3-5 ming bo'lsa",
+    "Aholisi 1-3 ming bo'lsa",
+    "Aholisi 1 mingdan kam bo'lsa"
+   ],
+   "x": "«Qishloq aholi punktlarida 5 mingdan ko'p aholi yashasa yirik»"
+  },
+  {
+   "q": "Yo'ldosh shaharchalar yirik shahardan qancha uzoqlikda barpo etilishi mumkin?",
+   "c": "Yirik shahardan 60-80 km uzoqlikda",
+   "w": [
+    "Yirik shahardan 30-40 km uzoqlikda",
+    "Yirik shahardan 100-150 km uzoqlikda",
+    "Yirik shahardan 20 km uzoqlikda"
+   ],
+   "x": "«Yirik shahardan 60-80 km uzoqlikda 80-100 ming aholili yo'ldosh shaharchalar barpo etish mumkin»"
+  },
+  {
+   "q": "Ishchi va xizmatchilarning ish joyiga borish vaqti qancha bo'lishi kerak?",
+   "c": "Ish joyiga borish vaqti 30-40 daqiqadan oshmasligi kerak",
+   "w": [
+    "Ish joyiga borish vaqti 20 daqiqadan oshmasligi kerak",
+    "Ish joyiga borish vaqti 15 daqiqadan oshmasligi kerak",
+    "Ish joyiga borish vaqti 2 soatdan oshmasligi kerak"
+   ],
+   "x": "«Ishchi va xizmatchilarning ish joyiga borish vaqti 30-40 daqiqadan oshmasligi kerak»"
+  },
+  {
+   "q": "Turar joy obyektlari qurilishida qiyalikning maqbul qiymati qancha?",
+   "c": "Qiyalik 1,5-10 foizdan oshmaydi",
+   "w": [
+    "Qiyalik 5-7 foizdan oshmaydi",
+    "Qiyalik 25-40 foizdan oshmaydi",
+    "Qiyalik 50-60 foizdan oshmaydi"
+   ],
+   "x": "«qiyalikning maqbul qiymati 1,5-10 foizdan oshmaydi»"
+  },
+  {
+   "q": "Selitebe zonasi nimalar uchun mo'ljallangan?",
+   "c": "Turar-joy qurilishi, jamoat markazlari, ko'cha-yo'l tarmog'i va mehnat joylari",
+   "w": [
+    "Korxonalar, ilmiy muassasalar, kommunal-ombor obyektlari va tashqi transport",
+    "O'rmon-bog'lar, suv havzalari va qishloq xo'jaligi yerlarini birlashtirish",
+    "Bog', skver, bulvarlar va ochiq maydonlar tizimini birlashtirish"
+   ],
+   "x": "«Selitebe turar-joy qurilishi, jamoat markazlari, ko'cha-yo'l tarmog'i, umumiy foydalanishdagi ko'kalamzor va mehnat joylari uchun»"
+  },
+  {
+   "q": "Aeratsiya rejimi yerdan qanday balandlikda baholanadi?",
+   "c": "Yerdan 2 m balandlikda",
+   "w": [
+    "Yerdan 5-7 m balandlikda",
+    "Yerdan 20 m balandlikda",
+    "Yerdan 1,5 m balandlikda"
+   ],
+   "x": "«Aeratsiya rejimi yerdan 2 m balandlikda baholanadi»"
+  },
+  {
+   "q": "3-sinf korxonalar turar joydan qanday masofada joylashtiriladi?",
+   "c": "3-sinf korxonalar uchun 300 m",
+   "w": [
+    "3-sinf korxonalar uchun 500 m",
+    "3-sinf korxonalar uchun 100 m",
+    "3-sinf korxonalar uchun 50 m"
+   ],
+   "x": "«1-sinf 1000 m, 2-sinf 500 m, 3-sinf 300 m, 4-sinf 100 m, 5-sinf 50 m»"
+  },
+  {
+   "q": "Turar-joy rayoni chegarasida ko'kalamzor hududlar ulushi kamida qancha bo'lishi lozim?",
+   "c": "Kamida 25 foiz",
+   "w": [
+    "Kamida 10 foiz",
+    "Kamida 70 foiz",
+    "Kamida 15 foiz"
+   ],
+   "x": "«turar-joy rayoni chegarasida kamida 25 foiz bo'lishi lozim»"
+  }
+ ],
+ "014": [
+  {
+   "q": "Aholi punktini loyihalashda sanitariya nazorati organlari nima qiladi?",
+   "c": "Sanitariya topshirig'ini tuzadi, sanitariya tavsifini beradi",
+   "w": [
+    "Sanitariya topshirig'ini tuzadi, aholi soni va xarajatlarni belgilaydi",
+    "Sanitariya tavsifini beradi, korxonalar joylashishi va qurilish-montaj tashkilotlarini belgilaydi",
+    "Sanitariya nazoratini bekor qiladi, ko'kalamzor va dam olish joylarini belgilaydi"
+   ],
+   "x": "«Ular sanitariya topshirig'ini tuzadi, loyihalanayotgan yoki rekonstruksiya qilinayotgan punktning sanitariya tavsifini beradi»"
+  },
+  {
+   "q": "Mikrorayonning maydoni odatda qancha bo'ladi?",
+   "c": "Maydoni odatda 10-60 gektar",
+   "w": [
+    "Maydoni odatda 80-250 gektar",
+    "Maydoni odatda 3-4 gektar",
+    "Maydoni odatda 200-300 gektar"
+   ],
+   "x": "«Uning maydoni odatda 10-60 gektar, eng ko'pi bilan 80 gektar»"
+  },
+  {
+   "q": "Kundalik xizmat muassasalari mikrorayonda qanday radiusda joylashtiriladi?",
+   "c": "200-300 metr radiusda",
+   "w": [
+    "750 metr radiusda",
+    "1000 metr radiusda",
+    "25 metr radiusda"
+   ],
+   "x": "«kundalik xizmat muassasalari esa 200-300 metr radiusda joylashtiriladi»"
+  },
+  {
+   "q": "Turar joy rayonidagi muassasalarning xizmat radiusi qancha?",
+   "c": "Xizmat radiusi 1000 metrdan oshmaydi",
+   "w": [
+    "Xizmat radiusi 200-300 metrdan oshmaydi",
+    "Xizmat radiusi 50 metrdan oshmaydi",
+    "Xizmat radiusi 3000 metrdan oshmaydi"
+   ],
+   "x": "«xizmat radiusi 1000 metrdan oshmaydigan muassasalarni o'z ichiga oladi»"
+  },
+  {
+   "q": "Turar joy xonalarida insolyatsiya 22 martdan 22 sentabrgacha qancha uzluksiz bo'lishi kerak?",
+   "c": "Uzluksiz 2,5 soat",
+   "w": [
+    "Uzluksiz 3 soat",
+    "Uzluksiz 0,5-1 soat",
+    "Uzluksiz 1 soat"
+   ],
+   "x": "«Turar joy xonalarida insolyatsiya 22 martdan 22 sentabrgacha uzluksiz 2,5 soat»"
+  },
+  {
+   "q": "9 qavatli binolarning uzun tomonlari orasidagi masofa qancha bo'lishi kerak?",
+   "c": "9 qavatli binolarda kamida 40 metr",
+   "w": [
+    "9 qavatli binolarda kamida 25 metr",
+    "9 qavatli binolarda kamida 15 metr",
+    "9 qavatli binolarda kamida 50 metr"
+   ],
+   "x": "«2-4 qavatli binolarning uzun tomonlari orasi kamida 25 metr, 9 qavatli binolarda kamida 40 metr»"
+  },
+  {
+   "q": "Bir qatorli yashil polosa tovush darajasini qancha kamaytiradi?",
+   "c": "Bir qatorli 10-15 metrli polosa 4-5 dBA kamaytiradi",
+   "w": [
+    "Bir qatorli 10-15 metrli polosa 8-10 dBA kamaytiradi",
+    "Bir qatorli 10-15 metrli polosa 10-12 dBA kamaytiradi",
+    "Bir qatorli 10-15 metrli polosa 35 dBA kamaytiradi"
+   ],
+   "x": "«Bir qatorli 10-15 metrli polosa tovush darajasini 4-5 dBA»"
+  },
+  {
+   "q": "Rejali ko'kalamzorlashtirish havo haroratini qancha pasaytiradi?",
+   "c": "Havo haroratini 6-8 °C pasaytiradi",
+   "w": [
+    "Havo haroratini 15-24 °C pasaytiradi",
+    "Havo haroratini 4-5 °C pasaytiradi",
+    "Havo haroratini 40 °C pasaytiradi"
+   ],
+   "x": "«Rejali ko'kalamzorlashtirish havo haroratini 6-8 °C, tuproq va asfalt qoplamalari haroratini 15-24 °C pasaytiradi»"
+  },
+  {
+   "q": "Vannali va mahalliy suv isitgichli uylarda kishi boshiga sutkada qancha suv hisoblanadi?",
+   "c": "Sutkada 150-200 litr",
+   "w": [
+    "Sutkada 92-120 litr",
+    "Sutkada 230-290 litr",
+    "Sutkada 40-50 litr"
+   ],
+   "x": "«vannali va mahalliy suv isitgichli uylarda 150-200 litr»"
+  },
+  {
+   "q": "Chiqindi yig'ish maydonchasi qanday o'lchamda bo'ladi?",
+   "c": "12 x 12 metr o'lchamda",
+   "w": [
+    "20 x 20 metr o'lchamda",
+    "5 x 5 metr o'lchamda",
+    "12 x 20 metr o'lchamda"
+   ],
+   "x": "«Chiqindi yig'ish maydonchasi 12 x 12 metr o'lchamda»"
+  },
+  {
+   "q": "Poliklinika va uning filiallari uchun qatnov radiusi qancha?",
+   "c": "Poliklinika va uning filiallari uchun 750 metr",
+   "w": [
+    "Poliklinika va uning filiallari uchun 300 metr",
+    "Poliklinika va uning filiallari uchun 500 metr",
+    "Poliklinika va uning filiallari uchun 1000 metr"
+   ],
+   "x": "«poliklinika va uning filiallari uchun 750 metr»"
+  }
+ ],
+ "015": [
+  {
+   "q": "Ruhiy, yuqumli va sil kasalliklari yo'nalishidagi DPM turar joy hududidan kamida qancha uzoqda joylashtiriladi?",
+   "c": "Kamida 100 metr uzoqda",
+   "w": [
+    "Kamida 25 metr uzoqda",
+    "Kamida 20 metr uzoqda",
+    "Kamida 750 metr uzoqda"
+   ],
+   "x": "«turar joy hududidan kamida 100 metr uzoqda joylashtiriladi»"
+  },
+  {
+   "q": "1000 va undan ortiq o'rinli ruhiy, yuqumli yoki sil muassasalari uchun turar joygacha masofa qancha?",
+   "c": "Kamida 500 metr",
+   "w": [
+    "Kamida 100 metr",
+    "Kamida 50 metr",
+    "Kamida 20 metr"
+   ],
+   "x": "«1000 va undan ortiq o'rinli bunday muassasalar uchun masofa kamida 500 metr»"
+  },
+  {
+   "q": "Avval sil kasalliklariga qarshi muassasa joylashgan uchastka necha yil konservatsiya qilinadi?",
+   "c": "Bir yil konservatsiya qilinadi",
+   "w": [
+    "Ikki yil konservatsiya qilinadi",
+    "Uch yil konservatsiya qilinadi",
+    "Besh yil konservatsiya qilinadi"
+   ],
+   "x": "«u bir yil konservatsiya qilinadi»"
+  },
+  {
+   "q": "Sil muassasasi o'rnida tuproqning qancha qatlami olib tashlanadi?",
+   "c": "Tuproqning kamida 30 santimetrli qatlami",
+   "w": [
+    "Tuproqning kamida 10 santimetrli qatlami",
+    "Tuproqning kamida 50 santimetrli qatlami",
+    "Tuproqning kamida 3 santimetrli qatlami"
+   ],
+   "x": "«tuproqning kamida 30 santimetrli qatlami olib tashlanadi»"
+  },
+  {
+   "q": "Kasalxonaga tutash hududda ekvivalent shovqin darajasi qanchagacha ruxsat etiladi?",
+   "c": "Kunduzi 45, kechasi 35 dBA",
+   "w": [
+    "Kunduzi 55, kechasi 40 dBA",
+    "Kunduzi 40, kechasi 45 dBA",
+    "Kunduzi 35, kechasi 55 dBA"
+   ],
+   "x": "«kasalxona va klinikalarga tutash hududda kunduzi 45, kechasi 35 dBA ekvivalent daraja ruxsat etiladi»"
+  },
+  {
+   "q": "50 o'ringacha bo'lgan shifoxonada bitta bemor o'rniga uchastka maydoni qancha ajratiladi?",
+   "c": "50 o'ringacha bo'lganda 250 kvadrat metr",
+   "w": [
+    "50 o'ringacha bo'lganda 140 kvadrat metr",
+    "50 o'ringacha bo'lganda 80 kvadrat metr",
+    "50 o'ringacha bo'lganda 60 kvadrat metr"
+   ],
+   "x": "«Bitta bemor o'rniga 50 o'ringacha bo'lganda 250, 51-100 o'rinda 250-180, 101-200 o'rinda 180-140, 201-400 o'rinda 140-100, 401-800 o'rinda 100-80, 801-1000 o'rinda 80-60, 1000 dan ortiq o'rinda 60 kvadrat metr ajratiladi»"
+  },
+  {
+   "q": "Bolalar shifoxonasida bitta o'ringa belgilangan maydon qanday koeffitsiyent bilan oshiriladi?",
+   "c": "Maydon 1,5 koeffitsiyent bilan oshiriladi",
+   "w": [
+    "Maydon 2,5 koeffitsiyent bilan oshiriladi",
+    "Maydon 0,5 koeffitsiyent bilan oshiriladi",
+    "Maydon 1,2 koeffitsiyent bilan oshiriladi"
+   ],
+   "x": "«Bolalar shifoxonasi uchun bitta o'ringa belgilangan maydon 1,5 koeffitsiyent bilan oshiriladi»"
+  },
+  {
+   "q": "Binolarning joylashuvi 22 martdan 22 sentabrgacha qancha uzluksiz insolyatsiyani ta'minlashi kerak?",
+   "c": "Uzluksiz 3 soatlik insolyatsiyani",
+   "w": [
+    "Uzluksiz 2,5 soatlik insolyatsiyani",
+    "Uzluksiz 0,5-1 soatlik insolyatsiyani",
+    "Uzluksiz 1 soatlik insolyatsiyani"
+   ],
+   "x": "«22 martdan 22 sentabrgacha uzluksiz 3 soatlik insolyatsiya»"
+  },
+  {
+   "q": "Butalar yorug'lik teshiklaridan qancha masofada ekiladi?",
+   "c": "Kamida 5 metr uzoqda",
+   "w": [
+    "Kamida 10 metr uzoqda",
+    "Kamida 25 metr uzoqda",
+    "Kamida 3 metr uzoqda"
+   ],
+   "x": "«butalar yorug'lik teshiklaridan kamida 5 metr uzoqda ekiladi»"
+  },
+  {
+   "q": "Shifoxonalarda ko'kalamzorlashtirilgan hudud bitta o'ringa qancha bo'lishi shart?",
+   "c": "Bitta o'ringa kamida 25 kvadrat metr",
+   "w": [
+    "Bitta o'ringa kamida 10 kvadrat metr",
+    "Bitta o'ringa kamida 50 kvadrat metr",
+    "Bitta o'ringa kamida 15 kvadrat metr"
+   ],
+   "x": "«ko'kalamzorlashtirilgan hudud bitta o'ringa kamida 25 kvadrat metr bo'lishi shart»"
+  },
+  {
+   "q": "Tez tibbiy yordam stansiyasi avtotransport turargohidan turar joy uylarigacha qancha masofada bo'lishi shart?",
+   "c": "Kamida 50 metr",
+   "w": [
+    "Kamida 25 metr",
+    "Kamida 30 metr",
+    "Kamida 100 metr"
+   ],
+   "x": "«Tez tibbiy yordam stansiyasi avtotransport turargohidan turar joy uylarigacha kamida 50 metr bo'lishi shart»"
+  }
+ ]
+}

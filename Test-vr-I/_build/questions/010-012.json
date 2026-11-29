@@ -1,0 +1,308 @@
+{
+ "010": [
+  {
+   "q": "Tifoparatif guruh salmonellalari tuproqning chuqur qatlamlarida qancha yashashi mumkin?",
+   "c": "Salmonellalar 400 kungacha yashaydi",
+   "w": [
+    "Salmonellalar 2-3 hafta yashaydi",
+    "Salmonellalar 2 oygacha yashaydi",
+    "Salmonellalar 13 hafta yashaydi"
+   ],
+   "x": "«Tifoparatif guruh salmonellalari tuproqning chuqur qatlamlarida 400 kungacha yashashi mumkin»"
+  },
+  {
+   "q": "Spora hosil qiluvchi anaerob mikroorganizmlar tuproqda qancha saqlanadi?",
+   "c": "Sporali anaeroblar 20-25 yilgacha saqlanadi",
+   "w": [
+    "Sporali anaeroblar 1-2 oygacha saqlanadi",
+    "Sporali anaeroblar 400 kungacha saqlanadi",
+    "Sporali anaeroblar 6 oygacha saqlanadi"
+   ],
+   "x": "«Spora hosil qiluvchi anaerob mikroorganizmlar tuproqda 20-25 yilgacha saqlanadi»"
+  },
+  {
+   "q": "Qaysi sporalar mayda jarohatlar va shikastlangan teri orqali organizmga kiradi?",
+   "c": "Qoqshol va gazli gangrena",
+   "w": [
+    "Kuydirgi va botulizm",
+    "Ich terlama va vabo",
+    "Sil va poliomielit"
+   ],
+   "x": "«Qoqshol va gazli gangrena sporalari mayda jarohatlar, shikastlangan teri va kuygan to'qimalar orqali organizmga kiradi»"
+  },
+  {
+   "q": "Geogelmint tuxumlarining yetilishi uchun qanday harorat kerak?",
+   "c": "Yetilish uchun 12-38 daraja harorat",
+   "w": [
+    "Yetilish uchun 7-20 daraja harorat",
+    "Yetilish uchun 40-45 daraja harorat",
+    "Yetilish uchun 60-70 daraja harorat"
+   ],
+   "x": "«Yetilish uchun 12-38 daraja harorat, yetarli namlik va erkin kislorod kerak»"
+  },
+  {
+   "q": "Bitta urg'ochi askarida odam ichagida qancha tuxum qo'yishi mumkin?",
+   "c": "Bitta urg'ochi askarida 24 000 tagacha tuxum qo'yishi mumkin",
+   "w": [
+    "Bitta urg'ochi askarida 12-38 tagacha tuxum qo'yishi mumkin",
+    "Bitta urg'ochi askarida 1,5-5 tagacha tuxum qo'yishi mumkin",
+    "Bitta urg'ochi askarida 20-25 tagacha tuxum qo'yishi mumkin"
+   ],
+   "x": "«Bitta urg'ochi askarida odam ichagida 24 000 tagacha tuxum qo'yishi mumkin»"
+  },
+  {
+   "q": "Ich terlama epidemiyalaridan birida bolalar bog'chasi tarbiyalanuvchilarining necha foizi kasallangan?",
+   "c": "Tarbiyalanuvchilarning 60 foizi 36 kun ichida",
+   "w": [
+    "Tarbiyalanuvchilarning 36 foizi 60 kun ichida",
+    "Tarbiyalanuvchilarning 20 foizi 12 kun ichida",
+    "Tarbiyalanuvchilarning 10 foizi 36 kun ichida"
+   ],
+   "x": "«bolalar bog'chasi tarbiyalanuvchilarining 60 foizi 36 kun ichida kasallangan»"
+  },
+  {
+   "q": "Sinantrop pashsha lichinkalari qaysi maydonda aniqlansa, tuproq qoniqarsiz hisoblanadi?",
+   "c": "20 x 20 sm maydonda",
+   "w": [
+    "5 x 5 m maydonda",
+    "15 gektar maydonda",
+    "0-10 sm qatlamda"
+   ],
+   "x": "«lichinka yoki g'umbaklari 20 x 20 sm maydonda»"
+  },
+  {
+   "q": "Yuqori xavfli zonalarda ichak tayoqchasi indeksi qancha bo'lsa tuproq toza hisoblanadi?",
+   "c": "Indeks 1-9 bo'lsa toza",
+   "w": [
+    "Indeks 10 va undan yuqori bo'lsa toza",
+    "Indeks 1-99 bo'lsa toza",
+    "Indeks 100 dan yuqori bo'lsa toza"
+   ],
+   "x": "«ichak tayoqchasi va enterokokklar indeksi 1-9 bo'lsa tuproq toza, 10 va undan yuqori bo'lsa ifloslangan»"
+  },
+  {
+   "q": "Aholi punktlari va bolalar o'yin maydonchalarida namunalar qaysi qatlamdan olinadi?",
+   "c": "0-10 sm qatlamdan",
+   "w": [
+    "0-25 sm qatlamdan",
+    "5-10 sm qatlamdan",
+    "10-20 sm qatlamdan"
+   ],
+   "x": "«namunalar 0-10 sm qatlamdan, mikrobiologik va parazitologik tekshiruv uchun steril idishlarga olinadi»"
+  },
+  {
+   "q": "Har necha gektargacha maydonga kamida bitta uchastka ajratiladi?",
+   "c": "Har 15 gektargacha",
+   "w": [
+    "Har 5 gektargacha",
+    "Har 25 gektargacha",
+    "Har 12 gektargacha"
+   ],
+   "x": "«Har 15 gektargacha maydonga kamida bitta uchastka ajratiladi»"
+  }
+ ],
+ "011": [
+  {
+   "q": "Chiqindilarni chiqarib yuborishning qaysi uch tizimi farqlanadi?",
+   "c": "Oqiziladigan, olib ketiladigan va aralash",
+   "w": [
+    "Oqiziladigan, olib ketiladigan va kompostlanadigan",
+    "Olib ketiladigan, ko'miladigan va aralash",
+    "Oqiziladigan, kompostlanadigan va ko'miladigan"
+   ],
+   "x": "«Chiqindilarni chiqarib yuborishning uch tizimi farqlanadi: oqiziladigan, olib ketiladigan va aralash tizim»"
+  },
+  {
+   "q": "Bir kishidan sutkasiga o'rtacha qancha qattiq maishiy chiqindi hosil bo'ladi?",
+   "c": "Sutkasiga 1,17 kg",
+   "w": [
+    "Sutkasiga 0,8 kg",
+    "Sutkasiga 1,6 kg",
+    "Sutkasiga 437,7 kg"
+   ],
+   "x": "«o'rtacha sutkasiga 1,17 kg yoki 0,003 m3»"
+  },
+  {
+   "q": "Qattiq maishiy chiqindi tarkibida eng ko'p ulushni nima egallaydi?",
+   "c": "Oziq-ovqat qoldiqlari",
+   "w": [
+    "Qog'oz qoldiqlari",
+    "Plastmassa qoldiqlari",
+    "Shisha qoldiqlari"
+   ],
+   "x": "«oziq-ovqat qoldiqlari 38,4 foiz, qog'oz 18,9 foiz»"
+  },
+  {
+   "q": "Chiqindi yig'ish maydonchasi turar joy derazalaridan qancha masofada joylashtiriladi?",
+   "c": "Derazalardan 20 m dan 100 m gacha",
+   "w": [
+    "Derazalardan 5 m dan 10 m gacha",
+    "Derazalardan 50 m dan 150 m gacha",
+    "Derazalardan 30 m dan 200 m gacha"
+   ],
+   "x": "«turar joy derazalaridan 20 m dan 100 m gacha masofada joylashtiriladi»"
+  },
+  {
+   "q": "Qattiq maishiy chiqindi issiq mavsumda qanchalik tez-tez olib ketiladi?",
+   "c": "Issiq mavsumda har kuni",
+   "w": [
+    "Issiq mavsumda haftada bir marta",
+    "Issiq mavsumda oyda bir marta",
+    "Issiq mavsumda uch kunda bir marta"
+   ],
+   "x": "«Qattiq maishiy chiqindi issiq mavsumda har kuni, sovuq mavsumda uch kunda kamida bir marta olib ketiladi»"
+  },
+  {
+   "q": "Hovli hojatxonasi turar uylardan kamida qancha uzoqda quriladi?",
+   "c": "Kamida 20 m",
+   "w": [
+    "Kamida 10 m",
+    "Kamida 50 m",
+    "Kamida 3 m"
+   ],
+   "x": "«Hovli hojatxonasi turar uylardan kamida 20 m, yakka tartibli qurilishda kamida 10 m uzoqda quriladi»"
+  },
+  {
+   "q": "Hojatxona o'rasi chuqurligi qanchadan oshmaydi?",
+   "c": "Chuqurligi 3 m dan oshmaydi",
+   "w": [
+    "Chuqurligi 0,5 m dan oshmaydi",
+    "Chuqurligi 20 m dan oshmaydi",
+    "Chuqurligi 50 m dan oshmaydi"
+   ],
+   "x": "«chuqurligi yer osti suvi sathiga qarab olinadi va 3 m dan oshmaydi»"
+  },
+  {
+   "q": "Oqava suvni tozalashning biologik bosqichida qaysi qurilmalar qo'llanadi?",
+   "c": "Biologik suzgichlar va aerotenklar",
+   "w": [
+    "Qum tutgich va tindirgich qurilmalari",
+    "To'r va qum tutgich qurilmalari",
+    "Tindirgich va septik qurilmalari"
+   ],
+   "x": "«Biologik bosqichda erigan organik moddalar biologik suzgichlar va aerotenklarda mikroorganizmlar yordamida minerallashadi»"
+  },
+  {
+   "q": "Septikda suv qancha sutka oqib o'tganda ichak infeksiyasi qo'zg'atuvchilari nobud bo'ladi?",
+   "c": "Septikda suv 2-3 sutka oqib o'tadi",
+   "w": [
+    "Septikda suv 1 soat oqib o'tadi",
+    "Septikda suv 6-12 oy oqib o'tadi",
+    "Septikda suv 10-50 sutka oqib o'tadi"
+   ],
+   "x": "«suv 2-3 sutka sekin oqib o'tganda ichak infeksiyasi qo'zg'atuvchilari nobud bo'ladi»"
+  },
+  {
+   "q": "Poligon bilan aholi punkti orasidagi sanitariya muhofaza zonasi qancha?",
+   "c": "Poligon zonasi 500 m",
+   "w": [
+    "Poligon zonasi 150 m",
+    "Poligon zonasi 1000 m",
+    "Poligon zonasi 15-30 m"
+   ],
+   "x": "«Poligon bilan aholi punkti orasidagi sanitariya muhofaza zonasi 500 m»"
+  }
+ ],
+ "012": [
+  {
+   "q": "Prezidentning sanitariya qoidalari asosi bo'lgan PF-6035-son Farmoni qachon qabul qilingan?",
+   "c": "Prezident Farmoni 2020-yil 25-iyul",
+   "w": [
+    "Prezident Farmoni 2019-yil 11-dekabr",
+    "Prezident Farmoni 2018-yil 2-oktabr",
+    "Prezident Farmoni 2024-yil 22-noyabr"
+   ],
+   "x": "«Prezidentning 2020-yil 25-iyuldagi PF-6035-son Farmoniga»"
+  },
+  {
+   "q": "0112-26-son SanQvaN Adliya vazirligida qachon ro'yxatga olingan?",
+   "c": "2026-yil 21-iyulda",
+   "w": [
+    "2024-yil 21-iyulda",
+    "2024-yil 13-dekabrda",
+    "2020-yil 25-iyulda"
+   ],
+   "x": "«Adliya vazirligida 2026-yil 21-iyulda 409 raqami bilan ro'yxatga olingan»"
+  },
+  {
+   "q": "Aholi punktlari tuprog'idagi xavflilik bo'yicha birinchi guruh moddalari qaysilar?",
+   "c": "Margimush, kadmiy, simob, qo'rg'oshin, selen, rux, ftor va benz(a)piren",
+   "w": [
+    "Bor, kobalt, nikel, molibden, mis, surma va xrom",
+    "Bariy, vanadiy, volfram, marganes, stronsiy va atsetofenon",
+    "Kadmiy, bor, kobalt, bariy, vanadiy va xrom"
+   ],
+   "x": "«Birinchi guruhga margimush, kadmiy, simob, qo'rg'oshin, selen, rux, ftor va benz(a)piren»"
+  },
+  {
+   "q": "Tuproqda qo'rg'oshin miqdori qancha bo'lganda havodagi ruxsat etilgan konsentratsiyadan oshishiga yo'l qo'yilmaydi?",
+   "c": "Qo'rg'oshin 250 mg/kg va undan yuqori",
+   "w": [
+    "Qo'rg'oshin 1500 mg/kg va undan yuqori",
+    "Qo'rg'oshin 30,0 mg/kg va undan yuqori",
+    "Qo'rg'oshin 16,0 mg/kg va undan yuqori"
+   ],
+   "x": "«qo'rg'oshin miqdori 250 mg/kg va undan yuqori»"
+  },
+  {
+   "q": "Sanoat chiqindisi xavflilik indeksi 2,0 dan kam bo'lsa, qaysi sinfga kiradi?",
+   "c": "Birinchi sinf, indeks 2,0 dan kam",
+   "w": [
+    "Ikkinchi sinf, indeks 2,0 dan kam",
+    "Uchinchi sinf, indeks 2,0 dan kam",
+    "To'rtinchi sinf, indeks 2,0 dan kam"
+   ],
+   "x": "«2,0 dan kam bo'lsa birinchi, 2,0-16,0 bo'lsa ikkinchi, 16,0-30,0 bo'lsa uchinchi, 30,0 dan yuqori bo'lsa to'rtinchi sinf»"
+  },
+  {
+   "q": "O'ta xavfli tuproq qishloq xo'jaligida nima uchun ishlatiladi?",
+   "c": "Texnik ekinlar uchun ishlatiladi",
+   "w": [
+    "Oziq-ovqat ekinlari uchun ishlatiladi",
+    "Sifati nazorat qilinadigan ekinlar uchun ishlatiladi",
+    "Bog' ekinlari uchun ishlatiladi"
+   ],
+   "x": "«O'ta xavfli tuproq faqat texnik ekinlar uchun ishlatiladi»"
+  },
+  {
+   "q": "Haydaladigan yerlarda namuna qaysi qatlamdan olinadi?",
+   "c": "0-25 sm qatlamdan",
+   "w": [
+    "0-10 sm qatlamdan",
+    "5-10 sm qatlamdan",
+    "0-15 sm qatlamdan"
+   ],
+   "x": "«haydaladigan yerlarda 0-25 sm qatlamdan olinadi»"
+  },
+  {
+   "q": "Tuproq tekshiruvi qaysi muddatlarda o'tkaziladi?",
+   "c": "Yiliga ikki marta, bahor va kuzda",
+   "w": [
+    "Yiliga ikki marta, yozda va kuzda",
+    "Yiliga bir marta, bahorda",
+    "Yiliga ikki marta, qishda"
+   ],
+   "x": "«yiliga ikki marta, bahor va kuzda o'tkaziladi»"
+  },
+  {
+   "q": "Sanitariya-muhofaza zonasining necha foizi ko'kalamzorlashtiriladi?",
+   "c": "Zonaning 40-60 foizi",
+   "w": [
+    "Zonaning 5-10 foizi",
+    "Zonaning 80-90 foizi",
+    "Zonaning 25 foizi"
+   ],
+   "x": "«zonaning 40-60 foizi ko'kalamzorlashtiriladi»"
+  },
+  {
+   "q": "Aholi punktlarini qattiq maishiy chiqindilardan tozalash qoidalari qaysi qaror bilan tasdiqlangan?",
+   "c": "25-son qaror bilan tasdiqlangan",
+   "w": [
+    "26-son qaror bilan tasdiqlangan",
+    "787-son qaror bilan tasdiqlangan",
+    "409-son qaror bilan tasdiqlangan"
+   ],
+   "x": "«2024-yil 22-noyabrdagi 25-son qaror bilan tasdiqlangan va 2024-yil 13-dekabrdan kuchga kirgan»"
+  }
+ ]
+}

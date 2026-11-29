@@ -1,0 +1,308 @@
+{
+ "001": [
+  {
+   "q": "Inson suvsiz necha sutka yashay oladi?",
+   "c": "Atigi 5-6 sutka",
+   "w": [
+    "Atigi 15 sutka",
+    "Atigi 23 sutka",
+    "Atigi 60 sutka"
+   ],
+   "x": "«inson suvsiz atigi 5-6 sutka yashay oladi»"
+  },
+  {
+   "q": "Tana vaznining o'rtacha necha foizini suv tashkil qiladi?",
+   "c": "65 foizini",
+   "w": [
+    "75 foizini",
+    "95 foizini",
+    "30 foizini"
+   ],
+   "x": "«tana vaznining o'rtacha 65 foizini suv tashkil qiladi»"
+  },
+  {
+   "q": "Olti haftalik homilada suv ulushi qancha?",
+   "c": "Olti haftalik homilada 95 foiz",
+   "w": [
+    "Olti haftalik homilada 75 foiz",
+    "Olti haftalik homilada 60 foiz",
+    "Olti haftalik homilada 65 foiz"
+   ],
+   "x": "«olti haftalik homilada 95 foiz, chaqaloqda 75 foiz»"
+  },
+  {
+   "q": "Teri va nafas yo'llaridan 1 g namlik bug'langanda qancha issiqlik olib chiqadi?",
+   "c": "1 g namlik 2,43 kJ issiqlik olib chiqadi",
+   "w": [
+    "1 g namlik 2,7 kJ issiqlik olib chiqadi",
+    "1 g namlik 0,6 kJ issiqlik olib chiqadi",
+    "1 g namlik 1,5 kJ issiqlik olib chiqadi"
+   ],
+   "x": "«1 g namlik organizmdan 2,43 kJ issiqlik olib chiqadi»"
+  },
+  {
+   "q": "Endogen suv sutkasiga qancha hosil bo'ladi?",
+   "c": "Taxminan 300 ml",
+   "w": [
+    "Taxminan 1000 ml",
+    "Taxminan 1200 ml",
+    "Taxminan 100 ml"
+   ],
+   "x": "«endogen suv sutkasiga taxminan 300 ml ni tashkil qiladi»"
+  },
+  {
+   "q": "Tinch holatda sutkasiga o'rtacha qancha suv chiqadi?",
+   "c": "O'rtacha 2,7 l",
+   "w": [
+    "O'rtacha 1,5 l",
+    "O'rtacha 0,6 l",
+    "O'rtacha 3 l"
+   ],
+   "x": "«sutkasiga o'rtacha 2,7 l suv chiqadi»"
+  },
+  {
+   "q": "Har 1 kkal energiya sarfiga qancha suv kerak?",
+   "c": "1 ml suv",
+   "w": [
+    "5 ml suv",
+    "10 ml suv",
+    "0,5 ml suv"
+   ],
+   "x": "«Har 1 kkal energiya sarfiga 1 ml suv kerak»"
+  },
+  {
+   "q": "Suvsizlanishning aniq klinik belgilari tana vaznining necha foizi yo'qolganda paydo bo'ladi?",
+   "c": "Tana vaznining 5-6 foizi",
+   "w": [
+    "Tana vaznining 10 foizi",
+    "Tana vaznining 65 foizi",
+    "Tana vaznining 15-20 foizi"
+   ],
+   "x": "«tana vaznining 5-6 foizi yo'qolganda paydo bo'ladi»"
+  },
+  {
+   "q": "Ichish va sanitariya-maishiy ehtiyojlar uchun eng kam suv ta'minoti qancha bo'lishi lozim?",
+   "c": "Sutkasiga kamida 150 l",
+   "w": [
+    "Sutkasiga kamida 25 l",
+    "Sutkasiga kamida 60 l",
+    "Sutkasiga kamida 10 l"
+   ],
+   "x": "«sutkasiga kamida 150 l bo'lishi lozim»"
+  },
+  {
+   "q": "Suvda ftor 1,5 mg/l dan ortiq bo'lganda qaysi kasallik ko'payadi?",
+   "c": "Flyuoroz",
+   "w": [
+    "Kariyes",
+    "Endemik buqoq",
+    "Nitrat methemoglobinemiya"
+   ],
+   "x": "«ftor 1,5 mg/l dan ortiq bo'lganda flyuoroz, 0,5 mg/l dan kam bo'lganda kariyes ko'payadi»"
+  }
+ ],
+ "002": [
+  {
+   "q": "Suv bilan bog'liq kasalliklarning birinchi guruhiga qaysilar kiradi?",
+   "c": "Bakterial, virusli va protozoy ichak infeksiyalari",
+   "w": [
+    "Suvda yashovchi gelmintlar chaqiradigan kasalliklar",
+    "Suvda ko'payuvchi hasharotlar tarqatadigan kasalliklar",
+    "Suv bilan tegishdan teri kasalliklari"
+   ],
+   "x": "«Birinchi guruh eng katta, unga bakterial, virusli va protozoy ichak infeksiyalari»"
+  },
+  {
+   "q": "Suv orqali tarqalishi isbotlangan bakterial ichak infeksiyalari qaysilar?",
+   "c": "Vabo, ich terlama, A va B paratiflar, dizenteriya",
+   "w": [
+    "Shistosomoz, rishta, bezgak, sariq isitma",
+    "A va E gepatit, rotavirus, adenovirus",
+    "Amyobiaz, lyamblioz, traxoma, moxov"
+   ],
+   "x": "«vabo, ich terlama, A va B paratiflar, dizenteriya»"
+  },
+  {
+   "q": "Suv orqali yuqadigan protozoy kasalliklar qaysilar?",
+   "c": "Amyobiaz va lyamblioz",
+   "w": [
+    "Shistosomoz va rishta",
+    "Trixosefalyoz va askaridoz",
+    "Bezgak va sariq isitma"
+   ],
+   "x": "«Protozoy kasalliklardan amyobiaz (amyobali dizenteriya) va lyamblioz suv orqali yuqadi»"
+  },
+  {
+   "q": "Geogelmintozlarga qaysi kasalliklar kiradi?",
+   "c": "Trixosefalyoz, askaridoz, ankilostomidoz",
+   "w": [
+    "Exinokokkoz, gimenolepidoz va trixosefalyoz",
+    "Shistosomoz, drakunkulyoz va amyobiaz",
+    "Amyobiaz, lyamblioz va ankilostomidoz"
+   ],
+   "x": "«geogelmintozlar (trixosefalyoz, askaridoz, ankilostomidoz)»"
+  },
+  {
+   "q": "Suvda yashovchi gelmintlar qaysi kasalliklarni chaqiradi?",
+   "c": "Shistosomoz va drakunkulyoz (rishta)",
+   "w": [
+    "Trixosefalyoz va askaridoz kasalliklari",
+    "Bezgak va sariq isitma kasalliklari",
+    "Tulyaremiya va leptospiroz kasalliklari"
+   ],
+   "x": "«Suvda yashovchi gelmintlar shistosomoz va drakunkulyoz (rishta) ni chaqiradi»"
+  },
+  {
+   "q": "Buxoroda rishta kasalligining tarqalishi nimaga sabab bo'lgan?",
+   "c": "Tropik tibbiyot institutini ochishga",
+   "w": [
+    "Vodoprovod qurilishiga",
+    "Xlorlash joriy etilishiga",
+    "Tozalash inshootlari qurilishiga"
+   ],
+   "x": "«tropik tibbiyot ilmiy-tadqiqot institutini ochishga sabab bo'lgan»"
+  },
+  {
+   "q": "Shistosoma tuxumi qanday haroratda va qancha vaqtda halok bo'ladi?",
+   "c": "29-32 °C da 3 sutkada",
+   "w": [
+    "29-32 °C da 3 haftada",
+    "29-32 °C da 3 oyda",
+    "29-32 °C da 6 oyda"
+   ],
+   "x": "«shistosoma tuxumi 29-32 °C da 3 sutkada, 15-24 °C da 3 haftada, 7 °C da 3 oyda halok bo'ladi»"
+  },
+  {
+   "q": "Bakteriya tashuvchilar aholining necha foizini tashkil qiladi?",
+   "c": "Aholining 1-2 foizi",
+   "w": [
+    "Aholining 8-12 foizi",
+    "Aholining 30 foizi",
+    "Aholining 99 foizi"
+   ],
+   "x": "«bakteriya tashuvchilar (aholining 1-2 foizi)»"
+  },
+  {
+   "q": "Epidemik quyruq nima?",
+   "c": "Kasallanishning bir muddat sporadik darajadan yuqori qolishi",
+   "w": [
+    "Epidemiyaning birinchi kunlaridagi eng yuqori kasallanish",
+    "Ifloslanish o'chog'ining bartaraf etilishi",
+    "Kasallanish egri chizig'ining pasayishi"
+   ],
+   "x": "«kasallanish bir muddat sporadik darajadan yuqori qoladi, bu epidemik quyruq deyiladi»"
+  },
+  {
+   "q": "Suvning epidemik roli birinchi marta qachon tan olingan?",
+   "c": "1854 yilda Londonda",
+   "w": [
+    "1926 yilda Rostov-na-Donuda",
+    "1909 yilda Peterburgda",
+    "1926 yilda Peterburgda"
+   ],
+   "x": "«Suvning epidemik roli birinchi marta 1854 yilda Londonda vabo epidemiyasi paytida tan olingan»"
+  }
+ ],
+ "003": [
+  {
+   "q": "Tabiiy suvlarning tuz tarkibi avvalo nimadan shakllanadi?",
+   "c": "Tuproq va tog' jinslaridan yuvilish natijasida",
+   "w": [
+    "Mis, yod va brom tushishi natijasida",
+    "Maishiy-najas oqova suvlar natijasida",
+    "Sanoat oqova suvlari natijasida"
+   ],
+   "x": "«Tabiiy suvlarning tuz tarkibi avvalo tuproq va tog' jinslaridan moddalarning yuvilishi natijasida shakllanadi»"
+  },
+  {
+   "q": "Zaruriy bo'lmagan toksik moddalar qaysilar?",
+   "c": "Qo'rg'oshin, simob, kadmiy, talliy, mishyak",
+   "w": [
+    "Kalsiy, magniy, natriy, temir, kaliy",
+    "Yod, ftor, mis, kobalt, marganets",
+    "Xlor, oltingugurt, fosfor, azot, uglerod"
+   ],
+   "x": "«Bu guruhga qo'rg'oshin, simob, kadmiy, talliy, mishyak, bor, stronsiy va berilliy tuzlari kiradi»"
+  },
+  {
+   "q": "Ftorning biologik ta'sirini nima belgilaydi?",
+   "c": "Suvdagi miqdori",
+   "w": [
+    "Oziq-ovqat bilan tushishi",
+    "Tuproq tarkibi",
+    "Havo bilan tushishi"
+   ],
+   "x": "«Shuning uchun ftorning biologik ta'sirini suvdagi miqdori belgilaydi»"
+  },
+  {
+   "q": "Ichimlik suvida quruq qoldiq bir litrda qanchadan oshmasligi kerak?",
+   "c": "Bir litrda 1000 mg dan oshmasligi",
+   "w": [
+    "Bir litrda 100 mg dan oshmasligi",
+    "Bir litrda 250 mg dan oshmasligi",
+    "Bir litrda 400 mg dan oshmasligi"
+   ],
+   "x": "«ichimlik suvida bir litrda 1000 mg dan oshmasligi kerak»"
+  },
+  {
+   "q": "Ichimlik suvining umumiy qattiqligi qanchadan oshmasligi kerak?",
+   "c": "Umumiy qattiqlik 7 mg-ekv/dm3 dan oshmasligi",
+   "w": [
+    "Umumiy qattiqlik 3 mg-ekv/dm3 dan oshmasligi",
+    "Umumiy qattiqlik 45 mg-ekv/dm3 dan oshmasligi",
+    "Umumiy qattiqlik 2 mg-ekv/dm3 dan oshmasligi"
+   ],
+   "x": "«7 mg-ekv/dm3 dan oshmasligi kerak»"
+  },
+  {
+   "q": "Ichimlik suvida xloridlar qanchagacha ruxsat etiladi?",
+   "c": "Xloridlar 250 mg/dm3 gacha",
+   "w": [
+    "Xloridlar 45 mg/dm3 gacha",
+    "Xloridlar 3,0 mg/dm3 gacha",
+    "Xloridlar 100 mg/dm3 gacha"
+   ],
+   "x": "«Xloridlar 250 mg/dm3 gacha, sulfatlar 400 mg/dm3 gacha ruxsat etiladi»"
+  },
+  {
+   "q": "Nitratlar uchun ruxsat etilgan daraja qancha?",
+   "c": "Nitratlar 45 mg/dm3",
+   "w": [
+    "Nitratlar 3,0 mg/dm3",
+    "Nitratlar 2,0 mg/dm3",
+    "Nitratlar 0,3 mg/dm3"
+   ],
+   "x": "«Nitratlar uchun ruxsat etilgan daraja 45 mg/dm3, nitritlar uchun 3,0 mg/dm3»"
+  },
+  {
+   "q": "Suvdagi ftor 0,5 mg/l dan kam bo'lsa, qaysi kasallik ko'payadi?",
+   "c": "Kariyes",
+   "w": [
+    "Fluoroz",
+    "Endemik buqoq",
+    "Gipertoniya"
+   ],
+   "x": "«Suvdagi ftor 0,5 mg/l dan kam bo'lsa, tish emali kislotalarga chidamsiz bo'lib, kariyes ko'payadi»"
+  },
+  {
+   "q": "Ichimlik suvida ftorning ruxsat etilgan darajasi qancha?",
+   "c": "Ftor 0,7 mg/dm3",
+   "w": [
+    "Ftor 1,5 mg/dm3",
+    "Ftor 0,5 mg/dm3",
+    "Ftor 6 mg/dm3"
+   ],
+   "x": "«Ichimlik suvida ftorning ruxsat etilgan darajasi 0,7 mg/dm3»"
+  },
+  {
+   "q": "Kattalarning kunlik yod ehtiyoji qancha?",
+   "c": "Kunlik yod ehtiyoji 150-200 mkg",
+   "w": [
+    "Kunlik yod ehtiyoji 20 mkg",
+    "Kunlik yod ehtiyoji 1,5 mkg",
+    "Kunlik yod ehtiyoji 300 mkg"
+   ],
+   "x": "«Kattalarning kunlik yod ehtiyoji 150-200 mkg»"
+  }
+ ]
+}
