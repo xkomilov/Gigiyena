@@ -1,0 +1,308 @@
+{
+ "130": [
+  {
+   "q": "Mehnat og'irligi nimani aks ettiradi?",
+   "c": "Harakat-tayanch apparati va funksional tizimlarga tushadigan yuklamani",
+   "w": [
+    "Markaziy asab tizimiga, sezgi va ko'rishga tushadigan yuklamani",
+    "Signallar zichligi va mehnat monotonligini",
+    "Hissiy zo'riqish va diqqat bilan kuzatish davomiyligini"
+   ],
+   "x": "«mehnat jarayonining ko'proq harakat-tayanch apparati va funksional tizimlarga (yurak-qon tomir, nafas va boshqalar) tushadigan yuklamani aks ettiruvchi tavsifi»"
+  },
+  {
+   "q": "Mehnat tig'izligi nima?",
+   "c": "Markaziy asab tizimiga, sezgi, ko'rish va hissiy holatlarga tushadigan yuklama",
+   "w": [
+    "Harakat-tayanch apparati va funksional tizimlarga tushadigan yuklama",
+    "Yurak-qon tomir va nafas tizimlariga tushadigan jismoniy yuklama",
+    "Yuk kattaligi va dinamik jismoniy zo'riqish"
+   ],
+   "x": "«mehnat tig'izligi — markaziy asab tizimiga, sezgi, ko'rish va hissiy holatlarga tushadigan yuklama»"
+  },
+  {
+   "q": "Energiya sarfi bo'yicha yengil mehnat qancha?",
+   "c": "Yengil mehnat 120 kkal/soat gacha",
+   "w": [
+    "Yengil mehnat 200 kkal/soatdan yuqori",
+    "Yengil mehnat 120–200 kkal/soat",
+    "Yengil mehnat 260 kkal/soat gacha"
+   ],
+   "x": "«mehnat yengil (120 kkal/soat gacha)»"
+  },
+  {
+   "q": "Energiya sarfi bo'yicha og'ir mehnat qancha?",
+   "c": "Og'ir mehnat 200 kkal/soatdan yuqori",
+   "w": [
+    "Og'ir mehnat 120 kkal/soat gacha",
+    "Og'ir mehnat 120–200 kkal/soat",
+    "Og'ir mehnat 260 kkal/soat gacha"
+   ],
+   "x": "«og'ir (200 kkal/soatdan yuqori)»"
+  },
+  {
+   "q": "Majburiy holatga qaysi ishlar kiradi?",
+   "c": "Tizzalab, yotib, cho'qqayib, egilib, uzoq turib yoki o'tirib ishlash",
+   "w": [
+    "Yurib ishlash, yuk ko'tarib tashish va mushak chidamliligini oshirish",
+    "Mahalliy tebranish, shovqin va kimyoviy omillar ostida ishlash",
+    "Chang, mikroiqlim va kimyoviy omillar ta'sirida majburiy ishlash"
+   ],
+   "x": "«Majburiy holatga tizzalab, yotib, cho'qqayib, egilib, uzoq turib yoki o'tirib ishlash kiradi»"
+  },
+  {
+   "q": "Tikuvchi ish vaqtining necha foizida o'tirgan va tana oldinga egilgan holatda bo'ladi?",
+   "c": "Ish vaqtining 70–75 foizida",
+   "w": [
+    "Ish vaqtining 50 foizigacha",
+    "Ish vaqtining 35 foizida",
+    "Ish vaqtining 18 foizida"
+   ],
+   "x": "«tikuvchi ish vaqtining 70–75 foizida o'tirgan»"
+  },
+  {
+   "q": "Og'ir narsa ko'tarish va tashish ayollarda nimaga olib keladi?",
+   "c": "Bachadon boylam apparatining zaiflashishiga",
+   "w": [
+    "Osteoxondroz va spondilozga",
+    "Qo'l mushaklari chidamliligi oshishiga",
+    "Pulsning 65 dan 110 gacha oshishiga"
+   ],
+   "x": "«Og'ir narsa ko'tarish va tashish bachadon boylam apparatining zaiflashishiga olib keladi»"
+  },
+  {
+   "q": "Ayollar uchun butun ish davomida yuk ko'tarish va joyini o'zgartirish chegarasi qancha?",
+   "c": "Butun ish davomida 10 kg",
+   "w": [
+    "Butun ish davomida 15 kg",
+    "Butun ish davomida 1,5 kg",
+    "Butun ish davomida 50 kg"
+   ],
+   "x": "«butun ish davomida yuk ko'tarish va joyini o'zgartirish — 10 kg»"
+  },
+  {
+   "q": "16–18 yoshli ishchilarning ish vaqti qancha soatgacha qisqartiriladi?",
+   "c": "16–18 yoshda 6 soatgacha",
+   "w": [
+    "16–18 yoshda 4 soatgacha",
+    "16–18 yoshda 8 soatgacha",
+    "15–16 yoshda 6 soatgacha"
+   ],
+   "x": "«16–18 yoshda 6 soatgacha, 15–16 yoshda 4 soatgacha»"
+  },
+  {
+   "q": "Paxtani qo'lda terish soatiga necha kkal sarflanishiga olib keladi?",
+   "c": "Soatiga 260 kkal",
+   "w": [
+    "Soatiga 120 kkal",
+    "Soatiga 200 kkal",
+    "Soatiga 110 kkal"
+   ],
+   "x": "«soatiga 260 kkal sarflanishiga olib keladi»"
+  }
+ ],
+ "131": [
+  {
+   "q": "Elektromagnit maydon qaysi ikki tarkibiy qismdan iborat?",
+   "c": "Elektr maydon kuchlanganligi (V/m) va magnit maydon kuchlanganligi (A/m)",
+   "w": [
+    "Induksiya zonasi (V/m) va interferensiya zonasi (A/m) kuchlanganligi",
+    "Elektr maydon induksiyasi (V/m) va to'lqin zonasi energiya oqimi zichligi",
+    "Energiya oqimi zichligi (A/m) va sanoat chastotasi kuchlanganligi"
+   ],
+   "x": "«elektr maydon kuchlanganligi (V/m) va magnit maydon kuchlanganligi (A/m)»"
+  },
+  {
+   "q": "Induksiya zonasida EMM ikki tarkibiy qismi qanday bo'ladi?",
+   "c": "To'la shakllanmagan, ular alohida o'lchanadi",
+   "w": [
+    "To'la shakllangan, ular birgalikda o'lchanadi",
+    "Shakllangan, lekin ular orasidagi nisbat to'liq emas",
+    "Energiya oqimi zichligi bilan baholanadi"
+   ],
+   "x": "«induksiya zonasi (ikki tarkibiy qism to'la shakllanmagan, ular alohida o'lchanadi)»"
+  },
+  {
+   "q": "EMM ning A sinfi qaysi?",
+   "c": "Maxsus texnologik yoki boshqa maqsadlarda qo'llanadigan omillar",
+   "w": [
+    "Boshqa faoliyat jarayonida yo'l-yo'lakay paydo bo'ladigan omillar",
+    "Antenna va fider orqali chiqadigan omillar",
+    "Germetikligi buzilgan ekranli omillar"
+   ],
+   "x": "«A sinf — maxsus texnologik yoki boshqa maqsadlarda qo'llanadigan manbalar»"
+  },
+  {
+   "q": "Yuqori chastotali EMM asosan qanday ta'sirga ega?",
+   "c": "Termik ta'sirga",
+   "w": [
+    "Noissiqlik ta'sirga",
+    "Statik ta'sirga",
+    "Impulsli ta'sirga"
+   ],
+   "x": "«Yuqori chastotali EMM asosan termik ta'sirga ega»"
+  },
+  {
+   "q": "Qaysi ta'sir tartibi xavfliligi bo'yicha yuqori o'rinda turadi?",
+   "c": "Uzlukli va impulsli ta'sir",
+   "w": [
+    "Uzluksiz va termik ta'sir",
+    "Statik va termik ta'sir",
+    "Uzluksiz va statik ta'sir"
+   ],
+   "x": "«uzlukli va impulsli ta'sir xavfliligi bo'yicha yuqori o'rinda»"
+  },
+  {
+   "q": "Termoregulyatsiyasi sust a'zolarga qaysilar kiradi?",
+   "c": "Ko'z gavhari, shishasimon tana, tuxumdon",
+   "w": [
+    "Markaziy asab va qon aylanish tizimlari",
+    "Qon tomirlar tonusi va yurak ritmi",
+    "Miya po'stlog'i va po'stloq osti shakllanishlari"
+   ],
+   "x": "«termoregulyatsiyasi sust a'zolarda (ko'z gavhari, shishasimon tana, tuxumdon va boshqalar)»"
+  },
+  {
+   "q": "Turar joyda sanoat chastotasi (50 Hz) uchun elektr maydon kuchlanganligi qanchadan oshmasligi kerak?",
+   "c": "Elektr maydon kuchlanganligi 0,5 kV/m dan oshmasligi",
+   "w": [
+    "Elektr maydon kuchlanganligi 15 kV/m dan oshmasligi",
+    "Elektr maydon kuchlanganligi 10 kV/m dan oshmasligi",
+    "Elektr maydon kuchlanganligi 3 kV/m dan oshmasligi"
+   ],
+   "x": "«turar joyda elektr maydon kuchlanganligi 0,5 kV/m dan, magnit maydon induksiyasi 10 mkT dan oshmasligi kerak»"
+  },
+  {
+   "q": "Qurilish va pardozlash materiallari sirtidagi elektrostatik maydon kuchlanganligi qanchadan oshmasligi kerak?",
+   "c": "15 kV/m dan oshmasligi",
+   "w": [
+    "0,5 kV/m dan oshmasligi",
+    "10 kV/m dan oshmasligi",
+    "1 kV/m dan oshmasligi"
+   ],
+   "x": "«elektrostatik maydon kuchlanganligi nisbiy namlik 30–60 foiz bo'lganda 15 kV/m dan oshmasligi kerak»"
+  },
+  {
+   "q": "Operatsiya xonalarida havo namligi qancha foizgacha bo'lishi kerak?",
+   "c": "Havo namligi 55 foizgacha",
+   "w": [
+    "Havo namligi 30 foizgacha",
+    "Havo namligi 60 foizgacha",
+    "Havo namligi 15 foizgacha"
+   ],
+   "x": "«Operatsiya xonalarida havo namligi 55 foizgacha bo'lishi kerak»"
+  },
+  {
+   "q": "Sanitariya-himoya zonasi kengligi qancha bo'lishi mumkin?",
+   "c": "Zona kengligi 250–700 m",
+   "w": [
+    "Zona kengligi 25–70 m",
+    "Zona kengligi 1000–3000 m",
+    "Zona kengligi 1,8–15 m"
+   ],
+   "x": "«kengligi manba quvvati, qo'llanish xususiyati va to'lqin uzunligiga qarab 250–700 m bo'lishi mumkin»"
+  }
+ ],
+ "132": [
+  {
+   "q": "Ionlovchi nur manbalari qanday guruhlarga bo'linadi?",
+   "c": "Yopiq va ochiq",
+   "w": [
+    "Tashqi va ichki",
+    "Beta va gamma",
+    "Doimiy va generator"
+   ],
+   "x": "«Ionlovchi nur manbalari ikki guruhga bo'linadi: yopiq va ochiq»"
+  },
+  {
+   "q": "Radioaktiv birikmalarning organizmga tushishi nima deyiladi?",
+   "c": "Inkorporatsiya",
+   "w": [
+    "Ekranlash",
+    "Dezaktivatsiya",
+    "Distansion boshqaruv"
+   ],
+   "x": "«radioaktiv birikmalar organizmga tushishi (inkorporatsiya)»"
+  },
+  {
+   "q": "Tashqi nurlanishdan himoyaning birinchi prinsipi nima?",
+   "c": "Miqdor bilan himoya — ishni eng kam faollik bilan olib borish",
+   "w": [
+    "Vaqt bilan himoya — manba bilan ishlash vaqtini qisqartirish",
+    "Masofa bilan himoya — distansion boshqaruv va manipulyatorlar",
+    "Ekran bilan himoya — turli qalinlik va materiallardagi ekranlar"
+   ],
+   "x": "«miqdor bilan himoya — ishni ish joyida eng kam faollik bilan olib borish»"
+  },
+  {
+   "q": "Manbadan masofa 2 marta oshsa, nurlanish miqdori necha marta kamayadi?",
+   "c": "4 marta kamayadi",
+   "w": [
+    "6 marta kamayadi",
+    "2 marta kamayadi",
+    "3 marta kamayadi"
+   ],
+   "x": "«manbadan masofa 2 marta oshsa nurlanish miqdori 4 marta kamayadi»"
+  },
+  {
+   "q": "Rentgen va gamma nurlaridan himoya uchun qaysi materiallar qo'llanadi?",
+   "c": "Qo'rg'oshin, qo'rg'oshinli shisha, temir, g'isht, beton, suv",
+   "w": [
+    "Alyuminiy, plastmassa va organik shisha, qo'rg'oshinsiz yengil materiallar",
+    "Parafin, suv, bor va kadmiy ko'p qavatli ekranlari ko'rinishida",
+    "Alyuminiy, parafin, kadmiy va bor ko'p qavatli ekranlarda"
+   ],
+   "x": "«rentgen va gamma nurlaridan himoya uchun qo'rg'oshin, qo'rg'oshinli shisha yoki rezina, temir, g'isht, beton, suv»"
+  },
+  {
+   "q": "Beta nurlaridan himoya uchun qaysi materiallar qo'llanadi?",
+   "c": "Yengil materiallar (alyuminiy, plastmassa, organik shisha)",
+   "w": [
+    "Qo'rg'oshin, qo'rg'oshinli shisha yoki rezina va temir ekranlar",
+    "Temir, g'isht, beton va suv qatlamidan iborat ekranlar",
+    "Parafin, suv, bor va kadmiy ko'p qavatli ekranlari"
+   ],
+   "x": "«Beta nurlaridan himoya uchun yengil materiallar (alyuminiy, plastmassa, organik shisha) qo'llanadi»"
+  },
+  {
+   "q": "Neytronlardan himoyada 1-qavat nima qiladi?",
+   "c": "Tezkor neytronlarni susaytiradi (parafin, suv)",
+   "w": [
+    "Sekin neytronlarni yutadi (bor, kadmiy)",
+    "Gamma nurlarni yutadi",
+    "Beta nurlarini to'sadi (alyuminiy)"
+   ],
+   "x": "«1-qavat tezkor neytronlarni susaytiradi (parafin, suv)»"
+  },
+  {
+   "q": "Himoya blokidan 1 m masofada nurlanish quvvati qanchadan oshmasligi kerak?",
+   "c": "Nurlanish quvvati 2 mkGr/soatdan oshmasligi",
+   "w": [
+    "Nurlanish quvvati 3 mkGr/soatdan oshmasligi",
+    "Nurlanish quvvati 10 mkGr/soatdan oshmasligi",
+    "Nurlanish quvvati 200 mkGr/soatdan oshmasligi"
+   ],
+   "x": "«himoya blokidan 1 m masofada nurlanish quvvati 2 mkGr/soatdan oshmasligi kerak»"
+  },
+  {
+   "q": "Qanday faollikdagi yopiq nur qurilmalari bilan ishlaganda distansion boshqaruv ishlatiladi?",
+   "c": "Faolligi 200 mg-ekv radiydan yuqori",
+   "w": [
+    "Faolligi 10 mg-ekv radiydan yuqori",
+    "Faolligi 3 mg-ekv radiydan yuqori",
+    "Faolligi 20 mg-ekv radiydan yuqori"
+   ],
+   "x": "«Faolligi 200 mg-ekv radiydan yuqori yopiq manbalar bilan ishlaganda distansion boshqaruv ishlatiladi»"
+  },
+  {
+   "q": "Ochiq radioaktiv birikmalar bilan ishlarda eng qattiq talablar qaysi sinfga qo'yiladi?",
+   "c": "Eng qattiq talablar 1-sinfga",
+   "w": [
+    "Eng qattiq talablar 2-sinfga",
+    "Eng qattiq talablar 3-sinfga",
+    "Eng qattiq talablar 4-sinfga"
+   ],
+   "x": "«eng qattiq talablar 1-sinfga (ish joyidagi faollik 3,7·10⁸ Bk dan yuqori) qo'yiladi»"
+  }
+ ]
+}
