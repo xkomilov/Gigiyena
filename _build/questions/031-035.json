@@ -1,0 +1,512 @@
+{
+  "031": [
+    {
+      "q": "O'tkir yo'nalishli ta'sir mexanizmiga ega moddalar uchun nazorat qanday tashkil etiladi?",
+      "c": "Uzluksiz, avtomatik tarzda signal beruvchi tizim orqali",
+      "w": [
+        "Har chorakda bir marta qo'lda namuna olish orqali",
+        "Smena davomida kamida uchta ketma-ket namuna orqali",
+        "Oyda bir marta davriy o'lchash orqali"
+      ],
+      "x": "«Bunday moddalar uchun namuna olish davriy emas, balki uzluksiz, avtomatik tarzda va ruxsat etilgan konsentratsiyadan oshganda signal beradigan nazorat tizimi orqali amalga oshiriladi.»"
+    },
+    {
+      "q": "O'tkir yo'nalishli bo'lmagan toksik moddalar uchun namuna olishning umumiy davomiyligi qancha?",
+      "c": "15 daqiqa",
+      "w": [
+        "30 daqiqa",
+        "10 kunda",
+        "75 foizi"
+      ],
+      "x": "«O'tkir yo'nalishli bo'lmagan moddalar uchun namuna olishning umumiy davomiyligi belgilangan: toksik moddalar uchun 15 daqiqa, asosan fibrogen ta'sirli moddalar uchun 30 daqiqa.»"
+    },
+    {
+      "q": "Birinchi sinf moddalar uchun nazorat davriyligi qanday?",
+      "c": "Kamida 10 kunda bir marta",
+      "w": [
+        "Ikkinchi sinfdagidek oyda bir marta",
+        "Uchinchi sinfdagidek chorakda bir marta",
+        "Yiliga bir marta"
+      ],
+      "x": "«O'tkir yo'nalishli moddalardan boshqa moddalar uchun nazorat davriyligi xavflilik sinfiga bog'liq: birinchi sinf uchun kamida 10 kunda bir marta, ikkinchi sinf uchun oyda bir marta, uchinchi va to'rtinchi sinflar uchun chorakda bir marta.»"
+    },
+    {
+      "q": "Ish zonasi havosidagi zararli moddalar nechta sinfga va nimaga ko'ra bo'linadi?",
+      "c": "To'rt sinfga, xavflilik darajasiga ko'ra",
+      "w": [
+        "Uch sinfga, ta'sir yo'nalishiga ko'ra",
+        "Besh sinfga, agregat holatiga ko'ra",
+        "Ikki sinfga, ruxsat etilgan konsentratsiyaga ko'ra"
+      ],
+      "x": "«Ish zonasi havosidagi zararli moddalar xavflilik darajasiga ko'ra to'rt sinfga bo'linadi: birinchi sinf juda xavfli, ikkinchi yuqori xavfli, uchinchi xavfli va to'rtinchi o'rtacha xavfli.»"
+    },
+    {
+      "q": "Havo namunasi ishchining qaysi joyidan va qanday sharoitda olinadi?",
+      "c": "Ishchining nafas zonasidan, xarakterli ishlab chiqarish sharoitida",
+      "w": [
+        "Uskunaning ichki qismidan, texnologik jarayonning alohida bosqichida",
+        "Xona markazidagi ish joyidan, tanlama tarzda",
+        "Xona chetidagi ish joyidan, smena oxirida"
+      ],
+      "x": "«Namuna ishchining nafas zonasidan, xarakterli ishlab chiqarish sharoitida olinadi.»"
+    },
+    {
+      "q": "O'rtacha smena konsentratsiyasini nazorat qilishda tekshiruv qanday o'tkaziladi?",
+      "c": "Smena davomiyligining kamida 75 foizi davomida va kamida uch smenada",
+      "w": [
+        "Smena davomiyligining kamida 25 foizi davomida va kamida bir smenada",
+        "Smena davomiyligining kamida 50 foizi davomida va bitta smenada",
+        "Smena davomiyligining 15 daqiqasi davomida va kamida uch smenada"
+      ],
+      "x": "«Tekshiruv smena davomiyligining kamida 75 foizi davomida va kamida uch smenada o'tkaziladi.»"
+    },
+    {
+      "q": "Havo namunasida chang va aerozollarning umumiy yig'indisi qaysi qiymatdan oshmasligi kerak?",
+      "c": "10 mg/m3 dan oshmasligi",
+      "w": [
+        "1 mg/m3 dan oshmasligi",
+        "0,001 mg/m3 dan oshmasligi",
+        "25 mg/m3 dan oshmasligi"
+      ],
+      "x": "«Havo namunasi chang va aerozollarda umumiy yig'indi 10 mg/m3 dan oshmasligi kerak.»"
+    },
+    {
+      "q": "Nafas organlari va teri bilan aloqani butunlay istisno qilishni talab etuvchi moddalar uchun nimalar beriladi?",
+      "c": "Xavflilik sinfi va havodagi agregat holati",
+      "w": [
+        "Ruxsat etilgan qiymat va xavflilik sinfi",
+        "Maksimal bir martalik va o'rtacha smena konsentratsiyasi",
+        "O'rtacha vaznli qiymat va signalizatsiya darajasi"
+      ],
+      "x": "«Bunday moddalar uchun ruxsat etilgan qiymat berilmaydi, faqat xavflilik sinfi va havodagi agregat holati ko'rsatiladi.»"
+    },
+    {
+      "q": "Agar uzluksiz nazorat yo'q bo'lsa, gigiyenist buni qanday baholaydi?",
+      "c": "Ish sharoitining jiddiy kamchiligi sifatida",
+      "w": [
+        "Nazoratning yiliga bir martaga qisqarishi sifatida",
+        "Havo namunasini qo'lda olishning yetarli ekani sifatida",
+        "Davriy nazoratning yengillashtirilishi sifatida"
+      ],
+      "x": "«Agar uzluksiz nazorat yo'q bo'lsa, bu ish sharoitining jiddiy kamchiligi sifatida baholanadi.»"
+    },
+    {
+      "q": "Uchinchi va to'rtinchi sinfdagi moddalar miqdori ruxsat etilgan darajaga mos kelsa, nazorat qanday o'zgartirilishi mumkin?",
+      "c": "Yiliga bir martaga qisqartirilishi mumkin",
+      "w": [
+        "Oyda bir martaga qisqartirilishi mumkin",
+        "Uzluksiz nazoratga o'tkazilishi kerak",
+        "Har 10 kunda bir martaga oshirilishi kerak"
+      ],
+      "x": "«Uchinchi va to'rtinchi sinfdagi moddalar miqdori ruxsat etilgan darajaga mos kelsa, nazorat yiliga bir martaga qisqartirilishi mumkin.»"
+    }
+  ],
+  "032": [
+    {
+      "q": "Metallokonioz nima?",
+      "c": "Metall changi ta'sirida o'pkada rivojlanadigan kasbiy kasallik",
+      "w": [
+        "Zaharli gazlar ta'sirida jigarda rivojlanadigan kasbiy kasallik",
+        "Chang yuklamasi ta'sirida buyrakda rivojlanadigan kasbiy kasallik",
+        "Nam mikroiqlim ta'sirida o'pkada rivojlanadigan kasallik"
+      ],
+      "x": "«Metallokonioz metall changi yoki uning oksidlarini uzoq muddat nafas yo'llari orqali qabul qilish natijasida o'pkada rivojlanadigan kasbiy kasallik bo'lib, pnevmokoniozlarning oltita guruhidan birini tashkil etadi.»"
+    },
+    {
+      "q": "Kondensatsiya aerozoli qanday hosil bo'ladi?",
+      "c": "Yuqori haroratda metall bug'larining sovib qattiq zarrachalarga aylanishi natijasida",
+      "w": [
+        "Metallni maydalash, silliqlash va kesish jarayoni natijasida",
+        "Chang zarrachalarining havoda cho'kishi va to'planishi natijasida",
+        "Chang zarrachalarining o'pkadan chiqib ketishi natijasida"
+      ],
+      "x": "«Boshqa yo'l, ya'ni kondensatsiya aerozoli, yuqori haroratda metall bug'larining sovib qattiq zarrachalarga aylanishi natijasida hosil bo'ladi va payvandlash hamda eritishda uchraydi.»"
+    },
+    {
+      "q": "Dezintegratsion changlar kondensatsion aerozollardan qanday farq qiladi?",
+      "c": "Yirikroq va turli shaklda bo'ladi",
+      "w": [
+        "Juda mayda va dumaloq bo'ladi",
+        "O'pkaning chuqur qismlariga osongina kiradi",
+        "Faqat payvandlash va eritishda uchraydi"
+      ],
+      "x": "«Dezintegratsion changlar esa yirikroq va turli shaklda bo'ladi.»"
+    },
+    {
+      "q": "Nafas yo'llariga kirish bo'yicha respirabel fraksiya o'lchami qancha?",
+      "c": "5 mkm",
+      "w": [
+        "10 mkm",
+        "0,25 mkm",
+        "1-2 mkm"
+      ],
+      "x": "«Nafas yo'llariga kirish bo'yicha respirabel fraksiya 5 mkm, fibrogenlik bo'yicha 1-2 mkm hisoblanadi.»"
+    },
+    {
+      "q": "Qaysi o'lchamdagi zarrachalar alveolalarga yetib borib, u yerda to'planadi?",
+      "c": "1-5 mkm",
+      "w": [
+        "10 mkm dan yirik",
+        "0,25 mkm dan kichik",
+        "10 dan 0,25 mkm gacha"
+      ],
+      "x": "«Eng xavfli zarrachalar o'lchami 1-5 mkm bo'lib, ular alveolalarga yetib boradi va u yerda to'planadi.»"
+    },
+    {
+      "q": "Fibrogen changlarda yaxshi eruvchanlik qanday hisoblanadi?",
+      "c": "Ijobiy, chunki chang o'pkadan tezroq chiqib ketadi",
+      "w": [
+        "Salbiy, chunki chang o'pkada to'planib qoladi",
+        "Ijobiy, chunki chang alveolalarga chuqurroq kiradi",
+        "Salbiy, chunki chang o'pkadan sekinroq chiqib ketadi"
+      ],
+      "x": "«Chang zarrachalarining eruvchanligi ikki xil ahamiyatga ega: toksik changlarda yaxshi eruvchanlik salbiy, fibrogen changlarda esa ijobiy hisoblanadi, chunki yaxshi eriydigan fibrogen chang o'pkadan tezroq chiqib ketadi.»"
+    },
+    {
+      "q": "Chang yuklamasi nima?",
+      "c": "Chang konsentratsiyasi bilan ta'sir davomiyligining ko'paytmasi",
+      "w": [
+        "Chang konsentratsiyasi bilan ish staji yig'indisi",
+        "Zarracha o'lchami bilan eruvchanlik nisbati",
+        "Havodagi aerozollar yig'indisining ruxsat etilgan darajasi"
+      ],
+      "x": "«Kasallikning rivojlanishi chang yuklamasiga, ya'ni konsentratsiya bilan ta'sir davomiyligining ko'paytmasiga bog'liq.»"
+    },
+    {
+      "q": "Aralash changli pnevmokoniozlar qancha yillik stajda rivojlanadi?",
+      "c": "18-20 yillik stajda",
+      "w": [
+        "3-10 yillik stajda",
+        "1-2 yillik stajda",
+        "5-10 yillik stajda"
+      ],
+      "x": "«Aralash changli pnevmokoniozlar 18-20 yillik stajda rivojlanadi va sekin kechadi.»"
+    },
+    {
+      "q": "Marganes bilan ishlovchilarda ko'rik qanday oraliqda o'tkaziladi?",
+      "c": "Olti oydan ikki yilgacha oraliqda",
+      "w": [
+        "Bir oydan olti oygacha oraliqda",
+        "Ikki oydan olti oygacha oraliqda",
+        "Har uch smenada bir marta oraliqda"
+      ],
+      "x": "«Marganes bilan ishlovchilarda ko'rik olti oydan ikki yilgacha oraliqda, katta kadrli flyuorografiya va tashqi nafas funksiyasi tekshiruvi bilan o'tkaziladi.»"
+    },
+    {
+      "q": "Changni tutish joyida havo tezligi qanday bo'lishi kerak?",
+      "c": "Sekundiga 1,5-4 metrdan kam bo'lmasligi",
+      "w": [
+        "Havoda 10 mg/m3 dan oshmasligi",
+        "Sekundiga 5 metrdan oshmasligi",
+        "Zarracha o'lchamiga qarab 1-5 mkm bo'lishi"
+      ],
+      "x": "«Changni tutish joyida havo tezligi sekundiga 1,5-4 metrdan kam bo'lmasligi kerak.»"
+    }
+  ],
+  "033": [
+    {
+      "q": "Kumulyatsiya nima?",
+      "c": "Kimyoviy moddalarni organizmda to'play olish xususiyati",
+      "w": [
+        "Kimyoviy moddalarning suvda eriydigan xususiyati",
+        "Kimyoviy moddalarni yog' to'qimasidan chiqarish xususiyati",
+        "Moddalarni bir marta ta'sir etganda yo'qotish xususiyati"
+      ],
+      "x": "«Kumulyatsiya kimyoviy moddalarni organizmda to'play olish xususiyatidir.»"
+    },
+    {
+      "q": "Funksional kumulyatsiyada nima yig'ilib boradi?",
+      "c": "Zaharning keltirgan buzilishlari",
+      "w": [
+        "Zaharning o'zi organ va to'qimalarda depo bo'lib",
+        "Zahar jigar va buyrakda doimiy saqlanib",
+        "Zahar oziq zanjirida bir zvenodan keyingisiga kuchayib"
+      ],
+      "x": "«Birinchisida zahar organ va to'qimalarda depo hosil qiladi, ikkinchisida esa zahar o'zi to'planmasa ham, uning keltirgan buzilishlari yig'ilib boradi.»"
+    },
+    {
+      "q": "Qo'rg'oshin qaysi a'zolarda depo hosil qiladi?",
+      "c": "Suyak, miya, jigar va mushaklarda",
+      "w": [
+        "Jigar, buyrak, o'pka, ichak va miya",
+        "Jigar, buyrak, suyak va qalqonsimon bez",
+        "Qon, siydik, jigar va yurak"
+      ],
+      "x": "«Qo'rg'oshin suyak, miya, jigar va mushaklarda, simob jigar, buyrak, o'pka, ichak va miya to'qimalarida, marganes jigar, buyrak, suyak, qalqonsimon bez va buyrak usti bezlarida depo hosil qiladi.»"
+    },
+    {
+      "q": "Kumulyatsiya koeffitsiyenti qanday aniqlanadi?",
+      "c": "Ko'p marta ta'sirdagi o'rtacha o'ldiruvchi dozaning bir marta ta'sirdagi dozaga nisbati orqali",
+      "w": [
+        "Bir marta ta'sirdagi dozaning ko'p marta ta'sirdagi dozaga ayirmasi orqali",
+        "O'rtacha o'ldiruvchi dozaning zaxira koeffitsiyentiga nisbati orqali",
+        "Moddaning chiqarilish tezligining to'planish miqdoriga ko'paytmasi orqali"
+      ],
+      "x": "«bu ko'rsatkich ko'p marta ta'sir qilishdagi o'rtacha o'ldiruvchi dozaning bir marta ta'sirdagi dozaga nisbati orqali aniqlanadi.»"
+    },
+    {
+      "q": "Kumulyatsiya koeffitsiyenti birdan kam bo'lsa, modda qaysi guruhga kiradi?",
+      "c": "O'ta kumulyatsiya",
+      "w": [
+        "Yuqori kumulyatsiya",
+        "O'rtacha kumulyatsiya",
+        "Kam kumulyatsiya"
+      ],
+      "x": "«koeffitsiyent birdan kam bo'lsa o'ta kumulyatsiya, 1 dan 3 gacha bo'lsa yuqori, 3 dan 5 gacha bo'lsa o'rtacha, 5 dan ortiq bo'lsa kam kumulyatsiya.»"
+    },
+    {
+      "q": "Qaysi moddalar to'qimalarda ko'proq to'planadi?",
+      "c": "Yog'larda eriydigan moddalar",
+      "w": [
+        "Suvda eriydigan moddalar",
+        "Chiqarilish tezligi yuqori moddalar",
+        "Organizmga bir marta kiradigan moddalar"
+      ],
+      "x": "«Yog'larda eriydigan moddalar to'qimalarda ko'proq to'planadi, suvda eriydiganlar esa tezroq chiqariladi.»"
+    },
+    {
+      "q": "Simob bilan zaharlanishda qanday belgilar kuzatiladi?",
+      "c": "Stomatit, tremor va ensefalopatiya",
+      "w": [
+        "Toksik anemiya, ichak belgilari va asab buzilishlari",
+        "Asab tizimi, qon va jigar buzilishlari",
+        "Jigar, buyrak va endokrin tizim buzilishlari"
+      ],
+      "x": "«Qo'rg'oshin bilan zaharlanishda toksik anemiya, ichak belgilari va asab buzilishlari, simob bilan zaharlanishda stomatit, tremor va ensefalopatiya kuzatiladi.»"
+    },
+    {
+      "q": "Yuqori havo harorati kimyoviy moddalarning zaharli ta'sirini nima sababdan kuchaytiradi?",
+      "c": "Termoboshqaruv buzilib, organizmga kirayotgan modda miqdori ortadi",
+      "w": [
+        "Moddaning chiqarilishi tezlashib, to'qimalarda saqlanishi kamayadi",
+        "Yog'larda eriydigan moddalar suvda eriydigan holatga o'tadi",
+        "Modda organizmga kirish yo'lini o'zgartiradi"
+      ],
+      "x": "«Sababi termoboshqaruv buzilishi, suv yo'qolishi, nafasning tezlashishi va qon aylanishining kuchayishi natijasida organizmga kirayotgan modda miqdorining ortishidir.»"
+    },
+    {
+      "q": "Kumulyativ moddalar bilan ishlovchilarda ko'rik davriyligi qanday belgilanadi?",
+      "c": "Modda xavfiga qarab olti oydan ikki yilgacha",
+      "w": [
+        "Har oyda bir marta qon tahlili",
+        "Faqat ishga kirishda bir marta",
+        "Ishga kirishda va chorakda bir marta"
+      ],
+      "x": "«Ko'rik davriyligi modda xavfiga qarab olti oydan ikki yilgacha belgilanadi.»"
+    },
+    {
+      "q": "Kumulyativ xususiyati yuqori modda uchun ruxsat etilgan daraja qanday belgilanadi?",
+      "c": "Past belgilanadi va u bilan ishlash qat'iy cheklanadi",
+      "w": [
+        "Yuqori belgilanadi va u bilan ishlash yengillashtiriladi",
+        "Boshqa kam xavfli moddalar bilan bir xil darajada belgilanadi",
+        "Bir martalik ta'sir bo'sag'asiga teng belgilanadi va ko'rik olib tashlanadi"
+      ],
+      "x": "«Kumulyativ xususiyati yuqori bo'lgan modda uchun ruxsat etilgan daraja past belgilanadi va u bilan ishlash qat'iy cheklanadi.»"
+    }
+  ],
+  "034": [
+    {
+      "q": "Polinevropatiya, ya'ni polinevrotik sindrom, nima?",
+      "c": "Ko'plab periferik nervlarning simmetrik zararlanishi",
+      "w": [
+        "Periferik nervlarning bir tomonlama zararlanishi",
+        "Ko'plab nerv hujayralarining bir tomonlama zararlanishi",
+        "Oyoq-qo'l mushaklarining bo'shashgan falaji"
+      ],
+      "x": "«Polinevropatiya, ya'ni polinevrotik sindrom, ko'plab periferik nervlarning simmetrik zararlanishi bo'lib, oyoq-qo'llarning uzoq qismlarida sezuvchanlik buzilishi, bo'shashgan falajlar, trofik va tomir-harakat o'zgarishlari bilan namoyon bo'ladi.»"
+    },
+    {
+      "q": "Polinevropatiyaning eng ko'p uchraydigan sababi qaysi?",
+      "c": "Qand diabeti va glyukoza bardoshligining buzilishi",
+      "w": [
+        "B12 vitamini tanqisligi va ortiqcha alkogol",
+        "Gipotireoz, uremiya va yuqumli kasalliklar",
+        "Gilen-Barre sindromi va surunkali demielinizatsiya"
+      ],
+      "x": "«Eng ko'p uchraydigan sabab qand diabeti va glyukoza bardoshligining buzilishi.»"
+    },
+    {
+      "q": "Kechishiga ko'ra o'tkir polinevropatiya qancha muddatgacha davom etadi?",
+      "c": "To'rt haftagacha",
+      "w": [
+        "To'rt haftadan sakkiz haftagacha",
+        "Sakkiz haftadan ortiq",
+        "Uch haftagacha"
+      ],
+      "x": "«Kechishiga ko'ra polinevropatiya o'tkir bo'lishi, ya'ni to'rt haftagacha, o'tkir osti, to'rt haftadan sakkiz haftagacha, va surunkali, sakkiz haftadan ortiq, bo'lishi mumkin.»"
+    },
+    {
+      "q": "Diabetik polinevropatiyada kasallikning boshlang'ich belgilari uchun asosiy davo nima?",
+      "c": "Qondagi qand miqdorini yaxshilash",
+      "w": [
+        "Tomir ichiga immunoglobulin yuborish",
+        "Uch halqali antidepressantlarni qo'llash",
+        "Lidokain plastirlarini qo'llash"
+      ],
+      "x": "«Diabetik polinevropatiyada kasallikning boshlang'ich belgilari uchun asosiy davo qondagi qand miqdorini yaxshilash, bu yangi boshlangan o'zgarishlarni qaytarishi mumkin, boshqa preparatlar asosan og'riqni kamaytiradi.»"
+    },
+    {
+      "q": "Ortiqcha miqdorda qabul qilinganda o'zi neyropatiya keltirib chiqarishi mumkin bo'lgan vitamin qaysi?",
+      "c": "B6 vitamini",
+      "w": [
+        "B12 vitamini",
+        "B1 vitamini",
+        "B guruhi majmuasi"
+      ],
+      "x": "«Biroq vitaminlarni haddan ortiq qabul qilish xavfsiz emas: ortiqcha B6 vitamini o'zi neyropatiya keltirib chiqarishi mumkin.»"
+    },
+    {
+      "q": "Diabetik polinevropatiyada qaysi preparat qo'llanadi?",
+      "c": "Alfa-lipoy, ya'ni tioktik, kislota preparatlari",
+      "w": [
+        "Karbamazepin va amitriptilin preparatlari",
+        "Duloksetin va venlafaksin preparatlari",
+        "Lidokain plastirlari va kapsaitsin kremi"
+      ],
+      "x": "«Alfa-lipoy, ya'ni tioktik, kislota preparatlari diabetik polinevropatiyada qo'llanadi»"
+    },
+    {
+      "q": "Og'riqli neyropatiyada birinchi qatordagi tutqanoqqa qarshi preparatlar qaysilar?",
+      "c": "Pregabalin va gabapentin",
+      "w": [
+        "Topiramat va valproat kislotasi",
+        "Lakozamid va lamotrijin",
+        "Tramadol va tapentadol"
+      ],
+      "x": "«Og'riqli neyropatiyada qo'llaniladigan birinchi qatordagi vositalar ichida tutqanoqqa qarshi preparatlar, pregabalin va gabapentin, hamda antidepressantlar»"
+    },
+    {
+      "q": "Joylashgan og'riqda tizimli preparatlardan oldin qaysi mahalliy vosita tavsiya etilishi mumkin?",
+      "c": "Lidokain plastirlari",
+      "w": [
+        "0,075 foizli kapsaitsin kremi",
+        "Vena ichiga immunoglobulin",
+        "Tapentadolning uzoq ta'sirli shakli"
+      ],
+      "x": "«Mahalliy vositalardan lidokain plastirlari joylashgan og'riqda tizimli preparatlardan oldin tavsiya etilishi mumkin»"
+    },
+    {
+      "q": "Immun vositasida rivojlangan polinevropatiyalarda qanday davo qo'llanadi?",
+      "c": "Vena ichiga immunoglobulin, plazmaferez va kortikosteroidlar",
+      "w": [
+        "Pregabalin, gabapentin va duloksetin",
+        "B1, B6 va B12 vitaminlari",
+        "Lidokain plastirlari, kapsaitsin kremi va tapentadol"
+      ],
+      "x": "«Immun vositasida rivojlangan polinevropatiyalarda, masalan, Gilen-Barre sindromi va surunkali demielinizatsiyalovchi shaklda, vena ichiga immunoglobulin, plazmaferez va kortikosteroidlar qo'llanadi.»"
+    },
+    {
+      "q": "Zaharlanishdan kelib chiqqan polinevropatiyada davo nimadan boshlanadi?",
+      "c": "Zaharli omil bilan aloqa to'xtatiladi",
+      "w": [
+        "Qondagi qand miqdori yaxshilanadi",
+        "B guruhi vitaminlari dozasi oshiriladi",
+        "Tutqanoqqa qarshi vositalar beriladi"
+      ],
+      "x": "«Zaharlanishdan kelib chiqqan polinevropatiyada zaharli omil bilan aloqa to'xtatiladi, preparat sabab bo'lsa, uni almashtirish masalasi shifokor bilan hal etiladi.»"
+    }
+  ],
+  "035": [
+    {
+      "q": "Metall simob uchun maksimal bir martalik ruxsat etilgan konsentratsiya qancha?",
+      "c": "Bir martalik 0,01 mg/m3",
+      "w": [
+        "Noorganik birikmalarda 0,2 mg/m3",
+        "Organik birikmalarda 0,005 mg/m3",
+        "O'rtacha smenada 0,005 mg/m3"
+      ],
+      "x": "«Hozirgi sanitariya normativlariga ko'ra metall simob uchun maksimal bir martalik konsentratsiya 0,01 mg/m3, smena davomidagi o'rtacha esa 0,005 mg/m3.»"
+    },
+    {
+      "q": "Ruxsat etilgan konsentratsiya jadvalida surat qismida nima beriladi?",
+      "c": "Maksimal bir martalik konsentratsiya",
+      "w": [
+        "O'rtacha smena konsentratsiyasi",
+        "Namuna olish davomiyligi",
+        "Zararlilik sinfi darajasi"
+      ],
+      "x": "«Ish zonasi havosidagi ruxsat etilgan konsentratsiya jadvalda ikki qiymat bilan beriladi: surat qismida maksimal bir martalik, maxrajda esa o'rtacha smena konsentratsiyasi ko'rsatiladi.»"
+    },
+    {
+      "q": "Metall simob qaysi xavflilik sinfiga kiritilgan?",
+      "c": "Birinchi, ya'ni o'ta xavfli, sinfga",
+      "w": [
+        "Ikkinchi, ya'ni yuqori xavfli, sinfga",
+        "Uchinchi, ya'ni xavfli, sinfga",
+        "To'rtinchi, ya'ni o'rtacha xavfli, sinfga"
+      ],
+      "x": "«va birinchi, ya'ni o'ta xavfli, sinfga kiritilgan.»"
+    },
+    {
+      "q": "Organik simob birikmalari noorganik shakllardan qanday farq qiladi?",
+      "c": "Ancha zaharli va teri orqali ham so'riladi",
+      "w": [
+        "Zaharliligi past va faqat nafas orqali so'riladi",
+        "Ikkinchi sinfga kiradi va havoda aerozol bo'ladi",
+        "Kam xavfli va havoda chang holatida uchraydi"
+      ],
+      "x": "«Ular noorganik shakllardan ancha zaharli va teri orqali ham so'riladi.»"
+    },
+    {
+      "q": "Simob ishlatiladigan ish joylari harorati qancha darajadan oshmasligi talab etiladi?",
+      "c": "18 darajadan",
+      "w": [
+        "15 daqiqadan",
+        "10 kundan",
+        "1,5 metrdan"
+      ],
+      "x": "«Shu sababli ish joylari harorati 18 darajadan oshmasligi, mahalliy so'ruvchi shkaflarda havo harakati tezligi sekundiga 1,5 metrdan kam bo'lmasligi talab etiladi.»"
+    },
+    {
+      "q": "Simob havosi nazoratining davriyligi kamida 10 kunda bir marta bo'lishining sababi nima?",
+      "c": "Birinchi xavflilik sinfiga mansubligi",
+      "w": [
+        "Ikkinchi xavflilik sinfiga mansubligi",
+        "Zararlilik sinfi 3.1 dan 3.4 gacha bo'lishi",
+        "Tibbiy ko'rik natijalari yig'indisi"
+      ],
+      "x": "«Simob birinchi xavflilik sinfiga mansub bo'lgani uchun nazorat davriyligi kamida 10 kunda bir marta.»"
+    },
+    {
+      "q": "Simob to'kilgan bo'lsa, u qanday bartaraf etiladi?",
+      "c": "Mexanik usulda yig'ib, kaliy permanganat bilan demerkurizatsiya qilinadi",
+      "w": [
+        "Mexanik usulda yig'ilgach, ish stollaridagi tarnovlarga to'kiladi",
+        "Mexanik usulda yig'ib, ventilyatsiya orqali chiqariladi",
+        "Harorat ko'tarilib, bug'lanishi tezlashtiriladi"
+      ],
+      "x": "«Simob to'kilgan bo'lsa, uni mexanik usulda yig'ib, 24 soat davomida kaliy permanganat va xlorid kislota eritmasi yoki temir (III) xlorid eritmasi bilan demerkurizatsiya qilinadi.»"
+    },
+    {
+      "q": "Siydikda qancha dan ortiq simob zaharlanishning dastlabki belgisi hisoblanadi?",
+      "c": "0,01 mg/l dan ortiq",
+      "w": [
+        "0,005 mg/l dan ortiq",
+        "0,2 mg/l dan ortiq",
+        "0,05 mg/l dan ortiq"
+      ],
+      "x": "«Siydikda 0,01 mg/l dan ortiq simob zaharlanishning dastlabki belgisi hisoblanadi.»"
+    },
+    {
+      "q": "Ochiq simob bilan ishlashda kimlarning mehnati taqiqlanadi?",
+      "c": "Ayollar va o'smirlar mehnati",
+      "w": [
+        "Termometr ishlab chiqaruvchi ishchilar",
+        "Simobni qazib oluvchi ishchilar",
+        "Tish qo'yish amaliyotidagi xodimlar"
+      ],
+      "x": "«Ochiq simob bilan ishlashda ayollar va o'smirlar mehnati taqiqlanadi.»"
+    },
+    {
+      "q": "Simob bilan ishlaydigan sexlar binoning qaysi qavatida joylashishi kerak?",
+      "c": "Birinchi qavatda joylashishi, devor va pollar oson tozalanadigan bo'lishi",
+      "w": [
+        "Ikkinchi qavatda joylashishi, devor va pollar oson tozalanadigan bo'lishi",
+        "Uchinchi qavatda joylashishi, devor va pollar oson tozalanadigan bo'lishi",
+        "To'rtinchi qavatda joylashishi, devor va pollar oson tozalanadigan bo'lishi"
+      ],
+      "x": "«Simob bilan ishlaydigan sexlar binoning birinchi qavatida joylashishi, devor va pollar simobni o'ziga tortmaydigan, oson tozalanadigan materiallar bilan qoplanishi, ish stollarida bortcha va tarnovlar bo'lishi kerak.»"
+    }
+  ]
+}

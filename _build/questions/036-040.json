@@ -1,0 +1,512 @@
+{
+  "036": [
+    {
+      "q": "Organik erituvchilar nima sababdan asab to'qimasiga osongina kiradi?",
+      "c": "Yog'da yaxshi erigani sababli",
+      "w": [
+        "Suvda yaxshi erigani sababli",
+        "Juda uchuvchan bo'lgani sababli",
+        "Termoboshqaruv buzilgani sababli"
+      ],
+      "x": "«Ularning ko'pchiligi yog'da yaxshi erigani uchun asab to'qimasiga osongina kiradi va markaziy hamda periferik asab tizimini zararlaydi.»"
+    },
+    {
+      "q": "Aromatik qator uglevodorodlariga qaysi erituvchilar kiradi?",
+      "c": "Benzol, toluol va ksilol",
+      "w": [
+        "Benzin va n-geksan",
+        "Dixloretan va benzin",
+        "N-geksan va dixloretan"
+      ],
+      "x": "«Aromatik qator uglevodorodlari, ya'ni benzol, toluol va ksilol, eng ko'p ishlatiladigan erituvchilardir.»"
+    },
+    {
+      "q": "Aromatik erituvchilar markaziy asab tizimini qanday ta'sir hisobiga zararlaydi?",
+      "c": "Narkotik ta'sir hisobiga",
+      "w": [
+        "Allergik ta'sir hisobiga",
+        "Qo'zg'atuvchi ta'sir hisobiga",
+        "Toksik ta'sir hisobiga"
+      ],
+      "x": "«Zaharlanganda ular markaziy asab tizimini narkotik ta'sir hisobiga zararlaydi, periferik asab tizimida esa polinevritlar paydo qiladi.»"
+    },
+    {
+      "q": "Yuqori havo harorati erituvchilarning zaharli ta'sirini nima sababdan kuchaytiradi?",
+      "c": "Termoboshqaruv buziladi va organizmga kiruvchi modda miqdori ortadi",
+      "w": [
+        "Qon aylanishi susayadi va organizmga kiruvchi modda miqdori kamayadi",
+        "Teri sezuvchanligi pasayadi va organizmga kiruvchi modda kamayadi",
+        "Erituvchilar yog'da erimay qoladi va nafas sekinlashadi"
+      ],
+      "x": "«Yuqori havo harorati organik erituvchilarning zaharli ta'sirini kuchaytiradi, chunki termoboshqaruv buziladi, nafas tezlashadi, qon aylanishi kuchayadi va organizmga kiruvchi modda miqdori ortadi.»"
+    },
+    {
+      "q": "N-geksanning surunkali kasbiy ta'siri nima bilan bog'liq?",
+      "c": "Periferik neyropatiya bilan bog'liq",
+      "w": [
+        "Qon yaratilishi buzilishi bilan bog'liq",
+        "Dermatit va jigar shikastlanishi bilan bog'liq",
+        "Koma holati va qon bosimi pasayishi bilan bog'liq"
+      ],
+      "x": "«Surunkali kasbiy ta'sir periferik neyropatiya bilan bog'liq»"
+    },
+    {
+      "q": "Dixloretan qanday guruhga mansub erituvchi?",
+      "c": "Xlorlangan uglevodorod",
+      "w": [
+        "Aromatik uglevodorod",
+        "Alifatik uglevodorod",
+        "Sintetik polimer material"
+      ],
+      "x": "«Dixloretan xlorlangan uglevodorod bo'lib, kauchuk, smola, yog' va moylarni eritishda ishlatiladi.»"
+    },
+    {
+      "q": "O'tkir zaharlanishda erituvchilar markaziy asab tizimiga qanday ta'sir qiladi?",
+      "c": "Avval qo'zg'atadi, keyin susaytiradi",
+      "w": [
+        "Avval susaytiradi, keyin qo'zg'atadi",
+        "Narkotik ta'sir qiladi, qo'zg'atmaydi",
+        "Qo'zg'atadi, keyin tutqanoq chaqiradi"
+      ],
+      "x": "«O'tkir zaharlanishda erituvchilar markaziy asab tizimini avval qo'zg'atadi, keyin susaytiradi»"
+    },
+    {
+      "q": "Erituvchilar bilan surunkali zaharlanishda qanday belgilar kuzatiladi?",
+      "c": "Astenovegetativ sindrom, uyqu buzilishi va qo'l tremori",
+      "w": [
+        "Qo'zg'alish, koma va qon bosimining pasayishi",
+        "Ataksiya, eyforiya va gallyutsinatsiyalar",
+        "Bosh og'rig'i, ko'ngil aynishi va mast bo'lish holati"
+      ],
+      "x": "«Surunkali zaharlanishda astenovegetativ sindrom, uyqu buzilishi, xotira va diqqat pasayishi, emotsional beqarorlik, polinevrit va qo'l tremori kuzatiladi.»"
+    },
+    {
+      "q": "Zaharlanish aniqlanganda birinchi yordam sifatida bemor bilan nima qilinadi?",
+      "c": "Zararlangan muhitdan chiqarilib, toza havoga yotqiziladi",
+      "w": [
+        "Zararlangan muhitda qoldirilib, kiyimi almashtiriladi",
+        "Bemor zararlangan muhitdan chiqarilmay, terisi sovun bilan yuviladi",
+        "Bemor kiyimi yechilmay, zararlangan muhitda yotqiziladi"
+      ],
+      "x": "«Zaharlanish aniqlanganda bemor zararlangan muhitdan chiqarilib, toza havoga yotqiziladi, kiyimi yechiladi, terisi sovun bilan yuviladi.»"
+    },
+    {
+      "q": "Erituvchilar bilan ishlaydigan ishlab chiqarish xonasida nima taqiqlanadi?",
+      "c": "Ovqatlanish va chekish",
+      "w": [
+        "Nafas va teri himoya vositalaridan foydalanish",
+        "Jarayonni germetiklashtirish va ventilyatsiya",
+        "Dastlabki va davriy tibbiy ko'riklar o'tkazish"
+      ],
+      "x": "«Ishlab chiqarish xonasida ovqatlanish va chekish taqiqlanadi.»"
+    }
+  ],
+  "037": [
+    {
+      "q": "Benzol qaysi guruh erituvchilarga kiradi?",
+      "c": "Aromatik qator uglevodorodlariga",
+      "w": [
+        "Xlorlangan uglevodorodlarga",
+        "Sanoat aralashmalariga",
+        "Sintetik polimer materiallarga"
+      ],
+      "x": "«Aromatik qator uglevodorodlari, ya'ni benzol, toluol va ksilol, qon yaratilishini buzishi mumkin.»"
+    },
+    {
+      "q": "Benzol bilan zaharlanganda qon tarkibidagi o'zgarish dastlab qanday shaklda seziladi?",
+      "c": "Leykopeniya shaklida",
+      "w": [
+        "Trombotsitopeniya shaklida",
+        "Aplastik anemiya shaklida",
+        "Leykoz shaklida"
+      ],
+      "x": "«Benzol bilan zaharlanganda qon tarkibida o'zgarish dastlab leykopeniya shaklida seziladi, keyinchalik trombotsitopeniya va anemiya qo'shiladi.»"
+    },
+    {
+      "q": "Benzol metabolitlari bo'lgan xinonlar nimani shikastlaydi?",
+      "c": "DNK zanjirini va xromosomalarni",
+      "w": [
+        "Jigar hujayralarini va yog' to'qimasini",
+        "Suyak ko'migi hujayralarini va qonni",
+        "Gemoglobin va eritrotsitlar miqdorini"
+      ],
+      "x": "«Benzolning suyak ko'migiga ta'siri uning metabolitlarining, ya'ni xinonlarning, DNK zanjirini va xromosomalarni shikastlashi bilan bog'liq.»"
+    },
+    {
+      "q": "Benzol qanday xavf tug'diruvchi modda sifatida tasniflanadi?",
+      "c": "Kanserogen sifatida",
+      "w": [
+        "Mutagen sifatida",
+        "Fibrogen sifatida",
+        "Gonadotrop sifatida"
+      ],
+      "x": "«Benzol kanserogen sifatida tasniflanadi»"
+    },
+    {
+      "q": "Toluol va ksilol asosan qaysi tizimni zararlaydi?",
+      "c": "Markaziy asab tizimini",
+      "w": [
+        "Qon yaratuvchi a'zolarni",
+        "Suyak ko'migi va jigarni",
+        "Reproduktiv funksiyani"
+      ],
+      "x": "«Ular asosan markaziy asab tizimini zararlaydi, lekin sanoat aralashmalarida benzol bo'lishi qon kasalliklari xavfini oshiradi.»"
+    },
+    {
+      "q": "Qonga ta'sir etuvchi erituvchilar bilan ishlovchilarda muntazam qaysi tahlil o'tkaziladi?",
+      "c": "Umumiy qon tahlili va leykotsitar formula",
+      "w": [
+        "Nafas funksiyasi va rentgenografiya tekshiruvi",
+        "Havodagi benzol konsentratsiyasi tahlili",
+        "Havo namunasi va nafas zonasi tahlili"
+      ],
+      "x": "«Qon va qon hosil qiluvchi a'zolarga ta'sir etuvchi erituvchilar bilan ishlovchilarda umumiy qon tahlili, ya'ni gemoglobin, eritrotsitlar, leykotsitlar va trombotsitlar soni, leykotsitar formula muntazam aniqlanadi.»"
+    },
+    {
+      "q": "Benzolning xavfsiz darajasi haqida nima deb hisoblanadi?",
+      "c": "Ehtimol, mavjud emas",
+      "w": [
+        "Ruxsat etilgan darajadan past bo'lsa mavjud",
+        "Aralashmada kam bo'lsa mavjud",
+        "Havo almashinuvi kuchaytirilsa mavjud bo'ladi"
+      ],
+      "x": "«Benzolning xavfsiz darajasi, ehtimol, mavjud emas deb hisoblanadi.»"
+    },
+    {
+      "q": "Kanserogen, mutagen yoki fibrogen ta'sirli moddalar bo'lsa, mehnat sharoitining sinfi qanday baholanadi?",
+      "c": "Bir pog'ona yuqori baholanadi",
+      "w": [
+        "Bir pog'ona past baholanadi",
+        "Ruxsat etilgan darajaga qarab baholanadi",
+        "Ikki pog'ona yuqori baholanadi"
+      ],
+      "x": "«Kanserogen, mutagen yoki fibrogen ta'sirga ega moddalar bo'lsa, mehnat sharoitining sinfi bir pog'ona yuqori baholanadi.»"
+    },
+    {
+      "q": "Qon yaratilishiga zararli erituvchilar, ayniqsa benzol, uchun eng samarali profilaktik chora qaysi?",
+      "c": "Benzolni xavfsizroq modda bilan almashtirish",
+      "w": [
+        "Jarayonni germetiklashtirish va ventilyatsiya o'rnatish",
+        "Nafas va teri himoya vositalarini berish",
+        "Ish kunidan keyin dush qabul qilish"
+      ],
+      "x": "«Qonga zararli erituvchilar, ayniqsa benzol, bilan ishlashni xavfsizroq modda bilan almashtirish eng samarali chora.»"
+    },
+    {
+      "q": "Qon kasalliklari, anemiya yoki leykopeniya aniqlangan shaxslar bilan nima qilinadi?",
+      "c": "Bu moddalar bilan ishlashga qo'yilmaydi",
+      "w": [
+        "Almashtirish orqali yopiq tizimda ishlashga qo'yiladi",
+        "Dush qabul qilgandan keyin ishlashga qo'yiladi",
+        "Nafas himoya vositasi bilan ishlashga qo'yiladi"
+      ],
+      "x": "«Qon kasalliklari, anemiya, leykopeniya aniqlangan shaxslar bu moddalar bilan ishlashga qo'yilmaydi.»"
+    }
+  ],
+  "038": [
+    {
+      "q": "Qo'rg'oshin zaharlanishining eng erta va keng tarqalgan asab sindromi qaysi?",
+      "c": "Astenovegetativ sindrom",
+      "w": [
+        "Ensefalopatiya sindromi",
+        "Nevrit va polinevrit sindromi",
+        "Qo'rg'oshinli sanchiq sindromi"
+      ],
+      "x": "«Astenovegetativ sindrom qo'rg'oshin zaharlanishining eng erta va keng tarqalgan asab sindromi bo'lib, qo'rg'oshin bilan zaharlanishning ilk belgilari qatoriga kiradi.»"
+    },
+    {
+      "q": "Astenovegetativ sindromda qanday belgilar kuzatiladi?",
+      "c": "Holsizlik, bosh aylanishi va uyqu buzilishi",
+      "w": [
+        "Kuchli qusish, tutqanoq tutishlari va koma",
+        "Barmoqlarda uvishish va sezgirlik buzilishi",
+        "Gallyutsinatsiyalar, anizokoriya va nistagm"
+      ],
+      "x": "«Bemorda holsizlik, tez charchash, bosh og'rig'i, bosh aylanishi, uyqu buzilishi, diqqat va xotira pasayishi, ruhiy beqarorlik va vegetativ buzilishlar, ya'ni terlash, tomir tonusi o'zgarishi, kuzatiladi.»"
+    },
+    {
+      "q": "Qo'rg'oshin zaharlanishining eng og'ir asab ko'rinishi qaysi?",
+      "c": "Qo'rg'oshin ensefalopatiyasi",
+      "w": [
+        "Qo'rg'oshinli sanchiq xuruji",
+        "Osilgan qo'l holati",
+        "Milkdagi qo'rg'oshin chizig'i"
+      ],
+      "x": "«Ensefalopatiya qo'rg'oshin zaharlanishining eng og'ir asab ko'rinishi bo'lib, hayot uchun xavf tug'diradi.»"
+    },
+    {
+      "q": "Ensefalopatiyada qanday belgilar kuzatilishi mumkin?",
+      "c": "Kuchli bosh og'rig'i, qusish, tutqanoq tutishlari va koma",
+      "w": [
+        "Qo'l tremori, gipotoniya, bradikardiya va anizokoriya",
+        "Barmoqlarda uvishish, og'riq va mushak kuchsizligi",
+        "Terlash, tomir tonusi o'zgarishi va xotira pasayishi"
+      ],
+      "x": "«Bemorlarda kuchli bosh og'rig'i, qusish, bezovtalik, hushning buzilishi, tutqanoq tutishlari va koma kuzatilishi mumkin.»"
+    },
+    {
+      "q": "Og'ir hollarda qo'rg'oshin nevriti va polinevritida qanday holat rivojlanadi?",
+      "c": "Qo'l yoki oyoq panjasi osilib qoladi",
+      "w": [
+        "Qo'l tremori va anizokoriya paydo bo'ladi",
+        "Qorinda xurujsimon og'riq va qabziyat paydo bo'ladi",
+        "Milkda qo'rg'oshin chizig'i paydo bo'ladi"
+      ],
+      "x": "«Og'ir hollarda qo'l yoki oyoq panjasi osilib qoladi»"
+    },
+    {
+      "q": "Tetraetil qo'rg'oshin qanday zahar sifatida uzoq muddat ta'sir qilishi mumkin?",
+      "c": "Neyrotoksik zahar sifatida",
+      "w": [
+        "Gonadotoksik zahar sifatida",
+        "Embriotrop zahar sifatida",
+        "Mutagen zahar sifatida"
+      ],
+      "x": "«Tetraetil qo'rg'oshin birinchi xavflilik sinfiga kiradi va neyrotoksik zahar sifatida uzoq muddat ta'sir qilishi mumkin.»"
+    },
+    {
+      "q": "Qo'rg'oshin zaharlanishini tashxislashda asosiy ko'rsatkich qaysi?",
+      "c": "Qondagi qo'rg'oshin darajasi va koproporfirin",
+      "w": [
+        "Tashxis qo'yuvchi nevropatolog va terapevt ko'rigi",
+        "Reflekslar, sezgirlik va mushak kuchi",
+        "Havodagi qo'rg'oshin miqdori smena bo'yicha"
+      ],
+      "x": "«Asosiy ko'rsatkich qondagi qo'rg'oshin darajasi, retikulotsitlar va bazofil donador eritrotsitlar, siydikdagi aminolevulin kislota va koproporfirin hisoblanadi.»"
+    },
+    {
+      "q": "Qo'rg'oshin zaharlanishini davolashning asosiy sharti nima?",
+      "c": "Bemorni qo'rg'oshin bilan aloqadan chetlatish",
+      "w": [
+        "Bemorni xelatlovchi vositalar bilan uzoq davolash",
+        "Bemorga qo'rg'oshin chizig'ini tozalash tartibini belgilash",
+        "Bemorni suksimer va kalsiy edetat bilan davolash"
+      ],
+      "x": "«Davolashning asosiy sharti bemorni qo'rg'oshin bilan aloqadan chetlatishdir.»"
+    },
+    {
+      "q": "Havodagi qo'rg'oshin smena bo'yicha o'rtacha qancha dan oshmasligi kerak?",
+      "c": "0,05 mg/m3 dan oshmasligi kerak",
+      "w": [
+        "0,005 mg/m3 dan oshmasligi kerak",
+        "0,01 mg/m3 dan oshmasligi kerak",
+        "0,2 mg/m3 dan oshmasligi kerak"
+      ],
+      "x": "«Havodagi qo'rg'oshin smena bo'yicha o'rtacha 0,05 mg/m3 dan oshmasligi kerak.»"
+    },
+    {
+      "q": "Ayollar va o'smirlar qanday ishlarga qo'yilmaydi?",
+      "c": "Doimiy qo'rg'oshin ta'siri bor ishlarga",
+      "w": [
+        "Nevropatolog ko'rigi o'tkaziladigan ishlarga",
+        "Shaxsiy himoya vositalari beriladigan ishlarga",
+        "Maishiy xonalar mavjud bo'lgan ishlarga"
+      ],
+      "x": "«Ayollar va o'smirlar doimiy qo'rg'oshin ta'siri bor ishlarga qo'yilmaydi.»"
+    }
+  ],
+  "039": [
+    {
+      "q": "Pallesteziometriya nima?",
+      "c": "Vibratsion sezgirlikni o'lchash usuli",
+      "w": [
+        "Vibratsiya darajasini o'lchash usuli",
+        "Tomir tonusini aniqlash usuli",
+        "Eshitish bo'sag'asini o'lchash usuli"
+      ],
+      "x": "«Pallesteziometriya vibratsion sezgirlikni o'lchash usuli bo'lib, u inson vibratsiyani sezishining bo'sag'asini turli chastotalarda aniqlashga imkon beradi.»"
+    },
+    {
+      "q": "Pallesteziometr qanday asbob?",
+      "c": "Elektrodinamik qo'shimchali elektromexanik asbob",
+      "w": [
+        "Elektr qarshiligini o'lchovchi elektron asbob",
+        "Kapillyarlarni ko'zdan kechiruvchi maxsus mikroskop",
+        "Signal lampochkali elektron asbob"
+      ],
+      "x": "«Pallesteziometr yoki vibratsion sezgirlikni o'lchagich, masalan IVCh-02, elektromexanik asbob bo'lib, elektrodinamik qo'shimcha bilan jihozlanadi»"
+    },
+    {
+      "q": "Pallesteziometriyada o'lchash avval qaysi chastotada boshlanadi?",
+      "c": "500 Gs chastotada",
+      "w": [
+        "16 Gs chastotada",
+        "125 Gs chastotada",
+        "32 Gs chastotada"
+      ],
+      "x": "«O'lchash avval 500 Gs chastotada boshlanadi, keyin pastroq chastotalarga, ya'ni 250, 125 va 16 Gs gacha o'tiladi.»"
+    },
+    {
+      "q": "Vibratsiyaning uzoq ta'sirida eng katta siljish qaysi chastotada kuzatiladi?",
+      "c": "250 Gs chastotada",
+      "w": [
+        "1000 Gs chastotada",
+        "63 Gs chastotada",
+        "10 Gs chastotada"
+      ],
+      "x": "«Vibratsiyaning uzoq ta'sirida bo'sag'alarning turg'un ortishi aniqlanadi, eng katta siljish 250 Gs chastotada kuzatiladi.»"
+    },
+    {
+      "q": "Vibratsion sezgirlik bo'sag'asining ortishi nimadan dalolat beradi?",
+      "c": "Vibratsion analizatorning charchaganidan",
+      "w": [
+        "Vibratsiya manbasidan uzoqlashganidan",
+        "Kapillyarlar kengayganidan",
+        "Tomir tonusi pasayganidan"
+      ],
+      "x": "«Bo'sag'aning ortishi vibratsion analizatorning charchaganidan dalolat beradi.»"
+    },
+    {
+      "q": "Kapillyaroskopiyada nima ko'zdan kechiriladi?",
+      "c": "Tirnoq o'rni yaqinidagi teri kapillyarlari",
+      "w": [
+        "Qo'l barmoqlari va oyoq barmoqlari holati",
+        "Vestibulyar va eshitish analizatorlari",
+        "Tebranuvchi maydoncha va javob tugmasi"
+      ],
+      "x": "«maxsus mikroskopda tirnoq o'rni yaqinidagi teri kapillyarlari ko'zdan kechiriladi.»"
+    },
+    {
+      "q": "Vibratsion kasallikning keyingi bosqichida kapillyaroskopiyada qanday o'zgarishlar ustun bo'ladi?",
+      "c": "Spastiko-atonik o'zgarishlar",
+      "w": [
+        "Spastik holat tendensiyasi",
+        "Atonik holat tendensiyasi",
+        "Arterial tirsakning kengayishi"
+      ],
+      "x": "«keyinchalik spastiko-atonik o'zgarishlar ustun bo'ladi»"
+    },
+    {
+      "q": "Pallesteziometriya tekshiruvi qanday xonada o'tkaziladi?",
+      "c": "Havo harorati taxminan 20 daraja bo'lgan xonada",
+      "w": [
+        "Xona harorati taxminan 25 daraja bo'lganda",
+        "Taxminan 10 daraja bo'lgan sovuq xonada",
+        "Tebranish amplitudasi sekin oshiriladigan xonada"
+      ],
+      "x": "«Tekshiruv havo harorati taxminan 20 daraja bo'lgan xonada o'tkaziladi»"
+    },
+    {
+      "q": "O'lchashdan oldin tekshiriluvchi qanday dam oladi?",
+      "c": "5-10 daqiqa o'tirib yoki yotib",
+      "w": [
+        "5-10 daqiqa asbob panelini kuzatib",
+        "Asbob panelida o'lchash tumbleriga qarab",
+        "Asbobning boshqaruv paneliga qarab"
+      ],
+      "x": "«o'lchashdan oldin tekshiriluvchi 5-10 daqiqa o'tirib yoki yotib dam oladi.»"
+    },
+    {
+      "q": "Vibratsion kasallik profilaktikasida mehnat va dam olish tartibida qanday tanaffus beriladi?",
+      "c": "Har 1,5 soatda 15 daqiqa",
+      "w": [
+        "Har soatda 5 daqiqa",
+        "Har 3 soatda 30 daqiqa",
+        "Har smenada 5-10 daqiqa"
+      ],
+      "x": "«mehnat va dam olish tartibini to'g'ri tashkil etish, har 1,5 soatda 15 daqiqa tanaffus berish»"
+    }
+  ],
+  "040": [
+    {
+      "q": "Reovazografiyada nimalar aniqlanadi?",
+      "c": "Periferik tomirlarning qon bilan to'lishi",
+      "w": [
+        "Vibratsion sezgirlikning bo'sag'a qiymatlari",
+        "Tirnoq o'rni yaqinidagi kapillyarlar holati",
+        "Havo to'ldirilgan manjetdagi hajm o'zgarishi"
+      ],
+      "x": "«Reovazografiyada periferik tomirlarning qon bilan to'lishidagi o'zgarishlar, ya'ni qon aylanishining funksional holati, tomirlarning spazm va torayishga moyilligi hamda sinamalarga reaksiyasi aniqlanadi.»"
+    },
+    {
+      "q": "Reografiyada qon aylanishi qaysi ko'rsatkich orqali baholanadi?",
+      "c": "To'qimaning elektr o'tkazuvchanligi orqali",
+      "w": [
+        "Tebranish amplitudasining bo'sag'a darajasi orqali",
+        "Tirnoq o'rnidagi kapillyarlarning ko'rinishi orqali",
+        "Havo to'ldirilgan manjetning hajmi orqali"
+      ],
+      "x": "«Reografiyada qon aylanishini to'qimaning elektr o'tkazuvchanligi orqali uzluksiz qayd etish elektronik asbob, reograf, yordamida amalga oshiriladi.»"
+    },
+    {
+      "q": "Tomir reaktivligi qanday baholanadi?",
+      "c": "Dam olish holatida va sinamadan keyin qayta tekshirish orqali",
+      "w": [
+        "Tebranish amplitudasini asta-sekin oshirish orqali",
+        "Elektrodlarni tananing boshqa nuqtalariga o'rnatish orqali",
+        "Tirnoq o'rni yaqinidagi kapillyarlarni ko'zdan kechirish orqali"
+      ],
+      "x": "«Tekshiruvni dam olish holatida va sinamadan, masalan sovuq ta'siridan, keyin qayta o'tkazish tomir reaktivligini baholashga imkon beradi.»"
+    },
+    {
+      "q": "Vibratsiya ta'sirida sovuqda qo'l barmoqlarida qanday o'zgarish kuzatiladi?",
+      "c": "Barmoqlar oqaradi, so'ngra qizaradi",
+      "w": [
+        "Barmoqlar avval qizarib, so'ngra oqaradi",
+        "Barmoqlarda qon oqimi doimiy kuchayadi",
+        "Barmoqlar sovuqda o'zgarishsiz qoladi"
+      ],
+      "x": "«sovuq ta'sirida barmoqlar oqaradi, so'ngra qizaradi»"
+    },
+    {
+      "q": "Sovuq ta'sirida ishlovchilar tibbiy ko'rigida ko'rsatma bo'lsa qaysi tekshiruvlar o'tkaziladi?",
+      "c": "Termometriya va periferik tomirlar reovazografiyasi",
+      "w": [
+        "Audiometriya va tayanch-harakat apparati rentgenografiyasi",
+        "Kapillyaroskopiya va pallesteziometriya",
+        "Sovuq suv sinamasi va vibratsion sezgini aniqlash"
+      ],
+      "x": "«tibbiy ko'rikda ko'rsatma bo'lsa termometriya va periferik tomirlar reovazografiyasi o'tkaziladi.»"
+    },
+    {
+      "q": "Sovuq ishlarga tibbiy monelliklar qatoriga qaysi kasallik kiradi?",
+      "c": "Arteriyalarning obliteratsiyalovchi kasalliklari",
+      "w": [
+        "Vibratsion sezgirlikning pasayishi",
+        "Reyno sindromining ikkilamchi shakli",
+        "Qo'l barmoqlarida qon aylanishining buzilishi"
+      ],
+      "x": "«Sovuq ishlarga tibbiy monelliklar qatoriga periferik nerv tizimining surunkali kasalliklari, arteriyalarning obliteratsiyalovchi kasalliklari, periferik angiospazm va venalarning varikoz kengayishi hamda tromboflebit kiradi.»"
+    },
+    {
+      "q": "Impedans usuli nimaga asoslangan?",
+      "c": "To'qima elektr o'tkazuvchanligini o'lchashga",
+      "w": [
+        "Havo to'ldirilgan manjetdagi bosimni o'lchashga",
+        "Simob to'ldirilgan datchik hajmini o'lchashga",
+        "Suv hajmining o'zgarishini o'lchashga"
+      ],
+      "x": "«Elektrodlar teriga qo'yilib, ular orasidagi to'qimaning elektr o'tkazuvchanligi o'lchanadi, bu qon miqdori o'zgarishi bilan bog'liq.»"
+    },
+    {
+      "q": "Reovazografiya natijasi nimani anglatadi?",
+      "c": "Yakuniy tashxis emas, tashxisga yordam beruvchi ko'rsatkich",
+      "w": [
+        "Yakuniy tashxis va ishchining yaroqlilik xulosasi",
+        "Ishchining ish yaroqliligi bo'yicha yakuniy tashxis",
+        "Vibratsion sezgirlik bo'sag'asining qiymati"
+      ],
+      "x": "«Shu sababli reovazografiya natijasi yakuniy tashxis emas, balki tashxisga yordam beruvchi ko'rsatkich sanaladi.»"
+    },
+    {
+      "q": "Reovazografiya natijalari qaysi sharoitlarga bog'liq?",
+      "c": "Xona harorati, dam olish holati va elektrodlarning joylashishi",
+      "w": [
+        "Ishchining yoshi, ish staji, ish sharoiti va shikoyatlari",
+        "Vibratsiya va sovuq ta'sirining ish joyidagi darajasi",
+        "Spastik va atonik kapillyarlar holati va shikoyatlari"
+      ],
+      "x": "«Reovazografiya natijalari tekshiruv sharoitiga bog'liq: xona harorati, tekshiriluvchining dam olish holati, elektrodlarning to'g'ri joylashtirilishi muhim.»"
+    },
+    {
+      "q": "Reoensefalografiyada reografiya usuli nimani baholash uchun ishlatiladi?",
+      "c": "Miya qon oqimini baholash",
+      "w": [
+        "Barmoqlardagi kapillyarlar holatini baholash",
+        "Oyoq tomirlaridagi tromboz xavfini baholash",
+        "Vibratsion sezgirlik bo'sag'asini baholash"
+      ],
+      "x": "«Reoensefalografiyada shu usul miya qon oqimini baholash uchun ishlatiladi.»"
+    }
+  ]
+}
