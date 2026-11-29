@@ -1,0 +1,338 @@
+{
+ "043": [
+  {
+   "q": "Atmosfera chegarasida quyosh nurining infraqizil qismi qancha foizni tashkil etadi?",
+   "c": "Infraqizil qism 43 foiz",
+   "w": [
+    "Infraqizil qism 52 foiz",
+    "Infraqizil qism 5 foiz",
+    "Infraqizil qism 59 foiz"
+   ],
+   "x": "«atmosfera chegarasida ultrabinafsha qismning ulushi 5 foiz, ko'rinadigan qismniki 52 foiz, infraqizil qismniki esa 43 foizdir»"
+  },
+  {
+   "q": "Yer sirtida ultrabinafsha nurlar ulushi qancha foizga tushadi?",
+   "c": "Ultrabinafsha ulushi 1 foizga tushadi",
+   "w": [
+    "Ultrabinafsha ulushi 5 foizga tushadi",
+    "Ultrabinafsha ulushi 40 foizga tushadi",
+    "Ultrabinafsha ulushi 59 foizga tushadi"
+   ],
+   "x": "«Natijada ultrabinafsha ulushi 1 foizga, ko'rinadigan qism 40 foizga tushadi»"
+  },
+  {
+   "q": "Ko'rinadigan nurlarning to'lqin uzunligi qancha?",
+   "c": "Ko'rinadigan nurlarning to'lqin uzunligi 390-760 nm",
+   "w": [
+    "Ko'rinadigan nurlarning to'lqin uzunligi 760-1500 nm",
+    "Ko'rinadigan nurlarning to'lqin uzunligi 1500-4000 nm",
+    "Ko'rinadigan nurlarning to'lqin uzunligi 100-280 nm"
+   ],
+   "x": "«Ko'rinadigan nurlarning to'lqin uzunligi 390-760 nm»"
+  },
+  {
+   "q": "Xalqaro tasnifda UVB sohasi qaysi to'lqin uzunligida joylashgan?",
+   "c": "UVB 280-315 nm",
+   "w": [
+    "UVB 315-400 nm",
+    "UVB 100-280 nm",
+    "UVB 390-315 nm"
+   ],
+   "x": "«UVA (315-400 nm), UVB (280-315 nm) va UVC (100-280 nm) sohalariga bo'linadi»"
+  },
+  {
+   "q": "Atmosferadan o'tishda nur energiyasining birlamchi quvvatidan qancha qismi yer yuziga yetib keladi?",
+   "c": "Birlamchi quvvatning 43 foizi",
+   "w": [
+    "Birlamchi quvvatning 5 foizi",
+    "Birlamchi quvvatning 95 foizi",
+    "Birlamchi quvvatning 25 foizi"
+   ],
+   "x": "«nur energiyasining birlamchi quvvatidan faqat 43 foizi yer yuziga yetib keladi»"
+  },
+  {
+   "q": "UVA nurlar yer yuziga yetib keladigan ultrabinafsha nurlarning qancha qismini tashkil qiladi?",
+   "c": "UVA taxminan 95 foizini tashkil qiladi",
+   "w": [
+    "UVA taxminan 5 foizini tashkil qiladi",
+    "UVA taxminan 43 foizini tashkil qiladi",
+    "UVA taxminan 52 foizini tashkil qiladi"
+   ],
+   "x": "«UVA esa deyarli filtrlanmaydi va yer yuziga yetib keladigan ultrabinafsha nurlarning taxminan 95 foizini tashkil qiladi»"
+  },
+  {
+   "q": "Ultrabinafsha nurlanish har 1000 m balandlikda qanchaga ko'payadi?",
+   "c": "Har 1000 m balandlikda taxminan 10 foizga ko'payadi",
+   "w": [
+    "Har 1000 m balandlikda taxminan 20 foizga ko'payadi",
+    "Har 1000 m balandlikda taxminan 50 foizga ko'payadi",
+    "Har 1000 m balandlikda taxminan 1 foizga ko'payadi"
+   ],
+   "x": "«har 1000 m balandlikda esa taxminan 10 foizga ko'payadi»"
+  },
+  {
+   "q": "Yangi qor ultrabinafsha nurlanishga qanday ta'sir qiladi?",
+   "c": "Nurlanishni deyarli ikki baravar oshiradi",
+   "w": [
+    "Nurlanishni deyarli 10 foizga kamaytiradi",
+    "Nurlanishni deyarli o'zgartirmaydi",
+    "Nurlanishni deyarli to'liq yutadi"
+   ],
+   "x": "«yangi qor esa nurlanishni deyarli ikki baravar oshiradi»"
+  },
+  {
+   "q": "Yirik sanoat shaharlarida tabiiy yoritilganlik toza havoli hududlarga nisbatan qancha kam bo'ladi?",
+   "c": "30-40 foizga kam",
+   "w": [
+    "11-50 foizga kam",
+    "80 foizga kam",
+    "5-10 foizga kam"
+   ],
+   "x": "«Yirik sanoat shaharlarida tabiiy yoritilganlik toza havoli hududlarga nisbatan 30-40 foizga kam bo'ladi»"
+  },
+  {
+   "q": "Bakteritsid lampalar qancha vaqtga vaqti-vaqti bilan yoqiladi?",
+   "c": "Bakteritsid lampalar 30-40 daqiqaga yoqiladi",
+   "w": [
+    "Bakteritsid lampalar 5-10 daqiqaga yoqiladi",
+    "Bakteritsid lampalar 2-3 soatga yoqiladi",
+    "Bakteritsid lampalar 1-2 daqiqaga yoqiladi"
+   ],
+   "x": "«Bakteritsid lampalar devor va shiftga o'rnatilib, 30-40 daqiqaga vaqti-vaqti bilan yoqiladi»"
+  },
+  {
+   "q": "Janubga qaragan xonalarda quyosh radiatsiyasi tashqaridagining qancha qismini tashkil qiladi?",
+   "c": "Tashqaridagining 25 foizini",
+   "w": [
+    "Tashqaridagining 16 foizini",
+    "Tashqaridagining 5 foizini",
+    "Tashqaridagining 50 foizini"
+   ],
+   "x": "«Janubga qaragan xonalarda quyosh radiatsiyasi tashqaridagining 25 foizini, boshqa yo'nalishlarda 16 foizini tashkil qiladi»"
+  }
+ ],
+ "044": [
+  {
+   "q": "UB-C sohasi qaysi to'lqin uzunligida joylashgan?",
+   "c": "UB-C 200-280 nm",
+   "w": [
+    "UB-C 315-400 nm",
+    "UB-C 280-315 nm",
+    "UB-C 100-280 nm"
+   ],
+   "x": "«UB-A (315-400 nm), UB-B (280-315 nm) va UB-C (200-280 nm) sohalariga bo'linadi»"
+  },
+  {
+   "q": "Bulutli havoda ultrabinafsha radiatsiya yer yuzasida qanchagacha kamayadi?",
+   "c": "80 foizgacha",
+   "w": [
+    "11-50 foizgacha",
+    "30-40 foizgacha",
+    "5 foizgacha"
+   ],
+   "x": "«Bulutli havoda ultrabinafsha radiatsiya yer yuzasida 80 foizgacha, changli atmosferada esa 11-50 foizgacha kamayadi»"
+  },
+  {
+   "q": "Uch soatlik ko'rish ishida 30-50 lk yoritilganlikda aniq ko'rishning turg'unligi qanchaga kamayadi?",
+   "c": "37 foizga kamayadi",
+   "w": [
+    "10-15 foizga kamayadi",
+    "80 foizga kamayadi",
+    "30-50 foizga kamayadi"
+   ],
+   "x": "«Uch soatlik ko'rish ishida 30-50 lk yoritilganlikda aniq ko'rishning turg'unligi 37 foizga, 100-200 lk da esa 10-15 foizga kamayadi»"
+  },
+  {
+   "q": "Yorug'lik tanqisligi, ya'ni yorug'lik ochligi deb nima ataladi?",
+   "c": "Organizmning ultrabinafsha nurlar bilan yetarli nurlanmasligi",
+   "w": [
+    "Organizmning ultrabinafsha nurlar bilan ortiqcha nurlanishi",
+    "Organizmning infraqizil nurlar bilan yetarli nurlanmasligi",
+    "Organizmning ko'rinadigan nurlar bilan ortiqcha nurlanishi"
+   ],
+   "x": "«Organizmning ultrabinafsha nurlar bilan yetarli nurlanmasligi yorug'lik tanqisligi, ya'ni yorug'lik ochligi deb ataladi»"
+  },
+  {
+   "q": "Qaysi nurlar ta'sirida teridagi moddadan D vitamini sintezlanadi?",
+   "c": "Ultrabinafsha nurlarning o'rta to'lqinli qismi",
+   "w": [
+    "Infraqizil nurlarning o'rta to'lqinli qismi",
+    "Ko'rinadigan nurlarning o'rta to'lqinli qismi",
+    "Ultrabinafsha nurlarning uzun to'lqinli qismi"
+   ],
+   "x": "«Ultrabinafsha nurlarning o'rta to'lqinli qismi teri sathiga ta'sir etganda teridagi 7-degidroxolisterindan D vitamini sintezlanadi»"
+  },
+  {
+   "q": "Bolalarda yorug'lik ochligi qaysi kasallik bilan namoyon bo'ladi?",
+   "c": "Raxit",
+   "w": [
+    "Osteoporoz",
+    "Retinit",
+    "Fotooftalmiya"
+   ],
+   "x": "«Bolalarda yorug'lik ochligi raxit kasalligi bilan namoyon bo'ladi»"
+  },
+  {
+   "q": "Katta yoshli odamlarda yorug'lik ochligida qanday o'zgarish bo'ladi?",
+   "c": "Suyaklar tarkibi siyraklashadi (osteoporoz)",
+   "w": [
+    "Suyaklar egiluvchan bo'lib qiyshayib ketadi",
+    "Ko'z to'r pardasi yallig'lanadi",
+    "To'r parda yallig'lanadi (retinit)"
+   ],
+   "x": "«Katta yoshli odamlarda suyaklar tarkibi siyraklashadi (osteoporoz), ular mo'rt bo'lib qoladi»"
+  },
+  {
+   "q": "Fotariyda poldagi sun'iy yoritilganlik kamida qancha bo'ladi?",
+   "c": "Poldagi sun'iy yoritilganlik kamida 50 lk",
+   "w": [
+    "Poldagi sun'iy yoritilganlik kamida 5 lk",
+    "Poldagi sun'iy yoritilganlik kamida 500 lk",
+    "Poldagi sun'iy yoritilganlik kamida 25 lk"
+   ],
+   "x": "«poldagi sun'iy yoritilganlik kamida 50 lk bo'ladi»"
+  },
+  {
+   "q": "Uzoq muddatli nurlantirish qurilmalari tabiiy yoritilganlik koeffitsienti qancha bo'lgan binolarda o'rnatiladi?",
+   "c": "0,1 foizdan past",
+   "w": [
+    "0,5 foizdan past",
+    "1 foizdan past",
+    "10 foizdan past"
+   ],
+   "x": "«tabiiy yoritilganlik koeffitsienti 0,1 foizdan past bo'lgan binolarda»"
+  },
+  {
+   "q": "Fotariyda nurlanish intensivligi poldan 1 m balandlikda qanchadan oshmasligi kerak?",
+   "c": "30 mVt/m2 dan oshmasligi kerak",
+   "w": [
+    "3 mVt/m2 dan oshmasligi kerak",
+    "60 mVt/m2 dan oshmasligi kerak",
+    "300 mVt/m2 dan oshmasligi kerak"
+   ],
+   "x": "«Fotariyda nurlanish intensivligi poldan 1 m balandlikda 30 mVt/m2 dan»"
+  },
+  {
+   "q": "Fotariyda havo harorati qancha darajada saqlanadi?",
+   "c": "25-28 darajada",
+   "w": [
+    "15-18 darajada",
+    "35-38 darajada",
+    "10-12 darajada"
+   ],
+   "x": "«havo harorati 25-28 darajada saqlanadi»"
+  }
+ ],
+ "045": [
+  {
+   "q": "Bakteritsid ta'sir qaysi to'lqin uzunligida eng yuqori bo'ladi?",
+   "c": "Bakteritsid ta'sir 265 nm da eng yuqori bo'ladi",
+   "w": [
+    "Bakteritsid ta'sir 205 nm da eng yuqori bo'ladi",
+    "Bakteritsid ta'sir 315 nm da eng yuqori bo'ladi",
+    "Bakteritsid ta'sir 185 nm da eng yuqori bo'ladi"
+   ],
+   "x": "«Bakteritsid ta'sir 205-315 nm to'lqin uzunliklarida kuzatiladi va 265 nm da eng yuqori bo'ladi»"
+  },
+  {
+   "q": "Past bosimli simob lampalarida nurlanishning 60 foizdan ko'pi qaysi to'lqin uzunligiga to'g'ri keladi?",
+   "c": "253,7 nm to'lqin uzunligiga",
+   "w": [
+    "185 nm to'lqin uzunligiga",
+    "315 nm to'lqin uzunligiga",
+    "400 nm to'lqin uzunligiga"
+   ],
+   "x": "«nurlanishning 60 foizdan ko'pi 253,7 nm to'lqin uzunligiga to'g'ri keladi»"
+  },
+  {
+   "q": "Past bosimli simob lampalari qanday ishga tushadi?",
+   "c": "Yoqilgandan keyin darhol ishga tushadi",
+   "w": [
+    "Yoqilgandan keyin ishga tushadi, so'ng ozon hosil bo'ladi",
+    "Yoqilgandan keyin bir soat o'tgach ishga tushadi",
+    "Faqat ozon hosil bo'lgach ishga tushadi"
+   ],
+   "x": "«yoqilgandan keyin darhol ishga tushadi»"
+  },
+  {
+   "q": "Yuqori bosimli simob lampasining quvvati qancha bo'lishi mumkin?",
+   "c": "100 dan 1000 Vt gacha",
+   "w": [
+    "10 dan 100 Vt gacha",
+    "1000 dan 10 000 Vt gacha",
+    "5 dan 50 Vt gacha"
+   ],
+   "x": "«bitta lampaning quvvati 100 dan 1000 Vt gacha bo'lishi mumkin»"
+  },
+  {
+   "q": "Nazorat zonasida intensivlik 150 mVt/m2 bo'lganda ruxsat etilgan ish vaqti qancha?",
+   "c": "Ruxsat etilgan ish vaqti 3,5 soat",
+   "w": [
+    "Ruxsat etilgan ish vaqti 8 soat",
+    "Ruxsat etilgan ish vaqti 2 soat",
+    "Ruxsat etilgan ish vaqti 30 daqiqa"
+   ],
+   "x": "«Nazorat zonasida ularning intensivligi 65 mVt/m2 bo'lganda sakkiz soat, 150 mVt/m2 bo'lganda 3,5 soat, 280 mVt/m2 bo'lganda esa 2 soat ishlashga yo'l qo'yiladi, intensivlik oshgani sari ruxsat etilgan ish vaqti qisqaradi»"
+  },
+  {
+   "q": "Past bosimli lampa nurlanishidagi 185 nm chiziq nima hosil qiladi?",
+   "c": "Havo kislorodi bilan ta'sirlashib ozon hosil qiladi",
+   "w": [
+    "Simob bug'i bilan ta'sirlashib argon hosil qiladi",
+    "Uviol shisha bilan ta'sirlashib bakteritsid ta'sir beradi",
+    "Simob bug'i bilan ta'sirlashib bakteritsid ta'sirni kuchaytiradi"
+   ],
+   "x": "«185 nm chiziq ham mavjud bo'lib, u havo kislorodi bilan ta'sirlashib ozon hosil qiladi»"
+  },
+  {
+   "q": "Yopiq bakteritsid nurlatgichlar qanday ataladi?",
+   "c": "Retsirkulyatorlar",
+   "w": [
+    "Kombinatsiyalangan nurlatgichlar",
+    "Ochiq nurlatgichlar",
+    "Fotariylar"
+   ],
+   "x": "«kombinatsiyalangan va yopiq nurlatgichlar, ya'ni retsirkulyatorlar»"
+  },
+  {
+   "q": "5 daqiqagacha nurlanishda UB-B uchun intensivlik qanchadan oshmasligi kerak?",
+   "c": "0,05 Vt/m2 dan oshmasligi kerak",
+   "w": [
+    "50 Vt/m2 dan oshmasligi kerak",
+    "0,001 Vt/m2 dan oshmasligi kerak",
+    "0,01 Vt/m2 dan oshmasligi kerak"
+   ],
+   "x": "«intensivlik UB-A uchun 50 Vt/m2, UB-B uchun 0,05 Vt/m2 va UB-C uchun 0,001 Vt/m2 dan oshmasligi kerak»"
+  },
+  {
+   "q": "5 daqiqagacha nurlanishda smena davomida umumiy ta'sir qanchadan oshmaydi?",
+   "c": "60 daqiqadan oshmaydi",
+   "w": [
+    "4 soatdan oshmaydi",
+    "8 soatdan oshmaydi",
+    "5 daqiqadan oshmaydi"
+   ],
+   "x": "«Smena davomida umumiy ta'sir 60 daqiqadan oshmaydi»"
+  },
+  {
+   "q": "Ozon konsentratsiyasi qanchalik tez-tez o'lchanadi?",
+   "c": "Kamida 10 kunda bir marta",
+   "w": [
+    "Kamida 1 yilda bir marta",
+    "Kamida 3 oyda bir marta",
+    "Har kuni"
+   ],
+   "x": "«ozon konsentratsiyasi kamida 10 kunda bir marta o'lchanadi»"
+  },
+  {
+   "q": "Bakteritsid ta'sirni baholashda Petri kosachalari termostatda qancha saqlanadi?",
+   "c": "24 soat termostatda saqlanadi",
+   "w": [
+    "2 soat termostatda saqlanadi",
+    "12 daqiqa termostatda saqlanadi",
+    "48 soat termostatda saqlanadi"
+   ],
+   "x": "«Petri kosachalari 2 daqiqa nurlantiriladi, 24 soat termostatda saqlanadi»"
+  }
+ ]
+}

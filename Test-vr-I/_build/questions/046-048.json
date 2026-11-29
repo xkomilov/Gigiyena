@@ -1,0 +1,308 @@
+{
+ "046": [
+  {
+   "q": "Shaharlarda shovqinning asosiy manbasi nima?",
+   "c": "Ko'cha harakati",
+   "w": [
+    "Ishlab chiqarish korxonalari",
+    "Samolyotlar",
+    "Maishiy shovqin"
+   ],
+   "x": "«Shaharlarda shovqinning asosiy manbasi ko'cha harakati bo'lib»"
+  },
+  {
+   "q": "Turar xonalarda kunduzi ekvivalent tovush darajasi qanchadan oshmasligi kerak?",
+   "c": "Kunduzi ekvivalent daraja 40 dBA",
+   "w": [
+    "Kunduzi ekvivalent daraja 30 dBA",
+    "Kunduzi ekvivalent daraja 55 dBA",
+    "Kunduzi ekvivalent daraja 35 dBA"
+   ],
+   "x": "«Turar xonalarda kunduzi (7 dan 23 gacha) ekvivalent tovush darajasi 40 dBA»"
+  },
+  {
+   "q": "Turar uylarga tutash hududlarda kunduzi ekvivalent shovqin darajasi qancha ruxsat etiladi?",
+   "c": "Tutash hududlarda kunduzi 55 dBA",
+   "w": [
+    "Tutash hududlarda kunduzi 45 dBA",
+    "Tutash hududlarda kunduzi 70 dBA",
+    "Tutash hududlarda kunduzi 40 dBA"
+   ],
+   "x": "«Turar uylarga tutash hududlarda kunduzi 55 dBA (maksimal 70 dBA)»"
+  },
+  {
+   "q": "Magistral yo'llar yaqinida aholining qancha qismi shovqin noqulayligidan shikoyat qiladi?",
+   "c": "Magistral yo'llar yaqinida 70 foiz aholi",
+   "w": [
+    "Magistral yo'llar yaqinida 30 foiz aholi",
+    "Magistral yo'llar yaqinida 6 foiz aholi",
+    "Magistral yo'llar yaqinida 85 foiz aholi"
+   ],
+   "x": "«magistral yo'llar yaqinida esa 70 foiz aholi shovqin noqulayligidan shikoyat qiladi»"
+  },
+  {
+   "q": "Odam sutkasiga o'rtacha qancha havo bilan nafas oladi?",
+   "c": "Sutkasiga o'rtacha 20 m3 havo",
+   "w": [
+    "Sutkasiga o'rtacha 2 m3 havo",
+    "Sutkasiga o'rtacha 200 m3 havo",
+    "Sutkasiga o'rtacha 120 m3 havo"
+   ],
+   "x": "«Odam sutkasiga o'rtacha 20 m3 havo bilan nafas oladi»"
+  },
+  {
+   "q": "Havo orqali yuqadigan infeksiyalardan o'lim barcha yuqumli kasalliklardan o'limning qancha qismini tashkil qiladi?",
+   "c": "60-85 foizini tashkil etadi",
+   "w": [
+    "6-8 foizini tashkil etadi",
+    "20-30 foizini tashkil etadi",
+    "95-99 foizini tashkil etadi"
+   ],
+   "x": "«o'limning 60-85 foizini tashkil etadi»"
+  },
+  {
+   "q": "Bir atom xlor taxminan nechta ozon molekulasini yemirishi mumkin?",
+   "c": "Taxminan 80 ming ozon molekulasini",
+   "w": [
+    "Taxminan 8 ozon molekulasini",
+    "Taxminan 800 ming ozon molekulasini",
+    "Taxminan 1000 ozon molekulasini"
+   ],
+   "x": "«bir atom xlor taxminan 80 ming ozon molekulasini yemirishi mumkin»"
+  },
+  {
+   "q": "Ozon qatlamini saqlashga qaratilgan Vena konvensiyasi qaysi yilda qabul qilindi?",
+   "c": "Vena konvensiyasi 1985-yilda qabul qilindi",
+   "w": [
+    "Vena konvensiyasi 1958-yilda qabul qilindi",
+    "Vena konvensiyasi 1995-yilda qabul qilindi",
+    "Vena konvensiyasi 2005-yilda qabul qilindi"
+   ],
+   "x": "«Vena konvensiyasi 1985-yilda qabul qilindi»"
+  },
+  {
+   "q": "Yomon qurilgan mavzelarda kasallanish qanday kuzatilgan?",
+   "c": "Kasallanish 2-3 baravar ko'p kuzatilgan",
+   "w": [
+    "Kasallanish 10-20 baravar ko'p kuzatilgan",
+    "Kasallanish 2-3 baravar kam kuzatilgan",
+    "Kasallanish 5-6 baravar ko'p kuzatilgan"
+   ],
+   "x": "«odam tiqilinch yashaydigan, yomon qurilgan mavzelarda kasallanish 2-3 baravar ko'p kuzatilgan»"
+  },
+  {
+   "q": "Sog'liqqa zararsiz darajalar gigiyenik normalashda qanday aniqlanadi?",
+   "c": "Ta'sirning bo'sag'a qiymatlaridan past qilib",
+   "w": [
+    "Ta'sirning bo'sag'a qiymatlaridan yuqori qilib",
+    "Ta'sirning o'rtacha qiymatlariga teng qilib",
+    "Ta'sirning maksimal qiymatlaridan oshirib"
+   ],
+   "x": "«sog'liqqa zararsiz darajalar ta'sirning bo'sag'a qiymatlaridan past qilib aniqlanadi»"
+  }
+ ],
+ "047": [
+  {
+   "q": "Antropogen ta'sir darajasiga qarab muhitning qaysi uch holati farqlanadi?",
+   "c": "O'zgarmagan, o'zgargan va sun'iy",
+   "w": [
+    "Tabiiy, ijtimoiy va ishlab chiqarish",
+    "Fizik, kimyoviy va biologik",
+    "Optimal, ruxsat etilgan va xavfli"
+   ],
+   "x": "«muhitning uch holati farqlanadi: o'zgarmagan (tabiiy), o'zgargan (texnogen, ifloslangan) va sun'iy»"
+  },
+  {
+   "q": "Sun'iy muhit qayerda yaratiladi?",
+   "c": "Yopiq makonlarda, masalan kosmik kemalar va suv osti kemalarida",
+   "w": [
+    "Yopiq makonlarda, masalan sanoat shaharlari va qishloq xo'jaligida",
+    "Sanoat shaharlarida, masalan korxonalar atrofida",
+    "Tabiiy muhitda, masalan o'rmon va suv havzalarida"
+   ],
+   "x": "«Sun'iy muhit odam tomonidan yopiq makonlarda, masalan kosmik kemalar va suv osti kemalarida, hayotni vaqtincha ta'minlash uchun yaratiladi»"
+  },
+  {
+   "q": "Aholining qancha qismi shovqinga o'ta sezgir?",
+   "c": "Aholining 30 foizi o'ta sezgir",
+   "w": [
+    "Aholining 60 foizi o'ta sezgir",
+    "Aholining 10 foizi o'ta sezgir",
+    "Aholining 85 foizi o'ta sezgir"
+   ],
+   "x": "«aholining 30 foizi o'ta sezgir, 60 foizi odatiy sezgir, 10 foizi sezgir emas»"
+  },
+  {
+   "q": "Ukrainadagi so'rovda 75-80 dBA da shikoyatlar qancha bo'lgan?",
+   "c": "85 foizdan oshgan",
+   "w": [
+    "5 foizdan oshgan",
+    "30 foizdan oshgan",
+    "60 foizdan oshgan"
+   ],
+   "x": "«75-80 dBA da shikoyatlar 85 foizdan oshgan, 50 dBA da deyarli bo'lmagan (5 foiz)»"
+  },
+  {
+   "q": "114 mamlakatni qamrab olgan tahlilda salomatlik tibbiy yordam sifatidan qancha bog'liq bo'lgan?",
+   "c": "Tibbiy yordam sifatidan 8-10 foiz",
+   "w": [
+    "Tibbiy yordam sifatidan 48-53 foiz",
+    "Tibbiy yordam sifatidan 18-20 foiz",
+    "Tibbiy yordam sifatidan 17-20 foiz"
+   ],
+   "x": "«tibbiy yordam sifatidan 8-10 foiz bog'liq bo'lgan»"
+  },
+  {
+   "q": "Muhit sifatini yaxshilash davolash tibbiyotiga nisbatan qancha ijobiy ta'sir berishi mumkin?",
+   "c": "Ikki barobar ko'proq ijobiy ta'sir",
+   "w": [
+    "Besh barobar ko'proq ijobiy ta'sir",
+    "Ikki barobar kamroq ijobiy ta'sir",
+    "Uch barobar kamroq ijobiy ta'sir"
+   ],
+   "x": "«Muhit sifatini yaxshilash davolash tibbiyotidan ikki barobar ko'proq ijobiy ta'sir berishi mumkin»"
+  },
+  {
+   "q": "Rossiyaning ifloslangan hududlarida ekologik omillarning ulushi qanchagacha yetishi mumkin?",
+   "c": "Ekologik omillarning ulushi 40-60 foizgacha",
+   "w": [
+    "Ekologik omillarning ulushi 8-10 foizgacha",
+    "Ekologik omillarning ulushi 18-20 foizgacha",
+    "Ekologik omillarning ulushi 1-2 foizgacha"
+   ],
+   "x": "«Rossiyaning ifloslangan hududlarida ekologik omillarning ulushi 40-60 foizgacha yetishi mumkin»"
+  },
+  {
+   "q": "Aholining qancha qismi shovqinga sezgir emas?",
+   "c": "Aholining 10 foizi sezgir emas",
+   "w": [
+    "Aholining 30 foizi sezgir emas",
+    "Aholining 60 foizi sezgir emas",
+    "Aholining 85 foizi sezgir emas"
+   ],
+   "x": "«aholining 30 foizi o'ta sezgir, 60 foizi odatiy sezgir, 10 foizi sezgir emas»"
+  },
+  {
+   "q": "Ijtimoiy elementlarga nimalar kiradi?",
+   "c": "Mehnat, maishiy turmush va ijtimoiy-iqtisodiy tuzilish",
+   "w": [
+    "Havo, suv, tuproq va oziq-ovqat kimyoviy tarkibi",
+    "O'simlik va hayvonot dunyosi hamda radiatsiya",
+    "Fizik, kimyoviy va biologik xossalar yig'indisi"
+   ],
+   "x": "«mehnat, maishiy turmush va jamiyatning ijtimoiy-iqtisodiy tuzilishi»"
+  },
+  {
+   "q": "Tashqi muhit deganda nima tushuniladi?",
+   "c": "Atrof muhitning teri, shilliq qavatlar va retseptorlar bilan bevosita aloqada bo'lgan qismi",
+   "w": [
+    "Atrof muhitning faqat ijtimoiy elementlari va ishlab chiqarish omillari",
+    "Atrof muhitning odamga ta'sir qilmaydigan tabiiy elementlari",
+    "Atrof muhitning faqat yopiq makonlardagi sun'iy qismi"
+   ],
+   "x": "«Tashqi muhit deganda atrof muhitning teri, shilliq qavatlar va retseptorlar bilan bevosita aloqada bo'lgan qismi tushuniladi»"
+  }
+ ],
+ "048": [
+  {
+   "q": "Kombinatsiyalangan ta'sirda organizmga qanday omillar ta'sir qiladi?",
+   "c": "Bir tabiatli omillar, masalan kimyoviy moddalar, ta'sir qiladi",
+   "w": [
+    "Turli tabiatli omillar, masalan shovqin va pestitsidlar, ta'sir qiladi",
+    "Kimyoviy modda ingalyatsion, peroral va perkutan yo'llar bilan ta'sir qiladi",
+    "Zaharlar uzluksiz emas, uzilishlar bilan ta'sir qiladi"
+   ],
+   "x": "«Kombinatsiyalangan ta'sirda organizmga bir tabiatli omillar, masalan kimyoviy moddalar, ta'sir qiladi»"
+  },
+  {
+   "q": "Qo'shma (sochetannoe) ta'sirda qanday omillar birga ta'sir qiladi?",
+   "c": "Turli tabiatli omillar, masalan shovqin va pestitsidlar, birga ta'sir qiladi",
+   "w": [
+    "Bir tabiatli omillar, masalan kimyoviy moddalar, birga ta'sir qiladi",
+    "Kimyoviy modda ingalyatsion, peroral va perkutan yo'llar bilan birga ta'sir qiladi",
+    "Zaharlar uzluksiz emas, uzilishlar bilan birga ta'sir qiladi"
+   ],
+   "x": "«Qo'shma (sochetannoe) ta'sirda turli tabiatli omillar, masalan shovqin va pestitsidlar, birga ta'sir qiladi»"
+  },
+  {
+   "q": "Kompleks ta'sir nimani bildiradi?",
+   "c": "Kimyoviy modda ingalyatsion, peroral va perkutan yo'llar bilan ta'sir qiladi",
+   "w": [
+    "Bir tabiatli omillar organizmga uzilishlar bilan birga ta'sir qiladi",
+    "Zaharlar organizmga uzluksiz emas, uzilishlar bilan ta'sir qiladi",
+    "Turli tabiatli omillar organizmga shovqin va pestitsidlar kabi birga ta'sir qiladi"
+   ],
+   "x": "«Kompleks ta'sirda kimyoviy modda organizmga ingalyatsion, peroral va perkutan yo'llar bilan bir vaqtda ta'sir qiladi»"
+  },
+  {
+   "q": "Ingalyatsion kirishda o'pkaning qancha yuzasi kapillyarlar bilan qoplangan?",
+   "c": "O'pkaning 120 m2 yuzasi",
+   "w": [
+    "O'pkaning 120 mm2 yuzasi",
+    "O'pkaning 12 m2 yuzasi",
+    "O'pkaning 120 sm2 yuzasi"
+   ],
+   "x": "«Ingalyatsion kirishda o'pkaning 120 m2 yuzasi kapillyarlar bilan qoplangan»"
+  },
+  {
+   "q": "Katta yoshli odam uchun nitratlarning umumiy yuklamasi 1 kg tana vazniga qancha bo'lishi kerak?",
+   "c": "1 kg tana vazniga 4,8 mg",
+   "w": [
+    "1 kg tana vazniga 50 mg",
+    "1 kg tana vazniga 48 mg",
+    "1 kg tana vazniga 0,48 mg"
+   ],
+   "x": "«Katta yoshli odam uchun umumiy yuklama 1 kg tana vazniga 4,8 mg»"
+  },
+  {
+   "q": "Bolalar uchun nitratlarning umumiy yuklamasi sutkasiga qanchadan oshmasligi kerak?",
+   "c": "Bolalar uchun sutkasiga 150 mg",
+   "w": [
+    "Bolalar uchun sutkasiga 300 mg",
+    "Bolalar uchun sutkasiga 350 mg",
+    "Bolalar uchun sutkasiga 15 mg"
+   ],
+   "x": "«bolalar uchun sutkasiga 150 mg dan oshmasligi kerak»"
+  },
+  {
+   "q": "Antagonizmda nima sodir bo'ladi?",
+   "c": "Bir modda boshqasining toksik effektini susaytiradi",
+   "w": [
+    "Alohida toksik effektlar arifmetik qo'shiladi",
+    "Moddalar birga ta'sir qilganda toksiklik keskin kuchayadi",
+    "Moddalar toksik effektni o'zgartirmaydi"
+   ],
+   "x": "«Antagonizmda (additivdan kam ta'sir) bir modda boshqasining toksik effektini susaytiradi»"
+  },
+  {
+   "q": "Summatsiyada qaysi formula qo'llanadi?",
+   "c": "Averyanov formulasi",
+   "w": [
+    "Potensiyalanish formulasi",
+    "Antagonizm formulasi",
+    "Kombinatsiyalangan ta'sir formulasi"
+   ],
+   "x": "«Summatsiyada Averyanov formulasi qo'llanadi»"
+  },
+  {
+   "q": "Potensiyalanishda formulaning o'ng tomonidagi bir soni nimaga almashtiriladi?",
+   "c": "1/K ga almashtiriladi",
+   "w": [
+    "K/1 ga almashtiriladi",
+    "1/PDK ga almashtiriladi",
+    "C/K ga almashtiriladi"
+   ],
+   "x": "«formulaning o'ng tomonidagi bir soni 1/K ga almashtiriladi»"
+  },
+  {
+   "q": "Vodorod ftorid va oltingugurt dioksidi uchun yig'indi qanchadan oshmasligi lozim?",
+   "c": "1,8 dan oshmasligi lozim",
+   "w": [
+    "1,6 dan oshmasligi lozim",
+    "0,8 dan oshmasligi lozim",
+    "2,5 dan oshmasligi lozim"
+   ],
+   "x": "«vodorod ftorid va oltingugurt dioksidi uchun 1,8 dan oshmasligi lozim»"
+  }
+ ]
+}
