@@ -1,0 +1,308 @@
+{
+ "118": [
+  {
+   "q": "Suvda eriydigan vitaminlarga qaysilar kiradi?",
+   "c": "Askorbat kislota, tiamin, riboflavin va piridoksin",
+   "w": [
+    "A vitamini, karotinoidlar, E va D vitaminlari",
+    "D vitamini, K vitamini, karotinoidlar va A provitaminlari",
+    "Karotinoidlar, E vitamini, K vitamini va A vitamini"
+   ],
+   "x": "«askorbat kislota (C), bioflavonoidlar, B guruhi vitaminlari — tiamin (B₁), riboflavin (B₂), piridoksin (B₆)»"
+  },
+  {
+   "q": "Yog'da eriydigan vitaminlarga qaysilar kiradi?",
+   "c": "A vitamini, karotinoidlar, shuningdek E, D, K vitaminlari",
+   "w": [
+    "Askorbat kislota, bioflavonoidlar, niatsin va biotin",
+    "Tiamin, riboflavin, piridoksin va folat kislotasi",
+    "Pantotenat kislota, biotin, niatsin va B₁₂"
+   ],
+   "x": "«A vitamini, karotinoidlar (A provitaminlari), shuningdek E, D, K vitaminlari»"
+  },
+  {
+   "q": "Avitaminozlarga qaysi kasalliklar misol bo'ladi?",
+   "c": "Singa, pellagra, beri-beri, raxit",
+   "w": [
+    "Gastrit, duodenit, xolesistit va pankreatit",
+    "Osteoporoz, osteomalyasiya, giperkalsiyemiya va neyropatiya",
+    "Taxikardiya, shishlar, qabziyat va ishtaha pasayishi"
+   ],
+   "x": "«avitaminozlar (masalan, singa, pellagra, beri-beri, raxit)»"
+  },
+  {
+   "q": "Gipervitaminozlar qaysi vitaminlar ortiqcha tushganda rivojlanadi?",
+   "c": "Yog'da eriydigan vitaminlar (A, D)",
+   "w": [
+    "Suvda eriydigan vitaminlar (C, B₁)",
+    "Bioflavonoidlar va askorbat kislota",
+    "Tiamin va riboflavin (B₁, B₂)"
+   ],
+   "x": "«ular yog'da eriydigan vitaminlar (A, D) fiziologik me'yordan 5–10 barobar ortiqcha miqdorda uzoq vaqt tushganda rivojlanadi»"
+  },
+  {
+   "q": "Antivitaminlar nima?",
+   "c": "Vitaminni parchalovchi fermentlar",
+   "w": [
+    "Vitaminlar so'rilishiga xalaqit beruvchi ovqat tolalari",
+    "Yog' so'rilishini cheklaydigan dori vositalari",
+    "Vitaminlarga ortiqcha ehtiyojni oshiruvchi omillar"
+   ],
+   "x": "«antivitaminlar (vitaminni parchalovchi fermentlar)»"
+  },
+  {
+   "q": "Qaysi dori vositalari yog' so'rilishini cheklaydi?",
+   "c": "Statinlar",
+   "w": [
+    "Antivitaminlar",
+    "Fitinli birikmalar",
+    "Koferment"
+   ],
+   "x": "«yog' so'rilishini cheklaydigan ba'zi dori vositalari (statinlar) ham shunday ta'sir qiladi»"
+  },
+  {
+   "q": "Askorbat kislota kislorod yetarli bo'lgan qattiq qaynatishda qancha vaqtda parchalanadi?",
+   "c": "Qattiq qaynatishda 2–3 daqiqadayoq to'liq parchalanadi",
+   "w": [
+    "Qattiq qaynatishda 4–5 oydan keyin to'liq parchalanadi",
+    "Qattiq qaynatishda 10 daqiqadan keyin 50 foiz parchalanadi",
+    "Qattiq qaynatishda 60–80 foizga parchalanadi"
+   ],
+   "x": "«kislorod yetarli bo'lgan qattiq qaynatishda 2–3 daqiqadayoq to'liq parchalanadi»"
+  },
+  {
+   "q": "Singa profilaktikasi uchun kuniga kamida qancha askorbat kislota zarur?",
+   "c": "Kamida 10 mg askorbat kislota",
+   "w": [
+    "Kamida 70 mg askorbat kislota",
+    "Kamida 500 mg askorbat kislota",
+    "Kamida 25 mg askorbat kislota"
+   ],
+   "x": "«kuniga kamida 10 mg askorbat kislota zarur»"
+  },
+  {
+   "q": "B₁ avitaminozi nima deyiladi?",
+   "c": "Beri-beri",
+   "w": [
+    "Singa",
+    "Pellagra",
+    "Raxit"
+   ],
+   "x": "«B₁ avitaminozi beri-beri deyiladi»"
+  },
+  {
+   "q": "Raxit (chillashir) qaysi yoshda kasallanadi?",
+   "c": "Hayotning birinchi yilidan 5–6 yoshgacha",
+   "w": [
+    "Kattalarda uzoq D tanqisligida",
+    "Katta yoshlilarda biosintez pasayganda",
+    "Bolalarda insolyatsiya vaqti kamayganda"
+   ],
+   "x": "«Bolalar hayotining birinchi yilidan 5–6 yoshgacha kasallanadi»"
+  }
+ ],
+ "119": [
+  {
+   "q": "Organizmda makroelementlardan qaysi birining miqdori eng ko'p?",
+   "c": "Kalsiy",
+   "w": [
+    "Fosfor",
+    "Kaliy",
+    "Magniy"
+   ],
+   "x": "«kalsiy (organizmda 1200 g), fosfor (680 g)»"
+  },
+  {
+   "q": "Kalsiyning necha foizi suyaklarda joylashgan?",
+   "c": "99 foizi suyaklarda",
+   "w": [
+    "50 foizi suyaklarda",
+    "1 foizi suyaklarda",
+    "20 foizi suyaklarda"
+   ],
+   "x": "«99 foizi suyaklarda, 1 foizi to'qimalarda»"
+  },
+  {
+   "q": "Suv-tuz almashinuvi qaysi elementlar hisobiga boshqariladi?",
+   "c": "Natriy, xlor va kaliy",
+   "w": [
+    "Kalsiy, fosfor va magniy",
+    "Oltingugurt, fosfor va xlor",
+    "Temir, rux va yod"
+   ],
+   "x": "«Suv-tuz almashinuvi natriy, xlor va kaliy hisobiga boshqariladi»"
+  },
+  {
+   "q": "Osh tuzi umumiy miqdori kuniga qanchadan oshmasligi kerak?",
+   "c": "Kuniga 5 g dan oshmasligi",
+   "w": [
+    "Kuniga 15 g dan oshmasligi",
+    "Kuniga 2,5 g dan oshmasligi",
+    "Kuniga 50 g dan oshmasligi"
+   ],
+   "x": "«Osh tuzi umumiy miqdori kuniga 5 g dan oshmasligi»"
+  },
+  {
+   "q": "Temirning sutkalik tushishi erkaklar uchun qancha?",
+   "c": "Erkaklar uchun 10 mg",
+   "w": [
+    "Erkaklar uchun 18 mg",
+    "Erkaklar uchun 15 mg",
+    "Erkaklar uchun 150 mg"
+   ],
+   "x": "«temir erkaklar uchun 10 mg, ayollar uchun 18 mg»"
+  },
+  {
+   "q": "Yodning sutkalik tushishi qancha?",
+   "c": "Yod 150 mkg",
+   "w": [
+    "Yod 15 mg",
+    "Yod 1,5 mg",
+    "Yod 50–200 mkg"
+   ],
+   "x": "«yod 150 mkg; mis 1,5–3 mg; marganes 2–5 mg»"
+  },
+  {
+   "q": "Nikelning sutkalik yo'l qo'yiladigan xavfsiz darajasi qancha?",
+   "c": "Nikel 1 mg",
+   "w": [
+    "Nikel 15 mg",
+    "Nikel 150 mkg",
+    "Nikel 5 g"
+   ],
+   "x": "«nikelning sutkalik yo'l qo'yiladigan xavfsiz darajasi 1 mg»"
+  },
+  {
+   "q": "Mikroelementozlar nima?",
+   "c": "Mikroelementlar tanqisligi, ortiqchaligi yoki muvozanati buzilishi tufayli kelib chiqqan kasallik holatlari",
+   "w": [
+    "Makroelementlar o'n va yuz grammlab o'lchanadigan moddalar bo'lib, kasallik holatlari",
+    "Mineral moddalar tarkibini tuproq va suv ifloslanishi bilan bog'lovchi kasalliklar",
+    "Ratsionda kalsiy, fosfor va kaliy tanqisligi tufayli kelib chiqqan holatlar"
+   ],
+   "x": "«Mikroelementozlar — organizmda mikroelementlar tanqisligi, ortiqchaligi yoki muvozanati buzilganligi tufayli kelib chiqqan kasallik holatlari»"
+  },
+  {
+   "q": "Ftorning yetishmasligi nimaga olib keladi?",
+   "c": "Tish kariesiga",
+   "w": [
+    "Endemik bo'qoqqa",
+    "Flyuorozga",
+    "Kamqonlikka"
+   ],
+   "x": "«ftorning yetishmasligi tish kariesiga, ortiqchaligi flyuorozga olib keladi»"
+  },
+  {
+   "q": "Ichimlik suvida ftor miqdori qancha optimal hisoblanadi?",
+   "c": "Ftor 0,7–1,1 mg/l",
+   "w": [
+    "Ftor 0,3 mg/l dan kam",
+    "Ftor 2 mg/l dan ortiq",
+    "Ftor 3–4 mg/l"
+   ],
+   "x": "«Ftor miqdori ichimlik suvida 0,7–1,1 mg/l optimal»"
+  }
+ ],
+ "120": [
+  {
+   "q": "Ovqatdan zaharlanishlar qanday guruhlarga bo'linadi?",
+   "c": "Mikrobli va mikrobsiz",
+   "w": [
+    "Bakterial va toksik",
+    "Toksikoz va mikotoksikoz",
+    "Kimyoviy va aralash"
+   ],
+   "x": "«Ovqatdan zaharlanishlar ikkita katta guruhga bo'linadi: mikrobli va mikrobsiz»"
+  },
+  {
+   "q": "Toksikozlarga qaysi mikroorganizmlar kiradi?",
+   "c": "Staphylococcus aureus, Clostridium botulinum",
+   "w": [
+    "Clostridium perfringens, Proteus vulgaris",
+    "E. coli, Klebsiella, Serratia",
+    "Aspergillus, Fusarium, Claviceps purpurea"
+   ],
+   "x": "«toksikozlar (Staphylococcus aureus, Clostridium botulinum»"
+  },
+  {
+   "q": "Mikotoksikozlar qaysi zamburug'lardan kelib chiqadi?",
+   "c": "Aspergillus, Fusarium, Claviceps purpurea",
+   "w": [
+    "Staphylococcus aureus, Bacillus cereus",
+    "Proteus vulgaris, P. mirabilis",
+    "Clostridium perfringens, Vibrio parahaemolyticus"
+   ],
+   "x": "«mikotoksikozlar (Aspergillus, Fusarium, Claviceps purpurea zamburug'lari)»"
+  },
+  {
+   "q": "Bodom danagi mag'zida qaysi zaharli modda bor?",
+   "c": "Amigdalin",
+   "w": [
+    "Aflatoksin",
+    "Nitrozamin",
+    "Pestitsidlar"
+   ],
+   "x": "«bodom danagi mag'zidagi amigdalin»"
+  },
+  {
+   "q": "Unib qolgan kartoshkada qaysi zaharli modda bo'ladi?",
+   "c": "Solanin",
+   "w": [
+    "Amigdalin",
+    "Fazin",
+    "Aflatoksin"
+   ],
+   "x": "«solanin bor unib qolgan kartoshka»"
+  },
+  {
+   "q": "Ovqat toksikoinfeksiyalarida 1 g mahsulotda tirik bakteriyalar qancha bo'ladi?",
+   "c": "Tirik bakteriyalar 10⁵–10⁶ dan kam emas",
+   "w": [
+    "Tirik bakteriyalar 5 dan kam emas",
+    "Tirik bakteriyalar 15–20 dan kam emas",
+    "Tirik bakteriyalar 6 dan kam emas"
+   ],
+   "x": "«tirik bakteriyalar 10⁵–10⁶ dan kam emas»"
+  },
+  {
+   "q": "Xavfli harorat oralig'i qancha?",
+   "c": "Xavfli harorat oralig'i 15–45 °C",
+   "w": [
+    "Xavfli harorat oralig'i 6–15 °C",
+    "Xavfli harorat oralig'i 45–85 °C",
+    "Xavfli harorat oralig'i 0–6 °C"
+   ],
+   "x": "«15–45 °C da (xavfli harorat oralig'i)»"
+  },
+  {
+   "q": "Ovqat xavfli harorat oralig'ida qanchadan ortiq turib qolmasligi kerak?",
+   "c": "Xavfli oraliqda 2 soatdan ortiq",
+   "w": [
+    "Xavfli oraliqda 5 soatdan ortiq",
+    "Xavfli oraliqda 15 soatdan ortiq",
+    "Xavfli oraliqda 20 soatdan ortiq"
+   ],
+   "x": "«xavfli harorat oralig'ida 2 soatdan ortiq turib qolmasligi kerak»"
+  },
+  {
+   "q": "Mikroorganizmlar soni qancha vaqtda ikki barobar ortadi?",
+   "c": "15–20 daqiqada ikki barobar ortadi",
+   "w": [
+    "5 soatda ikki barobar ortadi",
+    "2 soatda ikki barobar ortadi",
+    "6 soatda ikki barobar ortadi"
+   ],
+   "x": "«ularning soni 15–20 daqiqada ikki barobar ortadi»"
+  },
+  {
+   "q": "HACCP nima?",
+   "c": "Xatarlar tahlili va kritik nazorat nuqtalari tizimi",
+   "w": [
+    "Veterinariya nazorati va kasal hayvonlar xomashyosi tizimi",
+    "Birlamchi mahsulotlarni kemiruvchilardan himoya qilish tizimi",
+    "Yaroqsiz mahsulotni utilizatsiya qilish tizimi"
+   ],
+   "x": "«xatarlar tahlili va kritik nazorat nuqtalari (HACCP)»"
+  }
+ ]
+}
