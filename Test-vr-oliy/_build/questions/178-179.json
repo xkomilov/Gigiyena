@@ -1,0 +1,216 @@
+{
+ "178": [
+  {
+   "q": "Sanitariya qoidalari, normalari va gigiyena normativlarini kim tasdiqlaydi?",
+   "c": "Bosh davlat sanitariya vrachi",
+   "w": [
+    "Adliya vazirligi huzuridagi ekspertiza",
+    "Vazirlar Mahkamasi huzuridagi komissiya",
+    "Hududiy bosh vrachlar kengashi"
+   ],
+   "x": "«ularni Bosh davlat sanitariya vrachi tasdiqlaydi»"
+  },
+  {
+   "q": "Sanitariya qoidalari qayerda majburiy huquqiy ekspertizadan o'tadi?",
+   "c": "Adliya vazirligida",
+   "w": [
+    "Vazirlar Mahkamasida",
+    "Bosh davlat sanitariya vrachida",
+    "Sog'liqni saqlash vazirligida"
+   ],
+   "x": "«Adliya vazirligida majburiy huquqiy ekspertizadan o'tadi»"
+  },
+  {
+   "q": "Davolash-profilaktika muassasalarini loyihalash talablari qaysi hujjatda yig'ilgan?",
+   "c": "0020-22-son sanitariya qoidalarida",
+   "w": [
+    "0341-16-son maktab qoidalarida",
+    "0355-18-son maktabgacha qoidalarda",
+    "0007-20-son ovqatlanish qoidalarida"
+   ],
+   "x": "«Davolash-profilaktika muassasalarini loyihalash, qurish va ekspluatatsiya qilish talablari 2022-yil 22-yanvardagi 0020-22-son sanitariya qoidalari»"
+  },
+  {
+   "q": "0007-20-son qoidalari qaysi normativlarni o'z kuchini yo'qotgan deb topgan?",
+   "c": "0105-01-son normativlarni",
+   "w": [
+    "0303-12-son normativlarni",
+    "0341-16-son normativlarni",
+    "0053-23-son normativlarni"
+   ],
+   "x": "«avvalgi 0105-01-son normativlarni o'z kuchini yo'qotgan deb topgan»"
+  },
+  {
+   "q": "Epidemik ko'rsatkichlar bo'yicha dezinfeksiyani kim o'tkazadi?",
+   "c": "Davlat sanitariya nazorati organlari",
+   "w": [
+    "Dezinfeksiya stansiyalari shartnoma asosida",
+    "Vazirlar Mahkamasi",
+    "Hududiy bosh vrachlar"
+   ],
+   "x": "«epidemik ko'rsatkichlar bo'yicha dezinfeksiyani davlat sanitariya nazorati organlari»"
+  },
+  {
+   "q": "Majburiy tibbiy ko'riklar ro'yxati, tartibi va muddatlarini kim tasdiqlaydi?",
+   "c": "Sog'liqni saqlash vazirligi",
+   "w": [
+    "Bosh davlat sanitariya vrachi",
+    "Adliya vazirligi",
+    "Vazirlar Mahkamasi qarori"
+   ],
+   "x": "«ularning ro'yxati, tartibi va muddatlarini Sog'liqni saqlash vazirligi tasdiqlaydi»"
+  },
+  {
+   "q": "Aholining ovqatlanishi bo'yicha qaysi qoidalar amal qiladi?",
+   "c": "0007-20-son qoidalar",
+   "w": [
+    "0105-01-son qoidalar",
+    "0053-23-son qoidalar",
+    "0020-22-son qoidalar"
+   ],
+   "x": "«Aholining ovqatlanishi bo'yicha 0007-20-son sanitariya qoidalari, normalari va gigiyena normativlari»"
+  },
+  {
+   "q": "Atmosfera havosi uchun ruxsat etilgan me'yorlar qaysi qoidalarda mustahkamlangan?",
+   "c": "0053-23-son qoidalarida",
+   "w": [
+    "0007-20-son qoidalarida",
+    "0020-22-son qoidalarida",
+    "0303-12-son qoidalarida"
+   ],
+   "x": "«aeroionlarning ruxsat etilgan gigiyenik me'yorlari 0053-23-son qoidalarida mustahkamlangan»"
+  },
+  {
+   "q": "Ichimlik suvi sifati qaysi hujjat bilan tartibga solinadi?",
+   "c": "ShNQ 2.08.05-23 qurilish me'yori",
+   "w": [
+    "O'zMSt 133:2024 milliy standarti",
+    "0020-22-son sanitariya qoidalari",
+    "0063-24-son sanitariya qoidalari"
+   ],
+   "x": "«qurilish me'yorlari va qoidalari (masalan, tibbiyot tashkilotlarini loyihalash talablarini o'z ichiga oluvchi ShNQ 2.08.05-23)»"
+  },
+  {
+   "q": "Tibbiyot tashkilotlarini loyihalash talablarini o'z ichiga oluvchi qurilish me'yori qaysi?",
+   "c": "ShNQ 2.08.05-23",
+   "w": [
+    "O'zMSt 133:2024",
+    "0020-22-son qoidalar",
+    "0063-24-son qoidalar"
+   ],
+   "x": "«qurilish me'yorlari va qoidalari (masalan, tibbiyot tashkilotlarini loyihalash talablarini o'z ichiga oluvchi ShNQ 2.08.05-23)»"
+  }
+ ],
+ "179": [
+  {
+   "q": "Hududiy bosh davlat sanitariya vrachlari qurilish loyihalari bo'yicha nima qiladi?",
+   "c": "Xulosalar beradi, loyihalarni rad etishi mumkin",
+   "w": [
+    "Loyihani tasdiqlaydi va qurilishni boshlaydi",
+    "Ruxsatnomalarni ishlab chiqaradi",
+    "Loyihalarni sertifikatlaydi"
+   ],
+   "x": "«hududiy bosh davlat sanitariya vrachlari qurilish loyihalari bo'yicha xulosalar beradi, loyihalarni rad etishi mumkin»"
+  },
+  {
+   "q": "Qonunning 29-moddasi nimani nazarda tutadi?",
+   "c": "Sanitariya-gigiyenik ekspertizalarni",
+   "w": [
+    "Karantin joriy etishni va tartibini",
+    "Javobgarlik choralarini belgilashni",
+    "Profilaktik emlashlar taqvimini tasdiqlashni"
+   ],
+   "x": "«Qonunning 29-moddasi loyiha hujjatlari, uskunalar, kimyoviy moddalar, oziq-ovqat va boshqa obyektlar bo'yicha sanitariya-gigiyenik ekspertizalarni nazarda tutadi»"
+  },
+  {
+   "q": "Maydonlar belgilangan normalardan necha foizgacha chetga chiqishi mumkin?",
+   "c": "15 foizgacha",
+   "w": [
+    "5 foizgacha",
+    "30 foizgacha",
+    "50 foizgacha"
+   ],
+   "x": "«Maydonlar belgilangan normalardan 15 foizgacha chetga chiqishi sanitariya-epidemiologik rejimga rioya qilinganda yo'l qo'yilishi mumkin»"
+  },
+  {
+   "q": "Ichimlik suvi sifati nazorati qonunning qaysi moddasi bilan bog'liq?",
+   "c": "26-modda",
+   "w": [
+    "24-modda",
+    "27-modda",
+    "28-modda"
+   ],
+   "x": "«ichimlik suvi sifati (26-modda)»"
+  },
+  {
+   "q": "Ish beruvchilar ishlab chiqarish binolari va ish joylariga talablarga rioya etishi shart bo'lgan modda qaysi?",
+   "c": "28-modda",
+   "w": [
+    "26-modda",
+    "24-modda",
+    "27-modda"
+   ],
+   "x": "«ish beruvchilar ishlab chiqarish binolari, jarayonlar, uskunalar, ish joylari, dam olish tartibi va maishiy xizmat bo'yicha talablarga rioya etishi shart (28-modda)»"
+  },
+  {
+   "q": "Profilaktik emlashlar qaysi asosda o'tkaziladi?",
+   "c": "Milliy taqvim va epidemik ko'rsatkichlar bo'yicha",
+   "w": [
+    "Ish beruvchi tavsiyasi va fuqarolarning shaxsiy qaroriga ko'ra",
+    "Mahalla tavsiyasi va yuridik shaxslar qaroriga ko'ra",
+    "Dezinfeksiya stansiyalari taqdimnomasiga ko'ra"
+   ],
+   "x": "«Profilaktik emlashlar milliy taqvim va epidemik ko'rsatkichlar bo'yicha o'tkaziladi»"
+  },
+  {
+   "q": "Davlat chegarasi o'tish punktlarida qanday nazorat o'tkaziladi?",
+   "c": "Sanitariya-karantin nazorati",
+   "w": [
+    "Texnik reglament nazorati",
+    "Mahsulot muvofiqligi nazorati",
+    "Radiatsion xavfsizlik nazorati"
+   ],
+   "x": "«davlat chegarasi o'tish punktlarida sanitariya-karantin nazorati o'tkaziladi»"
+  },
+  {
+   "q": "Ayrim kasb xodimlari tibbiy ko'rikdan qanday o'tishi shart?",
+   "c": "Ishga kirishda dastlabki, keyinchalik davriy",
+   "w": [
+    "Ishga kirishda davriy, keyinchalik dastlabki",
+    "Ishdan bo'shaganda dastlabki, keyinchalik davriy",
+    "Ishga kirishda va ishdan chetlashganda dastlabki"
+   ],
+   "x": "«ishga kirishda dastlabki, keyinchalik davriy tibbiy ko'rikdan o'tishi shart»"
+  },
+  {
+   "q": "Mahsulot texnik reglament talablariga mos kelmasa, zarur bo'lganda nima qilinadi?",
+   "c": "Mahsulot majburiy ravishda chaqirib olinadi",
+   "w": [
+    "Ishlab chiqaruvchi va sotuvchi choralar ko'rmaydi",
+    "Mahsulot sinov uchun akkreditatsiyalanadi",
+    "Muvofiqlik majburiy deklaratsiyalanadi"
+   ],
+   "x": "«zarur bo'lsa mahsulot majburiy ravishda chaqirib olinadi»"
+  },
+  {
+   "q": "Muvofiqlik qanday tasdiqlanadi?",
+   "c": "Deklaratsiyalash yoki majburiy sertifikatlash",
+   "w": [
+    "Ixtiyoriy sertifikatlash yoki akkreditatsiya",
+    "Sinov laboratoriyasi xulosasi yoki prezumpsiya",
+    "Davlat nazorati yoki mahsulotni chaqirib olish"
+   ],
+   "x": "«muvofiqlik deklaratsiyalash yoki majburiy sertifikatlash bilan tasdiqlanadi»"
+  },
+  {
+   "q": "Davlat sanitariya nazorati organlari faoliyatiga aralashish qaysi moddada taqiqlanadi?",
+   "c": "37-moddada",
+   "w": [
+    "39-moddada",
+    "15-moddada",
+    "33-moddada"
+   ],
+   "x": "«davlat sanitariya nazorati organlari faoliyatiga aralashish va mansabdor shaxslarning qonuniy ishiga to'sqinlik qilishga qaratilgan har qanday ta'sir taqiqlanadi (37-modda)»"
+  }
+ ]
+}
