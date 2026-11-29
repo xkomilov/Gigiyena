@@ -1,0 +1,328 @@
+{
+ "070": [
+  {
+   "q": "Koliformlar chaqirgan toksikoinfeksiyada belgilar ichakda koliformlar ko'p to'planganidan qancha vaqt o'tib boshlanadi?",
+   "c": "12-24 soat o'tib",
+   "w": [
+    "1-2 soat o'tib",
+    "3-4 kun o'tib",
+    "30 daqiqa o'tib"
+   ],
+   "x": "«Ichakda koliformlar ko'p to'planganidan 12-24 soat o'tib ko'ngil aynishi, qusish, qorin og'rig'i va diareya boshlanadi»"
+  },
+  {
+   "q": "Koliformlar chaqirgan kasallik qancha davom etadi?",
+   "c": "Kasallik 24-36 soat davom etadi",
+   "w": [
+    "Kasallik 2-5 sutka davom etadi",
+    "Kasallik 1-3 soat davom etadi",
+    "Kasallik 7-10 sutka davom etadi"
+   ],
+   "x": "«Kasallik 24-36 soat davom etadi va salomatlik uchun ahamiyatli asorat qoldirmaydi»"
+  },
+  {
+   "q": "Proteus chaqirgan kasallikning yashirin davri qancha?",
+   "c": "Yashirin davr 4-36 soat",
+   "w": [
+    "Yashirin davr 12-72 soat",
+    "Yashirin davr 2-36 soat",
+    "Yashirin davr 8-22 soat"
+   ],
+   "x": "«Kasallikning yashirin davri 4-36 soat bo'lib»"
+  },
+  {
+   "q": "Proteus qaysi haroratdan yuqorida yo'qoladi?",
+   "c": "75 °C dan yuqori haroratda",
+   "w": [
+    "65 °C dan yuqori haroratda",
+    "85 °C dan yuqori haroratda",
+    "45 °C dan yuqori haroratda"
+   ],
+   "x": "«Proteus faqat 75 °C dan yuqori haroratda yo'qoladi»"
+  },
+  {
+   "q": "D guruhi streptokokklarida yashirin davr qancha?",
+   "c": "2-36 soat",
+   "w": [
+    "12-72 soat",
+    "4-36 soat",
+    "8-22 soat"
+   ],
+   "x": "«D guruhida bu davr 2-36 soat, belgilari diareya, ichak sanchiqlari va bezgakdan iborat»"
+  },
+  {
+   "q": "Clostridium perfringens chaqirgan kasallikda belgilar qachon paydo bo'ladi?",
+   "c": "8-22 soatdan keyin",
+   "w": [
+    "1-2 soatdan keyin",
+    "10 soatdan keyin",
+    "30 daqiqadan keyin"
+   ],
+   "x": "«Mahsulotning 1 g da 10^6 dan ko'p klostridiya tushsa, 8-22 soatdan keyin ichak sanchiqlari, ko'ngil aynishi va diareya paydo bo'ladi»"
+  },
+  {
+   "q": "Mezofil mikroblar uchun xavfli harorat oralig'i qanday?",
+   "c": "15 °C dan 45 °C gacha oraliq",
+   "w": [
+    "6 °C dan past oraliq",
+    "60 °C dan yuqori oraliq",
+    "65 °C dan 75 °C gacha oraliq"
+   ],
+   "x": "«Mezofil mikroblar 15 °C dan 45 °C gacha bo'lgan xavfli harorat oralig'ida»"
+  },
+  {
+   "q": "Mezofil mikroblar soni qancha vaqtda ikki baravar oshadi?",
+   "c": "15-20 daqiqada",
+   "w": [
+    "15-20 soatda",
+    "1-2 daqiqada",
+    "3-4 sutkada"
+   ],
+   "x": "«soni 15-20 daqiqada ikki baravar oshadi»"
+  },
+  {
+   "q": "Go'sht va tuxumli taomlar porsiyasi ichida qaysi haroratga erishilishi kerak?",
+   "c": "Go'sht va tuxumli taomlar uchun 71 °C",
+   "w": [
+    "Go'sht va tuxumli taomlar uchun 82 °C",
+    "Go'sht va tuxumli taomlar uchun 74 °C",
+    "Go'sht va tuxumli taomlar uchun 60 °C"
+   ],
+   "x": "«parranda uchun 82 °C, jo'ja va kurka uchun 74 °C, go'sht va tuxumli taomlar uchun 71 °C haroratga erishilishi kerak»"
+  },
+  {
+   "q": "Issiq ikkinchi taomlar qaysi haroratdan past bo'lmagan holda sotiladi?",
+   "c": "60 °C dan past bo'lmagan haroratda",
+   "w": [
+    "6 °C dan past bo'lmagan haroratda",
+    "75 °C dan past bo'lmagan haroratda",
+    "45 °C dan past bo'lmagan haroratda"
+   ],
+   "x": "«Issiq ikkinchi taomlar 60 °C dan past bo'lmagan haroratda sotiladi»"
+  }
+ ],
+ "071": [
+  {
+   "q": "Stafilokokkli toksikozda kasallik qancha vaqtdan keyin boshlanadi?",
+   "c": "O'rtacha 2-4 soatdan keyin",
+   "w": [
+    "O'rtacha 12-36 soatdan keyin",
+    "O'rtacha 5-6 soatdan keyin",
+    "O'rtacha 24-48 soatdan keyin"
+   ],
+   "x": "«toksinli ovqat iste'mol qilingandan keyin o'rtacha 2-4 soatda kasallik boshlanadi»"
+  },
+  {
+   "q": "Stafilokokk toksinining boshlang'ich dozasi qancha?",
+   "c": "1 mkg dan kam",
+   "w": [
+    "10 mkg dan kam",
+    "1 mg dan kam",
+    "100 mkg dan kam"
+   ],
+   "x": "«Toksinning boshlang'ich dozasi 1 mkg dan kam bo'lib»"
+  },
+  {
+   "q": "Qand qanchadan kam bo'lmaganda stafilokokk ko'payishi va toksin hosil bo'lishi to'xtaydi?",
+   "c": "Qand 60 foizdan kam bo'lmaganda",
+   "w": [
+    "Qand 6 foizdan kam bo'lmaganda",
+    "Qand 12 foizdan kam bo'lmaganda",
+    "Qand 50 foizdan kam bo'lmaganda"
+   ],
+   "x": "«ko'payish va toksin hosil bo'lishi tuz 12 foizdan kam bo'lmaganda va qand 60 foizdan kam bo'lmaganda to'xtaydi»"
+  },
+  {
+   "q": "Stafilokokk enterotoksini issiqlikka nisbatan qanday?",
+   "c": "Bir soatlik qaynatishga bardosh beradi",
+   "w": [
+    "Qaynatilganda halok bo'ladi",
+    "80 °C da 10 daqiqada halok bo'ladi",
+    "15 daqiqada parchalanadi"
+   ],
+   "x": "«Enterotoksin issiqlikka o'ta chidamli bo'lib, bir soatlik qaynatishga bardosh beradi»"
+  },
+  {
+   "q": "Go'sht qiymasida stafilokokk toksini qachondan oldin paydo bo'lmaydi?",
+   "c": "14 soatdan oldin paydo bo'lmaydi",
+   "w": [
+    "3-4 soatdan oldin paydo bo'lmaydi",
+    "1 soatdan oldin paydo bo'lmaydi",
+    "24 soatdan oldin paydo bo'lmaydi"
+   ],
+   "x": "«Go'sht qiymasida toksin 14 soatdan oldin paydo bo'lmaydi, qiymaga non qo'shilsa 3-4 soatda yig'iladi»"
+  },
+  {
+   "q": "Yetti turdan nechtasi odamda kasallik chaqiradi?",
+   "c": "Yetti turdan to'rttasi odamda kasallik chaqiradi",
+   "w": [
+    "Yetti turdan beshtasi odamda kasallik chaqiradi",
+    "Yetti turdan oltitasi odamda kasallik chaqiradi",
+    "Yetti turdan uchtasi odamda kasallik chaqiradi"
+   ],
+   "x": "«Yetti turdan to'rttasi, ya'ni A, B, E va F odamda kasallik chaqiradi»"
+  },
+  {
+   "q": "Botulinum toksini qaynatishda qancha vaqtda parchalanadi?",
+   "c": "15 daqiqada parchalanadi",
+   "w": [
+    "1 daqiqada parchalanadi",
+    "1 soatda parchalanadi",
+    "10 soatda parchalanadi"
+   ],
+   "x": "«Toksin oshqozon kislotasiga chidamli, qaynatishda 15 daqiqada parchalanadi»"
+  },
+  {
+   "q": "Botulizmning ovqat toksikozi shaklida yashirin davr o'rtacha qancha?",
+   "c": "Yashirin davr o'rtacha 12-36 soat",
+   "w": [
+    "Yashirin davr o'rtacha 2-4 soat",
+    "Yashirin davr o'rtacha 5-6 soat",
+    "Yashirin davr o'rtacha 3-4 sutka"
+   ],
+   "x": "«yashirin davr o'rtacha 12-36 soat bo'lib»"
+  },
+  {
+   "q": "Botulizmning klinik ifodalangan shakllarida o'lim qancha hollarda kuzatiladi?",
+   "c": "20 foiz va undan ko'p hollarda",
+   "w": [
+    "2 foiz va undan kam hollarda",
+    "60 foiz va undan ko'p hollarda",
+    "0,2 foiz hollarda"
+   ],
+   "x": "«Klinik ifodalangan shakllarda 20 foiz va undan ko'p hollarda o'lim kuzatiladi»"
+  },
+  {
+   "q": "Botulizmning nechta klinik shakli ajratiladi?",
+   "c": "To'rt klinik shakli ajratiladi",
+   "w": [
+    "Uch klinik shakli ajratiladi",
+    "Besh klinik shakli ajratiladi",
+    "Ikki klinik shakli ajratiladi"
+   ],
+   "x": "«Botulizmning to'rt klinik shakli ajratiladi»"
+  },
+  {
+   "q": "Botulizm profilaktikasida tayyor mahsulot pH ko'rsatkichi qanchadan yuqori bo'lmasligi kerak?",
+   "c": "pH 4,4 dan yuqori bo'lmasligi kerak",
+   "w": [
+    "pH 6,4 dan yuqori bo'lmasligi kerak",
+    "pH 7,4 dan yuqori bo'lmasligi kerak",
+    "pH 14 dan yuqori bo'lmasligi kerak"
+   ],
+   "x": "«tayyor mahsulot pH ko'rsatkichi 4,4 dan yuqori bo'lmasligini ta'minlashga qaratiladi»"
+  }
+ ],
+ "072": [
+  {
+   "q": "Oziq-ovqat va ozuqadan taxminan nechta tur mog'or zamburug'i ajratilgan?",
+   "c": "Taxminan 250 tur",
+   "w": [
+    "Taxminan 120 tur",
+    "Taxminan 25 tur",
+    "Taxminan 12 tur"
+   ],
+   "x": "«Oziq-ovqat va ozuqadan taxminan 250 tur mog'or zamburug'i ajratilgan»"
+  },
+  {
+   "q": "Aflatoksin hosil bo'lishi uchun yeryong'oq namligi qancha optimal hisoblanadi?",
+   "c": "Yeryong'oq uchun 8-9 foiz",
+   "w": [
+    "Yeryong'oq uchun 18 foiz",
+    "Yeryong'oq uchun 15 foiz",
+    "Yeryong'oq uchun 80-90 foiz"
+   ],
+   "x": "«Aflatoksin uchun don namligi taxminan 18 foiz (suv faolligi 0,85), soya uchun 15 foiz, yeryong'oq uchun 8-9 foiz optimal hisoblanadi»"
+  },
+  {
+   "q": "Aflatoksin hosil bo'lishi uchun harorat optimumi qancha?",
+   "c": "Harorat optimumi 24-35 °C",
+   "w": [
+    "Harorat optimumi 2-3 °C",
+    "Harorat optimumi 42-50 °C",
+    "Harorat optimumi 12 °C"
+   ],
+   "x": "«Harorat optimumi 24-35 °C ni tashkil etadi»"
+  },
+  {
+   "q": "O'tkir aflatoksikozda o'lim qancha holatda kuzatiladi?",
+   "c": "O'lim 25 foiz holatda kuzatiladi",
+   "w": [
+    "O'lim 2,5 foiz holatda kuzatiladi",
+    "O'lim 60 foiz holatda kuzatiladi",
+    "O'lim 80 foiz holatda kuzatiladi"
+   ],
+   "x": "«o'lim 25 foiz holatda kuzatiladi»"
+  },
+  {
+   "q": "B va C gepatit viruslari bilan birga ta'sir etganda aflatoksindan jigar saratoni xavfi qanchaga ortadi?",
+   "c": "25-30 baravar ortadi",
+   "w": [
+    "2-3 baravar ortadi",
+    "250-300 baravar ortadi",
+    "5-6 baravar ortadi"
+   ],
+   "x": "«B va C gepatit viruslari bilan birga ta'sir etganda jigar saratoni xavfi 25-30 baravar ortadi»"
+  },
+  {
+   "q": "Sut bilan ajraladigan aflatoksin M1 miqdori emdagi B toksinlarning qancha qismini tashkil qiladi?",
+   "c": "O'rtacha 1-2 foizini tashkil etadi",
+   "w": [
+    "O'rtacha 10-20 foizini tashkil etadi",
+    "O'rtacha 50-60 foizini tashkil etadi",
+    "O'rtacha 0,1-0,2 foizini tashkil etadi"
+   ],
+   "x": "«o'rtacha 1-2 foizini tashkil etadi»"
+  },
+  {
+   "q": "Alimentar toksik aleykiyada o'lim ko'rsatkichi qanchagacha yetadi?",
+   "c": "O'lim ko'rsatkichi 60 foizgacha yetadi",
+   "w": [
+    "O'lim ko'rsatkichi 6 foizgacha yetadi",
+    "O'lim ko'rsatkichi 25 foizgacha yetadi",
+    "O'lim ko'rsatkichi 90 foizgacha yetadi"
+   ],
+   "x": "«O'lim ko'rsatkichi 60 foizgacha yetadi»"
+  },
+  {
+   "q": "Endemik nefropatiya qanday holat bilan bog'lanadi?",
+   "c": "Fuzariotoksinlar bilan ifloslangan donni uzoq iste'mol qilish",
+   "w": [
+    "Qorakosov aralashgan nonni uzoq iste'mol qilish",
+    "Mog'orlagan meva va rezavorlarni uzoq iste'mol qilish",
+    "Ifloslangan em bilan oziqlangan sigir sutini uzoq iste'mol qilish"
+   ],
+   "x": "«Fuzariotoksinlar bilan ifloslangan donni uzoq iste'mol qilish endemik nefropatiya bilan bog'lanadi»"
+  },
+  {
+   "q": "Ergotizm qaysi zamburug' qoldiqlari aralashgan nonni iste'mol qilganda rivojlanadi?",
+   "c": "Qorakosov",
+   "w": [
+    "Fusarium graminearum",
+    "Aspergillus turkumi",
+    "Penicillium turkumi"
+   ],
+   "x": "«Ergotizm qorakosov (Claviceps purpurea) qoldiqlari aralashgan non va boshqa don mahsulotlarini iste'mol qilganda rivojlanadi»"
+  },
+  {
+   "q": "Ergotizm qaysi shakllarda kechadi?",
+   "c": "Tirishuvchi va gangrenoz shaklda",
+   "w": [
+    "Faqat o'tkir va surunkali shaklda",
+    "Neyrotrop va nefrotrop shaklda",
+    "Estrogen va neyrotoksik shaklda"
+   ],
+   "x": "«Ergotizm tirishuvchi va gangrenoz shaklda kechadi»"
+  },
+  {
+   "q": "Aflatoksin B1 uchun don va don mahsulotlarida REMD qancha?",
+   "c": "Don mahsulotlarida 2,0 mkg/kg",
+   "w": [
+    "Don mahsulotlarida 4,0 mkg/kg",
+    "Don mahsulotlarida 5,0 mkg/kg",
+    "Don mahsulotlarida 10,0 mkg/kg"
+   ],
+   "x": "«Aflatoksin B1 uchun don va don mahsulotlarida 2,0 mkg/kg»"
+  }
+ ]
+}

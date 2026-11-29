@@ -1,0 +1,338 @@
+{
+ "067": [
+  {
+   "q": "Sut oqsillari qancha foiz o'zlashadi?",
+   "c": "Sut oqsillari 98 foiz o'zlashadi",
+   "w": [
+    "Sut oqsillari 82 foiz o'zlashadi",
+    "Sut oqsillari 12 foiz o'zlashadi",
+    "Sut oqsillari 6 foiz o'zlashadi"
+   ],
+   "x": "«Sut oqsillari 98 foiz o'zlashadi»"
+  },
+  {
+   "q": "Sut oqsilining qancha qismini kazein tashkil etadi?",
+   "c": "Oqsilning taxminan 82 foizini kazein tashkil etadi",
+   "w": [
+    "Oqsilning taxminan 12 foizini kazein tashkil etadi",
+    "Oqsilning taxminan 6 foizini kazein tashkil etadi",
+    "Oqsilning taxminan 98 foizini kazein tashkil etadi"
+   ],
+   "x": "«Oqsilning taxminan 82 foizini kazein, 12 foizini laktalbumin, 6 foizini laktoglobulin tashkil etadi»"
+  },
+  {
+   "q": "Kislotaligi 19-20 °T bo'lgan sut qanday qayta ishlanadi?",
+   "c": "Korxonada pasterizatsiya qilinadi",
+   "w": [
+    "Qabul qilinmaydi va yo'q qilinadi",
+    "Xo'jalikda qaynatiladi",
+    "Sovitilmasdan jo'natiladi"
+   ],
+   "x": "«Kislotaligi 19-20 °T bo'lgan, 6 soatdan uzoq saqlanishi kerak bo'lgan yoki tashish muddati oshib ketgan sut korxonada pasterizatsiya qilinadi»"
+  },
+  {
+   "q": "Avtomobil tsisternasidagi sut namuna olishdan oldin qancha aralashtiriladi?",
+   "c": "Avtomobil tsisternasida 3-5 daqiqa",
+   "w": [
+    "Avtomobil tsisternasida 15-20 daqiqa",
+    "Avtomobil tsisternasida 1 daqiqagacha",
+    "Avtomobil tsisternasida 30 daqiqa"
+   ],
+   "x": "«flyagada 1 daqiqagacha, avtomobil tsisternasida 3-5 daqiqa, temir yo'l tsisternasida 15-20 daqiqa»"
+  },
+  {
+   "q": "Tahlil namunasi hajmi kamida qancha bo'ladi?",
+   "c": "Tahlil namunasi hajmi kamida 0,5 dm3",
+   "w": [
+    "Tahlil namunasi hajmi kamida 5 dm3",
+    "Tahlil namunasi hajmi kamida 0,05 dm3",
+    "Tahlil namunasi hajmi kamida 50 dm3"
+   ],
+   "x": "«tahlil namunasi hajmi kamida 0,5 dm3 bo'ladi»"
+  },
+  {
+   "q": "Tahlilgacha namunalar qaysi haroratda saqlanadi?",
+   "c": "Namunalar 2-8 °C da saqlanadi",
+   "w": [
+    "Namunalar 20-28 °C da saqlanadi",
+    "Namunalar 12-18 °C da saqlanadi",
+    "Namunalar minus 2 °C da saqlanadi"
+   ],
+   "x": "«Tahlilgacha namunalar 2-8 °C da, muzqaymoq namunalari esa minus 2 °C dan yuqori bo'lmagan haroratda saqlanadi»"
+  },
+  {
+   "q": "Zichlik laktodensimetr bilan o'lchanganda harorat 20 °C dan yuqori bo'lsa, har daraja uchun nima qilinadi?",
+   "c": "0,0002 qo'shiladi",
+   "w": [
+    "0,0002 ayriladi",
+    "0,0002 qo'shilmaydi",
+    "0,02 qo'shiladi"
+   ],
+   "x": "«harorat 20 °C dan yuqori bo'lsa har daraja uchun 0,0002 qo'shiladi, past bo'lsa ayriladi»"
+  },
+  {
+   "q": "Peroksidaza qaysi sharoitda nofaol bo'ladi?",
+   "c": "Kamida 80 °C da 20-30 soniya",
+   "w": [
+    "Kamida 63 °C da 30 daqiqa",
+    "Kamida 60 °C da 1 soat",
+    "Kamida 70 °C da 30 daqiqa"
+   ],
+   "x": "«Peroksidaza kamida 80 °C da 20-30 soniya ushlab turilganda, fosfataza esa kamida 63 °C da 30 daqiqada nofaol bo'ladi»"
+  },
+  {
+   "q": "Pasterizatsiya samarali hisoblanishi uchun 1 ml dagi umumiy bakteriyalar soni qancha bo'lishi kerak?",
+   "c": "10 000 gacha",
+   "w": [
+    "1000 gacha",
+    "100 000 gacha",
+    "1 million gacha"
+   ],
+   "x": "«1 ml dagi umumiy bakteriyalar soni 10 000 gacha bo'lsa, pasterizatsiya samarali hisoblanadi»"
+  },
+  {
+   "q": "Xom sutda aflatoksin M1 miqdori qanchadan oshmasligi kerak?",
+   "c": "Aflatoksin M1 0,050 mkg/kg dan oshmasligi kerak",
+   "w": [
+    "Aflatoksin M1 0,50 mkg/kg dan oshmasligi kerak",
+    "Aflatoksin M1 5,0 mkg/kg dan oshmasligi kerak",
+    "Aflatoksin M1 0,0050 mkg/kg dan oshmasligi kerak"
+   ],
+   "x": "«xom sutda aflatoksin M1 miqdori 0,050 mkg/kg dan oshmasligi kerak»"
+  },
+  {
+   "q": "Fermentlangan mahsulotlar uchun sut 85 °C da qancha vaqt pasterizatsiya qilinadi?",
+   "c": "85 °C da 10-15 daqiqa",
+   "w": [
+    "85 °C da 30 daqiqa",
+    "85 °C da 3-5 daqiqa",
+    "85 °C da 2 soat"
+   ],
+   "x": "«80, 85 va 90 °C da mos ravishda 30, 10-15 va 3-5 daqiqa»"
+  }
+ ],
+ "068": [
+  {
+   "q": "Sil tayoqchasi sutda qancha saqlanadi?",
+   "c": "Sutda 10 kungacha",
+   "w": [
+    "Sutda 20 kungacha",
+    "Sutda 40 kungacha",
+    "Sutda 2 oydan ortiq"
+   ],
+   "x": "«Sil tayoqchasi tashqi muhitda barqaror: sutda 10 kungacha, fermentlangan sut mahsulotlarida 20 kungacha»"
+  },
+  {
+   "q": "Bruselloz qo'zg'atuvchilari sariyog' va brinzada qancha saqlanadi?",
+   "c": "2 oydan ortiq",
+   "w": [
+    "10 kungacha",
+    "20 kungacha",
+    "40 kungacha"
+   ],
+   "x": "«sutda 40 kungacha, sariyog' va brinzada 2 oydan ortiq saqlanadi»"
+  },
+  {
+   "q": "Bruselloz yashirin davri qancha davom etadi?",
+   "c": "7 kundan 30 kungacha",
+   "w": [
+    "1 kundan 5 kungacha",
+    "45 kundan 90 kungacha",
+    "3 kundan 45 kungacha"
+   ],
+   "x": "«Yashirin davr 7 kundan 30 kungacha davom etadi»"
+  },
+  {
+   "q": "Tuberkulinga ijobiy reaksiya bergan sigirlar suti qancha qaynatiladi?",
+   "c": "Kamida 5 daqiqa qaynatiladi",
+   "w": [
+    "Kamida 5 soat qaynatiladi",
+    "Kamida 30 daqiqa qaynatiladi",
+    "Kamida 1 daqiqa qaynatiladi"
+   ],
+   "x": "«Tuberkulinga ijobiy reaksiya bergan sigirlar sutini kamida 5 daqiqa qaynatib, faqat xo'jalikning o'zida ishlatish mumkin»"
+  },
+  {
+   "q": "Oqsil kasalligi virusi qaynatilganda necha daqiqada nofaollashadi?",
+   "c": "5 daqiqa qaynatilganda",
+   "w": [
+    "30 daqiqa qaynatilganda",
+    "3 soat qaynatilganda",
+    "1 daqiqa qaynatilganda"
+   ],
+   "x": "«85 °C da 30 daqiqa isitilganda yoki 5 daqiqa qaynatilganda nofaollashadi»"
+  },
+  {
+   "q": "Kuydirgi aniqlangan hayvondan olingan sut qancha qaynatilgach yo'q qilinadi?",
+   "c": "30 daqiqa qaynatilgach yo'q qilinadi",
+   "w": [
+    "5 daqiqa qaynatilgach yo'q qilinadi",
+    "3 soat qaynatilgach yo'q qilinadi",
+    "10 daqiqa qaynatilgach yo'q qilinadi"
+   ],
+   "x": "«Kuydirgi aniqlangan hayvondan olingan sut 30 daqiqa qaynatilgach yo'q qilinadi»"
+  },
+  {
+   "q": "Listerioz yashirin davri qancha cho'ziladi?",
+   "c": "3 kundan 45 kungacha cho'ziladi",
+   "w": [
+    "1 kundan 5 kungacha cho'ziladi",
+    "7 kundan 30 kungacha cho'ziladi",
+    "50 kundan 90 kungacha cho'ziladi"
+   ],
+   "x": "«Yashirin davr 3 kundan 45 kungacha cho'ziladi»"
+  },
+  {
+   "q": "A guruhi streptokokklari chaqirgan kasallikning yashirin davri qancha?",
+   "c": "12-72 soat",
+   "w": [
+    "1-2 soat",
+    "3-5 kun",
+    "6-30 soat"
+   ],
+   "x": "«A guruhi streptokokklari 1 g ovqatda 1000 ta bo'lganda o'tkir kasallik chaqiradi: yashirin davr 12-72 soat»"
+  },
+  {
+   "q": "Proteus bakteriyalari 65 °C da qancha vaqtda o'ladi?",
+   "c": "65 °C da 30 soniyada o'ladi",
+   "w": [
+    "65 °C da 30 daqiqada o'ladi",
+    "65 °C da 3 soatda o'ladi",
+    "65 °C da 1 soatda o'ladi"
+   ],
+   "x": "«Proteus bakteriyalari go'sht va sut mahsulotlarida uchraydi, 65 °C da 30 soniyada, 75 °C da to'liq o'ladi»"
+  },
+  {
+   "q": "Mikrob zaharlanishlarining oldini olish nechta yo'nalishda olib boriladi?",
+   "c": "To'rt yo'nalishda olib boriladi",
+   "w": [
+    "Uch yo'nalishda olib boriladi",
+    "Besh yo'nalishda olib boriladi",
+    "Ikki yo'nalishda olib boriladi"
+   ],
+   "x": "«Mikrob zaharlanishlarining oldini olish to'rt yo'nalishda olib boriladi»"
+  },
+  {
+   "q": "Jihozlar ishqorli eritma bilan qaysi haroratda yuviladi?",
+   "c": "50-70 °C da yuviladi",
+   "w": [
+    "5-7 °C da yuviladi",
+    "80-90 °C da yuviladi",
+    "20-30 °C da yuviladi"
+   ],
+   "x": "«Jihozlar ishqorli eritma bilan 50-70 °C da yuviladi»"
+  }
+ ],
+ "069": [
+  {
+   "q": "Ovqatdan zaharlanishga odatda nechta kishida kasallanish kiradi?",
+   "c": "Ikki va undan ortiq kishida",
+   "w": [
+    "Bitta kishida bir xil ovqatdan",
+    "Besh va undan ortiq kishida",
+    "O'n kishidan ortiq kishida"
+   ],
+   "x": "«Unga odatda ikki va undan ortiq kishida bir xil ovqatni yeyishdan keyin bir vaqtda paydo bo'lgan va tekshiruvlarda tasdiqlangan kasallanishlar kiradi»"
+  },
+  {
+   "q": "Ovqatdan zaharlanishlar qaysi uch asosiy guruhga ajratiladi?",
+   "c": "Mikrobli, mikrobsiz va etiologiyasi noma'lum zaharlanishlar",
+   "w": [
+    "Mikrobli, bakterial va noorganik zaharlanishlar",
+    "Mikotoksin, toksikoz va aralash zaharlanishlar",
+    "Tabiatan zaharli, kimyoviy va aralash zaharlanishlar"
+   ],
+   "x": "«Ovqatdan zaharlanishlar uch asosiy guruhga ajratiladi: mikrobli, mikrobsiz va etiologiyasi noma'lum zaharlanishlar»"
+  },
+  {
+   "q": "Qaysi holat ovqatdan zaharlanish tushunchasiga kirmaydi?",
+   "c": "Spirtli ichimlikdan mastlik",
+   "w": [
+    "Ovqat toksikoinfeksiyasi",
+    "Stafilokokkli zaharlanish",
+    "Mikotoksikoz"
+   ],
+   "x": "«Ovqatdan zaharlanish tushunchasiga spirtli ichimlikdan mastlik kirmaydi»"
+  },
+  {
+   "q": "Ovqat toksikoinfeksiyasi 1 g mahsulotda tirik bakteriyalar soni qancha bo'lganda rivojlanadi?",
+   "c": "10^5-10^6 dan kam bo'lmaganda kasallik rivojlanadi",
+   "w": [
+    "10^2-10^3 dan kam bo'lmaganda kasallik rivojlanadi",
+    "10^8-10^9 dan kam bo'lmaganda kasallik rivojlanadi",
+    "10^5-10^6 dan ko'p bo'lmaganda kasallik rivojlanadi"
+   ],
+   "x": "«Kasallik 1 g mahsulotda tirik bakteriyalar soni odatda 10^5-10^6 dan kam bo'lmaganda rivojlanadi»"
+  },
+  {
+   "q": "Bakterial toksikozlarga qaysi zaharlanishlar kiradi?",
+   "c": "Stafilokokkli va botulinli zaharlanishlar",
+   "w": [
+    "Ichak tayoqchasi va Proteus chaqirgan zaharlanishlar",
+    "Clostridium perfringens va enterokokk chaqirgan zaharlanishlar",
+    "Vibrio va Aeromonas chaqirgan zaharlanishlar"
+   ],
+   "x": "«Bakterial toksikozlarga stafilokokkli va botulinli zaharlanishlar kiradi»"
+  },
+  {
+   "q": "Mikotoksinlar issiqlikka nisbatan qanday?",
+   "c": "Issiqlikka chidamli, 100 darajadan yuqori haroratda ham saqlanadi",
+   "w": [
+    "Issiqlikka chidamsiz, 60 darajada yo'qoladi",
+    "Issiqlikka chidamsiz, pazandalik ishlovi bilan to'liq yo'qoladi",
+    "Issiqlikka chidamli, ammo xomashyo nazorati kerak emas"
+   ],
+   "x": "«Mikotoksinlar issiqlikka chidamli bo'lib, 100 darajadan yuqori haroratda ham saqlanadi»"
+  },
+  {
+   "q": "Xom loviya qo'zoqlarida qaysi zaharli modda bor?",
+   "c": "Fazin",
+   "w": [
+    "Amigdalin",
+    "Solanin",
+    "Mikotoksin"
+   ],
+   "x": "«xom loviya qo'zoqlarida fazin»"
+  },
+  {
+   "q": "Alimentar paroksizmal toksik mioglobinuriya qanday ataladi?",
+   "c": "Gaff va Yuksov kasalliklari",
+   "w": [
+    "Botulizm va salmonellyoz",
+    "Ergotizm va aflatoksikoz",
+    "Ergotizm va fuzariotoksikoz"
+   ],
+   "x": "«alimentar paroksizmal toksik mioglobinuriya, ya'ni Gaff va Yuksov kasalliklari»"
+  },
+  {
+   "q": "Hududiy markazlarning bosh shifokorlari xabarni olgach, qancha vaqt ichida Bosh davlat sanitariya vrachiga xabar yuboradi?",
+   "c": "24 soat ichida xabar yuboradi",
+   "w": [
+    "2 soat ichida xabar yuboradi",
+    "3 kun ichida xabar yuboradi",
+    "30 kun ichida xabar yuboradi"
+   ],
+   "x": "«Hududiy markazlarning bosh shifokorlari xabarni olgach, 24 soat ichida O'zbekiston Respublikasi Bosh davlat sanitariya vrachiga xabar yuboradi»"
+  },
+  {
+   "q": "Zaharlanish tasdiqlanmasa nima qilinadi?",
+   "c": "Bu haqda ham zudlik bilan xabar beriladi",
+   "w": [
+    "Xabar berilmaydi",
+    "Faqat yillik hisobotda ko'rsatiladi",
+    "Hodisa jurnalda ro'yxatga olinmaydi"
+   ],
+   "x": "«Zaharlanish tasdiqlanmasa, bu haqda ham zudlik bilan xabar beriladi»"
+  },
+  {
+   "q": "Qaysi belgilar botulizmga xos?",
+   "c": "Ko'rish, ptoz va yutish buzilishi",
+   "w": [
+    "Ich ketishi va qorin og'rig'i",
+    "Harorat va qusish belgilari",
+    "Qovoq tushishi va nutq buzilishi"
+   ],
+   "x": "«Ko'rishning buzilishi, ptoz va yutishning buzilishi botulizmga xos»"
+  }
+ ]
+}
