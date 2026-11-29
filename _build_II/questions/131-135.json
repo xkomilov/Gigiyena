@@ -1,0 +1,512 @@
+{
+  "131": [
+    {
+      "q": "Savdo korxonalarida sanitariya tekshiruvining vazifasi nima?",
+      "c": "Xavf omillarini aniqlash va bartaraf etish choralarini belgilash",
+      "w": [
+        "Xodimlarni tibbiy ko'rikdan o'tkazish tartibini tasdiqlash",
+        "Suv namunalarini laboratoriyada tekshirish usullarini belgilash",
+        "Chiqindilarni bozor hududida yoqish choralarini belgilash"
+      ],
+      "x": "«Tekshiruvning vazifasi bunday xavf omillarini aniqlash va bartaraf etish choralarini belgilashdir»"
+    },
+    {
+      "q": "Chiqindi konteynerlari savdo hududidan qancha masofadan yaqin joylashsa, bu epidemiologik xavf omili bo'ladi?",
+      "c": "25 m dan yaqin joylashishi",
+      "w": [
+        "10 m dan yaqin joylashishi",
+        "20 m dan yaqin joylashishi",
+        "48 m dan yaqin joylashishi"
+      ],
+      "x": "«konteynerlarning savdo hududidan 25 m dan yaqin joylashishi»"
+    },
+    {
+      "q": "Sovutilgan go'shtni 0–4 °C da necha soatdan ko'p saqlash mahsulot buzilishiga olib keladi?",
+      "c": "72 soatdan ko'p",
+      "w": [
+        "48 soatdan ko'p",
+        "6 soatdan ko'p",
+        "10 soatdan ko'p"
+      ],
+      "x": "«sovutilgan go'shtni 0–4 °C da 72 soatdan ko'p saqlash»"
+    },
+    {
+      "q": "Karaxt baliqni qanday haroratda va qancha vaqtdan ortiq saqlash xavf omili hisoblanadi?",
+      "c": "−2 °C da 48 soatdan ortiq",
+      "w": [
+        "0–4 °C da 72 soatdan ortiq",
+        "10 °C da 48 soatdan ortiq",
+        "+6 °C da 72 soatdan ortiq"
+      ],
+      "x": "«karaxt baliqni −2 °C da 48 soatdan ortiq saqlash»"
+    },
+    {
+      "q": "Tirik baliq akvariumida suv harorati necha °C dan oshishi mahsulot buzilishiga olib keladi?",
+      "c": "10 °C dan yuqori",
+      "w": [
+        "20 °C dan yuqori",
+        "+6 °C dan yuqori",
+        "4 °C dan yuqori"
+      ],
+      "x": "«tirik baliq akvariumida suv haroratining oshishi (10 °C dan yuqori)»"
+    },
+    {
+      "q": "Hojatxona anjomlari bo'yicha qanday talab bajarilmasa, o'tkir yuqumli ichak kasalliklari xavfi oshadi?",
+      "c": "Anjomlar qizil rangda belgilanib alohida saqlanishi kerak",
+      "w": [
+        "Anjomlar mahsulot turiga qarab belgilanib saqlanishi kerak",
+        "Anjomlar yoriqli ishlov taxtalari bilan birga saqlanishi kerak",
+        "Anjomlar go'sht ilmoqlari bilan birga tamg'alanib saqlanishi kerak"
+      ],
+      "x": "«hojatxona anjomlari qizil rangda belgilanib alohida saqlanmasligi»"
+    },
+    {
+      "q": "Hojatxonalarni tozalashda dezinfeksiya uchun qanday faollikdagi xlor eritmasi ishlatiladi?",
+      "c": "Faolligi 500 mg/l bo'lgan xlor eritmasi",
+      "w": [
+        "Faolligi 200 mg/l bo'lgan xlor eritmasi",
+        "Xlor eritmasi faolligi 25 mg/l bo'lgan",
+        "Eritmaning faolligi 120 mg/l bo'lgan xlor"
+      ],
+      "x": "«dezinfeksiya uchun faolligi 500 mg/l bo'lgan xlor eritmasi ishlatiladi»"
+    },
+    {
+      "q": "Savdo korxonalarida xavf omillari qanday usullar bilan aniqlanadi?",
+      "c": "Obyektni tekshirish, namunalarni laboratoriyada tekshirish, tibbiy ko'rik ma'lumotlarini ko'rish",
+      "w": [
+        "Obyektni tekshirish, dalolatnoma tuzish va kamchiliklarni bartaraf qilish muddatlarini belgilash",
+        "Mahsulotlarni qayta idishga quyish va xodimlarni tibbiy ko'rikdan o'tkazishni tekshirish",
+        "Suv namunalarini olish, transportni dezinfeksiya qilish va chiqindilarni olib ketishni kuzatish"
+      ],
+      "x": "«Xavf omillari obyektni tekshirish, mahsulot va suv namunalarini laboratoriyada tekshirish, xodimlarning tibbiy ko'rik ma'lumotlarini ko'rib chiqish orqali aniqlanadi»"
+    },
+    {
+      "q": "Do'konlarda ishlovchilar yilda necha marta terapevt, dermatovenerolog va ginekolog ko'rigidan o'tadi?",
+      "c": "Yilda 2 marta",
+      "w": [
+        "Yilda 10 marta",
+        "Yilda 4 marta",
+        "Yilda 6 marta"
+      ],
+      "x": "«ishlovchilar yilda 2 marta terapevt, dermatovenerolog va ginekolog ko'rigidan o'tadi»"
+    },
+    {
+      "q": "Transportda dezinfeksiya qanday muddatda o'tkazilmasligi xavf omili hisoblanadi?",
+      "c": "10 kunda bir marta",
+      "w": [
+        "Har hafta bir marta",
+        "Har kuni bir necha marta",
+        "Sutkasiga kamida bir marta"
+      ],
+      "x": "«transportda har kuni tozalash va 10 kunda bir marta dezinfeksiya o'tkazilmasligi»"
+    }
+  ],
+  "132": [
+    {
+      "q": "Dehqon bozorida mahsulotlar sotuvga chiqarilishidan oldin qayerda tekshiriladi?",
+      "c": "Bozor veterinariya-sanitariya ekspertiza laboratoriyasida",
+      "w": [
+        "Sanitariya-epidemiologiya markazining gigiyenik laboratoriyasida",
+        "Bozor ma'muriyati ajratgan tibbiyot punktida",
+        "Sut mahsulotlari pavilonining ko'rgazmali sovutgichida"
+      ],
+      "x": "«Dehqon bozorida mahsulotlar sotuvga chiqarilishidan oldin bozor veterinariya-sanitariya ekspertiza laboratoriyasida tekshiriladi»"
+    },
+    {
+      "q": "Gigiyenik laboratoriya qaysi muassasa tarkibida bo'ladi?",
+      "c": "Sanitariya-epidemiologiya xizmati markazlari",
+      "w": [
+        "Dehqon bozori ma'muriyati",
+        "Savdo pavilonlari xo'jalik yurituvchi subyektlari",
+        "Umumiy ovqatlanish korxonalari"
+      ],
+      "x": "«Gigiyenik laboratoriya sanitariya-epidemiologiya xizmati markazlari tarkibida bo'lib»"
+    },
+    {
+      "q": "Bozor veterinariya-sanitariya ekspertiza laboratoriyasi qanday hududda joylashtiriladi?",
+      "c": "Go'sht va sut mahsulotlari sotiladigan yopiq inshootlarga yaqin hududda",
+      "w": [
+        "Yashash uy-joylari yaqinidagi hududda",
+        "Kuchli ta'sir etuvchi moddalar saqlanadigan omborxona yonida",
+        "Respublika, viloyat va shahar markazlari huzurida"
+      ],
+      "x": "«u go'sht va sut mahsulotlari sotiladigan usti yopiq inshootlarga yaqin, ammo yashash uy-joylari va kuchli ta'sir etuvchi moddalar saqlanadigan omborxonalar bo'lmagan hududda joylashtiriladi»"
+    },
+    {
+      "q": "Laboratoriyada kafel yoki alyuminiy tunuka bilan qoplangan stol qaysi xonada o'rnatiladi?",
+      "c": "Go'sht va baliqlarni tekshirish xonasida",
+      "w": [
+        "Oziq-ovqat mahsulotlarini tekshirish xonasida",
+        "Dezinfeksiya moddalarini saqlash xonasida",
+        "Mudir va yuvish xonasida"
+      ],
+      "x": "«go'sht, go'sht mahsulotlari va baliqlarni ekspertiza qilish uchun tekshirish xonasi (u yerda kafel yoki oziq-ovqatga mo'ljallangan alyuminiy tunuka bilan qoplangan stol o'rnatiladi)»"
+    },
+    {
+      "q": "Veterinariya-sanitariya laboratoriyasi tekshiruv natijasi bo'yicha nima beradi?",
+      "c": "Mahsulotning savdoga yaroqliligi haqida ma'lumotnoma",
+      "w": [
+        "Zaharlanish sababini aniqlash uchun asos",
+        "Tekshiruv dalolatnomasiga ilova qilinadigan natija",
+        "Savdo pavilonlari uchun muvofiqlik sertifikati"
+      ],
+      "x": "«veterinariya-sanitariya laboratoriyasi mahsulotning savdoga yaroqliligi haqida ma'lumotnoma beradi»"
+    },
+    {
+      "q": "Gigiyenik laboratoriya natijalari nimaga ilova qilinadi?",
+      "c": "Tekshiruv dalolatnomasiga",
+      "w": [
+        "Bozor sxemasiga",
+        "Tibbiy daftarchaga",
+        "Muvofiqlik sertifikatiga"
+      ],
+      "x": "«gigiyenik laboratoriya natijalari esa tekshiruv dalolatnomasiga ilova qilinib»"
+    },
+    {
+      "q": "Zaharlanish mikroblar ta'sirida deb gumon qilinsa, namunalar qaysi tekshiruvga yuborilmaydi?",
+      "c": "Sanitariya-kimyoviy tekshiruvga",
+      "w": [
+        "Bakteriologik tekshiruvga",
+        "Patologoanatomik tekshiruvga",
+        "Botulizm tekshiruviga"
+      ],
+      "x": "«zaharlanish mikroblar ta'sirida deb gumon qilinsa, namunalar sanitariya-kimyoviy tekshiruvga yuborilmaydi»"
+    },
+    {
+      "q": "Sanitariya-kimyoviy tekshiruvlarda nimalar aniqlanadi?",
+      "c": "Zaharli kimyoviy moddalar, og'ir metall tuzlari, margimush, nitratlar",
+      "w": [
+        "Qusuq massalari, najas, oziq-ovqat namunalari, qon",
+        "Parenximatoz organlar, oshqozon va ichaklardagi massa",
+        "Shartli-yaroqli go'sht, subproduktlar, tuxum mahsulotlari"
+      ],
+      "x": "«sanitariya-kimyoviy tekshiruvlar (zaharli kimyoviy moddalar, og'ir metall tuzlari, margimush, nitratlar)»"
+    },
+    {
+      "q": "Konservalangan mahsulotdan botulizm gumon qilinsa, avvalo nima tekshiriladi?",
+      "c": "Konserva qoldiqlari va sifati shubhali konservalar",
+      "w": [
+        "Tuz va shakar kabi mahsulotlar",
+        "Zaharli kimyoviy moddalar va pestitsidlar",
+        "Yurakdagi qon va oshqozondagi massa"
+      ],
+      "x": "«Konservalangan mahsulotdan botulizm gumon qilinsa, avvalo konserva qoldiqlari va sifati shubhali konservalar tekshiriladi»"
+    },
+    {
+      "q": "Kimyoviy moddalarni aniqlash qaysi asosda amalga oshiriladi?",
+      "c": "Sog'liqni saqlash vazirligi tasdiqlagan maxsus standartlar asosida",
+      "w": [
+        "Bozor ma'muriyati tasdiqlagan o'lchash vositalari asosida",
+        "Sanitariya vrachi tanlagan namunalar yo'nalishi asosida",
+        "Veterinariya xizmati xodimlari bergan ma'lumotnoma asosida"
+      ],
+      "x": "«kimyoviy moddalarni aniqlash Sog'liqni saqlash vazirligi tasdiqlagan maxsus standartlar asosida amalga oshiriladi»"
+    }
+  ],
+  "133": [
+    {
+      "q": "Sanitariya-gigiyena bo'linmasining yillik ish rejasi qanday ustunlardan iborat?",
+      "c": "Tadbirlar nomi, ijro muddati, ijro uchun mas'ullar va ijro nazorati",
+      "w": [
+        "Tadbirlar nomi, ijro muddati, tibbiy ko'rik natijalari va hisobot shakli",
+        "Tadbirlar nomi, ijro muddati, sanitariya pasporti va ijro nazorati",
+        "Tadbirlar nomi, suv manbai pasporti, ijro nazorati va seminar o'tkazish"
+      ],
+      "x": "«tadbirlar nomi, ijro muddati, ijro uchun mas'ullar va ijro nazorati ustunlaridan iborat»"
+    },
+    {
+      "q": "Yillik ish rejasidagi tadbirlar qaysi bo'limlarga ajratiladi?",
+      "c": "Asosiy tashkiliy masalalar, sanitariya-gigiyena chora-tadbirlari va targ'ibot tadbirlari",
+      "w": [
+        "Sanitariya-epidemiologik, sanitariya-topografik va sanitariya-texnik tekshiruvlar",
+        "Tuman bo'limi, viloyat laboratoriyasi va davlat poliklinikalari tadbirlari",
+        "Suv manbalari, quduq suvi va radiatsiya-gigiyena pasporti tadbirlari"
+      ],
+      "x": "«tadbirlar uchta bo'limga ajratiladi: asosiy tashkiliy masalalar, sanitariya-gigiyena chora-tadbirlari va targ'ibot tadbirlari»"
+    },
+    {
+      "q": "Sanitariya-gigiyena bo'linmasining yillik ish rejasini kim tasdiqlaydi?",
+      "c": "Bo'lim boshlig'i",
+      "w": [
+        "Sanitariya vrachi yordamchisi",
+        "Viloyat sanitariya-gigiyena laboratoriyasi",
+        "Mahalliy davolash-profilaktika muassasasi xodimi"
+      ],
+      "x": "«yillik ish rejasi bo'lim boshlig'i tomonidan tasdiqlanadi»"
+    },
+    {
+      "q": "Mahalliy suv ta'minoti manbalarining sanitariya nazorati nimadan boshlanadi?",
+      "c": "Mahalliy manbalarni hisobga olish va pasportlashtirishdan",
+      "w": [
+        "Suv namunalarini laboratoriyada tekshirishdan",
+        "Quduqni xlorli ohak bilan zararsizlantirishdan",
+        "Aholining salomatligini aniqlashdan"
+      ],
+      "x": "«Mahalliy suv ta'minoti manbalarining sanitariya nazorati barcha mahalliy manbalarni hisobga olish va pasportlashtirishdan boshlanadi»"
+    },
+    {
+      "q": "Sanitariya-topografik tekshiruvda nima o'rganiladi?",
+      "c": "Manba atrofidagi maydon va joylar",
+      "w": [
+        "Manbadan foydalanadigan aholining salomatligi",
+        "Suv manbaining turi, chuqurligi va debiti",
+        "Suv olish usuli va jihozlanishi"
+      ],
+      "x": "«Sanitariya-topografik tekshiruvda manba atrofidagi maydon va joylar (tuproqni ifloslantiruvchi va boshqa manbalar) o'rganiladi»"
+    },
+    {
+      "q": "Sanitariya-epidemiologik tekshiruvda nima aniqlanadi?",
+      "c": "Manbadan foydalanadigan yoki unga yaqin joyda yashaydigan aholining salomatligi",
+      "w": [
+        "Suv manbaining turi, oqish manzili, chuqurligi, debiti va qurilishi",
+        "Manba atrofidagi maydon va tuproqni ifloslantiruvchi joylar",
+        "Suv olish usuli va sanitariya qoidalariga rioya holati"
+      ],
+      "x": "«Sanitariya-epidemiologik tekshiruvda manbadan foydalanadigan yoki unga yaqin joyda yashaydigan aholining salomatligi aniqlanadi»"
+    },
+    {
+      "q": "Kimyoviy tahlil uchun suv olinadigan shisha idish o'sha suv bilan necha marta chayiladi?",
+      "c": "3–4 marta",
+      "w": [
+        "2 marta",
+        "15 marta",
+        "6–10 marta"
+      ],
+      "x": "«Kimyoviy tahlil uchun suv olinadigan shisha idish o'sha suv bilan 3–4 marta chayiladi»"
+    },
+    {
+      "q": "Quduq tozalanganda uning devorlari qanday eritma bilan yuviladi?",
+      "c": "3–5 foizli xlorli ohak eritmasi",
+      "w": [
+        "2 foizli xlorli ohak eritmasi",
+        "15 foizli xlorli ohak eritmasi",
+        "6–10 foizli xlorli ohak eritmasi"
+      ],
+      "x": "«devorlar 3–5 foizli xlorli ohak eritmasi bilan yuviladi»"
+    },
+    {
+      "q": "Radiatsiya-gigiyena pasporti qanday obyektlar bo'yicha yuritiladi?",
+      "c": "Ionlashtiruvchi nurlanish manbalaridan foydalanuvchi obyektlar",
+      "w": [
+        "Mahalliy suv ta'minoti manbalaridan foydalanuvchi obyektlar",
+        "Yozgi bolalar oromgohlari va maktabgacha ta'lim obyektlari",
+        "Mehnat gigiyenasiga tegishli qurilayotgan obyektlar"
+      ],
+      "x": "«ionlashtiruvchi nurlanish manbalaridan foydalanuvchi obyektlar bo'yicha radiatsiya-gigiyena pasporti yuritiladi»"
+    },
+    {
+      "q": "Shifokorlar va o'rta tibbiyot xodimlari oyiga necha soat sanitariya-oqartuv ishlari bilan shug'ullanadi?",
+      "c": "Oyiga 4 soat",
+      "w": [
+        "Oyiga 2 soat",
+        "Oyiga 10 soat",
+        "Oyiga 6 soat"
+      ],
+      "x": "«shifokorlar va o'rta tibbiyot xodimlari oyiga 4 soat sanitariya-oqartuv ishlari bilan shug'ullanadi»"
+    }
+  ],
+  "134": [
+    {
+      "q": "Bozor xodimlari ishni boshlashdan oldin sochlarini qayerga yashirishi kerak?",
+      "c": "Qalpoq va ro'mol tagiga",
+      "w": [
+        "Shkaf va ilgichlar ichiga",
+        "Fartuk va yengliklar tagiga",
+        "Xalat va fartuk tagiga"
+      ],
+      "x": "«sochlarni qalpoq va ro'mol tagiga yashirish»"
+    },
+    {
+      "q": "Non-qandolat korxonalari xodimlari uchun o'qitish dasturi necha soat va nechta mashg'ulotdan iborat?",
+      "c": "Jami 10 soat, besh mashg'ulot",
+      "w": [
+        "Jami 4 soat, ikki mashg'ulot",
+        "Jami 2 soat, besh mashg'ulot",
+        "Jami 25 soat, uch mashg'ulot"
+      ],
+      "x": "«non-qandolat korxonalari xodimlari uchun jami 10 soat, besh mashg'ulot»"
+    },
+    {
+      "q": "O'qitish dasturining oxirgi mashg'uloti nimaga bag'ishlanadi?",
+      "c": "So'rovnoma va takroriy tushuntirish berishga",
+      "w": [
+        "Maxsus kiyim va uni saqlash qoidalariga",
+        "Bakteriya tashuvchi kishilarning xavfiga",
+        "Qadoqlash materiallariga qo'yiladigan talablarga"
+      ],
+      "x": "«Dasturning oxirgi mashg'uloti o'zlashtirish darajasini aniqlash uchun so'rovnoma o'tkazish va o'zlashtirilmagan darslar bo'yicha takroriy tushuntirish berishga bag'ishlanadi»"
+    },
+    {
+      "q": "Oziq-ovqat tarmog'i xodimlari tibbiy ko'rikdan yilda necha marta o'tadi?",
+      "c": "Yilda 2 marta",
+      "w": [
+        "Yilda 10 marta",
+        "Yilda besh marta",
+        "Ishga kirayotganda bir marta"
+      ],
+      "x": "«oziq-ovqat tarmog'i xodimlari ko'rikdan yilda 2 marta o'tadi»"
+    },
+    {
+      "q": "Xodimlar sanitariya minimumini qancha muddatda topshiradi?",
+      "c": "Har ikki yilda",
+      "w": [
+        "Ishga kirayotganda",
+        "Zaharlanish holatida",
+        "Har kuni"
+      ],
+      "x": "«xodimlar har ikki yilda sanitariya minimumini topshiradi»"
+    },
+    {
+      "q": "Oshxona xodimlari har kuni kim tomonidan ko'rikdan o'tkaziladi?",
+      "c": "Hamshira tomonidan",
+      "w": [
+        "Bozor ma'muriyati tomonidan",
+        "Sanitariya vrachi tomonidan",
+        "Tibbiyot punkti tomonidan"
+      ],
+      "x": "«Oshxona xodimlari har kuni hamshira tomonidan ko'rikdan o'tkaziladi»"
+    },
+    {
+      "q": "Zaharlanish holatida infeksiya manbai bo'lgan shaxslar nima qilinadi?",
+      "c": "Zudlik bilan ishdan chetlatiladi",
+      "w": [
+        "Sanitariya daftarchasiga yoziladi",
+        "Takroriy tushuntirish beriladi",
+        "Maxsus kiyim bilan ta'minlanadi"
+      ],
+      "x": "«zaharlanish holatida infeksiya manbai bo'lgan shaxslar zudlik bilan ishdan chetlatiladi yoki oziq-ovqatga aloqasi bo'lmagan ishlarga o'tkaziladi»"
+    },
+    {
+      "q": "Sanitariya kiyimlari qanday saqlanadi?",
+      "c": "Ochiq holda ilgichlarda saqlanadi",
+      "w": [
+        "Uy kiyimi bilan birga saqlanadi",
+        "Shaxsiy buyumlar bilan birga saqlanadi",
+        "Ish joyida to'g'nog'ich bilan saqlanadi"
+      ],
+      "x": "«Sanitariya kiyimlari ochiq holda saqlanadi, ular uchun maishiy xonalarda ilgichlar yoki ochiq shkaflar va poyabzal qo'ygichlar jihozlanadi»"
+    },
+    {
+      "q": "Oziq-ovqat bo'limi xodimlariga ish vaqtida nima taqiqlanadi?",
+      "c": "Uzuk va sirg'a taqish, ovqatlanish va chekish",
+      "w": [
+        "Qo'llarni sovunlab yuvish va tirnoqlarni olish",
+        "Sochlarni yig'ish va toza xalat kiyish",
+        "Shkafda shaxsiy buyumlarni qoldirish"
+      ],
+      "x": "«ish vaqtida uzuk va sirg'a taqish, maxsus kiyimni to'g'nog'ich bilan qistirish, ish joyida ovqatlanish va chekish taqiqlanadi»"
+    },
+    {
+      "q": "Bozorda sanitariya nazorati natijalari qanday rasmiylashtiriladi?",
+      "c": "Kamida ikki nusxada tuziladigan dalolatnoma",
+      "w": [
+        "Ambulator tibbiy kartaga yozilgan ma'lumot",
+        "Jurnalga yoziladigan kasallik varaqasi",
+        "Tibbiy daftarcha shaklidagi ma'lumot"
+      ],
+      "x": "«Nazorat natijalari kamida ikki nusxada tuziladigan dalolatnoma bilan rasmiylashtiriladi»"
+    }
+  ],
+  "135": [
+    {
+      "q": "Ovqatdan zaharlanish holatida gumon qilinayotgan mahsulotni aniqlashning asosiy yo'li nima?",
+      "c": "Zaharlanganlardan so'rab chiqish",
+      "w": [
+        "Bemorlarni shifoxonaga yotqizish",
+        "Namunalarni sanitariya-kimyoviy tekshiruvga yuborish",
+        "Qabul bo'limi jurnalini o'rganish"
+      ],
+      "x": "«gumon qilinayotgan mahsulotni aniqlashning asosiy yo'li zaharlanganlardan so'rab chiqish hisoblanadi»"
+    },
+    {
+      "q": "Zaharlanganlardan so'rov natijasida nimalar aniqlanadi?",
+      "c": "Zaharlanishga sabab bo'lgan mahsulot, yashirin davr va klinik belgilar",
+      "w": [
+        "Mahsulotni tayyorlagan xodimlarning tibbiy ko'rik natijalari",
+        "Shifoxona vrachining laboratoriya tekshiruvi natijalari",
+        "Tana harorati va bemor ahvolining og'irligi"
+      ],
+      "x": "«So'rov natijasida zaharlanishga sabab bo'lgan mahsulot, kasallikning yashirin davri va klinik belgilari aniqlanadi»"
+    },
+    {
+      "q": "Zaharlanganlardan kasallik belgilari paydo bo'lgunga qadar oxirgi necha kun mobaynida iste'mol qilingan ovqatlar so'raladi?",
+      "c": "Oxirgi 2 kun",
+      "w": [
+        "Oxirgi 3 kun",
+        "Oxirgi 5 kun",
+        "Oxirgi 6 kun"
+      ],
+      "x": "«kasallik belgilari paydo bo'lgunga qadar oxirgi 2 kun mobaynida qanday ovqatlar iste'mol qilinganligi»"
+    },
+    {
+      "q": "Salmonellalarda kasallikning yashirin davri qancha davom etadi?",
+      "c": "6–24 soat",
+      "w": [
+        "3–5 kun",
+        "4–18 soat",
+        "2 soatdan bir necha kungacha"
+      ],
+      "x": "«salmonellalarda 6–24 soat, shigellada 3–5 kun, stafilokokkda 4–18 soat, botulizm tayoqchalarida 2 soatdan bir necha kungacha kuzatiladi»"
+    },
+    {
+      "q": "Stafilokokkli toksikozda yashirin davr qancha?",
+      "c": "1–6 soat",
+      "w": [
+        "2 soatdan 10 kungacha",
+        "12–36 soat",
+        "4–6 soatdan 24 soatgacha"
+      ],
+      "x": "«Stafilokokkli toksikozda yashirin davr 1–6 soat»"
+    },
+    {
+      "q": "Gumon qilinayotgan mahsulotni aniqlash jadvalida so'rov natijalari qanday belgilanadi?",
+      "c": "(+) yoki (−) belgilari",
+      "w": [
+        "Gradusda yozilgan ko'rsatkichlar",
+        "Familiya, ism va sharif yozuvlari",
+        "Kuchli va ifodalangan darajalar"
+      ],
+      "x": "«so'rov natijalari (+) yoki (−) belgilari bilan belgilanadi»"
+    },
+    {
+      "q": "Klinik belgilarni tahlil qilish jadvalida bemorning ahvoli qanday darajalarda yoziladi?",
+      "c": "Og'ir, o'rta og'irlikda, yengil",
+      "w": [
+        "Kuchli, ifodalangan, o'rtacha, belgi yo'q",
+        "Subfebril, me'yorda, past",
+        "Qisqa, to'satdan, pasayuvchi"
+      ],
+      "x": "«bemorning ahvoli (og'ir, o'rta og'irlikda, yengil)»"
+    },
+    {
+      "q": "Xarakterli belgilar jadvalida belgilarning ifodalanish darajasi qanday ko'rsatiladi?",
+      "c": "+++ kuchli, ++ ifodalangan, + o'rtacha, − belgi yo'q",
+      "w": [
+        "++ kuchli, +++ ifodalangan, + o'rtacha, − belgi yo'q",
+        "+ kuchli, ++ ifodalangan, +++ o'rtacha, − belgi yo'q",
+        "− kuchli, ++ ifodalangan, + o'rtacha, +++ belgi yo'q"
+      ],
+      "x": "«(+++ kuchli, ++ ifodalangan, + o'rtacha, − belgi yo'q)»"
+    },
+    {
+      "q": "Toksikoinfeksiyalar uchun qaysi belgi xos hisoblanadi?",
+      "c": "Mahsulotni iste'mol qilganlarning barchasi kasallanishi",
+      "w": [
+        "Kasallik mahsulot tarqatilmagan hududda kuzatilishi",
+        "Mahsulot olib tashlangach kasallanishning sekin pasayishi",
+        "Qorin dam bo'lishi bilan boshlanishi"
+      ],
+      "x": "«shu mahsulotni iste'mol qilganlarning barchasi kasallanishi»"
+    },
+    {
+      "q": "Qaysi zaharlanishlar mikrobsiz zaharlanishlarga kiradi?",
+      "c": "Zaharli o'simlik va hayvon to'qimalari, kimyoviy qo'shimchalar",
+      "w": [
+        "Stafilokokkli, botulinli zaharlanishlar va mikotoksinlar",
+        "B. cereus bilan stafilokokk qo'shilmalari qo'zg'atadigan",
+        "Proteus, sitobakter va klebsiella qo'zg'atadigan"
+      ],
+      "x": "«mikrobsiz zaharlanishlar (zaharli o'simlik va hayvon to'qimalari, ma'lum sharoitda zaharli bo'ladigan mahsulotlar, kimyoviy qo'shimchalar — og'ir metall tuzlari)»"
+    }
+  ]
+}
