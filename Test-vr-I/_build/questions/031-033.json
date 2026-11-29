@@ -1,0 +1,318 @@
+{
+ "031": [
+  {
+   "q": "Doimiy shovqin deb qanday shovqinga aytiladi?",
+   "c": "8 soatlik smenada 5 dBA dan ortiq o'zgarmaydigan shovqin",
+   "w": [
+    "8 soatlik smenada 15 dBA dan ortiq o'zgaradigan shovqin",
+    "8 soatlik smenada 80 dBA dan ortiq o'zgarmaydigan shovqin",
+    "Smena davomida impulsli yoki tonal bo'lgan shovqin"
+   ],
+   "x": "«Doimiy shovqin 8 soatlik smenada 5 dBA dan ortiq o'zgarmaydigan shovqindir»"
+  },
+  {
+   "q": "Qancha dB dan yuqori shovqinda ishlovchilar davriy tibbiy ko'rikdan o'tkaziladi?",
+   "c": "80 dB dan yuqori shovqinda",
+   "w": [
+    "5 dB dan yuqori shovqinda",
+    "110 dB dan yuqori shovqinda",
+    "15 dB dan yuqori shovqinda"
+   ],
+   "x": "«80 dB dan yuqori shovqinda ishlovchilar davriy tibbiy ko'rikdan o'tkaziladi»"
+  },
+  {
+   "q": "Ish zonasi pol yoki maydondan qanday balandlikkacha bo'lgan fazodir?",
+   "c": "Pol yoki maydondan 2 m balandlikkacha",
+   "w": [
+    "Pol yoki maydondan 5 m balandlikkacha",
+    "Pol yoki maydondan 10 m balandlikkacha",
+    "Pol yoki maydondan 1 m balandlikkacha"
+   ],
+   "x": "«Ish zonasi pol yoki maydondan 2 m balandlikkacha bo'lgan fazodir»"
+  },
+  {
+   "q": "Ish zonasi havosida REK qaysi ish davomiyligi uchun belgilangan?",
+   "c": "Har kuni 8 soat va haftasiga 40 soatdan oshmagan ish",
+   "w": [
+    "Har kuni 12 soat va haftasiga 60 soatdan oshmagan ish",
+    "Har kuni 6 soat va haftasiga 30 soatdan oshmagan ish",
+    "Har kuni 4 soat va haftasiga 20 soatdan oshmagan ish"
+   ],
+   "x": "«U har kuni 8 soat va haftasiga 40 soatdan oshmagan ish davomida butun mehnat stajida kasallikni yoki zamonaviy usullar bilan aniqlanadigan o'zgarishni»"
+  },
+  {
+   "q": "Fibrogen aerozollarda eng yuqori bir martalik konsentratsiya ta'siri smenada qancha daqiqadan oshmaydi?",
+   "c": "30 daqiqadan oshmaydi",
+   "w": [
+    "15 daqiqadan oshmaydi",
+    "5 daqiqadan oshmaydi",
+    "60 daqiqadan oshmaydi"
+   ],
+   "x": "«Eng yuqori bir martalik konsentratsiya ta'siri smenada 15 daqiqadan, fibrogen aerozollarda 30 daqiqadan oshmaydi»"
+  },
+  {
+   "q": "Produtsent-mikroorganizmlar REK qiymatiga qarab qaysi xavflilik sinfiga kiritiladi?",
+   "c": "3 yoki 4 xavflilik sinfiga",
+   "w": [
+    "1 yoki 2 xavflilik sinfiga",
+    "2 yoki 3 xavflilik sinfiga",
+    "1 yoki 4 xavflilik sinfiga"
+   ],
+   "x": "«REK qiymatiga qarab ular 3 yoki 4 xavflilik sinfiga kiritiladi»"
+  },
+  {
+   "q": "Qo'rg'oshin bilan ishlovchilarda gipertoniya tufayli bitta bemorlik varaqasining o'rtacha davomiyligi qancha bo'lgan?",
+   "c": "O'rtacha davomiyligi 17,3 kun",
+   "w": [
+    "O'rtacha davomiyligi 11,6 kun",
+    "O'rtacha davomiyligi 7,3 kun",
+    "O'rtacha davomiyligi 1,73 kun"
+   ],
+   "x": "«Qo'rg'oshin bilan ishlovchilarda gipertoniya kasalligi tufayli bitta bemorlik varaqasining o'rtacha davomiyligi 17,3 kun»"
+  },
+  {
+   "q": "Silikozni qaysi omil chaqiradi?",
+   "c": "Kremniy dioksidli chang",
+   "w": [
+    "Benzol bug'lari",
+    "Umumiy tebranish",
+    "Qo'rg'oshin changi"
+   ],
+   "x": "«Kremniy dioksidli chang silikozni, benzol bug'lari qon tarkibi o'zgarishi bilan og'ir zaharlanishni, umumiy tebranish vibratsion kasallikning miya shaklini chaqiradi»"
+  },
+  {
+   "q": "D2 guruhga qaysi xodimlar kiradi?",
+   "c": "Kasb kasalliklari rivojlanish xavfi yuqori xodimlar",
+   "w": [
+    "Ta'sir belgilari yo'q xodimlar",
+    "Kasb kasalliklari aniqlangan bemorlar",
+    "Ixtisoslashgan klinikaga yuborilgan xodimlar"
+   ],
+   "x": "«D1 ta'sir belgilari yo'q, D2 kasb kasalliklari rivojlanish xavfi yuqori, D3 kasb kasalliklari aniqlangan bemorlar»"
+  },
+  {
+   "q": "Qaysi moddalar yo'ldosh to'sig'idan o'tib, homilani zararlaydi?",
+   "c": "Yog' va aromatik qatorning nitro- va amino hosilalari",
+   "w": [
+    "Ionlashtirmaydigan elektromagnit maydon va nurlanishlar",
+    "Antibiotiklar, vitaminlar va gormonlar",
+    "Produtsent-mikroorganizmlar va bakterial preparatlar"
+   ],
+   "x": "«Yog' va aromatik qatorning nitro- va amino hosilalari yo'ldosh to'sig'idan o'tib, homilani zararlaydi»"
+  }
+ ],
+ "032": [
+  {
+   "q": "Tana yuzasining 50 foizi va undan ko'pi nurlanganda issiqlik nurlanishi shiddati qanchadan oshmasligi kerak?",
+   "c": "Shiddat 35 Vt/m2 dan oshmasligi kerak",
+   "w": [
+    "Shiddat 70 Vt/m2 dan oshmasligi kerak",
+    "Shiddat 100 Vt/m2 dan oshmasligi kerak",
+    "Shiddat 140 Vt/m2 dan oshmasligi kerak"
+   ],
+   "x": "«Issiqlik nurlanishi shiddati tana yuzasining 50 foizi va undan ko'pi nurlanganda 35 Vt/m2 dan»"
+  },
+  {
+   "q": "Tana harorati har bir gradusga ko'tarilganda yurak urishi qanchaga ortadi?",
+   "c": "Daqiqasiga taxminan 10 taga ortadi",
+   "w": [
+    "Daqiqasiga taxminan 2 taga ortadi",
+    "Daqiqasiga taxminan 50 taga ortadi",
+    "Daqiqasiga taxminan 100 taga ortadi"
+   ],
+   "x": "«tana harorati har bir gradusga ko'tarilganda yurak urishi daqiqasiga taxminan 10 taga ortadi»"
+  },
+  {
+   "q": "Isituvchi mikroiqlimda terlash bir smenada qancha litrga yetadi?",
+   "c": "Bir smenada 5-6 litrga yetadi",
+   "w": [
+    "Bir smenada 1-2 litrga yetadi",
+    "Bir smenada 12 litrga yetadi",
+    "Bir smenada 20 litrga yetadi"
+   ],
+   "x": "«Terlash bir smenada 5-6 litrga, og'ir mehnatda 12 litrgacha yetadi»"
+  },
+  {
+   "q": "Harorat har bir gradusga pasayganda modda almashinuvi qanchaga o'zgaradi?",
+   "c": "Taxminan 10 foizga ortadi",
+   "w": [
+    "Taxminan 20 foizga ortadi",
+    "Taxminan 10 foizga kamayadi",
+    "Taxminan 50 foizga ortadi"
+   ],
+   "x": "«Harorat har bir gradusga pasayganda modda almashinuvi taxminan 10 foizga ortadi»"
+  },
+  {
+   "q": "Doimiy ish joylarida shovqinning ruxsat etilgan ekvivalent darajasi qancha?",
+   "c": "Ekvivalent daraja 80 dB(A)",
+   "w": [
+    "Ekvivalent daraja 60 dB(A)",
+    "Ekvivalent daraja 50 dB(A)",
+    "Ekvivalent daraja 110 dB(A)"
+   ],
+   "x": "«doimiy ish joylarida shovqinning ruxsat etilgan ekvivalent darajasi 80 dB(A)»"
+  },
+  {
+   "q": "Mahalliy tebranishda chegaraviy qiymat qancha?",
+   "c": "Mahalliy tebranishda 2,0 m/s2 (126 dB)",
+   "w": [
+    "Mahalliy tebranishda 0,56 m/s2 (115 dB)",
+    "Mahalliy tebranishda 20 m/s2 (126 dB)",
+    "Mahalliy tebranishda 2,0 m/s2 (80 dB)"
+   ],
+   "x": "«Chegaraviy qiymat mahalliy tebranishda 2,0 m/s2 (126 dB)»"
+  },
+  {
+   "q": "Vibratsiya kasalligida qaysi chastota eng xavfli hisoblanadi?",
+   "c": "Eng xavfli chastota 125-250 Gs",
+   "w": [
+    "Eng xavfli chastota 2-16 Gs",
+    "Eng xavfli chastota 20 kGs dan yuqori",
+    "Eng xavfli chastota 31,5-100 kGs"
+   ],
+   "x": "«Eng xavfli chastota 125-250 Gs hisoblanadi»"
+  },
+  {
+   "q": "Ultratovush chastotasi qancha?",
+   "c": "20 kGs dan yuqori",
+   "w": [
+    "20 Gs dan past",
+    "20 Gs dan yuqori",
+    "20 kGs dan past"
+   ],
+   "x": "«Infratovush chastotasi 20 Gs dan past, ultratovush chastotasi 20 kGs dan yuqori tovush to'lqinlaridir»"
+  },
+  {
+   "q": "Silikoz qancha yillik ish stajidan keyin rivojlanadi?",
+   "c": "3-10 yillik ish stajidan keyin",
+   "w": [
+    "3-11 yillik ish stajidan keyin",
+    "8-10 yillik ish stajidan keyin",
+    "15 yillik ish stajidan keyin"
+   ],
+   "x": "«Silikoz 3-10 yillik, asbestoz 3-11 yillik ish stajidan keyin rivojlanadi»"
+  },
+  {
+   "q": "100 dB va undan yuqori shovqinda ko'rik va audiometriya qanchalik tez-tez o'tkaziladi?",
+   "c": "Yiliga bir marta",
+   "w": [
+    "Ikki yilda bir marta",
+    "Uch yilda bir marta",
+    "Yarim yilda bir marta"
+   ],
+   "x": "«100 dB va undan yuqori bo'lsa yiliga bir marta ko'rik va audiometriya o'tkaziladi»"
+  }
+ ],
+ "033": [
+  {
+   "q": "3-sinf modda xavfliligi bo'yicha qanday?",
+   "c": "3-sinf xavfli",
+   "w": [
+    "3-sinf o'ta xavfli",
+    "3-sinf yuqori xavfli",
+    "3-sinf o'rtacha xavfli"
+   ],
+   "x": "«1-sinf o'ta xavfli, 2-sinf yuqori xavfli, 3-sinf xavfli, 4-sinf o'rtacha xavfli»"
+  },
+  {
+   "q": "Moddalar ro'yxatida K belgisi nimani bildiradi?",
+   "c": "Kanserogenni",
+   "w": [
+    "Allergenni",
+    "Fibrogen aerozolni",
+    "O'tkir yo'nalishli moddani"
+   ],
+   "x": "«O belgisi o'tkir yo'nalishli, A allergen, K kanserogen, F fibrogen aerozolni bildiradi»"
+  },
+  {
+   "q": "Qo'rg'oshin bilan zaharlanish qanday ataladi?",
+   "c": "Saturnizm",
+   "w": [
+    "Eretizm",
+    "Gingivit",
+    "Ensefalopatiya"
+   ],
+   "x": "«Zaharlanish saturnizm deb ataladi»"
+  },
+  {
+   "q": "Tetraetilqo'rg'oshin bug'i uchun chegaraviy konsentratsiya qancha?",
+   "c": "Tetraetilqo'rg'oshin bug'i uchun 0,005 mg/m3",
+   "w": [
+    "Tetraetilqo'rg'oshin bug'i uchun 0,05 mg/m3",
+    "Tetraetilqo'rg'oshin bug'i uchun 0,01 mg/m3",
+    "Tetraetilqo'rg'oshin bug'i uchun 0,2 mg/m3"
+   ],
+   "x": "«bug'ining chegaraviy konsentratsiyasi 0,005 mg/m3»"
+  },
+  {
+   "q": "Simob bug'i havodan taxminan necha marta og'ir?",
+   "c": "Taxminan 7 marta og'ir",
+   "w": [
+    "Taxminan 15 marta og'ir",
+    "Taxminan 20 marta og'ir",
+    "Taxminan 2 marta og'ir"
+   ],
+   "x": "«bug'i havodan taxminan 7 marta og'ir va hidsiz»"
+  },
+  {
+   "q": "Surunkali simob zaharlanishida qaysi o'zgarishlar paydo bo'ladi?",
+   "c": "Simob stomatiti, ensefalopatiya va eretizm",
+   "w": [
+    "Fossi jag', jag' suyagi yemirilishi va yara",
+    "Milk hoshiyasi, retikulotsitlar va saturnizm",
+    "Burun to'sig'i yemirilishi, dermatit va ekzema"
+   ],
+   "x": "«simob stomatiti, astenovegetativ buzilishlar, ensefalopatiya, qo'l va qovoqlar titrashi hamda eretizm»"
+  },
+  {
+   "q": "Fosfor changi va bug'ini uzoq nafas olish qanday kasallik keltirib chiqaradi?",
+   "c": "Fossi jag' deb ataluvchi jag' suyagi yemirilishi",
+   "w": [
+    "Saturnizm deb ataluvchi milk hoshiyasi o'zgarishi",
+    "Eretizm deb ataluvchi qo'l va qovoqlar titrashi",
+    "Dermatit va ekzema deb ataluvchi teri yallig'lanishi"
+   ],
+   "x": "«fossi jag' deb ataluvchi og'iz bo'shlig'i yaralarining yomon bitishi va jag' suyagi yemirilishini»"
+  },
+  {
+   "q": "Xalqaro saraton tadqiqotlari agentligi olti valentli xrom birikmalarini qaysi guruhga kiritgan?",
+   "c": "Odam uchun kanserogen (1-guruh)",
+   "w": [
+    "Ehtimoliy kanserogen (2B guruh)",
+    "Fibrogen aerozol (4-sinf)",
+    "Allergen (3-sinf)"
+   ],
+   "x": "«olti valentli xrom birikmalarini odam uchun kanserogen (1-guruh) deb tan olgan»"
+  },
+  {
+   "q": "Titan va titan dioksidi changi uchun smena o'rtacha chegaraviy konsentratsiya qancha?",
+   "c": "10 mg/m3, 4-sinf fibrogen aerozol",
+   "w": [
+    "4 mg/m3, 3-sinf fibrogen aerozol",
+    "6 mg/m3, 3-sinf fibrogen aerozol",
+    "0,05 mg/m3, 1-sinf fibrogen aerozol"
+   ],
+   "x": "«Titan va titan dioksidi changi uchun smena o'rtacha chegaraviy konsentratsiya 10 mg/m3 bo'lib, ular 4-sinf fibrogen aerozollar hisoblanadi»"
+  },
+  {
+   "q": "Ftor bilan ishlovchilarda 5 yillik stajdan keyin uzun naysimon suyaklar rentgenografiyasi qanchalik tez-tez takrorlanadi?",
+   "c": "3 yilda bir marta",
+   "w": [
+    "Yiliga bir marta",
+    "5 yilda bir marta",
+    "Oyda bir marta"
+   ],
+   "x": "«5 yillik stajdan keyin u 3 yilda bir marta takrorlanadi»"
+  },
+  {
+   "q": "Havo tarkibi 1-sinf moddalar bo'yicha qanchalik tez-tez nazorat qilinadi?",
+   "c": "Kamida 10 kunda bir marta",
+   "w": [
+    "Oyda bir marta nazorat qilinadi",
+    "Chorakda bir marta nazorat qilinadi",
+    "Yiliga bir marta nazorat qilinadi"
+   ],
+   "x": "«Havo tarkibi 1-sinf moddalar bo'yicha kamida 10 kunda, 2-sinf bo'yicha oyda, 3 va 4-sinf bo'yicha chorakda bir marta nazorat qilinadi»"
+  }
+ ]
+}

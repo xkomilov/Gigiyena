@@ -1,0 +1,328 @@
+{
+ "034": [
+  {
+   "q": "Og'iz va teri orqali o'rtacha o'limga olib keluvchi doza qanday belgilanadi?",
+   "c": "LD50",
+   "w": [
+    "LC50",
+    "Lim ac",
+    "Lim ch"
+   ],
+   "x": "«og'iz va teri orqali o'rtacha o'limga olib keluvchi doza LD50»"
+  },
+  {
+   "q": "Surunkali bo'sag'a qancha vaqt davomida ta'sir ettirib aniqlanadi?",
+   "c": "4 oy davomida kuniga 4 soatdan",
+   "w": [
+    "1 oy davomida kuniga 8 soatdan",
+    "4 oy davomida kuniga 8 soatdan",
+    "8 oy davomida kuniga 4 soatdan"
+   ],
+   "x": "«Surunkali bo'sag'a 4 oy davomida kuniga 4 soatdan ta'sir ettirib aniqlanadi»"
+  },
+  {
+   "q": "Ammiak xavflilik sinfi bo'yicha qaysi sinfga kiradi?",
+   "c": "4-sinfga (o'rtacha xavfli)",
+   "w": [
+    "1-sinfga (o'ta xavfli)",
+    "2-sinfga (yuqori xavfli)",
+    "3-sinfga (xavfli)"
+   ],
+   "x": "«4-sinf o'rtacha xavfli. Sinf eng cheklovchi ko'rsatkich bo'yicha aniqlanadi. Simob bug'i va qo'rg'oshin 1-sinfga, sulfat kislota 2-sinfga, ammiak 4-sinfga kiradi»"
+  },
+  {
+   "q": "1-sinf moddalar uchun chegaraviy konsentratsiya qancha?",
+   "c": "Chegaraviy konsentratsiya 0,1 mg/m3 dan kam",
+   "w": [
+    "Chegaraviy konsentratsiya 0,1-1,0 mg/m3",
+    "Chegaraviy konsentratsiya 1,1-10 mg/m3",
+    "Chegaraviy konsentratsiya 10 mg/m3 dan ko'p"
+   ],
+   "x": "«Chegaraviy konsentratsiya 1-sinfda 0,1 mg/m3 dan kam, 2-sinfda 0,1-1,0, 3-sinfda 1,1-10, 4-sinfda 10 mg/m3 dan ko'p»"
+  },
+  {
+   "q": "Me'daga yuborilganda o'rtacha o'limga olib keluvchi doza 2-sinfda qancha?",
+   "c": "15-150 mg/kg",
+   "w": [
+    "151-5000 mg/kg",
+    "5000 mg/kg dan ko'p",
+    "15 mg/kg dan kam"
+   ],
+   "x": "«Me'daga yuborilganda o'rtacha o'limga olib keluvchi doza 1-sinfda 15 mg/kg dan kam, 2-sinfda 15-150, 3-sinfda 151-5000, 4-sinfda 5000 mg/kg dan ko'p»"
+  },
+  {
+   "q": "Xalqaro saraton tadqiqotlari agentligi qaysi moddalarni odam uchun kanserogen (1-guruh) deb tan olgan?",
+   "c": "Mishyak, kadmiy, asbest va kristalli kremniy changi",
+   "w": [
+    "Ammiak, sulfat kislota, simob bug'i va qo'rg'oshin",
+    "Aldrin, dieldrin, DDT, geptaxlor va dioksinlar",
+    "Allergen, qo'zg'atuvchi va fibrogen aerozollar"
+   ],
+   "x": "«mishyak, kadmiy va olti valentli xrom birikmalarini, shuningdek asbest va kristalli kremniy changini odam uchun kanserogen (1-guruh) deb tan olgan»"
+  },
+  {
+   "q": "Alveolalar yuzasi taxminan qancha?",
+   "c": "Alveolalar yuzasi taxminan 100 m2",
+   "w": [
+    "Alveolalar yuzasi taxminan 10 m2",
+    "Alveolalar yuzasi taxminan 1000 m2",
+    "Alveolalar yuzasi taxminan 5000 m2"
+   ],
+   "x": "«alveolalar yuzasi taxminan 100 m2»"
+  },
+  {
+   "q": "Stokgolm konvensiyasi nechta turg'un organik ifloslantiruvchini nazarda tutadi?",
+   "c": "O'n ikkita turg'un organik ifloslantiruvchini",
+   "w": [
+    "Beshta turg'un organik ifloslantiruvchini",
+    "Yigirmata turg'un organik ifloslantiruvchini",
+    "Yetmishta turg'un organik ifloslantiruvchini"
+   ],
+   "x": "«Stokgolm konvensiyasi o'n ikkita turg'un organik ifloslantiruvchini»"
+  },
+  {
+   "q": "Stokgolm konvensiyasi qaysi moddalarni yo'q qilish yoki cheklashni nazarda tutadi?",
+   "c": "Aldrin, dieldrin, DDT, geptaxlor va dioksinlarni",
+   "w": [
+    "Ammiak, sulfat kislota va simob bug'ini",
+    "Mishyak, kadmiy va xrom birikmalarini",
+    "Asbest va kristalli kremniy changini"
+   ],
+   "x": "«jumladan aldrin, dieldrin, DDT, geptaxlor va dioksinlarni global miqyosda yo'q qilish yoki cheklashni nazarda tutadi»"
+  },
+  {
+   "q": "Pestitsidlarning II guruhi qanday nomlanadi?",
+   "c": "II guruh zaharli",
+   "w": [
+    "II guruh o'ta zaharli",
+    "II guruh o'rtacha zaharli",
+    "II guruh kam zaharli"
+   ],
+   "x": "«I o'ta zaharli, II zaharli, III o'rtacha zaharli, IV kam zaharli»"
+  }
+ ],
+ "035": [
+  {
+   "q": "Ish joyi havosida produtsent-mikroorganizmlar miqdori qanchadan oshmasligi lozim?",
+   "c": "50 000 kl/m3 dan oshmasligi lozim",
+   "w": [
+    "5000 kl/m3 dan oshmasligi lozim",
+    "3000 kl/m3 dan oshmasligi lozim",
+    "77 kl/m3 dan oshmasligi lozim"
+   ],
+   "x": "«va 50 000 kl/m3 dan oshmasligi lozim»"
+  },
+  {
+   "q": "Qaysi produtsentlar 3-xavflilik sinfiga kiritiladi?",
+   "c": "Konsentratsiyasi 5000 kl/m3 va undan kam bo'lgan produtsentlar",
+   "w": [
+    "Konsentratsiyasi 5000 kl/m3 dan yuqori bo'lgan produtsentlar",
+    "Konsentratsiyasi 3000 kl/m3 dan yuqori bo'lgan produtsentlar",
+    "Konsentratsiyasi 50 000 kl/m3 va undan kam bo'lgan produtsentlar"
+   ],
+   "x": "«Ruxsat etilgan konsentratsiyasi 5000 kl/m3 va undan kam bo'lgan produtsentlar 3-xavflilik sinfiga»"
+  },
+  {
+   "q": "Streptomyces griseus (streptomitsin) uchun ruxsat etilgan daraja qancha?",
+   "c": "Daraja 5000 kl/m3",
+   "w": [
+    "Daraja 3000 kl/m3",
+    "Daraja 50 000 kl/m3",
+    "Daraja 77 kl/m3"
+   ],
+   "x": "«Streptomyces griseus (streptomitsin) hamda Penicillium chrysogenum (penitsillin) uchun 5000 kl/m3»"
+  },
+  {
+   "q": "1 kg antibiotik olish uchun qancha kultural suyuqlik qayta ishlanadi?",
+   "c": "Taxminan 600 litr",
+   "w": [
+    "Taxminan 60 litr",
+    "Taxminan 6 litr",
+    "Taxminan 100 000 litr"
+   ],
+   "x": "«1 kg antibiotik olish uchun taxminan 600 litr kultural suyuqlik qayta ishlanadi»"
+  },
+  {
+   "q": "Fermentatsiya hajmi qancha litrgacha yetadigan fermenterlarda o'tadi?",
+   "c": "100 000 litrgacha",
+   "w": [
+    "10 000 litrgacha",
+    "600 litrgacha",
+    "50 000 litrgacha"
+   ],
+   "x": "«Fermentatsiya hajmi 100 000 litrgacha yetadigan fermenterlarda o'tadi»"
+  },
+  {
+   "q": "Allergik holat ish tugagandan keyin qancha vaqtgacha davom etishi mumkin?",
+   "c": "2-5 yilgacha",
+   "w": [
+    "10-12 yilgacha",
+    "20-25 yilgacha",
+    "40-50 yilgacha"
+   ],
+   "x": "«Allergik holat ish tugagandan keyin ham 2-5 yilgacha davom etishi mumkin»"
+  },
+  {
+   "q": "Allergik kasalliklarga qaysilar kiradi?",
+   "c": "Allergik alveolit, rinit, bronxit, toshmalar va allergik astma",
+   "w": [
+    "Aspergillez, penitsillinoz, mukoroz va trixofitiya",
+    "Gripp, piodermiya, yiringli otit va gepatit",
+    "Kandidoz, mikozlar, disbakterioz va revmatizm"
+   ],
+   "x": "«Allergik kasalliklarga allergik alveolit, rinit, bronxit, toshmalar va allergik astma kiradi»"
+  },
+  {
+   "q": "Aldegid va ketonlarning galogen hosilalari bilan ishlaganda tekshiruv qanchalik tez-tez o'tkaziladi?",
+   "c": "Ikki yilda bir marta",
+   "w": [
+    "Yiliga bir marta",
+    "Olti oyda bir marta",
+    "Uch yilda bir marta"
+   ],
+   "x": "«Aldegid va ketonlarning galogen hosilalari bilan ishlaganda muddat ikki yilda bir marta»"
+  },
+  {
+   "q": "Gormonlar ishlab chiqarishda ko'rik muddati qancha?",
+   "c": "Olti oyda bir marta",
+   "w": [
+    "Yiliga bir marta",
+    "Ikki yilda bir marta",
+    "Uch oyda bir marta"
+   ],
+   "x": "«gormonlar ishlab chiqarishda esa olti oyda bir marta bo'ladi»"
+  },
+  {
+   "q": "Xonalar va jihozlarni zararsizlantirishda nimalarni ishlatish taqiqlanadi?",
+   "c": "Fenol hamda formalin",
+   "w": [
+    "Spirtlar hamda kislotalar",
+    "Antibiotiklar hamda vitaminlar",
+    "Aldegidlar hamda ketonlar"
+   ],
+   "x": "«Xonalar va ishlab chiqarish jihozlarini zararsizlantirishda fenol hamda formalin ishlatish taqiqlanadi»"
+  },
+  {
+   "q": "Fermenter va skrubber ventilyatorlari shovqini ayrim chastotalarda ruxsat etilgan darajadan qancha yuqori bo'lgan?",
+   "c": "9-14 dB yuqori",
+   "w": [
+    "1-5 dB yuqori",
+    "40-50 dB yuqori",
+    "80 dB yuqori"
+   ],
+   "x": "«shovqini ayrim chastotalarda ruxsat etilgan darajadan 9-14 dB yuqori bo'lgan»"
+  }
+ ],
+ "036": [
+  {
+   "q": "Havo harorati qancha bo'lganda konveksiya yo'li bilan issiqlik berish birinchi bo'lib buziladi?",
+   "c": "35 daraja Selsiydan oshganda",
+   "w": [
+    "15 daraja Selsiydan oshganda",
+    "25 daraja Selsiydan oshganda",
+    "45 daraja Selsiydan oshganda"
+   ],
+   "x": "«Havo harorati 35 daraja Selsiydan oshganda konveksiya yo'li bilan issiqlik berish birinchi bo'lib buziladi»"
+  },
+  {
+   "q": "Yuqori harorat bilan birga nisbiy namlik qanchadan oshganda ter bug'lanmaydi?",
+   "c": "90 foizdan oshganda",
+   "w": [
+    "50 foizdan oshganda",
+    "20 foizdan oshganda",
+    "30 foizdan oshganda"
+   ],
+   "x": "«nisbiy namlik 90 foizdan oshganda ter bug'lanmaydi, teri sovimaydi va organizm qizib ketadi»"
+  },
+  {
+   "q": "Nisbiy namlik qanchadan past bo'lganda shilliq qavat qurib yoriladi?",
+   "c": "20 foizdan past bo'lganda",
+   "w": [
+    "40 foizdan past bo'lganda",
+    "60 foizdan past bo'lganda",
+    "90 foizdan past bo'lganda"
+   ],
+   "x": "«nisbiy namlik 20 foizdan past bo'lganda burun, halqum va og'iz shilliq qavati qurib yoriladi»"
+  },
+  {
+   "q": "Qanday tezlikdagi shamol nafas ritmini buzadi?",
+   "c": "20 m/s dan tezroq shamol",
+   "w": [
+    "5 m/s dan tezroq shamol",
+    "2 m/s dan tezroq shamol",
+    "1 m/s dan tezroq shamol"
+   ],
+   "x": "«20 m/s dan tezroq shamol nafas ritmini buzadi»"
+  },
+  {
+   "q": "Dengiz sathida atmosfera bosimi qancha?",
+   "c": "1000-1013 gPa",
+   "w": [
+    "26-40 gPa",
+    "750-760 gPa",
+    "5000 gPa"
+   ],
+   "x": "«Dengiz sathida atmosfera bosimi 1000-1013 gPa ni tashkil etadi»"
+  },
+  {
+   "q": "Dengiz sathida 1 m3 havo qancha massaga ega?",
+   "c": "Dengiz sathida 1 m3 havo 1293 g keladi",
+   "w": [
+    "Dengiz sathida 1 m3 havo 64 g keladi",
+    "Dengiz sathida 1 m3 havo 1000 g keladi",
+    "Dengiz sathida 1 m3 havo 760 g keladi"
+   ],
+   "x": "«dengiz sathida 1 m3 havo 1293 g, 20 km balandlikda atigi 64 g keladi»"
+  },
+  {
+   "q": "Kessonda 40 m chuqurlikda bosim qanchaga yetadi?",
+   "c": "Bosim 5000 gPa ga yetadi",
+   "w": [
+    "Bosim 1000 gPa ga yetadi",
+    "Bosim 1050 gPa ga yetadi",
+    "Bosim 210 gPa ga yetadi"
+   ],
+   "x": "«40 m chuqurlikda u 5000 gPa ga»"
+  },
+  {
+   "q": "Sovuq davrda og'ir III toifadagi ishda optimal harorat qancha?",
+   "c": "16-18 daraja",
+   "w": [
+    "22-24 daraja",
+    "21-23 daraja",
+    "25-27 daraja"
+   ],
+   "x": "«sovuq davrda yengil Ia toifadagi ishda optimal harorat 22-24 daraja, og'ir III toifada 16-18 daraja»"
+  },
+  {
+   "q": "Issiq davrda og'ir III toifadagi ishda optimal harorat qancha?",
+   "c": "21-23 daraja",
+   "w": [
+    "25-27 daraja",
+    "31-33 daraja",
+    "16-18 daraja"
+   ],
+   "x": "«Issiq davrda optimal harorat Ia toifada 25-27, III toifada 21-23 daraja»"
+  },
+  {
+   "q": "Optimal mikroiqlimda ish zonasini o'rab turgan sirtlar harorati havo haroratining optimal qiymatidan necha darajadan ko'p chetga chiqmasligi kerak?",
+   "c": "2 darajadan ko'p",
+   "w": [
+    "5 darajadan ko'p",
+    "3 darajadan ko'p",
+    "6 darajadan ko'p"
+   ],
+   "x": "«sirti harorati havo haroratining optimal qiymatidan 2 darajadan ko'p chetga chiqmasligi kerak»"
+  },
+  {
+   "q": "Konditsionerlangan xona va tashqi havo harorati farqi qanchadan oshmasligi kerak?",
+   "c": "11 darajadan oshmasligi kerak",
+   "w": [
+    "3 darajadan oshmasligi kerak",
+    "4 darajadan oshmasligi kerak",
+    "6 darajadan oshmasligi kerak"
+   ],
+   "x": "«Konditsionerlangan xona va tashqi havo harorati farqi 11 darajadan oshmasligi kerak»"
+  }
+ ]
+}
