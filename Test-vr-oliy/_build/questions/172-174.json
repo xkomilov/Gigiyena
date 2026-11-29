@@ -1,0 +1,308 @@
+{
+ "172": [
+  {
+   "q": "Mehnat ta'limi ustaxonalarida har bir ish o'rni uchun maydon qancha?",
+   "c": "Ish o'rni uchun 6,0 m²",
+   "w": [
+    "Ish o'rni uchun 0,8 m²",
+    "Ish o'rni uchun 1,5 m²",
+    "Ish o'rni uchun 4 m²"
+   ],
+   "x": "«Umumta'lim maktablarida mehnat ta'limi ustaxonalari har bir ish o'rni uchun 6,0 m² maydonga ega bo'lishi kerak»"
+  },
+  {
+   "q": "Duradgorlik stollari qanday joylashtiriladi?",
+   "c": "Derazaga 45° burchak ostida, yorug'lik chap tomondan tushadigan qilib",
+   "w": [
+    "Derazaga 90° burchak ostida, yorug'lik o'ng tomondan tushadigan qilib",
+    "Devor bo'ylab yagona qatorda",
+    "Yorug'lik o'tkazuvchi devorga parallel"
+   ],
+   "x": "«derazaga 45° burchak ostida yoki yorug'lik o'tkazuvchi devorga perpendikulyar 3 qator qilib, yorug'lik chap tomondan tushadigan qilib o'rnatiladi»"
+  },
+  {
+   "q": "Bir o'rinli chilangarlik stollari qatorlari orasi kamida qancha?",
+   "c": "Kamida 1,0 m",
+   "w": [
+    "Kamida 0,8 m",
+    "Kamida 1,5 m",
+    "Kamida 0,9 m"
+   ],
+   "x": "«bir o'rinli stollar qatorlari orasi kamida 1,0 m»"
+  },
+  {
+   "q": "Chilangarlik stollari balandligi qancha?",
+   "c": "Chilangarlik stollari balandligi 0,65–0,70 m",
+   "w": [
+    "Chilangarlik stollari balandligi 0,8–1 m",
+    "Chilangarlik stollari balandligi 0,9 m",
+    "Chilangarlik stollari balandligi 1,5 m"
+   ],
+   "x": "«chilangarlik stollari balandligi 0,65–0,70 m himoya to'rlari bilan jihozlanadi»"
+  },
+  {
+   "q": "Uy ro'zg'ori xonasida ovqat tayyorlashga o'rgatish uchun qanday yuvish rakovinasi o'rnatiladi?",
+   "c": "Issiq va sovuq suvga ulangan ikki bo'limli",
+   "w": [
+    "Faqat sovuq suvga ulangan bir bo'limli",
+    "Issiq suvga ulangan uch bo'limli",
+    "Qo'l yuvgich ko'rinishidagi"
+   ],
+   "x": "«issiq va sovuq suvga ulangan ikki bo'limli yuvish rakovinasi»"
+  },
+  {
+   "q": "Sanitariya normalariga ko'ra ustaxonalarda havo harorati qancha?",
+   "c": "Ustaxonalarda havo harorati 17–20 °C",
+   "w": [
+    "Ustaxonalarda havo harorati 14–16 °C",
+    "Ustaxonalarda havo harorati 16–17 °C",
+    "Ustaxonalarda havo harorati 22–25 °C"
+   ],
+   "x": "«Sanitariya normalariga ko'ra ustaxonalarda havo harorati 17–20 °C»"
+  },
+  {
+   "q": "Qishloq xo'jaligi ishlari kunning qaysi qismida o'tkaziladi?",
+   "c": "Kunning birinchi yarmida",
+   "w": [
+    "Kunning ikkinchi yarmida",
+    "Tushlikdan keyin",
+    "Qishloq xo'jaligi inventari bo'yicha"
+   ],
+   "x": "«Qishloq xo'jaligi ishlari (amaliyoti) kunning birinchi yarmida o'tkaziladi»"
+  },
+  {
+   "q": "Qishloq xo'jaligi ishlarida har 45 daqiqa ishdan keyin qancha dam olish tanaffusi tashkil etiladi?",
+   "c": "15 daqiqalik tanaffus",
+   "w": [
+    "10 daqiqalik tanaffus",
+    "30 daqiqalik tanaffus",
+    "5 daqiqalik tanaffus"
+   ],
+   "x": "«har 45 daqiqa ishdan keyin 15 daqiqalik tartibga solingan dam olish tanaffuslari»"
+  },
+  {
+   "q": "O'smirlar uchun zararsiz mehnat sharoitlari zaharli moddalar konsentratsiyasi joiz chegaradan qancha past bo'lganda ta'minlanadi?",
+   "c": "Taxminan 3–4 marta past",
+   "w": [
+    "Taxminan 10 marta past",
+    "Taxminan 2 marta past",
+    "Taxminan 15 marta past"
+   ],
+   "x": "«zaharli moddalar konsentratsiyasi joiz chegaradan sezilarli past (taxminan 3–4 marta) bo'lgandagina»"
+  },
+  {
+   "q": "Ijtimoiy foydali mehnat va amaliyotga to'liq hajmda qaysi bolalar jalb etiladi?",
+   "c": "Sog'lom bolalar",
+   "w": [
+    "Maxsus guruh bolalari",
+    "Tayyorlov guruhi bolalari",
+    "Salomatligida og'ishlari bor bolalar"
+   ],
+   "x": "«Ijtimoiy foydali mehnat va amaliyotga to'liq hajmda faqat sog'lom bolalar jalb etiladi»"
+  }
+ ],
+ "173": [
+  {
+   "q": "Kasbiy yaroqlilik nima?",
+   "c": "Funksional imkoniyatlarning kasb talablariga mosligi",
+   "w": [
+    "Kasbni tanlashdagi cheklanishlar va ularning sabablari",
+    "Kasbiy tanlovning rasmiy hujjati va ro'yxati",
+    "Mehnat unumdorligining yuqori darajasi va barqarorligi"
+   ],
+   "x": "«Kasbiy yaroqlilik — organizm funksional imkoniyatlarining kasb talablariga eng to'liq mos kelishi»"
+  },
+  {
+   "q": "Zamonaviy tasavvurlarga ko'ra kasbiy yaroqlilik qanday?",
+   "c": "Kasbni egallash jarayonida shakllanadi",
+   "w": [
+    "Tug'ma bo'lib, kasbni egallashga bog'liq emas",
+    "Kasbiy faoliyat davrida yo'qoladi",
+    "Maktabgacha yoshda funksional aniqlanadi"
+   ],
+   "x": "«kasbiy yaroqlilik tug'ma emas, o'qish va kasbni egallash jarayonida shakllanadi»"
+  },
+  {
+   "q": "8–10-sinf o'quvchilarining taxminan necha foizi kasbni erkin tanlashda cheklangan?",
+   "c": "80 foizi",
+   "w": [
+    "10 foizi",
+    "30 foizi",
+    "50 foizi"
+   ],
+   "x": "«8–10-sinf o'quvchilarining taxminan 80 foizi kasbni erkin tanlashda cheklangan»"
+  },
+  {
+   "q": "Kasb tanlashdagi cheklanishning eng ko'p uchraydigan sababi nima?",
+   "c": "Ko'rish analizatori holatidagi og'ishlar",
+   "w": [
+    "Tayanch-harakat apparati kasalliklari",
+    "Asab tizimi kasalliklari",
+    "Eshitish buzilishlari"
+   ],
+   "x": "«eng ko'p uchraydigan sabablari — ko'rish analizatori holatidagi og'ishlar»"
+  },
+  {
+   "q": "Kasbiy ahamiyatli funksiyalar nechta sohaga bo'linadi?",
+   "c": "6 sohaga",
+   "w": [
+    "3 sohaga",
+    "4 sohaga",
+    "10 sohaga"
+   ],
+   "x": "«Kasbiy ahamiyatli funksiyalar va sifatlar 6 sohaga bo'linadi»"
+  },
+  {
+   "q": "Birinchi guruh kasblarda kasbiy ahamiyatli funksiyalar soni qancha?",
+   "c": "Funksiyalar soni 10 va undan ortiq",
+   "w": [
+    "Funksiyalar soni 5–9",
+    "Funksiyalar soni 4 va undan kam",
+    "Funksiyalar soni 3 va undan kam"
+   ],
+   "x": "«Birinchi guruh — kasbiy ahamiyatli funksiyalar soni 10 va undan ortiq kasblar»"
+  },
+  {
+   "q": "Ikkinchi guruh kasblarda kasbiy ahamiyatli funksiyalar soni qancha?",
+   "c": "Funksiyalar soni 5–9",
+   "w": [
+    "Funksiyalar soni 10 va undan ortiq",
+    "Funksiyalar soni 4 va undan kam",
+    "Funksiyalar soni 3 va undan kam"
+   ],
+   "x": "«Ikkinchi guruh — funksiyalar soni 5–9 bo'lgan kasblar»"
+  },
+  {
+   "q": "Ko'mir kombayni mashinisti qaysi guruh kasbiga kiradi?",
+   "c": "Birinchi guruh kasbiga",
+   "w": [
+    "Ikkinchi guruh kasbiga",
+    "Uchinchi guruh kasbiga",
+    "Zamonaviy ommaviy kasblarga"
+   ],
+   "x": "«Birinchi guruh — kasbiy ahamiyatli funksiyalar soni 10 va undan ortiq kasblar (ko'mir kombayni mashinisti, buldozer mashinisti, quduqlarni yer osti ta'mirlash operatori)»"
+  },
+  {
+   "q": "Kasbiy ahamiyatli funksiyalari past o'quvchilar bilan nima o'tkaziladi?",
+   "c": "Maxsus asboblar, trenajyorlar va imitatorlar bilan funksiyalar mashqi",
+   "w": [
+    "Kasbiy ahamiyatli funksiyalarni trenajyorsiz tekshirish",
+    "Maxsus asboblar yordamida kasbiy maslahat o'tkazish",
+    "Funksiyalar mashqi o'rniga tibbiy ko'rik"
+   ],
+   "x": "«ular bilan maxsus asboblar, trenajyorlar, imitatorlar yordamida funksiyalar mashqi o'tkaziladi»"
+  },
+  {
+   "q": "Qizlar o'g'il bolalardan nimasi bilan farq qiladi?",
+   "c": "Diqqat konsentratsiyasi va ma'noli xotirasi",
+   "w": [
+    "Katta jismoniy ish qobiliyati va ruhiy sifatlari",
+    "Mushak kuchi, chidamliligi va koordinatsiyasi",
+    "Kasbiy ahamiyatli funksiyalar soni va harakati"
+   ],
+   "x": "«qizlar o'z tengdosh o'g'il bolalardan diqqat konsentratsiyasi va ma'noli xotirasi bilan»"
+  }
+ ],
+ "174": [
+  {
+   "q": "Optimal harakat rejimi nimani qondirishi kerak?",
+   "c": "Harakatga tabiiy biologik ehtiyojni",
+   "w": [
+    "Gipokineziyani rivojlantirishni",
+    "Erta sport ixtisoslashuvini",
+    "Funksional imkoniyatlarning pasayishini"
+   ],
+   "x": "«Optimal harakat rejimi bolaning harakatga tabiiy biologik ehtiyojini (kinezofiliya) qondirishi kerak»"
+  },
+  {
+   "q": "Harakat yetishmovchiligi (gipokineziya) nimaga olib keladi?",
+   "c": "Astenik sindrom va funksional imkoniyatlar pasayishiga",
+   "w": [
+    "Simpatik-adrenal tizim tugashiga",
+    "Oqsil tanqisligi va immunitet pasayishiga",
+    "Kislorod yetishmovchiligiga chidamlilik oshishiga"
+   ],
+   "x": "«astenik sindrom rivojlanishi, funksional imkoniyatlarning pasayishi, tayanch-harakat apparati va vegetativ funksiyalar faoliyati buzilishigacha olib keladi»"
+  },
+  {
+   "q": "Ortiqcha harakat faolligi (giperkineziya) nima bilan bog'liq?",
+   "c": "Erta sport ixtisoslashuviga",
+   "w": [
+    "Maktabda o'qishni boshlashga",
+    "Qishda faollik pasayishiga",
+    "Jismoniy tarbiya darsiga"
+   ],
+   "x": "«giperkineziya) ancha kam uchraydi va erta sport ixtisoslashuvi bilan bog'liq»"
+  },
+  {
+   "q": "Maktabda o'qishni boshlash bilan harakat faolligi necha foizgacha kamayadi?",
+   "c": "50 foizgacha",
+   "w": [
+    "10 foizgacha",
+    "20 foizgacha",
+    "80 foizgacha"
+   ],
+   "x": "«maktabda o'qishni boshlash bilan u ayniqsa keskin (50 foizgacha) kamayadi»"
+  },
+  {
+   "q": "Haftasiga kamida nechta jismoniy tarbiya darsi o'tkaziladi?",
+   "c": "Kamida 3 ta",
+   "w": [
+    "Kamida 1 ta",
+    "Kamida 2 ta",
+    "Kamida 5 ta"
+   ],
+   "x": "«haftasiga kamida 3 ta jismoniy tarbiya darsi o'tkaziladi»"
+  },
+  {
+   "q": "Jismoniy tarbiya darslarining motor zichligi kamida qancha?",
+   "c": "Kamida 70 foiz",
+   "w": [
+    "Kamida 30 foiz",
+    "Kamida 50 foiz",
+    "Kamida 100 foiz"
+   ],
+   "x": "«Jismoniy tarbiya darslarining motor zichligi kamida 70 foiz»"
+  },
+  {
+   "q": "Qo'shaloq jismoniy tarbiya darslariga qaysi hollarda yo'l qo'yiladi?",
+   "c": "Chang'i va suzishda",
+   "w": [
+    "Sport o'yinida",
+    "Chiniqtirishda",
+    "Harakatli o'yinlarda"
+   ],
+   "x": "«Qo'shaloq jismoniy tarbiya darslariga yo'l qo'yilmaydi (chang'i va suzishdan tashqari)»"
+  },
+  {
+   "q": "Jismoniy tarbiya darsining asosiy qismi qancha davom etadi?",
+   "c": "25–30 daqiqa",
+   "w": [
+    "5–10 daqiqa",
+    "3–5 daqiqa",
+    "45 daqiqa"
+   ],
+   "x": "«asosiy (25–30 daqiqa)»"
+  },
+  {
+   "q": "Sog'lom o'quvchilarga asosiy qismda o'rtacha yurak urish tezligi qancha bo'lgan yuklama beriladi?",
+   "c": "Daqiqasiga 160–180",
+   "w": [
+    "Daqiqasiga 60–70",
+    "Daqiqasiga 100",
+    "Daqiqasiga 80–100"
+   ],
+   "x": "«asosiy qismda o'rtacha yurak urish tezligi daqiqasiga 160–180 bo'lgan yuklama beriladi»"
+  },
+  {
+   "q": "Pediatr o'quvchilarni qaysi tibbiy guruhlarga taqsimlaydi?",
+   "c": "Asosiy, tayyorlov va maxsus guruhlarga",
+   "w": [
+    "Sog'lom va kasal guruhlarga",
+    "Asosiy va yengil guruhlarga",
+    "Tayyorlov va yengil guruhlarga"
+   ],
+   "x": "«o'quvchilarni tibbiy ko'riklar natijasiga ko'ra asosiy, tayyorlov va maxsus tibbiy guruhlarga taqsimlaydi»"
+  }
+ ]
+}
