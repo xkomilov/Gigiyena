@@ -1,0 +1,512 @@
+{
+  "031": [
+    {
+      "q": "Toy laboratoriyada tekshirilganda majburiy modelli muhit nima?",
+      "c": "Distillangan suv",
+      "w": [
+        "Xlorid kislota",
+        "Havoli modelli muhit",
+        "Suvli ajratma"
+      ],
+      "x": "«Majburiy modelli muhit — distillangan suv.»"
+    },
+    {
+      "q": "Agar o'yinchoq nazorat qilinadigan ko'rsatkichlardan birortasiga mos kelmasa, u qanday deb topiladi?",
+      "c": "Nomuvofiq deb topiladi",
+      "w": [
+        "Xavfsiz deb topiladi",
+        "Tipik namuna deb topiladi",
+        "Yosh guruhiga mos deb topiladi"
+      ],
+      "x": "«o'yinchoq nazorat qilinadigan ko'rsatkichlardan birortasiga mos kelmasa, u nomuvofiq deb topiladi va keyingi tadqiqotlar to'xtatiladi»"
+    },
+    {
+      "q": "Organoleptik ko'rsatkichlar nimalardan iborat?",
+      "c": "Hid va ta'mdan iborat",
+      "w": [
+        "Hid va ovoz darajasidan iborat",
+        "Ta'm va tebranish darajasidan iborat",
+        "Hid va toksiklik indeksidan iborat"
+      ],
+      "x": "«Organoleptik ko'rsatkichlar hid va ta'mdan iborat.»"
+    },
+    {
+      "q": "Bir yoshgacha bolalar o'yinchoqlarida hid intensivligi necha balldan oshmasligi kerak?",
+      "c": "1 balldan oshmasligi kerak",
+      "w": [
+        "2 balldan oshmasligi kerak",
+        "3 balldan oshmasligi kerak",
+        "60 balldan oshmasligi kerak"
+      ],
+      "x": "«bir yoshgacha bolalar o'yinchoqlarida 1 balldan, bir yoshdan katta bolalar uchun 2 balldan oshmasligi»"
+    },
+    {
+      "q": "O'yinchoqlarda elektrostatik maydon kuchlanganligi qancha qiymatdan oshmasligi kerak?",
+      "c": "15 kV/m dan oshmasligi",
+      "w": [
+        "0,5 kV/m dan oshmasligi",
+        "100 Vt/m² dan oshmasligi",
+        "370 Bk/kg dan oshmasligi"
+      ],
+      "x": "«elektrostatik maydon 15 kV/m dan, 50 Gts elektr maydon 0,5 kV/m dan, infraqizil oqim 100 Vt/m² dan, radionuklidlar 370 Bk/kg dan oshmasligi kerak»"
+    },
+    {
+      "q": "Uch yoshgacha bolalar uchun o'yinchoqning ekvivalent tovush darajasi qancha dBA dan oshmasligi kerak?",
+      "c": "60 dBA dan oshmasligi",
+      "w": [
+        "65 dBA dan oshmasligi",
+        "70 dBA dan oshmasligi",
+        "75 dBA dan oshmasligi"
+      ],
+      "x": "«ekvivalent daraja uch yoshgacha bolalar uchun 60 dBA, 3–6 yoshdagilar uchun 65 dBA, 6 yoshdan kattalar uchun 70 dBA dan»"
+    },
+    {
+      "q": "Toksiklik indeksi suvli muhitda qanday oraliqda bo'lishi shart?",
+      "c": "70–120 foiz oralig'ida",
+      "w": [
+        "80–120 foiz oralig'ida",
+        "60–120 foiz oralig'ida",
+        "90–120 foiz oralig'ida"
+      ],
+      "x": "«Toksiklik indeksi suvli muhitda 70–120 foiz, havoli muhitda 80–120 foiz oralig'ida bo'lishi shart»"
+    },
+    {
+      "q": "Mikrobiologik tahlil uchun namuna qanday usulda olinadi?",
+      "c": "Aseptik usulda",
+      "w": [
+        "Autoklavda yoki issiq havoda",
+        "Gorelka alangasida kuydiriladigan usulda",
+        "Yorliqlanib va muhrlanadigan usulda"
+      ],
+      "x": "«Mikrobiologik tahlil uchun namuna aseptik usulda, sterillangan asbob va idishda olinadi»"
+    },
+    {
+      "q": "Xlorid kislota modelli muhitiga o'tadigan moddalardan o'yinchoq materialining 1 kg dagi qo'rg'oshin miqdori qancha bo'lishi kerak?",
+      "c": "Qo'rg'oshin 90 mg dan oshmasligi",
+      "w": [
+        "Qo'rg'oshin 75 mg dan oshmasligi",
+        "Qo'rg'oshin 60 mg dan oshmasligi",
+        "Qo'rg'oshin 25 mg dan oshmasligi"
+      ],
+      "x": "«o'yinchoq materialining 1 kg dan qo'rg'oshin 90 mg, bariy 1000 mg, kadmiy 75 mg, simob va xrom 60 mg, margimush 25 mg dan oshmasligi kerak»"
+    },
+    {
+      "q": "Qaysi o'yinchoqlar uchun migratsiya havoli modelli muhitda aniqlanadi?",
+      "c": "Yog'och va yumshoq to'ldirilgan o'yinchoqlar",
+      "w": [
+        "Barmoq bilan surtiladigan massa",
+        "Bir yoshgacha to'ldirgichli o'yinchoqlar",
+        "Og'iz bo'shlig'iga tegadigan o'yinchoqlar"
+      ],
+      "x": "«Yog'och va yumshoq to'ldirilgan o'yinchoqlar (3 yoshdan katta bolalar uchun), qo'g'irchoq kiyimlari va yirik o'yinchoqlar uchun migratsiya havoli modelli muhitda aniqlanadi»"
+    }
+  ],
+  "032": [
+    {
+      "q": "Uch yoshgacha bolalar uchun ovozli o'yinchoqning ekvivalent tovush darajasi qanday bo'lishi kerak?",
+      "c": "60 dBA",
+      "w": [
+        "65 dBA",
+        "70 dBA",
+        "80 dBA"
+      ],
+      "x": "«uch yoshgacha bolalar uchun 60 dBA dan, 3–6 yoshdagi bolalar uchun 65 dBA dan, 6 yoshdan katta bolalar uchun 70 dBA dan oshmasligi kerak»"
+    },
+    {
+      "q": "Ochiq havoda o'ynaladigan o'yinchoqlarning ekvivalent tovush darajasi qancha dBA dan oshmasligi lozim?",
+      "c": "75 dBA dan oshmasligi",
+      "w": [
+        "85 dBA dan oshmasligi",
+        "90 dBA dan oshmasligi",
+        "70 dBA dan oshmasligi"
+      ],
+      "x": "«Ochiq havoda o'ynaladigan o'yinchoqlarning ekvivalent tovush darajasi (impuls tovush chiqaradiganlardan tashqari) 75 dBA dan oshmasligi lozim»"
+    },
+    {
+      "q": "Impuls tovush chiqaradigan o'yinchoqlar uchun maksimal tovush darajasi qancha bo'lishi lozim?",
+      "c": "90 dBA gacha",
+      "w": [
+        "85 dBA gacha",
+        "80 dBA gacha",
+        "70 dBA gacha"
+      ],
+      "x": "«impuls tovush chiqaradigan o'yinchoqlar uchun esa 90 dBA dan oshmasligi lozim»"
+    },
+    {
+      "q": "Quloq qaysi chastotali tovushni eng yaxshi eshitadi va u standart ton qabul qilingan?",
+      "c": "1000 Gts chastotali tovushni",
+      "w": [
+        "500 Gts chastotali tovushni",
+        "4000 Gts chastotali tovushni",
+        "16 Gts chastotali tovushni"
+      ],
+      "x": "«Quloq 1000 Gts chastotali tovushni eng yaxshi eshitadi, shuning uchun bu tovush standart ton qabul qilingan»"
+    },
+    {
+      "q": "Tovush kuchi 100 marta oshganda quloq qabul qiladigan balandlik necha marta ortadi?",
+      "c": "2 marta",
+      "w": [
+        "3 marta",
+        "10 marta",
+        "29 marta"
+      ],
+      "x": "«Tovush kuchi 100 marta oshganda quloq qabul qiladigan balandlik 2 marta ortadi»"
+    },
+    {
+      "q": "Shovqin jadalligini baholash shkalasi eshitish bo'sag'asidan og'riq bo'sag'asigacha necha dB ga bo'lingan?",
+      "c": "140 dB ga bo'lingan",
+      "w": [
+        "63 dB ga bo'lingan",
+        "90 dB ga bo'lingan",
+        "100 dB ga bo'lingan"
+      ],
+      "x": "«shkala eshitish bo'sag'asidan og'riq bo'sag'asigacha 140 dB ga bo'lingan»"
+    },
+    {
+      "q": "Spektr tavsifiga ko'ra shovqin qanday turlarga bo'linadi?",
+      "c": "Keng yo'lli va tonli tor yo'lli",
+      "w": [
+        "Doimiy va doimiy bo'lmagan",
+        "Ekvivalent va maksimal",
+        "Oddiy va maxsus"
+      ],
+      "x": "«Spektr tavsifiga ko'ra shovqin keng yo'lli (bir oktavadan keng uzluksiz spektrli) va tonli tor yo'lli (spektrida diskret tonlar bor) turlarga bo'linadi.»"
+    },
+    {
+      "q": "Doimiy bo'lmagan shovqin qanday turlarga bo'linadi?",
+      "c": "Tebranuvchi, uzilib turuvchi va impulsli",
+      "w": [
+        "Keng yo'lli, tonli tor yo'lli va doimiy",
+        "Oddiy, maxsus va tovush analizatorli",
+        "Doimiy, ekvivalent va maksimal shovqin"
+      ],
+      "x": "«doimiy bo'lmagan shovqin tebranuvchi, uzilib turuvchi va impulsli bo'ladi»"
+    },
+    {
+      "q": "Doimiy bo'lmagan shovqinning ekvivalent darajasini o'lchash uchun qaysi asboblar qo'llanadi?",
+      "c": "Maxsus shovqin o'lchagichlar",
+      "w": [
+        "Oddiy shovqin o'lchagichlar",
+        "Tovush analizatorlari",
+        "Shovqin o'lchagich mikrofonlar"
+      ],
+      "x": "«doimiy bo'lmagan shovqinning ekvivalent darajasi uchun esa maxsus shovqin o'lchagichlar qo'llanadi»"
+    },
+    {
+      "q": "Ekvivalent shovqin darajasi 90 dBA bo'lganda 10 yillik ta'sirdan keyin eshitish yo'qolishi necha foizni tashkil etadi?",
+      "c": "10 foizni",
+      "w": [
+        "3 foizni",
+        "29 foizni",
+        "85 foizni"
+      ],
+      "x": "«ekvivalent shovqin darajasi 85 dBA bo'lganda 10 yillik ta'sirdan keyin eshitish yo'qolishi 3 foizni, 90 dBA da 10 foizni, 100 dBA da 29 foizni tashkil etadi»"
+    }
+  ],
+  "033": [
+    {
+      "q": "Joriy sanitariya nazorati nimadan iborat?",
+      "c": "Muassasalar ishlab turgan vaqtda sanitariya holatini muntazam tekshirish",
+      "w": [
+        "Loyihalash va qurish jarayonida me'yorlarga rioya etilishini tekshirish",
+        "Qabul qilib olish bilan yakunlanadigan nazorat tekshiruvi",
+        "Tekshiruv natijasini dalolatnomada rasmiylashtirish tartibi"
+      ],
+      "x": "«joriy sanitariya nazorati esa muassasalar ishlab turgan vaqtda ularning sanitariya holatini muntazam tekshirish orqali amalga oshiriladi»"
+    },
+    {
+      "q": "Oldindan sanitariya nazorati nima bilan yakunlanadi?",
+      "c": "Muassasalarni qabul qilib olish",
+      "w": [
+        "Dalolatnoma imzolanishi",
+        "Kamchiliklar bartaraf etilishi",
+        "Nazorat tekshiruvi o'tkazilishi"
+      ],
+      "x": "«oldindan nazorat muassasalarni loyihalash va qurish jarayonida gigiyena me'yorlariga rioya etilishini tekshirib, ularni qabul qilib olish bilan yakunlanadi»"
+    },
+    {
+      "q": "Bolalar muassasalarida o'yinchoqlar ustidan joriy nazoratni kimlar o'tkazadi?",
+      "c": "Muassasa tibbiyot xodimi va sanitariya shifokori",
+      "w": [
+        "Obyekt rahbari va mas'ul mutaxassis",
+        "Xalq maorifi muassasalari va jamoat tashkilotlari",
+        "Muassasa ma'muriyati va tarbiyachi"
+      ],
+      "x": "«Bolalar muassasalarida o'yinchoqlar ustidan joriy nazorat muassasa tibbiyot xodimi, shuningdek sanitariya shifokori tomonidan o'tkaziladi.»"
+    },
+    {
+      "q": "Joriy nazorat natijasi qayerda qayd etiladi?",
+      "c": "Tekshiruv o'tkazilganligi haqidagi dalolatnomada",
+      "w": [
+        "Mas'ul mutaxassisning xizmat guvohnomasida",
+        "Tekshiruv dasturi va savolnoma nusxasida",
+        "Muassasa tibbiyot xodimining yuvish jadvalida"
+      ],
+      "x": "«Tekshiruv natijasi sanitariya-epidemiologik tekshiruv o'tkazilganligi haqidagi dalolatnomada qayd etilib»"
+    },
+    {
+      "q": "Kichik yasli yoshidagi guruhlardagi o'yinchoqlar qanday tartibda yuviladi?",
+      "c": "Kuniga ikki mahal cho'tka bilan issiq suvda",
+      "w": [
+        "Kamida 2–3 kunda bir marta cho'tka bilan issiq suvda",
+        "Bakteritsid lampalar bilan kuniga ikki mahal",
+        "Kuniga bir mahal dazmollab issiq suvda"
+      ],
+      "x": "«Kichik yasli yoshidagi guruhlardagi o'yinchoqlar kuniga ikki mahal cho'tka bilan issiq suvda yuviladi.»"
+    },
+    {
+      "q": "Katta yoshdagi bolalar guruhlarida o'yinchoqlar qanchalik tez-tez yuviladi?",
+      "c": "Kamida 2–3 kunda bir marta",
+      "w": [
+        "Kuniga ikki mahal",
+        "Kuniga bir mahal",
+        "Kamida 30 daqiqada bir marta"
+      ],
+      "x": "«Katta yoshdagi bolalar guruhlarida o'yinchoqlar xuddi shunday tartibda, lekin kamida 2–3 kunda bir marta yuviladi»"
+    },
+    {
+      "q": "Yumshoq qo'g'irchoqlar qanday dezinfeksiya qilinadi?",
+      "c": "Bakteritsid lampalar bilan 30 daqiqa davomida",
+      "w": [
+        "Issiq sovunli suvda 3 daqiqa davomida",
+        "Dazmollab 30 daqiqa davomida",
+        "Cho'tka bilan issiq suvda 30 daqiqa davomida"
+      ],
+      "x": "«Yumshoq qo'g'irchoqlar bakteritsid lampalar bilan 30 daqiqa davomida dezinfeksiya qilinadi.»"
+    },
+    {
+      "q": "Yasli yoshidagi bolalarga rezina va selluloiddan yasalgan o'yinchoqlar berilishining sababi nima?",
+      "c": "Ularni yuvish va dezinfeksiya qilish oson",
+      "w": [
+        "O'tkir uchli va og'ir bo'ladi",
+        "Bola va hayvon shaklida bo'ladi",
+        "Jun va duxobadan yasalgan bo'ladi"
+      ],
+      "x": "«chunki ularni yuvish va dezinfeksiya qilish oson»"
+    },
+    {
+      "q": "Bolalar muassasalarida jun va duxoba o'yinchoqlar o'rniga qanday o'yinchoqlar beriladi?",
+      "c": "Rezina yoki lateksdan ishlangan o'yinchoqlar",
+      "w": [
+        "Temir va yog'ochdan ishlangan o'yinchoqlar",
+        "Nag'ma va hushtak kabi o'yinchoqlar",
+        "Yumshoq qo'g'irchoq o'yinchoqlar"
+      ],
+      "x": "«ularning o'rniga rezina yoki lateksdan ishlangan o'yinchoqlar beriladi»"
+    },
+    {
+      "q": "Joriy nazorat natijalari bo'yicha tuziladigan dalolatnomani kimlar imzolaydi?",
+      "c": "Mas'ul mutaxassis va obyekt rahbari",
+      "w": [
+        "Tarbiyachi va hamshira",
+        "Sanitariya shifokori va tarbiyachi",
+        "Muassasa tibbiyot xodimi va hamshira"
+      ],
+      "x": "«uni mas'ul mutaxassis va obyekt rahbari imzolaydi»"
+    }
+  ],
+  "034": [
+    {
+      "q": "Kiyimga qo'yiladigan asosiy gigiyenik shart nima?",
+      "c": "Organizm haroratini muvozanatda saqlay olish",
+      "w": [
+        "Quyosh nurini yutib, teriga ta'sir qilish",
+        "Faqat ochiq rangli ip va ipakdan tikilish",
+        "Hayvon terisidan issiqlikni kam o'tkazadigan bo'lish"
+      ],
+      "x": "«Havo harorati qanday bo'lishidan qat'i nazar, organizm haroratini muvozanatda saqlay olish kiyimga qo'yiladigan asosiy gigiyenik shart hisoblanadi»"
+    },
+    {
+      "q": "Tana bilan kiyim orasidagi qaysi ko'rsatkichlar organizmning tashqi muhit sharoitiga moslashishiga imkon beradi?",
+      "c": "Harorat, nisbiy namlik va havo almashinuvi",
+      "w": [
+        "Harorat, shamol va quyosh nuri",
+        "Namlik, nurlanish va elektrostatik zaryad",
+        "Havo almashinuvi, shamol va issiqlik o'tkazish"
+      ],
+      "x": "«Tana bilan kiyim orasidagi ma'lum harorat, nisbiy namlik va havo almashinuvi organizmning tashqi muhit sharoitiga moslashishiga imkon beradi»"
+    },
+    {
+      "q": "Teri orqali yo'qotiladigan issiqlikning qancha qismi nurlanishga sarflanadi?",
+      "c": "40 foizi",
+      "w": [
+        "30 foizi",
+        "10 foizi",
+        "85 foizi"
+      ],
+      "x": "«shundan taxminan 30 foizi o'tkazish (konveksiya), 40 foizi nurlanish va 10 foizi teri yuzasidan namning bug'lanishiga sarflanadi»"
+    },
+    {
+      "q": "Qaysi kiyimlar issiqlikni juda kam o'tkazadi?",
+      "c": "Hayvon terisi va parranda patlaridan tayyorlangan",
+      "w": [
+        "Ip, zig'ir va shoyi matolardan tikilgan",
+        "Jun va ip-gazlamadan tikilgan",
+        "Ochiq rangli ip va ipakdan tikilgan"
+      ],
+      "x": "«hayvon terisi va parranda patlaridan tayyorlangan kiyim issiqlikni juda kam o'tkazadi»"
+    },
+    {
+      "q": "Quyosh nurini yutish xususiyatiga ko'ra qora va jigarrang matodan tikilgan kiyimlar qachon kiyiladi?",
+      "c": "Yilning sovuq fasllarida",
+      "w": [
+        "Yilning issiq fasllarida",
+        "Bahor va kuzning shamolli kunlarida",
+        "Markaziy Osiyoda yozda"
+      ],
+      "x": "«qora va jigarrang matodan tikilgan kiyimlar yilning sovuq fasllarida kiyiladi»"
+    },
+    {
+      "q": "Markaziy Osiyo sharoitida nima uchun asosan ochiq rangli kiyimlar kiyiladi?",
+      "c": "Oq rang quyosh nurlarini qaytaradi",
+      "w": [
+        "Ochiq rangli kiyim namlikni shimmaydi",
+        "Quyosh nurini yutish xususiyati kuchli",
+        "Issiqlikni juda kam o'tkazadi"
+      ],
+      "x": "«Oq rang quyosh nurlarini qaytaradi, shuning uchun Markaziy Osiyo sharoitida asosan ochiq rangli ip va ipakdan tikilgan kiyimlar kiyiladi»"
+    },
+    {
+      "q": "Kiyim qaysi gigiyenik talabga javob berishi kerak?",
+      "c": "Elektrostatik zaryadlardan xoli bo'lishi",
+      "w": [
+        "Badanga yopishib turishi",
+        "Terni shimmaydigan va sekin quriydigan bo'lishi",
+        "Quyosh nurini yutib, teriga ta'sir qilishi"
+      ],
+      "x": "«elektrostatik zaryadlardan xoli bo'lishi»"
+    },
+    {
+      "q": "Tor libos organizmda nimaga olib keladi?",
+      "c": "Organizmda qon aylanishi buziladi",
+      "w": [
+        "Teri bezovta qilinib kasalliklar paydo bo'ladi",
+        "Tana harorati bir me'yorda tutiladi",
+        "Odam erkin harakat qila oladi"
+      ],
+      "x": "«Tor libosda odam erkin harakat qila olmaydi, organizmda qon aylanishi buziladi»"
+    },
+    {
+      "q": "Gardishi keng shlyapa nimadan himoya qiladi?",
+      "c": "Bo'yinni va hatto yelkani quyosh nuridan himoya qiladi",
+      "w": [
+        "Boshni va ko'zni qor-yomg'irdan himoya qiladi",
+        "Havoni kam o'tkazib, issiqni ko'proq saqlaydi",
+        "Bo'yinni shamoldan va qor-yomg'irdan asraydi"
+      ],
+      "x": "«Gardishi keng shlyapa bo'yinni va hatto yelkani quyosh nuridan himoya qiladi»"
+    },
+    {
+      "q": "Ich kiyimni qanday tartibda almashtirib turish kerak?",
+      "c": "Haftada bir marta",
+      "w": [
+        "Har 7–10 kunda",
+        "Kamida 6 kunda bir marta",
+        "10 kunda bir marta"
+      ],
+      "x": "«Ich kiyimni haftada bir marta almashtirib turish kerak»"
+    }
+  ],
+  "035": [
+    {
+      "q": "Bolalar kiyimiga qo'yiladigan talablar nima uchun qattiqroq?",
+      "c": "Bolalar organizmi kattalarga nisbatan chidamsiz",
+      "w": [
+        "Bolalar terisi kattalarnikidan kamroq sathga ega",
+        "Bolalar organizmi issiqlikni kam ajratadi",
+        "Bolalar kiyimi tabiiy tolalardan tayyorlanadi"
+      ],
+      "x": "«Bolalar organizmi tashqi muhit sharoitiga (yuqori va past haroratga, yuqori namlikka, havo almashinuvi tezligiga) kattalarga nisbatan chidamsiz»"
+    },
+    {
+      "q": "Go'daklar kiyimining 3-qavatida zararli moddalar qaysi muhitlarda aniqlanadi?",
+      "c": "Suv va havo muhitlarida",
+      "w": [
+        "Suv muhitida",
+        "Havo muhitida",
+        "Sintetik smola va appret muhitida"
+      ],
+      "x": "«go'daklar kiyimining 3-qavatida suv va havo muhitlarida aniqlanadi»"
+    },
+    {
+      "q": "Bolalar kiyim-kechaklarining toksiklik indeksi suv muhitida sinovdan o'tkazilganda qancha bo'lishi kerak?",
+      "c": "70 dan 120 foizgacha",
+      "w": [
+        "80 dan 120 foizgacha",
+        "50 dan 120 foizgacha",
+        "70 dan 80 foizgacha"
+      ],
+      "x": "«toksiklik indeksi suv muhitida sinovdan o'tkazilganda 70 dan 120 foizgacha»"
+    },
+    {
+      "q": "Go'daklar kiyimining choklari qayerda joylashishi zarur?",
+      "c": "Tashqi tomonda",
+      "w": [
+        "Ichki tomonda",
+        "Bola terisiga tegib turadigan tomonda",
+        "Havo almashinuvini ta'minlaydigan burmalarda"
+      ],
+      "x": "«Go'daklar kiyimining choklari tashqi tomonda joylashishi zarur.»"
+    },
+    {
+      "q": "Maktab kiyimi uchun jun matoga sintetik tola qancha aralashtirilishi mumkin?",
+      "c": "10 foizgacha",
+      "w": [
+        "50 foizgacha",
+        "15 foizgacha",
+        "70 foizgacha"
+      ],
+      "x": "«Maktab kiyimini 10 foizgacha sintetik tola aralashtirilgan jun matodan»"
+    },
+    {
+      "q": "Yosh bolalar uchun ikki qavat ich kiyim sifatida nima tavsiya qilinadi?",
+      "c": "Ip gazlamadan ko'ylak va bumazeydan kamzulcha",
+      "w": [
+        "Polotnodan ko'ylak va modapolamdan kamzulcha",
+        "Batistdan ko'ylak va bog'ichli kamzulcha",
+        "Sintetik ko'ylak va lavsandan kamzulcha"
+      ],
+      "x": "«ip gazlamadan tikilgan ko'ylak va paxmoq yoki bumazeydan tikilgan kamzulcha»"
+    },
+    {
+      "q": "3 yoshdan kichik bolalarga qanday matolardan kiyim tikish mutlaqo mumkin emas?",
+      "c": "Sun'iy tolali matolardan",
+      "w": [
+        "Paxta va lavsandan tikilgan matolardan",
+        "Ip gazlamadan tikilgan matolardan",
+        "Yupqa, yumshoq gazlamalardan"
+      ],
+      "x": "«3 yoshdan kichik bolalarga sun'iy tolali matolardan kiyim tikish mutlaqo mumkin emas»"
+    },
+    {
+      "q": "Qaysi yoshdagi odamning tanasi har bir kilogrammiga eng katta sath to'g'ri keladi?",
+      "c": "Yosh bola",
+      "w": [
+        "6 yashar bola",
+        "Katta odam",
+        "Bir yashar bola"
+      ],
+      "x": "«Yosh bola tanasining har bir kilogrammi 704 sm² sathga, 6 yashar bolada 426 sm², katta odamda esa 291 sm² sathga to'g'ri keladi»"
+    },
+    {
+      "q": "Poyabzalda bosh barmoq oldida qancha bo'sh joy bo'lishi lozim?",
+      "c": "0,5–1 sm bo'sh joy",
+      "w": [
+        "5–10 mm bo'sh joy",
+        "20 mm bo'sh joy",
+        "30 mm bo'sh joy"
+      ],
+      "x": "«bosh barmoq oldida 0,5–1 sm bo'sh joy bo'lishi lozim»"
+    },
+    {
+      "q": "Poyabzal poshnasining balandligi 3–7 yoshli bolalar uchun qancha bo'lishi kerak?",
+      "c": "5–10 mm bo'lishi kerak",
+      "w": [
+        "20 mm bo'lishi kerak",
+        "30 mm bo'lishi kerak",
+        "Kamida 40 mm bo'lishi kerak"
+      ],
+      "x": "«Poyabzal poshnasining balandligi 3–7 yoshli bolalar uchun 5–10 mm, 8–10 yoshlilar uchun 20 mm, 13–17 yoshli o'g'il bolalar uchun 30 mm, shu yoshdagi qizlar uchun kamida 40 mm bo'lishi kerak»"
+    }
+  ]
+}

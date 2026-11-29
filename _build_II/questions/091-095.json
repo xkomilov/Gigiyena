@@ -1,0 +1,512 @@
+{
+  "091": [
+    {
+      "q": "Turar joyning sanitariya tekshiruvi jadvali qanday maqsadda to'ldiriladi?",
+      "c": "xonadon yoki binoning sanitariya holatini bir tizimda yozib borish va me'yoriy ko'rsatkichlar bilan solishtirish maqsadida",
+      "w": [
+        "yashovchilar soni va tekshiruv sanasini belgilash maqsadida xonadonlar tarkibini yozib borish",
+        "hududning obodonlashtirilgani va ko'kalamzorlashtirilishini me'yoriy ko'rsatkichlar bilan solishtirish maqsadida",
+        "ichimlik suvi sifati va gamma-nurlanishni o'lchash natijalarini dalolatnomaga ko'chirish maqsadida"
+      ],
+      "x": "«Turar joyning sanitariya tekshiruvi jadvali xonadon yoki binoning sanitariya holatini bir tizimda yozib borish va me'yoriy ko'rsatkichlar bilan solishtirish uchun to'ldiriladi»"
+    },
+    {
+      "q": "Kreslo-aravachada harakatlanadigan nogironligi bo'lgan shaxs uchun bir kishiga to'g'ri keladigan maydon qancha bo'lishi kerak?",
+      "c": "kamida 23 m²",
+      "w": [
+        "kamida 16 m²",
+        "kamida 12 m²",
+        "kamida 20 m²"
+      ],
+      "x": "«bir kishiga to'g'ri keladigan maydon kamida 16 m², kreslo-aravachada harakatlanadigan nogironligi bo'lgan shaxs uchun 23 m² bo'lishi kerak»"
+    },
+    {
+      "q": "Derazalar g'arb tomonga qaysi oraliqda yo'naltirilmasligi kerak?",
+      "c": "200–290° oralig'ida",
+      "w": [
+        "45° oralig'ida",
+        "26–28 °C oralig'ida",
+        "30–65 foiz oralig'ida"
+      ],
+      "x": "«Turar joy obyektlari g'arb-sharq yo'nalishida 45° burchak ostida joylashishi, derazalar g'arb tomonga 200–290° oralig'ida yo'naltirilmasligi kerak»"
+    },
+    {
+      "q": "Ikki va undan ortiq xonali kvartirada oshxonaning kamida maydoni qancha bo'lishi kerak?",
+      "c": "kamida 8 m²",
+      "w": [
+        "kamida 6 m²",
+        "kamida 4 m²",
+        "kamida 3,5 m²"
+      ],
+      "x": "«Yordamchi xonalar maydoni: oshxona kamida 6 m² (ikki va undan ortiq xonali kvartirada 8 m²), dahliz va yo'lak 4 m², birlashtirilgan hojatxona 4 m², qo'l yuvgichli hojatxona 3,5 m²»"
+    },
+    {
+      "q": "Bir tomonlama yoritiladigan xonaning chuqurligi qancha dan oshmasligi lozim?",
+      "c": "6 m dan oshmasligi",
+      "w": [
+        "8 m dan oshmasligi",
+        "4 m dan oshmasligi",
+        "15 m dan oshmasligi"
+      ],
+      "x": "«Bir tomonlama yoritiladigan xonaning chuqurligi 6 m dan oshmasligi, kengligi chuqurligining ikki baravaridan ko'p bo'lmasligi lozim»"
+    },
+    {
+      "q": "Yashash xonasida sovuq davrda harorat qancha bo'lishi kerak?",
+      "c": "harorat 20–23 °C bo'lishi kerak",
+      "w": [
+        "harorat 26–28 °C bo'lishi kerak",
+        "harorat 12 °C bo'lishi kerak",
+        "harorat 25 °C bo'lishi kerak"
+      ],
+      "x": "«Yashash xonasida sovuq davrda harorat 20–23 °C, iliq davrda 26–28 °C, oshxonada sovuq davrda 18 °C, vannada 25 °C, hojatxonada 18 °C, zinapoya maydonchasida 12 °C bo'lishi kerak»"
+    },
+    {
+      "q": "Turar xonalar va oshxonalarda sun'iy yoritilganlikning o'rtacha darajasi qancha bo'lishi kerak?",
+      "c": "kamida 100 lk",
+      "w": [
+        "kamida 50 lk",
+        "kamida 30 lk",
+        "kamida 45 lk"
+      ],
+      "x": "«sun'iy yoritilganlikning o'rtacha darajasi turar xonalar va oshxonalarda kamida 100 lk, yo'laklar, hammom va hojatxonalarda 50 lk bo'lishi kerak»"
+    },
+    {
+      "q": "Kvartiralarning yashash xonalarida kunduzi shovqinning ruxsat etilgan ekvivalent darajasi qancha?",
+      "c": "40 dBA",
+      "w": [
+        "30 dBA",
+        "55 dBA",
+        "45 dBA"
+      ],
+      "x": "«Kvartiralarning yashash xonalarida shovqinning ruxsat etilgan ekvivalent darajasi kunduzi (soat 7–23) 40 dBA, kechasi 30 dBA; maksimal daraja 55 va 45 dBA»"
+    },
+    {
+      "q": "Tabiiy yoritilganlik koeffitsienti (TYoK) qanday hisoblanadi?",
+      "c": "ichki va tashqi tabiiy yoritilganlikning foizdagi nisbati sifatida",
+      "w": [
+        "yorug'lik o'tkazuvchi tirqishlar maydonining pol maydoniga nisbati sifatida",
+        "tashqi yoritilganlikning sun'iy yoritilganlik darajasiga foizdagi nisbati sifatida",
+        "xona maydonining yashovchilar soniga foizdagi nisbati sifatida"
+      ],
+      "x": "«Tabiiy yoritilganlik koeffitsienti (TYoK) ichki va tashqi tabiiy yoritilganlikning foizdagi nisbati sifatida hisoblanadi»"
+    },
+    {
+      "q": "Yer osti suv manbalari hojatxonalardan qancha masofada joylashadi?",
+      "c": "10–20 m dan kam bo'lmagan masofada",
+      "w": [
+        "5–15 m dan kam bo'lmagan masofada",
+        "3,5 m dan kam bo'lmagan masofada",
+        "6 m dan kam bo'lmagan masofada"
+      ],
+      "x": "«yer osti suv manbalari binodan 5–15 m, hojatxonalardan 10–20 m dan kam bo'lmagan masofada joylashadi»"
+    }
+  ],
+  "092": [
+    {
+      "q": "Profilaktik dezinfeksiya obyektlarda qanday davriylikda o'tkaziladi?",
+      "c": "oyda bir marta",
+      "w": [
+        "har 3 oyda bir marta",
+        "bir yilda bir marta",
+        "har kuni bir marta"
+      ],
+      "x": "«Obyektlarda oyda bir marta o'tkazilishi, epidemik kasalliklar mavsumida davriyligi oshirilishi kerak, xodimlar dezinfeksiya haqida bir kun oldin ogohlantiriladi»"
+    },
+    {
+      "q": "Hovuz suvini zararsizlantirishda erkin qoldiq xlor miqdori qancha bo'lishi kerak?",
+      "c": "xlor 0,2–0,5 mg/l",
+      "w": [
+        "xlor 0,2–0,3 mg/l",
+        "xlor 0,1–0,2 mg/l",
+        "xlor 0,6 mg/m³"
+      ],
+      "x": "«zararsizlantirish (erkin qoldiq xlor 0,2–0,5 mg/l, pH 7,2–7,6)»"
+    },
+    {
+      "q": "Recirkulyatsiyali hovuzda har bir tashrif buyuruvchiga sutkasiga qancha yangi suv kerak?",
+      "c": "kamida 50 litr yangi suv",
+      "w": [
+        "kamida 2 litr yangi suv",
+        "kamida 4 litr yangi suv",
+        "kamida 20 litr yangi suv"
+      ],
+      "x": "«suv almashinuvi (recirkulyatsiyada har bir tashrif buyuruvchiga sutkasiga kamida 50 litr yangi suv)»"
+    },
+    {
+      "q": "Hammomning yuvinish xonasida harorat va namlik qancha bo'lishi kerak?",
+      "c": "30 °C va 85–90 foiz",
+      "w": [
+        "20 °C va 70 foiz",
+        "25 °C va 100 foiz",
+        "50 °C va 20 foiz"
+      ],
+      "x": "«harorat va namlik (yuvinish xonasida 30 °C va 85–90 foiz)»"
+    },
+    {
+      "q": "Hammom xonalari vazifasiga ko'ra qanday turlarga bo'linadi?",
+      "c": "yuvinish, aralash va epidemiyaga qarshi tozalanish turlariga",
+      "w": [
+        "yechinish, yuvinish va bug'xona hamda dush turlariga",
+        "yuvinish, dush, hovuz va yuvinish xonasi turlariga",
+        "kir yuvish, aralash va dezinfeksiya hamda sterilizatsiya turlariga"
+      ],
+      "x": "«Hammom xonalari vazifasiga ko'ra yuvinish, aralash va epidemiyaga qarshi tozalanish (propusknoy) turlariga bo'linadi»"
+    },
+    {
+      "q": "Sartaroshxonada teri butunligi buzilishi mumkin bo'lgan asboblar har bir mijozdan keyin nima qilinadi?",
+      "c": "dezinfeksiya, sterilizatsiyadan oldingi tozalash va sterilizatsiyadan o'tkazilishi kerak",
+      "w": [
+        "kunda kamida 2 marta nam yig'ishtirilib, haftada bir marta tozalanishi kerak",
+        "oyda bir marta dezinfeksiya va sterilizatsiyadan o'tkazilishi kerak",
+        "shaxsiy tibbiy kitobi va tibbiy ko'rik bo'yicha tekshirilishi kerak"
+      ],
+      "x": "«teri butunligi buzilishi mumkin bo'lgan asboblar har bir mijozdan keyin dezinfeksiya, sterilizatsiyadan oldingi tozalash va sterilizatsiyadan o'tkazilishi»"
+    },
+    {
+      "q": "Dezinfeksiya sifati qanday usulda baholanadi?",
+      "c": "ishlovdan keyin yuzalardan olingan surtmalarni laboratoriya yo'li bilan tekshirib",
+      "w": [
+        "ishlovdan keyin barcha yuzalarni nam mato bilan artib tekshirib",
+        "vositalarning olib kelinishi va sarflanishini jurnalda tekshirib",
+        "xonalarni shamollatib, xodimlarni bir kun oldin ogohlantirib"
+      ],
+      "x": "«Dezinfeksiya sifati laboratoriya yo'li bilan baholanadi: ishlovdan keyin yuzalardan surtma olinadi»"
+    },
+    {
+      "q": "Chekka hududlarda E. coli necha foizgacha aniqlansa, dezinfeksiya sifatli o'tkazilgan hisoblanadi?",
+      "c": "3 foizgacha",
+      "w": [
+        "5 foizgacha",
+        "20 foizgacha",
+        "0,5 foizgacha"
+      ],
+      "x": "«E. coli tuman (shahar) markazida 5 foizgacha, chekka hududlarda 3 foizgacha aniqlansa, dezinfeksiya sifatli o'tkazilgan hisoblanadi»"
+    },
+    {
+      "q": "Bir oy davomida obyektning hech bir xonasida hasharot topilmasa, joy qaysi toifaga kiradi?",
+      "c": "tozalangan toifaga",
+      "w": [
+        "to'liq dezinseksiya takrorlanadigan toifaga",
+        "jamoat binolari toifasiga",
+        "boshqa sanoat obyektlari toifasiga"
+      ],
+      "x": "«Bir oy davomida obyektning hech bir xonasida hasharot topilmasa, joy tozalangan toifaga kiradi, obyektlarning 20 foizidan ortig'ida aniqlansa, to'liq dezinseksiya takrorlanadi»"
+    },
+    {
+      "q": "Qorin tifi, paratif va dizenteriyada ishchi eritma konsentratsiyasi qancha bo'lishi kerak?",
+      "c": "0,5 foizli gipoxlorit natriy",
+      "w": [
+        "3 foizli gipoxlorit natriy",
+        "0,2–0,3 foizli xlorli ohak",
+        "3 foizli vodorod peroksid"
+      ],
+      "x": "«qorin tifi, paratif va dizenteriyada ishchi eritma konsentratsiyasi 0,5 foizli gipoxlorit natriy, silda 3 foizli»"
+    }
+  ],
+  "093": [
+    {
+      "q": "Mehnat gigiyenasi sohasida davlat sanitariya nazoratini qaysi bo'lim amalga oshiradi?",
+      "c": "Mehnat gigiyenasi, toksikologiya va zaharli ximikatlar gigiyenasi bo'limi",
+      "w": [
+        "Mehnat gigiyenasi va statistika ma'lumotlari bo'limi",
+        "Hududiy sanitariya-epidemiologiya kengashining tibbiy-profilaktika bo'limi",
+        "Qishloq xo'jaligi tashkilotlarining toksikologiya va gigiyena bo'limi"
+      ],
+      "x": "«Mehnat gigiyenasi sohasida davlat sanitariya nazoratini Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati boshqarmalarining Mehnat gigiyenasi, toksikologiya va zaharli ximikatlar gigiyenasi bo'limi amalga oshiradi»"
+    },
+    {
+      "q": "Bo'lim boshlig'ini kim tayinlaydi?",
+      "c": "Boshqarma boshlig'i",
+      "w": [
+        "Vazirlar Mahkamasi",
+        "Prezident farmoni",
+        "hududiy kengash"
+      ],
+      "x": "«Bo'limga Boshqarma boshlig'i tayinlaydigan bo'lim boshlig'i rahbarlik qiladi»"
+    },
+    {
+      "q": "Bo'lim boshlig'i va sanitariya vrachi lavozimiga qanday mutaxassislar tayinlanadi?",
+      "c": "oliy o'quv yurtlarining tibbiy-profilaktika fakultetini tamomlagan mutaxassislar",
+      "w": [
+        "oliy o'quv yurtlarining davolash fakultetini tamomlagan hududiy mutaxassislar",
+        "davolash-profilaktika muassasalarida ishlagan tibbiy ko'rik komissiyasi a'zolari",
+        "Boshqarma boshlig'ining sanitariya masalalari bo'yicha o'rinbosarlari"
+      ],
+      "x": "«Bo'lim boshlig'i va sanitariya vrachi lavozimiga oliy o'quv yurtlarining tibbiy-profilaktika fakultetini tamomlagan mutaxassislar tayinlanadi»"
+    },
+    {
+      "q": "Zararli va noqulay mehnat sharoitida ishlayotgan xodimlarning nima bilan muntazam ta'minlanishi nazorat qilinadi?",
+      "c": "maxsus oziq-ovqat va bepul sut",
+      "w": [
+        "tibbiy ko'rik va zararli ximikatlar hisobi",
+        "zaharli ximikatlar va o'quv-uslubiy materiallar",
+        "ish haqi va pullik xizmatlar"
+      ],
+      "x": "«zararli va noqulay mehnat sharoitida ishlayotgan xodimlarning maxsus oziq-ovqat va bepul sut bilan muntazam ta'minlanishini nazorat qiladi»"
+    },
+    {
+      "q": "Qaysi holatda bo'lim obyektlarda qonunchilikda o'rnatilgan tartibda tekshirishlar o'tkazishi mumkin?",
+      "c": "inson hayoti va salomatligi uchun jiddiy xavf yuzaga kelganda",
+      "w": [
+        "xodimlar dastlabki va davriy tibbiy ko'rikdan o'tkazilganda",
+        "statistik hisobot belgilangan muddatlarda Qo'mitaga taqdim etilganda",
+        "bo'lim ish rejalari va yo'l xaritalari ishlab chiqilganda"
+      ],
+      "x": "«Inson hayoti va salomatligi uchun jiddiy xavf tug'diruvchi yoki halokat sodir bo'lishi real xavfi yuzaga kelganda»"
+    },
+    {
+      "q": "Bo'lim mutaxassislari qaysi hujjatlarni qabul qiladi?",
+      "c": "tuman (shahar) bo'limlarining hisobot hujjatlarini",
+      "w": [
+        "tibbiy tashkilotlarning ko'rik natijalari hujjatlarini",
+        "qishloq xo'jaligi tashkilotlarining ximikat hujjatlarini",
+        "hududiy kengashning ish rejalari hujjatlarini"
+      ],
+      "x": "«Bo'lim mutaxassislari o'ziga yuklangan vazifalarning ijrosi uchun shaxsan javobgar, rahbarlar topshiriqlarini o'z vaqtida bajaradi va tuman (shahar) bo'limlarining hisobot hujjatlarini qabul qiladi»"
+    },
+    {
+      "q": "Bo'lim statistik ma'lumotlarni to'plab, tahlil qilgach, ularni kimga taqdim etadi?",
+      "c": "Qo'mitaga belgilangan muddatlarda",
+      "w": [
+        "hududiy davlat organlariga belgilangan muddatlarda",
+        "Boshqarma boshlig'iga belgilangan muddatlarda",
+        "qishloq xo'jaligi tashkilotlariga belgilangan muddatlarda"
+      ],
+      "x": "«statistik ma'lumotlarni to'playdi, umumlashtiradi va tahlil qiladi hamda belgilangan muddatlarda Qo'mitaga taqdim etadi»"
+    },
+    {
+      "q": "Rahbarlarga aniqlangan huquqbuzarliklarni bartaraf etish haqida bo'lim nimalar kiritadi?",
+      "c": "ko'rib chiqilishi majburiy bo'lgan taqdimnomalar",
+      "w": [
+        "pullik xizmatlar ko'rsatish bo'yicha takliflar",
+        "o'quv-uslubiy materiallar va yo'l xaritalari",
+        "hududiy kengashga tayyorlangan ma'lumotlar"
+      ],
+      "x": "«rahbarlarga aniqlangan huquqbuzarliklarni bartaraf etish haqida ko'rib chiqilishi majburiy bo'lgan taqdimnomalar kiritish»"
+    },
+    {
+      "q": "Mansabdor shaxslarga nisbatan bo'lim qanday huquqqa ega?",
+      "c": "qonun buzilishiga yo'l qo'ymaslik haqida yozma ogohlantirish huquqiga",
+      "w": [
+        "qonun buzilishlari uchun javobgarlikdan ozod qilish huquqiga",
+        "ularning ish rejalarini tasdiqlash va ijrosini nazorat qilish huquqiga",
+        "statistik hisobotni tasdiqlash va qabul qilish huquqiga"
+      ],
+      "x": "«mansabdor shaxslarni qonun buzilishiga yo'l qo'ymaslik haqida yozma ogohlantirish huquqiga ega»"
+    },
+    {
+      "q": "Kasb kasalliklari yuzaga kelishi va tarqalishining oldini olish uchun bo'lim qanday tadbirlarni tashkil etadi?",
+      "c": "epidemiyaga qarshi va sanitariya-gigiyenik tadbirlarni",
+      "w": [
+        "texnik va tibbiy-profilaktika tadbirlarini",
+        "tekshirish va so'rovlar o'tkazish tadbirlarini",
+        "ma'muriy javobgarlik choralarini qo'llash tadbirlarini"
+      ],
+      "x": "«kasb kasalliklari yuzaga kelishi va tarqalishining oldini olishga qaratilgan epidemiyaga qarshi va sanitariya-gigiyenik tadbirlarni tashkil etish»"
+    }
+  ],
+  "094": [
+    {
+      "q": "Biologik omil nimani anglatadi?",
+      "c": "biologik faol moddalar hosil qilish xususiyati bilan bog'liq biologik obyektlar yig'indisini",
+      "w": [
+        "ishlovchilarda yuqumli va allergik kasalliklar chaqiruvchi zooantroponozlar yig'indisini",
+        "ozuqaga qo'shiluvchi faol moddalar va mikrobiologik sintez mahsulotlari yig'indisini",
+        "o'simlik va hayvonlar to'qima va hujayralarining kulturalari yig'indisini"
+      ],
+      "x": "«Biologik omil — odam va tashqi muhitga ta'siri hamda ularning tibbiy va sun'iy sharoitlarda ko'payishi va biologik faol moddalar hosil qilish xususiyati bilan bog'liq biologik obyektlar yig'indisidir»"
+    },
+    {
+      "q": "Qishloq xo'jaligida (chorvachilikdan tashqari) asosiy biologik omil nima?",
+      "c": "aralash chang",
+      "w": [
+        "efir moylari",
+        "mikrobiologik sintez mahsulotlari",
+        "saprofit va shartli patogen mikroflora"
+      ],
+      "x": "«Qishloq xo'jaligida (chorvachilikdan tashqari) asosiy biologik omil — aralash chang»"
+    },
+    {
+      "q": "Mikrobiologik sintez sexlarida havo mikroblar bilan ifloslanishining asosiy manbai nima?",
+      "c": "sexlardagi xodimlarning o'zlari",
+      "w": [
+        "chorvachilikdagi kasal hayvonlar",
+        "o'simlik kelib chiqishli zamburug'lar",
+        "qadoqlash sexlaridagi antibiotik changlari"
+      ],
+      "x": "«Havo mikroblar bilan ifloslanishining asosiy manbai — sexlardagi xodimlarning o'zlari»"
+    },
+    {
+      "q": "Allergen sifatida qaysi biologik omillar eng kuchli hisoblanadi?",
+      "c": "o'simlik kelib chiqishli bakteriyalar va zamburug'lar",
+      "w": [
+        "patogen bakteriyalar va rikketsiyalar",
+        "hayvon kelib chiqishli sodda jonivorlar va gijjalar",
+        "spiroxetalar va rikketsiyalar"
+      ],
+      "x": "«Allergen sifatida o'simlik kelib chiqishli bakteriyalar va zamburug'lar eng kuchli hisoblanadi»"
+    },
+    {
+      "q": "Zooantroponozlarning manbasi nima?",
+      "c": "kasal hayvonlar",
+      "w": [
+        "saprofit bakteriyalar",
+        "aralash organik chang",
+        "efir moylari"
+      ],
+      "x": "«Zooantroponozlarning manbasi kasal hayvonlar bo'lib»"
+    },
+    {
+      "q": "Aspergillez, penitsillioz, mukoroz kabi kasb kasalliklari asosan nima ta'siridan hosil bo'ladi?",
+      "c": "zamburug'lar ta'siridan",
+      "w": [
+        "viruslar ta'siridan",
+        "rikketsiyalar ta'siridan",
+        "gijjalar ta'siridan"
+      ],
+      "x": "«kasb kasalliklaridan aspergillez, penitsillioz, mukoroz, kandidamikoz, gistoplazmoz, aktinomikoz, trixofitiya va boshqalar asosan zamburug'lar ta'siridan hosil bo'ladi»"
+    },
+    {
+      "q": "O'tkir kasb kasalligi qanday paydo bo'ladi?",
+      "c": "zararli omillarning bir marta (bir ish kuni mobaynida) ta'siri natijasida",
+      "w": [
+        "zararli omillarning ko'p marta va uzoq muddatli ta'siri natijasida",
+        "antibiotiklar ta'sirida disbakterioz rivojlanishi natijasida",
+        "ishdan ketgandan keyin 2–5 yil davomida allergen ta'siri natijasida"
+      ],
+      "x": "«o'tkir kasb kasalligi zararli omillarning bir marta (bir ish kuni mobaynida), surunkali kasb kasalligi esa ko'p marta va uzoq muddatli ta'siri natijasida paydo bo'ladi»"
+    },
+    {
+      "q": "Biologik omil ta'sirini bartaraf etishda eng radikal profilaktik chora qaysi?",
+      "c": "texnologik jarayonlar va jihozlarni takomillashtirish",
+      "w": [
+        "ishchilarni maxsus kiyim bilan ta'minlash",
+        "xonalarni xloramin bilan dezinfeksiya qilish",
+        "tozalanmagan ferment preparatlarini qo'llash"
+      ],
+      "x": "«Eng radikal profilaktik chora — texnologik jarayonlar va jihozlarni takomillashtirish»"
+    },
+    {
+      "q": "Ishlab chiqarish xonalarida nisbiy namlik qancha dan oshmasligi kerak?",
+      "c": "65–70 foizdan",
+      "w": [
+        "30–45 foizdan",
+        "3 foizdan",
+        "50–100 foizdan"
+      ],
+      "x": "«Ishlab chiqarish xonalarida nisbiy namlik 65–70 foizdan oshmasligi kerak»"
+    },
+    {
+      "q": "Xonalar dezinfeksiya uchun qaysi vositalardan foydalaniladi?",
+      "c": "0,5–3 foizli xloramin va 0,5–2 foizli xlorli ohak",
+      "w": [
+        "0,5–2 foizli xloramin va 0,5–3 foizli xlorli ohak",
+        "0,5–3 foizli xloramin va 65–70 foizli xlorli ohak",
+        "ultrabinafsha lampa va 0,5–2 foizli xloramin"
+      ],
+      "x": "«Xonalar dezinfeksiya uchun 0,5–3 foizli xloramin va 0,5–2 foizli xlorli ohakdan, havoni zararsizlantirish uchun lampalardan foydalaniladi»"
+    }
+  ],
+  "095": [
+    {
+      "q": "Davolash muassasalarida rangli lampalardan umumiy maqsadlar uchun nima sababdan foydalanib bo'lmaydi?",
+      "c": "rangni qabul qilish sezgisini o'zgartiradi, kasallikka tashxis qo'yishni qiyinlashtiradi",
+      "w": [
+        "yorug'likni bir xil tarqatmaydi va ko'zni qamashtiradi",
+        "ultrabinafsha nurlari bakteritsid ta'sirini kamaytiradi va sanatsiyaga xalaqit beradi",
+        "yoritilganlikni lyuksmetr bilan o'lchashni qiyinlashtiradi va quvvatni oshiradi"
+      ],
+      "x": "«chunki ular rangni qabul qilish sezgisini o'zgartiradi, kasallikka tashxis qo'yishni qiyinlashtiradi va bemorlar holatini nazorat qilishni murakkablashtiradi»"
+    },
+    {
+      "q": "Kasalxona xonalarini yoritishda eng ko'p qaysi lampalar qo'llanadi?",
+      "c": "kunduzgi yorug'lik rangini yaratuvchi lyuminestsent lampalar",
+      "w": [
+        "rang beruvchi yoki rangli cho'g'lanuvchi lampalar",
+        "bir yo'nalishda nur tarqatuvchi cho'g'lanuvchi lampalar",
+        "yorug'likni bir xil tarqatuvchi cho'g'lanuvchi lampalar"
+      ],
+      "x": "«Kasalxona xonalarini yoritishda eng ko'p kunduzgi yorug'lik rangini yaratuvchi lyuminestsent lampalar qo'llanadi»"
+    },
+    {
+      "q": "Bakteritsid ta'sirga ega ultrabinafsha nurlar qayerda bo'ladi?",
+      "c": "faqat quyosh radiatsiyasining to'g'ri nurlari tarkibida",
+      "w": [
+        "tarqalgan nur tarkibida va sun'iy chiroqlarda",
+        "cho'g'lanuvchi lampalarning yorug'ligi tarkibida",
+        "lyuminestsent lampalar yaratadigan nur tarkibida"
+      ],
+      "x": "«chunki bakteritsid ta'sirga ega ultrabinafsha nurlar faqat quyosh radiatsiyasining to'g'ri nurlari tarkibida bo'ladi»"
+    },
+    {
+      "q": "Kasalxona palatalari uchun yorug'lik koeffitsienti (YK) qancha bo'lishi kerak?",
+      "c": "1:5–1:6 nisbatda",
+      "w": [
+        "1:3–1:4 nisbatda",
+        "1:10–1:12 nisbatda",
+        "1:2–1:3 nisbatda"
+      ],
+      "x": "«kasalxona palatalari uchun YK 1:5–1:6 nisbatda bo'lishi kerak»"
+    },
+    {
+      "q": "Yorug'likning tushish burchagi qancha bo'lganda tabiiy yorug'lik eng muvofiq bo'ladi?",
+      "c": "27° dan kam bo'lmasa",
+      "w": [
+        "35° dan kam bo'lmasa",
+        "10° dan kam bo'lmasa",
+        "5° dan kam bo'lmasa"
+      ],
+      "x": "«yorug'likning tushish burchagi 27° dan kam bo'lmasa, tabiiy yorug'lik eng muvofiq bo'ladi»"
+    },
+    {
+      "q": "Mahalliy yoritishda qanday chiroqlar qo'llanadi?",
+      "c": "nur tutamini yo'naltiruvchi chiroqlar",
+      "w": [
+        "yorug'likni bir xil tarqatuvchi chiroqlar",
+        "qaytgan yorug'lik beruvchi armaturali chiroqlar",
+        "xona shipiga o'rnatiladigan chiroqlar"
+      ],
+      "x": "«mahalliy yoritishda nur tutamini yo'naltiruvchi chiroqlar qo'llanadi»"
+    },
+    {
+      "q": "Aralash yoritish deb nimaga aytiladi?",
+      "c": "xonada bir vaqtda ham tabiiy, ham sun'iy yoritilganlikdan foydalanishga",
+      "w": [
+        "xonada cho'g'lanuvchi va lyuminestsent lampalardan bir vaqtda foydalanishga",
+        "xona shipi va devorlariga chiroqlar o'rnatishga",
+        "umumiy va mahalliy yoritishdan bir vaqtda foydalanishga"
+      ],
+      "x": "«Xonada bir vaqtda ham tabiiy, ham sun'iy yoritilganlikdan foydalanilsa, bu aralash yoritish deb nomlanadi»"
+    },
+    {
+      "q": "Yoritilganlik qaysi asbob bilan o'lchanadi?",
+      "c": "lyuksmetr asbobi",
+      "w": [
+        "galvanometr asbobi",
+        "selenli fotoelement asbobi",
+        "filtr koeffitsienti asbobi"
+      ],
+      "x": "«Yoritilganlik lyuksmetr asbobi bilan o'lchanadi»"
+    },
+    {
+      "q": "Yoritilganlikni o'lchash xonaning kattaligiga qarab kamida nechta nuqtada amalga oshiriladi?",
+      "c": "kamida 3–5 nuqtada",
+      "w": [
+        "kamida 1–2 nuqtada",
+        "kamida 5–10 nuqtada",
+        "kamida 10–100 nuqtada"
+      ],
+      "x": "«o'lchashlar xonaning kattaligiga qarab kamida 3–5 nuqtada amalga oshiriladi»"
+    },
+    {
+      "q": "Solishtirma quvvat (Vt/m²) qanday topiladi?",
+      "c": "ishlayotgan chiroqlarning yig'indi quvvatini xona maydoniga bo'lib",
+      "w": [
+        "xona maydonini chiroqlarning yig'indi quvvatiga bo'lib",
+        "yig'indi quvvatni jadval qiymatiga ko'paytirib",
+        "xona maydonini jadval qiymatiga bo'lib"
+      ],
+      "x": "«ishlayotgan chiroqlarning yig'indi quvvati (A, Vt) xona maydoniga (S, m²) bo'linib, solishtirma quvvat (B, Vt/m²) topiladi»"
+    }
+  ]
+}

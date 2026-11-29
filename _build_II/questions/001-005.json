@@ -1,0 +1,512 @@
+{
+  "001": [
+    {
+      "q": "Bolalar va o'smirlar gigiyenasi nimani o'rganadi?",
+      "c": "bolalar yashash va faoliyat muhitining o'sayotgan organizm salomatligiga ta'sirini",
+      "w": [
+        "kattalar organizmining yetuklik darajasini va mehnat qobiliyatini",
+        "sanitariya-epidemiologiya xizmati hududiy boshqarmalarining ish rejalarini",
+        "ta'lim-tarbiya muassasalarining qurilish va loyihalash ishlarini"
+      ],
+      "x": "«Bolalar va o'smirlar gigiyenasi gigiyena fanining tarmog'i bo'lib, bolalar va o'smirlarning yashash va faoliyat muhitini, bu sharoitlarning o'sayotgan organizmning sog'lig'i va funksional holatiga ta'sirini o'rganadi.»"
+    },
+    {
+      "q": "Bolalar va o'smirlar uchun eng muhimi nima?",
+      "c": "organizmning qulay rivojlanishi",
+      "w": [
+        "salomatlikni faqat saqlash va mustahkamlash",
+        "kattalar organizmiga o'xshash funksional holat",
+        "muhit omillarini kattalar uchun baholash"
+      ],
+      "x": "«Bolalar va o'smirlar uchun salomatlikni saqlash va mustahkamlash yetarli emas: ular uchun eng muhimi — organizmning qulay rivojlanishi.»"
+    },
+    {
+      "q": "Organizmning plastikligi nimani bildiradi?",
+      "c": "muhit ta'siriga ko'proq beriluvchanligini",
+      "w": [
+        "o'sish jarayonining to'liq tugallanganligini",
+        "juda kichik kuchdagi ta'sirlarni",
+        "kattalar organizmiga xos yetuklikni"
+      ],
+      "x": "«Rivojlanishning tugallanmaganligi organizmning plastikligini, ya'ni muhit ta'siriga ko'proq beriluvchanligini belgilaydi»"
+    },
+    {
+      "q": "Bolalar organizmining kattalar organizmidan asosiy farqi nimada?",
+      "c": "tashqi ta'sirlar rivojlanishiga va keyingi hayotiga ham ta'sir ko'rsatadi",
+      "w": [
+        "tashqi ta'sirlar faqat bolaning funksional holatiga ta'sir ko'rsatadi",
+        "organizm kattalar organizmiga nisbatan to'liq yetuk bo'ladi",
+        "kasalliklar bolalik davrida emas, kattalikda shakllanadi"
+      ],
+      "x": "«Bolalar organizmining kattalardan asosiy farqi shundaki, tashqi ta'sirlar nafaqat shu paytdagi funksional holatga, balki uning rivojlanishiga va keyingi hayotiga ham ta'sir ko'rsatadi.»"
+    },
+    {
+      "q": "Muhit omillarini gigiyenik baholash mezoni nima?",
+      "c": "organizmning muhit omillari ta'siriga javob reaksiyalarining xarakteri",
+      "w": [
+        "ta'lim-tarbiya muassasalarining qurilish me'yorlariga mosligi",
+        "bo'linma mudirining choraklik va yillik ish rejalari",
+        "ota-onalar orasida sog'lom turmush tarzini targ'ib qilish darajasi"
+      ],
+      "x": "«Muhit omillarini gigiyenik baholash mezoni sifatida organizmning bu omillar ta'siriga javob reaksiyalarining xarakteri, ya'ni bu reaksiyalarning normal kechishiga mos kelish darajasi xizmat qiladi»"
+    },
+    {
+      "q": "Norma deganda nima tushuniladi?",
+      "c": "optimal reaksiya hamda ruxsat etilgan chetlanishlar",
+      "w": [
+        "kattalar uchun sezilmaydigan juda kichik reaksiya",
+        "kattalar organizmi reaksiyasining o'rtacha darajasi",
+        "yosh fiziologiyasidagi barcha mumkin bo'lgan reaksiyalar"
+      ],
+      "x": "«norma deganda optimal reaksiya ham, ruxsat etilgan chetlanishlar ham tushuniladi, ular chegarasida fiziologik reaksiya normal xarakterini saqlaydi.»"
+    },
+    {
+      "q": "Bolalar va o'smirlar gigiyenasida me'yorlash nima?",
+      "c": "qulay yoki zararsiz parametrlarini ilmiy asoslab aniqlash",
+      "w": [
+        "muhit omillarining kattalar uchun ruxsat etilgan parametrlarini belgilash",
+        "sanitariya nazorati natijalari bo'yicha tahliliy ma'lumotlar tayyorlash",
+        "ta'lim-tarbiya muassasalarini rejalashtirish va loyihalash ishlari"
+      ],
+      "x": "«Bolalar va o'smirlar gigiyenasida me'yorlash — organizmga ta'sir etuvchi omillarning qulay yoki zararsiz ta'sir ko'rsatadigan parametrlarini (yoki intensivligini) ilmiy asoslab aniqlashdir»"
+    },
+    {
+      "q": "Nima uchun muhit omillari yoshni hisobga olgan holda tabaqalashtirib me'yorlanadi?",
+      "c": "muhit omillarining ta'siri turli yosh bosqichlarida bir xil emas",
+      "w": [
+        "har bir omil uchun me'yor barcha yoshlarda o'z ahamiyatini saqlaydi",
+        "yosh fiziologiyasi gigiyenaga reaksiya normalligini aniqlamaydi",
+        "kattalar salomatligi bolalar salomatligiga bog'liq emas"
+      ],
+      "x": "«Muhit omillarining ta'siri turli yosh bosqichlarida bir xil emas, shuning uchun fan oldida bu omillarni yoshni hisobga olgan holda tabaqalashtirib me'yorlash vazifasi turadi»"
+    },
+    {
+      "q": "Bolalar va o'smirlar gigiyenasi bo'linmasiga kim rahbarlik qiladi?",
+      "c": "bo'linma mudiri",
+      "w": [
+        "sanitariya-gigiyena boshqarmasi boshlig'i",
+        "tuman (shahar) bo'limi vrachi",
+        "sog'liqni saqlash boshqarmasi mudiri"
+      ],
+      "x": "«sanitariya-gigiyena boshqarmasi boshlig'iga bo'ysunadi va rahbarlikni bo'linma mudiri amalga oshiradi.»"
+    },
+    {
+      "q": "Tuman (shahar) bo'limlaridagi bo'linmada vrach lavozimiga kim tayinlanadi?",
+      "c": "tibbiy profilaktika ishi fakultetini tamomlagan vrachlar",
+      "w": [
+        "arxitektura va qurilish fakultetlarini tamomlagan muhandislar",
+        "tibbiyot oliygohlarining barcha fakultetlarini tamomlagan vrachlar",
+        "sanitariya-gigiyena boshqarmasi tayinlagan boshqa mutaxassislar"
+      ],
+      "x": "«tuman (shahar) bo'limlaridagi bo'linmada vrach lavozimiga tibbiy profilaktika ishi fakultetini tamomlagan vrachlar tayinlanadi»"
+    }
+  ],
+  "002": [
+    {
+      "q": "Bolalarning jismoniy rivojlanishini tekshirish va baholash qanchalik tez-tez o'tkaziladi?",
+      "c": "yiliga bir marta",
+      "w": [
+        "yiliga ikki marta",
+        "yiliga uch marta",
+        "faqat balog'at davrida bir marta"
+      ],
+      "x": "«Bolalarning jismoniy rivojlanishini tekshirish va baholash albatta yiliga bir marta o'tkaziladi»"
+    },
+    {
+      "q": "Quyidagilardan qaysilari somatometrik ko'rsatkichlarga kiradi?",
+      "c": "bo'y, vazn va ko'krak qafasi aylanasi",
+      "w": [
+        "mushaklar kuchi, o'pkaning tiriklik sig'imi, arterial bosim",
+        "skelet holati, badan terisi holati, doimiy tishlar soni",
+        "puls tezligi, teri osti yog' qavatining qalinligi, jinsiy rivojlanish formulasi"
+      ],
+      "x": "«Somatometrik ko'rsatkichlar — bo'y, vazn va ko'krak qafasi aylanasi (KQA).»"
+    },
+    {
+      "q": "Quyidagilardan qaysilari fiziometrik ko'rsatkichlarga kiradi?",
+      "c": "mushaklar kuchi va o'pkaning tiriklik sig'imi",
+      "w": [
+        "bo'y va ko'krak qafasi aylanasi",
+        "skelet holati va doimiy tishlar soni",
+        "badan terisi holati va jinsiy rivojlanish formulasi"
+      ],
+      "x": "«Fiziometrik ko'rsatkichlar — mushaklar kuchi, o'pkaning tiriklik sig'imi, arterial bosim, puls tezligi va teri osti yog' qavatining qalinligi.»"
+    },
+    {
+      "q": "Standart tuzish uchun har bir jins va yosh guruhida eng kamida nechta bola tekshiriladi?",
+      "c": "kamida 100 ta bola",
+      "w": [
+        "kamida 11 ta bola",
+        "kamida 16 ta bola",
+        "kamida 7 ta bola"
+      ],
+      "x": "«Standart tuzish uchun har bir jins, yosh, bir xil millat va bir joyda yashaydigan kamida 100 ta bola tekshiriladi»"
+    },
+    {
+      "q": "Sigmali og'ish usulida bolaning antropometrik ko'rsatkichlari qaysi qiymatlar solishtiriladi?",
+      "c": "yosh-jins guruhining o'rtacha qiymati va o'rtacha kvadratik og'ishi",
+      "w": [
+        "bo'yning yillik qo'shilishi va doimiy tishlar soni",
+        "jadvaldagi vazn diapazoni va zona raqamlari yig'indisi",
+        "sentil shkalasining 6–8 zonasi va foizlardagi taqsimoti"
+      ],
+      "x": "«Sigmali og'ish usulida bolaning antropometrik ko'rsatkichlari yosh-jins guruhining o'rtacha qiymati (M) va o'rtacha kvadratik og'ishi (sigma) bilan solishtiriladi»"
+    },
+    {
+      "q": "Sigmali og'ish usulida rivojlanish qachon garmonik hisoblanadi?",
+      "c": "belgilar sigmali og'ishlari orasidagi farq 1 dan oshmasa",
+      "w": [
+        "sigmali og'ish 2 sigmadan ortiq bo'lsa",
+        "zona raqamlari orasidagi farq 1 dan ortiq bo'lsa",
+        "zona raqamlari yig'indisi 11 dan kam bo'lsa"
+      ],
+      "x": "«baholanayotgan belgilar sigmali og'ishlari orasidagi farq 1 dan oshmasa, rivojlanish garmonik hisoblanadi»"
+    },
+    {
+      "q": "Regressiya shkalasi bo'yicha baholashda qaysi ko'rsatkich asosiy hisoblanadi?",
+      "c": "bo'y",
+      "w": [
+        "vazn",
+        "ko'krak qafasi aylanasi",
+        "o'pkaning tiriklik sig'imi"
+      ],
+      "x": "«Regressiya shkalasi bo'yicha baholashda bo'y asosiy ko'rsatkich hisoblanadi»"
+    },
+    {
+      "q": "Sentil shkalasi nima?",
+      "c": "ko'rsatkichlarning qaytarilish soniga qarab foizlarda taqsimlanishidir",
+      "w": [
+        "bo'y 1 sm ga o'zgarganda vazn va KQA qiymatlari o'zgarishining hisobi",
+        "yosh-jins guruhining o'rtacha qiymati va o'rtacha kvadratik og'ishi nisbati",
+        "bo'y va vazn nisbatiga asoslangan respublika skrining jadvallari"
+      ],
+      "x": "«Sentil shkalasi ko'rsatkichlarning qaytarilish soniga qarab foizlarda taqsimlanishidir»"
+    },
+    {
+      "q": "Zona raqamlari yig'indisi 11 dan kam bo'lsa, qaysi somatotip aniqlanadi?",
+      "c": "mikrosomatotip",
+      "w": [
+        "mezosomatotip",
+        "makrosomatotip",
+        "disgarmonik rivojlanish"
+      ],
+      "x": "«Bo'y, vazn va KQA zona raqamlari yig'indisi 11 dan kam bo'lsa mikrosomatotip, 11–16 bo'lsa mezosomatotip, 16 dan ko'p bo'lsa makrosomatotip hisoblanadi»"
+    },
+    {
+      "q": "Jismoniy tarbiya bo'yicha tayyorlov guruhiga qanday bolalar kiradi?",
+      "c": "kasallikni o'tkazgan, siljishlarni tuzatish mumkin bo'lgan bolalar",
+      "w": [
+        "surunkali kasalligi bor yoki og'ishlar qaytmaydigan bolalar",
+        "rivojlanishida og'ish yo'q amaliy sog'lom bolalar",
+        "jismoniy rivojlanishi o'rtachadan yuqori bolalar"
+      ],
+      "x": "«tayyorlov guruhi (kasallikni o'tkazgan, siljishlarni tuzatish mumkin bo'lgan bolalar»"
+    }
+  ],
+  "003": [
+    {
+      "q": "Qarshi ko'rsatma deb nimaga aytiladi?",
+      "c": "biror muolaja yoki faoliyatni qo'llamaslik uchun tibbiy sabab bo'lgan alomat yoki holatga",
+      "w": [
+        "emizishning boshlanishi va davomiyligiga xalaqit beruvchi, salomatlikka xavf tug'dirmaydigan holatga",
+        "foydasi xavfdan ustun bo'lganda maqbul hisoblanadigan nisbiy holatga",
+        "ona sutiga o'tib chaqaloq uchun xavfli bo'lishi mumkin bo'lgan dori vositasiga"
+      ],
+      "x": "«Qarshi ko'rsatma deb biror muolaja yoki faoliyatni qo'llamaslik uchun tibbiy sabab bo'lgan alomat yoki holatga aytiladi.»"
+    },
+    {
+      "q": "Emizishda to'siq nima?",
+      "c": "emizishning davomiyligiga xalaqit beruvchi, ammo salomatlikka xavf tug'dirmaydigan holat",
+      "w": [
+        "xavf aniq qabul qilib bo'lmaydigan, emizishni to'xtatish uchun asos bo'lgan mutloq holat",
+        "foydasi xavfdan ustun bo'lganda maqbul hisoblanadigan, emizish mumkin bo'lgan holat",
+        "emizishni to'xtatish uchun tibbiy asoslarga ega bo'lgan, ro'yxati qisqa va aniq holat"
+      ],
+      "x": "«To'siq esa emizishning boshlanishi va davomiyligiga xalaqit beruvchi, ammo salomatlikka xavf tug'dirmaydigan holatdir»"
+    },
+    {
+      "q": "Onadagi qaysi holat emizishga qarshi ko'rsatma hisoblanmaydi?",
+      "c": "diabet",
+      "w": [
+        "Ebola virusi kasalligi",
+        "HTLV bilan zararlanish",
+        "noqonuniy giyohvand moddalarni iste'mol qilish"
+      ],
+      "x": "«Masalan, onadagi diabet emizishga qarshi ko'rsatma hisoblanmaydi»"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri emizishga mutlaq qarshi ko'rsatma?",
+      "c": "chaqaloqning galaktozemiyasi",
+      "w": [
+        "onaning gepatit C bilan zararlanganligi",
+        "chaqaloqning sariqligi yoki giperbilirubinemiyasi",
+        "onaning mastiti bo'lishi"
+      ],
+      "x": "«Chaqaloqlarda galaktozemiya — organizm galaktoza shakarini hazm qila olmaydigan kam uchraydigan modda almashinuvi kasalligi; u bor bolalar emizilmasligi kerak.»"
+    },
+    {
+      "q": "Galaktozemiya nima?",
+      "c": "galaktoza shakarini hazm qila olmaydigan kam uchraydigan modda almashinuvi kasalligi",
+      "w": [
+        "emizishning davomiyligiga xalaqit beruvchi, ammo salomatlikka xavf tug'dirmaydigan holat",
+        "ko'krakda gerpes simpleks virusi toshmalari bo'lishi bilan bog'liq vaqtinchalik holat",
+        "onaning davolanmagan faol sil kasalligi tufayli yuqumli bo'lib qolishi holati"
+      ],
+      "x": "«Chaqaloqlarda galaktozemiya — organizm galaktoza shakarini hazm qila olmaydigan kam uchraydigan modda almashinuvi kasalligi; u bor bolalar emizilmasligi kerak.»"
+    },
+    {
+      "q": "Quyidagi holatlardan qaysi birida emizish mutlaqo mumkin emas?",
+      "c": "onaning HTLV bilan zararlanganligi",
+      "w": [
+        "onaning gripp bilan kasallanganligi",
+        "onaning gepatit C bilan zararlanganligi",
+        "onaning isitmasi bo'lishi"
+      ],
+      "x": "«emizish mutlaqo mumkin emas — chaqaloq galaktozemiyasi, onaning OIV yoki HTLV bilan zararlanganligi, onaning noqonuniy giyohvand moddalarni iste'mol qilishi, Ebola virusi kasalligi»"
+    },
+    {
+      "q": "Onani vaqtincha emizmaslik tavsiya etiladigan holat qaysi?",
+      "c": "ko'krakda gerpes simpleks virusi toshmalari bo'lishi",
+      "w": [
+        "gepatit B yuza antigeni musbat bo'lishi",
+        "sitomegalovirus seropozitiv tashuvchi bo'lishi",
+        "ko'krak kattalashtirish operatsiyasi bo'lishi"
+      ],
+      "x": "«ko'krakda gerpes simpleks virusi toshmalari bo'lishi (zararlanmagan ko'krakdan emizish mumkin)»"
+    },
+    {
+      "q": "Onada davolanmagan faol sil bo'lsa, qanday yo'l tutiladi?",
+      "c": "emizishni vaqtincha to'xtatish, ammo sog'lom shaxs tomonidan sog'ilgan ona sutini berish",
+      "w": [
+        "emizishni uzmasdan davom ettirish va sog'ilgan sutni bermaslik",
+        "emizishni butunlay to'xtatish va sog'ilgan sutni ham bermaslik",
+        "emizishni davom ettirish, ona va bola antiretrovirus dori qabul qilishi"
+      ],
+      "x": "«Onaning davolanmagan faol sil kasalligi yoki tug'ruq paytida suvchechak bo'lsa (tug'ruqdan 5 kun oldin va 2 kun keyin), emizishni vaqtincha to'xtatish, ammo sog'lom shaxs tomonidan sog'ilgan ona sutini berish mumkin.»"
+    },
+    {
+      "q": "Grippga chalingan ona nima qilishi kerak?",
+      "c": "sog'ilgan sutini berishda davom etishi kerak, ammo yaqin bo'lishdan saqlanadi",
+      "w": [
+        "emizishni to'xtatish kerak, sog'ilgan sutni kasal bo'lmagan kishi bermaydi",
+        "bolaga yaqin bo'lib, to'g'ridan-to'g'ri emizishni davom ettiradi",
+        "emizishni to'xtatib, antiretrovirus dori qabul qiladi"
+      ],
+      "x": "«Grippga chalingan ona sog'ilgan sutini berishda davom etishi kerak, ammo bolaga yuqtirmaslik uchun u bilan yaqin bo'lishdan saqlanadi va sutni kasal bo'lmagan kishi beradi.»"
+    },
+    {
+      "q": "Zika virusi bor ayollarga emizish haqida nima tavsiya etiladi?",
+      "c": "emizishni davom ettirish tavsiya etiladi",
+      "w": [
+        "emizishni to'xtatish tavsiya etiladi",
+        "faqat sog'ilgan sutni berish tavsiya etiladi",
+        "emizishni vaqtincha to'xtatish tavsiya etiladi"
+      ],
+      "x": "«Zika virusi bor yoki u tarqalgan hududda yashovchi ayollarga emizishni davom ettirish tavsiya etiladi, chunki sutda virus aniqlangan bo'lsa-da, emizish orqali yuqish haqida xabar yo'q»"
+    }
+  ],
+  "004": [
+    {
+      "q": "Gazlama va poyabzalni baholashning oxirgi bosqichida nima qilinadi?",
+      "c": "natijalar yosh guruhi uchun me'yoriy qiymatlar bilan solishtirilib, xulosa beriladi",
+      "w": [
+        "gazlama yoki poyabzal materialining turi va tarkibi aniqlanadi",
+        "fizikaviy va gigienik xossalari qalinlik o'lchagich bilan o'lchanadi",
+        "gazlama maxsus ishlov olib, ip yo'nalishi bo'yicha namunalar kesiladi"
+      ],
+      "x": "«oxirida natijalar bolalar yosh guruhi uchun me'yoriy qiymatlar bilan solishtirilib, xulosa beriladi»"
+    },
+    {
+      "q": "Tekshiruvda gazlama qaysi matolar bilan taqqoslanadi?",
+      "c": "paxta, ipak va jun kabi tabiiy matolar",
+      "w": [
+        "sintetik tolalardan tayyorlangan matolar",
+        "mikroskopda ko'riladigan dumaloq tolalar",
+        "ip yo'nalishi bo'yicha kesilgan namunalar"
+      ],
+      "x": "«tekshiruvda gazlama tabiiy matolar (paxta, ipak, jun) bilan taqqoslanadi»"
+    },
+    {
+      "q": "Alangada kuydirilganda paxta tolasi qanday hid beradi?",
+      "c": "qog'oz yonganda hosil bo'ladigan hidni",
+      "w": [
+        "jun yoki parrak yondirilganda chiqadigan hidni",
+        "o'ziga xos yoqimsiz hidni",
+        "qaynatilgan distillangan suv hidini"
+      ],
+      "x": "«paxta tolasi qog'oz yonganda hosil bo'ladigan hidni, jun gazlamalar jun yoki parrak yondirilganda chiqadigan hidni, sintetik tolalar esa o'ziga xos yoqimsiz hidni beradi»"
+    },
+    {
+      "q": "Mikroskopda sintetik tola qanday ko'rinadi?",
+      "c": "dumaloq va tekis ko'rinadi",
+      "w": [
+        "lentasimon ko'rinadi",
+        "tekis bo'lmagan va tishli ko'rinadi",
+        "lentasimon va tishli ko'rinadi"
+      ],
+      "x": "«paxta tolasi lentasimon, jun tolalari tekis bo'lmagan va tishli, sintetik tola esa dumaloq va tekis ko'rinadi»"
+    },
+    {
+      "q": "Gazlamaning massasi nima?",
+      "c": "1 m² gazlamaning og'irligi",
+      "w": [
+        "10×10 sm o'lchamli namunaning qalinligi",
+        "qalamning diametri gazlama 5 yoki 10 marta o'ralgandan keyin",
+        "1 l havo o'tishiga ketgan vaqt"
+      ],
+      "x": "«Gazlamaning massasi 1 m² gazlamaning og'irligi bo'lib, bir nechta namunani analitik tarozida 0,1 g aniqlikda tortib topiladi»"
+    },
+    {
+      "q": "Gazlamaning gigroskopikligi qanday aniqlanadi?",
+      "c": "quritilgan va 100 foiz namlikka qo'yilgan namunalarning og'irligi farqi",
+      "w": [
+        "1 l havo o'tishiga ketgan vaqt asosida hisoblangan K koeffitsienti",
+        "suvli Petri kosachasida 2 soat ushlab tortilgan namuna og'irligi",
+        "1×15 sm lentaning 1 soatda suv shimish balandligi"
+      ],
+      "x": "«gigroskopikligi (quritilgan va 100 foiz namlikka qo'yilgan namunalarning og'irligi farqi)»"
+    },
+    {
+      "q": "1-qavat kiyimlari gigroskopikligi 1 yoshgacha bolalar uchun kamida necha foiz bo'lishi kerak?",
+      "c": "kamida 14 foiz",
+      "w": [
+        "kamida 9 foiz",
+        "kamida 6 foiz",
+        "kamida 10 foiz"
+      ],
+      "x": "«1-qavat kiyimlari (ich kiyim, choyshab, yozgi bosh kiyim) gigroskopikligi 1 yoshgacha bolalar uchun kamida 14 foiz»"
+    },
+    {
+      "q": "3 yoshgacha bolalar kiyimi uchun gazlama tarkibiga qanday talab qo'yiladi?",
+      "c": "sun'iy tolali matolardan kiyim tikilmaydi",
+      "w": [
+        "50 foizgacha sintetik tola qo'shiladi",
+        "10 foizgacha sintetik tola qo'shiladi",
+        "sun'iy tolali matolardan faqat ich kiyim tikiladi"
+      ],
+      "x": "«3 yoshgacha bolalarga sun'iy tolali matolardan kiyim tikilmaydi»"
+    },
+    {
+      "q": "Bolalar kiyim-kechaklarining toksiklik indeksi suv muhitida qancha bo'lishi kerak?",
+      "c": "70–120 foiz",
+      "w": [
+        "80–120 foiz",
+        "70–100 foiz",
+        "10–4 foiz"
+      ],
+      "x": "«toksiklik indeksi suv muhitida 70–120 foiz, havo muhitida 80–120 foiz bo'lishi»"
+    },
+    {
+      "q": "Poyabzalda bosh barmoq oldida qancha bo'sh joy bo'lishi kerak?",
+      "c": "0,5–1 sm bo'sh joy",
+      "w": [
+        "5–10 mm bo'sh joy",
+        "20 mm bo'sh joy",
+        "30 mm bo'sh joy"
+      ],
+      "x": "«bosh barmoq oldida 0,5–1 sm bo'sh joy bo'lishi»"
+    }
+  ],
+  "005": [
+    {
+      "q": "Oromgohda bino tashqarisidagi umumiy hojatxonalar yashash joyidan qancha masofada joylashtiriladi?",
+      "c": "75 metrdan uzoq bo'lmagan masofada",
+      "w": [
+        "25 metrdan uzoq bo'lmagan masofada",
+        "50 metrdan uzoq bo'lmagan masofada",
+        "20 metrdan uzoq bo'lmagan masofada"
+      ],
+      "x": "«ular yashash joyidan 75 metrdan uzoq bo'lmagan masofada alohida blokda joylashtiriladi»"
+    },
+    {
+      "q": "Oromgoh tibbiy punkti qanday joylashtiriladi?",
+      "c": "alohida binoda, yotoqxonalardan kamida 25 metr masofada",
+      "w": [
+        "yotoqxonalar bilan bir binoda, kamida 75 metr masofada",
+        "oshxona binosida, yotoqxonalardan kamida 50 metr masofada",
+        "alohida kirish joyisiz boshqa bo'limlar bilan bir binoda"
+      ],
+      "x": "«Oromgoh tibbiy punkti alohida binoda, yotoqxonalardan kamida 25 metr masofada joylashtiriladi»"
+    },
+    {
+      "q": "Yotoqxonalarning derazalari quyosh nuriga nisbatan qaysi yo'nalishda bo'lishi kerak?",
+      "c": "136 darajadan 200 darajagacha",
+      "w": [
+        "290 darajadan 70 darajagacha",
+        "136 darajadan 70 darajagacha",
+        "200 darajadan 290 darajagacha"
+      ],
+      "x": "«Yotoqxonalarning derazalari quyosh nuriga nisbatan 136 darajadan 200 darajagacha»"
+    },
+    {
+      "q": "Oromgoh oshxonasi va omborxonalarining devorlariga qanday talab qo'yiladi?",
+      "c": "namlikka chidamli materiallar bilan ishlangan yoki moyli bo'yoq bilan bo'yalgan bo'lishi kerak",
+      "w": [
+        "tabiiy yoritilgan va havo tortuvchi ventilyatsiya bilan jihozlangan bo'lishi kerak",
+        "alohida kirish joyi va quyoshga yo'naltirilgan derazalarga ega bo'lishi kerak",
+        "issiq va sovuq suv tizimiga ulangan alohida jo'mrakli bo'lishi kerak"
+      ],
+      "x": "«devorlari dezinfeksiya vositalari yordamida muntazam nam usulda tozalash imkonini berish uchun namlikka chidamli materiallar bilan ishlangan yoki moyli bo'yoq bilan bo'yalgan bo'lishi kerak»"
+    },
+    {
+      "q": "Oromgoh hududida qaysi o'simliklarni ekish taqiqlanadi?",
+      "c": "mevasi zaharli, mayda urug'li hamda tikanli butalarni",
+      "w": [
+        "chiqindilarni yig'ish uchun mo'ljallangan betonli maydonchalarni",
+        "bolalar sayri uchun mo'ljallangan yo'laklardagi o'simliklarni",
+        "ichimlik suvi favvorasi atrofidagi o'simliklarni"
+      ],
+      "x": "«mevasi zaharli, mayda urug'li hamda tikanli butalarni, shuningdek bolalarda allergiya keltirib chiqaradigan o'simliklarni ekish taqiqlanadi»"
+    },
+    {
+      "q": "Jismoniy tarbiya va sog'lomlashtirish inshootlari uchun maydon har bir o'ringa kamida qancha to'g'ri kelishi lozim?",
+      "c": "kamida 20 kv. metr",
+      "w": [
+        "kamida 40 kv. metr",
+        "kamida 100 kv. metr",
+        "kamida 10 kv. metr"
+      ],
+      "x": "«maydon har bir o'ringa kamida 20 kv. metrdan to'g'ri kelishi lozim»"
+    },
+    {
+      "q": "Bir kunlik bitta o'rin uchun suvning umumiy ehtiyoj me'yori qancha?",
+      "c": "130 litrni, issiq suv uchun 40 litrni",
+      "w": [
+        "40 litrni, issiq suv uchun 130 litrni",
+        "130 litrni, issiq suv uchun 75 litrni",
+        "50 litrni, issiq suv uchun 10 litrni"
+      ],
+      "x": "«Bir kunlik bitta o'rin uchun suvning umumiy ehtiyoj me'yori 130 litrni, shu jumladan issiq suv uchun 40 litrni tashkil qiladi»"
+    },
+    {
+      "q": "Suv olish joylarida issiq suvning harorati qanday bo'lishi lozim?",
+      "c": "50 °C dan past va 75 °C dan yuqori bo'lmasligi lozim",
+      "w": [
+        "20 °C dan past va 50 °C dan yuqori bo'lmasligi lozim",
+        "75 °C dan past va 130 °C dan yuqori bo'lmasligi lozim",
+        "40 °C dan past va 70 °C dan yuqori bo'lmasligi lozim"
+      ],
+      "x": "«Suv olish joylarida issiq suvning harorati 50 °C dan past va 75 °C dan yuqori bo'lmasligi lozim»"
+    },
+    {
+      "q": "Suv yig'ish (kaptaj) joyi qanday joyda tanlanadi?",
+      "c": "ta'siridan holi bo'lgan yuqori balandlikdagi, kamida 50 metr masofadagi joyda",
+      "w": [
+        "hojatxonalardan 75 metr masofadagi pastlikdagi joyda",
+        "kanalizatsiya tarmoqlariga yaqin, yer usti suvi toshadigan joyda",
+        "omborxonalar yonidagi o'g'itlar saqlanadigan joyda"
+      ],
+      "x": "«suv yig'ish (kaptaj) joyi hojatxonalar, chiqindixonalar, kanalizatsiya tarmoqlari, omborxonalar, o'g'itlar va pestitsidlar omborlari ta'siridan holi bo'lgan yuqori balandlikdagi, kamida 50 metr masofadagi joyda tanlanadi»"
+    },
+    {
+      "q": "Qumdonlardagi qum qanchalik tez-tez almashtirilishi kerak?",
+      "c": "oyda kamida bir marta almashtirilishi kerak",
+      "w": [
+        "har smenada bir marta almashtirilishi kerak",
+        "har kuni ertalab almashtirilishi kerak",
+        "mavsum boshlanishidan oldin almashtirilishi kerak"
+      ],
+      "x": "«Qumdonlardagi qum oyda kamida bir marta almashtirilishi kerak»"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "134": [
+    {
+      "q": "Bozor xodimlari ishni boshlashdan oldin sochlarini qayerga yashirishi kerak?",
+      "c": "Qalpoq va ro'mol tagiga",
+      "w": [
+        "Shkaf va ilgichlar ichiga",
+        "Fartuk va yengliklar tagiga",
+        "Xalat va fartuk tagiga"
+      ],
+      "x": "«sochlarni qalpoq va ro'mol tagiga yashirish»"
+    },
+    {
+      "q": "Non-qandolat korxonalari xodimlari uchun o'qitish dasturi necha soat va nechta mashg'ulotdan iborat?",
+      "c": "Jami 10 soat, besh mashg'ulot",
+      "w": [
+        "Jami 4 soat, ikki mashg'ulot",
+        "Jami 2 soat, besh mashg'ulot",
+        "Jami 25 soat, uch mashg'ulot"
+      ],
+      "x": "«non-qandolat korxonalari xodimlari uchun jami 10 soat, besh mashg'ulot»"
+    },
+    {
+      "q": "O'qitish dasturining oxirgi mashg'uloti nimaga bag'ishlanadi?",
+      "c": "So'rovnoma va takroriy tushuntirish berishga",
+      "w": [
+        "Maxsus kiyim va uni saqlash qoidalariga",
+        "Bakteriya tashuvchi kishilarning xavfiga",
+        "Qadoqlash materiallariga qo'yiladigan talablarga"
+      ],
+      "x": "«Dasturning oxirgi mashg'uloti o'zlashtirish darajasini aniqlash uchun so'rovnoma o'tkazish va o'zlashtirilmagan darslar bo'yicha takroriy tushuntirish berishga bag'ishlanadi»"
+    },
+    {
+      "q": "Oziq-ovqat tarmog'i xodimlari tibbiy ko'rikdan yilda necha marta o'tadi?",
+      "c": "Yilda 2 marta",
+      "w": [
+        "Yilda 10 marta",
+        "Yilda besh marta",
+        "Ishga kirayotganda bir marta"
+      ],
+      "x": "«oziq-ovqat tarmog'i xodimlari ko'rikdan yilda 2 marta o'tadi»"
+    },
+    {
+      "q": "Xodimlar sanitariya minimumini qancha muddatda topshiradi?",
+      "c": "Har ikki yilda",
+      "w": [
+        "Ishga kirayotganda",
+        "Zaharlanish holatida",
+        "Har kuni"
+      ],
+      "x": "«xodimlar har ikki yilda sanitariya minimumini topshiradi»"
+    },
+    {
+      "q": "Oshxona xodimlari har kuni kim tomonidan ko'rikdan o'tkaziladi?",
+      "c": "Hamshira tomonidan",
+      "w": [
+        "Bozor ma'muriyati tomonidan",
+        "Sanitariya vrachi tomonidan",
+        "Tibbiyot punkti tomonidan"
+      ],
+      "x": "«Oshxona xodimlari har kuni hamshira tomonidan ko'rikdan o'tkaziladi»"
+    },
+    {
+      "q": "Zaharlanish holatida infeksiya manbai bo'lgan shaxslar nima qilinadi?",
+      "c": "Zudlik bilan ishdan chetlatiladi",
+      "w": [
+        "Sanitariya daftarchasiga yoziladi",
+        "Takroriy tushuntirish beriladi",
+        "Maxsus kiyim bilan ta'minlanadi"
+      ],
+      "x": "«zaharlanish holatida infeksiya manbai bo'lgan shaxslar zudlik bilan ishdan chetlatiladi yoki oziq-ovqatga aloqasi bo'lmagan ishlarga o'tkaziladi»"
+    },
+    {
+      "q": "Sanitariya kiyimlari qanday saqlanadi?",
+      "c": "Ochiq holda ilgichlarda saqlanadi",
+      "w": [
+        "Uy kiyimi bilan birga saqlanadi",
+        "Shaxsiy buyumlar bilan birga saqlanadi",
+        "Ish joyida to'g'nog'ich bilan saqlanadi"
+      ],
+      "x": "«Sanitariya kiyimlari ochiq holda saqlanadi, ular uchun maishiy xonalarda ilgichlar yoki ochiq shkaflar va poyabzal qo'ygichlar jihozlanadi»"
+    },
+    {
+      "q": "Oziq-ovqat bo'limi xodimlariga ish vaqtida nima taqiqlanadi?",
+      "c": "Uzuk va sirg'a taqish, ovqatlanish va chekish",
+      "w": [
+        "Qo'llarni sovunlab yuvish va tirnoqlarni olish",
+        "Sochlarni yig'ish va toza xalat kiyish",
+        "Shkafda shaxsiy buyumlarni qoldirish"
+      ],
+      "x": "«ish vaqtida uzuk va sirg'a taqish, maxsus kiyimni to'g'nog'ich bilan qistirish, ish joyida ovqatlanish va chekish taqiqlanadi»"
+    },
+    {
+      "q": "Bozorda sanitariya nazorati natijalari qanday rasmiylashtiriladi?",
+      "c": "Kamida ikki nusxada tuziladigan dalolatnoma",
+      "w": [
+        "Ambulator tibbiy kartaga yozilgan ma'lumot",
+        "Jurnalga yoziladigan kasallik varaqasi",
+        "Tibbiy daftarcha shaklidagi ma'lumot"
+      ],
+      "x": "«Nazorat natijalari kamida ikki nusxada tuziladigan dalolatnoma bilan rasmiylashtiriladi»"
+    }
+  ]
+}

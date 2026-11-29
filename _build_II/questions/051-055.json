@@ -1,0 +1,512 @@
+{
+ "051": [
+  {
+   "q": "Sedimentatsiya usulida ozuqa muhitiga ega Petri kosachasi tekshirilayotgan joyda qancha vaqt ochiq qoldiriladi?",
+   "c": "3 daqiqaga",
+   "w": [
+    "24 soatga",
+    "45 daqiqaga",
+    "15 daqiqaga"
+   ],
+   "x": "«Sedimentatsiya, ya'ni cho'ktirish usulida ozuqa muhitiga ega bo'lgan Petri kosachasi tekshirilayotgan joyda 3 daqiqaga ochiq holda qoldiriladi»"
+  },
+  {
+   "q": "Sedimentatsiya usuli yordamida nimani baholash mumkin?",
+   "c": "Xona havosidagi mikroblar dinamikasini taqqoslab baholash mumkin",
+   "w": [
+    "1 m³ havo tarkibidagi mikroblar sonini aniq hisoblash mumkin",
+    "Havodagi stafilokokklar turini aniqlash va hisoblash mumkin",
+    "Havoni bakteriologik filtrlarda tozalash mumkin"
+   ],
+   "x": "«Bu usul 1 m³ havo tarkibidagi mikroblar sonini aniqlashga imkon bermaydi, shu sababli u xona havosidagi mikroblarning dinamikada o'zgarishini (masalan, bir kun davomidagi) taqqoslab baholash uchun qo'llanadi»"
+  },
+  {
+   "q": "Filtrlash usulining mohiyati qanday?",
+   "c": "Mikroblarni suyuq ozuqa muhitiga olib, so'ng qattiq ozuqa muhitiga qayta ekish",
+   "w": [
+    "Havo oqimini ozuqa muhiti yuzasiga urib, koloniyalarni sanash",
+    "Ochiq Petri kosachasini tekshirilayotgan joyda qoldirib, termostatga qo'yish",
+    "Havoni ponasimon teshik orqali aylanuvchi stolchaga so'rish"
+   ],
+   "x": "«Filtrlash usuli havo tarkibida bo'lishi mumkin bo'lgan mikroblarni suyuq ozuqa muhitiga olishni ko'zda tutadi, bundan so'ng suyuq ozuqa muhitini qattiq ozuqa muhitiga qayta ekish talab etiladi»"
+  },
+  {
+   "q": "Havoning mikrobli ifloslanishini aniqlashdagi eng yaxshi usul qaysi?",
+   "c": "Havo oqimini ozuqa muhiti yuzasiga urilishiga asoslangan Krotov usuli",
+   "w": [
+    "Petri kosachasini ochiq qoldiradigan sedimentatsiya usuli",
+    "Havoni suyuq ozuqa muhitiga oladigan filtrlash usuli",
+    "Stafilokokklarni aniqlaydigan tuxum sarig'li agar usuli"
+   ],
+   "x": "«Havoning mikrobli ifloslanishini aniqlashdagi eng yaxshi usul tekshiriluvchi havo oqimini ozuqa muhiti yuzasiga urilishiga asoslangan usul bo'lib, bunda Krotov apparatidan foydalaniladi»"
+  },
+  {
+   "q": "Krotov apparatida tekshiriluvchi havo qayerdan so'riladi?",
+   "c": "Apparat qopqog'idagi ponasimon teshik orqali",
+   "w": [
+    "Petri kosachasining ochiq yuzasi orqali",
+    "Bakteriologik filtr orqali suyuq ozuqa muhitiga",
+    "Termostatdagi aylanib turuvchi stolcha orqali"
+   ],
+   "x": "«Tekshiriluvchi havo apparat qopqog'idagi ponasimon teshik orqali so'riladi va aylanib turuvchi stolchaga o'rnatilgan sterillangan ochiq ozuqa muhiti yuzasiga uriladi»"
+  },
+  {
+   "q": "Namuna 3 daqiqa davomida, havoning o'rtacha tezligi 15 l/daqiqa bo'lganda olindi va kosachada 90 koloniya o'sdi. 1 m³ havodagi mikroblar soni qancha?",
+   "c": "2000 mikroblar",
+   "w": [
+    "1000 mikroblar",
+    "90 mikroblar",
+    "45 mikroblar"
+   ],
+   "x": "«Masalan, namuna 3 daqiqa davomida, havoning o'rtacha tezligi 15 l/daqiqa bo'lganda olinsa, 45 litr havo so'riladi; kosachada 90 koloniya o'ssa, 1 m³ havodagi mikroblar soni (90 · 1000) / 45 = 2000 bo'ladi»"
+  },
+  {
+   "q": "Havo tarkibidagi stafilokokklarni aniqlash uchun qaysi muhitdan foydalaniladi?",
+   "c": "Tuxum sarig'li agardan",
+   "w": [
+    "Gentsian ko'k bo'yoqli qand-qonli agardan",
+    "Suyuq ozuqa muhitidan",
+    "Sterillangan ochiq ozuqa muhitidan"
+   ],
+   "x": "«Havo tarkibidagi stafilokokklarni aniqlash uchun tuxum sarig'li agardan, streptokokklarni aniqlash uchun gentsian ko'k bo'yoqli qand-qonli agardan (Garro muhiti) foydalaniladi»"
+  },
+  {
+   "q": "Operatsiyadan keyin operatsiya xonasi havosida 1 m³ da mikroblar soni qanchadan oshmasa havo toza hisoblanadi?",
+   "c": "1000 dan oshmasa",
+   "w": [
+    "500 dan oshmasa",
+    "1500 dan oshmasa",
+    "2000 dan oshmasa"
+   ],
+   "x": "«Operatsiya xonalarida 1 m³ havoda mikroblar soni 500 dan oshmasa, operatsiyadan keyin esa 1000 dan oshmasa havo toza deb hisoblanadi»"
+  },
+  {
+   "q": "Ma'muriy bino yo'laklari, sanitariya xonalari va sanuzellar qaysi tozalik sinfiga kiradi?",
+   "c": "G sinf (toza emas)",
+   "w": [
+    "B sinf (toza)",
+    "V sinf (shartli toza)",
+    "A sinf (juda toza)"
+   ],
+   "x": "«G sinf (toza emas) — ma'muriy bino yo'laklari, sanitariya xonalari, sanuzellar va ishlatilgan choyshablar saqlanadigan xona»"
+  },
+  {
+   "q": "Operatsiya va operatsiyadan keyingi xonalarda havo muhitining ifloslanishi ustidan nazorat qanday davriylikda o'tkaziladi?",
+   "c": "3 oyda bir marta",
+   "w": [
+    "6 oyda bir marta",
+    "12 oyda bir marta",
+    "Oyda kamida bir marta"
+   ],
+   "x": "«Davolash-profilaktika muassasalarida havo muhitining ifloslanishi ustidan nazorat operatsiya va operatsiyadan keyingi xonalarda, tug'ruq va intensiv terapiya palatalarida 3 oyda bir marta»"
+  }
+ ],
+ "052": [
+  {
+   "q": "Gigiyenik jihatdan to'g'ri tanlangan kiyim tana yuzasida nimani hosil qiladi?",
+   "c": "O'ziga xos mikroiqlim",
+   "w": [
+    "Nam tortish (gigroskopik) xususiyatini",
+    "Issiqlik oqimining zichligini",
+    "Quyosh nurini qaytarish xususiyatini"
+   ],
+   "x": "«Gigiyenik jihatdan to'g'ri tanlangan kiyim tana yuzasida o'ziga xos mikroiqlim hosil qiladi»"
+  },
+  {
+   "q": "Matoning havo o'tkazuvchanligi qancha yuqori bo'lsa, uning issiqlik saqlash xususiyati qanday bo'ladi?",
+   "c": "Shuncha past bo'ladi",
+   "w": [
+    "Shuncha yuqori bo'ladi",
+    "Matoning qalinligiga qarab o'zgaradi",
+    "Namlikka bog'liq bo'ladi"
+   ],
+   "x": "«Matoning havo o'tkazuvchanligi qancha yuqori bo'lsa, uning issiqlikni saqlash xususiyati shuncha past bo'ladi»"
+  },
+  {
+   "q": "Gazlamalarning havodagi suv bug'ini o'ziga singdirib, ma'lum vaqtgacha saqlab turish qobiliyati nima deyiladi?",
+   "c": "Nam tortish (gigroskopik) xususiyati",
+   "w": [
+    "Issiqlik oqimining zichligi",
+    "Namlikni o'tkazish xususiyati",
+    "Quyosh nurini yutish xususiyati"
+   ],
+   "x": "«gazlamalarning havodagi suv bug'ini o'ziga singdirib, ma'lum vaqtgacha saqlab turish qobiliyatiga nam tortish (gigroskopik) xususiyati deyiladi»"
+  },
+  {
+   "q": "Nam tortish xususiyati nima uchun ustki kiyim uchun salbiy hisoblanadi?",
+   "c": "Ustki kiyimning namlanishi issiqlik saqlash xususiyatini kamaytiradi",
+   "w": [
+    "Ustki kiyim quyosh nurini juda ko'p qaytaradi",
+    "Ustki kiyim issiqlikni juda kam o'tkazadi",
+    "Ustki kiyim ter va yog' bezlari faoliyatini kuchaytiradi"
+   ],
+   "x": "«Bu xususiyat ichki kiyim uchun ijobiy, ustki kiyim uchun salbiy hisoblanadi, chunki ustki kiyimning namlanishi issiqlik saqlash xususiyatini kamaytiradi»"
+  },
+  {
+   "q": "Qaysi tola issiqlik o'tkazmaslik xususiyati jihatidan eng muhim hisoblanadi?",
+   "c": "Jun",
+   "w": [
+    "Zig'ir tolasi",
+    "Ipak tolasi",
+    "Paxta tolasi"
+   ],
+   "x": "«Jun issiqlik o'tkazmaslik xususiyati jihatidan eng muhim, zig'ir va ipak tolasi undan keyingi o'rinda turadi»"
+  },
+  {
+   "q": "Sun'iy tolalardan tikilgan kiyimning asosiy kamchiligi nima?",
+   "c": "Nam tortganda uzoq qurishi va issiqlikni ko'p tortib olishi",
+   "w": [
+    "Quyosh nurini qaytarishi va issiqlikni juda kam o'tkazishi",
+    "Yuvganda oldingi ko'rinishini yo'qotishi va g'ovakligi ortishi",
+    "Namni ko'p shimib, ichki kiyim uchun salbiy bo'lishi"
+   ],
+   "x": "«Sun'iy tolalardan tikilgan kiyimning asosiy kamchiligi nam tortganda uzoq qurishi va qurish paytida organizmdan issiqlikni ko'p tortib olishidir»"
+  },
+  {
+   "q": "Qaysi sun'iy tola issiqlikni kam o'tkazishi bilan jun matoga ancha yaqin?",
+   "c": "Lavsan",
+   "w": [
+    "Kapron",
+    "Paxta",
+    "Bumazey"
+   ],
+   "x": "«Lavsan issiqlikni kam o'tkazishi bilan jun matoga ancha yaqin, jun tolasidan uch baravar mustahkam, issiqqa, kimyoviy ta'sirlarga va quyosh nuriga chidamli»"
+  },
+  {
+   "q": "Nurlanish va konveksiya darajasini aniqlash yo'li bilan baholanadigan, tana yuzasidan yo'qotilgan issiqlik miqdori nima deyiladi?",
+   "c": "Issiqlik oqimi",
+   "w": [
+    "Nam tortish xususiyati",
+    "Mikroiqlim harorati",
+    "Havo o'tkazuvchanlik xususiyati"
+   ],
+   "x": "«Nurlanish (radiatsiya) va havo qatlamlari almashuvi (konveksiya) darajasini aniqlash yo'li bilan yo'qotilgan issiqlik miqdori baholanadi va u issiqlik oqimi deyiladi»"
+  },
+  {
+   "q": "Issiqlik oqimining tana yuzasi birligida aniqlanadigan miqdori nima deyiladi?",
+   "c": "Issiqlik oqimining zichligi",
+   "w": [
+    "Tananing o'rtacha harorati",
+    "Matoning havo o'tkazuvchanligi",
+    "Nurlanish va konveksiya darajasi"
+   ],
+   "x": "«Issiqlik oqimining tana yuzasi birligida aniqlanadigan miqdori issiqlik oqimining zichligi bo'lib»"
+  },
+  {
+   "q": "Bir yoshli bolada tana vaznining har bir kilogrammiga to'g'ri keladigan teri yuzasi qancha?",
+   "c": "704 sm² yuzasi",
+   "w": [
+    "426 sm² yuzasi",
+    "291 sm² yuzasi",
+    "71,5 sm² yuzasi"
+   ],
+   "x": "«Bolalar tanasining har bir kilogrammiga to'g'ri keladigan teri yuzasi kattalarnikidan katta: bir yoshli bolada 704 sm², 6 yoshli bolada 426 sm², kattalarda 291 sm²»"
+  }
+ ],
+ "053": [
+  {
+   "q": "Suv tarkibida yod moddasining kam bo'lishi qaysi kasallikni rivojlantiradi?",
+   "c": "Endemik buqoq",
+   "w": [
+    "Nitrat methemoglobinemiya",
+    "Ich terlama",
+    "Brutsellyoz"
+   ],
+   "x": "«Yod yetishmasligi endemik buqoq kasalligining sababi hisoblanadi»"
+  },
+  {
+   "q": "Kunlik yod ehtiyoji qancha?",
+   "c": "Sutkasiga 120–200 mkg",
+   "w": [
+    "Sutkasiga taxminan 70 mkg",
+    "Sutkasiga taxminan 40 mkg",
+    "Sutkasiga taxminan 5 mkg"
+   ],
+   "x": "«Kunlik yod ehtiyoji 120–200 mkg ni tashkil qiladi; sutkasiga shuncha yod tushmasa, odam buqoq kasalligiga uchrashi mumkin»"
+  },
+  {
+   "q": "Organizmga yod yetarli tushmasa nima sodir bo'ladi?",
+   "c": "Qalqonsimon bez faoliyati izdan chiqadi va tiroksin gormoni yetarli hosil bo'lmaydi",
+   "w": [
+    "Tish emalida va suyaklarda o'zgarishlar paydo bo'ladi",
+    "Bolalarning suyak to'qimasi shikastlanadi va tishlar vaqtida chiqmaydi",
+    "Ko'krak yoshidagi bolalarda gormonal buzilishlar kuzatiladi"
+   ],
+   "x": "«Organizmga yod mikroelementi yetarli tushmasa, qalqonsimon bez faoliyati izdan chiqadi va tiroksin gormoni yetarli hosil bo'lmaydi»"
+  },
+  {
+   "q": "Endemik buqoq kasalligida qaysi a'zo kattalashadi?",
+   "c": "Qalqonsimon bez",
+   "w": [
+    "Oshqozon-ichak yo'li",
+    "Markaziy asab tizimi",
+    "Tish emali"
+   ],
+   "x": "«Kasallikda qalqonsimon bez kattalashadi»"
+  },
+  {
+   "q": "Endemik buqoq o'z vaqtida davolanmasa qanday oqibat kuzatiladi?",
+   "c": "Odam jismoniy va aqliy jihatdan orqada qoladi",
+   "w": [
+    "Tish emalida flyuoroz paydo bo'ladi",
+    "Bolalarning suyak to'qimasi shikastlanadi",
+    "Teri va bo'g'im kasalliklari kuzatiladi"
+   ],
+   "x": "«Kasallik o'z vaqtida davolanmasa, odam jismoniy va aqliy jihatdan orqada qoladi, markaziy asab tizimi faoliyatida katta o'zgarishlar ro'y beradi»"
+  },
+  {
+   "q": "O'zbekistonda endemik buqoq qaysi hududda kuzatilgan?",
+   "c": "Farg'ona vodiysida",
+   "w": [
+    "Chuy vodiysida",
+    "Oltoy hududida",
+    "Ural hududida"
+   ],
+   "x": "«O'zbekistonda bu Farg'ona vodiysida kuzatilgan»"
+  },
+  {
+   "q": "Ichimlik suvida yod yetishmasligi nima uchun har doim ham kasallik keltirib chiqarmaydi?",
+   "c": "Oziq-ovqat mahsulotlaridagi yod organizm ehtiyojini qondirishi mumkin",
+   "w": [
+    "Suvdagi yod miqdori har doim organizm ehtiyojidan ortiq bo'ladi",
+    "Qattiq suvdagi tuzlar yod yetishmasligini bartaraf etishi mumkin",
+    "Havo orqali tushadigan yod organizm ehtiyojini to'liq qondiradi"
+   ],
+   "x": "«ichimlik suvida yod yetishmasligi har doim ham kasallik keltirib chiqarmaydi, chunki shaharlarga boshqa hududlardan olib kelinadigan oziq-ovqat mahsulotlari tarkibidagi yod organizm ehtiyojini qondirishi mumkin»"
+  },
+  {
+   "q": "Yod yetishmasligi hududlarida aholini yod bilan ta'minlash uchun taomlar tayyorlashda nima ishlatiladi?",
+   "c": "Davlat standartiga mos yodlangan tuz",
+   "w": [
+    "Ftor qo'shilgan ichimlik suvi",
+    "Kollektor-zovur suvlari",
+    "Qattiq suvda qaynatilgan idishlar"
+   ],
+   "x": "«taomlar tayyorlashda faqat davlat standartiga mos yodlangan tuz ishlatiladi»"
+  },
+  {
+   "q": "Bir litr suvda ftor 2–8 mg ga yetsa, tish emalida va suyaklarda qanday o'zgarishlar paydo bo'lishi mumkin?",
+   "c": "Flyuoroz",
+   "w": [
+    "Kariyes",
+    "Vabo",
+    "Leptospiroz"
+   ],
+   "x": "«Bir litr suvda ftor 2–8 mg ga yetsa, tish emalida va suyaklarda o'zgarishlar (flyuoroz) paydo bo'lishi mumkin»"
+  },
+  {
+   "q": "Suvning qattiqligi 1 litr suvdagi qaysi tuzlar miqdori bilan aniqlanadi?",
+   "c": "Kalsiy va magniy tuzlari",
+   "w": [
+    "Yod va marganets tuzlari",
+    "Mis va rux tuzlari",
+    "Strontsiy va kobalt tuzlari"
+   ],
+   "x": "«qattiqlik 1 litr suvdagi kalsiy va magniy tuzlari miqdori bilan aniqlanadi»"
+  }
+ ],
+ "054": [
+  {
+   "q": "Umumiy dozimetrik nazoratda ishchi joyi va tutash xonalarda nima aniqlanadi?",
+   "c": "Ekspozitsion doza quvvatini",
+   "w": [
+    "Shaxsiy doza yuklamasini",
+    "Radioaktiv aerozollar miqdorini",
+    "Yarim kuchsizlantirish qavatini"
+   ],
+   "x": "«ishchi joyi va tutash xonalarda ionlovchi nur manbasi ishlab turgan paytda ekspozitsion doza quvvatini aniqlash yo'li bilan o'tkaziladi»"
+  },
+  {
+   "q": "Shaxsiy dozimetrik nazoratning vazifasi nima?",
+   "c": "Tashqi nurlanishning barcha turlaridan shaxsiy doza yuklamasini aniqlash",
+   "w": [
+    "Himoya vositalari sifatini ishchi joyida va tutash xonalarda baholash",
+    "Radioaktiv gazlar va aerozollar miqdorini nazorat qilish",
+    "Ekran qalinligini hisoblash va nurlanishni kuchsizlantirish"
+   ],
+   "x": "«Shaxsiy dozimetrik nazorat A kategoriya ishchilarida tashqi nurlanishning barcha turlaridan shaxsiy doza yuklamasini aniqlash uchun o'tkaziladi»"
+  },
+  {
+   "q": "Dozimetrik o'lchashlar pol yuzasidan qanday balandliklarda olib borilishi tavsiya etiladi?",
+   "c": "160–170 sm, 120–130 sm va 60–75 sm",
+   "w": [
+    "200–300 sm, 120–130 sm va 15–3000 sm",
+    "160–170 sm, 200–300 sm va 60–75 sm",
+    "15–3000 sm, 160–170 sm va 120–130 sm"
+   ],
+   "x": "«dozimetrik o'lchashlar pol yuzasidan 160–170 sm, 120–130 sm va 60–75 sm balandliklarda olib borilishi tavsiya etiladi»"
+  },
+  {
+   "q": "DRG-05 dozimetri nimani o'lchashga mo'ljallangan?",
+   "c": "Nurlanishning ekspozitsion doza quvvatini o'lchashga",
+   "w": [
+    "Shaxsiy doza yuklamasini plyonkada qayd qilishga",
+    "Radioaktiv gazlar miqdorini o'lchashga",
+    "Detektorni 500 °C gacha qizdirishga"
+   ],
+   "x": "«DRG-05 dozimetri nurlanishning ekspozitsion doza quvvatini o'lchashga mo'ljallangan»"
+  },
+  {
+   "q": "DRG-05 asbobining qabul qiluvchi qismi nima?",
+   "c": "Sintillyatsion hisoblagich",
+   "w": [
+    "Qayta hisoblash qurilmasi",
+    "Sonli indikator",
+    "Signal taxtasi"
+   ],
+   "x": "«qabul qiluvchi qismi sintillyatsion hisoblagich, qayd qiluvchi qismi qayta hisoblash qurilmasi, sonli indikator, signal taxtasi va ish rejimini o'zgartiruvchi panelni o'z ichiga oladi»"
+  },
+  {
+   "q": "DRG-05 da «Kompens» tugmasi bosilganda nima kompensatsiya qilinadi?",
+   "c": "Asbobning xususiy foni",
+   "w": [
+    "Beta-nurlanish dozasi",
+    "Kutilayotgan doza quvvati",
+    "Sintillyatsion hisoblagich stakani"
+   ],
+   "x": "«asbobning xususiy foni kompensatsiya qilinadi»"
+  },
+  {
+   "q": "Shaxsiy fotonazoratda nurlanishni qayd qilish uchun qaysi plyonkalar ishlatiladi?",
+   "c": "RM-5 plyonkalari",
+   "w": [
+    "DTR-4 detektorlari",
+    "RM-1710 plyonkalari",
+    "UTD-01 plyonkalari"
+   ],
+   "x": "«nurlanishni qayd qilish uchun RM-5 plyonkalari ishlatiladi»"
+  },
+  {
+   "q": "Termolyuminessent usulning mohiyati nimada?",
+   "c": "Qizdirilganda yutilgan energiya yorug'lik shaklida ajraladi va miqdori dozaga proporsional",
+   "w": [
+    "Plyonkaga kimyoviy ishlov berilib, densitometrda tekshiriladi",
+    "Sintillyatsion hisoblagich yutilgan dozani sonli indikatorda ko'rsatadi",
+    "Detektor 500 °C gacha qizdirilib tozalanadi va qayta ishlatiladi"
+   ],
+   "x": "«qizdirilganda yutilgan energiya yorug'lik shaklida ajraladi va uning miqdori yutilgan dozaga proporsional»"
+  },
+  {
+   "q": "1 MeV energiyada qaysi material uchun yarim kuchsizlantirish qavati 6,9 sm ga teng?",
+   "c": "Beton",
+   "w": [
+    "Qo'rg'oshin",
+    "Temir",
+    "Radiy"
+   ],
+   "x": "«1 MeV energiyada qo'rg'oshin uchun 1,3 sm, temir uchun 2,4 sm, beton uchun 6,9 sm»"
+  },
+  {
+   "q": "Nurlanishni kuchsizlantirish karraligi K qanday topiladi?",
+   "c": "Ish joyida aniqlangan doza quvvatining ruxsat etilgan doza quvvatiga nisbati",
+   "w": [
+    "Ruxsat etilgan doza quvvatining ish joyida aniqlangan doza quvvatiga nisbati",
+    "Manba faolligining masofaga nisbati",
+    "Nurlanish vaqtining izotop gamma-doimiysiga nisbati"
+   ],
+   "x": "«nurlanishni kuchsizlantirish karraligi K = Rx / Rd topiladi (Rx — ish joyida aniqlangan doza quvvati, Rd — ruxsat etilgan doza quvvati)»"
+  }
+ ],
+ "055": [
+  {
+   "q": "Oshxona tekshiruvi natijalari qanday hujjat bilan rasmiylashtiriladi?",
+   "c": "Kamida ikki nusxada tuziladigan dalolatnoma",
+   "w": [
+    "Sanitariya daftarchasiga yozilgan yozuv",
+    "Xizmat guvohnomasi va savolnoma",
+    "Tekshiruv dasturi va savolnoma"
+   ],
+   "x": "«tekshiruv natijalari kamida ikki nusxada tuziladigan dalolatnoma bilan rasmiylashtiriladi»"
+  },
+  {
+   "q": "Oshxonada idishlar (likopcha, kosa, piyola) qaysi materialdan bo'ladi?",
+   "c": "Chinnidan",
+   "w": [
+    "Alyuminiydan",
+    "Plastmassadan",
+    "Duralyuminiydan"
+   ],
+   "x": "«Idishlar (likopcha, kosa, piyola) chinni, qoshiq, sanchqi va pichoqlar zanglamaydigan po'latdan bo'ladi»"
+  },
+  {
+   "q": "Taxtakach va stollar markirovkasida XG belgisi qanday mahsulotni bildiradi?",
+   "c": "Xom go'shtni",
+   "w": [
+    "Xom baliqni",
+    "Xom sabzavotni",
+    "Xamirni"
+   ],
+   "x": "«XG (xom go'sht), PG (pishgan go'sht), XB (xom baliq), PB (pishgan baliq), XS (xom sabzavot), PS (pishgan sabzavot), G (gastronom mahsulotlar), N (non), X (xamir)»"
+  },
+  {
+   "q": "Oshxonada idishlarning zaxirasi qancha bo'lishi kerak?",
+   "c": "Har bir bolaga 2 komplekt",
+   "w": [
+    "Har bir bolaga 1 komplekt",
+    "Har 20 bolaga 1 komplekt",
+    "Har bir bolaga 90 komplekt"
+   ],
+   "x": "«zaxirada har bir bolaga 2 komplekt bo'lishi kerak»"
+  },
+  {
+   "q": "Ovqatxonaga kirishda nechta bolaga 1 ta qo'l yuvgich o'rnatiladi?",
+   "c": "Har 20 bolaga",
+   "w": [
+    "Har 90 bolaga",
+    "Har 10 bolaga",
+    "Har 15 bolaga"
+   ],
+   "x": "«ovqatxonaga kirishda har 20 bolaga 1 ta qo'l yuvgich o'rnatilib»"
+  },
+  {
+   "q": "Tez buziluvchi mahsulotlar yilning issiq faslida qanday haroratni saqlaydigan transportda keltiriladi?",
+   "c": "+2...+6 °C haroratni",
+   "w": [
+    "+60...+65 °C haroratni",
+    "+15 ± 2 °C haroratni",
+    "+40 °C haroratni"
+   ],
+   "x": "«yilning issiq faslida +2...+6 °C haroratni saqlaydigan sovutgichli transportda keltiriladi»"
+  },
+  {
+   "q": "Iste'mol idishlari ikkinchi vannada qanday chayiladi?",
+   "c": "Kamida 65 °C suvda chayiladi",
+   "w": [
+    "Kamida 45 °C suvda chayiladi",
+    "Kamida 40 °C suvda chayiladi",
+    "50 °C suvda chayiladi"
+   ],
+   "x": "«ikkinchi vannada kamida 65 °C issiq suvda chayiladi va maxsus stellajlarda quritiladi»"
+  },
+  {
+   "q": "Salat va ichimliklar harorati qanday bo'lishi kerak?",
+   "c": "+15 °C dan past bo'lmasligi kerak",
+   "w": [
+    "+60 °C dan past bo'lmasligi kerak",
+    "+45 °C dan past bo'lmasligi kerak",
+    "+65 °C dan yuqori bo'lmasligi kerak"
+   ],
+   "x": "«Salat va ichimliklar harorati +15 °C dan past bo'lmasligi, sut mahsulotlari +15 ± 2 °C da berilishi, ularni tarqatishdan oldin xona haroratida saqlash bir soatdan oshmasligi kerak»"
+  },
+  {
+   "q": "Maktabgacha yoshdagi bolalar oshqozonida ovqatning hazm bo'lishi qancha davom etadi?",
+   "c": "3–3,5 soat",
+   "w": [
+    "2 soat",
+    "1 soat",
+    "30 daqiqa"
+   ],
+   "x": "«maktabgacha yoshdagi bolalar oshqozonida ovqatning hazm bo'lishi 3–3,5 soat davom etadi»"
+  },
+  {
+   "q": "Oshxonada taxtakachlar qanday bo'lishi kerak?",
+   "c": "Qattiq daraxt navlaridan, yuzasi tekis va yorilmagan",
+   "w": [
+    "Presslangan fanerdan, yuzasi tekis va yorilmagan",
+    "Plastmassadan, yuzasi yaxlit va yorilmagan",
+    "Alyuminiydan, yuzasi tekis va zanglamaydigan"
+   ],
+   "x": "«Taxtalar qattiq daraxt navlaridan, yuzasi tekis va yorilmagan bo'lishi kerak»"
+  }
+ ]
+}

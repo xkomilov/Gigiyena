@@ -1,0 +1,512 @@
+{
+ "111": [
+  {
+   "q": "Shovqin kasalligi nima?",
+   "c": "Shovqin ta'sirida organizmda yuzaga keladigan o'zgarishlar majmui",
+   "w": [
+    "Tebranish ta'sirida organizmda yuzaga keladigan o'zgarishlar majmui",
+    "Ultratovush ta'sirida organizmda yuzaga keladigan o'zgarishlar majmui",
+    "Infratovush ta'sirida organizmda yuzaga keladigan o'zgarishlar majmui"
+   ],
+   "x": "«yuzaga keladigan o'zgarishlar majmui shovqin kasalligi deb ataladi»"
+  },
+  {
+   "q": "Shovqinning organizmga ta'siri nimalar bilan belgilanadi?",
+   "c": "Chastotasi, kuchi va ta'sir doimiyligi",
+   "w": [
+    "Amplitudasi, intensivligi va to'lqin uzunligi",
+    "Tebranish ko'rsatkichlari, sovuq va statik zo'riqish",
+    "Shovqin chiqaruvchi sexlar va sanitariya-himoya zonasi"
+   ],
+   "x": "«Shovqinning organizmga ta'siri chastotasi, kuchi va ta'sir doimiyligi bilan belgilanadi»"
+  },
+  {
+   "q": "Ogohlantiruvchi sanitariya nazorati doirasida shovqinning oldini olish qaysi bosqichlarda amalga oshiriladi?",
+   "c": "Yangi mashina, stanok va asboblarni loyihalash va sinash bosqichlarida",
+   "w": [
+    "Ishlab chiqarish korxonalarida davriy tibbiy ko'riklar o'tkazish bosqichlarida",
+    "Shovqin yutuvchi materiallar o'rnatiladigan tarqalish yo'li bosqichlarida",
+    "Ishchilar shaxsiy himoya vositalaridan foydalanayotgan ish bosqichlarida"
+   ],
+   "x": "«yangi mashina, stanok va asboblarni loyihalash va sinash bosqichlarida shovqinning oldini olish»"
+  },
+  {
+   "q": "Shovqinga qarshi texnologik jarayonni o'zgartirishga qaysi misol keltiriladi?",
+   "c": "Parchinlashni payvandlash bilan, shtamplashni presslash bilan almashtirish",
+   "w": [
+    "Payvandlashni parchinlash bilan, presslashni shtamplash bilan almashtirish",
+    "Shovqin chiqaruvchi sexlarni alohidalash va atrofni ko'kalamzorlashtirish bilan almashtirish",
+    "Rezina kigiz va bitumni shovqin yutuvchi daraxtlar ekish bilan almashtirish"
+   ],
+   "x": "«parchinlashni payvandlash bilan, shtamplashni presslash bilan almashtirish»"
+  },
+  {
+   "q": "Shovqinni tarqalish yo'lida kamaytirish uchun qanday vositalar qo'llanadi?",
+   "c": "Rezina kigiz, bitum kabi shovqin yutuvchi materiallar va so'ndirgichlar",
+   "w": [
+    "Rezinali qo'lqop va etik kabi shaxsiy himoya vositalari va so'ndirgichlar",
+    "Tebranishni yutuvchi va izolyatsiyalovchi materiallar hamda ko'kalamzorlashtirish",
+    "Rezina qoplamlar bilan o'ralgan vibroasboblar va shovqin o'lchagichlar"
+   ],
+   "x": "«shovqin yutuvchi materiallar (rezina kigiz, bitum) va so'ndirgichlar qo'llanadi»"
+  },
+  {
+   "q": "Tebranishga qarshi kurashda eng samarali tadbir qaysi?",
+   "c": "Ogohlantiruvchi sanitariya nazorati",
+   "w": [
+    "Fizioterapevtik muolajalar va vitaminlar qabul qilish",
+    "Rezinali qo'lqop va etik kiyib ishlash",
+    "Davriy tibbiy ko'riklar o'tkazish"
+   ],
+   "x": "«Tebranishga qarshi kurashda eng samarali tadbir — ogohlantiruvchi sanitariya nazorati»"
+  },
+  {
+   "q": "Ultratovush qaysi chastota oralig'idagi mexanik tebranishlardan iborat?",
+   "c": "20 kGts dan 10⁹ Gts gacha bo'lgan tebranishlar",
+   "w": [
+    "110 dB gacha bo'lgan kontakt zonasidagi tebranishlar",
+    "0,1 Vt/sm² gacha bo'lgan quvvatdagi tebranishlar",
+    "135 dB gacha bo'lgan intensivlikdagi tebranishlar"
+   ],
+   "x": "«20 kGts dan 10⁹ Gts gacha bo'lgan mexanik tebranishlardan iborat»"
+  },
+  {
+   "q": "Ultratovush intensivligi qancha dan oshganda uni masofadan boshqarish tavsiya etiladi?",
+   "c": "135 dB dan oshganda",
+   "w": [
+    "110 dB dan oshganda",
+    "120 dBA dan oshganda",
+    "90 dBA dan oshganda"
+   ],
+   "x": "«intensivlik 135 dB dan oshganda masofadan boshqarish»"
+  },
+  {
+   "q": "Infratovush qanday tovushlarni o'z ichiga oladi?",
+   "c": "16 Gts gacha bo'lgan past tovushlarni",
+   "w": [
+    "20 kGts gacha bo'lgan yuqori tovushlarni",
+    "110 dB gacha bo'lgan kontakt tovushlarni",
+    "80 dBA gacha bo'lgan ish joyi tovushlarni"
+   ],
+   "x": "«16 Gts gacha bo'lgan past tovushlarni o'z ichiga oladi»"
+  },
+  {
+   "q": "Doimiy ish joylarida shovqinning umumiy va ekvivalent darajasi qancha dBA dan oshmasligi kerak?",
+   "c": "80 dBA dan oshmasligi kerak",
+   "w": [
+    "76 dBA dan oshmasligi kerak",
+    "90 dBA dan oshmasligi kerak",
+    "120 dBA dan oshmasligi kerak"
+   ],
+   "x": "«Doimiy ish joylarida shovqinning umumiy va ekvivalent darajasi 80 dBA dan oshmasligi kerak»"
+  }
+ ],
+ "112": [
+  {
+   "q": "Ekspress usullar nimaga imkon beradi?",
+   "c": "Moddaning havoda bor-yo'qligi va taxminiy miqdorini joyning o'zida aniqlashga",
+   "w": [
+    "Moddaning aniq miqdorini laboratoriyada optik usullar bilan aniqlashga",
+    "Havoning harorati va nisbiy namligini joyning o'zida aniqlashga",
+    "Moddaning ruxsat etilgan miqdori va umumiy xatosini aniqlashga"
+   ],
+   "x": "«joyning o'zida, qisqa vaqt ichida moddaning havoda bor-yo'qligi va taxminiy miqdorini aniqlashga imkon beradi»"
+  },
+  {
+   "q": "Ekspress usullarning asosiy kamchiligi nima?",
+   "c": "Sezgirligi yetarli emasligi",
+   "w": [
+    "Natijani olish uchun 10 daqiqadan ko'p vaqt ketishi",
+    "Faqat uglerod oksidini aniqlay olishi",
+    "Namuna olishda aspirator va indikator naychalar kerakligi"
+   ],
+   "x": "«ekspress usullar sezgirligi yetarli emasligi bilan farqlanadi»"
+  },
+  {
+   "q": "Ekspress usulning uch guruhidan biri qaysi?",
+   "c": "Eritmalar rangini avvaldan tayyorlangan standart shkalaga solishtirish",
+   "w": [
+    "Sinamani laboratoriyada polyarografiya yordamida aniqlash",
+    "Havo tezligini reometr bilan belgilab aniqlash",
+    "Kolorimetriya va nefelometriya usullarida aniqlash"
+   ],
+   "x": "«eritmalar (suyuqlik) rangini avvaldan tayyorlangan standart shkalaga solishtirib aniqlash»"
+  },
+  {
+   "q": "Indikator naychali usulda gaz konsentratsiyasi nimaga to'g'ri proporsional?",
+   "c": "Rangi o'zgargan kukun uzunligiga",
+   "w": [
+    "Naychadan o'tgan havoning harorati va namligiga",
+    "Aspiratorning ishlash tezligi va quvvatiga",
+    "Shisha naychaning umumiy uzunligi va hajmiga"
+   ],
+   "x": "«rangi o'zgargan kukun uzunligi gaz konsentratsiyasiga to'g'ri proporsional»"
+  },
+  {
+   "q": "Uglerod oksidini universal gazoanalizatorlarda ekspress usulda aniqlash qaysi konsentratsiyada qo'llanadi?",
+   "c": "15–20 mg/m³ dan yuqori",
+   "w": [
+    "0,5 mg/m³ dan yuqori",
+    "10 mg/m³ dan yuqori",
+    "25 mg/m³ dan yuqori"
+   ],
+   "x": "«uglerod oksidi konsentratsiyasi yuqori bo'lganda (15–20 mg/m³ dan yuqori)»"
+  },
+  {
+   "q": "Uglerod oksidini ekspress usulda aniqlashda namuna olish va tahlil qancha vaqt oladi?",
+   "c": "10 daqiqadan ko'p vaqt olmaydi",
+   "w": [
+    "20 daqiqadan ko'p vaqt olmaydi",
+    "1,5 soatdan ko'p vaqt olmaydi",
+    "2 soatdan ko'p vaqt olmaydi"
+   ],
+   "x": "«namuna olish va tahlil 10 daqiqadan ko'p vaqt olmaydi»"
+  },
+  {
+   "q": "Ish joyi havosi deb nimaga aytiladi?",
+   "c": "Yer sathidan 2 m balandlikdagi doimiy yoki vaqtincha ish joylari joylashgan kenglikka",
+   "w": [
+    "Yer sathidan 2 m balandlikdagi sinama olish nuqtalari belgilangan xona eskiziga",
+    "Avtomobil magistrali yaqinidagi qurilish chizig'i joylashgan kenglikka",
+    "Ishlayotgan dastgoh va moslamalar joylashgan xona havosiga"
+   ],
+   "x": "«Ish joyi havosi deb yer sathidan 2 m balandlikdagi doimiy yoki vaqtincha ish joylari joylashgan kenglikka aytiladi»"
+  },
+  {
+   "q": "Laboratoriya usullari aniqlanayotgan moddaning ruxsat etilgan miqdorining qancha qismini aniqlay olishi shart?",
+   "c": "Kamida 0,5 qismini",
+   "w": [
+    "Kamida 0,1 qismini",
+    "Kamida 1 qismini",
+    "Kamida 10 qismini"
+   ],
+   "x": "«aniqlanayotgan moddaning ruxsat etilgan miqdorining kamida 0,5 qismini aniqlay olishi»"
+  },
+  {
+   "q": "Havoda kimyoviy moddalar miqdori ustidan davriy nazorat I sinfga kiradigan moddalar uchun qanday davriylikda o'tkaziladi?",
+   "c": "10 kunda 1 marta",
+   "w": [
+    "1 oyda 1 marta",
+    "Kamida har chorakda bir marta",
+    "Har 2 oyda 1 marta"
+   ],
+   "x": "«I sinfga kiradigan moddalar uchun 10 kunda 1 marta»"
+  },
+  {
+   "q": "Ekspress usul natijasi shubhali yoki me'yordan yuqori bo'lsa nima qilinadi?",
+   "c": "Havo sinamasi laboratoriyada aniqroq usul bilan tahlil qilinadi",
+   "w": [
+    "Sinama olish nuqtalari xona eskizida qayta belgilanadi",
+    "Havo tezligi reometr bilan qayta belgilanib, o'lchash takrorlanadi",
+    "Natija ruxsat etilgan miqdor bilan solishtirilmasdan bayonnomaga yoziladi"
+   ],
+   "x": "«natija shubhali yoki me'yordan yuqori bo'lsa, havo sinamasi laboratoriyada aniqroq usul bilan tahlil qilinadi»"
+  }
+ ],
+ "113": [
+  {
+   "q": "Nefelometriya nima?",
+   "c": "Moddani zarrachalari sochgan yorug'lik oqimining intensivligi bo'yicha tekshirish usuli",
+   "w": [
+    "Moddani eritmasining yorug'lik yutish darajasi bo'yicha tekshirish usuli",
+    "Moddani cho'ktiruvchi eritma bilan titrlab tekshirish usuli",
+    "Moddani zarrachalari massasi bo'yicha filtrda tortib tekshirish usuli"
+   ],
+   "x": "«moddani uning zarrachalari sochgan yorug'lik oqimining intensivligi bo'yicha tekshirish va tahlil qilish usulidir»"
+  },
+  {
+   "q": "Sochilgan yorug'lik oqimining intensivligi nimalarga bog'liq?",
+   "c": "Zarrachalar konsentratsiyasiga va zarrachalar hajmiga",
+   "w": [
+    "Sochgich shishasining xiraligi va asbob xatosiga",
+    "Titrlash egri chizig'i va cho'ktiruvchi hajmiga",
+    "Havo namunalash nasosi va k-omil rangiga"
+   ],
+   "x": "«tahlil qilinayotgan namunadagi zarrachalar konsentratsiyasiga va zarrachalar hajmiga bog'liq»"
+  },
+  {
+   "q": "Nefelometriyada tahlil qilinayotgan moddaning reaksiya mahsuloti qanday bo'lishi kerak?",
+   "c": "Amalda erimaydigan bo'lishi va muallaq zarrachalar hosil qilishi",
+   "w": [
+    "Amalda erimaydigan bo'lishi, lekin zarrachalar hosil qilmasligi",
+    "Muallaq zarrachalar o'rniga gaz molekulalari hosil qilishi",
+    "Zarrachalar sochgan yorug'likni to'liq yutib, xiralik hosil qilishi"
+   ],
+   "x": "«reaksiya mahsuloti amalda erimaydigan bo'lishi va muallaq zarrachalar hosil qilishi kerak»"
+  },
+  {
+   "q": "Suyuqliklarda kalibrlash uchun standart sifatida qanday modda ishlatiladi?",
+   "c": "Bir xil o'lchamli barqaror sintetik modda formazin",
+   "w": [
+    "Bir xil o'lchamli barqaror kolloid modda jelatin",
+    "Bir xil o'lchamli barqaror cho'ktiruvchi modda xlorid",
+    "Bir xil o'lchamli barqaror suspenziya modda sulfat"
+   ],
+   "x": "«bir xil o'lchamli barqaror sintetik modda — formazin standart sifatida ishlatiladi»"
+  },
+  {
+   "q": "Nefelometrda sochilgan nurni qayd etuvchi detektor nur manbaiga nisbatan qanday burchakda o'rnatiladi?",
+   "c": "Nur manbaiga nisbatan 90° burchakda",
+   "w": [
+    "Nur manbaiga nisbatan 45° burchakda",
+    "Nur manbaiga nisbatan 180° burchakda",
+    "Nur manbaiga nisbatan 30° burchakda"
+   ],
+   "x": "«sochilgan nurni qayd etuvchi detektor (nur manbaiga nisbatan 90° burchakda)»"
+  },
+  {
+   "q": "Nefelometr optik kamerasini himoyalovchi toza havo qatlami (sheath air) nima vazifani bajaradi?",
+   "c": "Zarrachalarning kamerada to'planib cho'kishining oldini oladi",
+   "w": [
+    "Zarrachalarning kamerada to'planib cho'kishini tezlashtiradi",
+    "Gaz sochgan yorug'likni detektorga to'liq qaytaradi",
+    "Nur manbai va kyuveta orasidagi nurni cheklaydi"
+   ],
+   "x": "«u zarrachalarning kamerada to'planib cho'kishining oldini oladi»"
+  },
+  {
+   "q": "Nefelometrda asbob doimiysi qaysi shartdan aniqlanadi?",
+   "c": "Zarrachalar bo'lmaganda sochilish koeffitsienti nolga teng bo'lishi shartidan",
+   "w": [
+    "Zarrachalar bo'lmaganda yorug'lik detektorga to'liq qaytishi shartidan",
+    "Zarrachalar ko'p bo'lganda sochilish koeffitsienti birga teng bo'lishi shartidan",
+    "Gaz sochilishi zarrachalar sochilishiga teng bo'lishi shartidan"
+   ],
+   "x": "«Zarrachalar bo'lmaganda sochilish koeffitsienti nolga teng bo'lishi shartidan asbob doimiysi aniqlanadi»"
+  },
+  {
+   "q": "Nefelometrik titrlashda ekvivalentlik nuqtasida nima sodir bo'ladi?",
+   "c": "Xiralik o'sishi to'xtaydi",
+   "w": [
+    "Xiralik o'sishi tezlashadi, zarrachalar hajmi ortadi",
+    "Zarrachalar koagulyatsiyaga uchrab cho'kadi",
+    "Sochilgan yorug'lik intensivligi keskin ortadi"
+   ],
+   "x": "«ekvivalentlik nuqtasida xiralik o'sishi to'xtaydi»"
+  },
+  {
+   "q": "Nefelometriya asosan qaysi moddalarni aniqlash uchun qo'llanadi?",
+   "c": "Xloridlarni AgCl va sulfatlarni BaSO₄ suspenziyasi shaklida",
+   "w": [
+    "Immunoglobulinlar va komplementni antigen-antitana reaksiyasi shaklida",
+    "Formazin va MakFarland suspenziyasini standart inokulyum shaklida",
+    "Ksenon va simob bug'lari lampalarini nur manbai shaklida"
+   ],
+   "x": "«Nefelometriya asosan xloridlarni (AgCl suspenziyasi shaklida) va sulfatlarni (BaSO₄ suspenziyasi shaklida)»"
+  },
+  {
+   "q": "Nima uchun nefelometriya nazariy jihatdan turbidimetriyadan sezgirroq?",
+   "c": "Sochilgan nur quvvati zarrachalar massaviy konsentratsiyasiga to'g'ridan-to'g'ri proporsional",
+   "w": [
+    "Sochilgan nur quvvati kyuveta hajmiga to'g'ridan-to'g'ri proporsional",
+    "Yutilgan nur quvvati monoxromator to'lqin uzunligiga teskari proporsional",
+    "Sochilgan nur quvvati nur manbai quvvatiga to'g'ridan-to'g'ri proporsional"
+   ],
+   "x": "«Sochilgan nur quvvati zarrachalar massaviy konsentratsiyasiga to'g'ridan-to'g'ri proporsional bo'lgani uchun nefelometriya nazariy jihatdan turbidimetriyadan sezgirroq»"
+  }
+ ],
+ "114": [
+  {
+   "q": "Doimiy ish joyi deb qanday joyga aytiladi?",
+   "c": "Ish kunining 50 foizi yoki kamida 2 soati o'tadigan joyga",
+   "w": [
+    "Ish kunining 25 foizi yoki kamida 1,5 soati o'tadigan joyga",
+    "Yer sathidan 2 m balandlikda vaqtincha ish bajariladigan joyga",
+    "Ish kuni mobaynida bir marta sinama olinadigan joyga"
+   ],
+   "x": "«Doimiy ish joyi — ish kunining 50 foizi yoki kamida 2 soati o'tadigan joy»"
+  },
+  {
+   "q": "Aspiratsion usulda havo sinamasi qanday olinadi?",
+   "c": "Ma'lum miqdordagi havo yutish muhitlari orqali o'tkazilib, modda ajratib olinadi",
+   "w": [
+    "Ma'lum hajmdagi idishlar tahlil qilinadigan havo bilan bir yo'la to'ldiriladi",
+    "Changlangan havoning ma'lum miqdori avvaldan tortilgan filtrlar orqali o'tkaziladi",
+    "Ma'lum miqdordagi havo changyutgich orqali Petri idishiga yig'iladi"
+   ],
+   "x": "«Aspiratsion usulda ma'lum miqdordagi havo maxsus yutish muhitlari orqali o'tkazilib, aniqlanayotgan kimyoviy modda ajratib olinadi»"
+  },
+  {
+   "q": "Bir vaqtlik usul qachon qo'llanadi?",
+   "c": "Aniqlanayotgan modda miqdori havoda ko'p bo'lganda",
+   "w": [
+    "Aniqlanayotgan modda miqdori havoda kam bo'lganda",
+    "Aniqlanayotgan modda havoda chang holatida bo'lganda",
+    "Sinama olish nuqtalari xona eskizida belgilanmaganda"
+   ],
+   "x": "«bu usul yuqori sezgir bo'lib, aniqlanayotgan modda miqdori havoda ko'p bo'lganda qo'llanadi»"
+  },
+  {
+   "q": "Havodagi chang sinamasi qanday usulda olinadi?",
+   "c": "Changlangan havoning ma'lum miqdori avvaldan og'irligi aniq AFA filtrlari orqali o'tkaziladi",
+   "w": [
+    "Changlangan havo silikagel solingan Polejayev moslamasi orqali o'tkaziladi",
+    "Changlangan havo bir vaqtlik usulda vakuum yo'li bilan idishlarga to'ldiriladi",
+    "Changlangan havo Drexler moslamasidagi suyuq yutish muhitidan o'tkaziladi"
+   ],
+   "x": "«Havodagi chang sinamasi tortish usulida olinadi: changlangan havoning ma'lum miqdori avvaldan og'irligi aniq bo'lgan AFA filtrlari orqali o'tkaziladi»"
+  },
+  {
+   "q": "Chang sinamasi olishda filtr orqali o'tadigan havo tezligi qanday bo'lishi kerak?",
+   "c": "Kamida 10 l/daqiqa",
+   "w": [
+    "Kamida 1 l/daqiqa",
+    "Kamida 5 l/daqiqa",
+    "Kamida 20 l/daqiqa"
+   ],
+   "x": "«chang uchun filtr orqali o'tadigan havo tezligi kamida 10 l/daqiqa bo'lishi kerak»"
+  },
+  {
+   "q": "Qattiq yutish muhitlariga nimalar kiradi?",
+   "c": "AFA filtri, silikagel, aktivlangan ko'mir",
+   "w": [
+    "Polejayev, Drexler va Zaytsev yutish moslamalari",
+    "Reometr, aspirator va analitik tarozi",
+    "Allonj, filtr ushlagichlari va changyutgich"
+   ],
+   "x": "«o'z sathida moddani mexanik ushlab qoladi (AFA filtri, silikagel, aktivlangan ko'mir va h.k.)»"
+  },
+  {
+   "q": "Yutish muhitidan o'tayotgan havo tezligi nima yordamida belgilanadi?",
+   "c": "Reometrlar yordamida",
+   "w": [
+    "Aspiratorlar yordamida",
+    "Changyutgich yordamida",
+    "Analitik tarozi yordamida"
+   ],
+   "x": "«yutish muhitidan o'tayotgan havo tezligi reometrlar yordamida belgilanadi»"
+  },
+  {
+   "q": "Havo sinamasini tahlil qilish usulining umumiy xatosi qancha bo'lishi shart?",
+   "c": "25 foizdan oshmasligi shart",
+   "w": [
+    "10 foizdan oshmasligi shart",
+    "50 foizdan oshmasligi shart",
+    "0,5 foizdan oshmasligi shart"
+   ],
+   "x": "«umumiy xatosi 25 foizdan oshmasligi shart»"
+  },
+  {
+   "q": "Havodagi anilin miqdorini aniqlashda eritmaning rang zichligi fotoelektrokolorimetrda qanday to'lqin uzunligida o'lchanadi?",
+   "c": "660 mμ to'lqin uzunligida",
+   "w": [
+    "330 mμ to'lqin uzunligida",
+    "10 mμ to'lqin uzunligida",
+    "20 mμ to'lqin uzunligida"
+   ],
+   "x": "«rang zichligi 660 mμ to'lqin uzunligida aniqlanadi»"
+  },
+  {
+   "q": "Sinama olish usullari va asboblarini tanlashda nimalar hisobga olinadi?",
+   "c": "Moddaning fizik holati, havodagi taxminiy miqdori va tahlil usulining sezgirligi",
+   "w": [
+    "Vrachning ish vaqti, texnologik jarayon va xomashyo sarfi",
+    "Yutish moslamasining nomi, Petri hajmi va analitik tarozi turi",
+    "Filtr ushlagichlar, reometr va aspirator turi hamda soni"
+   ],
+   "x": "«uning havodagi taxminiy miqdori va tahlil usulining sezgirligi hisobga olinadi»"
+  }
+ ],
+ "115": [
+  {
+   "q": "Pestitsidlarni saqlash, tashish va ishlatish ustidan sanitariya nazoratini qaysi bo'lim amalga oshiradi?",
+   "c": "Mehnat gigiyenasi, toksikologiya va zaharli ximikatlar gigiyenasi bo'limi",
+   "w": [
+    "Ichimlik suvi gigiyenasi, toksikologiya va zaharli ximikatlar bo'limi",
+    "Qishloq xo'jaligi tashkilotlari va sanitariya-oqartuv ishlari bo'limi",
+    "Mehnat gigiyenasi, epidemiologiya va jamoat salomatligi qo'mitasi bo'limi"
+   ],
+   "x": "«mehnat gigiyenasi, toksikologiya va zaharli ximikatlar gigiyenasi bo'limi tomonidan amalga oshiriladi»"
+  },
+  {
+   "q": "Nima uchun pestitsidlarning katta qismi tashqi muhitga tarqaladi?",
+   "c": "Qishloq xo'jaligida pestitsidlar tashqi muhit obyektlariga ataylab ta'sir ettiriladi",
+   "w": [
+    "Pestitsidlar omborlarda ochiq saqlanib, havoga bug' bo'lib chiqadi",
+    "Pestitsidlar ishlovchilarga bevosita ta'sir etib, tuproqqa o'tmaydi",
+    "Donador pestitsidlar tuproqda uzoqroq saqlanib, suvga o'tmaydi"
+   ],
+   "x": "«Qishloq xo'jaligida pestitsidlar tashqi muhit obyektlariga ataylab ta'sir ettiriladi»"
+  },
+  {
+   "q": "Pestitsidlarning olis oqibatlariga qaysi ta'sir kiradi?",
+   "c": "Xromosomalarga (mutagen) ta'sir",
+   "w": [
+    "O'tkir zaharlanishlar",
+    "Surunkali zaharlanishlar",
+    "Ishlovchilarga bevosita ta'sir"
+   ],
+   "x": "«xromosomalarga (mutagen) ta'sir»"
+  },
+  {
+   "q": "Organizmga ta'siri bo'yicha kimyoviy moddalar qanday sinflarga bo'linadi?",
+   "c": "O'ta xavfli, yuqori xavfli, o'rtacha xavfli va kam xavfli",
+   "w": [
+    "Insektitsidlar, fungitsidlar, gerbitsidlar va zootsidlar",
+    "Fosfororganik, xlororganik, karbamatlar va triazinlar",
+    "Changlash, sepish, tutatish va donador shaklda solish"
+   ],
+   "x": "«Organizmga ta'siri bo'yicha kimyoviy moddalar to'rt sinfga bo'linadi: o'ta xavfli, yuqori xavfli, o'rtacha xavfli va kam xavfli»"
+  },
+  {
+   "q": "Pestitsidlar bilan ishlash qaysi bosqichlardan iborat?",
+   "c": "Tayyorgarlik, asosiy va yakunlovchi ishlar",
+   "w": [
+    "Saqlash, tashish va dorilangan urug'ni ekish",
+    "Changlash, tutatish va tuproqqa donador solish",
+    "Qadoqlash, qabul qilish, berish va tashish"
+   ],
+   "x": "«Pestitsidlar bilan ishlash uch bosqichdan iborat: tayyorgarlik, asosiy va yakunlovchi ishlar»"
+  },
+  {
+   "q": "Gigienik jihatdan pestitsidlarni qo'llashning qaysi usullari afzal?",
+   "c": "Eritma shaklida sepish va donador shaklda ishlatish",
+   "w": [
+    "Changlash va tutatish usullarida ishlatish",
+    "Samolyot bunkerlariga uchuvchan pestitsid to'ldirish",
+    "Texnik vositalarni tuzatib ishlatish"
+   ],
+   "x": "«Gigienik jihatdan sepish (eritma shaklida) va donador shaklda ishlatish afzal»"
+  },
+  {
+   "q": "Urug'ni dorilashda eng radikal profilaktik chora qaysi?",
+   "c": "I xavflilik sinfidagi pestitsidlarni almashtirish",
+   "w": [
+    "Dorilovchi sexlarni mexanik ventilyatsiya bilan ta'minlash",
+    "Dorilangan urug'larni markirovkalash va butun qadoqlarda yetkazish",
+    "Qadoqlashni mexanizatsiyalash va ishlarni tartibga solish"
+   ],
+   "x": "«I xavflilik sinfidagi pestitsidlarni almashtirish (eng radikal chora»"
+  },
+  {
+   "q": "Ishlatilmagan qoldiq dorilangan urug' bilan nima qilinadi?",
+   "c": "Omborxonaga topshirilib, qulf ostida saqlanadi",
+   "w": [
+    "Uy hayvonlari va parrandalarga berilib, ishlatiladi",
+    "Dorilanmagan urug' bilan aralashtirib ekiladi",
+    "Seyalkalarda qoldirilib, oziq-ovqatga ishlatiladi"
+   ],
+   "x": "«Ishlatilmagan qoldiq dorilangan urug' omborxonaga topshirilib, qulf ostida saqlanadi»"
+  },
+  {
+   "q": "O'zbekistonda pestitsidlar qaysi yildan boshlab ishlatilmoqda?",
+   "c": "1947-yildan boshlab",
+   "w": [
+    "1989-yildan boshlab",
+    "1990-yildan boshlab",
+    "2023-yildan boshlab"
+   ],
+   "x": "«O'zbekistonda ular 1947-yildan boshlab ishlatilmoqda»"
+  },
+  {
+   "q": "Bo'lim zaharli ximikatlar ko'milgan joylar ustidan qanday nazorat o'rnatadi?",
+   "c": "Belgilangan tartibda sanitariya nazoratini",
+   "w": [
+    "Qishloq xo'jaligi tashkilotlari bilan birgalikda ishlatish nazoratini",
+    "Dastlabki va davriy tibbiy ko'riklar bo'yicha hisobot nazoratini",
+    "Laboratoriya-instrumental tekshirishlar orqali ta'sir darajasi nazoratini"
+   ],
+   "x": "«zaharli ximikatlar ko'milgan joylar ustidan belgilangan tartibda sanitariya nazoratini o'rnatadi»"
+  }
+ ]
+}

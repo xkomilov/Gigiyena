@@ -1,0 +1,104 @@
+{
+  "131": [
+    {
+      "q": "Savdo korxonalarida sanitariya tekshiruvining vazifasi nima?",
+      "c": "Xavf omillarini aniqlash va bartaraf etish choralarini belgilash",
+      "w": [
+        "Xodimlarni tibbiy ko'rikdan o'tkazish tartibini tasdiqlash",
+        "Suv namunalarini laboratoriyada tekshirish usullarini belgilash",
+        "Chiqindilarni bozor hududida yoqish choralarini belgilash"
+      ],
+      "x": "«Tekshiruvning vazifasi bunday xavf omillarini aniqlash va bartaraf etish choralarini belgilashdir»"
+    },
+    {
+      "q": "Chiqindi konteynerlari savdo hududidan qancha masofadan yaqin joylashsa, bu epidemiologik xavf omili bo'ladi?",
+      "c": "25 m dan yaqin joylashishi",
+      "w": [
+        "10 m dan yaqin joylashishi",
+        "20 m dan yaqin joylashishi",
+        "48 m dan yaqin joylashishi"
+      ],
+      "x": "«konteynerlarning savdo hududidan 25 m dan yaqin joylashishi»"
+    },
+    {
+      "q": "Sovutilgan go'shtni 0–4 °C da necha soatdan ko'p saqlash mahsulot buzilishiga olib keladi?",
+      "c": "72 soatdan ko'p",
+      "w": [
+        "48 soatdan ko'p",
+        "6 soatdan ko'p",
+        "10 soatdan ko'p"
+      ],
+      "x": "«sovutilgan go'shtni 0–4 °C da 72 soatdan ko'p saqlash»"
+    },
+    {
+      "q": "Karaxt baliqni qanday haroratda va qancha vaqtdan ortiq saqlash xavf omili hisoblanadi?",
+      "c": "−2 °C da 48 soatdan ortiq",
+      "w": [
+        "0–4 °C da 72 soatdan ortiq",
+        "10 °C da 48 soatdan ortiq",
+        "+6 °C da 72 soatdan ortiq"
+      ],
+      "x": "«karaxt baliqni −2 °C da 48 soatdan ortiq saqlash»"
+    },
+    {
+      "q": "Tirik baliq akvariumida suv harorati necha °C dan oshishi mahsulot buzilishiga olib keladi?",
+      "c": "10 °C dan yuqori",
+      "w": [
+        "20 °C dan yuqori",
+        "+6 °C dan yuqori",
+        "4 °C dan yuqori"
+      ],
+      "x": "«tirik baliq akvariumida suv haroratining oshishi (10 °C dan yuqori)»"
+    },
+    {
+      "q": "Hojatxona anjomlari bo'yicha qanday talab bajarilmasa, o'tkir yuqumli ichak kasalliklari xavfi oshadi?",
+      "c": "Anjomlar qizil rangda belgilanib alohida saqlanishi kerak",
+      "w": [
+        "Anjomlar mahsulot turiga qarab belgilanib saqlanishi kerak",
+        "Anjomlar yoriqli ishlov taxtalari bilan birga saqlanishi kerak",
+        "Anjomlar go'sht ilmoqlari bilan birga tamg'alanib saqlanishi kerak"
+      ],
+      "x": "«hojatxona anjomlari qizil rangda belgilanib alohida saqlanmasligi»"
+    },
+    {
+      "q": "Hojatxonalarni tozalashda dezinfeksiya uchun qanday faollikdagi xlor eritmasi ishlatiladi?",
+      "c": "Faolligi 500 mg/l bo'lgan xlor eritmasi",
+      "w": [
+        "Faolligi 200 mg/l bo'lgan xlor eritmasi",
+        "Xlor eritmasi faolligi 25 mg/l bo'lgan",
+        "Eritmaning faolligi 120 mg/l bo'lgan xlor"
+      ],
+      "x": "«dezinfeksiya uchun faolligi 500 mg/l bo'lgan xlor eritmasi ishlatiladi»"
+    },
+    {
+      "q": "Savdo korxonalarida xavf omillari qanday usullar bilan aniqlanadi?",
+      "c": "Obyektni tekshirish, namunalarni laboratoriyada tekshirish, tibbiy ko'rik ma'lumotlarini ko'rish",
+      "w": [
+        "Obyektni tekshirish, dalolatnoma tuzish va kamchiliklarni bartaraf qilish muddatlarini belgilash",
+        "Mahsulotlarni qayta idishga quyish va xodimlarni tibbiy ko'rikdan o'tkazishni tekshirish",
+        "Suv namunalarini olish, transportni dezinfeksiya qilish va chiqindilarni olib ketishni kuzatish"
+      ],
+      "x": "«Xavf omillari obyektni tekshirish, mahsulot va suv namunalarini laboratoriyada tekshirish, xodimlarning tibbiy ko'rik ma'lumotlarini ko'rib chiqish orqali aniqlanadi»"
+    },
+    {
+      "q": "Do'konlarda ishlovchilar yilda necha marta terapevt, dermatovenerolog va ginekolog ko'rigidan o'tadi?",
+      "c": "Yilda 2 marta",
+      "w": [
+        "Yilda 10 marta",
+        "Yilda 4 marta",
+        "Yilda 6 marta"
+      ],
+      "x": "«ishlovchilar yilda 2 marta terapevt, dermatovenerolog va ginekolog ko'rigidan o'tadi»"
+    },
+    {
+      "q": "Transportda dezinfeksiya qanday muddatda o'tkazilmasligi xavf omili hisoblanadi?",
+      "c": "10 kunda bir marta",
+      "w": [
+        "Har hafta bir marta",
+        "Har kuni bir necha marta",
+        "Sutkasiga kamida bir marta"
+      ],
+      "x": "«transportda har kuni tozalash va 10 kunda bir marta dezinfeksiya o'tkazilmasligi»"
+    }
+  ]
+}

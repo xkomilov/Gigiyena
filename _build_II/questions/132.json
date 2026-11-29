@@ -1,0 +1,104 @@
+{
+  "132": [
+    {
+      "q": "Dehqon bozorida mahsulotlar sotuvga chiqarilishidan oldin qayerda tekshiriladi?",
+      "c": "Bozor veterinariya-sanitariya ekspertiza laboratoriyasida",
+      "w": [
+        "Sanitariya-epidemiologiya markazining gigiyenik laboratoriyasida",
+        "Bozor ma'muriyati ajratgan tibbiyot punktida",
+        "Sut mahsulotlari pavilonining ko'rgazmali sovutgichida"
+      ],
+      "x": "«Dehqon bozorida mahsulotlar sotuvga chiqarilishidan oldin bozor veterinariya-sanitariya ekspertiza laboratoriyasida tekshiriladi»"
+    },
+    {
+      "q": "Gigiyenik laboratoriya qaysi muassasa tarkibida bo'ladi?",
+      "c": "Sanitariya-epidemiologiya xizmati markazlari",
+      "w": [
+        "Dehqon bozori ma'muriyati",
+        "Savdo pavilonlari xo'jalik yurituvchi subyektlari",
+        "Umumiy ovqatlanish korxonalari"
+      ],
+      "x": "«Gigiyenik laboratoriya sanitariya-epidemiologiya xizmati markazlari tarkibida bo'lib»"
+    },
+    {
+      "q": "Bozor veterinariya-sanitariya ekspertiza laboratoriyasi qanday hududda joylashtiriladi?",
+      "c": "Go'sht va sut mahsulotlari sotiladigan yopiq inshootlarga yaqin hududda",
+      "w": [
+        "Yashash uy-joylari yaqinidagi hududda",
+        "Kuchli ta'sir etuvchi moddalar saqlanadigan omborxona yonida",
+        "Respublika, viloyat va shahar markazlari huzurida"
+      ],
+      "x": "«u go'sht va sut mahsulotlari sotiladigan usti yopiq inshootlarga yaqin, ammo yashash uy-joylari va kuchli ta'sir etuvchi moddalar saqlanadigan omborxonalar bo'lmagan hududda joylashtiriladi»"
+    },
+    {
+      "q": "Laboratoriyada kafel yoki alyuminiy tunuka bilan qoplangan stol qaysi xonada o'rnatiladi?",
+      "c": "Go'sht va baliqlarni tekshirish xonasida",
+      "w": [
+        "Oziq-ovqat mahsulotlarini tekshirish xonasida",
+        "Dezinfeksiya moddalarini saqlash xonasida",
+        "Mudir va yuvish xonasida"
+      ],
+      "x": "«go'sht, go'sht mahsulotlari va baliqlarni ekspertiza qilish uchun tekshirish xonasi (u yerda kafel yoki oziq-ovqatga mo'ljallangan alyuminiy tunuka bilan qoplangan stol o'rnatiladi)»"
+    },
+    {
+      "q": "Veterinariya-sanitariya laboratoriyasi tekshiruv natijasi bo'yicha nima beradi?",
+      "c": "Mahsulotning savdoga yaroqliligi haqida ma'lumotnoma",
+      "w": [
+        "Zaharlanish sababini aniqlash uchun asos",
+        "Tekshiruv dalolatnomasiga ilova qilinadigan natija",
+        "Savdo pavilonlari uchun muvofiqlik sertifikati"
+      ],
+      "x": "«veterinariya-sanitariya laboratoriyasi mahsulotning savdoga yaroqliligi haqida ma'lumotnoma beradi»"
+    },
+    {
+      "q": "Gigiyenik laboratoriya natijalari nimaga ilova qilinadi?",
+      "c": "Tekshiruv dalolatnomasiga",
+      "w": [
+        "Bozor sxemasiga",
+        "Tibbiy daftarchaga",
+        "Muvofiqlik sertifikatiga"
+      ],
+      "x": "«gigiyenik laboratoriya natijalari esa tekshiruv dalolatnomasiga ilova qilinib»"
+    },
+    {
+      "q": "Zaharlanish mikroblar ta'sirida deb gumon qilinsa, namunalar qaysi tekshiruvga yuborilmaydi?",
+      "c": "Sanitariya-kimyoviy tekshiruvga",
+      "w": [
+        "Bakteriologik tekshiruvga",
+        "Patologoanatomik tekshiruvga",
+        "Botulizm tekshiruviga"
+      ],
+      "x": "«zaharlanish mikroblar ta'sirida deb gumon qilinsa, namunalar sanitariya-kimyoviy tekshiruvga yuborilmaydi»"
+    },
+    {
+      "q": "Sanitariya-kimyoviy tekshiruvlarda nimalar aniqlanadi?",
+      "c": "Zaharli kimyoviy moddalar, og'ir metall tuzlari, margimush, nitratlar",
+      "w": [
+        "Qusuq massalari, najas, oziq-ovqat namunalari, qon",
+        "Parenximatoz organlar, oshqozon va ichaklardagi massa",
+        "Shartli-yaroqli go'sht, subproduktlar, tuxum mahsulotlari"
+      ],
+      "x": "«sanitariya-kimyoviy tekshiruvlar (zaharli kimyoviy moddalar, og'ir metall tuzlari, margimush, nitratlar)»"
+    },
+    {
+      "q": "Konservalangan mahsulotdan botulizm gumon qilinsa, avvalo nima tekshiriladi?",
+      "c": "Konserva qoldiqlari va sifati shubhali konservalar",
+      "w": [
+        "Tuz va shakar kabi mahsulotlar",
+        "Zaharli kimyoviy moddalar va pestitsidlar",
+        "Yurakdagi qon va oshqozondagi massa"
+      ],
+      "x": "«Konservalangan mahsulotdan botulizm gumon qilinsa, avvalo konserva qoldiqlari va sifati shubhali konservalar tekshiriladi»"
+    },
+    {
+      "q": "Kimyoviy moddalarni aniqlash qaysi asosda amalga oshiriladi?",
+      "c": "Sog'liqni saqlash vazirligi tasdiqlagan maxsus standartlar asosida",
+      "w": [
+        "Bozor ma'muriyati tasdiqlagan o'lchash vositalari asosida",
+        "Sanitariya vrachi tanlagan namunalar yo'nalishi asosida",
+        "Veterinariya xizmati xodimlari bergan ma'lumotnoma asosida"
+      ],
+      "x": "«kimyoviy moddalarni aniqlash Sog'liqni saqlash vazirligi tasdiqlagan maxsus standartlar asosida amalga oshiriladi»"
+    }
+  ]
+}

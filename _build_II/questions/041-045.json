@@ -1,0 +1,512 @@
+{
+  "041": [
+    {
+      "q": "Yer osti suv manbalarining radioaktivligi asosan qaysi radionuklidlar bilan aniqlanadi?",
+      "c": "kaliy-40, radiy-226 va radon-222",
+      "w": [
+        "kaliy-40, radiy-226 va uran-238",
+        "uglerod-14, tritiy va berilliy-7",
+        "toriy-232, qo'rg'oshin-210 va poloniy-210"
+      ],
+      "x": "«Yer osti suv manbalarining radioaktivlik darajasi yer usti suvlarinikidan odatda katta bo'ladi va asosan kaliy-40, radiy-226 va radon-222 ning mavjudligi bilan aniqlanadi»"
+    },
+    {
+      "q": "Meteor suvlarining (yomg'ir, erigan suv) kichik aktivligi qaysi elementlarning qoldiq miqdorlariga bog'liq?",
+      "c": "uglerod-14, tritiy, berilliy-7 va boshqa elementlarning",
+      "w": [
+        "kaliy-40, radiy-226 va uran-238 ning",
+        "uran, radiy-226, toriy-232 va poloniy-210 ning",
+        "kaliy-40, radiy-224, radon-222 va uran-238 ning"
+      ],
+      "x": "«Meteor suvlarining (yomg'ir, erigan suv) aktivligi kichik bo'lib, uglerod-14, tritiy, berilliy-7 va atmosferadan yuviladigan boshqa elementlarning qoldiq miqdorlariga ega bo'ladi»"
+    },
+    {
+      "q": "Suvning tabiiy radioaktivligi qaysi oraliqda o'zgaradi?",
+      "c": "0,3–0,6 Bk/l oralig'ida",
+      "w": [
+        "9–12 Bk/l oralig'ida",
+        "1,85 Bk/l oralig'ida",
+        "0,5–1 Bk/l oralig'ida"
+      ],
+      "x": "«Suvning tabiiy radioaktivligi 0,3–0,6 Bk/l oralig'ida o'zgaradi, ba'zi hollarda ancha yuqori qiymatlarga yetadi»"
+    },
+    {
+      "q": "Suv radioaktivligi nazorati nima sababdan sanitar-dozimetrik nazoratning muhim qismi hisoblanadi?",
+      "c": "Suv organizmda sun'iy radionuklidlar to'planishini belgilovchi zanjirning muhim bo'g'ini hisoblanadi",
+      "w": [
+        "Suv ko'l va suv omborlarida bug'lanish natijasida tabiiy radionuklidlar konsentratsiyasini oshiradi",
+        "Suv yuvib o'tadigan tuproq tarkibidagi erigan radioaktiv moddalar miqdoriga bog'liq bo'ladi",
+        "Suv radioaktivligi kaliy-40, radiy-226 va uran-238 bilan belgilanadi"
+      ],
+      "x": "«suv organizmda sun'iy radionuklidlar to'planishini belgilovchi zanjirning muhim bo'g'ini bo'lgani uchun suv radioaktivligi nazorati sanitar-dozimetrik nazoratning muhim qismi hisoblanadi»"
+    },
+    {
+      "q": "Sanitar-topografik bayonnomadagi sanitar xaritada nimalar aks ettiriladi?",
+      "c": "manbaning xarakteri, joyning topografik xususiyatlari, ifloslanish manbalari va ularga masofa hamda debit",
+      "w": [
+        "namuna raqami, olingan sana va vaqt, namuna hajmi va namuna olgan shaxsning familiyasi",
+        "quruq qoldiq og'irligi, sanash tezligi va qurilmaning sanash effektivligi",
+        "qirg'oq polosasi, suv bosadigan qayir va turg'un suvli hududlarning radiometrik ko'rsatkichlari"
+      ],
+      "x": "«Sanitar-topografik bayonnomada suv manbasining sanitar xaritasi tuziladi va unda manbaning xarakteri, joyning topografik xususiyatlari, ifloslanishning potensial manbalari va ularga masofa hamda suv havzasining debiti ko'rsatiladi»"
+    },
+    {
+      "q": "Ochiq suv havzasidan namunalar qaysi nuqtalarda olinadi?",
+      "c": "oqava suvlar tushish nuqtasidan yuqorida, tushish nuqtasida va oqim bo'yicha pastda 250, 500 va 1000 m masofalarda",
+      "w": [
+        "oqava suvlar tushish nuqtasidan yuqorida 250, 500 va 1000 m masofalarda oqimga qarshi yo'nalishda",
+        "qirg'oq polosasi, suv bosadigan qayir va turg'un suvli hududlarda bevosita suv chekkasida",
+        "oqim yo'nalishi bo'yicha pastda 0,5 m chuqurlikda bir necha joydan qirg'oq va o'rta qismlarda"
+      ],
+      "x": "«Ochiq suv havzasidan namunalar oqava suvlar tushish nuqtasidan yuqorida (nazorat nuqtasi), bevosita tushish nuqtasida va oqim yo'nalishi bo'yicha pastda 250, 500 va 1000 m masofalarda olinadi»"
+    },
+    {
+      "q": "Suv radiometrik tekshirish uchun qanday hajmda olinadi?",
+      "c": "0,5–1 l hajmli toza shisha idishga",
+      "w": [
+        "10 l hajmli toza shisha idishga",
+        "0,5–0,6 l hajmli chinni chashkaga",
+        "1–2 l hajmli alyuminiy taglikka"
+      ],
+      "x": "«Suv radiometrik tekshirish uchun 0,5–1 l, spektrometrik tekshirish uchun 10 l hajmli toza shisha idishga olinadi»"
+    },
+    {
+      "q": "Radioaktiv moddalarning idish shishasiga adsorbsiyasini oldini olish uchun suv nima bilan va qanday reaksiyagacha nordonlashtiriladi?",
+      "c": "2n HCl bilan kuchsiz nordon reaksiyagacha",
+      "w": [
+        "4–5 foizli formalin bilan kuchsiz nordon reaksiyagacha",
+        "metiloranj bilan kuchli nordon reaksiyagacha",
+        "2n HCl bilan doimiy og'irlikkacha"
+      ],
+      "x": "«metiloranj bo'yicha kuchsiz nordon reaksiyagacha 2n HCl bilan nordonlashtiriladi»"
+    },
+    {
+      "q": "Suv aktivligi qachon tezkor usulda aniqlanadi?",
+      "c": "Konsentratsiya 0,37 MBk/l va undan yuqori bo'lganda",
+      "w": [
+        "Suv radioaktivligi 0,3–0,6 Bk/l oralig'ida bo'lganda",
+        "Yillik qabul qilish chegarasidan oshganda",
+        "Namuna massasi o'rtacha 10 g bo'lgan holatda"
+      ],
+      "x": "«Radioaktiv moddalar konsentratsiyasi sezilarli bo'lsa (0,37 MBk/l va undan yuqori), aktivlik tezkor usulda aniqlanadi»"
+    },
+    {
+      "q": "Yillik qabul qilish chegarasidan oshsa, suvda qanday tekshiruv o'tkaziladi?",
+      "c": "alohida radionuklidlar miqdorini aniqlash imkonini beruvchi spektrometrik tekshiruv",
+      "w": [
+        "suv osti cho'kindilarini muffel pechda kulga aylantirish tekshiruvi",
+        "infraqizil lampa ostida quritib sanaladigan tezkor tekshiruv",
+        "qirg'oq polosasini RM-1710 asbobi bilan radiometrik tekshirish"
+      ],
+      "x": "«Yillik qabul qilish chegarasidan oshsa, suvda alohida radionuklidlar miqdorini aniqlash imkonini beruvchi spektrometrik tekshiruv o'tkaziladi»"
+    }
+  ],
+  "042": [
+    {
+      "q": "Sanitariya tekshiruvining vazifasi nimadan iborat?",
+      "c": "ishchilar va atrofdagi aholi uchun radiatsion xavf darajasini hamda tashqi muhit ifloslanishi mumkinligini aniqlash",
+      "w": [
+        "xavfsiz va optimal ishlash sharoitini ta'minlash bo'yicha asoslangan takliflar tuzish",
+        "qo'llanilayotgan ionlovchi nurlanish manbalarini qayd qilish va aholi nurlanishini o'lchash",
+        "radiologik obyektlar loyihalarini sanitariya nazorati tashkilotlari bilan kelishish"
+      ],
+      "x": "«Sanitariya tekshiruvining vazifasi shu korxonada ishlaydigan ishchilar va atrofdagi aholi uchun radiatsion xavf darajasini, shuningdek tashqi muhitning radioaktiv birikmalar bilan ifloslanishi mumkinligini aniqlash»"
+    },
+    {
+      "q": "Sanitariya tekshiruvining asosiy maqsadi nima?",
+      "c": "xavfsiz va optimal ishlash sharoitini ta'minlash bo'yicha asoslangan takliflar tuzish",
+      "w": [
+        "radiologik obyektlarni qayd qilish va tibbiy ko'rik muddatlarini nazorat qilish",
+        "radioaktiv moddalarni saqlash va tashish sharoitlarini nazorat qilish",
+        "radiatsion halokat holatida vaqtinchalik ruxsat etilgan darajalarni o'rnatish"
+      ],
+      "x": "«asosiy maqsadi esa xavfsiz va optimal ishlash sharoitini ta'minlash bo'yicha asoslangan takliflar tuzishdir»"
+    },
+    {
+      "q": "Sanitariya tekshiruvlari qaysi omillarni hisobga olgan holda tuzilgan dastur bo'yicha o'tkaziladi?",
+      "c": "korxona sinfi va ionlovchi nurlanish manbasi xususiyatini",
+      "w": [
+        "ish joyidagi faollik va xodimlar smenasi davomiyligini",
+        "rentgen apparatining turi va trubkadagi tok kuchini",
+        "aholi kategoriyalari va ko'z gavhari ekvivalent dozasini"
+      ],
+      "x": "«Sanitariya tekshiruvlari korxona sinfi va qo'llaniladigan ionlovchi nurlanish manbasi xususiyatini hisobga olgan holda tuzilgan maxsus dastur bo'yicha o'tkaziladi»"
+    },
+    {
+      "q": "Joriy nazoratdan oldin o'tkaziladigan ogohlantiruvchi nazoratda nima talab qilinadi?",
+      "c": "loyihalar sanitariya nazorati tashkilotlari bilan kelishilgan bo'lishi kerak",
+      "w": [
+        "xodimlar butun smena davomida bo'ladigan xonalar ajratilgan bo'lishi kerak",
+        "havoning qayta aylanishiga ruxsat etilmasligi kerak",
+        "dezaktivatsiya uchun maxsus kanalizatsiya jihozlangan bo'lishi kerak"
+      ],
+      "x": "«radioaktiv birikmalar va ionlovchi nurlanish manbalari bilan ishlaydigan korxona va muassasalar loyihalari sanitariya nazorati tashkilotlari bilan kelishilgan bo'lishi kerak»"
+    },
+    {
+      "q": "Ochiq manbali ishlar nechta sinfga bo'linadi va eng qattiq talablar qaysi sinfga qo'yiladi?",
+      "c": "uch sinfga bo'linadi, eng qattiq talablar 1-sinfga qo'yiladi",
+      "w": [
+        "uch sinfga bo'linadi, eng qattiq talablar 3-sinfga qo'yiladi",
+        "ikki sinfga bo'linadi, eng qattiq talablar 2-sinfga qo'yiladi",
+        "to'rt sinfga bo'linadi, eng qattiq talablar 1-sinfga qo'yiladi"
+      ],
+      "x": "«ishlar uch sinfga bo'linadi, eng qattiq talablar 1-sinfga (ish joyidagi faollik 3,7·10⁷ Bk dan yuqori) qo'yiladi»"
+    },
+    {
+      "q": "Aholining B kategoriyasiga kimlar kiradi?",
+      "c": "manba ta'sir doirasida bo'ladigan aholining cheklangan qismi",
+      "w": [
+        "ionlovchi nurlanish manbalari bilan bevosita ishlovchi xodimlar",
+        "viloyat va respublikaning barcha aholisi",
+        "kasbiy nurlanishga duch keladigan shaxslar soni"
+      ],
+      "x": "«B — kasb bilan bog'liq bo'lmasa-da, manba ta'sir doirasida bo'ladigan aholining cheklangan qismi»"
+    },
+    {
+      "q": "Kalendar yiliga samarali doza chegaralari A, B va V kategoriyalarda mos ravishda qancha?",
+      "c": "20 mZv, 2 mZv va 1 mZv",
+      "w": [
+        "1 mZv, 2 mZv va 20 mZv",
+        "2 mZv, 20 mZv va 1 mZv",
+        "20 mZv, 1 mZv va 2 mZv"
+      ],
+      "x": "«Asosiy doza chegaralari kalendar yiliga samarali doza uchun A kategoriyada 20 mZv, B kategoriyada 2 mZv, V kategoriyada 1 mZv»"
+    },
+    {
+      "q": "Xavfni kamaytirish qoidasiga ko'ra qanday faoliyatga yo'l qo'yilmaydi?",
+      "c": "foydadan ko'ra zarari ko'p bo'ladigan faoliyatga",
+      "w": [
+        "ishlovchilarning nurlanishi ruxsat etilgan miqdordan oshmaydigan faoliyatga",
+        "shaxsiy doza va nurlangan shaxslar soni kam bo'ladigan faoliyatga",
+        "ionlovchi nurlanish manbalaridan foydalanadigan har qanday korxona faoliyatiga"
+      ],
+      "x": "«foydadan ko'ra zarari ko'p bo'ladigan har qanday faoliyatga yo'l qo'yilmaydi»"
+    },
+    {
+      "q": "Rentgen xonasini tekshirishda tutash va yordamchi xonalarning qaysi jihatiga e'tibor beriladi?",
+      "c": "yorib kiruvchi radiatsiyaga nisbatan joylashuviga",
+      "w": [
+        "maksimal kuchlanishi va trubkadagi tok kuchiga",
+        "ishlatish huquqiga ruxsatnoma mavjudligiga",
+        "ventilatsiya va suv ta'minoti holatiga"
+      ],
+      "x": "«tutash va yordamchi xonalarning yorib kiruvchi radiatsiyaga nisbatan joylashuvi»"
+    },
+    {
+      "q": "1-sinf ochiq manbali ishlarda davriy xizmat ko'rsatiladigan xonalarga qaysilar kiradi?",
+      "c": "ta'mir va radioaktiv chiqindilarni vaqtincha saqlash xonalari",
+      "w": [
+        "xodimlar butun smena davomida bo'ladigan xonalar",
+        "xizmat ko'rsatilmaydigan xonalar",
+        "dezaktivatsiya uchun maxsus kanalizatsiya xonalari"
+      ],
+      "x": "«davriy xizmat ko'rsatiladigan xonalar (ta'mir, radioaktiv chiqindilarni vaqtincha saqlash)»"
+    }
+  ],
+  "043": [
+    {
+      "q": "Tashqi doza qaysi kattaliklarga teskari proporsional bo'ladi?",
+      "c": "masofa kvadratiga va nurning ekran bilan susayish karraligiga",
+      "w": [
+        "gamma-doimiy izotopga, manba faolligiga va ishlash vaqtiga",
+        "ular bilan ishlash vaqtiga va gamma-doimiy izotopga",
+        "faolligiga, ishlash vaqtiga va gamma-doimiyga"
+      ],
+      "x": "«Izotop manbalaridan foydalanganda xodim oladigan tashqi doza manba faolligiga, ular bilan ishlash vaqtiga, gamma-doimiy izotopga proporsional, masofa kvadratiga va nurning ekran bilan susayish karraligiga teskari proporsional bo'ladi»"
+    },
+    {
+      "q": "Tashqi nurlanishdan himoyaning to'rt usuli qaysilar?",
+      "c": "miqdor, vaqt, masofa va ekran",
+      "w": [
+        "miqdor, gamma-doimiy, masofa va ekran",
+        "faollik, vaqt, hudud va ekran",
+        "miqdor, vaqt, debit va ekran"
+      ],
+      "x": "«himoyaning to'rt usuli (miqdor, vaqt, masofa va ekran)»"
+    },
+    {
+      "q": "Manbadan ishchigacha masofa 2 marta ortsa, nur miqdori qanday o'zgaradi?",
+      "c": "4 marta kamayadi",
+      "w": [
+        "2 marta kamayadi",
+        "masofa kvadratiga proporsional bo'ladi",
+        "gamma-doimiy izotopga proporsional bo'ladi"
+      ],
+      "x": "«manbadan ishchigacha bo'lgan masofa 2 marta ortsa, nur miqdori 4 marta kamayadi»"
+    },
+    {
+      "q": "Miqdor bilan himoyalanish nimani bildiradi?",
+      "c": "ishni ish joyida eng kichik faollik bilan olib borishni",
+      "w": [
+        "ionlovchi nur manbalari bilan ishlash vaqtini qisqartirishni",
+        "masofadan boshqarish va manipulyatorlarni qo'llashni",
+        "turli qalinlik va materiallardan yasalgan ekranlarni qo'llashni"
+      ],
+      "x": "«Miqdor bilan himoyalanish ishni ish joyida eng kichik faollik bilan olib borishni bildiradi»"
+    },
+    {
+      "q": "Neytronlardan himoyaning 1-qavati qanday materiallardan iborat?",
+      "c": "tezkor neytronlarni susaytiruvchi parafin va suv",
+      "w": [
+        "sekin neytronlarni shimuvchi bor va kadmiy",
+        "alyuminiy, plastmassa va organik shisha",
+        "qo'rg'oshin, qo'rg'oshinli shisha va rezina"
+      ],
+      "x": "«1-qavat tezkor neytronlarni susaytirish uchun (parafin, suv)»"
+    },
+    {
+      "q": "Beta nurlaridan himoya uchun qanday materiallar qo'llanadi?",
+      "c": "yengil materiallar (alyuminiy, plastmassa, organik shisha)",
+      "w": [
+        "qo'rg'oshin, qo'rg'oshinli shisha yoki rezina, temir",
+        "parafin va suv qavatlari",
+        "bor va kadmiy qavatlari"
+      ],
+      "x": "«Beta nurlaridan himoya uchun yengil materiallar (alyuminiy, plastmassa, organik shisha) qo'llanadi»"
+    },
+    {
+      "q": "Yopiq manbali ishlarda qanday faollikda distansion boshqaruv qo'llanadi?",
+      "c": "200 mg-ekv. radiydan yuqori faollikdagi",
+      "w": [
+        "2 mkGr/soatdan yuqori faollikdagi",
+        "0,1 mg/m³ dan yuqori faollikdagi",
+        "0,5 mg/m³ dan yuqori faollikdagi"
+      ],
+      "x": "«Faolligi 200 mg-ekv. radiydan yuqori yopiq manbalar bilan ishlaganda distansion boshqaruv qo'llanadi»"
+    },
+    {
+      "q": "Himoya blokidan 1 m masofada nurlanish doza quvvati qancha bo'lishi lozim?",
+      "c": "2 mkGr/soatdan oshmasligi lozim",
+      "w": [
+        "5 mZv/yil dan oshmasligi lozim",
+        "1 mZv dan oshmasligi lozim",
+        "200 mg-ekv. dan oshmasligi lozim"
+      ],
+      "x": "«Himoya blokidan 1 m masofada nurlanish doza quvvati 2 mkGr/soatdan oshmasligi lozim»"
+    },
+    {
+      "q": "Bemorga yordamlashayotgan qarindoshlarning olgan dozasi qancha bo'lishi talab etiladi?",
+      "c": "5 mZv/yil dan oshmasligi talab etiladi",
+      "w": [
+        "1 mZv dan oshmasligi talab etiladi",
+        "2 mkGr/soatdan oshmasligi talab etiladi",
+        "0,1 mg/m³ dan oshmasligi talab etiladi"
+      ],
+      "x": "«bemorga yordamlashayotgan qarindoshlarning olgan dozasi 5 mZv/yil dan oshmasligi talab etiladi»"
+    },
+    {
+      "q": "Ochiq manbali barcha ishlar qayerda bajariladi?",
+      "c": "tortma shkaflarda, filtr qog'ozi va bir marta ishlatiladigan plyonkadan foydalangan holda",
+      "w": [
+        "boshqaruv pulti joylashgan alohida xonada, eshigi bloklangan holda",
+        "so'rib oladigan shkafli va qo'rg'oshinli shisha deraza o'rnatilgan xonada",
+        "dezaktivatsiya qurilmasi bo'lgan maxsus kanalizatsiya xonasida"
+      ],
+      "x": "«Barcha ishlar filtr qog'ozi, bir marta ishlatiladigan plyonka va shaxsiy himoya vositalaridan foydalangan holda tortma shkaflarda bajariladi»"
+    }
+  ],
+  "044": [
+    {
+      "q": "Radioaktivlik deb nimaga aytiladi?",
+      "c": "atomlarning o'z-o'zidan parchalanishiga",
+      "w": [
+        "nurlanish chiqarib parchalanadigan beqaror elementlarga",
+        "atomlardan zarrachalar shaklida ajraladigan energiya turiga",
+        "radionuklid faolligining dastlabki qiymatining yarmigacha kamayishiga"
+      ],
+      "x": "«Atomlarning o'z-o'zidan parchalanishi radioaktivlik deyiladi»"
+    },
+    {
+      "q": "Radionuklidlar deb nimaga aytiladi?",
+      "c": "nurlanish chiqarib parchalanadigan beqaror elementlarga",
+      "w": [
+        "atomlardan elektromagnit to'lqinlar shaklida ajraladigan energiyaga",
+        "atomlarning o'z-o'zidan parchalanishiga",
+        "radionuklid chiqaradigan nurlanish turi va energiyasiga"
+      ],
+      "x": "«nurlanish chiqarib parchalanadigan beqaror elementlar radionuklidlar deb ataladi»"
+    },
+    {
+      "q": "Yarim parchalanish davri nima?",
+      "c": "radionuklid faolligi dastlabki qiymatining yarmigacha kamayishi uchun zarur vaqt",
+      "w": [
+        "radionuklid faolligi sekundiga bitta parchalanishga teng bo'lishi uchun zarur vaqt",
+        "radionuklid organizmdan o'z-o'zidan chiqarilishi uchun zarur vaqt",
+        "manba ekranlanganda nurlanish to'xtashi uchun zarur vaqt"
+      ],
+      "x": "«Yarim parchalanish davri — radionuklid faolligi parchalanish natijasida dastlabki qiymatining yarmigacha kamayishi uchun zarur vaqt»"
+    },
+    {
+      "q": "Faollik birligi bekkerel nimaga teng?",
+      "c": "sekundiga bitta parchalanishga",
+      "w": [
+        "sekundning ulushidan millionlab yillargacha davomiylikka",
+        "dastlabki qiymatining yarmigacha kamayishiga",
+        "yod-131 ning yarim parchalanish davriga"
+      ],
+      "x": "«bir bekkerel sekundiga bitta parchalanishga teng»"
+    },
+    {
+      "q": "Ichki nurlanish qanday holatlarda yuzaga keladi?",
+      "c": "radionuklid nafas orqali yutilganda yoki ovqat bilan iste'mol qilinganda",
+      "w": [
+        "havodagi radioaktiv material teri yoki kiyimga cho'kkanda",
+        "tashqi manbadan nurlanish natijasida, masalan tibbiy rentgen nurlanishida",
+        "kosmik nurlar ta'sirida, ayniqsa baland tog'larda"
+      ],
+      "x": "«Ichki nurlanish radionuklid nafas orqali yutilganda, ovqat bilan iste'mol qilinganda yoki boshqacha yo'l bilan qonga o'tganda (masalan, in'ektsiya yoki yara orqali) yuzaga keladi»"
+    },
+    {
+      "q": "Ichki nurlanish qachon to'xtaydi?",
+      "c": "radionuklid organizmdan o'z-o'zidan yoki davolash natijasida chiqarilganda",
+      "w": [
+        "manba ekranlanganda yoki odam nurlanish maydonidan chiqqanda",
+        "teri va kiyimdagi material yuvib olib tashlanganda",
+        "yarim parchalanish davri sekundning ulushiga teng bo'lganda"
+      ],
+      "x": "«Ichki nurlanish radionuklid organizmdan o'z-o'zidan (masalan, ajratma bilan) yoki davolash natijasida chiqarilganda to'xtaydi»"
+    },
+    {
+      "q": "Radon bino ichiga qaysi yo'llar orqali kiradi?",
+      "c": "pol yoriqlari va quvur va kabellar atrofidagi tirqishlar orqali",
+      "w": [
+        "ochiq havoda suyultirilib, odatda xavf tug'dirmaydigan yo'l orqali",
+        "havodagi radioaktiv materialning teri yoki kiyimga cho'kishi orqali",
+        "nafas olganda nafas yo'llari hujayralariga o'tirish yo'li orqali"
+      ],
+      "x": "«Radon bino ichiga pol yoriqlari, pol va devor tutashgan joylar, quvur va kabellar atrofidagi tirqishlar, bo'shliqli blok devor teshiklari, chuqurliklar va drenajlar orqali kiradi»"
+    },
+    {
+      "q": "Mavjud ta'sir qachon yuzaga keladi?",
+      "c": "nurlanish allaqachon mavjud bo'lib, nazorat to'g'risida qaror qabul qilinishi kerak bo'lganda",
+      "w": [
+        "manbalardan ma'lum maqsadlarda ataylab foydalanishdan kelib chiqqanda",
+        "yadroviy avariyalar kabi shoshilinch javob talab qiladigan kutilmagan voqealar natijasida",
+        "tibbiy rentgen nurlanishida tashqi manbadan nurlanish natijasida"
+      ],
+      "x": "«Mavjud ta'sir nurlanish allaqachon mavjud bo'lib, nazorat to'g'risida qaror qabul qilinishi kerak bo'lganda yuzaga keladi»"
+    },
+    {
+      "q": "Rejalashtirilgan ta'sir nimadan kelib chiqadi?",
+      "c": "manbalardan ma'lum maqsadlarda ataylab foydalanishdan",
+      "w": [
+        "yadroviy avariyalar kabi kutilmagan voqealardan",
+        "uylar yoki ish joylaridagi radondan",
+        "kosmik nurlar ta'sirida baland tog'larda olingan nurlanishdan"
+      ],
+      "x": "«Rejalashtirilgan ta'sir manbalardan ma'lum maqsadlarda ataylab foydalanishdan kelib chiqadi»"
+    },
+    {
+      "q": "Texnogen manbali nurlanishning eng keng tarqalgan turi qaysi?",
+      "c": "rentgen apparatlari va kompyuter tomografiyasi kabi tibbiy qurilmalar",
+      "w": [
+        "yadro energetikasidan tortib tibbiy foydalanishgacha qurilmalar",
+        "sanoat va ilmiy tadqiqotlarda foydalanish qurilmalari",
+        "baland tog'larda kosmik nurlar manbalari"
+      ],
+      "x": "«Bugungi kunda texnogen manbalar orasida eng keng tarqalgani rentgen apparatlari va kompyuter tomografiyasi kabi tibbiy qurilmalardir»"
+    }
+  ],
+  "045": [
+    {
+      "q": "Yutilgan doza qaysi birlikda ifodalanadi?",
+      "c": "grey (Gy)",
+      "w": [
+        "zivert (Sv)",
+        "mikrozivert/soat (µSv/soat)",
+        "millizivert/yil (mSv/yil)"
+      ],
+      "x": "«To'qima va a'zolarning radiatsiyadan zararlanishi qabul qilingan doza, ya'ni yutilgan doza bilan bog'liq bo'lib, u grey (Gy) birligida ifodalanadi»"
+    },
+    {
+      "q": "Nurlanishning zarar yetkazish ehtimolini baholash uchun qaysi doza ishlatiladi?",
+      "c": "samarali doza, birligi zivert (Sv)",
+      "w": [
+        "yutilgan doza, birligi grey (Gy)",
+        "doza tezligi, birligi mikrozivert/soat",
+        "yillik doza, birligi millizivert/yil"
+      ],
+      "x": "«Nurlanishning zarar yetkazish ehtimolini baholash uchun samarali doza ishlatiladi; uning birligi zivert (Sv) bo'lib, nurlanish turi va to'qimalar sezuvchanligini hisobga oladi»"
+    },
+    {
+      "q": "Doza tezligi nimani bildiradi?",
+      "c": "dozaning berilish tezligini",
+      "w": [
+        "nurlanishning zarar yetkazish ehtimolini",
+        "to'qimalarning radiatsiyadan zararlanish darajasini",
+        "nurlanish turiga bog'liq zararni"
+      ],
+      "x": "«doza tezligi — dozaning berilish tezligi ham muhim ko'rsatkich»"
+    },
+    {
+      "q": "Ma'lum chegaralardan oshganda nurlanish qanday o'tkir oqibatlarni keltirib chiqaradi?",
+      "c": "terining qizarishi, sochning to'kilishi, radiatsion kuyishlar",
+      "w": [
+        "katarakta yoki saraton kabi uzoq muddatli oqibatlar",
+        "homilada bosh miya zararlanishi va uzoq muddatli oqibatlar xavfi",
+        "o'pka saratoni xavfi chiziqli deb qabul qilinadigan bog'liqlik"
+      ],
+      "x": "«terining qizarishi, sochning to'kilishi, radiatsion kuyishlar yoki o'tkir nurlanish sindromi»"
+    },
+    {
+      "q": "O'tkir nurlanish sindromi uchun doza chegarasi taxminan qancha?",
+      "c": "taxminan 1 Sv (1000 mSv)",
+      "w": [
+        "taxminan 100 mSv",
+        "taxminan 50–100 mSv",
+        "taxminan 200 mSv"
+      ],
+      "x": "«o'tkir nurlanish sindromi uchun doza chegarasi taxminan 1 Sv (1000 mSv) ni tashkil qiladi»"
+    },
+    {
+      "q": "Doza past bo'lsa yoki uzoq vaqt davomida berilsa, xavf nima sababdan past bo'ladi?",
+      "c": "Zararlanishni tiklash ehtimoli yuqori bo'ladi",
+      "w": [
+        "To'qimalar sezuvchanligi nurlanish turiga bog'liq bo'ladi",
+        "Doza tezligi yuqori bo'lgan sari oqibatlar og'irlashadi",
+        "Saraton xavfi doza miqdoriga mutanosib bo'ladi"
+      ],
+      "x": "«Doza past bo'lsa yoki uzoq vaqt davomida (past doza tezligida) berilsa, zararlanishni tiklash ehtimoli yuqori bo'lgani uchun xavf sezilarli darajada past bo'ladi»"
+    },
+    {
+      "q": "Past dozalarda ham qanday uzoq muddatli oqibatlar xavfi saqlanadi?",
+      "c": "katarakta yoki saraton",
+      "w": [
+        "terining qizarishi yoki sochning to'kilishi",
+        "radiatsion kuyish yoki o'tkir nurlanish sindromi",
+        "teri kuyishi va homilada miya zararlanishi"
+      ],
+      "x": "«Past dozalarda ham katarakta yoki saraton kabi uzoq muddatli oqibatlar xavfi saqlanadi»"
+    },
+    {
+      "q": "Homiladorlikning 8–15-haftalarida qanday o'tkir dozada homilada bosh miya zararlanishi mumkin?",
+      "c": "100 mSv dan oshadigan o'tkir dozada",
+      "w": [
+        "200 mSv dan oshadigan o'tkir dozada",
+        "50 mSv dan oshadigan o'tkir dozada",
+        "1 Sv dan oshadigan o'tkir dozada"
+      ],
+      "x": "«Tug'ilishdan oldingi nurlanish homiladorlikning 8–15-haftalarida 100 mSv dan, 16–25-haftalarida 200 mSv dan oshadigan o'tkir dozada homilada bosh miya zararlanishiga olib kelishi mumkin»"
+    },
+    {
+      "q": "Uzoq muddatli o'rtacha radon konsentratsiyasi har 100 Bq/m³ ga oshganda o'pka saratoni xavfi qancha ortadi?",
+      "c": "taxminan 16 foizga",
+      "w": [
+        "taxminan 25 foizga",
+        "taxminan 14 foizga",
+        "taxminan 3 foizga"
+      ],
+      "x": "«Uzoq muddatli o'rtacha radon konsentratsiyasi har 100 Bq/m³ ga oshganda o'pka saratoni xavfi taxminan 16 foizga ortadi»"
+    },
+    {
+      "q": "Chekuvchilarda radon xavfi chekmaydiganlarga qaraganda taxminan necha marta yuqori?",
+      "c": "taxminan 25 marta",
+      "w": [
+        "taxminan 16 marta",
+        "taxminan 14 marta",
+        "taxminan 3 marta"
+      ],
+      "x": "«Chekuvchilarda radon xavfi chekmaydiganlarga qaraganda taxminan 25 marta yuqori»"
+    }
+  ]
+}

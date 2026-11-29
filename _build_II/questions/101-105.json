@@ -1,0 +1,512 @@
+{
+  "101": [
+    {
+      "q": "Intensiv ko'rsatkich nimani ko'rsatadi?",
+      "c": "Hodisaning muhitda tarqalganligini",
+      "w": [
+        "Qismning butunga nisbatini",
+        "Butunning qismlarga taqsimlanishini",
+        "Hodisaning ma'lum vaqt mobaynida o'zgarishini"
+      ],
+      "x": "«Intensiv ko'rsatkich hodisaning muhitda tarqalganligini ko'rsatadi: hodisa soni muhit (aholi yoki uning guruhlari) soniga nisbatan hisoblanadi.»"
+    },
+    {
+      "q": "Ekstensiv ko'rsatkichlar qanday hisoblanadi?",
+      "c": "Foizda, butun 100 deb olinadi",
+      "w": [
+        "Promilleda, butun 1000 deb olinadi",
+        "Foizda, butun 1000 deb olinadi",
+        "Promilleda, butun 100 deb olinadi"
+      ],
+      "x": "«Ekstensiv ko'rsatkichlar qismning butunga nisbatini yoki butunning qismlarga taqsimlanishini ko'rsatadi va foizda hisoblanadi: butun 100 deb olinadi, qismlari X bilan belgilanadi.»"
+    },
+    {
+      "q": "Ko'rsatkich 1000 ga hisoblansa, u nima bilan ifodalanadi?",
+      "c": "Promille (‰) bilan ifodalanadi",
+      "w": [
+        "Foiz (%) bilan ifodalanadi",
+        "Prodetsimille bilan ifodalanadi",
+        "Prosantimille bilan ifodalanadi"
+      ],
+      "x": "«ko'rsatkich 100 ga hisoblansa foiz (%), 1000 ga hisoblansa promille (‰), 10 000 ga — prodetsimille, 100 000 ga — prosantimille bilan ifodalanadi»"
+    },
+    {
+      "q": "Vaqtincha mehnat qobiliyatini yo'qotish ko'rsatkichi nechta ishchiga nisbatan hisoblanadi?",
+      "c": "100 ishchiga",
+      "w": [
+        "1000 aholiga",
+        "100 davolangan bemorga",
+        "10 000 aholiga"
+      ],
+      "x": "«Vaqtincha mehnat qobiliyatini yo'qotish ko'rsatkichi 100 ishchiga, statsionarda o'lgan bemorlar ko'rsatkichi 100 davolangan bemorga, umumiy kasallanish, umumiy o'lim va tug'ilish kabi ko'rsatkichlar 1000 aholiga hisoblanadi.»"
+    },
+    {
+      "q": "Intensiv ko'rsatkichlar qanday turlarga bo'linadi?",
+      "c": "Umumiy va xususiy turlarga",
+      "w": [
+        "Oddiy va murakkab turlarga",
+        "Lahzalik va intervalli turlarga",
+        "Chiziqli va ustunli turlarga"
+      ],
+      "x": "«Intensiv ko'rsatkichlar umumiy (barcha aholi soniga nisbatan) va xususiy (yosh, jins, ish staji kabi guruhlar bo'yicha kasallanish) turlarga bo'linadi.»"
+    },
+    {
+      "q": "Ko'rsatkichning o'rtacha xatoligi formulasida n nimani bildiradi?",
+      "c": "Kuzatuvlar soni",
+      "w": [
+        "Teskari miqdor",
+        "Aniqlik darajasi",
+        "Ishonchlilik mezoni"
+      ],
+      "x": "«m = ± √(P · q / n), bunda m — ko'rsatkichning o'rtacha xatoligi, P — ko'rsatkich, q — teskari miqdor (ko'rsatkich foizda bo'lsa q = 100 − P, promilleda bo'lsa q = 1000 − P), n — kuzatuvlar soni»"
+    },
+    {
+      "q": "Tibbiy va biologik tadqiqotlarda qaysi aniqlik darajasi yetarli hisoblanadi?",
+      "c": "t = 2, ya'ni 95 % ishonchlilik",
+      "w": [
+        "t = 1, ya'ni 68,3 % ishonchlilik",
+        "t = 3, ya'ni 99,0 % ishonchlilik",
+        "t = 2, ya'ni 68,3 % ishonchlilik"
+      ],
+      "x": "«Tibbiy va biologik tadqiqotlarda t = 2, ya'ni 95 % ishonchlilikni beradigan kuzatuvlar soni yetarli hisoblanadi; bunda umumiy majmuadagi ko'rsatkich P ± 2m chegarasida bo'ladi»"
+    },
+    {
+      "q": "Dinamik qator deb nimaga aytiladi?",
+      "c": "Hodisaning vaqt mobaynida o'zgarishini xarakterlovchi qatorga",
+      "w": [
+        "Qismning butunga nisbatini ko'rsatuvchi qatorga",
+        "Hodisaning muhitda tarqalganligini ko'rsatuvchi qatorga",
+        "Aholining yosh va jins bo'yicha taqsimlanishini ko'rsatuvchi qatorga"
+      ],
+      "x": "«Bir turdagi, taqqoslanayotgan kattaliklardan iborat va hodisaning ma'lum vaqt mobaynida o'zgarishini xarakterlovchi qatorlar dinamik qator deyiladi; ularning kattaliklari qatorning darajasi deb ataladi.»"
+    },
+    {
+      "q": "Intervalli dinamik qatorga qaysi misol kiradi?",
+      "c": "Bir yildagi tug'ilish, kasallanish, o'lim soni",
+      "w": [
+        "1 yanvarga shifoxonalardagi o'rinlar soni",
+        "1 yanvarga shifokorlar soni",
+        "Statsionarda zotiljam bilan davolanish muddati"
+      ],
+      "x": "«Oddiy qatorlar lahzalik (aniq sanadagi holat, masalan 1 yanvarga shifoxonalardagi o'rinlar, shifokorlar soni) va intervalli (ma'lum vaqt oralig'idagi, masalan bir yildagi tug'ilish, kasallanish, o'lim soni) turlarga bo'linadi»"
+    },
+    {
+      "q": "Ustunli diagramma qaysi maqsadda qo'llanadi?",
+      "c": "Hodisalarning ma'lum vaqt oralig'idagi yoki hududlardagi kattaliklarini solishtirish",
+      "w": [
+        "Hodisa ko'rsatkichlarining vaqt bo'yicha o'zgarishini tasvirlash",
+        "Ikki hodisaning o'zaro bog'liqligini (vazn va bo'y) tasvirlash",
+        "Majmuaning tuzilishini aniqlash va uning qismlarini o'zaro taqqoslash"
+      ],
+      "x": "«Ustunli diagramma dinamikani emas, balki hodisalarning ma'lum vaqt oralig'idagi yoki hududlardagi kattaliklarini solishtirish uchun qo'llanadi»"
+    }
+  ],
+  "102": [
+    {
+      "q": "Ishlab chiqarish changi deb nimaga aytiladi?",
+      "c": "Ishlab chiqarish jarayonida hosil bo'ladigan, havoda muallaq turadigan qattiq zarrachalarga",
+      "w": [
+        "Sanoat korxonalarida ishchi joylari havosining kimyoviy ifloslanishiga",
+        "Dispers fazasini havo tashkil etadigan qattiq zarrachalarga",
+        "Tog' rudasini qayta ishlashdan hosil bo'ladigan zararli gazlarga"
+      ],
+      "x": "«Ishlab chiqarish changi deb ishlab chiqarish jarayonida hosil bo'ladigan va ma'lum vaqt havoda muallaq turadigan qattiq mayda zarrachalarga aytiladi.»"
+    },
+    {
+      "q": "Changning xavfliligi nimalar bilan belgilanadi?",
+      "c": "Uning kelib chiqishi, kimyoviy tarkibi va dispersligi",
+      "w": [
+        "Filtr turi, havo tezligi va changning vazni",
+        "Ishchilar soni, ish staji va changning hajmi",
+        "Aspirator turi, namuna hajmi va mikroskop kattaligi"
+      ],
+      "x": "«Changning xavfliligi uning kelib chiqishi, kimyoviy tarkibi va dispersligi bilan belgilanadi.»"
+    },
+    {
+      "q": "Dispersligi bo'yicha 10 mkm dan yuqori zarrachalardan iborat chang qanday turga kiradi?",
+      "c": "Ko'rinadigan chang",
+      "w": [
+        "Mikroskopik chang",
+        "Submikroskopik chang",
+        "Fibrogen chang"
+      ],
+      "x": "«Dispersligi bo'yicha chang ko'rinadigan (10 mkm dan yuqori), mikroskopik (10 dan 0,25 mkm gacha) va submikroskopik (0,25 mkm dan kichik) turlarga bo'linadi»"
+    },
+    {
+      "q": "Tortish usulida havoning changlanganligini aniqlash uchun qancha havo o'tkaziladi?",
+      "c": "50–100 l tekshiriladigan havo",
+      "w": [
+        "5–20 l tekshiriladigan havo",
+        "1,5–4 l tekshiriladigan havo",
+        "50–100 mg tekshiriladigan havo"
+      ],
+      "x": "«aspirator elektr manbaiga ulanib yoqiladi va u orqali 50–100 l tekshiriladigan havo o'tkaziladi»"
+    },
+    {
+      "q": "Tortish usulida qaysi asbob va jihozlar kerak bo'ladi?",
+      "c": "Analitik tarozi, filtr, allonj va elektr aspiratori",
+      "w": [
+        "Mikroskop, predmet oynachasi, atseton va elektr plitkasi",
+        "Obyektiv, okulyar-mikrometr, atseton va predmet oynachasi",
+        "Mikroskop, elektr plitkasi, FPP filtri va atseton"
+      ],
+      "x": "«Kerakli asbob va jihozlar: analitik tarozi, filtr (AFA yoki FPP), allonj, elektr aspiratori»"
+    },
+    {
+      "q": "Changlanganlik formulasida 1000 soni nimani bildiradi?",
+      "c": "O'tkazish koeffitsienti",
+      "w": [
+        "Changli filtrning vazni",
+        "O'tkazilgan havo hajmi",
+        "Toza filtrning vazni"
+      ],
+      "x": "«Changlanganlik X = (m₂ − m₁) / V × 1000 mg/m³ formulasi bilan hisoblanadi, bunda m₂ — changli filtrning vazni (mg), m₁ — toza filtrning vazni, V — o'tkazilgan havo hajmi (l), 1000 — mg/m³ ga o'tkazish koeffitsienti.»"
+    },
+    {
+      "q": "Aniqlangan changlanganlik natijasi nima bilan solishtirilib baholanadi?",
+      "c": "Ruxsat etilgan konsentratsiya (REK)",
+      "w": [
+        "Toza filtr vazni va changli filtr vazni",
+        "Aspirator orqali o'tkazilgan havo tezligi",
+        "Mikroskopda sanalgan zarrachalar soni"
+      ],
+      "x": "«Olingan natija mazkur turdagi chang uchun ruxsat etilgan konsentratsiya (REK) bilan solishtirilib baholanadi»"
+    },
+    {
+      "q": "Changning dispersligi qaysi filtrda to'plangan changdan aniqlanadi?",
+      "c": "FPP filtrida to'plangan chang",
+      "w": [
+        "AFA filtrida to'plangan chang",
+        "Predmet oynachasida to'plangan chang",
+        "Allonjda to'plangan chang"
+      ],
+      "x": "«Changning dispersligini aniqlash uchun tekshiriladigan havodan to'plangan chang FPP filtrida bo'lishi kerak.»"
+    },
+    {
+      "q": "Qaysi chang eng agressiv fibrogen chang hisoblanadi?",
+      "c": "Erkin kristall kremniy oksidi (kvars changi)",
+      "w": [
+        "Qand va kraxmal kabi yaxshi eriydigan changlar",
+        "Ko'mir, qand, un va kraxmal changlari",
+        "Paxta va kanopni qayta ishlashda hosil bo'ladigan changlar"
+      ],
+      "x": "«erkin kristall kremniy oksidi (kvars changi) eng agressiv fibrogen changdir.»"
+    },
+    {
+      "q": "Chang bilan kurashda qaysi choralar eng samarali hisoblanadi?",
+      "c": "Texnologik choralar",
+      "w": [
+        "Shaxsiy himoya vositalari",
+        "Mahalliy so'rib oluvchi ventilyatsiya",
+        "Tibbiy-profilaktik choralar"
+      ],
+      "x": "«Chang bilan kurashda texnologik choralar eng samarali»"
+    }
+  ],
+  "103": [
+    {
+      "q": "Mahsulot sifatiga shubha tug'ilsa, birinchi navbatda nima qilinadi?",
+      "c": "Uning tarqatilishi to'xtatiladi",
+      "w": [
+        "Barcha idishlar ochib ko'riladi",
+        "Namunalar bakteriologik tekshiruvga yuboriladi",
+        "Natijalar dalolatnomada rasmiylashtiriladi"
+      ],
+      "x": "«Mahsulot sifatiga shubha tug'ilsa, uning tarqatilishi to'xtatiladi»"
+    },
+    {
+      "q": "Namunalarni oladigan komissiya a'zolari kimlar?",
+      "c": "Oziq-ovqat xizmati boshlig'i, shifokor va oziq-ovqat omborxonasi boshlig'i",
+      "w": [
+        "Sanitariya vrachi, mikrobiolog va kimyogar",
+        "Veterinariya xizmati, shifokor-gigiyenist va laborant",
+        "Gigiyenist-laborant, sanitariya vrachi va tibbiyot xodimlari"
+      ],
+      "x": "«Namunalar komissiya a'zolari tomonidan olinadi: oziq-ovqat xizmati boshlig'i, shifokor va oziq-ovqat omborxonasi boshlig'i»"
+    },
+    {
+      "q": "Zaharlanish holatlarida laboratoriya tekshiruvlari uchun namunalarni kim oladi?",
+      "c": "Sanitariya vrachi yoki taklif qilingan laboratoriya xodimlari",
+      "w": [
+        "Oziq-ovqat omborxonasi boshlig'i yoki shifokor",
+        "Veterinariya xizmati xodimlari yoki gigiyenist-laborant",
+        "Oziq-ovqat xizmati boshlig'i yoki komissiya a'zolari"
+      ],
+      "x": "«Zaharlanish holatlarida esa laboratoriya tekshiruvlari uchun namunalarni sanitariya vrachi yoki sharoitga qarab taklif qilingan laboratoriya xodimlari (mikrobiolog, kimyogar) oladi»"
+    },
+    {
+      "q": "To'kiluvchi-sochiluvchi mahsulotlardan olinadigan o'rtacha namuna og'irligi qancha?",
+      "c": "600–1000 g",
+      "w": [
+        "400–500 g",
+        "200 g",
+        "250–300 g"
+      ],
+      "x": "«To'kiluvchi-sochiluvchi mahsulotlardan og'irligi 600–1000 g bo'lgan o'rtacha namuna tayyorlanib, laboratoriyaga jo'natiladi.»"
+    },
+    {
+      "q": "Suyuq oziq-ovqat mahsulotlaridan namuna olishdan oldin nima qilinadi?",
+      "c": "Ular aralashtiriladi va 400–500 g olinadi",
+      "w": [
+        "Ular filtrlanadi va 600–1000 g olinadi",
+        "Ular sovutiladi va 200 g olinadi",
+        "Ular muhrlanadi va 250–300 g olinadi"
+      ],
+      "x": "«Suyuq oziq-ovqat mahsulotlaridan namuna olishdan oldin ular aralashtiriladi va 400–500 g miqdorida olinadi.»"
+    },
+    {
+      "q": "Bakteriologik tekshiruv uchun namuna hajmi qancha bo'ladi?",
+      "c": "200–300 ml",
+      "w": [
+        "400–500 g",
+        "600–1000 g",
+        "250–300 g"
+      ],
+      "x": "«namuna hajmi 200–300 ml bo'lib, pergament qog'ozga o'raladi»"
+    },
+    {
+      "q": "Zaharlanish mikroblar ta'sirida deb gumon qilinsa, namunalar qaysi tekshiruvga yuborilmaydi?",
+      "c": "Sanitariya-kimyoviy tekshiruvga",
+      "w": [
+        "Bakteriologik tekshiruvga",
+        "Organoleptik tekshiruvga",
+        "Mikrobiologik tekshiruvga"
+      ],
+      "x": "«zaharlanish mikroblar ta'sirida deb gumon qilinsa, namunalar sanitariya-kimyoviy tekshiruvga yuborilmaydi»"
+    },
+    {
+      "q": "Konservalangan oziq-ovqatdan botulizm gumon qilinsa, birinchi navbatda nimalar tekshirishga olinadi?",
+      "c": "Konserva qoldiqlari va sifati shubhali konservalar",
+      "w": [
+        "Tayyor taomlardan olingan kunlik sinamalar",
+        "Sovigan va muzlatilgan go'sht bo'laklari",
+        "Tuz va shakar namunalari"
+      ],
+      "x": "«Konservalangan oziq-ovqatdan botulizm gumon qilinsa, birinchi navbatda konserva qoldiqlari va sifati shubhali konservalar tekshirishga olinadi.»"
+    },
+    {
+      "q": "Birinchi taom, garnirlar va uchinchi taomlardan kunlik sinama qancha miqdorda olinadi?",
+      "c": "100 g dan kam bo'lmagan miqdorda",
+      "w": [
+        "200 g dan kam bo'lmagan miqdorda",
+        "250–300 g miqdorda",
+        "Porsiyaning to'liq hajmida"
+      ],
+      "x": "«porsiyali taomlar to'liq hajmda, birinchi taom, garnirlar va uchinchi taomlar 100 g dan kam bo'lmagan miqdorda.»"
+    },
+    {
+      "q": "LG-2 komplekti kimni bir oyga ishlar bilan ta'minlashga mo'ljallangan?",
+      "c": "Bitta shifokor-gigiyenist va bir-ikkita laborantni",
+      "w": [
+        "Bitta gigiyenist-laborantni",
+        "Sanitariya vrachi va bir-ikkita mikrobiolog",
+        "Komissiya a'zolari va bitta kimyogar"
+      ],
+      "x": "«LG-1 bitta gigiyenist-laborantni bir oyga, LG-2 esa bitta shifokor-gigiyenist va bir-ikkita laborantni bir oyga ishlar bilan ta'minlashga mo'ljallangan»"
+    }
+  ],
+  "104": [
+    {
+      "q": "25 balli tizimda go'sht qachon yangi hisoblanadi?",
+      "c": "Ballar yig'indisi 21–25 ballni tashkil etsa",
+      "w": [
+        "Ballar yig'indisi 10–20 ballni tashkil etsa",
+        "Ballar yig'indisi 10 balldan past bo'lsa",
+        "Ballar yig'indisi 2–7 ballni tashkil etsa"
+      ],
+      "x": "«ballar yig'indisi 21–25 ballni tashkil etsa, go'sht yangi»"
+    },
+    {
+      "q": "Qaysi ball oralig'ida go'sht ishonchli bo'lmagan yangi go'sht hisoblanadi?",
+      "c": "10–20 ball",
+      "w": [
+        "21–25 ball",
+        "10 balldan past",
+        "2–7 ball"
+      ],
+      "x": "«10–20 ball bo'lsa, ishonchli bo'lmagan yangi go'sht»"
+    },
+    {
+      "q": "Go'shtning organoleptik ko'rsatkichlari qanday aniqlanadi?",
+      "c": "Ko'rish, barmoq bilan bosish va qizitilgan pichoq namunasi orqali",
+      "w": [
+        "Nessler reaktivi bilan ammiakka reaksiya o'tkazish orqali",
+        "Ezilgan preparatlarni mikroskopda ko'rish orqali",
+        "Filtr qog'oziga vodorod peroksid eritmasini qo'yish orqali"
+      ],
+      "x": "«Organoleptik ko'rsatkichlar ko'rish, barmoq bilan bosish va qizitilgan pichoq namunasi orqali aniqlanadi.»"
+    },
+    {
+      "q": "Uchuvchi yog' kislotalari va ammiakli azot qaysi usul bilan aniqlanadi?",
+      "c": "Mis sulfatli namuna va Nessler reaktivi bilan reaksiya orqali",
+      "w": [
+        "Qizitilgan pichoq namunasi va barmoq bilan bosish usuli orqali",
+        "Ezilgan preparatlarni mikroskopda ko'rish usuli orqali",
+        "Kesmani vodorod peroksid bilan ho'llangan qog'ozga qo'yish orqali"
+      ],
+      "x": "«Kimyoviy ko'rsatkichlar (uchuvchi yog' kislotalari va ammiakli azotning borligi) mis sulfatli namuna va Nessler reaktivi bilan reaksiya orqali aniqlanadi»"
+    },
+    {
+      "q": "Go'shtning termik ishlov berilganligini tekshirishda kesma qanday eritma bilan ho'llangan filtr qog'oziga qo'yiladi?",
+      "c": "1 foizli vodorod peroksid",
+      "w": [
+        "Mis sulfatli namuna eritmasi",
+        "Nessler reaktivi eritmasi",
+        "Osh tuzi eritmasi"
+      ],
+      "x": "«kesma 1 foizli vodorod peroksid eritmasi bilan ho'llangan filtr qog'oziga qo'yiladi.»"
+    },
+    {
+      "q": "Konservalarning tashqi ko'rinishida nimalar baholanadi?",
+      "c": "Ezilish, zang dog'lari va bombaj",
+      "w": [
+        "Rangi, hidi va konsistensiyasi",
+        "Kislotaliligi, quruq moddalar va osh tuzi miqdori",
+        "Sanoat indeksi, zavod raqami va smena raqami"
+      ],
+      "x": "«Konservalarni tekshirishda tashqi ko'rinishi (ezilish, zang dog'lari, bombaj)»"
+    },
+    {
+      "q": "Konserva banka tubidagi shtampda MM indeksi nimani bildiradi?",
+      "c": "Go'sht-sut sanoati",
+      "w": [
+        "Zavod raqami",
+        "Smena raqami",
+        "Mahsulot assortimenti raqami"
+      ],
+      "x": "«birinchi qatorda sanoat indeksi (MM — go'sht-sut sanoati), zavod raqami va chiqarilgan yilning oxirgi raqami»"
+    },
+    {
+      "q": "Cho'chqa go'shti −10 °C ga yetguncha muzlatilgach, kamerada qanday saqlanadi?",
+      "c": "−12 °C da 10 kun yoki −13 °C da 4 kun",
+      "w": [
+        "−12 °C da 4 kun yoki −13 °C da 10 kun",
+        "−12 °C da muzlatiladi",
+        "−6 °C da kamida 24 soat"
+      ],
+      "x": "«cho'chqa go'shti −10 °C ga yetguncha muzlatilib, keyin kamerada −12 °C da 10 kun yoki −13 °C da 4 kun ushlanadi»"
+    },
+    {
+      "q": "Nitrit eritmasi qayerda tayyorlanadi?",
+      "c": "Korxona laboratoriyasida",
+      "w": [
+        "Xom ashyo bo'limida",
+        "Sovutish kamerasida",
+        "Subproduktlar ishlov oladigan joyda"
+      ],
+      "x": "«nitrit eritmasi korxona laboratoriyasida tayyorlanadi»"
+    },
+    {
+      "q": "Subproduktlar qaynoq suvda necha daqiqa qaynatib oqartiriladi?",
+      "c": "15–20 daqiqa",
+      "w": [
+        "60 daqiqa",
+        "3–5 soat",
+        "1,5–2,5 soat"
+      ],
+      "x": "«subproduktlar qaynoq suvda 15–20 daqiqa qaynatib oqartiriladi»"
+    }
+  ],
+  "105": [
+    {
+      "q": "Sutning organoleptik ko'rsatkichlariga nimalar kiradi?",
+      "c": "Rangi, hidi, ta'mi va konsistensiyasi",
+      "w": [
+        "Solishtirma og'irligi va yog' miqdori",
+        "Sutning yangiligi va kimyoviy aralashmalar",
+        "Sutdagi mikroflora va uning xarakteri"
+      ],
+      "x": "«Organoleptik ko'rsatkichlarga rangi, hidi, ta'mi va konsistensiyasi kiradi»"
+    },
+    {
+      "q": "Sutning fizikaviy xossalariga nimalar kiradi?",
+      "c": "Zichligi, yog' miqdori va mexanik aralashmalar",
+      "w": [
+        "Rangi, hidi, ta'mi va suyuq konsistensiyasi",
+        "Sutning yangiligi hamda soda va kraxmalning borligi",
+        "Mikroflora va uning xarakteri"
+      ],
+      "x": "«Fizikaviy xossalarga solishtirma og'irligi yoki zichligi, yog' miqdori va mexanik aralashmalarning borligi kiradi.»"
+    },
+    {
+      "q": "Laktodensimetr bilan 20 °C da aniqlanadigan sut zichligining me'yori qancha?",
+      "c": "Zichlik 1,028–1,034",
+      "w": [
+        "Yog' miqdori 2,8–3,7 foiz",
+        "Kislotalilik 18–24 °T",
+        "Kislotalilik 19–20 °T"
+      ],
+      "x": "«Zichlik laktodensimetr yordamida 20 °C haroratda aniqlanadi va me'yor 1,028–1,034»"
+    },
+    {
+      "q": "Past zichlik qanday sutni ko'rsatadi?",
+      "c": "Suyultirilgan sutni ko'rsatadi",
+      "w": [
+        "Yog'i olingan sutni ko'rsatadi",
+        "Kislotaliligi yuqori sutni ko'rsatadi",
+        "Soda aralashmasi bor sutni ko'rsatadi"
+      ],
+      "x": "«past zichlik suyultirilgan sutni, yuqori zichlik esa yog'i olingan sutni ko'rsatadi»"
+    },
+    {
+      "q": "Sutning yog' miqdori qaysi asbob yordamida aniqlanadi?",
+      "c": "Butirometr yordamida",
+      "w": [
+        "Laktodensimetr yordamida",
+        "Doka yordamida",
+        "Fenolftalein yordamida"
+      ],
+      "x": "«Yog' miqdori butirometr yordamida aniqlanadi, me'yor 2,8–3,7 foiz.»"
+    },
+    {
+      "q": "Sutning kislotaliligi me'yori qancha?",
+      "c": "Terner darajasi 18–24",
+      "w": [
+        "Zichlik bo'yicha 1,028–1,034",
+        "Yog' bo'yicha 2,8–3,7",
+        "Pasterizatsiyada 19–20 °T"
+      ],
+      "x": "«titrlash (Terner darajasi) va qaynatish orqali aniqlanadi; me'yor 18–24 °T bo'lib, qaynatilganda sut ivib tushmasligi kerak»"
+    },
+    {
+      "q": "Sutdagi soda aralashmasini aniqlash uchun qaysi sifat reaksiyasi qo'llanadi?",
+      "c": "Rozol kislotasi bilan sifat reaksiyasi",
+      "w": [
+        "Yod eritmasi bilan sifat reaksiyasi",
+        "Fenolftalein bilan titrlash reaksiyasi",
+        "Reduktaza sinamasi bilan sifat reaksiyasi"
+      ],
+      "x": "«Soda aralashmasi rozol kislotasi bilan sifat reaksiyasida (sariq rang), kraxmal aralashmasi yod eritmasi bilan sifat reaksiyasida (ko'kimtir rang) aniqlanadi.»"
+    },
+    {
+      "q": "Qaysi xo'jaliklardan qayta ishlash uchun sut qabul qilinmaydi?",
+      "c": "Brutsellyoz va sil kasalliklari aniqlangan xo'jaliklardan",
+      "w": [
+        "Kislotaliligi 18 °T dan yuqori bo'lmagan xo'jaliklardan",
+        "Sutni +4 °C gacha sovitgan xo'jaliklardan",
+        "Sut zichligi 1,028–1,034 bo'lgan xo'jaliklardan"
+      ],
+      "x": "«Epizootik nohush hududlardan, jumladan brutsellyoz va sil kasalliklari aniqlangan xo'jaliklardan qayta ishlash uchun sut qabul qilinmaydi.»"
+    },
+    {
+      "q": "Sut qayta ishlash yoki quyishga yuborilishi uchun qanday reaksiya olinishi kerak?",
+      "c": "Fosfatazaga manfiy reaksiya",
+      "w": [
+        "Reduktaza sinamasiga manfiy reaksiya",
+        "Rozol kislotasiga manfiy reaksiya",
+        "Yod eritmasiga manfiy reaksiya"
+      ],
+      "x": "«sut qayta ishlash yoki quyishga faqat fosfatazaga manfiy reaksiya olingandan keyin yuboriladi»"
+    },
+    {
+      "q": "Pasterizatsiyadan so'ng sut zudlik bilan qanday haroratgacha sovitiladi?",
+      "c": "+4...+6 °C gacha",
+      "w": [
+        "+4...+2 °C gacha",
+        "+15 ± 2 °C gacha",
+        "+2...+6 °C gacha"
+      ],
+      "x": "«Pasterizatsiyadan so'ng sut zudlik bilan +4...+6 °C gacha sovitiladi»"
+    }
+  ]
+}

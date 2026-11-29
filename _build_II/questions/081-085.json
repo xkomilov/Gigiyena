@@ -1,0 +1,512 @@
+{
+ "081": [
+  {
+   "q": "Ultrabinafsha nurning to'lqin uzunligi qancha?",
+   "c": "200 dan 400 nm gacha",
+   "w": [
+    "280 dan 315 nm gacha",
+    "315 dan 400 nm gacha",
+    "200 dan 280 nm gacha"
+   ],
+   "x": "«Ultrabinafsha nur to'lqin uzunligi 200 dan 400 nm gacha bo'lgan elektromagnit nurlanishdir.»"
+  },
+  {
+   "q": "Yer yuziga yetib keladigan qisqa to'lqinli nurlarni nima ushlab qoladi?",
+   "c": "Atmosferadagi ozon qatlami",
+   "w": [
+    "Simob-kvars chiroqlari",
+    "Elektr payvandlash yoyi",
+    "Ko'z to'r pardasi"
+   ],
+   "x": "«yer yuziga yetib keladigan qisqa to'lqinli nurlarni atmosferadagi ozon qatlami (qalinligi taxminan o'n millimetr) ushlab qoladi»"
+  },
+  {
+   "q": "O'rta to'lqinli nur ta'sirida teridagi qaysi moddadan D vitamini sintezlanadi?",
+   "c": "7-degidroxolesteringdan",
+   "w": [
+    "Qondagi kalsiy-fosfor",
+    "Atmosferadagi ozon",
+    "Ko'z gavhari"
+   ],
+   "x": "«O'rta to'lqinli (290–315 nm) nur ta'sirida teridagi 7-degidroxolesteringdan D vitamini sintezlanadi»"
+  },
+  {
+   "q": "Qaysi ultrabinafsha nur bakteritsid ta'sirga ega?",
+   "c": "Qisqa to'lqinli (290 nm dan kam) nur",
+   "w": [
+    "Uzun to'lqinli UB-A nur",
+    "O'rta to'lqinli UB-B nur",
+    "Elektr payvandlash yoyi nuri"
+   ],
+   "x": "«qisqa to'lqinli (290 nm dan kam) ultrabinafsha nur bakteritsid ta'sirga ega»"
+  },
+  {
+   "q": "Sun'iy ultrabinafsha nurlardan nimani zararsizlantirishda foydalaniladi?",
+   "c": "Havo, suv va sutni",
+   "w": [
+    "Ish joyi va uskunani",
+    "Teri va ko'zni",
+    "Yer osti konlarini"
+   ],
+   "x": "«Shu sababli sun'iy ultrabinafsha nurlardan havo, suv va sutni zararsizlantirishda foydalaniladi»"
+  },
+  {
+   "q": "Ultrabinafsha nur ta'sirida kelib chiqadigan asosiy ishlab chiqarish kasalligi qaysi?",
+   "c": "Elektroftalmiya (fotooftalmiya)",
+   "w": [
+    "Konyunktiva giperemiyasi",
+    "Raxit va osteoporoz",
+    "Dermatit va ekssudatsiya"
+   ],
+   "x": "«Ultrabinafsha nur ta'sirida kelib chiqadigan asosiy ishlab chiqarish kasalligi elektroftalmiya (fotooftalmiya) bo'lib»"
+  },
+  {
+   "q": "Fotooftalmiya qaysi sharoitlarda kuzatiladi?",
+   "c": "Arktik va baland tog'li rayonlarda, shuningdek elektr payvandlash paytida",
+   "w": [
+    "Yer osti konlarida, shuningdek uzoq yotib qolgan bemorlarda",
+    "Simob-kvars chiroqlari ishlatilganda, shuningdek fotariyda",
+    "Derazasiz ish o'rinlarida, shuningdek kabinali moslamalarda"
+   ],
+   "x": "«Bunday zararlanishlar arktik va baland tog'li rayonlarda, shuningdek elektr payvandlash paytida kuzatiladi»"
+  },
+  {
+   "q": "Elektroftalmiya aniqlanganda shifokor nima qilishi shart?",
+   "c": "Sanitariya xizmatiga shoshilinch xabarnoma yuborishi",
+   "w": [
+    "Ish joyida profilaktik nurlantirish tashkil etishi",
+    "Radiometr va dozimetr bilan nurlanishni o'lchashi",
+    "Yangi texnologiya o'rnatilganda intensivlikni o'lchashi"
+   ],
+   "x": "«uni aniqlagan shifokor sanitariya xizmatiga shoshilinch xabarnoma yuborishi shart»"
+  },
+  {
+   "q": "O'tkir kasbiy kasallikda shoshilinch xabarnoma necha kun ichida yuboriladi?",
+   "c": "3 kun ichida",
+   "w": [
+    "7 kun ichida",
+    "4 soat ichida",
+    "60 daqiqa ichida"
+   ],
+   "x": "«shoshilinch xabarnoma 3 kun ichida yuboriladi, sabablar 7 kun ichida aniqlanadi»"
+  },
+  {
+   "q": "Yorug'lik tanqisligi nima?",
+   "c": "Organizmning ultrabinafsha nur bilan yetarli nurlanmasligi",
+   "w": [
+    "Teri yallig'lanishi va tana haroratining ko'tarilishi",
+    "Ko'z to'r pardasi va gavhari faoliyatining buzilishi",
+    "Qisqa to'lqinli nurning mikroblarni nobud qilishi"
+   ],
+   "x": "«Organizmning ultrabinafsha nur bilan yetarli nurlanmasligi yorug'lik tanqisligi (yorug'likka yolchimaslik) deb ataladi.»"
+  }
+ ],
+ "082": [
+  {
+   "q": "Mehnatning og'irligi nimani aks ettiradi?",
+   "c": "Harakat-tayanch apparati va funksional tizimlarga tushadigan og'irlikni",
+   "w": [
+    "Markaziy asab tizimiga tushadigan og'irlikni aks ettiruvchi tavsif",
+    "Signallar zichligi va kuzatuv obyektlari soniga tushadigan og'irlikni",
+    "Ko'rish ishlari toifasi va mehnat monotonligiga tushadigan og'irlikni"
+   ],
+   "x": "«mehnat jarayonining ko'proq harakat-tayanch apparati va funksional tizimlarga (yurak-qon tomir, nafas va boshqalar) tushadigan og'irlikni aks ettiruvchi tavsif»"
+  },
+  {
+   "q": "Mehnat keskinligi nimani aks ettiradi?",
+   "c": "Markaziy asab tizimiga tushadigan og'irlikni",
+   "w": [
+    "Harakat-tayanch apparatiga tushadigan og'irlikni",
+    "Yurak-qon tomir tizimiga tushadigan og'irlikni",
+    "Nafas tizimiga tushadigan og'irlikni"
+   ],
+   "x": "«Mehnat keskinligi esa markaziy asab tizimiga tushadigan og'irlikni aks ettiradi»"
+  },
+  {
+   "q": "Energiya sarfi bo'yicha ishlar nechta toifaga bo'linadi?",
+   "c": "Uch toifaga: yengil, o'rtacha og'irlikdagi va og'ir",
+   "w": [
+    "To'rt toifaga: yengil, o'rtacha, og'ir va juda og'ir",
+    "Ikki toifaga: jismoniy va aqliy mehnat",
+    "Uch sinfga: optimal, yo'l qo'yilishi mumkin bo'lgan va zararli"
+   ],
+   "x": "«Mehnat faoliyatiga sarflanadigan energiya bo'yicha ishlar uch toifaga bo'linadi: yengil (I), o'rtacha og'irlikdagi (II) va og'ir (III) ishlar.»"
+  },
+  {
+   "q": "Yengil ishlarning Ia toifasida energiya sarfi qancha bo'ladi?",
+   "c": "Soatiga 120 kkal gacha",
+   "w": [
+    "Soatiga 150–200 kkal",
+    "Soatiga 200–250 kkal",
+    "Soatiga 120–150 kkal"
+   ],
+   "x": "«Yengil ishlar soatiga 120 kkal gacha (Ia — o'tirib bajariladigan ish)»"
+  },
+  {
+   "q": "Og'ir ishlarga qanday ishlar kiradi?",
+   "c": "Doimiy ravishda 10 kg dan ortiq yuk ko'chirishni o'z ichiga olgan ishlar",
+   "w": [
+    "Yurib bajariladigan, 1 kg gacha buyum ko'chiriladigan ishlar",
+    "10 kg gacha yuk tashish bilan bog'liq ishlar",
+    "O'tirib, tik turib yoki yurib bajariladigan ishlar"
+   ],
+   "x": "«og'ir ishlar soatiga 250 kkal dan yuqori bo'lib, doimiy ravishda 10 kg dan ortiq yuk ko'chirishni o'z ichiga oladi»"
+  },
+  {
+   "q": "To'rt toifali baholashda 3-kategoriya qanday ish hisoblanadi?",
+   "c": "Og'ir ish, keskin",
+   "w": [
+    "Yengil ish va keskin emas",
+    "O'rtacha og'irlikda, kam keskin",
+    "Juda og'ir ish, juda keskin"
+   ],
+   "x": "«3-kategoriya — og'ir ish, keskin»"
+  },
+  {
+   "q": "Mehnat sharoitida uchinchi sinf qanday bo'linadi?",
+   "c": "1-, 2- va 3-darajali zararli va xavfli sinflarga",
+   "w": [
+    "Optimal va yo'l qo'yilishi mumkin bo'lgan sinflarga",
+    "Yengil, o'rtacha va og'ir toifalarga",
+    "Dinamik va statik ishlarga"
+   ],
+   "x": "«uchinchi sinf o'z navbatida 1-, 2- va 3-darajali zararli va xavfli sinflarga bo'linadi»"
+  },
+  {
+   "q": "Qonning bir urishdagi hajmi qaysi formula bilan topiladi?",
+   "c": "Starr formulasi",
+   "w": [
+    "Duglas usuli",
+    "Korrektur sinov testlari",
+    "Spirometriya usuli"
+   ],
+   "x": "«Qonning bir urishdagi hajmi Starr formulasi bilan topiladi»"
+  },
+  {
+   "q": "O'pka ventilyatsiyasi nima?",
+   "c": "Bir daqiqa davomida o'pka orqali o'tadigan havo hajmi",
+   "w": [
+    "Bir daqiqa davomida yurak qisqarishlari tezligi",
+    "Ish paytida mushaklarning kuch va chidamliligi",
+    "Qonning bir urishdagi hajmi"
+   ],
+   "x": "«O'pka ventilyatsiyasi — bir daqiqa davomida o'pka orqali o'tadigan havo hajmi bo'lib»"
+  },
+  {
+   "q": "Doimiy ish joyi nima?",
+   "c": "Xodim ish vaqtining 50 foizidan ortig'ida bo'ladigan joy",
+   "w": [
+    "Xodim ish vaqtining 50 foizidan kam bo'ladigan joy",
+    "Pol sathidan 2 m balandlikkacha bo'lgan bo'shliq",
+    "Uzluksiz 2 soatdan kam bo'ladigan joy"
+   ],
+   "x": "«Doimiy ish joyi — xodim ish vaqtining 50 foizidan ortig'ida yoki uzluksiz 2 soatdan ortiq bo'ladigan joy»"
+  }
+ ],
+ "083": [
+  {
+   "q": "Kasbiy anamnezni tuzishda qaysi hujjat ishlatiladi?",
+   "c": "Mehnat sharoitining sanitariya-gigiyenik tavsifnomasi",
+   "w": [
+    "Kasb kasalligi, zaharlanishni hisobga olish kartasi (152-shakl)",
+    "Kasb kasalliklarini hisobga olish jurnali (363-shakl)",
+    "Stasionar bemorning tibbiy kartasi (003-u shakl)"
+   ],
+   "x": "«Uni tuzishda mehnat sharoitining sanitariya-gigiyenik tavsifnomasi va tibbiy muassasa yozuvlari ishlatiladi»"
+  },
+  {
+   "q": "Tibbiy komissiya har bir xodimga qaysi shakldagi ambulator tibbiy kartani yuritadi?",
+   "c": "025-u shakli",
+   "w": [
+    "003-u shakl",
+    "363-shakl",
+    "152-shakl"
+   ],
+   "x": "«ambulator tibbiy karta (025-u shakli) yuritadi»"
+  },
+  {
+   "q": "Dastlabki tibbiy ko'rik natijalari qayerga yoziladi?",
+   "c": "Ambulator bemor kartasining qo'shimcha blankasiga",
+   "w": [
+    "Kasb kasalliklarini hisobga olish jurnaliga",
+    "Shoshilinch xabarnoma blankasiga",
+    "Stasionar bemorning tibbiy kartasiga"
+   ],
+   "x": "«Dastlabki tibbiy ko'rik natijalari ambulator bemor kartasining qo'shimcha blankasiga (025-u shakl) yoziladi»"
+  },
+  {
+   "q": "Kasb kasalligi aniqlangach, muassasa shoshilinch xabarni necha soat ichida berishi lozim?",
+   "c": "12 soat ichida",
+   "w": [
+    "24 soat ichida",
+    "3 kun ichida",
+    "1 oy ichida"
+   ],
+   "x": "«so'ng 12 soat ichida tuman sanitariya-epidemiologiya markaziga shoshilinch xabar berishi lozim»"
+  },
+  {
+   "q": "Surunkali kasb kasalliklari sabablari xabarnoma olingandan keyin qancha vaqtda aniqlanadi?",
+   "c": "Yetti kun ichida",
+   "w": [
+    "Xabarnoma olingan zahoti",
+    "Bir oy muddat ichida",
+    "Hisobot muddati tugagandan keyin"
+   ],
+   "x": "«surunkali kasb kasalliklari sabablari xabarnoma olingandan keyin yetti kun ichida aniqlanadi»"
+  },
+  {
+   "q": "Kasb kasalliklari tafti qaydnomasi necha nusxada tuziladi?",
+   "c": "To'rt nusxada",
+   "w": [
+    "Ikki nusxada",
+    "Markazga nusxada",
+    "Bir nusxada"
+   ],
+   "x": "«to'rt nusxada (markazga, korxona ma'muriyatiga, korxonadagi tibbiy xizmat tashkilotiga va kasaba uyushmasiga) tuziladi»"
+  },
+  {
+   "q": "Hisobot yuqori turuvchi markazga qanchalik topshiriladi?",
+   "c": "Yilda ikki marta",
+   "w": [
+    "Yilda bir marta",
+    "Yilda to'rt marta",
+    "Yilda 5 marta"
+   ],
+   "x": "«Hisobot yuqori turuvchi markazga yilda ikki marta, hisobot muddati tugagandan keyingi oyning 5-kunidan kechiktirmay topshiriladi»"
+  },
+  {
+   "q": "Kasb kasalligi nima?",
+   "c": "Ish sharoitining zararli ta'sirida kelib chiqadigan kasallik",
+   "w": [
+    "Ish joyini o'zgartirgan shaxslarda uchraydigan har qanday kasallik",
+    "Xodimning mehnat faoliyati haqidagi ma'lumotlar majmuasi",
+    "Korxonadagi umumiy ishchilar soniga nisbati sifatida hisoblanadigan ko'rsatkich"
+   ],
+   "x": "«Kasb kasalligi — ish sharoitining zararli ta'sirida kelib chiqadigan kasallik.»"
+  },
+  {
+   "q": "O'tkir kasb kasalligi qanday ta'sirdan kelib chiqadi?",
+   "c": "Zararli omillarning bir marta (bir ish kuni mobaynida) ta'siridan",
+   "w": [
+    "Zararli omillarning ko'p marta va uzoq muddatli ta'siri oqibatida",
+    "Oldingi ish joyidagi mehnat sharoitlarining ta'siridan",
+    "Ish joyini o'zgartirgan xodimning kasalligidan"
+   ],
+   "x": "«O'tkir kasb kasalligi ishlab chiqarishdagi zararli omillarning bir marta (bir ish kuni mobaynida) ta'siridan»"
+  },
+  {
+   "q": "Kasbdan kasallanish deganda nima tushuniladi?",
+   "c": "Joriy yilda birinchi marta kasb kasalligiga mubtalo bo'lganlar soni",
+   "w": [
+    "Ishlovchilar orasidagi ish joyini o'zgartirgan shaxslar soni",
+    "Dispanser nazoratida turuvchi xodimlar soni",
+    "Korxonadagi umumiy ishchilar soni va ularning staji"
+   ],
+   "x": "«Kasbdan kasallanish deganda ishlovchi kontingent orasida joriy yilda birinchi marta kasb kasalligiga mubtalo bo'lganlar soni tushuniladi»"
+  }
+ ],
+ "084": [
+  {
+   "q": "Dastlabki ko'rikning asosiy maqsadlaridan biri nima?",
+   "c": "Ish talablariga salomatlik holati bo'yicha javob beradigan shaxslarni ishga qo'yish",
+   "w": [
+    "Kasbiy kasallikning dastlabki bemorlarini aniqlash",
+    "Korxona uchun sog'lomlashtirish chora-tadbirlarini ishlab chiqish",
+    "Zararli sharoitlarda ishni davom ettirishga to'sqinlik qiladigan kasalliklarni aniqlash"
+   ],
+   "x": "«ish talablariga salomatlik holati bo'yicha javob beradigan shaxslarni ishga qo'yish»"
+  },
+  {
+   "q": "Davriy ko'riklarning muddatlari nimalarga bog'liq?",
+   "c": "Ishning zararli va xavfli omiliga, xususiyatiga, texnologik jarayonga",
+   "w": [
+    "Komissiya raisining tayyorgarligi, ko'rik rejasi va jadvaliga",
+    "Hududiy markaz va kasaba uyushmasi qo'mitasining buyrug'iga",
+    "Xodimning pasporti va yo'llanmasiga"
+   ],
+   "x": "«ularning muddatlari ishning zararli va xavfli omiliga, xususiyatiga, texnologik jarayonga va boshqalarga bog'liq»"
+  },
+  {
+   "q": "Davriy ko'riklarning asosiy maqsadlaridan biri qaysi?",
+   "c": "Kasbiy kasallikning dastlabki bemorlarini aniqlash",
+   "w": [
+    "Xodimlarni lavozim bo'yicha kontingentga ajratish",
+    "Ko'rikni o'tkazuvchi muassasa rahbarini tayinlash",
+    "Ish talablariga javob beradigan shaxslarni ishga qo'yish"
+   ],
+   "x": "«kasbiy kasallikning dastlabki bemorlarini aniqlash va zararli omillarning keyingi ta'sirini hamda patologik jarayon rivojlanishini to'xtatish bo'yicha choralar ko'rish»"
+  },
+  {
+   "q": "Ob'ektlarda yangi kasbiy kasalliklar holatlarining aniqlanishi nimani bildiradi?",
+   "c": "Sog'lomlashtirish chora-tadbirlarining samarasizligini",
+   "w": [
+    "Ko'rik sifatining yuqoriligini va ishonchliligini",
+    "Barcha ishchilarning ko'rikka qamrab olinishini",
+    "Mehnat xavfsizligini ta'minlash choralari yetarliligini"
+   ],
+   "x": "«Ob'ektlarda yangi kasbiy kasalliklar holatlarining aniqlanishi sog'lomlashtirish chora-tadbirlarining samarasizligini ko'rsatadi»"
+  },
+  {
+   "q": "Ish beruvchi xodimlar kontingentini aniqlashda kim bilan hamkorlik qiladi?",
+   "c": "Hududiy markaz va kasaba uyushmasi qo'mitasi",
+   "w": [
+    "Tibbiy komissiya raisi va mehnat gigiyenasi vrachi",
+    "Ko'rikni o'tkazuvchi muassasa rahbari va vrach-terapevt",
+    "Ixtisoslashgan ilmiy-tadqiqot instituti va dispanser"
+   ],
+   "x": "«Ish beruvchi hududiy davlat sanitariya-epidemiologiya nazorati markazi va kasaba uyushmasi qo'mitasi bilan birgalikda har yil 1-dekabrgacha tibbiy ko'rikdan o'tishi shart bo'lgan xodimlarning lavozim bo'yicha kontingentini aniqlaydi»"
+  },
+  {
+   "q": "Tibbiy komissiya raisi qanday vrach bo'ladi?",
+   "c": "Kasb kasalliklari bo'yicha tayyorgarlikdan o'tgan vrach",
+   "w": [
+    "Hududiy markazda ishlaydigan mehnat gigiyenasi vrachi",
+    "Kasaba uyushmasi qo'mitasi tayinlagan vrach-terapevt",
+    "Ko'rikni o'tkazuvchi muassasa rahbari bo'lgan nevropatolog"
+   ],
+   "x": "«komissiya raisi profpatologiya yoki kasb kasalliklari bo'yicha tayyorgarlikdan o'tgan vrach bo'ladi»"
+  },
+  {
+   "q": "Mehnat gigiyenasi vrachi ko'rikni tashkil qilishda nima qiladi?",
+   "c": "Dastlabki ko'rikdan keyingina ruxsat etiladigan kasblar ro'yxatini tuzadi",
+   "w": [
+    "Tibbiy komissiya tarkibini muassasa rahbari tuzadi",
+    "Xodimning ambulator tibbiy kartasini (025-u shakli) yuritadi",
+    "Ko'rik natijasi bo'yicha dalolatnoma tuzadi"
+   ],
+   "x": "«dastlabki ko'rikdan keyingina ruxsat etiladigan kasblar ro'yxatini tuzadi»"
+  },
+  {
+   "q": "Davriy ko'rik dalolatnomasining bir nusxasi qayerda qoladi?",
+   "c": "Ko'rikni o'tkazgan muassasada",
+   "w": [
+    "Xodim ishlaydigan tashkilotda",
+    "Kasaba uyushmasi qo'mitasida",
+    "Hududiy markazda"
+   ],
+   "x": "«bir nusxasi ko'rikni o'tkazgan muassasada qoladi»"
+  },
+  {
+   "q": "Dinamik kuzatishda D2 guruhiga qaysi xodimlar kiradi?",
+   "c": "Kasb kasalliklari rivojlanish xavfi yuqori xodimlar",
+   "w": [
+    "Zararli omil ta'siri belgilari bo'lmagan xodimlar",
+    "Kasb kasalligi aniqlangan bemorlar",
+    "Yengilroq ishga vaqtincha o'tkazilgan xodimlar"
+   ],
+   "x": "«D2 — kasb kasalliklari rivojlanish xavfi yuqori»"
+  },
+  {
+   "q": "Xodim yaroqsiz deb topilsa, xulosa nusxasi necha kun ichida ish joyiga yuboriladi?",
+   "c": "Uch kun ichida",
+   "w": [
+    "5 kun ichida",
+    "2 kun ichida",
+    "10 kun ichida"
+   ],
+   "x": "«uning nusxasi uch kun ichida ish joyiga yuboriladi»"
+  }
+ ],
+ "085": [
+  {
+   "q": "Qaysi chastotali tovush standart ton hisoblanadi?",
+   "c": "1000 Gts",
+   "w": [
+    "500 Gts",
+    "4000 Gts",
+    "20 000 Gts"
+   ],
+   "x": "«1000 Gts chastotali tovushni eng yaxshi eshitadi, shu sababli u standart ton hisoblanadi»"
+  },
+  {
+   "q": "Eng yaxshi eshitish zonasi qaysi chastota oralig'ida joylashgan?",
+   "c": "500–4000 Gts oralig'ida",
+   "w": [
+    "16–20 000 Gts oralig'ida",
+    "80–90 dBA oralig'ida",
+    "0–140 dB oralig'ida"
+   ],
+   "x": "«eng yaxshi eshitish zonasi 500–4000 Gts oralig'ida (so'zlashuv nutqi diapazoni) joylashgan»"
+  },
+  {
+   "q": "Shovqin intensivligi me'yordan unchalik ko'p oshmasa, organizmda avval nima rivojlanadi?",
+   "c": "Adaptatsiya, keyinchalik charchash holati",
+   "w": [
+    "Og'ir quloqlik, keyinchalik karlik",
+    "Charchash holati, keyinchalik adaptatsiya",
+    "Organik o'zgarishlar, keyinchalik og'ir quloqlik"
+   ],
+   "x": "«dastlab organizmda adaptatsiya, keyinchalik charchash holati rivojlanadi»"
+  },
+  {
+   "q": "Ekvivalent shovqin darajasi qanday bo'lganda eshitishning yo'qolishi kuzatilmaydi?",
+   "c": "80 dBA gacha bo'lganda",
+   "w": [
+    "90 dBA gacha bo'lganda",
+    "100 dBA gacha bo'lganda",
+    "110 dBA gacha bo'lganda"
+   ],
+   "x": "«ekvivalent shovqin darajasi 80 dBA gacha bo'lganda eshitishning yo'qolishi kuzatilmaydi»"
+  },
+  {
+   "q": "Shovqin nima?",
+   "c": "Turli chastotali, turli jadallikdagi va balandlikdagi tovushlarning tartibsiz majmuasi",
+   "w": [
+    "Turli chastotali tovushlarning tartibli va doimiy majmuasi",
+    "Sekundiga 16 dan 20 000 Gts gacha bo'lgan tebranishlar majmuasi",
+    "Eshitish bo'sag'asidan og'riq bo'sag'asigacha bo'lingan logarifmik shkala"
+   ],
+   "x": "«Shovqin — turli chastotali, turli jadallikdagi va balandlikdagi tovushlarning tartibsiz majmuasi»"
+  },
+  {
+   "q": "Shovqin jadalligi qanday birliklarda ifodalanadi?",
+   "c": "Logarifmik shkalada, decibel va bellarda",
+   "w": [
+    "Chiziqli shkalada, Gts va sekundlarda",
+    "Chiziqli shkalada, decibel va bellarda",
+    "Logarifmik shkalada, Gts va dBA"
+   ],
+   "x": "«jadallik logarifmik shkalada — decibel (dB) va bellarda ifodalanadi»"
+  },
+  {
+   "q": "Audiometriya nima?",
+   "c": "Eshitish sezuvchanligini o'lchash",
+   "w": [
+    "Tovush signallarining kritik chastotasini aniqlash",
+    "Markaziy asab tizimidagi o'zgarishlarni o'rganish",
+    "Shovqin intensivligini o'lchash"
+   ],
+   "x": "«audiometriya, ya'ni eshitish sezuvchanligini o'lchash»"
+  },
+  {
+   "q": "Eshitish bo'sag'asi qanday o'zgarganda adaptatsiya deb baholanadi?",
+   "c": "15 dB dan oshmasa va 3 daqiqagacha vaqt ichida tiklansa",
+   "w": [
+    "15 dB dan yuqori oshsa va 3 daqiqagacha tiklansa",
+    "Bo'sag'a turg'un pasaysa va og'ir quloqlik rivojlansa",
+    "15 dB dan oshmasa va tiklanishga 3 daqiqadan ko'p vaqt kerak bo'lsa"
+   ],
+   "x": "«eshitish bo'sag'asi 15 dB dan oshmasa va shovqin ta'siri to'xtagandan keyin 3 daqiqagacha vaqt ichida qayta tiklansa, adaptatsiya»"
+  },
+  {
+   "q": "Kritik chastotaning yuqoridan pastga siljishi nimani bildiradi?",
+   "c": "Eshitish analizatorining charchaganini",
+   "w": [
+    "Og'ir quloqlik rivojlanganini",
+    "Eshitish bo'sag'asi tiklanganini",
+    "Organik o'zgarishlar rivojlanganini"
+   ],
+   "x": "«Kritik chastotaning yuqoridan pastga siljishi eshitish analizatorining charchaganini ko'rsatadi»"
+  },
+  {
+   "q": "Shovqinni o'lchashda mikrofon qanday balandlikda o'rnatiladi?",
+   "c": "1,5 m balandlikda",
+   "w": [
+    "0,5 m balandlikda",
+    "1 m balandlikda",
+    "2 m balandlikda"
+   ],
+   "x": "«mikrofon 1,5 m balandlikda va mashinadan 0,5–1 m masofada o'rnatilib bajariladi»"
+  }
+ ]
+}

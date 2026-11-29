@@ -1,0 +1,104 @@
+{
+  "135": [
+    {
+      "q": "Ovqatdan zaharlanish holatida gumon qilinayotgan mahsulotni aniqlashning asosiy yo'li nima?",
+      "c": "Zaharlanganlardan so'rab chiqish",
+      "w": [
+        "Bemorlarni shifoxonaga yotqizish",
+        "Namunalarni sanitariya-kimyoviy tekshiruvga yuborish",
+        "Qabul bo'limi jurnalini o'rganish"
+      ],
+      "x": "«gumon qilinayotgan mahsulotni aniqlashning asosiy yo'li zaharlanganlardan so'rab chiqish hisoblanadi»"
+    },
+    {
+      "q": "Zaharlanganlardan so'rov natijasida nimalar aniqlanadi?",
+      "c": "Zaharlanishga sabab bo'lgan mahsulot, yashirin davr va klinik belgilar",
+      "w": [
+        "Mahsulotni tayyorlagan xodimlarning tibbiy ko'rik natijalari",
+        "Shifoxona vrachining laboratoriya tekshiruvi natijalari",
+        "Tana harorati va bemor ahvolining og'irligi"
+      ],
+      "x": "«So'rov natijasida zaharlanishga sabab bo'lgan mahsulot, kasallikning yashirin davri va klinik belgilari aniqlanadi»"
+    },
+    {
+      "q": "Zaharlanganlardan kasallik belgilari paydo bo'lgunga qadar oxirgi necha kun mobaynida iste'mol qilingan ovqatlar so'raladi?",
+      "c": "Oxirgi 2 kun",
+      "w": [
+        "Oxirgi 3 kun",
+        "Oxirgi 5 kun",
+        "Oxirgi 6 kun"
+      ],
+      "x": "«kasallik belgilari paydo bo'lgunga qadar oxirgi 2 kun mobaynida qanday ovqatlar iste'mol qilinganligi»"
+    },
+    {
+      "q": "Salmonellalarda kasallikning yashirin davri qancha davom etadi?",
+      "c": "6–24 soat",
+      "w": [
+        "3–5 kun",
+        "4–18 soat",
+        "2 soatdan bir necha kungacha"
+      ],
+      "x": "«salmonellalarda 6–24 soat, shigellada 3–5 kun, stafilokokkda 4–18 soat, botulizm tayoqchalarida 2 soatdan bir necha kungacha kuzatiladi»"
+    },
+    {
+      "q": "Stafilokokkli toksikozda yashirin davr qancha?",
+      "c": "1–6 soat",
+      "w": [
+        "2 soatdan 10 kungacha",
+        "12–36 soat",
+        "4–6 soatdan 24 soatgacha"
+      ],
+      "x": "«Stafilokokkli toksikozda yashirin davr 1–6 soat»"
+    },
+    {
+      "q": "Gumon qilinayotgan mahsulotni aniqlash jadvalida so'rov natijalari qanday belgilanadi?",
+      "c": "(+) yoki (−) belgilari",
+      "w": [
+        "Gradusda yozilgan ko'rsatkichlar",
+        "Familiya, ism va sharif yozuvlari",
+        "Kuchli va ifodalangan darajalar"
+      ],
+      "x": "«so'rov natijalari (+) yoki (−) belgilari bilan belgilanadi»"
+    },
+    {
+      "q": "Klinik belgilarni tahlil qilish jadvalida bemorning ahvoli qanday darajalarda yoziladi?",
+      "c": "Og'ir, o'rta og'irlikda, yengil",
+      "w": [
+        "Kuchli, ifodalangan, o'rtacha, belgi yo'q",
+        "Subfebril, me'yorda, past",
+        "Qisqa, to'satdan, pasayuvchi"
+      ],
+      "x": "«bemorning ahvoli (og'ir, o'rta og'irlikda, yengil)»"
+    },
+    {
+      "q": "Xarakterli belgilar jadvalida belgilarning ifodalanish darajasi qanday ko'rsatiladi?",
+      "c": "+++ kuchli, ++ ifodalangan, + o'rtacha, − belgi yo'q",
+      "w": [
+        "++ kuchli, +++ ifodalangan, + o'rtacha, − belgi yo'q",
+        "+ kuchli, ++ ifodalangan, +++ o'rtacha, − belgi yo'q",
+        "− kuchli, ++ ifodalangan, + o'rtacha, +++ belgi yo'q"
+      ],
+      "x": "«(+++ kuchli, ++ ifodalangan, + o'rtacha, − belgi yo'q)»"
+    },
+    {
+      "q": "Toksikoinfeksiyalar uchun qaysi belgi xos hisoblanadi?",
+      "c": "Mahsulotni iste'mol qilganlarning barchasi kasallanishi",
+      "w": [
+        "Kasallik mahsulot tarqatilmagan hududda kuzatilishi",
+        "Mahsulot olib tashlangach kasallanishning sekin pasayishi",
+        "Qorin dam bo'lishi bilan boshlanishi"
+      ],
+      "x": "«shu mahsulotni iste'mol qilganlarning barchasi kasallanishi»"
+    },
+    {
+      "q": "Qaysi zaharlanishlar mikrobsiz zaharlanishlarga kiradi?",
+      "c": "Zaharli o'simlik va hayvon to'qimalari, kimyoviy qo'shimchalar",
+      "w": [
+        "Stafilokokkli, botulinli zaharlanishlar va mikotoksinlar",
+        "B. cereus bilan stafilokokk qo'shilmalari qo'zg'atadigan",
+        "Proteus, sitobakter va klebsiella qo'zg'atadigan"
+      ],
+      "x": "«mikrobsiz zaharlanishlar (zaharli o'simlik va hayvon to'qimalari, ma'lum sharoitda zaharli bo'ladigan mahsulotlar, kimyoviy qo'shimchalar — og'ir metall tuzlari)»"
+    }
+  ]
+}

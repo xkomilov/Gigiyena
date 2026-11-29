@@ -1,0 +1,512 @@
+{
+  "061": [
+    {
+      "q": "Havo qanday hisobga isiydi?",
+      "c": "Tuproqning issiqlik qaytarishi hisobiga",
+      "w": [
+        "Quyosh nurining havoni bevosita qizdirishi hisobiga",
+        "Iliq havo yuqoriga ko'tarilishi hisobiga",
+        "Isitish moslamasi turining o'zgarishi hisobiga"
+      ],
+      "x": "«Havo quyosh radiatsiyasini yutib, uni boshqa shaklga aylantiradigan tuproqning issiqlik qaytarishi hisobiga isiydi.»"
+    },
+    {
+      "q": "Uy haroratida tinch holatdagi odam issiqlikning 45 foizini qanday yo'qotadi?",
+      "c": "Nurlanish orqali, 45 foizini yo'qotadi",
+      "w": [
+        "Konveksiya orqali, 45 foizini yo'qotadi",
+        "Ter bug'lanishi orqali, 45 foizini yo'qotadi",
+        "Havo qatlamlarining isishi orqali, 45 foizini yo'qotadi"
+      ],
+      "x": "«Uy haroratida tinch holatdagi odam issiqlikning 45 foizini nurlanish, 30 foizini konveksiya va 25 foizini ter bug'lanishi hisobiga yo'qotadi.»"
+    },
+    {
+      "q": "Havo va devor harorati oshganda issiqlik berish qanday o'zgaradi?",
+      "c": "Konveksiya va nurlanish kamayadi, bug'lanish ko'payadi",
+      "w": [
+        "Nurlanish va bug'lanish kamayadi, konveksiya ko'payadi",
+        "Bug'lanish va konveksiya kamayadi, nurlanish ko'payadi",
+        "Konveksiya, nurlanish va bug'lanish orqali berish ko'payadi"
+      ],
+      "x": "«Havo, devor va atrofdagi predmetlar harorati oshganda konveksiya va nurlanish orqali issiqlik berish kamayadi, bug'lanish orqali berish ko'payadi.»"
+    },
+    {
+      "q": "Maksimal va minimal termometr yordamida nima aniqlanadi?",
+      "c": "Xonaning kun davomidagi eng yuqori va eng past harorati",
+      "w": [
+        "Harorat o'zgarishining aylanayotgan barabandagi chiziq shakli",
+        "Devorning pol sathidan 10–15 sm balandlikdagi harorati",
+        "Havoning besh nuqtadagi o'rtacha harorati"
+      ],
+      "x": "«Xonaning kun davomidagi eng yuqori va eng past haroratini aniqlash uchun maksimal va minimal termometrlar qo'llanadi.»"
+    },
+    {
+      "q": "Termograf asbobi nimani bajaradi?",
+      "c": "Haroratni uzluksiz va ob'ektiv qayd etadi",
+      "w": [
+        "Eng yuqori va eng past haroratni ko'rsatadi",
+        "Devor haroratini mahkamlab o'lchaydi",
+        "Suyuqlik menisk chizig'ini aniqlaydi"
+      ],
+      "x": "«Tashqi muhit haroratini uzluksiz va ob'ektiv qayd etish uchun o'zi yozuvchi asbob termograf ishlatiladi.»"
+    },
+    {
+      "q": "Xona havosining o'rtacha haroratini topish uchun o'lchash nuqtalari qayerda joylashadi?",
+      "c": "To'rt burchakda va xona o'rtasida",
+      "w": [
+        "Isitish moslamalari yonida va xona o'rtasida",
+        "Poldan 10 sm balandlikda va shiftda",
+        "Tashqi devor va ichki devor orasida"
+      ],
+      "x": "«O'lchash 5 nuqtada: xonaning to'rt burchagida (devordan va isitish moslamalaridan 10 sm nariroqda) va xona o'rtasida o'tkaziladi, so'ng o'rtacha arifmetik qiymat olinadi»"
+    },
+    {
+      "q": "Havo haroratining vertikal yo'nalishdagi o'zgarishi qaysi balandliklarda aniqlanadi?",
+      "c": "Poldan 10 sm, poldan 1,5 m va shiftdan 15–20 sm pastda",
+      "w": [
+        "Shiftdan 10 sm, poldan 1,5 m va poldan 15–20 sm balandlikda",
+        "Devordan 10 sm, poldan 1,5 m va shiftdan 15–20 sm pastda",
+        "Poldan 15–20 sm, poldan 1,5 m va shiftdan 10 sm pastda"
+      ],
+      "x": "«Vertikal yo'nalishdagi o'zgarish 3 balandlikda aniqlanadi: poldan 10 sm, poldan 1,5 m va shiftdan 15–20 sm pastda.»"
+    },
+    {
+      "q": "Devor harorati qanday o'lchanadi?",
+      "c": "Devorga mum, kanifol yoki alebastr bilan mahkamlangan termometr yordamida",
+      "w": [
+        "Xona o'rtasiga poldan 1,5 m balandlikda o'rnatilgan termometr yordamida",
+        "Aylanayotgan barabanga o'ralgan qog'ozli asbob yordamida",
+        "Isitish moslamasi yonida simobli termometr yordamida"
+      ],
+      "x": "«Termometr devorga mum, kanifol yoki alebastr qorishmasi bilan mahkamlanadi.»"
+    },
+    {
+      "q": "Yashash xonasida sovuq davrda havo harorati qancha bo'lishi kerak?",
+      "c": "Yashash xonasida 20–23 °C bo'lishi kerak",
+      "w": [
+        "Oshxonada 18 °C bo'lishi kerak",
+        "Vannada 25 °C bo'lishi kerak",
+        "Zinapoya maydonchasida 12 °C bo'lishi kerak"
+      ],
+      "x": "«yashash xonasida sovuq davrda 20–23 °C, iliq davrda 26–28 °C»"
+    },
+    {
+      "q": "Burchak xonalarda sovuq mavsumda nima zarur?",
+      "c": "Harorat 2 °C dan yuqori bo'lishi zarur",
+      "w": [
+        "Harorat sutka davomida ±3 °C dan oshmasligi zarur",
+        "Pol yuzasi harorati 35 °C dan oshmasligi zarur",
+        "Isitish jihozlari yuzasi 90 °C dan oshmasligi zarur"
+      ],
+      "x": "«Burchak xonalarda sovuq mavsumda havo harorati 2 °C dan yuqori bo'lishi va tashqi devorga qo'shimcha isitish moslamasi o'rnatilishi zarur.»"
+    }
+  ],
+  "062": [
+    {
+      "q": "Havo harakatining tezligi qaysi birlikda ifodalanadi?",
+      "c": "Sekundiga metrlarda (m/s)",
+      "w": [
+        "Mkal/sm²/s birligida katatermometr sovish tezligi",
+        "Sekundlarda ifodalangan o'lchash vaqti",
+        "Foizlarda ifodalangan nisbiy namlik"
+      ],
+      "x": "«Havo harakatining tezligi sekundiga metrlarda (m/s) ifodalanadi.»"
+    },
+    {
+      "q": "Havo harorati yuqori bo'lganda shamol qanday ta'sir ko'rsatadi?",
+      "c": "Ortiqcha issiqlik chiqarilishiga yordam beradi",
+      "w": [
+        "Issiqlik ko'p chiqarilib, sovib ketish xavfini oshiradi",
+        "Konveksiya hisobiga issiqlik chiqarishni kamaytiradi",
+        "Kayfiyatni yomonlashtirib, nafas olishni qiyinlashtiradi"
+      ],
+      "x": "«Havo harorati yuqori bo'lganda shamol ortiqcha issiqlikning chiqarilishiga yordam beradi va foydali ta'sir ko'rsatadi.»"
+    },
+    {
+      "q": "Qanotli anemometr yordamida qanday tezlikdagi havo harakatini aniqlash mumkin?",
+      "c": "0,3 dan 12 m/s gacha",
+      "w": [
+        "1 dan 20 m/s gacha",
+        "0,1 dan 0,2 m/s gacha",
+        "0,2 dan 0,4 m/s gacha"
+      ],
+      "x": "«Qanotli anemometr yordamida tezligi 0,3 dan 12 m/s gacha bo'lgan havo harakatini aniqlash mumkin»"
+    },
+    {
+      "q": "Kosachali anemometr qanotli anemometrdan nimasi bilan farq qiladi?",
+      "c": "Aylanuvchi o'qqa qanotlar o'rniga kosachalar o'rnatilgan",
+      "w": [
+        "Aylanuvchi o'qqa kosachalar o'rniga qanotlar o'rnatilgan",
+        "Aylanuvchi o'q o'rniga suv hammomi va shtativ o'rnatilgan",
+        "Yuqori rezervuarga spirt solingan naycha o'rnatilgan"
+      ],
+      "x": "«Kosachali anemometr qanotli anemometrdan aylanuvchi o'qqa qanotlar o'rniga kosachalar o'rnatilishi bilan farq qiladi.»"
+    },
+    {
+      "q": "Katatermometr qanday vaziyatda ishlatiladi?",
+      "c": "Yopiq xonalarda havoning kichik harakat tezligi aniqlanadi",
+      "w": [
+        "Ochiq joyda shamolning kuchli tezligi aniqlanadi",
+        "Havodan namuna olishda diafragma tanlanadi",
+        "Xonaning eng yuqori harorati aniqlanadi"
+      ],
+      "x": "«Yopiq xonalarda havoning kichik harakat tezligini (0,1–0,2 m/s gacha) aniqlash uchun katatermometr ishlatiladi.»"
+    },
+    {
+      "q": "H = F/a formulasida a nimani bildiradi?",
+      "c": "Spirtning 38° dan 35° gacha tushish vaqtini, sekundlarda",
+      "w": [
+        "Katatermometr omilini, o'zgarmas kattalikni",
+        "Odamning tana harorati bilan tashqi muhit harorati orasidagi farqni",
+        "Havo harakatining tezligini, sekundiga metrlarda"
+      ],
+      "x": "«a — spirtning 38° dan 35° gacha tushish vaqti, sekundlarda»"
+    },
+    {
+      "q": "Shamollar guli nima?",
+      "c": "Muayyan joyda shamol takrorlanishining grafik tasviri",
+      "w": [
+        "Shamol esayotgan dunyo tomonining nomi",
+        "Havo harakati tezligini hisoblash formulasi",
+        "Shamol yo'nalishini aniqlaydigan flyuger moslamasi"
+      ],
+      "x": "«Muayyan joyda shamol takrorlanishining grafik tasviri shamollar guli deyiladi.»"
+    },
+    {
+      "q": "Shamollar guli qayerda hisobga olinadi?",
+      "c": "Shaharlarni rejalashtirishda",
+      "w": [
+        "Katatermometrni isitishda",
+        "Diafragma teshigini tanlashda",
+        "Psixrometr uchun distillangan suv tayyorlashda"
+      ],
+      "x": "«Shamollar guli shaharlarni rejalashtirishda hisobga olinadi: turar joy rayonlari va sanoat korxonalari shamolning hukmron yo'nalishiga nisbatan noto'g'ri joylashtirilsa, yashash mavzelaridagi atmosfera havosi ifloslanishi mumkin.»"
+    },
+    {
+      "q": "Turar joy xonalarida sovuq davrda havo harakati tezligi qancha bo'lishi kerak?",
+      "c": "Havo tezligi 0,1–0,15 m/s bo'ladi",
+      "w": [
+        "Sport zallarida tezlik 0,5 m/s gacha bo'ladi",
+        "Issiq sexlarda tezlik 1–1,5 m/s gacha bo'ladi",
+        "Davolash muassasalarida tezlik 0,2–0,4 m/s bo'ladi"
+      ],
+      "x": "«sovuq davrda nisbiy namlik 30–45 foiz, havo tezligi 0,1–0,15 m/s»"
+    },
+    {
+      "q": "Atmosfera havosidan namuna olishda filtr orqali qancha havo o'tkaziladi?",
+      "c": "3000 litr havo o'tkaziladi",
+      "w": [
+        "50 litr havo o'tkaziladi",
+        "100 litr havo o'tkaziladi",
+        "150 litr havo o'tkaziladi"
+      ],
+      "x": "«Filtr orqali 3000 litr havo o'tkaziladi: 50 l/min tezlikda so'rilganda bu 60 daqiqa davom etadi.»"
+    }
+  ],
+  "063": [
+    {
+      "q": "Normal atmosfera bosimi qancha?",
+      "c": "760 mm simob ustuniga teng",
+      "w": [
+        "755 mm simob ustuniga teng",
+        "1,033 mm simob ustuniga teng",
+        "100 mm simob ustuniga teng"
+      ],
+      "x": "«Dengiz sathida har bir santimetr kvadrat yer yuzasiga 1,033 kg ga yoki balandligi 760 mm simob ustuniga teng bo'lgan vertikal havo ustuni bosib turadi, bu normal bosim hisoblanadi»"
+    },
+    {
+      "q": "Balandlik kasalligi paydo bo'lishining sababi nima?",
+      "c": "Kislorodning parsial bosimi kamayishi",
+      "w": [
+        "Qonda erigan azot miqdori oshishi",
+        "Eritrotsitlar va gemoglobin soni kamayishi",
+        "Havo namligi kamayishi"
+      ],
+      "x": "«Bosim pasayganda kislorodning parsial bosimi kamayadi va balandlik kasalligi paydo bo'lishi mumkin.»"
+    },
+    {
+      "q": "Organizm past bosimga qanday moslashadi?",
+      "c": "Eritrotsitlar va gemoglobin sonining oshishi hisobiga",
+      "w": [
+        "Yurak urishi va bosh aylanishi kuchayishi hisobiga",
+        "Qonda azot erishi va pufakchalar hosil bo'lishi hisobiga",
+        "Mushak va bo'g'imlarda og'riq paydo bo'lishi hisobiga"
+      ],
+      "x": "«Organizm moslashishi eritrotsitlar va gemoglobin sonining oshishi, nafas olishning tezlashuvi hisobiga ro'y beradi.»"
+    },
+    {
+      "q": "Gaz emboliyasi (kesson kasalligi) nima sababdan kelib chiqadi?",
+      "c": "Azot to'qimalarda pufakchalar hosil qilib ajralishidan",
+      "w": [
+        "Kislorodning parsial bosimi kamayishidan",
+        "Eritrotsitlar va gemoglobin sonining oshishidan",
+        "Nafas olishning tezlashuvi va ko'ngil aynishidan"
+      ],
+      "x": "«Bosim tez pasayganda azot to'qimalarda pufakchalar hosil qilib ajraladi va gaz emboliyasi (kesson kasalligi) kelib chiqishi mumkin.»"
+    },
+    {
+      "q": "Simobli barometr ko'rsatkichi nega to'g'rilanadi?",
+      "c": "Harorat oshganda simob kengayib, naychada ko'proq ko'tariladi",
+      "w": [
+        "Bosim oshganda simob qisqarib, naychada ko'proq tushadi",
+        "Harorat pasayganda quticha devorlari puchayib ketadi",
+        "Namlik oshganda soch uzayib, barabanga chiziladi"
+      ],
+      "x": "«Simobli barometr tashqi harorat o'zgarishiga qarab to'g'rilanadi, chunki harorat oshganda simob kengayib, naychada ko'proq ko'tariladi, shkalaning kengayish koeffitsientini ham hisobga olish kerak.»"
+    },
+    {
+      "q": "Metall barometr (aneroid)ning sezuvchi qismi nima?",
+      "c": "Devorlari yupqa metalldan yasalgan quticha",
+      "w": [
+        "Simob solingan kosachaga tutashgan shisha naycha",
+        "Yog'sizlantirilgan ayol sochi yoki ot yoli",
+        "Nam va quruq termometrlar juftligi"
+      ],
+      "x": "«Metall barometr (aneroid) devorlari yupqa metalldan yasalgan quticha shaklida bo'lib, uning ichida bosimni sezadigan bo'shliq hosil qilingan.»"
+    },
+    {
+      "q": "Nisbiy namlik nima?",
+      "c": "Absolyut namlikning maksimal namlikka nisbati, foizlarda ifodalanadi",
+      "w": [
+        "Maksimal namlikning absolyut namlikka nisbati, foizlarda ifodalanadi",
+        "Simob ustuni millimetrlarida o'lchangan suv bug'larining elastikligi",
+        "1 litr havodagi suv bug'ining grammlardagi miqdori"
+      ],
+      "x": "«Nisbiy namlik absolyut namlikning maksimal namlikka nisbati bo'lib, foizlarda ifodalanadi»"
+    },
+    {
+      "q": "Maksimal namlik deb nimaga aytiladi?",
+      "c": "Muayyan haroratda havo suv bug'lari bilan to'liq to'yingandagi elastiklikka",
+      "w": [
+        "Tekshirish paytida simob ustuni millimetrlarida o'lchangan suv bug'lari elastikligiga",
+        "Absolyut namlikning nisbiy namlikka nisbatiga",
+        "1 litr havodagi suv bug'ining grammlardagi miqdoriga"
+      ],
+      "x": "«Maksimal namlik muayyan haroratda havo suv bug'lari bilan to'liq to'yingandagi elastiklik»"
+    },
+    {
+      "q": "Aspiratsion psixrometr statik psixrometrdan nimasi bilan farq qiladi?",
+      "c": "Havoni bir tekis harakatlantiradi va nurlanishdan himoya qiladi",
+      "w": [
+        "Havo namligini uzluksiz qayd etib, qog'oz lentaga chizib boradi",
+        "Atmosfera bosimini avtomatik qayd etuvchi metall qutichalardan iborat",
+        "Nam termometr o'rniga yog'sizlantirilgan soch bilan ishlaydi"
+      ],
+      "x": "«Aspiratsion psixrometr statik psixrometrdan farqli o'laroq, o'rnatilgan moslama orqali termometr ko'rsatkichlarini olishdan oldin havoni bir tekis harakatlantiradi va termometrlarni nurlanish ta'siridan himoya qiladi»"
+    },
+    {
+      "q": "Gigrograf qanday asbob?",
+      "c": "Havo namligini uzluksiz qayd qiladigan asbob",
+      "w": [
+        "Atmosfera bosimini avtomatik qayd qiluvchi asbob",
+        "Havo namligini nam va quruq termometr bilan o'lchaydigan asbob",
+        "Suv bug'lari elastikligini simob ustunida o'lchaydigan asbob"
+      ],
+      "x": "«Gigrograf havo namligini uzluksiz qayd qiladigan asbob.»"
+    }
+  ],
+  "064": [
+    {
+      "q": "Ichimlik suvida hid va ta'm necha balldan oshmasligi kerak?",
+      "c": "2 balldan",
+      "w": [
+        "3 balldan",
+        "4 balldan",
+        "5 balldan"
+      ],
+      "x": "«Hid va ta'm besh ballik tizimda baholanadi va ichimlik suvida 2 balldan oshmasligi kerak.»"
+    },
+    {
+      "q": "Suvning organoleptik ko'rsatkichlariga qaysilar kiradi?",
+      "c": "Hid, ta'm, rang va loyqalik",
+      "w": [
+        "Tiniqlik, turg'unlik va pH",
+        "Ishqoriylik, qattiqlik va minerallanish",
+        "Oksidlanuvchanlik, azot birikmalari va og'ir metallar"
+      ],
+      "x": "«Organoleptik ko'rsatkichlarga hid, ta'm, rang va loyqalik kiradi.»"
+    },
+    {
+      "q": "Suvning rangi qaysi shkala bo'yicha baholanadi?",
+      "c": "Platina-kobalt shkalasi bo'yicha, graduslarda",
+      "w": [
+        "Snellen silindri bo'yicha, santimetrda",
+        "Besh ballik tizim bo'yicha, ballarda",
+        "Kubel usuli bo'yicha, kaliy permanganat sarfida"
+      ],
+      "x": "«Rang platina-kobalt shkalasi bilan solishtirilib graduslarda ifodalanadi (me'yor 20° gacha), loyqalik esa mg/dm³ da (1,5 gacha)»"
+    },
+    {
+      "q": "Suvning tiniqligi qaysi asbobda o'lchanadi?",
+      "c": "Snellen silindrida, santimetrda o'lchanadi",
+      "w": [
+        "Platina-kobalt shkalasida, graduslarda o'lchanadi",
+        "Kubel usulida, mg/dm³ da o'lchanadi",
+        "Besh ballik tizimda, ballarda o'lchanadi"
+      ],
+      "x": "«Tiniqlik Snellen silindrida santimetrda o'lchanadi: silindr tubidagi shrift aniq ko'ringuncha suv to'kiladi va qolgan suv ustuni balandligi o'lchanadi»"
+    },
+    {
+      "q": "Ichimlik suvining pH ko'rsatkichi qaysi oraliqda bo'lishi kerak?",
+      "c": "6–9 oralig'ida",
+      "w": [
+        "1,5 oralig'ida",
+        "2–3 oralig'ida",
+        "20–30 oralig'ida"
+      ],
+      "x": "«pH lakmus qog'ozi, universal indikator yoki potensiometr bilan aniqlanadi va 6–9 oralig'ida bo'lishi kerak»"
+    },
+    {
+      "q": "Suvning turg'unligi qachon baholanadi?",
+      "c": "Tiniqlik 20 sm yoki undan kam bo'lsa",
+      "w": [
+        "Hid va ta'm 2 balldan oshsa",
+        "Loyqalik 1,5 gacha bo'lsa",
+        "pH 6–9 oralig'idan tashqarida bo'lsa"
+      ],
+      "x": "«Tiniqlik 20 sm yoki undan kam bo'lsa, turg'unlik ham baholanadi: suv 24 soat tinch qoldirilib, cho'kma miqdori va xususiyati belgilanadi.»"
+    },
+    {
+      "q": "Suvning ifloslanishini ko'rsatuvchi kimyoviy xususiyatlar qaysilar?",
+      "c": "Oksidlanuvchanlik, azot birikmalari, og'ir metallar, pestitsidlar",
+      "w": [
+        "Ishqoriylik, qattiqlik, minerallanish, xlorid, sulfat",
+        "Hid, ta'm, rang, loyqalik",
+        "Tiniqlik, turg'unlik, vodorod ko'rsatkichi"
+      ],
+      "x": "«Kimyoviy xususiyatlar ikkiga bo'linadi: suvning tabiiy tarkibini ko'rsatuvchilar (ishqoriylik, qattiqlik, minerallanish, xlorid, sulfat) va ifloslanishni ko'rsatuvchilar (oksidlanuvchanlik, azot birikmalari, og'ir metallar, pestitsidlar).»"
+    },
+    {
+      "q": "Suvning ishqoriyligi qanday aniqlanadi?",
+      "c": "Suvni metiloranj bilan 0,1 N xlorid kislota bilan titrlab",
+      "w": [
+        "Kaliy permanganat bilan Kubel usulida suvni titrlab",
+        "Xromat indikatori ishtirokida suvni titrlab, xloridlarni o'lchab",
+        "Optik zichlikni Nessler reaktivi bilan FEK-M asbobida o'lchab"
+      ],
+      "x": "«Ishqoriylik 100 ml suvni metiloranj indikatori bilan 0,1 N xlorid kislota bilan titrlab aniqlanadi.»"
+    },
+    {
+      "q": "Azot-ammiak qaysi reaktiv yordamida aniqlanadi?",
+      "c": "Nessler reaktivi yordamida",
+      "w": [
+        "Gris reaktivi yordamida",
+        "Xromat indikatori yordamida",
+        "Disulfofenol usuli yordamida"
+      ],
+      "x": "«Oksidlanuvchanlik Kubel usulida kaliy permanganat bilan, xloridlar xromat indikatori ishtirokida titrlash bilan, azot-ammiak Nessler reaktivi bilan, nitrit Gris reaktivi bilan, nitrat disulfofenol usuli bilan aniqlanadi»"
+    },
+    {
+      "q": "Vaqtinchalik va doimiy qattiqlikning farqi nimada?",
+      "c": "Vaqtinchalik qattiqlik qaynatish bilan yo'qoladi, doimiy qattiqlik yo'qolmaydi",
+      "w": [
+        "Doimiy qattiqlik qaynatish bilan yo'qoladi, vaqtinchalik qattiqlik yo'qolmaydi",
+        "Ikkalasi ham qaynatish bilan yo'qolmaydi",
+        "Vaqtinchalik qattiqlik xloridlar bilan, doimiy qattiqlik sulfatlar bilan yo'qoladi"
+      ],
+      "x": "«vaqtinchalik qattiqlik qaynatish bilan yo'qoladi, doimiy qattiqlik yo'qolmaydi»"
+    }
+  ],
+  "065": [
+    {
+      "q": "Bir kishiga to'g'ri keladigan maydon kamida qancha bo'lishi kerak?",
+      "c": "Maydon kamida 16 m² bo'lishi kerak",
+      "w": [
+        "Kamida 23 m² bo'lishi kerak",
+        "Kamida 6 m² bo'lishi kerak",
+        "Oshxona maydoni 8 m² bo'lishi kerak"
+      ],
+      "x": "«bir kishiga to'g'ri keladigan maydon kamida 16 m², kreslo-aravachada harakatlanadigan nogironligi bo'lgan shaxs uchun 23 m² bo'lishi kerak»"
+    },
+    {
+      "q": "Turar joy obyektlari qanday yo'nalishda joylashishi kerak?",
+      "c": "G'arb-sharq yo'nalishida 45° burchak ostida",
+      "w": [
+        "Shimoli-sharq yo'nalishida 45° burchak ostida",
+        "Derazalari g'arb tomonga 200–290° oralig'ida yo'naltirilgan holda",
+        "Derazalari janub tomonga 45° burchak ostida"
+      ],
+      "x": "«Turar joy obyektlari g'arb-sharq yo'nalishida 45° burchak ostida joylashishi, derazalar g'arb tomonga 200–290° oralig'ida yo'naltirilmasligi kerak»"
+    },
+    {
+      "q": "Ikki va undan ortiq xonali kvartirada oshxona maydoni qancha bo'lishi kerak?",
+      "c": "Oshxona kamida 8 m² bo'lishi kerak",
+      "w": [
+        "Dahliz va yo'lak 4 m² bo'lishi kerak",
+        "Qo'l yuvgichli hojatxona 3,5 m² bo'lishi kerak",
+        "Birlashtirilgan hojatxona 4 m² bo'lishi kerak"
+      ],
+      "x": "«oshxona kamida 6 m² (ikki va undan ortiq xonali kvartirada 8 m²)»"
+    },
+    {
+      "q": "Mikroblar ta'sirida zaharlanish gumon qilinsa, namunalar qaysi tekshiruvga yuborilmaydi?",
+      "c": "Sanitariya-kimyoviy tekshiruvga",
+      "w": [
+        "Bakteriologik tekshiruvga",
+        "Gemokulturaga tekshirishga",
+        "Patologoanatomik tekshiruvga"
+      ],
+      "x": "«Zaharlanish mikroblar ta'sirida yuzaga kelgan deb gumon qilinsa, namunalar sanitariya-kimyoviy tekshiruvga yuborilmaydi»"
+    },
+    {
+      "q": "Turar xonalar va oshxonalarda sun'iy yoritilganlikning o'rtacha darajasi qancha bo'lishi kerak?",
+      "c": "Turar xonalarda kamida 100 lk bo'lishi kerak",
+      "w": [
+        "Yo'laklarda kamida 50 lk bo'lishi kerak",
+        "Hammomda kamida 50 lk bo'lishi kerak",
+        "Tirqishlar maydoni pol maydoniga nisbatan 1:10 gacha bo'lishi kerak"
+      ],
+      "x": "«sun'iy yoritilganlikning o'rtacha darajasi turar xonalar va oshxonalarda kamida 100 lk, yo'laklar, hammom va hojatxonalarda 50 lk»"
+    },
+    {
+      "q": "Tabiiy yoritilganlik koeffitsienti (TYoK) nima?",
+      "c": "Ichki va tashqi tabiiy yoritilganlikning foizdagi nisbati",
+      "w": [
+        "Yorug'lik o'tkazuvchi tirqishlar maydonining pol maydoniga nisbati",
+        "Deraza maydonining xona hajmiga nisbati",
+        "Sun'iy yoritilganlikning o'rtacha darajasi"
+      ],
+      "x": "«Tabiiy yoritilganlik koeffitsienti (TYoK) ichki va tashqi tabiiy yoritilganlikning foizdagi nisbati sifatida hisoblanadi»"
+    },
+    {
+      "q": "Yashash xonalarida shovqinning ruxsat etilgan ekvivalent darajasi kunduzi qancha?",
+      "c": "Kunduzi 40 dBA bo'lishi kerak",
+      "w": [
+        "Kechasi 30 dBA bo'lishi kerak",
+        "Maksimal daraja 55 dBA bo'lishi kerak",
+        "Tutash hududda 55 dBA bo'lishi kerak"
+      ],
+      "x": "«Kvartiralarning yashash xonalarida shovqinning ruxsat etilgan ekvivalent darajasi kunduzi (soat 7–23) 40 dBA, kechasi 30 dBA»"
+    },
+    {
+      "q": "Yer osti suv manbalari hojatxonalardan qancha masofada joylashishi kerak?",
+      "c": "10–20 m dan kam bo'lmagan masofada",
+      "w": [
+        "5–15 m dan kam bo'lmagan masofada",
+        "10–15 m dan kam bo'lmagan masofada",
+        "15–20 m dan kam bo'lmagan masofada"
+      ],
+      "x": "«yer osti suv manbalari binodan 5–15 m, hojatxonalardan 10–20 m dan kam bo'lmagan masofada joylashadi»"
+    },
+    {
+      "q": "Mikrobiologik tahlil uchun sinama qanday idishga olinadi?",
+      "c": "Sterillangan idishga, bo'g'zi alangada kuydirilgan",
+      "w": [
+        "Polietilen paketga, og'zi etil spirti bilan artilgan",
+        "Metall folgaga, bo'g'zi avtoklavda sterillangan",
+        "Jilvirlangan tiqinli idishga, bo'g'zi kuydirilmagan"
+      ],
+      "x": "«Mikrobiologik tahlil uchun sinamalar sterillangan idishga olinadi, idish bo'g'zi oldindan gorelka alangasida kuydiriladi, sinama sterillangan asboblar bilan olinadi»"
+    },
+    {
+      "q": "Idish va asboblar avtoklavda qanday rejimda sterillanadi?",
+      "c": "(121 ± 1) °C haroratda 30 daqiqa",
+      "w": [
+        "170–175 °C haroratda 60 daqiqa",
+        "180–185 °C haroratda 15 daqiqa",
+        "160–165 °C haroratda 120 daqiqa"
+      ],
+      "x": "«to'yingan bug' bilan avtoklavda (121 ± 1) °C haroratda 30 daqiqa»"
+    }
+  ]
+}

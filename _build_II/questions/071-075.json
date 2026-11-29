@@ -1,0 +1,512 @@
+{
+  "071": [
+    {
+      "q": "Havo harorati va namligini aniqlash uchun qaysi asbobdan foydalaniladi?",
+      "c": "Aspiratsion psixrometr yordamida",
+      "w": [
+        "Elektrotermoanemometr yordamida",
+        "Katatermometr yordamida",
+        "Aneroid barometr yordamida"
+      ],
+      "x": "«Haroratni va namlikni aniqlash uchun aspiratsion psixrometrdan foydalaniladi»"
+    },
+    {
+      "q": "Havo harakati tezligini aniqlash uchun qaysi asbob qulay hisoblanadi?",
+      "c": "Elektrotermoanemometr yordamida",
+      "w": [
+        "Aspiratsion psixrometr yordamida",
+        "Simobli barometr yordamida",
+        "Gigrograf yordamida"
+      ],
+      "x": "«havo harakati tezligi uchun elektrotermoanemometr qulay hisoblanadi»"
+    },
+    {
+      "q": "Xonaning o'rtacha harorati qaysi balandlikda o'lchanadi?",
+      "c": "Poldan 1,5 m balandlikda",
+      "w": [
+        "Poldan 10 sm balandlikda",
+        "Shiftdan 15–20 sm pastda",
+        "Poldan 5 nuqtada"
+      ],
+      "x": "«O'rtacha harorat poldan 1,5 m balandlikda xonaning 3–4 nuqtasidagi o'lchash natijalaridan topiladi»"
+    },
+    {
+      "q": "Aspiratsion psixrometr statik psixrometrdan nimasi bilan farq qiladi?",
+      "c": "Havoni bir tekis o'tkazadigan moslamasi bor",
+      "w": [
+        "Quruq va nam termometrdan iborat",
+        "Haroratni uzluksiz chiziq shaklida yozadi",
+        "Galvanometr ko'rsatkichi bilan ishlaydi"
+      ],
+      "x": "«Aspiratsion psixrometrda o'rnatilgan moslama termometrlar atrofidan havoni bir tekis o'tkazadi va asbobni nurlanish ta'siridan himoya qiladi, statik psixrometrda esa bunday moslama yo'q»"
+    },
+    {
+      "q": "Gigrograf namlik o'zgarishini qanday sezadi?",
+      "c": "Yog'sizlantirilgan soch namlikka qarab uzayadi yoki qisqaradi",
+      "w": [
+        "Simob ustuni shisha naycha bo'ylab ko'tarilib turadi",
+        "Qanotlar shamol ta'sirida aylanib ko'rsatkichni siljitadi",
+        "Quticha bosim o'zgarganda ko'tarilib yoki puchayadi"
+      ],
+      "x": "«yog'sizlantirilgan soch yoki ot yoli namlikka qarab uzayadi yoki qisqaradi»"
+    },
+    {
+      "q": "Qanotli anemometr havo tezligini qaysi oraliqda o'lchaydi?",
+      "c": "0,3–12 m/s oralig'ida",
+      "w": [
+        "1–20 m/s oralig'ida",
+        "0,03 dan 5 m/s gacha",
+        "0,1–0,2 m/s gacha"
+      ],
+      "x": "«Asbob 0,3–12 m/s oralig'ida ishlaydi»"
+    },
+    {
+      "q": "Yopiq xonalarda kichik tezlik qaysi asbob bilan aniqlanadi?",
+      "c": "Katatermometr yordamida",
+      "w": [
+        "Qanotli anemometr yordamida",
+        "Kosachali anemometr yordamida",
+        "Termograf yordamida"
+      ],
+      "x": "«Yopiq xonalarda 0,1–0,2 m/s gacha bo'lgan kichik tezlik katatermometr bilan aniqlanadi»"
+    },
+    {
+      "q": "Simobli barometrda atmosfera bosimi nima orqali aniqlanadi?",
+      "c": "Shisha naycha bo'ylab ko'tarilgan simob ustuni balandligi",
+      "w": [
+        "Aylanuvchi barabandagi qog'ozga chizilgan chiziq",
+        "Yupqa metalldan yasalgan quticha ko'tarilishi",
+        "Galvanometr ko'rsatkichi va grafik"
+      ],
+      "x": "«Simobli barometrda atmosfera bosimi shisha naycha bo'ylab ko'tarilgan simob ustuni balandligi bilan aniqlanadi»"
+    },
+    {
+      "q": "Atmosfera bosimining normal qiymati qancha?",
+      "c": "760 mm simob ustuniga teng",
+      "w": [
+        "755 mm simob ustuniga teng",
+        "752,54 mm simob ustuniga teng",
+        "2,46 mm simob ustuniga teng"
+      ],
+      "x": "«Atmosfera bosimining normal qiymati 760 mm simob ustuniga teng»"
+    },
+    {
+      "q": "Organizm issiqlikni eng ko'p qaysi yo'l bilan beradi?",
+      "c": "Nurlanish orqali 45 foiz",
+      "w": [
+        "Konveksiya orqali 30 foiz",
+        "Ter bug'lanishi orqali 25 foiz",
+        "Havo harakati orqali 12 foiz"
+      ],
+      "x": "«Organizm issiqlikni nurlanish (45%), konveksiya (30%) va ter bug'lanishi (25%) orqali beradi»"
+    }
+  ],
+  "072": [
+    {
+      "q": "Xonaning kun davomida eng yuqori va eng past haroratini aniqlash uchun qaysi termometrlar ishlatiladi?",
+      "c": "Maksimal va minimal ko'rsatkichlarni ifodalovchi termometrlar",
+      "w": [
+        "Devor haroratini o'lchaydigan maxsus termometrlar",
+        "Tashqi havo uchun mo'ljallangan termometrlar",
+        "Terining tashqi yuzasi uchun elektr termometr"
+      ],
+      "x": "«Xonaning kun davomida eng yuqori va eng past haroratini aniqlash uchun maksimal va minimal ko'rsatkichlarni ifodalovchi termometrlar ishlatiladi»"
+    },
+    {
+      "q": "Termometrni devorga yopishtirish uchun nimalar ishlatiladi?",
+      "c": "Mum, kanifol yoki alebastr",
+      "w": [
+        "Simob va spirt qorishmalari",
+        "Barabandagi qog'oz va mum",
+        "Shkala bo'linmasi va kanifol"
+      ],
+      "x": "«Termometrni devorga yopishtirish uchun mum, kanifol yoki alebastr qorishmalari ishlatiladi»"
+    },
+    {
+      "q": "Devor harorati qaysi balandliklarda o'lchanadi?",
+      "c": "Pol sathidan 10–15 sm va 1,5 m balandlikda",
+      "w": [
+        "Poldan 0,8–1 m balandlikda",
+        "Shiftdan 15–20 sm pastda",
+        "Xonaning diagonali bo'yicha 3 nuqtada"
+      ],
+      "x": "«Devor harorati pol sathidan 10–15 sm va 1,5 m balandlikda o'lchanadi»"
+    },
+    {
+      "q": "Termograf qanday asbob?",
+      "c": "Haroratni uzluksiz va obyektiv qayd qiluvchi o'zi yozuvchi asbob",
+      "w": [
+        "Eng yuqori va eng past haroratni ko'rsatuvchi asbob",
+        "Devor haroratini aniqlovchi maxsus termometr",
+        "Shkalasi 0° dan 30–50° gacha bo'lgan termometr"
+      ],
+      "x": "«Tashqi muhit haroratini uzluksiz va obyektiv qayd qilib turish uchun o'zi yozuvchi asbob — termograf ishlatiladi»"
+    },
+    {
+      "q": "Kattalar uchun xonaning o'rtacha harorati qanday o'lchanadi?",
+      "c": "Poldan 1,5 m balandlikda 5 nuqtada",
+      "w": [
+        "Poldan 0,8–1 m balandlikda diagonal bo'yicha 3 nuqtada",
+        "Poldan 10 sm balandlikda 4 nuqtada",
+        "Shiftdan 15–20 sm pastda 3 nuqtada"
+      ],
+      "x": "«Xonaning o'rtacha haroratini aniqlash uchun gorizontal yo'nalishda kattalar uchun poldan 1,5 m balandlikda, bolalar muassasalarida bolalarning o'rtacha bo'yiga qarab 5 nuqtada»"
+    },
+    {
+      "q": "Vertikal bo'yicha haroratning o'zgarishi qaysi balandliklarda aniqlanadi?",
+      "c": "Poldan 10 sm, 1,5 m va shiftdan 15–20 sm pastda",
+      "w": [
+        "Tashqi devordan ichki devorgacha 2° farqda",
+        "Xonaning 4 burchagida va o'rtasida",
+        "Devorning burchaklari va eng sovuq joyida"
+      ],
+      "x": "«Vertikal bo'yicha haroratning o'zgarishi 3 balandlikda — poldan 10 sm, 1,5 m balandlikda va shiftdan 15–20 sm pastdan aniqlanadi»"
+    },
+    {
+      "q": "Harorat gradienti uchun qanday me'yor belgilangan?",
+      "c": "Gorizontal yo'nalishda 2° dan, vertikal yo'nalishda 1,5–2,0 °C dan oshmasligi kerak",
+      "w": [
+        "Gorizontal yo'nalishda 1,5–2,0 °C dan, vertikal yo'nalishda 2° dan oshmasligi kerak",
+        "Gorizontal va vertikal yo'nalishda 3° dan oshmasligi kerak",
+        "Gorizontal yo'nalishda 6° dan, vertikal yo'nalishda 10 sm dan oshmasligi kerak"
+      ],
+      "x": "«Harorat gradienti gorizontal yo'nalishda tashqi devordan ichki devorgacha 2° dan, vertikal yo'nalishda 1,5–2,0 °C dan oshmasligi kerak»"
+    },
+    {
+      "q": "Qulay sharoitda peshona va qo'l panjasi terisi harorati orasidagi farq qancha bo'ladi?",
+      "c": "3–6 °C atrofida",
+      "w": [
+        "1,5–2,0 °C atrofida",
+        "10–15 °C atrofida",
+        "20–22 °C atrofida"
+      ],
+      "x": "«ular orasidagi farq qulay sharoitda 3–6 °C atrofida bo'ladi»"
+    },
+    {
+      "q": "Oddiy sharoitda nurlanish orqali chiqariladigan issiqlik qancha foizni tashkil qiladi?",
+      "c": "50–55 foizni",
+      "w": [
+        "30–50 foizni",
+        "40–60 foizni",
+        "15–18 foizni"
+      ],
+      "x": "«Oddiy sharoitda nurlanish orqali chiqariladigan issiqlik 50–55 foizni tashkil qiladi»"
+    },
+    {
+      "q": "Davolash-profilaktika muassasalarida qishda qaysi xonalarda harorat 25 °C bo'lishi kerak?",
+      "c": "Tug'ish xonasida",
+      "w": [
+        "Muolaja va bog'lash xonalarida",
+        "Jarrohlik xonasida va palatalarda",
+        "Yechinish va yuvinish xonalarida"
+      ],
+      "x": "«chala tug'ilgan bolalar xonalarida 25 °C, muolaja va bog'lash xonalarida 22 °C, jarrohlik xonasida 21 °C, tug'ish xonasida 25 °C»"
+    }
+  ],
+  "073": [
+    {
+      "q": "Absolyut namlik nima?",
+      "c": "Simob ustuni millimetrlarida o'lchangan suv bug'larining elastikligi",
+      "w": [
+        "Muayyan haroratda havo suv bug'lari bilan to'liq to'yingandagi elastiklik",
+        "Quruq va nam termometr ko'rsatishlari orasidagi farq",
+        "Barometr bosimining o'rtacha qiymatiga nisbati"
+      ],
+      "x": "«Absolyut namlik tekshirish paytida simob ustuni millimetrlarida o'lchangan suv bug'larining elastikligi yoki 1 litr havodagi suv bug'ining grammlardagi miqdoridir»"
+    },
+    {
+      "q": "Nisbiy namlik nima?",
+      "c": "Absolyut namlikning maksimal namlikka nisbati",
+      "w": [
+        "Maksimal namlikning absolyut namlikka nisbati",
+        "Quruq termometr ko'rsatishining nam termometr ko'rsatishiga nisbati",
+        "Barometr bosimining simob ustuniga nisbati"
+      ],
+      "x": "«Nisbiy namlik absolyut namlikning maksimal namlikka nisbati bo'lib, foizlarda ifodalanadi»"
+    },
+    {
+      "q": "Maksimal namlik nima?",
+      "c": "Muayyan haroratda havo suv bug'lari bilan to'liq to'yingandagi elastiklik",
+      "w": [
+        "Tekshirish paytida simob ustuni millimetrlarida o'lchangan elastiklik",
+        "1 litr havodagi suv bug'ining tekshirish paytidagi miqdori",
+        "Nam termometr ko'rsatishi bo'yicha barometr bosimi"
+      ],
+      "x": "«Maksimal namlik muayyan haroratda havo suv bug'lari bilan to'liq to'yingandagi elastiklik yoki shu to'yinish uchun zarur bo'lgan bug' miqdori»"
+    },
+    {
+      "q": "Sanitariya amaliyotida havo namligi asosan qaysi asbob yordamida aniqlanadi?",
+      "c": "Assmanning aspiratsion psixrometri",
+      "w": [
+        "Gigrograf va statik psixrometr",
+        "Kosachali va parrakli anemometrlar",
+        "Simobli barometr va termograf"
+      ],
+      "x": "«sanitariya amaliyotida havo namligi asosan Assmanning aspiratsion psixrometri yordamida aniqlanadi»"
+    },
+    {
+      "q": "Aspiratsion psixrometrda nam termometrning shariga o'ralgan doka nima bilan ho'llanadi?",
+      "c": "Distillangan suv yordamida",
+      "w": [
+        "Qaynoq suv yordamida",
+        "Spirt yordamida",
+        "Simob yordamida"
+      ],
+      "x": "«doka distillangan suv bilan ho'llanadi»"
+    },
+    {
+      "q": "Absolyut namlik formulasida 0,50 nimani bildiradi?",
+      "c": "Psixrometrik koeffitsient",
+      "w": [
+        "Barometrik bosimning o'rtacha qiymati",
+        "Quruq termometr ko'rsatishi",
+        "Nam termometr ko'rsatishi"
+      ],
+      "x": "«0,50 — psixrometrik koeffitsient»"
+    },
+    {
+      "q": "Nisbiy namlik formulasida F₁ nimani bildiradi?",
+      "c": "Quruq termometr harorati bo'yicha maksimal namlik",
+      "w": [
+        "Nam termometr ko'rsatishi bo'yicha maksimal namlik",
+        "Tekshirish vaqtidagi barometr bosimi",
+        "Quruq termometr ko'rsatishi bo'yicha harorat"
+      ],
+      "x": "«F₁ — quruq termometr harorati bo'yicha maksimal namlik (jadvaldan olinadi)»"
+    },
+    {
+      "q": "Aholi yashaydigan xonalarda nisbiy namlik qancha bo'lishi kerak?",
+      "c": "40–60 foiz bo'lishi kerak",
+      "w": [
+        "30–45 foiz bo'lishi kerak",
+        "30–65 foiz bo'lishi kerak",
+        "30–50 foiz bo'lishi kerak"
+      ],
+      "x": "«Aholi yashaydigan xonalarda nisbiy namlik 40–60 foiz bo'lishi kerak»"
+    },
+    {
+      "q": "Kasalxona xonalarida havo harakati tezligi qancha bo'lishi kerak?",
+      "c": "0,12–0,3 m/s bo'lishi kerak",
+      "w": [
+        "0,5 m/s gacha bo'lishi kerak",
+        "1 m/s dan yuqori bo'lishi kerak",
+        "0,5 m/s dan past bo'lishi kerak"
+      ],
+      "x": "«havo harakati tezligi esa 0,12–0,3 m/s bo'lishi kerak»"
+    },
+    {
+      "q": "Yuqori haroratda katta namlik issiqlik almashinuviga qanday ta'sir qiladi?",
+      "c": "Ter bug'lanishini kamaytirib, issiqlik berishni susaytiradi",
+      "w": [
+        "Ter bug'lanishini kuchaytirib, issiqlik berishni oshiradi",
+        "Issiqlik chiqarishni oshirib, organizmning sovishini tezlashtiradi",
+        "Terlashni kuchaytirib, havo harakatini susaytiradi"
+      ],
+      "x": "«yuqori haroratda katta namlik ter bug'lanishini kamaytirib, issiqlik berishni susaytiradi»"
+    }
+  ],
+  "074": [
+    {
+      "q": "Dengiz sathida normal bosim qanday havo ustuni bosimiga teng?",
+      "c": "Balandligi 760 mm simob ustuniga teng vertikal havo ustuni",
+      "w": [
+        "Balandligi 755 mm simob ustuniga teng vertikal havo ustuni",
+        "Balandligi 752,54 mm simob ustuniga teng vertikal havo ustuni",
+        "Chuqurligi 10,3 m suv ustuniga teng vertikal havo ustuni"
+      ],
+      "x": "«Dengiz sathida har bir santimetr kvadrat yer yuzasiga 1,033 kg ga yoki balandligi 760 mm simob ustuniga teng bo'lgan vertikal havo ustuni bosib turadi, bu normal bosim hisoblanadi»"
+    },
+    {
+      "q": "Bosim pasayganda organizmda qanday o'zgarish yuz berishi mumkin?",
+      "c": "Kislorodning parsial bosimi kamayib, balandlik kasalligi paydo bo'ladi",
+      "w": [
+        "Azot to'qimalarda pufakchalar hosil qilib, gaz emboliyasi kelib chiqadi",
+        "Eritrotsitlar va gemoglobin soni kamayib, nafas olish sekinlashadi",
+        "Kislorodning parsial bosimi ortib, kesson kasalligi paydo bo'ladi"
+      ],
+      "x": "«Bosim pasayganda kislorodning parsial bosimi kamayib, balandlik kasalligi paydo bo'lishi mumkin»"
+    },
+    {
+      "q": "Balandlik kasalligiga qaysi belgilar xos?",
+      "c": "Nafas qisilishi, yurak urishi, bosh aylanishi va ko'ngil aynishi",
+      "w": [
+        "Nevralgiya paydo bo'lishi va og'riqlar kuchayishi",
+        "Eritrotsitlar va gemoglobin sonining oshishi",
+        "Gaz emboliyasi va azot pufakchalari hosil bo'lishi"
+      ],
+      "x": "«unga nafas qisilishi, yurak urishi, bosh aylanishi va ko'ngil aynishi xos»"
+    },
+    {
+      "q": "Kesson kasalligi (gaz emboliyasi) nima sababdan kelib chiqadi?",
+      "c": "Bosim pasayganda azot to'qimalarda pufakchalar hosil qilib ajraladi",
+      "w": [
+        "Bosim pasayganda kislorodning parsial bosimi kamayadi",
+        "Bosim pasayganda eritrotsitlar va gemoglobin sonining oshishi",
+        "Suvga tushilganda har 10,3 m chuqurlikda bosim ortadi"
+      ],
+      "x": "«bosim tez pasayganda azot to'qimalarda pufakchalar hosil qilib ajraladi va gaz emboliyasi (kesson kasalligi) kelib chiqishi mumkin»"
+    },
+    {
+      "q": "Suvga tushilganda har 10,3 m chuqurlikda bosim qanday o'zgaradi?",
+      "c": "Taxminan 1 atm ga ortadi",
+      "w": [
+        "Taxminan 1 atm ga kamayadi",
+        "Taxminan 2,46 mm ga ortadi",
+        "Taxminan 1,033 kg ga kamayadi"
+      ],
+      "x": "«suvga tushilganda har 10,3 m chuqurlikda bosim taxminan 1 atm ga ortadi»"
+    },
+    {
+      "q": "Simobli barometr uchun harorat tuzatishi qanday topiladi?",
+      "c": "Simobning kengayish koeffitsienti 0,000163 ni barometr ko'rsatkichiga va termometr ko'rsatkichiga ko'paytiriladi",
+      "w": [
+        "Barometr ko'rsatkichi normal bosim 760 mm simob ustuniga bo'linib, ayiriladi",
+        "Termometr ko'rsatkichi barometr bosimiga qo'shilib, simob ustuniga bo'linadi",
+        "Barometr ko'rsatkichi termometr ko'rsatkichiga bo'linib, kengayish koeffitsientiga qo'shiladi"
+      ],
+      "x": "«Tuzatish simobning kengayish koeffitsienti 0,000163 ni barometr ko'rsatkichiga va termometr ko'rsatkichiga ko'paytirish bilan topiladi»"
+    },
+    {
+      "q": "Termometr ko'rsatkichi musbat bo'lsa, tuzatish qanday qo'llanadi?",
+      "c": "Tuzatish barometr ko'rsatkichidan ayriladi",
+      "w": [
+        "Tuzatish barometr ko'rsatkichiga qo'shiladi",
+        "Tuzatish termometr ko'rsatkichidan ayriladi",
+        "Tuzatish normal bosimga qo'shiladi"
+      ],
+      "x": "«termometr ko'rsatkichi musbat bo'lsa, tuzatish barometr ko'rsatkichidan ayriladi, manfiy bo'lsa qo'shiladi»"
+    },
+    {
+      "q": "Aneroidda bosim o'zgarganda nima sodir bo'ladi?",
+      "c": "Quticha devorlari ko'tariladi yoki puchayadi",
+      "w": [
+        "Simob ustuni naychada ko'tariladi yoki tushadi",
+        "Simob kengayib, naychada ko'proq ko'tariladi",
+        "Qanotlar aylanib, siferblatda tezlik ko'rinadi"
+      ],
+      "x": "«Bosim o'zgarganda quticha devorlari ko'tariladi yoki puchayadi»"
+    },
+    {
+      "q": "Barograf qanday asbob?",
+      "c": "Atmosfera bosimini avtomatik qayd qiluvchi o'zi yozuvchi asbob",
+      "w": [
+        "Bosimni simob ustuni millimetrlarida ko'rsatuvchi quticha",
+        "Haroratni uzluksiz chiziq shaklida yozuvchi asbob",
+        "Namlikni uzluksiz qayd qilib boruvchi asbob"
+      ],
+      "x": "«Barograf atmosfera bosimini avtomatik qayd qiluvchi o'zi yozuvchi asbob»"
+    },
+    {
+      "q": "Troposferadagi havoning asosiy qismini qaysi gaz tashkil qiladi?",
+      "c": "Azot, 78 foiz",
+      "w": [
+        "Kislorod, 21 foiz atrofida",
+        "Karbonat angidrid, 0,03–0,04 foiz",
+        "Ozon va vodorod peroksid"
+      ],
+      "x": "«uning asosiy qismini azot (78 foiz), kislorod (21 foiz atrofida), karbonat angidrid (0,03–0,04 foiz), suv bug'lari, inert gazlar, ozon va vodorod peroksid tashkil qiladi»"
+    }
+  ],
+  "075": [
+    {
+      "q": "Kasbiy o'qitishdan o'tayotgan talabalar va o'quvchilar uchun talab qaysi yoshdagilarga nisbatan qo'yiladi?",
+      "c": "16 yoshdan katta shaxslar",
+      "w": [
+        "30 yoshdan katta shaxslar",
+        "45 yoshgacha bo'lgan shaxslar",
+        "50 yoshdan katta shaxslar"
+      ],
+      "x": "«talabalar va o'quvchilar uchun talab 16 yoshdan katta shaxslarga nisbatan qo'yiladi»"
+    },
+    {
+      "q": "Rejalashtirilgan yuqori nurlanishga erkaklar, qoida tariqasida, qaysi yoshdan keyin ruxsat etiladi?",
+      "c": "30 yoshdan katta shaxslarga",
+      "w": [
+        "16 yoshdan katta shaxslarga",
+        "45 yoshgacha bo'lgan shaxslarga",
+        "50 yoshdan katta shaxslarga"
+      ],
+      "x": "«erkaklar uchun, qoida tariqasida, 30 yoshdan katta shaxslarga va ularning ixtiyoriy yozma roziligi bilan»"
+    },
+    {
+      "q": "Nurlanish manbalari bilan ishlovchi qaysi yoshdagi ayollar uchun qo'shimcha cheklovlar kiritiladi?",
+      "c": "45 yoshgacha bo'lgan ayollar",
+      "w": [
+        "30 yoshgacha bo'lgan ayollar",
+        "16 yoshgacha bo'lgan ayollar",
+        "50 yoshgacha bo'lgan ayollar"
+      ],
+      "x": "«45 yoshgacha bo'lgan, nurlanish manbalari bilan ishlovchi ayollar uchun qo'shimcha cheklovlar kiritiladi»"
+    },
+    {
+      "q": "Homiladorlik va bolani emizish davrida ayollar qanday ishga o'tkaziladi?",
+      "c": "Ionlovchi nurlanish manbalari bilan bog'liq bo'lmagan ishga",
+      "w": [
+        "A guruhi xodimlari sifatida rasmiylashtirilgan ishga",
+        "Nurlanish dozasi B guruhi chegarasida saqlanadigan ishga",
+        "Tibbiy tekshiruvdan so'ng nurlanish zonasidagi ishga"
+      ],
+      "x": "«Homiladorlik va bolani emizish davrida ayollar ionlovchi nurlanish manbalari bilan bog'liq bo'lmagan ishga o'tkaziladi»"
+    },
+    {
+      "q": "Nurlanish manbalari bilan ishlovchi ayollar uchun qorin pastki qismi sirtidagi ekvivalent doza qancha bo'lishi kerak?",
+      "c": "Oyiga 1 mSv dan oshmasligi kerak",
+      "w": [
+        "Oyiga 20 mSv dan oshmasligi kerak",
+        "Yiliga 5 mSv dan oshmasligi kerak",
+        "Oyiga 50 mSv dan oshmasligi kerak"
+      ],
+      "x": "«qorin pastki qismi sirtidagi ekvivalent doza oyiga 1 mSv dan oshmasligi»"
+    },
+    {
+      "q": "A guruhi xodimlari uchun samarali dozaning chegarasi qancha?",
+      "c": "Har qanday ketma-ket 5 yil davomida o'rtacha yiliga 20 mSv",
+      "w": [
+        "Har qanday ketma-ket 5 yil davomida o'rtacha yiliga 1 mSv",
+        "Har qanday ketma-ket 5 yil davomida o'rtacha yiliga 50 mSv",
+        "Mehnat faoliyati davrida 50 yil davomida 1000 mSv"
+      ],
+      "x": "«A guruhi xodimlari uchun samarali dozaning chegarasi har qanday ketma-ket 5 yil davomida o'rtacha yiliga 20 mSv, lekin bir yilda 50 mSv dan oshmaydi»"
+    },
+    {
+      "q": "B guruhi xodimlari uchun doza chegarasi qanday belgilangan?",
+      "c": "A guruhi chegarasining 1/4 qismiga teng",
+      "w": [
+        "A guruhi chegarasining 1/20 qismiga teng",
+        "Aholi uchun belgilangan chegaraga teng",
+        "A guruhi chegarasidan 20 baravar past"
+      ],
+      "x": "«B guruhi xodimlari uchun chegara A guruhining 1/4 qismiga teng»"
+    },
+    {
+      "q": "Aholi uchun samarali doza chegarasi qanday belgilangan?",
+      "c": "5 yilda o'rtacha 1 mSv/yil, lekin yiliga 5 mSv dan oshmaydi",
+      "w": [
+        "5 yilda o'rtacha 20 mSv/yil, lekin yiliga 50 mSv dan oshmaydi",
+        "5 yilda o'rtacha 5 mSv/yil, lekin yiliga 1 mSv dan oshmaydi",
+        "5 yilda o'rtacha 15 mSv/yil, lekin yiliga 20 mSv dan oshmaydi"
+      ],
+      "x": "«aholi uchun 1 mSv/yil (5 yilda o'rtacha), lekin yiliga 5 mSv dan oshmaydi»"
+    },
+    {
+      "q": "Gemoglobin miqdori qanday bo'lsa, ionlovchi nurlanishlar bilan ishlashga monelik bo'ladi?",
+      "c": "Erkaklarda 130 g/l dan, ayollarda 120 g/l dan kam bo'lsa",
+      "w": [
+        "Erkaklarda 120 g/l dan, ayollarda 130 g/l dan kam bo'lsa",
+        "Erkaklarda 180 g/l dan, ayollarda 130 g/l dan kam bo'lsa",
+        "Erkaklarda 150 g/l dan, ayollarda 200 g/l dan kam bo'lsa"
+      ],
+      "x": "«gemoglobinning erkaklarda 130 g/l dan, ayollarda 120 g/l dan kam bo'lishi»"
+    },
+    {
+      "q": "Shaxs bir yil davomida 200 mSv samarali doza olgan bo'lsa, unga nisbatan qanday qaror qo'llanadi?",
+      "c": "Unga qayta yuqori nurlanish ruxsat etilmaydi",
+      "w": [
+        "U A guruhi xodimi sifatida rasmiylashtiriladi",
+        "Uning keyingi nurlanishi yiliga 20 mSv dan oshmasligi kerak",
+        "Unga ixtiyoriy roziligi bo'yicha yana ruxsat beriladi"
+      ],
+      "x": "«Agar shaxs avvalroq bir yil davomida avariya yoki rejalashtirilgan yuqori nurlanish natijasida 200 mSv samarali doza yoki chegaralardan to'rt baravar yuqori ekvivalent doza olgan bo'lsa, unga qayta yuqori nurlanish ruxsat etilmaydi»"
+    }
+  ]
+}

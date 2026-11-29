@@ -1,0 +1,512 @@
+{
+  "121": [
+    {
+      "q": "BKE nima?",
+      "c": "Suvdagi organik moddalarni mikroorganizmlar oksidlashi uchun sarflanadigan kislorod miqdori",
+      "w": [
+        "Suvdagi muallaq zarralarning cho'kmaga o'tishi uchun sarflanadigan vaqt miqdori",
+        "Aerotenkdagi faol cho'kmaning hajm bo'yicha foizlarda ifodalangan dozasi",
+        "Tozalangan suvdagi erigan kislorodning sutkada bir-ikki marta aniqlanadigan miqdori"
+      ],
+      "x": "«BKE suvdagi organik moddalarni mikroorganizmlar oksidlashi uchun sarflanadigan kislorod miqdori bo'lib, mg O₂/l da ifodalanadi.»"
+    },
+    {
+      "q": "BKE₅ ko'rsatkichi nimani baholashda ishlatiladi?",
+      "c": "Aerotenkning organik yuklamasi va tozalash samarasini",
+      "w": [
+        "Muallaq moddalar miqdori va faol cho'kma indeksini",
+        "Hidning yo'qolish darajasi va suvning tiniqligini",
+        "Koli-titr va gijja tuxumlarining umumiy sonini"
+      ],
+      "x": "«BKE₅ besh kunlik ko'rsatkich bo'lib, aerotenkning organik yuklamasi (bir sutkada 1 g cho'kmaga 0,1 g BKE₅ dan oshmasligi) va oqava suv tozalash samarasini baholashda ishlatiladi.»"
+    },
+    {
+      "q": "Suv havzasiga tashlanayotgan maishiy oqava suvda BKE qancha bo'lishi kerak?",
+      "c": "15–20 mg/l O₂ dan oshmasligi kerak",
+      "w": [
+        "10 mg/l O₂ dan oshmasligi kerak",
+        "80 foizdan oshmasligi kerak",
+        "0,1 g O₂ dan oshmasligi kerak"
+      ],
+      "x": "«Sanitariya talabiga ko'ra suv havzasiga tashlanayotgan maishiy oqava suvda BKE 15–20 mg/l O₂ dan oshmasligi, turg'unligi esa 80 foizdan kam bo'lmasligi kerak»"
+    },
+    {
+      "q": "Oqava suv hosil bo'lishi bir tekis bo'lsa, qanday sinama olinadi?",
+      "c": "O'rtacha smenali yoki o'rtacha sutkalik sinama",
+      "w": [
+        "O'rtacha proporsional hajmga mutanosib sinama",
+        "Bir martalik namunalardan olingan sinama",
+        "Bezzol filtri orqali o'tkazilgan sinama"
+      ],
+      "x": "«Oqava suv hosil bo'lishi bir tekis bo'lsa, o'rtacha smenali yoki o'rtacha sutkalik sinama olinadi»"
+    },
+    {
+      "q": "Cho'kadigan moddalar qaysi asbobda aniqlanadi?",
+      "c": "Lisenko silindrida",
+      "w": [
+        "Bezzol filtrida",
+        "Snellen shriftida",
+        "Aerotenkda"
+      ],
+      "x": "«Cho'kadigan moddalar Lisenko silindrida aniqlanadi»"
+    },
+    {
+      "q": "Muallaq moddalar miqdori 10 mg/l dan oshganda qaysi usul qo'llanadi?",
+      "c": "Bezzol filtri usuli",
+      "w": [
+        "Lisenko silindri usuli",
+        "Snellen shrifti usuli",
+        "Kuzatuv varaqasi usuli"
+      ],
+      "x": "«Muallaq moddalar miqdori 10 mg/l dan oshganda Bezzol filtri usuli qo'llanadi»"
+    },
+    {
+      "q": "Aerotenkdagi namunaga simob dixlorid yoki mis kuporosi solishdan maqsad nima?",
+      "c": "Mikroorganizmlar kislorodni sarflashini to'xtatish",
+      "w": [
+        "Faol cho'kmaning cho'kish tezligini oshirish",
+        "Namunadagi gijja tuxumlarini cho'ktirish",
+        "Namunadagi muallaq moddalar miqdorini oshirish"
+      ],
+      "x": "«Bunday konservatsiya mikroorganizmlar kislorodni sarflashini to'xtatadi, shu sababli namuna olinganida kislorod miqdori saqlanib qoladi»"
+    },
+    {
+      "q": "Oqava suv qachon epidemiologik jihatdan xavfsiz hisoblanadi?",
+      "c": "Zararsizlantirilgandan keyin koli-titr 0,000001 dan 1 gacha ko'tarilsa",
+      "w": [
+        "Zararsizlantirilgandan keyin BKE 15–20 mg/l O₂ ga yetsa",
+        "Tozalangandan keyin muallaq moddalar 10 mg/l dan oshsa",
+        "Zararsizlantirilgandan keyin turg'unlik 80 foizdan kam bo'lsa"
+      ],
+      "x": "«Epidemiologik xavfsizlikning bilvosita ko'rsatkichi koli-titr: zararsizlantirilgandan keyin u 0,000001 dan 1 gacha ko'tarilsa, oqava suv epidemiologik jihatdan xavfsiz hisoblanadi»"
+    },
+    {
+      "q": "Oqava suvning rangi qanday baholanadi?",
+      "c": "Rangsiz silindrda oq fonda distillangan suv bilan solishtirib",
+      "w": [
+        "Hid xona haroratida suyultirib, 2, 4, 8, 10 va 20 marta solishtirib",
+        "Lisenko silindrida har 30 daqiqada tushgan cho'kmani o'lchab",
+        "Bezzol filtridan o'tkazib, quritib va tortib farqini hisoblab"
+      ],
+      "x": "«Rang cho'ktirilgan yoki filtrlangan suvni 20 sm (yoki 10 sm) rangsiz silindrda oq fonda distillangan suv bilan solishtirib baholanadi»"
+    },
+    {
+      "q": "O'rtacha proporsional sinama sutkadan keyin aralashtirilgach, tahlil uchun qancha olinadi?",
+      "c": "Tahlil uchun 1–3 l olinadi",
+      "w": [
+        "Tahlil uchun 250–300 ml olinadi",
+        "Tahlil uchun 500–1000 ml olinadi",
+        "Tahlil uchun 0,5 l olinadi"
+      ],
+      "x": "«sutkadan keyin aralashtirilib, tahlil uchun 1–3 l olinadi»"
+    }
+  ],
+  "122": [
+    {
+      "q": "Koli-indeks nima?",
+      "c": "1 litr suvdagi ichak tayoqchasi soni",
+      "w": [
+        "1 cm³ suvdagi umumiy mikroblarning soni",
+        "300 cm³ suvdagi esherixiyalarning soni",
+        "200 cm³ suvdagi kolifaglarning soni"
+      ],
+      "x": "«Koli-indeks 1 litr suvdagi ichak tayoqchasi guruhi bakteriyalarining soni.»"
+    },
+    {
+      "q": "Koli-titr nima?",
+      "c": "Ichak tayoqchasi aniqlanadigan eng kam suv hajmi (ml)",
+      "w": [
+        "Suvdagi kolifaglar topilmaydigan eng ko'p hajm",
+        "Ichimlik suvidagi umumiy mikroblar soni",
+        "Endo muhitida o'sgan koloniyalar soni"
+      ],
+      "x": "«Koli-titr esa ichak tayoqchasi aniqlanadigan eng kam suv hajmi (ml), ya'ni indeksning teskarisi»"
+    },
+    {
+      "q": "Ichimlik suvida koli-indeks qancha bo'lishi kerak?",
+      "c": "3 dan oshmasligi kerak",
+      "w": [
+        "100 dan oshmasligi kerak",
+        "300 dan oshmasligi kerak",
+        "333 dan oshmasligi kerak"
+      ],
+      "x": "«Ichimlik suvida koli-indeks 3 dan oshmasligi kerak.»"
+    },
+    {
+      "q": "Ichak tayoqchasi qaysi ikki usul bilan aniqlanadi?",
+      "c": "Membranali filtr usuli va achitish usuli",
+      "w": [
+        "Gram bo'yash usuli va oksidaza testi usuli",
+        "Agar bilan aralashtirish usuli va Endo usuli",
+        "Petri idishi usuli va termostatda ushlash usuli"
+      ],
+      "x": "«Ichak tayoqchasi ikki yo'l bilan aniqlanadi: membranali filtr usuli va achitish usuli.»"
+    },
+    {
+      "q": "Umumiy mikroblar soni qanday aniqlanadi?",
+      "c": "1 ml suv Petri idishida agar bilan aralashtirilib, 37°C da 24 soat ushlanadi",
+      "w": [
+        "1 ml suv glyukoza-peptonli muhitga ekilib, 37°C da 4–5 soat ushlanadi",
+        "0,1 ml suv Endo muhitiga ekilib, 37°C da 16–18 soat ushlanadi",
+        "100 ml suv flakonga solinib, 37°C da 24 soat ushlanadi"
+      ],
+      "x": "«1 ml suv Petri idishida agar bilan aralashtirilib, 37°C da 24 soat ushlanadi va o'sgan koloniyalar sanaladi»"
+    },
+    {
+      "q": "Koli-titrni aniqlashda tekshiriladigan suv dastlab qaysi muhitga ekiladi?",
+      "c": "Glyukoza-peptonli muhitga",
+      "w": [
+        "Endo muhitiga",
+        "Glyukozali yarim suyuq muhitga",
+        "Termostatdagi Petri idishiga"
+      ],
+      "x": "«Koli-titrni aniqlash uchun tekshiriladigan suvdan 100; 10; 1 va 0,1 ml hajmlar glyukoza-peptonli muhitga ekiladi»"
+    },
+    {
+      "q": "Endo muhitida koloniya o'smasligi nimani bildiradi?",
+      "c": "Ichak tayoqchasi yo'qligini kafolatlaydi",
+      "w": [
+        "Ichak tayoqchasi borligini tasdiqlaydi",
+        "Suv yangi najasli ifloslanganini bildiradi",
+        "Oksidaza testi faol ekanini bildiradi"
+      ],
+      "x": "«Endo muhitida o'smasligi ichak tayoqchasi yo'qligini kafolatlaydi»"
+    },
+    {
+      "q": "Oksidaza testi qachon salbiy hisoblanadi?",
+      "c": "Filtr qog'ozga olingan koloniya rangi o'zgarmasa",
+      "w": [
+        "Koloniya bir daqiqada ko'karsa",
+        "Koloniya to'q qizil metallsimon yaltirasa",
+        "Glyukozali muhitda gaz hosil bo'lsa"
+      ],
+      "x": "«filtr qog'ozga olingan koloniya rangi o'zgarmasa test salbiy, bir daqiqada ko'karsa faol»"
+    },
+    {
+      "q": "100, 10 va 1 ml da gaz va loyqalik hosil bo'lib, 0,1 ml da hosil bo'lmasa, koli-titr nechaga teng bo'ladi?",
+      "c": "Koli-titr 0,4 ga teng",
+      "w": [
+        "Koli-titr 111 ga teng",
+        "Koli-titr 333 ga teng",
+        "Koli-titr 300 ga teng"
+      ],
+      "x": "«Masalan, 100, 10 va 1 ml da gaz va loyqalik hosil bo'lib, 0,1 ml da hosil bo'lmasa, koli-titr 0,4 ga teng.»"
+    },
+    {
+      "q": "Havza va manba tekshiruvi dalolatnomasini kimlar imzolaydi?",
+      "c": "Sanitariya shifokori, bo'lim boshlig'i va mas'ul xodim",
+      "w": [
+        "Sanitariya shifokori, tekshiruvda ishtirok etgan shaxslar va ma'muriyat",
+        "Bo'lim boshlig'i, mas'ul xodim va tekshiruvda ishtirok etgan shaxslar",
+        "Sanitariya shifokori, havza aholisi va mas'ul xodim"
+      ],
+      "x": "«Dalolatnomani sanitariya shifokori, bo'lim boshlig'i va mas'ul xodim imzolaydi»"
+    }
+  ],
+  "123": [
+    {
+      "q": "Tuproq nima?",
+      "c": "Tabiiy yoki antropogen omillar ta'sirida shakllangan, unumdorlikka ega bo'lgan, bir necha qatlamdan iborat ustki qism",
+      "w": [
+        "Kattaligi bir necha mikrondan santimetrgacha bo'lgan qattiq jinslardan tashkil topgan qatlam",
+        "Sanoat, qishloq xo'jaligi va transport manbalaridan tushgan zararli moddalar to'plami",
+        "Bakteriyalar, zamburug'lar va viruslardan tashkil topgan yuza qatlam"
+      ],
+      "x": "«Tuproq yer yuzasining tabiiy yoki antropogen omillar ta'sirida shakllangan, o'simlik yashashi uchun zarur unumdorlikka ega bo'lgan, bir necha qatlamdan iborat ustki qismidir.»"
+    },
+    {
+      "q": "Tuproqning ifloslanishi nima?",
+      "c": "Zararli kimyoviy va radioaktiv moddalar, neft hamda mikroorganizmlarning tuproqqa tushishi va to'planishi",
+      "w": [
+        "Tuproq changining nafas bilan olinishi hamda ifloslangan qo'l va buyumning og'izga olib borilishi",
+        "Tuproqdagi bakteriyalar sonining chuqurlik bo'yicha o'zgarishi va quyosh nurining ta'siri",
+        "Tuproqning issiqlik o'tkazishi va tuproq haroratining iqlimga qarab farqlanishi"
+      ],
+      "x": "«Tuproqning ifloslanishi esa sifatini yomonlashtiradigan zararli kimyoviy va radioaktiv moddalar, neft, neft mahsulotlari hamda mikroorganizmlarning tuproqqa tushishi va to'planishidir»"
+    },
+    {
+      "q": "Aholi punktlari va bolalar maydonchalarida namuna qanday chuqurlikdan olinadi?",
+      "c": "Chuqurligi 0–10 sm bo'lgan qatlamdan",
+      "w": [
+        "Chuqurligi 0–25 sm bo'lgan qatlamdan",
+        "Chuqurligi 10–50 sm bo'lgan qatlamdan",
+        "Chuqurligi 5–10 sm bo'lgan qatlamdan"
+      ],
+      "x": "«Namuna chuqurligi tadqiqot maqsadi va yerdan foydalanish turiga qarab belgilanadi: aholi punktlari va bolalar maydonchalarida 0–10 sm, qishloq xo'jaligi yerlarida haydalma qatlam, ya'ni 0–25 sm»"
+    },
+    {
+      "q": "Aralash (kompozit) namuna qanday hosil qilinadi?",
+      "c": "Har uchastkadan teng hajmda olingan 5–10 ta nuqtaviy namuna birlashtiriladi",
+      "w": [
+        "Har bir nuqtadan olingan namuna zaxira sifatida alohida saqlanadi",
+        "Uchastkaning 5×5 m maydonida konvert shaklida bitta namuna olinadi",
+        "Har uchastkadan diagonal bo'ylab 20 ta namuna alohida tahlil qilinadi"
+      ],
+      "x": "«Har uchastkadan teng hajmda olingan 5–10 ta nuqtaviy namuna birlashtirilib, bitta aralash (kompozit) namuna hosil qilinadi.»"
+    },
+    {
+      "q": "Og'ir metallar, pH va gumus tekshiruvi uchun namuna qanday idishga olinadi?",
+      "c": "Toza polietilen paketga",
+      "w": [
+        "Steril idishga",
+        "Germetik yopiladigan maxsus idishga",
+        "Zaxira namuna idishiga"
+      ],
+      "x": "«Og'ir metallar, granulometrik tarkib, pH, gumus, makro va mikroelementlar hamda radiologik tekshiruv uchun namuna toza polietilen paketga solinib, tamg'alanadi, ro'yxatga olinadi va raqamlanadi»"
+    },
+    {
+      "q": "Tuproq yiliga necha marta va qaysi fasllarda tekshiriladi?",
+      "c": "Yiliga ikki marta, bahor va kuz fasllarida",
+      "w": [
+        "Yiliga bir marta, kuz faslida",
+        "Yiliga uch marta, bahor, yoz va kuz fasllarida",
+        "Yiliga ikki marta, yoz va kuz fasllarida"
+      ],
+      "x": "«Tekshirish yiliga ikki marta, bahor va kuz fasllarida o'tkaziladi.»"
+    },
+    {
+      "q": "Tuproqdagi xavflilik darajasiga ko'ra 1-sinf qanday xavfli hisoblanadi?",
+      "c": "O'ta xavfli",
+      "w": [
+        "Yuqori xavfli",
+        "O'rtacha xavfli",
+        "Kam xavfli"
+      ],
+      "x": "«1-sinf o'ta xavfli, 2-sinf yuqori xavfli, 3-sinf o'rtacha xavfli va 4-sinf kam xavfli»"
+    },
+    {
+      "q": "Aholi punktlari tuprog'ida qo'rg'oshin miqdori qanchadan yuqori bo'lsa, atmosfera havosida ruxsat etilgan konsentratsiyadan oshishga yo'l qo'yilmaydi?",
+      "c": "250 mg/kg",
+      "w": [
+        "1500 mg/kg",
+        "5000 mg/kg",
+        "100 mg/kg"
+      ],
+      "x": "«Aholi punktlari tuprog'ida qo'rg'oshin miqdori 250 mg/kg va undan yuqori yoki mis miqdori 1500 mg/kg va undan yuqori bo'lsa, atmosfera havosida ularning ruxsat etilgan konsentratsiyasidan oshishiga yo'l qo'yilmasligi lozim, chunki tuproq changi ikkilamchi ifloslanish manbasiga aylanadi»"
+    },
+    {
+      "q": "Tuproqning parazitologik ifloslanishida ekstensiv ko'rsatkich nima?",
+      "c": "Qo'zg'atuvchi aniqlangan namunalar sonining tekshirilgan namunalar soniga nisbati",
+      "w": [
+        "Tuxum, lichinka, sista va oosistalarning 100 g yoki 1 kg tuproqdagi soni",
+        "Tuproqdagi gelmint tuxumlari va lichinkalarining umumiy soni",
+        "Tekshirilgan namunalar sonining aniqlangan qo'zg'atuvchilar umumiy soniga nisbati"
+      ],
+      "x": "«Ekstensiv ko'rsatkich qo'zg'atuvchi aniqlangan namunalar sonining tekshirilgan namunalar umumiy soniga nisbati (foizda) bo'lib»"
+    },
+    {
+      "q": "Tuproqning sanitariya-entomologik holati nimaga qarab baholanadi?",
+      "c": "20×20 sm maydonda sinantrop pashsha lichinkasi va g'umbagi bor-yo'qligiga",
+      "w": [
+        "5×5 m maydondan olingan kompozit namunalar umumiy soniga",
+        "100 g tuproqdagi lichinka, sista va oosistalar umumiy soniga",
+        "0–10 sm chuqurlikdagi gelmint tuxumlari va lichinkalari bor-yo'qligiga"
+      ],
+      "x": "«Entomologik holat 20×20 sm maydonda sinantrop pashsha lichinkasi va g'umbagi bor-yo'qligi bilan baholanadi.»"
+    }
+  ],
+  "124": [
+    {
+      "q": "Donadorlik (mexanik tarkib) nimani ko'rsatadi?",
+      "c": "Qum, chang va loy zarralarining nisbatini",
+      "w": [
+        "Zarralar orasidagi bo'shliqlar hajmining foizdagi ko'rsatkichini",
+        "Tuproq harorati iqlim va relyefga bog'liqligini",
+        "Tuproqdan olinadigan namunalar sonini"
+      ],
+      "x": "«Donadorlik, ya'ni mexanik tarkib qum, chang va loy zarralarining nisbatini ko'rsatadi.»"
+    },
+    {
+      "q": "G'ovaklik nima?",
+      "c": "Tuproqdagi bo'shliqlarning umumiy hajmi bo'lib, foizda ifodalanadi",
+      "w": [
+        "Tuproqning shimish va kapillyar kuchlar yordamida namlikni ushlab qolish xususiyati",
+        "Tuproqning chuqur qatlamlaridagi namlikni yuqoriga ko'tarish xususiyati",
+        "Qum, chang va loy zarralarining foizdagi o'zaro nisbati"
+      ],
+      "x": "«G'ovaklik tuproqdagi bo'shliqlarning umumiy hajmi bo'lib, foizda ifodalanadi.»"
+    },
+    {
+      "q": "Tarkibida 90 foiz qum va 10 foiz loy bo'lgan tuproq qanday ataladi?",
+      "c": "Qumloq",
+      "w": [
+        "Soz tuproq",
+        "Loy tuproq",
+        "Toshloq tuproq"
+      ],
+      "x": "«Tarkibida 90 foiz qum va 10 foiz loy bo'lsa — qumloq»"
+    },
+    {
+      "q": "G'ovaklik qancha kichik bo'lsa, tuproqning suv sig'imi qanday bo'ladi?",
+      "c": "Shuncha katta bo'ladi",
+      "w": [
+        "Shuncha kam bo'ladi",
+        "Shuncha yuqori bo'ladi",
+        "Nolga tenglashadi"
+      ],
+      "x": "«G'ovaklik qancha kichik bo'lsa, suv sig'imi shuncha katta»"
+    },
+    {
+      "q": "G'ovaklik necha foiz bo'lganda tuproqning o'z-o'zini tozalash jarayoni yaxshi o'tadi?",
+      "c": "G'ovaklik 60–65 foiz bo'lganda",
+      "w": [
+        "G'ovaklik 40 foiz bo'lganda",
+        "G'ovaklik 82 foiz bo'lganda",
+        "G'ovaklik 23 foiz bo'lganda"
+      ],
+      "x": "«G'ovaklik 60–65 foiz bo'lganda tuproqning o'z-o'zini tozalash jarayoni yaxshi o'tadi»"
+    },
+    {
+      "q": "Tuproqning havo o'tkazuvchanligi qachon kamayadi?",
+      "c": "Tuproq nam bo'lsa va qatlami qalin bo'lsa",
+      "w": [
+        "Barometrik bosim oshishi sababli",
+        "Tuproq zarralari yirik bo'lsa",
+        "Teshiklarining hajmi katta bo'lsa"
+      ],
+      "x": "«Tuproq nam bo'lsa va qatlami qalin bo'lsa, havo o'tkazuvchanligi kamayadi.»"
+    },
+    {
+      "q": "Kapillyarligi yuqori tuproqqa poydevor qurish nima uchun gigiyenik talabga mos kelmaydi?",
+      "c": "Bino qurilgach, podvalga suv sizib chiqishi mumkin",
+      "w": [
+        "Bino qurilgach, tuproq havosida ammiak to'planishi mumkin",
+        "Bino qurilgach, tuproqning filtrlash xususiyati oshishi mumkin",
+        "Bino qurilgach, tuproq harorati iqlimga bog'liq bo'lishi mumkin"
+      ],
+      "x": "«Kapillyarligi yuqori tuproqqa poydevor qurish gigiyenik talabga mos kelmaydi, chunki bino qurilgach, podvalga suv sizib chiqishi mumkin»"
+    },
+    {
+      "q": "G'ovaklik va donadorlik gigiyenik jihatdan qaysi uch masalani hal qiladi?",
+      "c": "O'z-o'zini tozalash darajasini, yer osti suvlari ifloslanish xavfini va qurilish uchun yaroqliligini",
+      "w": [
+        "Tuproq haroratini, uning rangi va tuzilishiga bog'liqligini hamda iqlim ta'sirini",
+        "Tuproqning mikroflorasini, issiqlikni yomon o'tkazishini va suv sig'imini",
+        "Zaharli moddalar miqdorini, mikroblar sonini va gijja tuxumlarini belgilash"
+      ],
+      "x": "«Gigiyenik jihatdan g'ovaklik va donadorlik uch masalani hal qiladi: tuproqning o'z-o'zini tozalash darajasini, yer osti suvlarining ifloslanish xavfini va qurilish uchun yaroqliligini.»"
+    },
+    {
+      "q": "Tuproqning suv o'tkazuvchanligi deb nima tushuniladi?",
+      "c": "Uning yuza suvlarni shimib olishi",
+      "w": [
+        "Uning chuqur qatlamlardagi namlikni yuqoriga ko'tarishi",
+        "Uning issiqlikni yomon o'tkazishi",
+        "Uning namlikni kapillyar kuchlar yordamida ushlab qolishi"
+      ],
+      "x": "«Tuproqning suv o'tkazuvchanligi deb uning yuza suvlarni shimib olishi tushuniladi.»"
+    },
+    {
+      "q": "Laboratoriyada namuna aralashtirilib tortilgach, qanday elakdan o'tkaziladi?",
+      "c": "Teshiklari 3 mm bo'lgan elakdan",
+      "w": [
+        "Teshiklari 5 mm bo'lgan elakdan",
+        "Teshiklari 1 mm bo'lgan elakdan",
+        "Teshiklari 25 mm bo'lgan elakdan"
+      ],
+      "x": "«Laboratoriyada namuna aralashtiriladi, tortiladi va teshiklari 3 mm bo'lgan elakdan o'tkaziladi.»"
+    }
+  ],
+  "125": [
+    {
+      "q": "Vibratsiya (tebranish) nima?",
+      "c": "Qattiq jismlarning tegishi natijasida organizmga uzatiladigan tebranma harakat",
+      "w": [
+        "Asosan qo'l kafti orqali organizmga ta'sir qiladigan mahalliy tebranma harakat",
+        "O'tirgan yoki turgan kishining tanasiga uzatiladigan umumiy tebranma harakat",
+        "Sekundagi to'liq tebranishlar soni bilan ifodalanadigan tebranish chastotasi"
+      ],
+      "x": "«Vibratsiya (tebranish) — qattiq jismlarning bevosita tegishi natijasida organizmga uzatiladigan tebranma harakat»"
+    },
+    {
+      "q": "Mahalliy tebranish organizmga qanday uzatiladi?",
+      "c": "Asosan qo'l kafti orqali",
+      "w": [
+        "Tik turgan kishining tanasi orqali",
+        "Statsionar mashinalar maydonchasi orqali",
+        "Transport vositalari orqali"
+      ],
+      "x": "«mahalliy (asosan qo'l kafti orqali ta'sir qiladigan)»"
+    },
+    {
+      "q": "Ekskavator, avtokran, traktor va buldozer operatorlariga ta'sir qiladigan umumiy tebranish qaysi turga kiradi?",
+      "c": "Transport-texnologik umumiy tebranish turiga",
+      "w": [
+        "Haydovchilarga ta'sir qiladigan transport turiga",
+        "Statsionar mashinalar operatorlariga ta'sir qiladigan texnologik turiga",
+        "Qo'l kafti orqali ta'sir qiladigan mahalliy turiga"
+      ],
+      "x": "«Umumiy tebranish manbasiga qarab transport (haydovchilarga), transport-texnologik (ekskavator, avtokran, traktor, buldozer operatorlariga) va texnologik (statsionar mashinalar operatorlariga) turlarga ajraladi»"
+    },
+    {
+      "q": "Past chastotali tebranishga javob reaksiyasi nimadan iborat?",
+      "c": "Vestibulyar apparat holatidagi o'zgarishlardan",
+      "w": [
+        "Teri analizatorining vibratsion sezuvchanligi pasayishidan",
+        "Qo'l panja terisi harorati pasayishidan",
+        "Mushaklar atrofiyasi paydo bo'lishidan"
+      ],
+      "x": "«Past chastotali tebranishga javob reaksiyasi vestibulyar apparat holatidagi o'zgarishlardir»"
+    },
+    {
+      "q": "Mahalliy tebranish ta'sirining dastlabki belgilaridan biri nima?",
+      "c": "Qon tomirlar boshqarilishining buzilishi",
+      "w": [
+        "Mushaklar atrofiyasi paydo bo'lishi",
+        "Sekretsiya buzilib gastrit rivojlanishi",
+        "Umurtqalararo disklarning siqilishi"
+      ],
+      "x": "«Dastlabki belgilardan biri qon tomirlar boshqarilishining buzilishi: kapillyarlar torayadi va qo'l panja terisi harorati pasayadi»"
+    },
+    {
+      "q": "Vibratsion sezuvchanlikdagi eng erta o'zgarishlar qaysi chastota diapazonidagi tebranishda paydo bo'ladi?",
+      "c": "125–250 Gts",
+      "w": [
+        "31,5 dan 1000 Gts gacha",
+        "8 dan 1000 Gts gacha",
+        "2, 4, 8, 16 Gts"
+      ],
+      "x": "«eng erta o'zgarishlar vibratsion sezuvchanlikda, ayniqsa eng xavfli 125–250 Gts diapazonidagi yuqori chastotali tebranishda paydo bo'ladi»"
+    },
+    {
+      "q": "Mahalliy tebranishni o'lchashda qabul qilgich (datchik) qayerga mahkamlanadi?",
+      "c": "Qo'lning tebranayotgan yuzasiga tegib turgan joyga",
+      "w": [
+        "Statsionar jihozlar yonidagi maydoncha yoki o'rindiqqa",
+        "Manba ichidagi aylanuvchi mexanizmga",
+        "Asbobning og'irligi tushadigan joyga"
+      ],
+      "x": "«Mahalliy tebranishda qabul qilgich (datchik) qo'lning tebranayotgan yuzasiga tegib turgan joyga, umumiy tebranishda statsionar jihozlar yonidagi maydoncha yoki o'rindiqqa mahkamlanadi.»"
+    },
+    {
+      "q": "Kapillyaroskopiyada sog'lom kishida ko'riladigan maydon qanday bo'ladi?",
+      "c": "Och-gulrang, kapillyarlar qizil bo'lib, to'g'ri qatorda joylashadi",
+      "w": [
+        "Kapillyarlar avval torayadi, keyin deformatsiyalanadi",
+        "Qon oqimi sekinlashadi, kapillyarlar deformatsiyalanadi",
+        "Kapillyarlar deformatsiyalanib, qon oqimi sekinlashib, to'g'ri qatorda joylashmaydi"
+      ],
+      "x": "«sog'lom kishida ko'riladigan maydon och-gulrang, kapillyarlar qizil bo'lib, to'g'ri qatorda joylashadi, qon oqimi tez va bir tekis bo'ladi»"
+    },
+    {
+      "q": "Sezuvchanlikning kritik chastotasi qaysi asbobda aniqlanadi?",
+      "c": "KChSZM asbobida",
+      "w": [
+        "VT-2 vibrotesterida",
+        "ISHV-1 asbobida",
+        "ShVK-1 asbobida"
+      ],
+      "x": "«sezuvchanlikning kritik chastotasi KChSZM asbobida aniqlanadi»"
+    },
+    {
+      "q": "Tebranish ta'sirining oldini olishda eng samarali tadbir qaysi?",
+      "c": "Yangi texnika va texnologiyalarni loyihalash bosqichidagi ogohlantiruvchi sanitariya nazorati",
+      "w": [
+        "Ishga qabul qilishdan oldin o'tkaziladigan va davriy tibbiy ko'riklar tashkil etish",
+        "Tebranish darajasiga qarab ta'sir vaqtini me'yorlash va kichik pauzalar tashkil qilish",
+        "Fizioterapevtik muolajalar, C va B guruhi vitaminlari hamda shaxsiy himoya vositalari"
+      ],
+      "x": "«Eng samarali tadbir — yangi texnika va texnologiyalarni loyihalash bosqichida ogohlantiruvchi sanitariya nazorati»"
+    }
+  ]
+}

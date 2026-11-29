@@ -1,0 +1,104 @@
+{
+  "133": [
+    {
+      "q": "Sanitariya-gigiyena bo'linmasining yillik ish rejasi qanday ustunlardan iborat?",
+      "c": "Tadbirlar nomi, ijro muddati, ijro uchun mas'ullar va ijro nazorati",
+      "w": [
+        "Tadbirlar nomi, ijro muddati, tibbiy ko'rik natijalari va hisobot shakli",
+        "Tadbirlar nomi, ijro muddati, sanitariya pasporti va ijro nazorati",
+        "Tadbirlar nomi, suv manbai pasporti, ijro nazorati va seminar o'tkazish"
+      ],
+      "x": "«tadbirlar nomi, ijro muddati, ijro uchun mas'ullar va ijro nazorati ustunlaridan iborat»"
+    },
+    {
+      "q": "Yillik ish rejasidagi tadbirlar qaysi bo'limlarga ajratiladi?",
+      "c": "Asosiy tashkiliy masalalar, sanitariya-gigiyena chora-tadbirlari va targ'ibot tadbirlari",
+      "w": [
+        "Sanitariya-epidemiologik, sanitariya-topografik va sanitariya-texnik tekshiruvlar",
+        "Tuman bo'limi, viloyat laboratoriyasi va davlat poliklinikalari tadbirlari",
+        "Suv manbalari, quduq suvi va radiatsiya-gigiyena pasporti tadbirlari"
+      ],
+      "x": "«tadbirlar uchta bo'limga ajratiladi: asosiy tashkiliy masalalar, sanitariya-gigiyena chora-tadbirlari va targ'ibot tadbirlari»"
+    },
+    {
+      "q": "Sanitariya-gigiyena bo'linmasining yillik ish rejasini kim tasdiqlaydi?",
+      "c": "Bo'lim boshlig'i",
+      "w": [
+        "Sanitariya vrachi yordamchisi",
+        "Viloyat sanitariya-gigiyena laboratoriyasi",
+        "Mahalliy davolash-profilaktika muassasasi xodimi"
+      ],
+      "x": "«yillik ish rejasi bo'lim boshlig'i tomonidan tasdiqlanadi»"
+    },
+    {
+      "q": "Mahalliy suv ta'minoti manbalarining sanitariya nazorati nimadan boshlanadi?",
+      "c": "Mahalliy manbalarni hisobga olish va pasportlashtirishdan",
+      "w": [
+        "Suv namunalarini laboratoriyada tekshirishdan",
+        "Quduqni xlorli ohak bilan zararsizlantirishdan",
+        "Aholining salomatligini aniqlashdan"
+      ],
+      "x": "«Mahalliy suv ta'minoti manbalarining sanitariya nazorati barcha mahalliy manbalarni hisobga olish va pasportlashtirishdan boshlanadi»"
+    },
+    {
+      "q": "Sanitariya-topografik tekshiruvda nima o'rganiladi?",
+      "c": "Manba atrofidagi maydon va joylar",
+      "w": [
+        "Manbadan foydalanadigan aholining salomatligi",
+        "Suv manbaining turi, chuqurligi va debiti",
+        "Suv olish usuli va jihozlanishi"
+      ],
+      "x": "«Sanitariya-topografik tekshiruvda manba atrofidagi maydon va joylar (tuproqni ifloslantiruvchi va boshqa manbalar) o'rganiladi»"
+    },
+    {
+      "q": "Sanitariya-epidemiologik tekshiruvda nima aniqlanadi?",
+      "c": "Manbadan foydalanadigan yoki unga yaqin joyda yashaydigan aholining salomatligi",
+      "w": [
+        "Suv manbaining turi, oqish manzili, chuqurligi, debiti va qurilishi",
+        "Manba atrofidagi maydon va tuproqni ifloslantiruvchi joylar",
+        "Suv olish usuli va sanitariya qoidalariga rioya holati"
+      ],
+      "x": "«Sanitariya-epidemiologik tekshiruvda manbadan foydalanadigan yoki unga yaqin joyda yashaydigan aholining salomatligi aniqlanadi»"
+    },
+    {
+      "q": "Kimyoviy tahlil uchun suv olinadigan shisha idish o'sha suv bilan necha marta chayiladi?",
+      "c": "3–4 marta",
+      "w": [
+        "2 marta",
+        "15 marta",
+        "6–10 marta"
+      ],
+      "x": "«Kimyoviy tahlil uchun suv olinadigan shisha idish o'sha suv bilan 3–4 marta chayiladi»"
+    },
+    {
+      "q": "Quduq tozalanganda uning devorlari qanday eritma bilan yuviladi?",
+      "c": "3–5 foizli xlorli ohak eritmasi",
+      "w": [
+        "2 foizli xlorli ohak eritmasi",
+        "15 foizli xlorli ohak eritmasi",
+        "6–10 foizli xlorli ohak eritmasi"
+      ],
+      "x": "«devorlar 3–5 foizli xlorli ohak eritmasi bilan yuviladi»"
+    },
+    {
+      "q": "Radiatsiya-gigiyena pasporti qanday obyektlar bo'yicha yuritiladi?",
+      "c": "Ionlashtiruvchi nurlanish manbalaridan foydalanuvchi obyektlar",
+      "w": [
+        "Mahalliy suv ta'minoti manbalaridan foydalanuvchi obyektlar",
+        "Yozgi bolalar oromgohlari va maktabgacha ta'lim obyektlari",
+        "Mehnat gigiyenasiga tegishli qurilayotgan obyektlar"
+      ],
+      "x": "«ionlashtiruvchi nurlanish manbalaridan foydalanuvchi obyektlar bo'yicha radiatsiya-gigiyena pasporti yuritiladi»"
+    },
+    {
+      "q": "Shifokorlar va o'rta tibbiyot xodimlari oyiga necha soat sanitariya-oqartuv ishlari bilan shug'ullanadi?",
+      "c": "Oyiga 4 soat",
+      "w": [
+        "Oyiga 2 soat",
+        "Oyiga 10 soat",
+        "Oyiga 6 soat"
+      ],
+      "x": "«shifokorlar va o'rta tibbiyot xodimlari oyiga 4 soat sanitariya-oqartuv ishlari bilan shug'ullanadi»"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "146": [
+    {
+      "q": "Pestitsidlar nima?",
+      "c": "zararli organizmlarga qarshi kurashishda ishlatiladigan kimyoviy yoki biologik moddalar",
+      "w": [
+        "faqat o'simlik bargini to'kishga yoki o'sish jarayoniga ta'sir etuvchi kimyoviy moddalar",
+        "qishloq xo'jaligida tuproq, suv va havoni ifloslantiradigan zaharli birikmalar",
+        "begona o'tlar, kemiruvchilar va hasharotlar tomonidan chiqariladigan zaharli moddalar"
+      ],
+      "x": "«Pestitsidlar zararli organizmlarga (hasharot, o'simlik kasalliklari qo'zg'atuvchilari, begona o'tlar, kemiruvchilar) qarshi kurashishda ishlatiladigan kimyoviy yoki biologik moddalardir»"
+    },
+    {
+      "q": "O'zbekistonda qanday pestitsidlar qo'llanishi, tashilishi va saqlanishi mumkin?",
+      "c": "tibbiy-gigienik guvohnomaga ega va tarmoqlararo Kimyo komissiyasida ro'yxatdan o'tgan pestitsidlar",
+      "w": [
+        "sanitariya pasportiga ega va hududiy hokimiyatda ro'yxatdan o'tgan pestitsidlar",
+        "ishga chiqish muddati belgilangan va omborxona jurnalida yozilgan pestitsidlar",
+        "I va II xavf guruhiga kiruvchi va tabiatni muhofaza qilish qo'mitasida ro'yxatdan o'tgan pestitsidlar"
+      ],
+      "x": "«O'zbekistonda tibbiy-gigienik guvohnomaga ega va tarmoqlararo Kimyo komissiyasida ro'yxatdan o'tgan pestitsidlargina qo'llanishi, tashilishi va saqlanishi mumkin.»"
+    },
+    {
+      "q": "Pestitsidlar bilan ishlashga kimlar jalb etilmaydi?",
+      "c": "18 yoshga to'lmagan shaxslar, emizikli yoki homilador ayollar",
+      "w": [
+        "55 yoshgacha bo'lgan erkaklar va 50 yoshgacha bo'lgan ayollar",
+        "oldindan tibbiy ko'rikdan o'tgan sog'lom shaxslar",
+        "maxsus xavfsizlik qoidalari bilan tanish shaxslar"
+      ],
+      "x": "«Bu ishga 18 yoshga to'lmagan shaxslar, emizikli yoki homilador ayollar, 55 yoshdan yuqori erkaklar va 50 yoshdan yuqori ayollar hamda tibbiy ko'rikda nosog'lom deb topilganlar jalb etilmaydi.»"
+    },
+    {
+      "q": "Zaharlilik va xavflilik bo'yicha tasnifda I guruh pestitsidlar qanday ta'riflanadi?",
+      "c": "o'ta zaharli va xavfli",
+      "w": [
+        "zaharli va xavfli",
+        "o'rtacha zaharli va xavfli",
+        "kam zaharli va xavfli"
+      ],
+      "x": "«SanQvaN 0067-24 pestitsidlarni zaharliligi va xavfliligiga ko'ra to'rt guruhga ajratadi: I — o'ta zaharli va xavfli, II — zaharli va xavfli, III — o'rtacha zaharli va xavfli, IV — kam zaharli va xavfli.»"
+    },
+    {
+      "q": "Pestitsidlarning zaharlilik va xavflilik tasnifi qaysi mezonga ko'ra aniqlanadi?",
+      "c": "eng yuqori xavflilik mezoniga ko'ra",
+      "w": [
+        "tuproqdagi barqarorlik mezoniga ko'ra",
+        "qo'zg'atuvchi ta'sir mezoniga ko'ra",
+        "suv ekosistemasida to'planish mezoniga ko'ra"
+      ],
+      "x": "«Tasnif eng yuqori xavflilik mezoniga ko'ra aniqlanadi.»"
+    },
+    {
+      "q": "Pestitsidlarning kumulyatsiya koeffitsienti qanday topiladi?",
+      "c": "hayvonlarga ko'p marta yuborilgan o'rtacha o'lim dozasining bir marta yuborilgan dozaga nisbati",
+      "w": [
+        "havodagi o'rtacha o'lim konsentratsiyasining to'yingan konsentratsiyaga nisbati",
+        "to'yingan konsentratsiyaning o'rtacha o'lim konsentratsiyasiga nisbati",
+        "tuproq-o'simlik tizimidagi migratsiya koeffitsientining suvdagi to'planish koeffitsientiga nisbati"
+      ],
+      "x": "«Pestitsidlarning kumulyatsiya koeffitsienti hayvonlarga ko'p marta yuborilgan o'rtacha o'lim dozasining bir marta yuborilgan dozaga nisbati bilan topiladi»"
+    },
+    {
+      "q": "Kumulyatsiya koeffitsienti qancha kichik bo'lsa, nima sodir bo'ladi?",
+      "c": "modda organizmda shuncha ko'p to'planadi va uzoq muddatli ta'sir xavfi shuncha yuqori bo'ladi",
+      "w": [
+        "modda organizmda shuncha kam to'planadi va uzoq muddatli ta'sir xavfi shuncha kam bo'ladi",
+        "modda suv ekosistemasida shuncha ko'p to'planadi va tuproqdagi barqarorligi kam bo'ladi",
+        "modda organizmga shuncha kam tushadi va o'tkir zaharlanish xavfi shuncha yuqori bo'ladi"
+      ],
+      "x": "«Bu koeffitsient qancha kichik bo'lsa, modda organizmda shuncha ko'p to'planadi va uzoq muddatli ta'sir xavfi shuncha yuqori bo'ladi»"
+    },
+    {
+      "q": "Pestitsid ko'zga tushganda qanday birinchi yordam ko'rsatiladi?",
+      "c": "2 foizli ichimlik sodasi (yoki bor kislotasi) bilan suvda yuvib tashlanadi",
+      "w": [
+        "pestitsid teriga tushganda zararlangan joy oqar suvda sovun bilan yuviladi",
+        "oshqozon-ichak trakti orqali tushganda ichish uchun bir necha stakan iliq suv beriladi",
+        "rezina qo'lqopni yechmasdan 3–5 foizli soda eritmasida yoki ohak sutida yuviladi"
+      ],
+      "x": "«ko'zga tushsa 2 foizli ichimlik sodasi (yoki bor kislotasi) bilan suvda yuvib tashlanadi»"
+    },
+    {
+      "q": "Pestitsidlar omborda qanday saqlanadi?",
+      "c": "har bir preparat turi va maqsadiga ko'ra alohida xonada saqlanadi",
+      "w": [
+        "barcha preparatlar bitta xonada ruxsat etilgan miqdordan ortiq saqlanadi",
+        "oziq-ovqat omborlari yonida sovuq va shamollatiladigan xonada saqlanadi",
+        "yong'in xavfi bor preparatlar boshqa preparatlar bilan bir xonada saqlanadi"
+      ],
+      "x": "«Omborda ruxsat etilgandan ortiq preparat saqlash taqiqlanadi, har bir preparat turi va maqsadiga ko'ra alohida xonada saqlanadi, yong'in xavfi bor preparatlar alohida joyda va yong'inga qarshi vositalar bilan saqlanadi»"
+    },
+    {
+      "q": "Idishlardagi rangli yo'llar bilan nima belgilanadi?",
+      "c": "preparatning ta'sir yo'nalishi",
+      "w": [
+        "preparatning yaroqlilik muddati",
+        "preparatning partiya raqami",
+        "preparatning yong'in xavfi"
+      ],
+      "x": "«Ta'sir yo'nalishi rangli yo'llar bilan belgilanadi»"
+    }
+  ]
+}

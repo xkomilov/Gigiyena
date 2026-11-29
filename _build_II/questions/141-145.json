@@ -1,0 +1,512 @@
+{
+  "141": [
+    {
+      "q": "Demografik statistika nimani o'rganadi?",
+      "c": "aholining soni, tarkibi, tug'ilishi, o'limi, ko'payishi va harakati haqidagi asosiy qonuniyatlarni",
+      "w": [
+        "aholining jismoniy rivojlanishi va nogironligi haqidagi asosiy qonuniyatlarni",
+        "aholi kasallanishi va tibbiy yordamga bo'lgan ehtiyoji haqidagi asosiy qonuniyatlarni",
+        "tabiiy, ijtimoiy va biologik omillarning aholi salomatligiga ta'siri haqidagi asosiy qonuniyatlarni"
+      ],
+      "x": "«Demografiya aholi va uning rivojlanishi haqidagi fan bo'lib, demografik statistika aholining soni, tarkibi, tug'ilishi, o'limi, ko'payishi va harakati haqidagi asosiy qonuniyatlarni o'rganadi.»"
+    },
+    {
+      "q": "Aholi statikasi nimalarni o'z ichiga oladi?",
+      "c": "aholining ma'lum vaqtda olingan soni, tarkibi, turar joyi, geografik joylashuvi va zichligi haqidagi ma'lumotlarni",
+      "w": [
+        "aholi sonining mexanik va tabiiy harakati natijasidagi o'zgarishi haqidagi ma'lumotlarni",
+        "tug'ilish va o'lim natijasidagi aholi sonining o'zgarishi haqidagi ma'lumotlarni",
+        "aholining migratsiya natijasida yosh, jins va kasb bo'yicha o'zgarishi haqidagi ma'lumotlarni"
+      ],
+      "x": "«Aholi statikasi aholining ma'lum vaqtda olingan soni, tarkibi (jinsi, yoshi, kasbi, oilaviy ahvoli, millati, tili, ma'lumoti), turar joyi, geografik joylashuvi va zichligi haqidagi ma'lumotlarni o'z ichiga oladi.»"
+    },
+    {
+      "q": "Aholi dinamikasi (harakati) nima?",
+      "c": "aholi sonining mexanik va tabiiy harakat natijasidagi o'zgarishi",
+      "w": [
+        "ma'lum vaqtda olingan aholi soni va tarkibi",
+        "turar joyi, geografik joylashuvi va zichligi bo'yicha ma'lumotlar",
+        "aholining yoshi, jinsi, kasbi va oilaviy ahvoli bo'yicha tarkibi"
+      ],
+      "x": "«Aholi dinamikasi (harakati) aholi sonining o'zgarishi bo'lib, mexanik (migratsiya) va tabiiy (tug'ilish va o'lim natijasidagi) harakatga bo'linadi»"
+    },
+    {
+      "q": "Aholi zichligi qanday ifodalanadi?",
+      "c": "1 km² maydonga to'g'ri kelgan aholi soni",
+      "w": [
+        "1 yilda tug'ilganlarga to'g'ri kelgan aholi soni",
+        "1000 aholiga to'g'ri kelgan tirik tug'ilganlar soni",
+        "1 km² maydonga to'g'ri kelgan kasallanish soni"
+      ],
+      "x": "«Aholi zichligi — 1 km² maydonga to'g'ri kelgan aholi soni»"
+    },
+    {
+      "q": "Tibbiy yordam ko'rsatish uchun aholining 18–19 yoshli guruhi qanday nomlanadi?",
+      "c": "harbiyga chaqiruv yoshidagilar",
+      "w": [
+        "kichik maktab yoshidagilar",
+        "o'rta maktab yoshidagilar",
+        "maktabgacha yoshidagilar"
+      ],
+      "x": "«Tibbiy yordam ko'rsatish uchun 20 yoshgacha aholi guruhlarga bo'linadi: 0–1 yosh — go'daklar, 1–2 yosh — yasli yoshidagilar, 3–6 yosh — maktabgacha, 7–10 yosh — kichik maktab, 11–13 yosh — o'rta maktab, 14–17 yosh — o'smirlar, 18–19 yosh — harbiyga chaqiruv yoshidagilar»"
+    },
+    {
+      "q": "Aholining o'rtacha soni qanday hisoblanadi?",
+      "c": "yil boshidagi (1.01) va yil oxiridagi (31.12) aholi sonining yig'indisi yarmi",
+      "w": [
+        "yil boshidagi aholi sonining tirik tug'ilganlar soniga nisbati",
+        "yil oxiridagi aholi sonining umumiy o'lim ko'rsatkichiga nisbati",
+        "yil boshidagi va yil oxiridagi aholi sonining farqi yarmi"
+      ],
+      "x": "«shu sababli ko'rsatkichlarni taqqoslash uchun avvalo aholining o'rtacha soni hisoblanadi: odatda yil boshidagi (1.01) va yil oxiridagi (31.12) aholi sonining yig'indisi yarmi olinadi»"
+    },
+    {
+      "q": "Aholining mexanik harakati qanday bo'linadi?",
+      "c": "tashqi (davlatlararo) va ichki migratsiyaga",
+      "w": [
+        "tug'ilish va o'lim natijasidagi harakatga",
+        "doimiy yashash joyi va mavsumiy harakatga",
+        "yosh, jins va kasb bo'yicha tarkibga"
+      ],
+      "x": "«Aholining mexanik harakati tashqi (davlatlararo) va ichki migratsiyaga bo'linadi; ichki migratsiya doimiy yashash joyini o'zgartirish va mavsumiy harakatni o'z ichiga oladi.»"
+    },
+    {
+      "q": "Aholining tabiiy o'sish ko'rsatkichi qanday topiladi?",
+      "c": "umumiy tug'ilish ko'rsatkichidan umumiy o'lim ko'rsatkichini ayirish orqali",
+      "w": [
+        "bir yoshgacha o'lganlar sonini tirik tug'ilganlar soniga bo'lish orqali",
+        "yil boshidagi va yil oxiridagi aholi sonining yig'indisi yarmini olish orqali",
+        "tug'ilish va o'limni o'z vaqtida ro'yxatga olish orqali"
+      ],
+      "x": "«Aholining tabiiy o'sish ko'rsatkichi umumiy tug'ilish ko'rsatkichidan umumiy o'lim ko'rsatkichini ayirish orqali topiladi.»"
+    },
+    {
+      "q": "Neonatal o'lim nima?",
+      "c": "hayotning birinchi 28 kunida bo'lgan o'lim",
+      "w": [
+        "hayotning birinchi 7 kunida (0–6 kun, 168 soat) bo'lgan o'lim",
+        "hayotning birinchi yilida bo'lgan o'lim",
+        "joriy yilda bir yoshgacha bo'lgan bolalar o'limi"
+      ],
+      "x": "«Neonatal o'lim — hayotning birinchi 28 kunida (0–27 kun 11 soat) bo'lgan o'lim»"
+    },
+    {
+      "q": "Bir yoshgacha bolalar o'limini birinchi usulda hisoblash qachon qo'llanadi?",
+      "c": "ikki yilda tirik tug'ilganlar soni taxminan bir xil bo'lganda",
+      "w": [
+        "ikki yilda bir yoshgacha o'lganlar soni taxminan bir xil bo'lganda",
+        "tuman bo'yicha uch yillik o'rtacha qiymat hisoblanganda",
+        "joriy yilda tirik tug'ilganlar soni kamayganda"
+      ],
+      "x": "«Bu usul ikki yilda tirik tug'ilganlar soni taxminan bir xil bo'lganda qo'llanadi»"
+    }
+  ],
+  "142": [
+    {
+      "q": "Nogironlik qaysi ma'lumotlar bo'yicha o'rganiladi?",
+      "c": "vrachlik-mehnat ekspert komissiyalari (VMEK) ma'lumotlari bo'yicha",
+      "w": [
+        "mehnatga yaroqsizlik varaqalari bo'yicha",
+        "tibbiy ko'rik ma'lumotlari bo'yicha",
+        "kasalxonadan chiqqanning statistik kartasi bo'yicha"
+      ],
+      "x": "«Vaqtincha mehnat qobiliyatini yo'qotish bilan kasallanish mehnatga yaroqsizlik varaqalari bo'yicha, nogironlik esa vrachlik-mehnat ekspert komissiyalari (VMEK) ma'lumotlari bo'yicha o'rganiladi.»"
+    },
+    {
+      "q": "Mehnatga yaroqsizlik varaqasi qanday hujjat hisoblanadi?",
+      "c": "mehnatkashlarning sababli ishga chiqmasligini tasdiqlaydigan statistik va huquqiy hujjat",
+      "w": [
+        "ishchilarning nogironlik guruhini belgilaydigan statistik va huquqiy hujjat",
+        "kasb kasalligining kasbga bog'liqligini aniqlaydigan statistik va moliyaviy hujjat",
+        "yuqumli kasallik haqida shoshilinch xabar beradigan statistik va huquqiy hujjat"
+      ],
+      "x": "«Mehnatga yaroqsizlik varaqasi bir vaqtning o'zida mehnatkashlarning sababli ishga chiqmasligini tasdiqlaydigan statistik va huquqiy hujjat, shuningdek vaqtincha mehnatga yaroqsizligi uchun nafaqa to'lanadigan moliyaviy hujjat hisoblanadi»"
+    },
+    {
+      "q": "Salomatlik indeksi qanday hisoblanadi?",
+      "c": "yil bo'yi kasal bo'lmagan ishchilar soni × 100 / ishchilarning o'rtacha soni",
+      "w": [
+        "joriy yilda mehnat qobiliyatini yo'qotgan ishchilar soni × 100 / ishchilarning o'rtacha soni",
+        "joriy yildagi ko'rsatkich × 100 / o'tgan yildagi ko'rsatkich",
+        "tibbiy ko'rikda aniqlangan kasalliklar soni × 1000 / ko'rikdan o'tkazilgan shaxslarning umumiy soni"
+      ],
+      "x": "«salomatlik indeksi (yil bo'yi kasal bo'lmagan ishchilar soni × 100 / ishchilarning o'rtacha soni)»"
+    },
+    {
+      "q": "Nogironlik nima?",
+      "c": "mehnat qobiliyatining doimiy (uzoq muddatli) yo'qotilganligi yoki ko'p jihatdan qisqarganligi",
+      "w": [
+        "mehnat qobiliyatining vaqtincha yo'qotilganligi va kasallik tufayli ishga chiqmaslik",
+        "kasb kasalligi tufayli dispanser nazoratida turish holati",
+        "ishchilarning yiliga 5 marta va undan ortiq kasallanishi"
+      ],
+      "x": "«Nogironlik — mehnat qobiliyatining doimiy (uzoq muddatli) yo'qotilganligi yoki ko'p jihatdan qisqarganligi.»"
+    },
+    {
+      "q": "Nogironlik guruhlarini kim belgilaydi?",
+      "c": "vrachlik-mehnat ekspert komissiyalari",
+      "w": [
+        "davolash-profilaktika muassasalari",
+        "kasaba uyushmalari qo'mitalari",
+        "statistika bo'limlari"
+      ],
+      "x": "«Nogironlik vrachlik-mehnat ekspert komissiyalari tomonidan belgilanadi, davolash-profilaktika muassasalari esa nogironlik sabablarini o'rganadi.»"
+    },
+    {
+      "q": "Ishchilar orasidagi kasallanish holatlari varaqalarga qarab qaysi shaklga muvofiq ishlab chiqiladi?",
+      "c": "16-VN shakliga muvofiq korxona va sexlar bo'yicha",
+      "w": [
+        "058-u shakliga muvofiq oylik hisobot sifatida",
+        "066-u shakliga muvofiq statsionar bo'yicha",
+        "089-u shakliga muvofiq dispanserlar bo'yicha"
+      ],
+      "x": "«Varaqalarga qarab ishchilar orasidagi kasallanish holatlari 16-VN shakliga muvofiq korxona va sexlar bo'yicha ishlab chiqiladi»"
+    },
+    {
+      "q": "Birlamchi nogironlik ko'rsatkichi qanday hisoblanadi?",
+      "c": "joriy yilda birinchi marta nogironlik berilgan ishchilar soni × 1000 (yoki 10 000) / ishchilarning umumiy soni",
+      "w": [
+        "yil mobaynida 1-guruh nogironligi berilgan shaxslar soni × 1000 (10 000) / ishchilarning umumiy soni",
+        "nafas yo'llari kasalliklaridan birinchi marta nogiron deb topilganlar soni × 100 / birinchi marta nogironlik berilganlar jami soni",
+        "barcha nogironlar ichida birlamchi nogironlarning ulushi"
+      ],
+      "x": "«birlamchi nogironlik ko'rsatkichi — joriy yilda birinchi marta nogironlik berilgan ishchilar soni × 1000 (yoki 10 000) / ishchilarning umumiy soni»"
+    },
+    {
+      "q": "Nogironlik sabablari qanday aniqlanadi?",
+      "c": "birlamchi nogironlik tuzilishini kasalliklar, yosh va ijtimoiy kelib chiqish bo'yicha tahlil qilish",
+      "w": [
+        "ishchilarning salomatlik indeksini va bemor shaxslar ko'rsatkichini yil davomida hisoblash",
+        "kasalxonadan chiqqanning statistik kartasini bemor chiqayotganda to'ldirish",
+        "tibbiy ko'rikda aniqlangan kasalliklar sonini ko'rikdan o'tganlar soniga nisbatan hisoblash"
+      ],
+      "x": "«Nogironlik sabablari birlamchi nogironlik tuzilishini kasalliklar, yosh va ijtimoiy kelib chiqish bo'yicha tahlil qilish orqali aniqlanadi»"
+    },
+    {
+      "q": "Statsionarda yotganlar kasallanishida kuzatuv birligi nima hisoblanadi?",
+      "c": "har bir kasalxonaga yotqizilish holati",
+      "w": [
+        "har bir bemorning ambulator kartasi",
+        "har bir yuqumli kasallik o'chog'i",
+        "har bir mehnatga yaroqsizlik varaqasi"
+      ],
+      "x": "«Statsionarda yotganlar kasallanishida har bir kasalxonaga yotqizilish holati kuzatuv birligi hisoblanadi»"
+    },
+    {
+      "q": "Yuqumli kasalliklar bo'yicha shoshilinch xabar qaysi shaklga muvofiq yuboriladi?",
+      "c": "058-u shakliga muvofiq",
+      "w": [
+        "066-u shakliga muvofiq",
+        "090-u shakliga muvofiq",
+        "357-u shakliga muvofiq"
+      ],
+      "x": "«Yuqumli kasalliklar bo'yicha shoshilinch xabar 058-u shakliga muvofiq yuboriladi»"
+    }
+  ],
+  "143": [
+    {
+      "q": "Tez tibbiy yordam stansiyasi qanday aholi punktida tashkil etiladi?",
+      "c": "aholisi 50 mingdan ortiq bo'lgan aholi punktida",
+      "w": [
+        "aholisi 50 ming kishigacha bo'lgan aholi punktida",
+        "aholisi 12 mingdan ortiq bo'lgan aholi punktida",
+        "aholisi 10 mingdan ortiq bo'lgan qishloq aholi punktida"
+      ],
+      "x": "«Tez tibbiy yordam stansiyasi aholisi 50 mingdan ortiq bo'lgan aholi punktida tashkil etiladi.»"
+    },
+    {
+      "q": "Stansiyadagi dispetcher xonasining maydoni qanday belgilanadi?",
+      "c": "1 ish joyi uchun 6 m², umumiy maydon kamida 12 m²",
+      "w": [
+        "1 ish joyiga 4 m², umumiy maydon kamida 12 m²",
+        "1 hojatxonaga 3 m², umumiy maydon kamida 12 m²",
+        "1 avtomobilga 15 m², umumiy maydon kamida 18 m²"
+      ],
+      "x": "«dispetcher xonasi (1 ish joyi uchun 6 m², umumiy maydon kamida 12 m²)»"
+    },
+    {
+      "q": "Avtotransport uchun usti yopiq turargohlar-bokslarda 1 avtomobilga qancha maydon ajratiladi?",
+      "c": "1 avtomobilga 15 m² maydon",
+      "w": [
+        "1 ish joyiga 4 m² maydon",
+        "1 dushga 6 m² maydon",
+        "1 hojatxonaga 3 m² maydon"
+      ],
+      "x": "«avtotransport uchun usti yopiq turargohlar-bokslar (1 avtomobilga 15 m²)»"
+    },
+    {
+      "q": "Bir tomonlama tabiiy yorug'lik tushadigan xonalarda stomatologik kreslolar qanday o'rnatiladi?",
+      "c": "yorug'lik tushadigan devor bo'ylab bir qatorda",
+      "w": [
+        "devor burchaklari bo'ylab bir qatorda",
+        "xona o'rtasida bir qatorda",
+        "pol bilan tutashgan devor bo'ylab bir qatorda"
+      ],
+      "x": "«Bir tomonlama tabiiy yorug'lik tushadigan xonalarda stomatologik kreslolar yorug'lik tushadigan devor bo'ylab bir qatorda o'rnatiladi.»"
+    },
+    {
+      "q": "Davolash va ambulatoriya-poliklinika muassasalari binolari qanday loyihalanadi?",
+      "c": "kamida II daraja olovbardoshlilik va C0 konstruktiv yong'in xavfi sinfi bilan loyihalanadi",
+      "w": [
+        "1-tipli REI 150 olovbardoshlilik va C0 konstruktiv yong'in xavfi sinfi bilan loyihalanadi",
+        "kamida II daraja olovbardoshlilik va 1-toifa konstruktiv yong'in xavfi sinfi bilan loyihalanadi",
+        "kamida II daraja issiqlik ta'minoti ishonchliligi va C0 konstruktiv yong'in xavfi sinfi bilan loyihalanadi"
+      ],
+      "x": "«Davolash va ambulatoriya-poliklinika muassasalari, dispanserlar, shifoxona-statsionarlar binolari kamida II daraja olovbardoshlilik va C0 konstruktiv yong'in xavfi sinfi bilan loyihalanadi»"
+    },
+    {
+      "q": "Ambulatoriya-poliklinika xonalari boshqa maqsaddagi binolarda joylashganda qolgan xonalardan nima bilan ajratiladi?",
+      "c": "1-tipli REI 150 yong'inga qarshi devorlar bilan ajratiladi",
+      "w": [
+        "laminat panellar (HPL) bilan qoplangan devorlar bilan ajratiladi",
+        "keramik plitkalar bilan pardozlangan pardevorlar bilan ajratiladi",
+        "markazlashtirilgan havo retsirkulyatsiyasi tizimi bilan ajratiladi"
+      ],
+      "x": "«Ambulatoriya-poliklinika muassasasi xonalari boshqa maqsaddagi binolarda joylashganda, qolgan xonalardan 1-tipli REI 150 yong'inga qarshi devorlar bilan ajratilishi va muassasadan tashqariga mustaqil chiqish joylari ko'zda tutilishi kerak»"
+    },
+    {
+      "q": "Rentgen va elektr-yorug'lik bilan davolash xonalarining devor, pardevor va pollarini pardozlashga qaysi material yo'l qo'yilmaydi?",
+      "c": "keramik plitkalar",
+      "w": [
+        "laminat panellar (HPL)",
+        "linoleum yoki kafel",
+        "simob o'tkazmaydigan material"
+      ],
+      "x": "«Rentgen va elektr-yorug'lik bilan davolash xonalarining devor, pardevor va pollarini keramik plitkalar bilan pardozlashga yo'l qo'yilmaydi.»"
+    },
+    {
+      "q": "Davolash-profilaktika muassasalarida nimaga yo'l qo'yilmaydi?",
+      "c": "markazlashtirilgan havo retsirkulyatsiyasiga",
+      "w": [
+        "laminat panellardan (HPL) foydalanishga",
+        "pollarni linoleum yoki kafel bilan qoplashga",
+        "stomatologik kreslolarni bir qatorda o'rnatishga"
+      ],
+      "x": "«Davolash-profilaktika muassasalarida markazlashtirilgan havo retsirkulyatsiyasiga yo'l qo'yilmaydi»"
+    },
+    {
+      "q": "Stomatologiya yo'nalishidagi muassasalar uchun sanitariya talablari qaysi hujjatda berilgan?",
+      "c": "0093-25-son SanQvaN",
+      "w": [
+        "0349-17-son SanQvaN",
+        "SanQvaN 0020-22",
+        "SHNQ 2.08.05-23"
+      ],
+      "x": "«Stomatologiya yo'nalishidagi muassasalar uchun sanitariya talablari 0093-25-son SanQvaN da berilgan; u 2017-yildagi 0349-17-son SanQvaN o'rniga kuchga kirgan.»"
+    },
+    {
+      "q": "Simobli amalgama qo'llanadigan xonalarda ishlash stollari qanday bo'lishi kerak?",
+      "c": "simob o'tkazmaydigan materialdan va chetida hoshiyali",
+      "w": [
+        "linoleum yoki kafel bilan qoplangan va devorga zich yopishgan",
+        "namlik o'tkazmaydigan va dezinfeksiya vositalariga chidamli",
+        "keramik plitkalardan yasalgan va yuzasi silliq"
+      ],
+      "x": "«amalgama bilan ishlash stollari simob o'tkazmaydigan materialdan va chetida hoshiyali bo'lishi»"
+    }
+  ],
+  "144": [
+    {
+      "q": "Qanday korxonalarda feldsherlik sog'liqni saqlash punktlari ko'zda tutilishi shart?",
+      "c": "ro'yxatdagi ishchilar soni 300 kishidan ko'p bo'lgan korxonalarda",
+      "w": [
+        "ro'yxatdagi ishchilar soni 50 dan 300 kishigacha bo'lgan korxonalarda",
+        "ro'yxatdagi ishchilar soni 1700 kishidan ko'p bo'lgan korxonalarda",
+        "ro'yxatdagi ishchilar soni 150 kishigacha bo'lgan korxonalarda"
+      ],
+      "x": "«Ro'yxatdagi ishchilar soni 300 kishidan ko'p bo'lgan korxonalarda feldsherlik sog'liqni saqlash punktlari ko'zda tutilishi shart.»"
+    },
+    {
+      "q": "Qanday korxonada tibbiy punkt ko'zda tutilishi kerak?",
+      "c": "ro'yxatdagi ishchilar soni 50 dan 300 kishigacha bo'lgan korxonada",
+      "w": [
+        "ro'yxatdagi ishchilar soni 300 dan 1200 kishigacha bo'lgan korxonada",
+        "ro'yxatdagi ishchilar soni 1200 dan 1700 kishigacha bo'lgan korxonada",
+        "ro'yxatdagi ishchilar soni 500 dan 1200 kishigacha bo'lgan korxonada"
+      ],
+      "x": "«Ro'yxatdagi ishchilar soni 50 dan 300 kishigacha bo'lgan korxonada tibbiy punkt ko'zda tutilishi kerak.»"
+    },
+    {
+      "q": "Bitta feldsherlik punkti yer osti ishlarida ko'pi bilan nechta ishchiga xizmat ko'rsatadi?",
+      "c": "500 kishi",
+      "w": [
+        "1200 kishi",
+        "1700 kishi",
+        "300 kishi"
+      ],
+      "x": "«Bitta feldsherlik punkti xizmat ko'rsatadigan ishchilar soni yer osti ishlarida ko'pi bilan 500 kishi, kimyo, tog'-kon, ko'mir va neftni qayta ishlash sanoatida ko'pi bilan 1200 kishi, xalq xo'jaligining boshqa tarmoqlaridagi korxonalarda ko'pi bilan 1700 kishi etib qabul qilinadi»"
+    },
+    {
+      "q": "Ishchilar soni 50 dan 150 gacha bo'lganda tibbiy punkt maydoni qancha qabul qilinadi?",
+      "c": "12 m² qabul qilinadi",
+      "w": [
+        "18 m² qabul qilinadi",
+        "9 m² qabul qilinadi",
+        "24 m² qabul qilinadi"
+      ],
+      "x": "«Tibbiy punkt maydoni ishchilar soni 50 dan 150 gacha bo'lganda 12 m², 151 dan 300 gacha bo'lganda 18 m² qabul qilinadi.»"
+    },
+    {
+      "q": "Nogironlar mehnatidan foydalanish ko'zda tutilgan korxonalarda tibbiy punkt maydoni qanday o'zgartirilishi mumkin?",
+      "c": "3 m² ga oshirishga yo'l qo'yiladi",
+      "w": [
+        "12 m² ga oshirishga yo'l qo'yiladi",
+        "18 m² ga oshirishga yo'l qo'yiladi",
+        "6 m² ga oshirishga yo'l qo'yiladi"
+      ],
+      "x": "«Nogironlar mehnatidan foydalanish ko'zda tutilgan korxonalarda tibbiy punkt maydonini 3 m² ga oshirishga yo'l qo'yiladi.»"
+    },
+    {
+      "q": "Bitta ginekolog xonasi nechta ayol ishchiga loyihalanadi?",
+      "c": "1200 dan 3600 gacha ayol ishchiga",
+      "w": [
+        "300 dan 1200 gacha ayol ishchiga",
+        "1200 dan 1700 gacha ayol ishchiga",
+        "500 dan 3600 gacha ayol ishchiga"
+      ],
+      "x": "«Bitta ginekolog xonasi 1200 dan 3600 gacha ayol ishchiga loyihalanadi»"
+    },
+    {
+      "q": "Shifokorlik punktining I toifasi uchun xizmat ko'rsatiladigan ishchilar soni qanday belgilanadi?",
+      "c": "feldsherlik punktidagidan ikki baravar ko'p",
+      "w": [
+        "feldsherlik punktidagiday",
+        "tibbiy punktdagidan ikki baravar ko'p",
+        "feldsherlik punktidagidan ikki baravar kam"
+      ],
+      "x": "«I toifa uchun xizmat ko'rsatiladigan ishchilar soni feldsherlik punktidagidan ikki baravar ko'p, II toifa uchun feldsherlik punktidagiday»"
+    },
+    {
+      "q": "Feldsherlik va shifokorlik sog'liqni saqlash punktlari qaysi qavatda joylashtiriladi?",
+      "c": "birinchi qavatda",
+      "w": [
+        "yer osti qavatida",
+        "mobil binolarning tamburida",
+        "uy kiyimlari garderobi yonida"
+      ],
+      "x": "«Feldsherlik va shifokorlik sog'liqni saqlash punktlari birinchi qavatda joylashtiriladi.»"
+    },
+    {
+      "q": "Sog'liqni saqlash punktlari, dushxonalar va hojatxonalar uchun qanday ventilyatsiya ko'zda tutiladi?",
+      "c": "alohida so'ruvchi ventilyatsiya tizimlari",
+      "w": [
+        "dam olish xonalari bilan umumiy ventilyatsiya tizimlari",
+        "tibbiy-sanitariya qismi bilan umumiy so'ruvchi tizim",
+        "mobil binolar uchun ventilyatsiya tizimlari"
+      ],
+      "x": "«Feldsherlik va shifokorlik sog'liqni saqlash punktlari, dushxonalar va hojatxonalar uchun alohida so'ruvchi ventilyatsiya tizimlari ko'zda tutiladi.»"
+    },
+    {
+      "q": "Korxona tibbiy-sanitariya qismida ishchilar uchun qaysi shakldagi ambulator karta yuritiladi?",
+      "c": "025/U shakli",
+      "w": [
+        "16-VN shakli",
+        "mehnatga layoqatsizlik varaqasi shakli",
+        "dastlabki tibbiy ko'rik xulosasi shakli"
+      ],
+      "x": "«Korxona tibbiy-sanitariya qismida ishchilar uchun ambulator karta (025/U shakli) yuritiladi»"
+    }
+  ],
+  "145": [
+    {
+      "q": "Sanitariya maorifi nimaga qaratilgan?",
+      "c": "aholida sanitariya-gigiyena ko'nikmalarini shakllantirishga",
+      "w": [
+        "aholini davolash va dispanser hisobiga olishga",
+        "yuqumli kasalliklar o'chog'ini epidemiologik tekshirishga",
+        "tibbiy ko'rik natijalarini statistik tahlil qilishga"
+      ],
+      "x": "«Sanitariya maorifi aholida sanitariya-gigiyena ko'nikmalarini shakllantirishga qaratilgan bo'lib, sog'liqni saqlashning bir bo'limi, shifokorlarning muhim ish uslubi, tibbiyot fani va targ'ibot ishining bir sohasi hisoblanadi»"
+    },
+    {
+      "q": "Sanitariya maorifining yetakchi tamoyili nima?",
+      "c": "uning davlat ahamiyatiga egaligi",
+      "w": [
+        "uning ilmiy asoslanishi",
+        "uning ommaviy tus olishi",
+        "uning profilaktik yo'nalishi"
+      ],
+      "x": "«Sanitariya maorifining yetakchi tamoyili uning davlat ahamiyatiga egaligidir»"
+    },
+    {
+      "q": "Sanitariya maorifining ilmiyligi nimada ifodalanadi?",
+      "c": "barcha qoidalarning hozirgi zamon talabiga ko'ra ilmiy asoslanishida",
+      "w": [
+        "shaxsiy suhbatlarning ommaviy targ'ibotdan ustun turishida",
+        "davlat organlari va sog'liqni saqlash muassasalarining hamkorligida",
+        "aholining o'zini muhofaza qilish tuyg'usini oshirishda"
+      ],
+      "x": "«Sanitariya maorifining ilmiyligi uning barcha qoidalari hozirgi zamon talabiga ko'ra ilmiy asoslanishida ifodalanadi»"
+    },
+    {
+      "q": "Sanitariya maorifining asosiy vazifasi nima?",
+      "c": "aholiga sanitariya bilimlarini singdirish va kasalliklarning oldini olishga o'rgatish",
+      "w": [
+        "bemorlar va dispanser hisobida turuvchi kishilar o'rtasida guruhli sanitariya-oqartuv ishlarini olib borish",
+        "tibbiyot xodimlarini tayyorlash uchun metodik va ko'rgazmali materiallarni tanlash va saqlash",
+        "yuqumli kasalliklar profilaktikasi bo'yicha aholining sanitariya madaniyatini oshirish"
+      ],
+      "x": "«Asosiy vazifa aholiga sanitariya bilimlarini singdirish, sog'liqni saqlash choralarini ko'rishga va kasalliklarning oldini olishga o'rgatish, aholining o'zini muhofaza qilish tuyg'usini oshirish, tibbiy yordamga o'z vaqtida murojaat qilishga o'rgatishdan iborat»"
+    },
+    {
+      "q": "Sanitariya maorifi uylarining vazifasi nima?",
+      "c": "mahalliy sog'liqni saqlash tizimida sanitariya maorifiga ma'muriy va maxsus tashkiliy-uslubiy rahbarlik qilish",
+      "w": [
+        "plakatlar, metodik materiallar, diapozitivlar ishlab chiqish va ma'ruzalar, konferensiyalar, seminarlar tashkil etish",
+        "shahar poliklinikalari qoshidagi profilaktika bo'limlarida kabinetlar tashkil etish va jihozlash",
+        "dam olish joylarida qiziqarli ko'rgazmalar, viktorinalar va ommaviy tomosha tadbirlarini tashkil etish"
+      ],
+      "x": "«Ularning vazifasi mahalliy sog'liqni saqlash tizimida sanitariya maorifiga ma'muriy va maxsus tashkiliy-uslubiy rahbarlik qilish, aholi o'rtasida bevosita sanitariya-oqartuv ishlarini olib borish va xizmat ko'rsatiladigan hududda barcha sanitariya-oqartuv ishlarini rejalashtirishdan iborat»"
+    },
+    {
+      "q": "Suhbatlar odatda qancha davom etadi?",
+      "c": "20 daqiqagacha",
+      "w": [
+        "25 daqiqagacha",
+        "30 daqiqagacha",
+        "4 daqiqagacha"
+      ],
+      "x": "«Suhbatlar rejali yoki rejadan tashqari bo'ladi va odatda 20 daqiqagacha davom etadi.»"
+    },
+    {
+      "q": "Guruhli suhbatlar nechta kishigacha o'tkaziladi?",
+      "c": "25–30 kishigacha",
+      "w": [
+        "20 kishigacha",
+        "4 kishigacha",
+        "10 kishigacha"
+      ],
+      "x": "«Guruhli suhbatlar 25–30 kishigacha, auditoriya bilimi bir xil va tinglovchilar faol bo'lganda o'tkaziladi»"
+    },
+    {
+      "q": "Ma'ruzaga tayyorlanishda konspekt nima?",
+      "c": "lektor uchun raqamlar, misollar va ko'rgazmali qurollarga izohlar yozilgan reja",
+      "w": [
+        "reja — bayon tartibidagi keng savollar ro'yxati",
+        "tezislar — asosiy fikrlarning qisqacha bayoni va ma'ruza rejasi",
+        "ma'ruzaning kirish, asosiy qism va xulosadan iborat tuzilishi"
+      ],
+      "x": "«konspekt — lektor uchun raqamlar, misollar va ko'rgazmali qurollarga izohlar yozilgan reja»"
+    },
+    {
+      "q": "Tashviqot plakati qanday bo'ladi?",
+      "c": "ochiq rangli bo'lib, salomatlikka oid muhim masalani qisqa ifodalaydi",
+      "w": [
+        "targ'ibot plakati bo'lib, oqilona va mulohazali munosabatni talab etadi",
+        "statsionar yoki ko'chma ko'rgazma ko'rinishida bo'lib, sanitariya maorifi uylarida o'tkaziladi",
+        "bitta muhim mavzuni yoritadigan, gazeta matnidan ancha qisqa sanitariya bulleteni"
+      ],
+      "x": "«tashviqot plakati ochiq rangli bo'lib, salomatlikka oid muhim masalani qisqa ifodalaydi»"
+    },
+    {
+      "q": "Vrach epidemiolog yordamchisining asosiy vazifalaridan biri qaysi?",
+      "c": "yuqumli kasalliklar o'chog'ida surishtiruv olib borish va chora-tadbirlar bajarilishini nazorat qilish",
+      "w": [
+        "laboratoriya ish rejasi bo'yicha fizik omillarni o'lchashda sanitariya vrachiga yordam berish",
+        "korxona va tashkilotlarda o'tkazilgan laboratoriya tahlili natijalarini hujjatlarga joylashtirish",
+        "aholi, tashkilot va korxonalardan kelgan xat, ariza va shikoyatlarni ro'yxatga olish"
+      ],
+      "x": "«yuqumli kasalliklar o'chog'ida surishtiruv olib borish va chora-tadbirlar bajarilishini nazorat qilish»"
+    }
+  ]
+}

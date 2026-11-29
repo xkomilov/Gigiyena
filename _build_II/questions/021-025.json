@@ -1,0 +1,512 @@
+{
+ "021": [
+  {
+   "q": "Biologik rivojlanish (biologik yosh) bolaning nimasini ko'rsatadi?",
+   "c": "organizm yetukligi darajasini",
+   "w": [
+    "kalendar (pasport) yoshini",
+    "jismoniy rivojlanish standartini",
+    "shaxsiy kartasiga yozilgan natijani"
+   ],
+   "x": "«Biologik rivojlanish (biologik yosh) bolaning organizm yetukligi darajasini ko'rsatadi va kalendar (pasport) yoshidan farq qilishi mumkin.»"
+  },
+  {
+   "q": "Kompleks baholashda biologik ko'rsatkichlar sifatida qaysilar olinadi?",
+   "c": "bo'y uzunligi, doimiy tishlar soni va jinsiy rivojlanish",
+   "w": [
+    "qo'l mushaklarining kuchi, o'pkaning tiriklik sig'imi va tana massasi",
+    "ikkilamchi jinsiy belgilar, skelet suyaklanishi va sut tishlari",
+    "spirometriya, dinamometriya va kasallanish darajasi"
+   ],
+   "x": "«Kompleks baholashda biologik ko'rsatkichlar sifatida bo'y uzunligi (yoshga qarab yillik qo'shilish), doimiy tishlar soni va jinsiy rivojlanish olinadi»"
+  },
+  {
+   "q": "15 yoshda va undan keyin qaysi ko'rsatkich muhim hisoblanadi?",
+   "c": "ikkilamchi jinsiy belgilarning paydo bo'lishi",
+   "w": [
+    "tana uzunligining yillik qo'shilishi",
+    "doimiy tishlar soni va tishlarning rivojlanishi",
+    "sut tishlarini doimiy tishlar bilan almashtirish"
+   ],
+   "x": "«15 yoshda va undan keyin muhim ko'rsatkich ikkilamchi jinsiy belgilarning paydo bo'lishi bo'lib, tana uzunligi va tishlarning rivojlanishi o'z informativligini yo'qotadi»"
+  },
+  {
+   "q": "O'g'il bolalarda jinsiy yetilishni qaysi belgi bo'yicha baholash mumkin?",
+   "c": "dastlabki polyutsiyalar (tungi eyakulyatsiya)",
+   "w": [
+    "qo'ltiq ostidagi junlarning o'sganlik darajasi",
+    "urug' kanalchalarining rivojlanishi",
+    "tirsak suyagi epifizida 10-chi yadro hosil bo'lishi"
+   ],
+   "x": "«uni dastlabki polyutsiyalar (tungi eyakulyatsiya) bo'yicha baholash mumkin»"
+  },
+  {
+   "q": "Jinsiy yetilish davrining o'rtacha davomiyligi qancha?",
+   "c": "3 yil",
+   "w": [
+    "2 yil",
+    "5,5 yil",
+    "20 yil"
+   ],
+   "x": "«Jinsiy yetilish davrining o'rtacha davomiyligi 3 yil bo'lib, o'g'il bolalarda 2 yildan 5,5 yilgacha davom etishi mumkin.»"
+  },
+  {
+   "q": "Jinsiy yetilish muddatlariga qaysi omillar ta'sir qiladi?",
+   "c": "ijtimoiy-iqtisodiy sharoitlar, geografik muhit, irsiyat va psixogen ta'sirlar",
+   "w": [
+    "tishlarning chiqishi va almashinishi muddatlari, skelet suyaklanishi darajasi",
+    "bo'yning yillik qo'shilishi, qo'l mushaklarining kuchi va tiriklik sig'imi",
+    "rentgenografik tekshiruv natijalari va maxsus tibbiy ko'rsatmalar"
+   ],
+   "x": "«Jinsiy yetilish muddatlariga ijtimoiy-iqtisodiy sharoitlar, geografik muhit, irsiyat va psixogen ta'sirlar ham ta'sir qiladi»"
+  },
+  {
+   "q": "O'g'il bolalar jinsiy rivojlanish formulasida P0 belgisi nimani bildiradi?",
+   "c": "qov sohasida tuklar hali chiqmaganini",
+   "w": [
+    "qo'ltiq ostida 1-darajali o'sish borligini",
+    "qov sohasida junlar to'liq o'sganini",
+    "qo'ltiq ostida tuklar hali chiqmaganini"
+   ],
+   "x": "«qov sohasida tuklar hali chiqmagan (P0), qo'ltiq ostida esa 1-darajali, ya'ni bittayarimta o'sish bor (Ax1)»"
+  },
+  {
+   "q": "Skelet suyaklanish darajasi qaysi tekshiruv usuli bilan aniqlanadi?",
+   "c": "rentgenografik tekshiruv",
+   "w": [
+    "qo'l dinamometri",
+    "dinamometriya va spirometriya",
+    "yoppasiga ko'rik"
+   ],
+   "x": "«Suyaklanish darajasi rentgenografik tekshiruv bilan aniqlanadi»"
+  },
+  {
+   "q": "Akseleratsiya nima?",
+   "c": "o'sish jarayonining tezlashishi",
+   "w": [
+    "umurtqa pog'onasining 20 yoshgacha o'sishi",
+    "kalendar yoshidan orqada qolish",
+    "sut tishlarini doimiy tishlar bilan almashtirish"
+   ],
+   "x": "«Akseleratsiya o'sish jarayonining tezlashishidir.»"
+  },
+  {
+   "q": "Rivojlanish muddatidan orqada qolish o'quvchilar uchun nima hisoblanadi?",
+   "c": "muhim xavf omili",
+   "w": [
+    "muhim informativ ko'rsatkich",
+    "jinsiy rivojlanish formulasi",
+    "akseleratsiya belgisi"
+   ],
+   "x": "«rivojlanish muddatidan orqada qolish o'quvchilar uchun muhim xavf omili hisoblanadi»"
+  }
+ ],
+ "022": [
+  {
+   "q": "Qiz organizmining jinsiy yetilishidagi eng aniq belgi qaysi?",
+   "c": "birinchi hayz (menarxe)",
+   "w": [
+    "ko'krak bezining rivojlanishi",
+    "qov va qo'ltiq osti junlarining o'sishi",
+    "oyoqning tanadan uzun bo'lishi"
+   ],
+   "x": "«Qiz organizmining jinsiy yetilishidagi eng aniq belgi — birinchi hayz (menarxe)»"
+  },
+  {
+   "q": "Dunyoda hayz boshlanishining o'rtacha yoshi qancha?",
+   "c": "13 yosh",
+   "w": [
+    "10 yosh",
+    "16,5 yosh",
+    "15 yosh"
+   ],
+   "x": "«Dunyoda hayz boshlanishining o'rtacha yoshi 13 yosh, ammo u 10 dan 16,5 yoshgacha o'zgarishi mumkin.»"
+  },
+  {
+   "q": "Qizlarda jinsiy yetilish davrining o'rtacha davomiyligi qancha?",
+   "c": "3 yil",
+   "w": [
+    "1,5 yil",
+    "5 yil",
+    "2 yil"
+   ],
+   "x": "«Jinsiy yetilish davrining o'rtacha davomiyligi 3 yil, qizlarda 1,5 yildan 5 yilgacha davom etishi mumkin.»"
+  },
+  {
+   "q": "Hayz boshlanishidan oldin nimaga erishish kerak?",
+   "c": "tana vazni va yog' to'planishining ma'lum darajasiga",
+   "w": [
+    "doimiy tishlar sonining ma'lum darajasiga",
+    "tana uzunligining yillik qo'shilishiga",
+    "qov va qo'ltiq osti junlarining 2-darajali rivojlanishiga"
+   ],
+   "x": "«Hayz boshlanishidan oldin tana vazni va yog' to'planishining ma'lum darajasiga erishish kerak»"
+  },
+  {
+   "q": "1950-yillarda birinchi hayz XX asrning birinchi o'n yilligiga nisbatan necha yil oldin kuzatilgan?",
+   "c": "2 yil oldin",
+   "w": [
+    "3 yil oldin",
+    "1,5 yil oldin",
+    "5 yil oldin"
+   ],
+   "x": "«Menarxe avloddan avlodga tobora erta muddatlarga siljib borgan: 1950-yillarda birinchi hayz qizlarda XX asrning birinchi o'n yilligiga nisbatan 2 yil oldin kuzatilgan»"
+  },
+  {
+   "q": "Qiz bolalarning jinsiy rivojlanish formulasiga junlarning o'sganlik darajasiga qo'shimcha nimalar qo'shiladi?",
+   "c": "ko'krak bezining rivojlanganligi hamda hayz boshlanish vaqti",
+   "w": [
+    "tishlarning chiqishi va almashinishi muddatlari hamda soni",
+    "o'pkaning tiriklik sig'imi va qo'l mushaklarining kuchi",
+    "umurtqa pog'onasining o'sish yoshi va davomiyligi"
+   ],
+   "x": "«Qiz bolalarning jinsiy rivojlanishini ifodalashda qov va qo'ltiq osti junlarining o'sganlik darajasiga ko'krak bezining rivojlanganligi hamda hayz (menstruatsiya) boshlanish vaqti qo'shiladi»"
+  },
+  {
+   "q": "Qizlarda oyoq tanadan uzun bo'lishi necha yoshdan boshlanadi?",
+   "c": "13 yoshdan",
+   "w": [
+    "15 yoshdan",
+    "22 yoshdan",
+    "11 yoshdan"
+   ],
+   "x": "«oyoq tanadan uzun bo'lishi qizlarda 13 yoshdan boshlanadi, o'g'il bolalarda esa 15 yoshdan»"
+  },
+  {
+   "q": "Qizlarda umurtqa pog'onasining o'sishi necha yoshgacha davom etadi?",
+   "c": "22 yoshgacha",
+   "w": [
+    "20 yoshgacha",
+    "15 yoshgacha",
+    "16,5 yoshgacha"
+   ],
+   "x": "«umurtqa pog'onasining o'sishi qizlarda 22 yoshgacha davom etadi»"
+  },
+  {
+   "q": "Jinsiy yetilish davri bolalarda yana qanday ataladi?",
+   "c": "o'smirlik (balog'at) davri",
+   "w": [
+    "pubertat oldi sakrashi",
+    "akseleratsiya davri",
+    "bo'yga cho'zilishning dastlabki davri"
+   ],
+   "x": "«Jinsiy yetilish davri bolalarda o'smirlik (balog'at) davri deb ham ataladi»"
+  },
+  {
+   "q": "6–7 yoshda bo'yning o'sishi yiliga necha sm gacha ortadi?",
+   "c": "yiliga 8–10 sm gacha",
+   "w": [
+    "yiliga 4–6 sm gacha",
+    "yiliga 0,5–1 sm gacha",
+    "yiliga 1,5 sm gacha"
+   ],
+   "x": "«6–7 yoshda bo'yning o'sishi yiliga 8–10 sm gacha ortadi (bo'yga cho'zilishning dastlabki davri)»"
+  }
+ ],
+ "023": [
+  {
+   "q": "Flyuorozning patogenezida yetakchi omil qaysi almashinuvning buzilishi bilan ifodalanadi?",
+   "c": "kalsiy (mineral) almashinuvining buzilishi",
+   "w": [
+    "yod almashinuvining buzilishi",
+    "strontsiy almashinuvining buzilishi",
+    "nitrat almashinuvining buzilishi"
+   ],
+   "x": "«ya'ni kalsiy (mineral) almashinuvining buzilishi flyuorozda suyak va tish to'qimalari zararlanishining yetakchi omili hisoblanadi»"
+  },
+  {
+   "q": "Flyuoroz qanday kasallik?",
+   "c": "ortiqcha ftor tushishi natijasida rivojlanadigan endemik kasallik",
+   "w": [
+    "yod yetishmasa rivojlanadigan endemik buqoq",
+    "strontsiy ko'p bo'lganda rivojlanadigan suyak kasalligi",
+    "nitratlar 10 mg/l dan oshganda rivojlanadigan kasallik"
+   ],
+   "x": "«Flyuoroz — suv va oziq-ovqat orqali organizmga ortiqcha ftor tushishi natijasida rivojlanadigan endemik kasallik bo'lib, tish emali va suyak to'qimasining zararlanishi bilan xarakterlanadi.»"
+  },
+  {
+   "q": "Suvda ftor yetishmasa qaysi kasallik paydo bo'ladi?",
+   "c": "tish kariyesi",
+   "w": [
+    "endemik buqoq",
+    "flyuoroz kasalligi",
+    "nitrat methemoglobinemiya"
+   ],
+   "x": "«yetishmasa kariyes paydo bo'ladi, ko'p bo'lsa flyuoroz rivojlanadi»"
+  },
+  {
+   "q": "1 litr suvda ftor qancha bo'lganda tish emalida va suyaklarda o'zgarishlar (flyuoroz) paydo bo'ladi?",
+   "c": "1 litr suvda 2–8 mg ftor",
+   "w": [
+    "1 litr suvda 0,7 mg ftor",
+    "1 litr suvda 0,5 mg ftor",
+    "1 litr suvda 1,5 mg ftor"
+   ],
+   "x": "«Bir litr suv tarkibidagi ftor miqdori 2–8 mg ga yetganda odam va hayvonlarning tish emalida turli o'zgarishlar, suyaklarda ham o'zgarishlar paydo bo'ladi — bu flyuoroz deb ataladi.»"
+  },
+  {
+   "q": "Flyuoroz suv tarkibida ftor qanday miqdordan ortiq bo'lgan hududlarda uchraydi?",
+   "c": "ftor 1,5 mg/l dan ortiq",
+   "w": [
+    "ftor 0,5 mg/l dan kam",
+    "ftor 0,7 mg/l dan kam",
+    "ftor 1 mg/l dan kam"
+   ],
+   "x": "«flyuoroz suv tarkibida ftor 1,5 mg/l dan ortiq bo'lgan hududlarda uchraydi»"
+  },
+  {
+   "q": "Janubiy rayonlar aholisi uchun suvda ftorning ruxsat etilgan miqdori qancha?",
+   "c": "ruxsat etilgan miqdori 0,7 mg/l",
+   "w": [
+    "ruxsat etilgan miqdori 1,5 mg/l",
+    "ruxsat etilgan miqdori 0,9 mg/l",
+    "ruxsat etilgan miqdori 1 mg/l"
+   ],
+   "x": "«Davlat standartida ftorning 1 litr suvdagi ruxsat etilgan miqdori iqlim mintaqalari bo'yicha 0,7–1,5 mg qabul qilingan: shimoliy rayonlar aholisi uchun 1,5 mg, janubiy rayonlar uchun 0,7 mg/l.»"
+  },
+  {
+   "q": "Suvdagi ortiqcha ftorni kamaytirish uchun nimadan foydalaniladi?",
+   "c": "faollashtirilgan alyuminiy oksididan",
+   "w": [
+    "natriy ftorid birikmalaridan",
+    "kremniy ftorid birikmalaridan",
+    "nitrit va nitrat tuzlaridan"
+   ],
+   "x": "«Suvda ftor ortiqcha bo'lsa, uni kamaytirish uchun faollashtirilgan alyuminiy oksididan foydalaniladi»"
+  },
+  {
+   "q": "Kariyes kasalligining oldini olish maqsadida suvga nima qo'llanadi?",
+   "c": "suvni sun'iy ftorlash",
+   "w": [
+    "faollashtirilgan alyuminiy oksidi",
+    "ko'p ftor tutgan suvlarni aralashtirish",
+    "suv manbaini boshqasiga almashtirish"
+   ],
+   "x": "«Kariyes kasalligining oldini olish maqsadida suvni sun'iy ftorlash qo'llanadi»"
+  },
+  {
+   "q": "Suvni sun'iy ftorlashda sovuq iqlimda ftorning suvdagi miqdori qancha qilib tenglashtiriladi?",
+   "c": "suvdagi miqdori 1 mg/l",
+   "w": [
+    "suvdagi miqdori 0,9 mg/l",
+    "suvdagi miqdori 0,7–0,8 mg/l",
+    "suvdagi miqdori 1,5 mg/l"
+   ],
+   "x": "«ftorning suvdagi miqdori sovuq iqlimda 1 mg/l, iliq iqlimda 0,9 mg/l, issiq iqlimda 0,7–0,8 mg/l ga tenglashtiriladi»"
+  },
+  {
+   "q": "Poltava viloyatida aholini boshqa suv manbai bilan ta'minlash natijasida nima bo'lgan?",
+   "c": "kasallik kamaygan",
+   "w": [
+    "aholining 48 foizida flyuoroz topilgan",
+    "odam ishga yaroqsiz bo'lib qolgan",
+    "tish emali va suyaklar o'zgargan"
+   ],
+   "x": "«aholini boshqa suv manbai bilan ta'minlash natijasida kasallik kamaygan»"
+  }
+ ],
+ "024": [
+  {
+   "q": "Yosh davri deganda nima tushuniladi?",
+   "c": "o'sish va rivojlanish jarayonlari bir xil bo'lgan vaqt oralig'i",
+   "w": [
+    "bolaning yasliga, bog'chaga va maktabga qabul qilinish yoshi chegarasi",
+    "organizm a'zo va tizimlarining bir vaqtda o'smasligi",
+    "turli yoshdagi bolalarni birlashtirish zarurati"
+   ],
+   "x": "«Yosh davri deganda o'sish va rivojlanish jarayonlari hamda organizmning fiziologik xususiyatlari bir xil, qo'zg'atuvchilarga reaksiyalar ko'p-kam bir xil bo'lgan vaqt oralig'i tushuniladi.»"
+  },
+  {
+   "q": "1965 yilda taklif etilgan yosh davrlashtirish sxemasiga ko'ra ontogenezda nechta davr ajratilgan?",
+   "c": "7 davr",
+   "w": [
+    "5 davr",
+    "6 davr",
+    "4 davr"
+   ],
+   "x": "«unga ko'ra ontogenezda 7 davr ajratilgan»"
+  },
+  {
+   "q": "Yangi tug'ilganlik davri qancha davom etadi?",
+   "c": "1–10 kun",
+   "w": [
+    "10 kundan 1 yoshgacha",
+    "1–3 yosh",
+    "4–7 yosh"
+   ],
+   "x": "«yangi tug'ilganlik davri (1–10 kun)»"
+  },
+  {
+   "q": "Biologik davrlashtirishda ko'krak yoshi qaysi muddatni qamrab oladi?",
+   "c": "10 kundan 1 yoshgacha",
+   "w": [
+    "1–3 yosh",
+    "4–7 yosh",
+    "3 yoshdan 7 yoshgacha"
+   ],
+   "x": "«ko'krak yoshi (10 kundan 1 yoshgacha)»"
+  },
+  {
+   "q": "O'smirlik davri qachondan boshlanadi?",
+   "c": "jinsiy yetilishning boshlanishidan",
+   "w": [
+    "bog'chaga qatnash boshlanishidan",
+    "sut tishlari doimiy tishlar bilan almashinishidan",
+    "limfatik to'qima o'sishidan"
+   ],
+   "x": "«O'smirlik davri jinsiy yetilishning boshlanishidan organizm samarali reproduktiv funksiyaga qobiliyat kasb etgan paytgacha bo'lgan vaqtni qamrab oladi»"
+  },
+  {
+   "q": "O'smirlik davri yana qanday ataladi?",
+   "c": "o'tish (pubertat) davri",
+   "w": [
+    "ko'krak yoshi davri",
+    "maktabgacha davr",
+    "ilk bolalik davri"
+   ],
+   "x": "«o'tish (pubertat) davri deb ham ataladi»"
+  },
+  {
+   "q": "Qizlar o'spirinlik va o'smirlik davrlariga o'g'il bolalardan qancha ertaroq kiradi?",
+   "c": "bir yil ertaroq",
+   "w": [
+    "2 yil ertaroq",
+    "3 yil ertaroq",
+    "5 yil ertaroq"
+   ],
+   "x": "«Qizlar o'spirinlik va o'smirlik davrlariga o'g'il bolalardan bir yil ertaroq kiradi va ularni ertaroq tugatadi»"
+  },
+  {
+   "q": "Jismoniy rivojlanish sur'ati eng yuqori bo'ladigan davr hayotning qaysi muddatiga to'g'ri keladi?",
+   "c": "hayotning 2–4-oylariga",
+   "w": [
+    "hayotning 10–12 yoshiga",
+    "hayotning 6–7 yoshiga",
+    "hayotning 1–3 yoshiga"
+   ],
+   "x": "«Jismoniy rivojlanish sur'ati eng yuqori bo'ladigan davr hayotning 2–4-oylariga to'g'ri keladi»"
+  },
+  {
+   "q": "Ko'krak yoshidagi bola onadan platsenta orqali olingan passiv immunitetni qachon yo'qotadi?",
+   "c": "2–3 oydan keyin",
+   "w": [
+    "2–4 oydan keyin",
+    "10 kundan keyin",
+    "1 yoshdan keyin"
+   ],
+   "x": "«Ko'krak yoshidagi bola 2–3 oydan keyin onadan platsenta orqali olingan passiv immunitetni yo'qotadi»"
+  },
+  {
+   "q": "Geteroxroniya nimani bildiradi?",
+   "c": "a'zo va tizimlar bir vaqtda o'smaydi va rivojlanmaydi",
+   "w": [
+    "bola organizmi yaxlit butun sifatida qaraladi",
+    "asab tizimi orqali tashqi muhit bilan aloqa amalga oshadi",
+    "limfatik to'qima dastlabki yillarda rivojlanmaydi"
+   ],
+   "x": "«Organizmning a'zo va tizimlari bir vaqtda o'smaydi va rivojlanmaydi (geteroxroniya)»"
+  }
+ ],
+ "025": [
+  {
+   "q": "Oqilona ovqatlanish deb qanday ovqatlanishga aytiladi?",
+   "c": "faol yashash davrini uzaytiradigan ovqatlanish",
+   "w": [
+    "kunlik ratsionga sabzavot va mevalar qo'shilgan ovqatlanish",
+    "mahsulotlari milliy urf-odatlarga mos tanlangan ovqatlanish",
+    "taomlari kun davomida to'g'ri taqsimlangan ovqatlanish"
+   ],
+   "x": "«Oqilona ovqatlanish deb organizmning fiziologik ehtiyojini ta'minlabgina qolmay, yuqori mehnat faoliyatini va tashqi ta'sirlarga qarshilikni oshiradigan, faol yashash davrini uzaytiradigan ovqatlanishga aytiladi.»"
+  },
+  {
+   "q": "Oqilona ovqatlanishda oqsil, yog' va karbonsuvlar nisbati o'rtacha qanday bo'lishi kerak?",
+   "c": "o'rtacha nisbat 1 : 1,2 : 4,6",
+   "w": [
+    "o'rtacha nisbat 1 : 1,5 : 4",
+    "o'rtacha nisbat 1 : 1 : 4",
+    "o'rtacha nisbat 1 : 2 : 5"
+   ],
+   "x": "«oqsil, yog' va karbonsuvlar nisbati o'rtacha 1 : 1,2 : 4,6»"
+  },
+  {
+   "q": "Sovuq faslda nonushtaga kunlik energiyaning necha foizi to'g'ri keladi?",
+   "c": "30–35 foizi",
+   "w": [
+    "35–45 foizi",
+    "25–30 foizi",
+    "15 foizi"
+   ],
+   "x": "«Sovuq faslda nonushtaga kunlik energiyaning 30–35 foizi, tushlikka 35–45 foizi, kechki ovqatga 25–30 foizi to'g'ri keladi»"
+  },
+  {
+   "q": "Ovqat uyquga yotishdan necha soat oldin iste'mol qilinishi lozim?",
+   "c": "2 soat oldin",
+   "w": [
+    "1 soat oldin",
+    "3 soat oldin",
+    "10 soat oldin"
+   ],
+   "x": "«ovqat uyquga yotishdan 2 soat oldin iste'mol qilinishi lozim»"
+  },
+  {
+   "q": "9–10,5 soat tarbiyalanadigan bolalar uchun kamida necha mahal ovqat tashkil etiladi?",
+   "c": "kamida to'rt mahal ovqat",
+   "w": [
+    "kamida 2 mahal ovqat",
+    "kamida 3 mahal ovqat",
+    "kamida 6 mahal ovqat"
+   ],
+   "x": "«9–10,5 soat tarbiyalanadigan bolalar uchun kamida to'rt mahal ovqat tashkil etiladi»"
+  },
+  {
+   "q": "Oqsilga boy go'sht, baliq, tuxum kabi taomlar kunning qaysi qismida beriladi?",
+   "c": "kunning birinchi yarmida (nonushta va tushlikda)",
+   "w": [
+    "kunning ikkinchi yarmida (kechki ovqatda)",
+    "ikkinchi tushlik va kechki tamaddida",
+    "kechki ovqat va ikkinchi nonushtada"
+   ],
+   "x": "«Oqsilga boy go'sht, baliq, tuxum kabi taomlar kunning birinchi yarmida (nonushta va tushlikda) beriladi»"
+  },
+  {
+   "q": "Taomlarning texnologik kartalari nimaga imkon beradi?",
+   "c": "kimyoviy tarkibni hisoblash va taomni almashtirish",
+   "w": [
+    "ishchi xodimlar uchun alohida taomnoma tuzish",
+    "davomat jurnalidagi bolalar ro'yxatini tuzish",
+    "ko'katlarni sirka kislotasida yuvish"
+   ],
+   "x": "«bu kimyoviy tarkibni hisoblash, taomni teng boshqasi bilan almashtirish va ovqatlanish sifatini kundalik nazorat qilish imkonini beradi»"
+  },
+  {
+   "q": "Qaysi taomlar +60...+65 °C da tarqatiladi?",
+   "c": "issiq taomlar",
+   "w": [
+    "sut mahsulotlari",
+    "salat va ichimliklar",
+    "kompot va kisel"
+   ],
+   "x": "«Issiq taomlar +60...+65 °C da tarqatiladi»"
+  },
+  {
+   "q": "Ko'katlar sirka kislotasining necha foizli eritmasida tutiladi?",
+   "c": "3 foizli sirka kislotasi",
+   "w": [
+    "10 foizli sirka kislotasi",
+    "15 foizli sirka kislotasi",
+    "25 foizli sirka kislotasi"
+   ],
+   "x": "«3 foizli sirka kislotasi yoki 10 foizli osh tuzi eritmasida 10 daqiqa tutiladi»"
+  },
+  {
+   "q": "Sutka davomida muassasada bo'ladigan bolalar uchun tushlikka kunlik kaloriyaning necha foizi to'g'ri keladi?",
+   "c": "35 foiz",
+   "w": [
+    "25 foiz",
+    "15 foiz",
+    "45 foiz"
+   ],
+   "x": "«sutka davomida bo'ladigan bolalar uchun nonushta 25 foiz, tushlik 35 foiz, tushlikdan keyingi ovqat 15 foiz, kechki ovqat 25 foiz»"
+  }
+ ]
+}
