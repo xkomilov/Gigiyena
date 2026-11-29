@@ -1,0 +1,308 @@
+{
+ "157": [
+  {
+   "q": "Moslashish jarayoniga ta'sir etuvchi omillar nechta guruhga bo'linadi?",
+   "c": "Bolaning ichki omillari, oila va ijtimoiy omillar, muassasa sharoitlari",
+   "w": [
+    "Bolaning ichki omillari, kasallanish tarixi, kun tartibi",
+    "Oila omillari, muassasa sharoitlari, uyqu va ovqatlanish",
+    "Jismoniy rivojlanish, salomatlik guruhi, sayr sharoitlari"
+   ],
+   "x": "«omillarni uch guruhga ajratish mumkin: bolaning ichki omillari, oila va ijtimoiy omillar, muassasa sharoitlari»"
+  },
+  {
+   "q": "Yangi sharoitga qaysi bolalar ayniqsa qiynalib moslashadi?",
+   "c": "Xolerik bolalar",
+   "w": [
+    "Kuchli, muvozanatli bolalar",
+    "Sog'lom bolalar",
+    "Katta yoshdagi bolalar"
+   ],
+   "x": "«xolerik bolalar yangi sharoitga ayniqsa qiynalib moslashadi»"
+  },
+  {
+   "q": "Funksional og'ishlar eng ko'p qaysi yoshda paydo bo'ladi?",
+   "c": "1–3 yoshda",
+   "w": [
+    "4–7 yoshda",
+    "8–12 yoshda",
+    "13–16 yoshda"
+   ],
+   "x": "«1–3 yoshda funksional og'ishlar eng ko'p paydo bo'ladi»"
+  },
+  {
+   "q": "MTM guruhlarida bolalar soni 3 yoshdan keyin nechtadan ortiq emas?",
+   "c": "25 tadan",
+   "w": [
+    "20 tadan",
+    "30 tadan",
+    "15 tadan"
+   ],
+   "x": "«3 yoshgacha 20 tadan, 3 yoshdan keyin 25 tadan ortiq emas»"
+  },
+  {
+   "q": "Qishloq joylarda MTM guruhida bolalar soni nechtagacha bo'lishi mumkin?",
+   "c": "30 tagacha",
+   "w": [
+    "20 tagacha",
+    "25 tagacha",
+    "15 tagacha"
+   ],
+   "x": "«qishloq joylarda 30 tagacha»"
+  },
+  {
+   "q": "Qisqa muddatli guruhlar kuniga necha soat ishlaydi?",
+   "c": "3–4 soat",
+   "w": [
+    "9 soat",
+    "10,5 soat",
+    "12 soat"
+   ],
+   "x": "«Qisqa muddatli guruhlar (kuniga 3–4 soat)»"
+  },
+  {
+   "q": "Yosh bolalarda chiniqtirish samarasi qancha saqlanadi?",
+   "c": "3–10 kun",
+   "w": [
+    "1–2 kun",
+    "30 kun",
+    "60 kun"
+   ],
+   "x": "«yosh bolalarda chiniqtirish samarasi 3–10 kun saqlanadi»"
+  },
+  {
+   "q": "Muassasaga kirishdan oldingi sog'liq baholash nechta bosqichda amalga oshiriladi?",
+   "c": "Uch bosqichda",
+   "w": [
+    "Shifokorgacha bosqichda",
+    "Chuqurlashtirilgan bosqichda",
+    "Skrining bosqichda"
+   ],
+   "x": "«bu tekshiruv uch bosqichda amalga oshiriladi»"
+  },
+  {
+   "q": "Birinchi, shifokorgacha bosqichni kim o'tkazadi?",
+   "c": "Hamshira",
+   "w": [
+    "Pediatr",
+    "Logoped",
+    "Nevrolog"
+   ],
+   "x": "«Birinchi, shifokorgacha bo'lgan bosqich skrining-testlash dasturi asosida hamshira tomonidan o'tkaziladi»"
+  },
+  {
+   "q": "Inklyuziv guruhlarda imkoniyati cheklangan bolalar nechtadan ko'p emas?",
+   "c": "3 tadan",
+   "w": [
+    "20 tadan",
+    "25 tadan",
+    "10 tadan"
+   ],
+   "x": "«imkoniyati cheklangan bolalar 3 tadan ko'p emas»"
+  }
+ ],
+ "158": [
+  {
+   "q": "Uzluksiz tibbiy kuzatuv tizimida yetakchi, muvofiqlashtiruvchi rol kimga tegishli?",
+   "c": "Uchastka pediatriga",
+   "w": [
+    "Maktab tarbiyachisiga",
+    "Poliklinika logopedlariga",
+    "Poliklinika hamshirasiga"
+   ],
+   "x": "«Uzluksiz tibbiy kuzatuv tizimida yetakchi, muvofiqlashtiruvchi rol uchastka pediatriga tegishli»"
+  },
+  {
+   "q": "Ta'lim muassasalarida tibbiy ta'minotning maqsadi nima?",
+   "c": "Jismoniy va ruhiy salomatlikni saqlash va mustahkamlash",
+   "w": [
+    "O'quv yuklamasini oshirish va ish qobiliyatini pasaytirish",
+    "Harakat faolligini cheklash va noratsional ovqatlanish",
+    "Kasalliklarning xavf omillarini oshirish va ko'paytirish"
+   ],
+   "x": "«Ta'lim muassasalarida tibbiy ta'minotning maqsadi — jismoniy va ruhiy salomatlikni saqlash va mustahkamlash»"
+  },
+  {
+   "q": "Kompleks profilaktik ko'riklar birinchi marta qaysi yoshda o'tkaziladi?",
+   "c": "3 yoshda yoki MTMga kirishda",
+   "w": [
+    "Maktabga kirishdan bir yil oldin, 5–6 yoshda",
+    "1-sinf oxirida, 7–8 yoshda",
+    "3-sinf oxirida, 9–10 yoshda"
+   ],
+   "x": "«Bolalar uchun kompleks profilaktik tibbiy ko'riklar muayyan yosh muddatlarida o'tkaziladi: 3 yoshda (yoki MTMga kirishda)»"
+  },
+  {
+   "q": "Maktabga kirishdan bir yil oldingi ko'rik qaysi yoshda?",
+   "c": "Ko'rik 5–6 yoshda o'tkaziladi",
+   "w": [
+    "Ko'rik 3 yoshda o'tkaziladi",
+    "Ko'rik 6–7 yoshda o'tkaziladi",
+    "Ko'rik 7–8 yoshda o'tkaziladi"
+   ],
+   "x": "«ko'riklar muayyan yosh muddatlarida o'tkaziladi: 3 yoshda (yoki MTMga kirishda); maktabga kirishdan bir yil oldin (5–6 yosh)»"
+  },
+  {
+   "q": "3-sinf oxiridagi ko'rik qaysi davrga to'g'ri keladi?",
+   "c": "Prepubertat davr",
+   "w": [
+    "Pubertat davr boshlanishi",
+    "Asosiy maktabni tugatish davri",
+    "Hayz sikli shakllanayotgan davr"
+   ],
+   "x": "«3-sinf oxirida (9–10 yosh, prepubertat davr)»"
+  },
+  {
+   "q": "9-sinfdagi ko'rik qaysi davrda o'tkaziladi?",
+   "c": "Asosiy maktabni tugatish davri",
+   "w": [
+    "Prepubertat davr",
+    "Pubertat davr boshlanishi",
+    "Hayz sikli shakllanayotgan davr"
+   ],
+   "x": "«9-sinfda (15–16 yosh, asosiy maktabni tugatish davri)»"
+  },
+  {
+   "q": "Profilaktik ko'riklarni qaysi paytda o'tkazish maqsadga muvofiq?",
+   "c": "O'quv yilining ikkinchi yarmida",
+   "w": [
+    "O'quv yilining birinchi yarmida",
+    "O'quv yilining boshida",
+    "Chorak oxirida"
+   ],
+   "x": "«Profilaktik ko'riklarni har bir ta'lim muassasasida o'quv yilining ikkinchi yarmida»"
+  },
+  {
+   "q": "Maktabga kirishdan bir yil oldingi ko'rikda shifokorgacha bosqichga qaysi test kiradi?",
+   "c": "Ko'rish o'tkirligi va qo'l siqish kuchi",
+   "w": [
+    "Qad-qomat va plantogramma baholari",
+    "Siydikda oqsil va glyukoza testi",
+    "Siydikdagi oqsil va qad-qomat baholari"
+   ],
+   "x": "«ko'rish o'tkirligi, yoshga mos refraksiya (Malinovskiy testi), eshitish o'tkirligi, qo'l siqish kuchi (dinamometriya) baholari»"
+  },
+  {
+   "q": "Birinchi sinf o'quvchilarining moslashishi ustidan nazorat qachon eng kuchli bo'lishi kerak?",
+   "c": "O'quv yilining boshida",
+   "w": [
+    "O'quv yilining oxirida",
+    "Ikkinchi yarim yillikda",
+    "Birinchi chorak oxirida"
+   ],
+   "x": "«nazorat o'quv yilining boshida eng kuchli bo'lishi kerak»"
+  },
+  {
+   "q": "Uchinchi chorak o'rtasida 1-sinfda nima tashkil etiladi?",
+   "c": "Qo'shimcha haftalik ta'til",
+   "w": [
+    "Qo'shimcha dars va ballik baholash",
+    "Uy vazifasi va kunduzgi uyqu",
+    "Dinamik pauza va uzaytirilgan kun"
+   ],
+   "x": "«uchinchi chorak o'rtasida qo'shimcha haftalik ta'til»"
+  }
+ ],
+ "159": [
+  {
+   "q": "Bolalarning maktabga tayyorligini kim aniqlaydi?",
+   "c": "Bolalar bog'chasi yoki poliklinika shifokori",
+   "w": [
+    "Tarbiyachi va ota-onalar",
+    "Maktab o'qituvchisi va pedagog",
+    "Tibbiy-pedagogik komissiya va logoped"
+   ],
+   "x": "«Tayyorlikni bolalar bog'chasi yoki bolalar poliklinikasi shifokori tibbiy va psixofiziologik mezonlar bo'yicha aniqlaydi»"
+  },
+  {
+   "q": "Tibbiy mezonlarga qaysilar kiradi?",
+   "c": "Biologik rivojlanish, salomatlik, o'tkir kasallanish",
+   "w": [
+    "Kern–Irasek testi, tovush talaffuzi, monometrik test",
+    "Odamchani chizish va nuqtalarni ko'chirish topshiriqlari",
+    "Doira qirqish testi va tovush talaffuzi sifati"
+   ],
+   "x": "«Tibbiy mezonlar — biologik rivojlanish darajasi, ko'rik paytidagi salomatlik holati va o'tgan yildagi o'tkir kasallanish»"
+  },
+  {
+   "q": "Sog'lom bola organizmi qaysi yoshga kelib maktabda o'qishga yetiladi?",
+   "c": "6–7 yoshga kelib",
+   "w": [
+    "4–5 yoshga kelib",
+    "8–9 yoshga kelib",
+    "10 yoshga kelib"
+   ],
+   "x": "«Sog'lom bola organizmi 6–7 yoshga kelib maktabda o'qishga funksional jihatdan yetiladi»"
+  },
+  {
+   "q": "Yozishda daftar bilan ko'z orasidagi masofa qancha bo'lishi kerak?",
+   "c": "Daftar bilan ko'z orasidagi masofa 35–40 sm",
+   "w": [
+    "Daftar bilan ko'z orasidagi masofa 4–5 sm",
+    "Daftar bilan ko'z orasidagi masofa 10 sm",
+    "Daftar bilan ko'z orasidagi masofa 20 sm"
+   ],
+   "x": "«yozishda daftar bilan ko'z orasidagi masofa 35–40 sm bo'lishi kerak»"
+  },
+  {
+   "q": "Barmoqlar qalam uchidan qancha yuqorida bo'lishi kerak?",
+   "c": "Barmoqlar qalam uchidan 4–5 sm yuqorida",
+   "w": [
+    "Barmoqlar qalam uchidan 35–40 sm yuqorida",
+    "Barmoqlar qalam uchidan 10 sm yuqorida",
+    "Barmoqlar qalam uchidan 20 sm yuqorida"
+   ],
+   "x": "«Barmoqlar qalam uchidan 4–5 sm yuqorida bo'lishi»"
+  },
+  {
+   "q": "7 yoshli bolalar orasida maktabga funksional jihatdan yetuk bo'lmaganlar soni qancha?",
+   "c": "7 yoshli bolalarda 0 dan 15,7 foizgacha",
+   "w": [
+    "7 yoshli bolalarda 6,7 dan 51 foizgacha",
+    "7 yoshli bolalarda 4–5 foizgacha",
+    "7 yoshli bolalarda 20 foizgacha"
+   ],
+   "x": "«7 yoshli bolalar orasida 0 dan 15,7 foizgacha»"
+  },
+  {
+   "q": "6 yoshli bolalar orasida funksional yetuk bo'lmaganlar soni qancha?",
+   "c": "6 yoshli bolalarda 6,7 dan 51 foizgacha",
+   "w": [
+    "6 yoshli bolalarda 0 dan 15,7 foizgacha",
+    "6 yoshli bolalarda 4–5 foizgacha",
+    "6 yoshli bolalarda 20 foizgacha"
+   ],
+   "x": "«6 yoshli bolalar orasida 6,7 dan 51 foizgacha»"
+  },
+  {
+   "q": "Birinchi sinfda sentabr–oktabrda kuniga nechta dars o'tkaziladi?",
+   "c": "3 ta 35 daqiqalik dars",
+   "w": [
+    "4 ta 35 daqiqalik dars",
+    "4 ta 45 daqiqalik dars",
+    "3 ta 45 daqiqalik dars"
+   ],
+   "x": "«sentabr–oktabrda 3 ta 35 daqiqalik dars»"
+  },
+  {
+   "q": "Birinchi sinfda yanvar–mayda qanday darslar o'tkaziladi?",
+   "c": "4 ta 45 daqiqalik dars",
+   "w": [
+    "3 ta 35 daqiqalik dars",
+    "4 ta 35 daqiqalik dars",
+    "3 ta 45 daqiqalik dars"
+   ],
+   "x": "«yanvar–mayda 4 ta 45 daqiqalik dars»"
+  },
+  {
+   "q": "Diqqat yetishmasligi va giperaktivlik sindromini aniqlashda nimadan foydalaniladi?",
+   "c": "Ota-onalar va o'qituvchilar anketasidan",
+   "w": [
+    "Ota-onalarni so'rash orqali anamnez yig'ishdan",
+    "Maktabgacha ta'lim muassasasi shifokori xulosasidan",
+    "Tibbiy-pedagogik komissiya xulosasidan"
+   ],
+   "x": "«ota-onalar va o'qituvchilar anketasidan foydalaniladi»"
+  }
+ ]
+}
