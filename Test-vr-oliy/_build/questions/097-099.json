@@ -1,0 +1,308 @@
+{
+ "097": [
+  {
+   "q": "Ichimlik suvida ftor miqdori ko'p bo'lsa, qaysi kasallik rivojlanadi?",
+   "c": "Endemik flyuoroz",
+   "w": [
+    "Endemik bo'qoq",
+    "Metgemoglobinemiya",
+    "Tish kariesi"
+   ],
+   "x": "«endemik flyuoroz rivojlanadi»"
+  },
+  {
+   "q": "Flyuorozning I darajasida tishlarda qanday o'zgarish paydo bo'ladi?",
+   "c": "Sarg'ish-jigarrang dog'lar paydo bo'ladi",
+   "w": [
+    "Ko'pchilikda jigarrang dog'lar aniqlanadi",
+    "Ko'p tishlarda qora dog'lar kuzatiladi",
+    "Emal silliqligini yo'qotib, eroziyalar paydo bo'ladi"
+   ],
+   "x": "«tishlarda sarg'ish-jigarrang dog'lar paydo bo'ladi (I daraja)»"
+  },
+  {
+   "q": "Flyuorozning IV darajasida nima rivojlanadi?",
+   "c": "Bo'g'imlarda harakat cheklanishi, og'riq va skelet deformatsiyasi",
+   "w": [
+    "Emal silliqligini yo'qotib, ko'p tishlarda qora dog'lar",
+    "Tishlarda sarg'ish-jigarrang dog'lar paydo bo'lishi",
+    "Ko'pchilikda jigarrang dog'lar aniqlanishi"
+   ],
+   "x": "«bo'g'imlarda harakat cheklanishi, og'riq va skelet deformatsiyasi rivojlanadi (IV daraja)»"
+  },
+  {
+   "q": "Suvda ftor 0,5 mg/l dan kam bo'lganda qaysi kasallik ko'payadi?",
+   "c": "Tish kariesi",
+   "w": [
+    "Endemik flyuoroz",
+    "Endemik bo'qoq",
+    "Metgemoglobinemiya"
+   ],
+   "x": "«Suvda ftor 0,5 mg/l dan kam bo'lganda aholi orasida, ayniqsa o'quvchilarda kariesning ko'payishi qayd etilgan»"
+  },
+  {
+   "q": "Ichimlik suvida ftorning chegaraviy konsentratsiyasi qancha?",
+   "c": "Ftor chegarasi 0,7 mg/dm³",
+   "w": [
+    "Ftor chegarasi 1,5 mg/dm³",
+    "Ftor chegarasi 0,5 mg/dm³",
+    "Ftor chegarasi 0,3 mg/dm³"
+   ],
+   "x": "«ichimlik suvida ftorning chegaraviy konsentratsiyasi 0,7 mg/dm³»"
+  },
+  {
+   "q": "Organizmga sutkasiga qancha yod tushmasa, endemik bo'qoq paydo bo'ladi?",
+   "c": "120–200 mkg yod",
+   "w": [
+    "10–80 mkg yod",
+    "30–100 mkg yod",
+    "6–15 mkg yod"
+   ],
+   "x": "«sutkasiga 120–200 mkg yod tushmasa»"
+  },
+  {
+   "q": "Endemik bo'qoq kasalligi qanday provinsiyalarda uchraydi?",
+   "c": "Yod kam bo'lgan biogeokimyoviy provinsiyalarda",
+   "w": [
+    "Ftor miqdori yuqori biogeokimyoviy provinsiyalarda",
+    "Nitrat miqdori yuqori biogeokimyoviy provinsiyalarda",
+    "Yod ko'p bo'lgan geokimyoviy provinsiyalarda"
+   ],
+   "x": "«Kasallik yod kam bo'lgan biogeokimyoviy provinsiyalarda uchraydi»"
+  },
+  {
+   "q": "Qaysi yoshdagi bolalarda metgemoglobinemiya kelib chiqadi?",
+   "c": "Ko'krak yoshidagi bolalarda",
+   "w": [
+    "Kattalarda va o'smirlarda",
+    "O'smirlar va kattalarda",
+    "Eritrotsitlari yetarli bolalarda"
+   ],
+   "x": "«oshganda ko'krak yoshidagi bolalarda metgemoglobinemiya kelib chiqadi»"
+  },
+  {
+   "q": "Ichak mikroflorasi nitratni nimaga aylantiradi?",
+   "c": "Nitritga",
+   "w": [
+    "Nitrat azotiga",
+    "Metgemoglobinga",
+    "Gemoglobinga"
+   ],
+   "x": "«ichak mikroflorasi nitratni nitritga aylantiradi»"
+  },
+  {
+   "q": "Ftor ortiqcha bo'lsa, suv qanday tozalanadi?",
+   "c": "Alyuminiy oksidi orqali filtrlanib (deftorlash)",
+   "w": [
+    "Vodoprovod suviga ftor qo'shish (ftorlash)",
+    "Quduq suvi sifatini tekshirib borish",
+    "Azotli o'g'itlarni me'yorida ishlatish"
+   ],
+   "x": "«suv alyuminiy oksidi orqali filtrlanib ftordan tozalanadi (deftorlash)»"
+  }
+ ],
+ "098": [
+  {
+   "q": "Yerdagi barcha kasalliklarning taxminan necha foizi sifatsiz suv bilan bog'liq?",
+   "c": "Taxminan 80 foizi",
+   "w": [
+    "Taxminan 20 foizi",
+    "Taxminan 70 foizi",
+    "Taxminan 50 foizi"
+   ],
+   "x": "«barcha kasalliklarning taxminan 80 foizi»"
+  },
+  {
+   "q": "Sayyoradagi suv zaxirasining necha foizi chuchuk suv?",
+   "c": "Atigi 3 foizi",
+   "w": [
+    "Atigi 20 foizi",
+    "Atigi 39 foizi",
+    "Atigi 50 foizi"
+   ],
+   "x": "«suv zaxirasining atigi 3 foizi chuchuk suv»"
+  },
+  {
+   "q": "Yevropa va Osiyo mamlakatlarida Yer aholisining necha foizi yashaydi?",
+   "c": "Aholining 70 foizi",
+   "w": [
+    "Aholining 39 foizi",
+    "Aholining 50 foizi",
+    "Aholining 20 foizi"
+   ],
+   "x": "«Yevropa va Osiyo mamlakatlarida aholining 70 foizi yashaydi»"
+  },
+  {
+   "q": "O'zbekistonda yiliga o'rtacha qancha suv sarflanadi?",
+   "c": "62–65 km³ suv",
+   "w": [
+    "10 km³ suv",
+    "6 km³ suv",
+    "53 km³ suv"
+   ],
+   "x": "«yiliga o'rtacha 62–65 km³ suv sarflanadi»"
+  },
+  {
+   "q": "O'zbekistonda sarflanadigan suvning 85 foizi qaysi sohaga to'g'ri keladi?",
+   "c": "Qishloq xo'jaligiga",
+   "w": [
+    "Sanoatga",
+    "Kommunal xizmatga",
+    "Chorvachilikka"
+   ],
+   "x": "«85 foizi qishloq xo'jaligiga»"
+  },
+  {
+   "q": "Respublikada sun'iy yaratilgan suv omborlari nechta?",
+   "c": "53 ta suv ombori",
+   "w": [
+    "10 ta suv ombori",
+    "62 ta suv ombori",
+    "85 ta suv ombori"
+   ],
+   "x": "«sun'iy yaratilgan 53 ta suv ombori»"
+  },
+  {
+   "q": "Ifloslantiruvchilar ichida eng chidamli va zararlilari qaysilar?",
+   "c": "Neft mahsulotlari, og'ir metallar, kislota va ishqorlar",
+   "w": [
+    "Chorvachilik va parrandachilik fermalarining oqava suvlari",
+    "Kanalizatsiya, yomg'ir va qor suvlari",
+    "Suv o'simliklari va hayvonlarining o'lishi"
+   ],
+   "x": "«eng chidamli va zararlilari neft mahsulotlari, og'ir metallar, kislota va ishqorlardir»"
+  },
+  {
+   "q": "Xo'jalik oqava suvlarining mineral va organik qismi necha foizdan tashkil qiladi?",
+   "c": "Mineral qismi 58, organik qismi 42 foiz",
+   "w": [
+    "Mineral qismi 42, organik qismi 58 foiz",
+    "Mineral qismi 50, organik qismi 50 foiz",
+    "Mineral qismi 80, organik qismi 20 foiz"
+   ],
+   "x": "«mineral qismi 58, organik qismi 42 foizni tashkil qiladi»"
+  },
+  {
+   "q": "Suvning 1 litrida 0,26–0,5 mg zaharli modda qaysi hayvonlarni o'ldiradi?",
+   "c": "Daftniya, siklop va plankton",
+   "w": [
+    "Katta baliqlarni va suv o'simliklarini",
+    "Suv hayvonlari va baliqlarni",
+    "Daftniya va katta baliqlarni"
+   ],
+   "x": "«daftniya, siklop va plankton organizmlarni o'ldiradi»"
+  },
+  {
+   "q": "Toza tabiiy suv manbalarida suvning kislorodga biokimyoviy talabi qancha bo'ladi?",
+   "c": "BPK 2 mg/l dan kam bo'ladi",
+   "w": [
+    "BPK 4 mg/l dan kam bo'ladi",
+    "BPK 10 mg/l dan kam bo'ladi",
+    "BPK 20 mg/l dan kam bo'ladi"
+   ],
+   "x": "«toza tabiiy suv manbalarida BPK₅ 2 mg/l dan kam bo'ladi»"
+  }
+ ],
+ "099": [
+  {
+   "q": "Suvga tushgan neft qancha masofagacha tarqalib ketishi mumkin?",
+   "c": "Neft 300 km gacha tarqaladi",
+   "w": [
+    "Neft 30 km gacha tarqaladi",
+    "Neft 150 km gacha tarqaladi",
+    "Neft 12 km gacha tarqaladi"
+   ],
+   "x": "«neftning bir qismi keyinchalik 300 km gacha tarqalib ketishi mumkin»"
+  },
+  {
+   "q": "Bir kishidan sutkasiga kanalizatsiyaga tushadigan chiqindilarda sirt faol moddalar qancha?",
+   "c": "Taxminan 2,5 g",
+   "w": [
+    "Taxminan 0,5 g",
+    "Taxminan 10 g",
+    "Taxminan 0,1 g"
+   ],
+   "x": "«sirt faol moddalar ham bor (taxminan 2,5 g)»"
+  },
+  {
+   "q": "Neft pardasi suvga qanday ta'sir qiladi?",
+   "c": "Suvni havodan ajratib, gaz almashinuvini buzadi",
+   "w": [
+    "Suv yuzasida qoramtir po'stloq hosil qilib, vodorod sulfidni kamaytiradi",
+    "Erigan kislorod miqdorini oshirib, o'z-o'zini tozalash imkoniyatini kuchaytiradi",
+    "Suv bilan havo orasidagi gaz almashinuvini tezlashtiradi"
+   ],
+   "x": "«parda suvni havodan ajratib, gaz almashinuvini buzadi»"
+  },
+  {
+   "q": "1 tonna neft qancha maydonda neft pardasini hosil qilishi mumkin?",
+   "c": "12 km² maydonda",
+   "w": [
+    "7 km² maydonda",
+    "30 km² maydonda",
+    "150 km² maydonda"
+   ],
+   "x": "«1 tonna neft esa 12 km² maydonda neft pardasini hosil qilishi mumkin»"
+  },
+  {
+   "q": "Kislorod yetishmaganda suvda oraliq parchalanish moddasi sifatida nima paydo bo'ladi?",
+   "c": "Vodorod sulfid",
+   "w": [
+    "Sirt faol moddalar",
+    "Dioksinlar",
+    "Fenol"
+   ],
+   "x": "«u yetishmaganda suvda oraliq parchalanish moddasi — vodorod sulfid paydo bo'ladi»"
+  },
+  {
+   "q": "Suvning 1 litrida 10–20 mg zaharli modda nimani nobud qiladi?",
+   "c": "Katta baliqlarni",
+   "w": [
+    "Daftniya va siklopni",
+    "Planktonni va mayda suv hayvonlarini",
+    "Suv o'simliklarini"
+   ],
+   "x": "«10–20 mg esa katta baliqlarni nobud qiladi»"
+  },
+  {
+   "q": "Ichimlik suvida neft mahsulotlari qanchadan oshmasligi kerak?",
+   "c": "Neft mahsulotlari 0,1 mg/dm³ dan oshmasligi",
+   "w": [
+    "Neft mahsulotlari 0,5 mg/dm³ dan oshmasligi",
+    "Neft mahsulotlari 0,001 mg/dm³ dan oshmasligi",
+    "Neft mahsulotlari 1000 mg/dm³ dan oshmasligi"
+   ],
+   "x": "«Ichimlik suvida neft mahsulotlari 0,1 mg/dm³ dan»"
+  },
+  {
+   "q": "Ichimlik suvida fenol qanchadan oshmasligi kerak?",
+   "c": "Fenol 0,001 mg/dm³ dan oshmasligi",
+   "w": [
+    "Fenol 0,1 mg/dm³ dan oshmasligi",
+    "Fenol 0,5 mg/dm³ dan oshmasligi",
+    "Fenol 0,26 mg/dm³ dan oshmasligi"
+   ],
+   "x": "«fenol 0,001 mg/dm³ dan oshmasligi kerak»"
+  },
+  {
+   "q": "Bitta modda uchun gigiyenik va baliqchilik me'yorlari necha martagacha farq qilishi mumkin?",
+   "c": "1000 martagacha",
+   "w": [
+    "300 martagacha",
+    "30 martagacha",
+    "150 martagacha"
+   ],
+   "x": "«gigiyenik va baliqchilik me'yorlari 1000 martagacha farq qilishi mumkin»"
+  },
+  {
+   "q": "Suv havzalarini muhofaza qilishning texnologik choralariga nimalar kiradi?",
+   "c": "Yopiq texnologiya, sanoat suv iste'molini kamaytirish, oqava suvlarni tozalash",
+   "w": [
+    "Ma'muriy-qonunchilik choralari va sanitariya muhofaza zonalari",
+    "Ogohlantiruvchi sanitariya nazorati va ruxsat etilgan tashlamalarga rioya qilish",
+    "Tibbiy va ekologik monitoring va joriy sanitariya nazorati"
+   ],
+   "x": "«texnologik choralar — yopiq texnologiya, sanoat suv iste'molini kamaytirish, oqava suvlarni tozalash»"
+  }
+ ]
+}
