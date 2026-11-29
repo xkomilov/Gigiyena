@@ -1,0 +1,308 @@
+{
+ "133": [
+  {
+   "q": "Ruhiy kasalliklar shifoxonalari turar-joy hududidan kamida qancha uzoqlikda joylashtiriladi?",
+   "c": "Kamida 100 m",
+   "w": [
+    "Kamida 500 m",
+    "Kamida 20 m",
+    "Kamida 12 m"
+   ],
+   "x": "«turar-joy hududidan kamida 100 m uzoqlikda joylashtiriladi»"
+  },
+  {
+   "q": "1000 va undan ortiq o'ringa mo'ljallangan ruhiy va yuqumli kasalliklar DPM lari aholi yashash joylaridan kamida qancha uzoqlikda bo'lishi kerak?",
+   "c": "Kamida 500 m",
+   "w": [
+    "Kamida 1000 m",
+    "Kamida 100 m",
+    "Kamida 25 m"
+   ],
+   "x": "«aholi yashash joylaridan kamida 500 m uzoqlikda»"
+  },
+  {
+   "q": "Yuqumli va sil kasalliklariga mo'ljallangan DPM larning palata korpuslari va turar-joy uylari orasidagi masofa kamida qancha?",
+   "c": "Kamida 50 m",
+   "w": [
+    "Kamida 20 m",
+    "Kamida 30 m",
+    "Kamida 12 m"
+   ],
+   "x": "«masofa kamida 50 m, statsionarsiz dispanserlar uchun kamida 20 m»"
+  },
+  {
+   "q": "Yirik DPM (100 o'rindan ortiq) davolash va palata binolari qizil chiziqdan kamida qancha masofada joylashadi?",
+   "c": "Kamida 30 m",
+   "w": [
+    "Kamida 15 m",
+    "Kamida 40 m",
+    "Kamida 50 m"
+   ],
+   "x": "«davolash va palata binolari qizil chiziqdan kamida 30 m»"
+  },
+  {
+   "q": "Ilgari sil kasalligiga qarshi DPM joylashgan uchastkadan foydalanish uchun tuproqning qancha qatlami olib tashlanadi?",
+   "c": "Kamida 30 sm qalinlikdagi qatlam",
+   "w": [
+    "Kamida 15 sm qalinlikdagi qatlam",
+    "Kamida 50 sm qalinlikdagi qatlam",
+    "Kamida 10 sm qalinlikdagi qatlam"
+   ],
+   "x": "«tuproqning kamida 30 sm qalinlikdagi qatlamini olib tashlash»"
+  },
+  {
+   "q": "1 ta o'ringa 50 o'ringacha bo'lgan shifoxona uchun uchastka maydoni qancha?",
+   "c": "Uchastka maydoni 250 m²",
+   "w": [
+    "Uchastka maydoni 180 m²",
+    "Uchastka maydoni 140 m²",
+    "Uchastka maydoni 60 m²"
+   ],
+   "x": "«Uchastka maydoni bemor o'rinlari soniga qarab belgilanadi: 1 ta o'ringa 50 o'ringacha — 250 m²»"
+  },
+  {
+   "q": "Bolalar shifoxonasi uchun uchastka maydoni qanday qabul qilinadi?",
+   "c": "Belgilangan normaning 1,5 baravari",
+   "w": [
+    "Belgilangan normaning 2,5 baravari",
+    "Belgilangan normaning 50 foizi",
+    "Belgilangan normaning 15 foizi"
+   ],
+   "x": "«Bolalar o'rniga shifoxona uchun belgilangan normaning 1,5 baravari qabul qilinadi»"
+  },
+  {
+   "q": "3–4 qavatli binoning uzun tomonlari orasidagi masofa kamida qancha bo'lishi kerak?",
+   "c": "Kamida 25 m",
+   "w": [
+    "Kamida 40 m",
+    "Kamida 15 m",
+    "Kamida 10 m"
+   ],
+   "x": "«3–4 qavatli binoning uzun tomonlari orasidagi masofa kamida 25 m»"
+  },
+  {
+   "q": "Operatsiya xonasi, reanimatsiya, tug'ruq va seksion zallar derazalari qaysi tomonga qaratiladi?",
+   "c": "Shimol, shimoli-sharq, shimoli-g'arb tomonga",
+   "w": [
+    "Janub, janubi-sharq, janubi-g'arb tomonga",
+    "G'arb va janubi-g'arb tomonga",
+    "Janub, janubi-sharq, shimol tomonga"
+   ],
+   "x": "«operatsiya xonasi, reanimatsiya, tug'ruq va seksion zallar — shimol, shimoli-sharq, shimoli-g'arb»"
+  },
+  {
+   "q": "Shifoxonalar va dispanserlar umumiy er maydonining necha foizi ko'kalamzorlashtirilgan bo'lishi kerak?",
+   "c": "Umumiy maydonning 50 foizi",
+   "w": [
+    "Umumiy maydonning 25 foizi",
+    "Umumiy maydonning 10–15 foizi",
+    "Umumiy maydonning 30 foizi"
+   ],
+   "x": "«umumiy er maydonining 50 foizi qurilgan, qolgan 50 foizi ko'kalamzorlashtirilgan»"
+  }
+ ],
+ "134": [
+  {
+   "q": "Generallashgan KII shaklida o'lim qancha foizgacha yetadi?",
+   "c": "O'lim 60 foizgacha",
+   "w": [
+    "O'lim 13 foizgacha",
+    "O'lim 30 foizgacha",
+    "O'lim 40 foizgacha"
+   ],
+   "x": "«generallashgan KII shaklida o'lim 60 foizgacha yetadi»"
+  },
+  {
+   "q": "Bitta KII holati bemorning statsionarda bo'lish muddatini o'rtacha qancha oshiradi?",
+   "c": "13–17 o'rin-kunni oshiradi",
+   "w": [
+    "60 o'rin-kunni oshiradi",
+    "15–40 o'rin-kunni oshiradi",
+    "10–30 o'rin-kunni oshiradi"
+   ],
+   "x": "«o'rtacha bitta KII holati 13–17 o'rin-kunni oshiradi»"
+  },
+  {
+   "q": "KII da infeksiyaning birlamchi tarqatuvchilari chastotasi bo'yicha qaysilar?",
+   "c": "Bemorlar, tibbiy xodimlar, tashrif buyuruvchilar",
+   "w": [
+    "Tibbiy asbob-uskunalar, ich kiyim, mebel",
+    "Havo, ovqat bloki va oziq-ovqat mahsulotlari",
+    "Jarrohlik asboblari, ignalar va kateterlar"
+   ],
+   "x": "«bemorlar, tibbiy xodimlar, tashrif buyuruvchilar»"
+  },
+  {
+   "q": "Kritik buyumlarga qaysilar kiradi?",
+   "c": "Jarrohlik asboblari, ignalar, endoskoplar, kateterlar",
+   "w": [
+    "Ingalyatsiya va og'riqsizlantirish uskunalari, idish-tovoq",
+    "Ich kiyim va mebel",
+    "Tibbiy asbob-uskunalar va oziq-ovqat"
+   ],
+   "x": "«kritik (jarrohlik asboblari, ignalar, endoskoplar, kateterlar»"
+  },
+  {
+   "q": "Nokritik buyumlarga qaysilar kiradi?",
+   "c": "Ich kiyim, mebel",
+   "w": [
+    "Jarrohlik asboblari, ignalar, endoskoplar",
+    "Ingalyatsiya va og'riqsizlantirish uskunalari",
+    "Idish-tovoq va kateterlar"
+   ],
+   "x": "«yarim kritik (ingalyatsiya va og'riqsizlantirish uskunalari, idish-tovoq); nokritik (ich kiyim, mebel)»"
+  },
+  {
+   "q": "70-yillardan boshlab KII da qaysi mikroflora birinchi o'ringa chiqqan?",
+   "c": "Grammanfiy mikroflora",
+   "w": [
+    "Stafilokokk infeksiyasi",
+    "Grammusbat kokklar",
+    "Anaerob bakteriyalar"
+   ],
+   "x": "«70-yillardan boshlab grammanfiy mikroflora (ko'k yiring tayoqchasi, proteus, eshirixiya, klebsiella, enterobakter) birinchi o'ringa chiqqan»"
+  },
+  {
+   "q": "Siydik yo'llari infeksiyalari shu profildagi bemorlarning necha foizida uchraydi?",
+   "c": "15–40 foizida",
+   "w": [
+    "10–30 foizida",
+    "15–20 foizida",
+    "10–20 foizida"
+   ],
+   "x": "«siydik yo'llari infeksiyalari — shu profildagi bemorlarning 15–40 foizida»"
+  },
+  {
+   "q": "KII profilaktikasi tizimining birinchi yo'nalishi nima?",
+   "c": "Sanitariya-epidemiyaga qarshi rejimni qat'iy bajarish",
+   "w": [
+    "Arxitektura-rejalashtirish choralari",
+    "Bemorlar va xodimlar chidamliligini oshirish",
+    "Bemorlarni reja bo'yicha immunizatsiya qilish"
+   ],
+   "x": "«Birinchi — sanitariya-epidemiyaga qarshi rejimni qat'iy bajarish»"
+  },
+  {
+   "q": "KII profilaktikasi tizimining ikkinchi yo'nalishi nima?",
+   "c": "Arxitektura-rejalashtirish choralari",
+   "w": [
+    "Sanitariya-epidemiyaga qarshi rejimni qat'iy bajarish",
+    "Bemorlar va xodimlar chidamliligini oshirish",
+    "Asboblarni dezinfeksiya va sterilizatsiya qilish"
+   ],
+   "x": "«Ikkinchi — arxitektura-rejalashtirish choralari»"
+  },
+  {
+   "q": "Yuqumli bo'limda oqova suvlar shahar kanalizatsiyasiga tushirilishidan oldin qanday zararsizlantiriladi?",
+   "c": "Xlorlash orqali zararsizlantiriladi",
+   "w": [
+    "Bakteritsid lampalar bilan zararsizlantiriladi",
+    "Shamollatish orqali zararsizlantiriladi",
+    "Qabul bo'limida zararsizlantiriladi"
+   ],
+   "x": "«oqova suvlar shahar kanalizatsiyasiga tushirilishidan oldin xlorlash orqali zararsizlantiriladi»"
+  }
+ ],
+ "135": [
+  {
+   "q": "Barak turi qayerda va qachon qo'llangan?",
+   "c": "Sevastopolda 1854–56-yillarda",
+   "w": [
+    "Monastirlar qoshida XVII–XVIII asrlarda",
+    "Shveysariyada XIX asr oxirida",
+    "Kasalxona bog'ida XX asr boshlarida"
+   ],
+   "x": "«Barak turini N. I. Pirogov dunyoda birinchi marta Sevastopolda 1854–56-yillarda qo'llagan»"
+  },
+  {
+   "q": "Kazarma turi nechta bemorga mo'ljallangan xonalardan iborat bo'lgan?",
+   "c": "100–200 bemorga mo'ljallangan",
+   "w": [
+    "30 kishigacha mo'ljallangan",
+    "900 bemorga mo'ljallangan",
+    "15 bemorga mo'ljallangan"
+   ],
+   "x": "«monastirlar qoshida 100–200 bemorga mo'ljallangan ulkan xonalar»"
+  },
+  {
+   "q": "Markazlashmagan tizimda korpuslar odatda necha qavatli bo'ladi?",
+   "c": "Odatda bir-ikki qavatli",
+   "w": [
+    "Odatda 15 qavatli",
+    "Odatda 3–4 qavatli",
+    "Odatda 9 qavatli"
+   ],
+   "x": "«Markazlashmagan (detsentralizatsiyalangan) tizimda bir necha, odatda bir-ikki qavatli korpuslar bor»"
+  },
+  {
+   "q": "Markazlashmagan tizimning asosiy afzalligi nima?",
+   "c": "Bo'limlarning bir-biridan izolyatsiyasi va kasalxona ichi infeksiyalari profilaktikasi",
+   "w": [
+    "Ixchamlik, arzonlik va bo'limlararo qulay aloqa",
+    "Hudud bo'ylab diagnostika bo'limlariga o'tishning qulayligi",
+    "Kasalxona maydonining kichikligi va kommunikatsiyalarning arzonligi"
+   ],
+   "x": "«Afzalligi: bo'limlarning bir-biridan izolyatsiyasi va kasalxona ichi infeksiyalari profilaktikasi»"
+  },
+  {
+   "q": "Markazlashgan tizimda davolash bo'limlari qanday binoda joylashadi?",
+   "c": "Bitta ko'p qavatli binoda",
+   "w": [
+    "Bir necha bir-ikki qavatli korpusda",
+    "Alohida kam qavatli binolarda",
+    "Yopiq o'tish yo'llari bilan birlashgan korpuslarda"
+   ],
+   "x": "«bitta ko'p qavatli binoda joylashadi»"
+  },
+  {
+   "q": "900 o'rinli tipik loyiha hozir necha qavatli bino?",
+   "c": "15 qavatli bino",
+   "w": [
+    "9 qavatli bino",
+    "3–4 qavatli bino",
+    "2–4 qavatli bino"
+   ],
+   "x": "«900 o'rinli tipik loyiha hozir 15 qavatli bino»"
+  },
+  {
+   "q": "Aralash tizimda davolash korpuslari soni qanchagacha kamayadi?",
+   "c": "2–4 ta ko'p qavatli binogacha",
+   "w": [
+    "100–200 ta ko'p qavatli binogacha",
+    "15 ta ko'p qavatli binogacha",
+    "30 ta ko'p qavatli binogacha"
+   ],
+   "x": "«davolash korpuslari soni 2–4 ta ko'p qavatli binogacha kamayadi»"
+  },
+  {
+   "q": "Hozirgi sharoitda ko'p profilli kasalxonalar talablariga eng mos tizim qaysi?",
+   "c": "Markazlashgan-blokli tizim",
+   "w": [
+    "Markazlashmagan tizim",
+    "Kombinatsiyalashgan tizim",
+    "Markazlashgan tizim"
+   ],
+   "x": "«Markazlashgan-blokli tizim hozirgi sharoitda ko'p o'rinli, ko'p profilli kasalxonalarning gigiyenik va tibbiy-texnologik talablariga eng mos tizim»"
+  },
+  {
+   "q": "Markazlashgan-blokli tizimda alohida kam qavatli binolarda qaysi xonalar joylashadi?",
+   "c": "Operatsiya xonalari, funksional diagnostika, rentgenradioterapiya va laboratoriyalar",
+   "w": [
+    "Ko'p qavatli palata korpuslari, davriy ta'mir va mebel yangilanishini talab qiladigan xonalar",
+    "Bolalar, yuqumli, tug'ruq, patologoanatomiya bo'limlari va poliklinika alohida korpuslarda",
+    "Patologoanatomiya, poliklinika, bolalar va yuqumli kasalliklar bo'limlari alohida korpusda"
+   ],
+   "x": "«operatsiya xonalari, funksional diagnostika, rentgenradioterapiya, klinik-diagnostik laboratoriyalar»"
+  },
+  {
+   "q": "Binolar jabhalari orasidagi masofa qarama-qarshi bino balandligining kamida necha baravari bo'lishi kerak?",
+   "c": "Kamida 2,5 baravari",
+   "w": [
+    "Kamida 15 baravari",
+    "Kamida 1,5 baravari",
+    "Kamida 40 baravari"
+   ],
+   "x": "«binolar jabhalari orasidagi masofa qarama-qarshi bino balandligining kamida 2,5 baravari»"
+  }
+ ]
+}
