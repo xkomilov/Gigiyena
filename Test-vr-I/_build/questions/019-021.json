@@ -1,0 +1,338 @@
+{
+ "019": [
+  {
+   "q": "Atmosfera havosi tarkibida azot qancha foizni tashkil etadi?",
+   "c": "Havoda azot 78 foiz",
+   "w": [
+    "Havoda azot 21 foiz",
+    "Havoda azot 16 foiz",
+    "Havoda azot 3 foiz"
+   ],
+   "x": "«uning tarkibida azot 78 foiz, kislorod 21 foiz atrofida»"
+  },
+  {
+   "q": "Nafas bilan chiqarilgan havoda karbonat angidrid qanchagacha ko'tariladi?",
+   "c": "Karbonat angidrid 3,4-4,7 foizgacha ko'tariladi",
+   "w": [
+    "Karbonat angidrid 0,03-0,04 foizgacha ko'tariladi",
+    "Karbonat angidrid 10-12 foizgacha ko'tariladi",
+    "Karbonat angidrid 15,4-16,0 foizgacha ko'tariladi"
+   ],
+   "x": "«karbonat angidrid esa 3,4-4,7 foizgacha ko'tariladi»"
+  },
+  {
+   "q": "Odam tinch holatda minutiga qancha kislorod sarflaydi?",
+   "c": "Minutiga taxminan 350 ml kislorod",
+   "w": [
+    "Minutiga taxminan 40 ml kislorod",
+    "Minutiga taxminan 1500 ml kislorod",
+    "Minutiga taxminan 100 ml kislorod"
+   ],
+   "x": "«Odam tinch holatda minutiga taxminan 350 ml kislorod sarflaydi»"
+  },
+  {
+   "q": "Havodagi kislorod qancha bo'lganda ish qobiliyati keskin pasayadi?",
+   "c": "Kislorod 11-13 foizda",
+   "w": [
+    "Kislorod 16-17 foizda",
+    "Kislorod 21 foizda",
+    "Kislorod 78 foizda"
+   ],
+   "x": "«11-13 foizda ish qobiliyatining keskin pasayishi kuzatiladi»"
+  },
+  {
+   "q": "Qaysi gaz nafas markazining fiziologik qo'zg'atuvchisi hisoblanadi?",
+   "c": "Karbonat angidrid nafas markazining qo'zg'atuvchisi",
+   "w": [
+    "Azot nafas markazining qo'zg'atuvchisi",
+    "Kislorod nafas markazining qo'zg'atuvchisi",
+    "Ozon nafas markazining qo'zg'atuvchisi"
+   ],
+   "x": "«Karbonat angidrid nafas markazining fiziologik qo'zg'atuvchisi bo'lib»"
+  },
+  {
+   "q": "Ozon qavati qaysi balandlikda ultrabinafsha nurlarning bir qismini tutib qoladi?",
+   "c": "Ozon 20-25 km balandlikda",
+   "w": [
+    "Ozon 10-12 km balandlikda",
+    "Ozon 2-4 km balandlikda",
+    "Ozon 50 km balandlikda"
+   ],
+   "x": "«Ozon 20-25 km balandlikda ultrabinafsha nurlarning bir qismini tutib qoluvchi qavat hosil qiladi»"
+  },
+  {
+   "q": "Quyosh nuri atmosferadan o'tishda birlamchi energiyaning qancha qismi yer yuzasiga yetadi?",
+   "c": "Birlamchi energiyaning 43 foizi",
+   "w": [
+    "Birlamchi energiyaning 78 foizi",
+    "Birlamchi energiyaning 21 foizi",
+    "Birlamchi energiyaning 85 foizi"
+   ],
+   "x": "«birlamchi energiyaning 43 foizi yer yuzasiga yetadi»"
+  },
+  {
+   "q": "Qaysi nurlar terida D vitamini hosil qiladi?",
+   "c": "O'rta to'lqinli nurlar",
+   "w": [
+    "Qisqa to'lqinli nurlar",
+    "Kosmik to'lqinli nurlar",
+    "Kosmik nurlar"
+   ],
+   "x": "«o'rta to'lqinli nurlar esa terida D vitamini hosil qiladi»"
+  },
+  {
+   "q": "Aholi yashash punktlari havosida musbat qutbli aeroionlar kamida qancha bo'lishi talab etiladi?",
+   "c": "Kamida 400 ion/sm3",
+   "w": [
+    "Kamida 600 ion/sm3",
+    "Kamida 50000 ion/sm3",
+    "Kamida 100 ion/sm3"
+   ],
+   "x": "«musbat qutbli aeroionlar kamida 400, manfiy qutblilari kamida 600 ion/sm3 bo'lishi»"
+  },
+  {
+   "q": "Unipolyarlik koeffitsiyenti qanday oraliqda turishi talab etiladi?",
+   "c": "Unipolyarlik koeffitsiyenti 0,4-1 oralig'ida",
+   "w": [
+    "Unipolyarlik koeffitsiyenti 0,06-0,1 oralig'ida",
+    "Unipolyarlik koeffitsiyenti 1,6-1,8 oralig'ida",
+    "Unipolyarlik koeffitsiyenti 0,8-3 oralig'ida"
+   ],
+   "x": "«unipolyarlik koeffitsiyenti 0,4-1 oralig'ida turishi talab etiladi»"
+  },
+  {
+   "q": "Atmosfera havosini ifloslantiruvchi eng katta manba qaysi?",
+   "c": "Yoqilg'i yoqish",
+   "w": [
+    "Tuproq changi",
+    "Temir yo'l transporti",
+    "Qozonxonalar"
+   ],
+   "x": "«Eng katta manba yoqilg'i yoqishdir»"
+  }
+ ],
+ "020": [
+  {
+   "q": "Yirik shaharlarda uglerod oksidining qancha qismi avtotransport hissasiga to'g'ri keladi?",
+   "c": "Uglerod oksidining 88-99 foizi",
+   "w": [
+    "Uglerod oksidining 19-72 foizi",
+    "Uglerod oksidining 63-95 foizi",
+    "Uglerod oksidining 50 foizi"
+   ],
+   "x": "«Yirik shaharlarda uglerod oksidining 88-99 foizi, uglevodorodlarning 63-95 foizi, azot oksidlarining 19-72 foizi avtotransport hissasiga to'g'ri keladi»"
+  },
+  {
+   "q": "Bitta avtomobil yiliga yonish mahsulotida qancha uglerod oksidi chiqaradi?",
+   "c": "700 kg uglerod oksidi",
+   "w": [
+    "40 kg uglerod oksidi",
+    "230 kg uglerod oksidi",
+    "2-5 kg uglerod oksidi"
+   ],
+   "x": "«unda 700 kg uglerod oksidi, 40 kg azot oksidlari, 230 kg uglevodorodlar va 2-5 kg qattiq zarra bor»"
+  },
+  {
+   "q": "Salt ishlaganda uglerod oksidi chiqindi hajmining qancha qismini tashkil qiladi?",
+   "c": "Chiqindi hajmining 5-7 foizini",
+   "w": [
+    "Chiqindi hajmining 15 foizini",
+    "Chiqindi hajmining 50 foizini",
+    "Chiqindi hajmining 20 foizini"
+   ],
+   "x": "«Salt ishlaganda uglerod oksidi chiqindi hajmining 5-7 foizini tashkil qiladi»"
+  },
+  {
+   "q": "Chiqarish balandligi 2 m dan 36 m gacha ko'tarilganda chang konsentratsiyasi qanday o'zgaradi?",
+   "c": "Chang konsentratsiyasi 416 marta kamayadi",
+   "w": [
+    "Chang konsentratsiyasi 159 marta kamayadi",
+    "Chang konsentratsiyasi 31 marta kamayadi",
+    "Chang konsentratsiyasi 4 marta kamayadi"
+   ],
+   "x": "«Chiqarish balandligi 2 m dan 36 m gacha ko'tarilganda chang konsentratsiyasi 416 marta, oltingugurt dioksidi 159 marta kamayadi»"
+  },
+  {
+   "q": "Tabiiy gaz yoqilganda suyuq neft yoqilg'isiga nisbatan oltingugurt dioksidi qancha kam chiqadi?",
+   "c": "1570 marta kam chiqadi",
+   "w": [
+    "416 marta kam chiqadi",
+    "159 marta kam chiqadi",
+    "4 marta kam chiqadi"
+   ],
+   "x": "«Tabiiy gaz yoqilganda suyuq neft yoqilg'isiga nisbatan aerozol 4 marta, oltingugurt dioksidi 1570 marta kam chiqadi»"
+  },
+  {
+   "q": "Smog atamasi qaysi so'zlardan olingan?",
+   "c": "Smoke (tutun) va fog (tuman)",
+   "w": [
+    "Smoke (chang) va fog (tuman)",
+    "Smoke (tutun) va frost (sovuq)",
+    "Smoke (tuman) va fog (tutun)"
+   ],
+   "x": "«Smog ingliz tilidagi smoke (tutun) va fog (tuman) so'zlaridan olingan»"
+  },
+  {
+   "q": "London turidagi smog qanday haroratda paydo bo'ladi?",
+   "c": "Harorat -1 dan 4 gradusgacha",
+   "w": [
+    "Harorat 24-32 gradus",
+    "Harorat 6-8 gradus",
+    "Harorat 40 gradusgacha"
+   ],
+   "x": "«harorat -1 dan 4 gradusgacha, nisbiy namlik 85 foizdan yuqori»"
+  },
+  {
+   "q": "Tashqi havo ifloslanishi 2019 yilda dunyoda qancha muddatidan oldingi o'limga sabab bo'lgan?",
+   "c": "4,2 mln muddatidan oldingi o'limga",
+   "w": [
+    "2,5 mln muddatidan oldingi o'limga",
+    "14 mln muddatidan oldingi o'limga",
+    "99 mln muddatidan oldingi o'limga"
+   ],
+   "x": "«Tashqi havo ifloslanishi 2019 yilda dunyoda 4,2 mln muddatidan oldingi o'limga sabab bo'lgan»"
+  },
+  {
+   "q": "Faol xlor atomi taxminan nechta ozon molekulasini parchalaydi?",
+   "c": "Taxminan 100 000 ozon molekulasini",
+   "w": [
+    "Taxminan 6 ozon molekulasini",
+    "Taxminan 1000 ozon molekulasini",
+    "Taxminan 20 000 ozon molekulasini"
+   ],
+   "x": "«bitta atom taxminan 100 000 ozon molekulasini parchalaydi»"
+  },
+  {
+   "q": "Stratosfera himoyasi bo'yicha Vena konvensiyasi qaysi yilda qabul qilingan?",
+   "c": "Vena konvensiyasi 1985 yilda",
+   "w": [
+    "Vena konvensiyasi 1987 yilda",
+    "Vena konvensiyasi 1952 yilda",
+    "Vena konvensiyasi 2019 yilda"
+   ],
+   "x": "«Stratosfera himoyasi bo'yicha Vena konvensiyasi 1985 yilda, Monreal protokoli 1987 yilda qabul qilingan»"
+  },
+  {
+   "q": "Atmosfera havosi REM bo'yicha amaldagi sanitariya qoidasi qaysi?",
+   "c": "0053-23-son SanQvaN",
+   "w": [
+    "0293-11-son SanQvaN",
+    "0147-04-son SanQvaN",
+    "0124-01-son SanQvaN"
+   ],
+   "x": "«Amaldagi qoida 2023 yilda tasdiqlangan 0053-23-son SanQvaN bo'lib, 0293-11, 0147-04 va 0124-01-son qoidalar kuchini yo'qotgan»"
+  }
+ ],
+ "021": [
+  {
+   "q": "Sanitariya-muhofaza zonasi qoidalari qaysi SanQvaN sifatida tasdiqlangan?",
+   "c": "0103-25-son SanQvaN",
+   "w": [
+    "0053-23-son SanQvaN",
+    "0008-20-son SanQvaN",
+    "0350-17-son SanQvaN"
+   ],
+   "x": "«24-son qarori bilan 0103-25-son SanQvaN sifatida tasdiqlangan»"
+  },
+  {
+   "q": "Zona qoidalari Adliya vazirligida qaysi raqam bilan ro'yxatga olingan?",
+   "c": "373 raqami bilan ro'yxatga olingan",
+   "w": [
+    "24 raqami bilan ro'yxatga olingan",
+    "15 raqami bilan ro'yxatga olingan",
+    "103 raqami bilan ro'yxatga olingan"
+   ],
+   "x": "«Adliya vazirligida 373 raqami bilan 2025 yil 29 sentabrda ro'yxatga olingan»"
+  },
+  {
+   "q": "Kimyoviy, biologik va fizikaviy omillar bir vaqtda bo'lsa, REMga nisbatlari yig'indisi qanchadan oshmasligi lozim?",
+   "c": "0,8 dan oshmasligi lozim",
+   "w": [
+    "2 dan oshmasligi lozim",
+    "0,5 dan oshmasligi lozim",
+    "1 dan oshmasligi lozim"
+   ],
+   "x": "«laboratoriya natijalarining tegishli REM larga nisbatlari yig'indisi 0,8 dan oshmasligi lozim»"
+  },
+  {
+   "q": "Obyektlar ishlab chiqarish turiga qarab nechta xavflilik sinfiga ajratilgan?",
+   "c": "Obyektlar beshta xavflilik sinfiga ajratilgan",
+   "w": [
+    "Obyektlar uch xavflilik sinfiga ajratilgan",
+    "Obyektlar to'rt xavflilik sinfiga ajratilgan",
+    "Obyektlar olti xavflilik sinfiga ajratilgan"
+   ],
+   "x": "«Obyektlar ishlab chiqarish turiga qarab beshta xavflilik sinfiga ajratilgan»"
+  },
+  {
+   "q": "4-sinf obyektlar uchun SMZ masofasi qancha bo'lishi lozim?",
+   "c": "4-sinf uchun 100 m",
+   "w": [
+    "4-sinf uchun 300 m",
+    "4-sinf uchun 50 m",
+    "4-sinf uchun 500 m"
+   ],
+   "x": "«3-sinf uchun 300 m, 4-sinf uchun 100 m va 5-sinf uchun 50 m»"
+  },
+  {
+   "q": "Qaysi ishlab chiqarish 1-sinfga kiradi?",
+   "c": "Pestitsidlar ishlab chiqarish",
+   "w": [
+    "Sement ishlab chiqarish",
+    "Sovun ishlab chiqarish",
+    "Qozon ishlab chiqarish"
+   ],
+   "x": "«1-sinfga pestitsidlar, portlovchi moddalar, margimush birikmalari, azot o'g'itlari, sun'iy tolalar ishlab chiqarish»"
+  },
+  {
+   "q": "1 va 2-sinf obyektlarda zonani qisqartirish uchun tahlillar kamida necha kun davomida o'tkazilishi shart?",
+   "c": "Kamida 50 kun davomida",
+   "w": [
+    "Kamida 30 kun davomida",
+    "Kamida 10 kun davomida",
+    "Kamida 100 kun davomida"
+   ],
+   "x": "«1 va 2-sinf obyektlarda kamida 50 kun, 3-5-sinf obyektlarda kamida 30 kun davomida laboratoriya-instrumental tahlillar o'tkazilgan bo'lishi shart»"
+  },
+  {
+   "q": "SMZ ba'zi holatlarda necha barobargacha kengaytirilishi mumkin?",
+   "c": "10 barobargacha kengaytiriladi",
+   "w": [
+    "2 barobargacha kengaytiriladi",
+    "5 barobargacha kengaytiriladi",
+    "20 barobargacha kengaytiriladi"
+   ],
+   "x": "«SMZ ni 10 barobargacha kengaytirishga turar joyni obyektga nisbatan shamolga teskari tomonda joylashtirish imkoni bo'lmaganda»"
+  },
+  {
+   "q": "4 va 5-sinf obyektlar zonasining qancha qismi ko'kalamzorlashtirilishi kerak?",
+   "c": "Zonaning 60 foizi",
+   "w": [
+    "Zonaning 40 foizi",
+    "Zonaning 50 foizi",
+    "Zonaning 10 foizi"
+   ],
+   "x": "«4 va 5-sinflarda 60 foizi ko'kalamzorlashtirilishi va obodonlashtirilishi kerak»"
+  },
+  {
+   "q": "110 kV gacha kuchlanishli elektr uzatish tarmoqlari atrofida zona radiusi qancha?",
+   "c": "110 kV gacha 20 m",
+   "w": [
+    "110 kV gacha 10 m",
+    "110 kV gacha 30 m",
+    "110 kV gacha 40 m"
+   ],
+   "x": "«35 kV gacha 15 m, 110 kV gacha 20 m, 220 kV gacha 25 m»"
+  },
+  {
+   "q": "Septik quduq uchun turar joygacha zona masofasi qancha?",
+   "c": "Septik quduq uchun 5 m",
+   "w": [
+    "Septik quduq uchun 50 m",
+    "Septik quduq uchun 150 m",
+    "Septik quduq uchun 500 m"
+   ],
+   "x": "«septik quduq uchun 5 m, aerotsion qurilma uchun 50 m»"
+  }
+ ]
+}

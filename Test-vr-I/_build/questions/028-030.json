@@ -1,0 +1,308 @@
+{
+ "028": [
+  {
+   "q": "Mehnat gigiyenasi, toksikologiya va zaharli ximikatlar gigiyenasi bo'limi kimga bo'ysunadi?",
+   "c": "Boshqarma boshlig'ining soha bo'yicha o'rinbosariga bo'ysunadi",
+   "w": [
+    "Qo'mita raisining soha bo'yicha o'rinbosariga bo'ysunadi",
+    "Boshqarma boshlig'ining birinchi o'rinbosariga bo'ysunadi",
+    "Qo'mita raisining birinchi o'rinbosariga bo'ysunadi"
+   ],
+   "x": "«hududiy boshqarmaning tarkibiy tuzilmasi hisoblanadi va boshqarma boshlig'ining soha bo'yicha o'rinbosariga bo'ysunadi»"
+  },
+  {
+   "q": "Kasbiy zararlar nechta guruhga bo'linadi?",
+   "c": "Kasbiy zararlar uch guruhga bo'linadi",
+   "w": [
+    "Kasbiy zararlar ikki guruhga bo'linadi",
+    "Kasbiy zararlar to'rt guruhga bo'linadi",
+    "Kasbiy zararlar besh guruhga bo'linadi"
+   ],
+   "x": "«Kasbiy zararlar uch guruhga bo'linadi»"
+  },
+  {
+   "q": "Mehnat sharoitlarining 4-sinfi qanday nomlanadi?",
+   "c": "4-sinf o'ta xavfli",
+   "w": [
+    "4-sinf maqbul",
+    "4-sinf ruxsat etilgan",
+    "4-sinf zararli"
+   ],
+   "x": "«1-sinf maqbul, 2-sinf ruxsat etilgan, 3-sinf zararli, 4-sinf o'ta xavfli»"
+  },
+  {
+   "q": "Impulsli va tonal shovqinda ekvivalent tovush darajasi qanchaga oshiriladi?",
+   "c": "5 dBA ga oshiriladi",
+   "w": [
+    "1 dBA ga oshiriladi",
+    "15 dBA ga oshiriladi",
+    "80 dBA ga oshiriladi"
+   ],
+   "x": "«impulsli va tonal shovqinda u 5 dBA ga oshiriladi»"
+  },
+  {
+   "q": "Issiqlik nurlanishi qanchadan oshsa, sharoit WBGT indeksidan qat'i nazar zararli va xavfli hisoblanadi?",
+   "c": "1000 Vt/m2 dan oshsa",
+   "w": [
+    "100 Vt/m2 dan oshsa",
+    "10 Vt/m2 dan oshsa",
+    "5 dBA dan oshsa"
+   ],
+   "x": "«Issiqlik nurlanishi 1000 Vt/m2 dan oshsa, WBGT indeksidan qat'i nazar, sharoit zararli va xavfli hisoblanadi»"
+  },
+  {
+   "q": "3.2 darajada qancha yildan ortiq mehnatdan so'ng kasb kasalliklarining dastlabki belgilari paydo bo'ladi?",
+   "c": "15 yildan ortiq",
+   "w": [
+    "5 yildan ortiq",
+    "25 yildan ortiq",
+    "50 yildan ortiq"
+   ],
+   "x": "«15 yildan ortiq mehnatdan so'ng kasb kasalliklarining dastlabki belgilari paydo bo'ladi»"
+  },
+  {
+   "q": "Kasb kasalliklari nechta guruhga bo'linadi?",
+   "c": "Kasb kasalliklari yetti guruhga bo'linadi",
+   "w": [
+    "Kasb kasalliklari uch guruhga bo'linadi",
+    "Kasb kasalliklari to'rt guruhga bo'linadi",
+    "Kasb kasalliklari olti guruhga bo'linadi"
+   ],
+   "x": "«Kasb kasalliklari yetti guruhga bo'linadi»"
+  },
+  {
+   "q": "Yengil ishda sutkalik energiya sarfi qancha?",
+   "c": "Sutkalik energiya sarfi 2300-3000 kkal",
+   "w": [
+    "Sutkalik energiya sarfi 3100-3900 kkal",
+    "Sutkalik energiya sarfi 4000-4500 kkal",
+    "Sutkalik energiya sarfi 500-1000 kkal"
+   ],
+   "x": "«Yengil ishda minutiga 0,5 l kislorod kerak, sutkalik energiya sarfi 2300-3000 kkal»"
+  },
+  {
+   "q": "Kasb kasalligiga shubha bo'lsa tuziladigan dalolatnoma nechta nusxada tuziladi?",
+   "c": "Dalolatnoma to'rt nusxada tuziladi",
+   "w": [
+    "Dalolatnoma ikki nusxada tuziladi",
+    "Dalolatnoma uch nusxada tuziladi",
+    "Dalolatnoma besh nusxada tuziladi"
+   ],
+   "x": "«dalolatnoma to'rt nusxada tuziladi»"
+  },
+  {
+   "q": "D3 guruhga qaysi xodimlar kiradi?",
+   "c": "Kasb kasalligi aniqlangan bemorlar",
+   "w": [
+    "Zararli omil ta'siri belgilari yo'q xodimlar",
+    "Kasb kasalligi rivojlanish xavfi yuqori xodimlar",
+    "Davriy ko'rikdan o'tmagan xodimlar"
+   ],
+   "x": "«D1 zararli omil ta'siri belgilari yo'q, D2 kasb kasalligi rivojlanish xavfi yuqori, D3 kasb kasalligi aniqlangan bemorlar»"
+  }
+ ],
+ "029": [
+  {
+   "q": "Mehnat jarayonining zararli omillari qaysi ikkita ko'rsatkich bilan tavsiflanadi?",
+   "c": "Mehnat og'irligi va mehnat tig'izligi",
+   "w": [
+    "Mehnat sharoiti va mehnat xavfliligi",
+    "Mehnat og'irligi va mehnat unumdorligi",
+    "Mehnat tezligi va mehnat monotonligi"
+   ],
+   "x": "«Mehnat jarayonining zararli omillari ikkita asosiy ko'rsatkich bilan tavsiflanadi: mehnat og'irligi va mehnat tig'izligi»"
+  },
+  {
+   "q": "O'rtacha og'ir ishlarda doimiy yurish bilan birga qancha yukgacha ko'chirish uchraydi?",
+   "c": "10 kg gacha yukni ko'chirish",
+   "w": [
+    "5 kg gacha yukni ko'chirish",
+    "22 kg gacha yukni ko'chirish",
+    "4,1 kg gacha yukni ko'chirish"
+   ],
+   "x": "«O'rtacha og'ir ishlarda doimiy yurish va 10 kg gacha yukni ko'chirish uchraydi»"
+  },
+  {
+   "q": "Og'ir jismoniy ishlarda energiya sarfi sutkada qancha bo'ladi?",
+   "c": "4000 dan 6000 kkal va undan yuqori",
+   "w": [
+    "3000 dan 4000 kkal atrofida",
+    "1000 dan 2000 kkal atrofida",
+    "6000 dan 9000 kkal atrofida"
+   ],
+   "x": "«energiya sarfi sutkada 4000 dan 6000 kkal va undan yuqori bo'ladi»"
+  },
+  {
+   "q": "Ayollar uchun butun smena davomida doimiy bajarilganda yukning chegaraviy massasi qancha?",
+   "c": "Chegaraviy massa 6 kg",
+   "w": [
+    "Chegaraviy massa 9 kg",
+    "Chegaraviy massa 13 kg",
+    "Chegaraviy massa 22 kg"
+   ],
+   "x": "«Ayollar uchun qo'lda ko'tariladigan va ko'chiriladigan yukning chegaraviy massasi boshqa ish bilan almashtirib turilganda 9 kg, butun smena davomida doimiy bajarilganda 6 kg»"
+  },
+  {
+   "q": "Ikki kishi ko'taradigan zambilda yuk massasi qanchadan oshmasligi kerak?",
+   "c": "Yuk massasi 22 kg dan oshmasligi kerak",
+   "w": [
+    "Yuk massasi 7 kg dan oshmasligi kerak",
+    "Yuk massasi 13 kg dan oshmasligi kerak",
+    "Yuk massasi 9 kg dan oshmasligi kerak"
+   ],
+   "x": "«Ikki kishi ko'taradigan zambilda yuk massasi 22 kg dan oshmasligi kerak»"
+  },
+  {
+   "q": "16-18 yoshli qizlar uchun bir martalik yuk massasi qanchadan oshmasligi kerak?",
+   "c": "Qizlar uchun 7 kg dan oshmasligi kerak",
+   "w": [
+    "Qizlar uchun 13 kg dan oshmasligi kerak",
+    "Qizlar uchun 9 kg dan oshmasligi kerak",
+    "Qizlar uchun 22 kg dan oshmasligi kerak"
+   ],
+   "x": "«Bir martalik yuk massasi yigitlar uchun 13 kg, qizlar uchun esa 7 kg dan oshmasligi kerak»"
+  },
+  {
+   "q": "Ish kuni xronometrajida bitta omil vaqtning qancha qismini egallasa, ish monoton hisoblanadi?",
+   "c": "Vaqtning 60 foizini egallasa",
+   "w": [
+    "Vaqtning 20 foizini egallasa",
+    "Vaqtning 10 foizini egallasa",
+    "Vaqtning 90 foizini egallasa"
+   ],
+   "x": "«Ish kuni xronometrajida bitta omil vaqtning 60 foizini egallasa, ish monoton hisoblanadi»"
+  },
+  {
+   "q": "Metallurgiya kombinatidagi stan boshqaruv posti operatori bir soatda nechta amal bajaradi?",
+   "c": "Bir soatda 2000 tagacha amal",
+   "w": [
+    "Bir soatda 180 tagacha amal",
+    "Bir soatda 160 tagacha amal",
+    "Bir soatda 60 tagacha amal"
+   ],
+   "x": "«stan boshqaruv posti operatori bir soatda 2000 tagacha amal bajaradi»"
+  },
+  {
+   "q": "Sinxron tarjimonlarda yurak urishi daqiqasiga qanchagacha yetadi?",
+   "c": "160 gacha yetadi",
+   "w": [
+    "180 va undan ko'p",
+    "2000 tagacha amal",
+    "60 gacha yetadi"
+   ],
+   "x": "«sinxron tarjimonlarda 160 gacha yetadi»"
+  },
+  {
+   "q": "Ayollar organizmida uzoq turib ishlash qaysi holatlarni ko'paytiradi?",
+   "c": "Oyoq venalarining varikoz kengayishi",
+   "w": [
+    "Kichik tos sohasida qon to'lishining kamayishi",
+    "Yurak urishining sekinlashishi",
+    "Tayanch-harakat apparatidagi zo'riqishning kamayishi"
+   ],
+   "x": "«uzoq turib ishlash qon aylanishiga ta'sir qiladi va oyoq venalarining varikoz kengayishi holatlarini ko'paytiradi»"
+  }
+ ],
+ "030": [
+  {
+   "q": "Mehnat sharoitining gigienik normativlari haftasiga qancha soatdan oshmaydigan ish rejimini nazarda tutadi?",
+   "c": "Haftasiga 40 soatdan oshmaydigan ish rejimini",
+   "w": [
+    "Haftasiga 20 soatdan oshmaydigan ish rejimini",
+    "Haftasiga 60 soatdan oshmaydigan ish rejimini",
+    "Haftasiga 12 soatdan oshmaydigan ish rejimini"
+   ],
+   "x": "«haftasiga 40 soatdan oshmaydigan ish rejimida salomatlikka zarar yetkazmaydigan darajani nazarda tutadi»"
+  },
+  {
+   "q": "Ish jarayonida markaziy asab tizimidagi o'zgarishlar qaysi fazalarda boradi?",
+   "c": "Inersion tormozlanish, ishlash qo'zg'alishi va himoya tormozlanishi",
+   "w": [
+    "Ishga kirishish, turg'un ish qobiliyati va charchash",
+    "Qo'zg'alish, dominanta va dinamik stereotip",
+    "Inersion qo'zg'alish, ishlash tormozlanishi va tiklanish"
+   ],
+   "x": "«uch fazada boradi: ish boshidagi inersion tormozlanish, ishlash qo'zg'alishi va himoya tormozlanishi»"
+  },
+  {
+   "q": "Markaziy asab tizimidagi o'zgarishlarning uchinchi fazasi nimani bildiradi?",
+   "c": "Charchash belgisi, ya'ni ish qobiliyati pasaya boshlaganini",
+   "w": [
+    "Ishga kirishish davri, ya'ni ish qobiliyati oshayotganini",
+    "Turg'un ish qobiliyati davri, ya'ni funksiyalar barqarorligini",
+    "Tiklanish davri, ya'ni ish qobiliyati qaytayotganini"
+   ],
+   "x": "«uchinchi faza esa charchash belgisi, ya'ni ish qobiliyati pasaya boshlaganini bildiradi»"
+  },
+  {
+   "q": "Qo'zg'alish va tormozlanish o'rtasida muvozanat o'rnatilganda nima hosil bo'ladi?",
+   "c": "Dominant markaz",
+   "w": [
+    "Dinamik stereotip",
+    "Himoya tormozlanishi",
+    "Ishlash qo'zg'alishi"
+   ],
+   "x": "«Ular o'rtasida muvozanat o'rnatilganda dominant markaz hosil bo'ladi»"
+  },
+  {
+   "q": "Ish kuni davomida ishchanlik qanday egri chiziq hosil qiladi?",
+   "c": "Yetti davrdan iborat egri chiziq",
+   "w": [
+    "Uch davrdan iborat egri chiziq",
+    "Ikki davrdan iborat egri chiziq",
+    "Besh davrdan iborat egri chiziq"
+   ],
+   "x": "«Ish kuni davomida ishchanlik yetti davrdan iborat egri chiziq hosil qiladi»"
+  },
+  {
+   "q": "Tez rivojlanuvchi o'tkir charchash qaysi mehnatda paydo bo'ladi?",
+   "c": "Yuk tashuvchi va qazuvchi mehnatida",
+   "w": [
+    "Konveyer liniyasidagi mehnatda",
+    "Boshqaruv pultidagi mehnatda",
+    "Yengil ishda va tushlik tanaffusida"
+   ],
+   "x": "«yuk tashuvchi, g'isht teruvchi va qazuvchi mehnatida»"
+  },
+  {
+   "q": "Charchashning mohiyatini qaysi nazariya tushuntiradi?",
+   "c": "Markaziy asab tizimi nazariyasi",
+   "w": [
+    "Sut kislotasi to'planishi nazariyasi",
+    "Energiya tanqisligi nazariyasi",
+    "Zaharlanish nazariyasi"
+   ],
+   "x": "«Charchashning mohiyatini markaziy asab tizimi nazariyasi tushuntiradi»"
+  },
+  {
+   "q": "Kuchli charchash nimalarga olib keladi?",
+   "c": "Nevrozlar, yurak-qon tomir kasalliklari, gipertoniya va yara kasalligiga",
+   "w": [
+    "Mushaklardagi energiya tanqisligi, zaharlanish va sut kislotasi to'planishiga",
+    "Himoya tormozlanishi, inersion tormozlanish va ishdan keyingi qo'zg'alishga",
+    "Dinamik stereotip, dominant markaz va ikkinchi signal tizimiga"
+   ],
+   "x": "«Kuchli charchash nevrozlar, yurak-qon tomir kasalliklari, gipertoniya va yara kasalligiga olib keladi»"
+  },
+  {
+   "q": "Ishchanlikni oshirish chora-tadbirlari qaysi uch guruhga birlashadi?",
+   "c": "Umumtexnik, gigienik va fiziologik",
+   "w": [
+    "Texnik, tibbiy va ijtimoiy",
+    "Umumtexnik, sanitar va psixologik",
+    "Gigienik, fiziologik va texnik"
+   ],
+   "x": "«Ishchanlikni oshirish chora-tadbirlari uch guruhga birlashadi: umumtexnik, gigienik va fiziologik»"
+  },
+  {
+   "q": "Katta jismoniy kuch talab etadigan ishda tanaffuslar qanday bo'lgani ma'qul?",
+   "c": "Kamdan-kam, ammo uzoqroq",
+   "w": [
+    "Doimo qisqa va asabni tarang qiladigan",
+    "Faqat ish kunining o'rtasida o'tadigan",
+    "Kamdan-kam va qisqaroq"
+   ],
+   "x": "«katta jismoniy kuch talab etadigan ishda esa kamdan-kam, ammo uzoqroq bo'lgani ma'qul»"
+  }
+ ]
+}

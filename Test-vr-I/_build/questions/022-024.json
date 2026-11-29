@@ -1,0 +1,318 @@
+{
+ "022": [
+  {
+   "q": "Chiqarish balandligi 2 m dan 36 m gacha oshganda oltingugurt dioksidi konsentratsiyasi qanday o'zgaradi?",
+   "c": "Oltingugurt dioksidi 159 marta kamayadi",
+   "w": [
+    "Oltingugurt dioksidi 416 marta kamayadi",
+    "Oltingugurt dioksidi 36 marta kamayadi",
+    "Oltingugurt dioksidi 2 marta kamayadi"
+   ],
+   "x": "«Chiqarish balandligi 2 m dan 36 m gacha oshganda chang konsentratsiyasi 416 marta, oltingugurt dioksidi 159 marta kamayadi»"
+  },
+  {
+   "q": "Turar joy qurilishida shamol tezligi qanchadan yuqori bo'lsa kuchaygan hisoblanadi?",
+   "c": "Shamol tezligi 5-7 m/s dan yuqori bo'lsa",
+   "w": [
+    "Shamol tezligi 1 m/s dan yuqori bo'lsa",
+    "Shamol tezligi 2 m/s dan yuqori bo'lsa",
+    "Shamol tezligi 10 m/s dan yuqori bo'lsa"
+   ],
+   "x": "«shamol tezligi 5-7 m/s dan yuqori bo'lsa kuchaygan hisoblanadi»"
+  },
+  {
+   "q": "Mineral o'g'it korxonalari yilda kunlarning qancha qismida tuman kuzatiladigan hududlarga joylashtirilmaydi?",
+   "c": "Yilda kunlarning 30-40 foizida",
+   "w": [
+    "Yilda kunlarning 50-60 foizida",
+    "Yilda kunlarning 1-2 foizida",
+    "Yilda kunlarning 10-12 foizida"
+   ],
+   "x": "«yilda kunlarning 30-40 foizida yoki qishda 50-60 foizidan ortiq kunda tuman kuzatiladigan hududlarga ham tegishli»"
+  },
+  {
+   "q": "Mineral o'g'it korxonalaridan xo'jalik-ichimlik suvi manbalarigacha qancha masofa saqlanadi?",
+   "c": "Kamida 2 km masofa saqlanadi",
+   "w": [
+    "Kamida 1 km masofa saqlanadi",
+    "Kamida 4 km masofa saqlanadi",
+    "Kamida 200 m masofa saqlanadi"
+   ],
+   "x": "«Xo'jalik-ichimlik suvidan foydalanish manbalari va baliqchilik havzalarigacha kamida 2 km masofa saqlanadi»"
+  },
+  {
+   "q": "SMZ qanchadan katta bo'lishi talab qilinadigan korxonalar aholi punktlaridan tashqarida joylashtiriladi?",
+   "c": "SMZ 3000 m dan katta bo'lsa",
+   "w": [
+    "SMZ 1000 m dan katta bo'lsa",
+    "SMZ 500 m dan katta bo'lsa",
+    "SMZ 300 m dan katta bo'lsa"
+   ],
+   "x": "«Sanitariya-muhofaza zonasi 3000 m dan katta bo'lishi talab qilinadigan korxonalar shahar va boshqa aholi punktlaridan tashqarida joylashtiriladi»"
+  },
+  {
+   "q": "Tashlama quvur balandligi bino yoki uskuna balandligidan kamida necha barobar katta bo'lishi kerak?",
+   "c": "Kamida 1,8 barobar katta",
+   "w": [
+    "Kamida 10 barobar katta",
+    "Kamida 5 barobar katta",
+    "Kamida 3 barobar katta"
+   ],
+   "x": "«quvur balandligi bino yoki yonidagi uskuna balandligidan kamida 1,8 barobar katta bo'lishi kerak»"
+  },
+  {
+   "q": "Issiq va baland chiqindilarda eng yuqori ifloslanish zonasi quvur balandligidan qanday uzoqlikda joylashadi?",
+   "c": "Quvur balandligidan 10-40 marta uzoqlikda",
+   "w": [
+    "Quvur balandligidan 2-4 marta uzoqlikda",
+    "Quvur balandligidan 30-40 marta uzoqlikda",
+    "Quvur balandligidan 50-60 marta uzoqlikda"
+   ],
+   "x": "«Issiq va baland chiqindilarda eng yuqori ifloslanish zonasi quvur balandligidan 10-40 marta uzoqlikda joylashadi»"
+  },
+  {
+   "q": "Aeratsiya fonarlarining uzunligi qanchadan oshmasligi kerak?",
+   "c": "Uzunligi 120 m dan oshmasligi kerak",
+   "w": [
+    "Uzunligi 60 m dan oshmasligi kerak",
+    "Uzunligi 200 m dan oshmasligi kerak",
+    "Uzunligi 12 m dan oshmasligi kerak"
+   ],
+   "x": "«Fonarlar shamoldan himoyalangan, uzunligi 120 m dan oshmaydigan»"
+  },
+  {
+   "q": "Korxona hududidagi havoda zararli moddalar miqdori ish o'rni havosi uchun ruxsat etilgan konsentratsiyaning qancha qismidan oshmasligi kerak?",
+   "c": "Ruxsat etilgan konsentratsiyaning 30 foizidan",
+   "w": [
+    "Ruxsat etilgan konsentratsiyaning 50 foizidan",
+    "Ruxsat etilgan konsentratsiyaning 10 foizidan",
+    "Ruxsat etilgan konsentratsiyaning 60 foizidan"
+   ],
+   "x": "«ish o'rni havosi uchun ruxsat etilgan konsentratsiyaning 30 foizidan oshmasligi»"
+  },
+  {
+   "q": "ShNQ 2.09.02-19 qoidalari qaysi hujjat o'rnini egallagan?",
+   "c": "SNiP 2.09.02-85 o'rnini egallagan",
+   "w": [
+    "SNiP 2.09.02-19 o'rnini egallagan",
+    "ShNQ 2.09.02-85 o'rnini egallagan",
+    "SNiP 15-85 o'rnini egallagan"
+   ],
+   "x": "«SNiP 2.09.02-85 o'rnini egallagan»"
+  }
+ ],
+ "023": [
+  {
+   "q": "Atmosfera havosi ifloslanishini kuzatish uchun qaysi toifadagi postlar o'rnatiladi?",
+   "c": "Statsionar, yo'nalishli va alanga osti postlari",
+   "w": [
+    "Statsionar, tayanch va avtomatik postlar",
+    "Yo'nalishli, tayanch va tezkor postlar",
+    "Statsionar, harakatdagi va laboratoriya postlari"
+   ],
+   "x": "«uch toifadagi postlar o'rnatiladi: statsionar, yo'nalishli va alanga osti postlari»"
+  },
+  {
+   "q": "Yo'nalishli postlarda namuna qanday olinadi?",
+   "c": "Harakatdagi avtolaboratoriya yordamida maxsus nuqtalardan namuna olinadi",
+   "w": [
+    "Mo'ri quvurlari ostida manbaning ta'sir doirasi uchun namuna olinadi",
+    "Ma'lum vaqtlarda namuna olib, keyin laboratoriyada tahlil qilinadi",
+    "Asboblar bilan uzluksiz qayd etish orqali namuna olinadi"
+   ],
+   "x": "«harakatdagi avtolaboratoriya yordamida olinadi»"
+  },
+  {
+   "q": "500 mingdan ko'p aholida statsionar postlarning eng kam soni qancha?",
+   "c": "500 mingdan ko'p aholida 5-10 ta",
+   "w": [
+    "500 mingdan ko'p aholida 10-20 ta",
+    "500 mingdan ko'p aholida 3-5 ta",
+    "500 mingdan ko'p aholida 2-3 ta"
+   ],
+   "x": "«500 mingdan ko'p bo'lganda 5-10 ta»"
+  },
+  {
+   "q": "Notekis relyefda va ifloslanish ko'p joyda qanday oraliqda post qo'yiladi?",
+   "c": "Har 0,5-5 km ga bitta post",
+   "w": [
+    "Har 10-20 km ga bitta post",
+    "Har 1,5-3,5 km ga bitta post",
+    "Har 100-200 km ga bitta post"
+   ],
+   "x": "«har 0,5-5 km ga bitta post qo'yiladi»"
+  },
+  {
+   "q": "Statsionar postlarda qaysi uch dastur qo'llanadi?",
+   "c": "To'liq, to'liq bo'lmagan va qisqartirilgan",
+   "w": [
+    "To'liq, kundalik va qisqartirilgan",
+    "To'liq bo'lmagan, kundalik va qisqartirilgan",
+    "Bir martalik, sutkalik va yillik"
+   ],
+   "x": "«Statsionar postlarda uch dastur qo'llanadi: to'liq, to'liq bo'lmagan va qisqartirilgan»"
+  },
+  {
+   "q": "To'liq dasturda kuzatuv mahalliy vaqt bilan qaysi soatlarda o'tkaziladi?",
+   "c": "Kuzatuv soat 1, 7, 13 va 19 da o'tkaziladi",
+   "w": [
+    "Kuzatuv soat 7, 8, 9 va 13 da o'tkaziladi",
+    "Kuzatuv soat 5, 6, 21 va 22 da o'tkaziladi",
+    "Kuzatuv soat 7 va 13 da o'tkaziladi"
+   ],
+   "x": "«mahalliy vaqt bilan soat 1, 7, 13 va 19 da kamida to'rt marta namuna olib o'tkaziladi»"
+  },
+  {
+   "q": "Yerga yaqin konsentratsiya yer yuzasidan qanday balandlikda aniqlanadi?",
+   "c": "1,5 dan 3,5 m gacha balandlikda",
+   "w": [
+    "2 dan 5 m gacha balandlikda",
+    "0,5 dan 1 m gacha balandlikda",
+    "5 dan 7 m gacha balandlikda"
+   ],
+   "x": "«Yerga yaqin konsentratsiya yer yuzasidan 1,5 dan 3,5 m gacha balandlikda aniqlanadi»"
+  },
+  {
+   "q": "Bir martalik miqdorni aniqlash uchun namuna olish qancha davom etadi?",
+   "c": "20-30 daqiqa davom etadi",
+   "w": [
+    "24 soat davom etadi",
+    "3 soat davom etadi",
+    "7 daqiqa davom etadi"
+   ],
+   "x": "«Bir martalik miqdorni aniqlash uchun namuna olish 20-30 daqiqa davom etadi»"
+  },
+  {
+   "q": "Azot dioksidi uchun bir martalik REM qancha?",
+   "c": "Bir martalik REM 0,085 mg/m3",
+   "w": [
+    "Bir martalik REM 0,06 mg/m3",
+    "Bir martalik REM 0,04 mg/m3",
+    "Bir martalik REM 0,5 mg/m3"
+   ],
+   "x": "«Azot dioksidi uchun bir martalik REM 0,085, o'rtacha sutkalik 0,06 va o'rtacha yillik 0,04 mg/m3 ga teng»"
+  },
+  {
+   "q": "Azot dioksidi bilan oltingugurt dioksidi uchun yig'indi chegarasi qancha?",
+   "c": "Yig'indi chegarasi 1,6",
+   "w": [
+    "Yig'indi chegarasi 1,8",
+    "Yig'indi chegarasi 0,8",
+    "Yig'indi chegarasi 0,4"
+   ],
+   "x": "«Azot dioksidi bilan oltingugurt dioksidi uchun yig'indi chegarasi 1,6»"
+  }
+ ],
+ "024": [
+  {
+   "q": "Maydoncha tanlash qaysi bosqichda o'tkaziladi?",
+   "c": "Texnik-iqtisodiy asoslash bosqichida",
+   "w": [
+    "Bosh reja tasdiqlash bosqichida",
+    "Chiqindilarni hisoblash bosqichida",
+    "Grafik materiallar bosqichida"
+   ],
+   "x": "«Maydoncha tanlash texnik-iqtisodiy asoslash bosqichida o'tkaziladi»"
+  },
+  {
+   "q": "2025-yil 29-sentabrgacha amalda bo'lgan tartibda maydoncha tanlashda nechta guruh material o'rganilgan?",
+   "c": "To'qqiz guruh material o'rganilgan",
+   "w": [
+    "Besh guruh material o'rganilgan",
+    "To'rt guruh material o'rganilgan",
+    "Olti guruh material o'rganilgan"
+   ],
+   "x": "«to'qqiz guruh material o'rganilgan»"
+  },
+  {
+   "q": "Materiallarning birinchi guruhida nimalar keltiriladi?",
+   "c": "Fizik-geografik va aeroklimatik sharoitlar, relyef va fon ifloslanishi",
+   "w": [
+    "Ishlab chiqarish xarakteri, quvvati va moddalar ro'yxati",
+    "Chiqindilarning miqdoriy va sifat tavsifi hamda qarorlar",
+    "Avariyaviy va zalpli chiqindilar hamda hisob natijalari"
+   ],
+   "x": "«Birinchi guruhda rayon, punkt va maydonni tanlash asoslanadi: fizik-geografik va aeroklimatik sharoitlar, relyef hamda ekologiya va gidrometeorologiya organlarining fon ifloslanishi haqidagi ma'lumotlari keltiriladi»"
+  },
+  {
+   "q": "To'rtinchi guruh nimani o'z ichiga oladi?",
+   "c": "Chiqindilarning sifat va miqdoriy tavsifini",
+   "w": [
+    "Avariyaviy va zalpli chiqindilar haqidagi ma'lumotni",
+    "Kutilayotgan ifloslanish hisobini",
+    "Iqtisodiy samaradorlik va zararni baholashni"
+   ],
+   "x": "«To'rtinchi guruh chiqindilarning sifat va miqdoriy tavsifini o'z ichiga oladi»"
+  },
+  {
+   "q": "Oltinchi guruhda qaysi ma'lumotlar o'rganiladi?",
+   "c": "Avariyaviy va zalpli chiqindilar haqidagi ma'lumotlar",
+   "w": [
+    "Kutilayotgan ifloslanish hisobi haqidagi ma'lumotlar",
+    "Havo havzasi ifloslanishini oldini oluvchi qarorlar",
+    "Vaziyat rejasi va shamol atirguli haqidagi ma'lumotlar"
+   ],
+   "x": "«Oltinchi guruhda atmosferaga mumkin bo'lgan avariyaviy va zalpli chiqindilar haqidagi ma'lumotlar o'rganiladi»"
+  },
+  {
+   "q": "Yettinchi guruhda nima hisoblanadi?",
+   "c": "Atmosfera havosining kutilayotgan ifloslanishi",
+   "w": [
+    "Chiqindilarning sifat va miqdoriy tavsifi",
+    "Iqtisodiy zarar va tadbirlar samaradorligi",
+    "Zona masofasining qisqartirish muddati"
+   ],
+   "x": "«Yettinchi guruhda atmosfera havosining kutilayotgan ifloslanishi hisoblanadi»"
+  },
+  {
+   "q": "Avvalgi tartibda zona masofasini qisqartirishga qaysi yo'nalishlarda yo'l qo'yilmagan?",
+   "c": "Shamol takrorlanishi 12,5 foizdan yuqori yo'nalishlarda",
+   "w": [
+    "Shamol takrorlanishi 5 foizdan yuqori yo'nalishlarda",
+    "Shamol takrorlanishi 20 foizdan yuqori yo'nalishlarda",
+    "Shamol takrorlanishi 1,5 foizdan yuqori yo'nalishlarda"
+   ],
+   "x": "«Shamol takrorlanishi 12,5 foizdan yuqori yo'nalishlarda zona masofasini qisqartirishga yo'l qo'yilmagan»"
+  },
+  {
+   "q": "3-5 sinfdagi obyektlarda masofani qisqartirish uchun laboratoriya-instrumental tahlil kamida qancha davom etishi kerak?",
+   "c": "Kamida o'ttiz kun",
+   "w": [
+    "Kamida ellik kun",
+    "Kamida bir kun",
+    "Kamida bir yil"
+   ],
+   "x": "«3-5 sinfdagi obyektlarda kamida o'ttiz kun laboratoriya-instrumental tahlil kerak»"
+  },
+  {
+   "q": "3-sinf obyektlar uchun sanitariya-muhofaza zonasi masofasi qancha?",
+   "c": "3-sinf uchun 300 m",
+   "w": [
+    "3-sinf uchun 500 m",
+    "3-sinf uchun 100 m",
+    "3-sinf uchun 50 m"
+   ],
+   "x": "«3-sinf uchun 300 m, 4-sinf uchun 100 m va 5-sinf uchun 50 m»"
+  },
+  {
+   "q": "Fon konsentratsiyalari kim tomonidan gigiyenik baholanishi lozim?",
+   "c": "Sanitariya nazorati organlari tomonidan",
+   "w": [
+    "Loyiha tashkilotlari tomonidan",
+    "Ekologiya organlari tomonidan",
+    "Gidrometeorologiya organlari tomonidan"
+   ],
+   "x": "«Fon konsentratsiyalari sanitariya nazorati organlari tomonidan gigiyenik baholanishi lozim»"
+  },
+  {
+   "q": "Iqtisodiy baho sanitariya talabiga nisbatan qanday?",
+   "c": "Sanitariya talabini almashtirmaydi",
+   "w": [
+    "Sanitariya talabidan ustun turadi",
+    "Sanitariya talabini bekor qiladi",
+    "Sanitariya talabi o'rniga qo'llanadi"
+   ],
+   "x": "«Iqtisodiy baho sanitariya talabini almashtirmaydi»"
+  }
+ ]
+}

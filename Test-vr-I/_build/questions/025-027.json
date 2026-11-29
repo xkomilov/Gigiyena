@@ -1,0 +1,308 @@
+{
+ "025": [
+  {
+   "q": "Sanitariya-muhofaza zonasi deb qanday hududga aytiladi?",
+   "c": "Miqdori ruxsat etilgan miqdorgacha kamaytirilishi zarur bo'lgan hudud",
+   "w": [
+    "Korxonaning ichki hududidagi ifloslantiruvchi manba joylashgan hudud",
+    "Aholi turar joylari ajratilgan, ishchilar yashaydigan hudud",
+    "Ifloslantiruvchi moddalar chiqarmaydigan korxonalar joylashgan hudud"
+   ],
+   "x": "«aholi turar joylari uchun ruxsat etilgan miqdorgacha (REM) kamaytirilishi zarur bo'lgan hududga aytiladi»"
+  },
+  {
+   "q": "Zona masofasi qaysi oraliqda o'lchanadi?",
+   "c": "Ifloslantiruvchi manba bilan turar joylar oralig'ida",
+   "w": [
+    "Korxona chegarasi bilan aholi turar joylari oralig'ida",
+    "Korxonaning ichki hududi bilan manba oralig'ida",
+    "Sanoat zonasi bilan dam olish joylari oralig'ida"
+   ],
+   "x": "«Masofa aynan manba bilan aholi turar joylari oralig'ida o'lchanadi»"
+  },
+  {
+   "q": "Bir nechta omilning birgalikdagi REM yig'indisi qanchadan oshmasligi kerak?",
+   "c": "Yig'indi 0,8 dan oshmasligi kerak",
+   "w": [
+    "Yig'indi 1 dan oshmasligi kerak",
+    "Yig'indi 0,5 dan oshmasligi kerak",
+    "Yig'indi 10 dan oshmasligi kerak"
+   ],
+   "x": "«ularning birgalikdagi REM yig'indisi 0,8 dan oshmasligi kerak»"
+  },
+  {
+   "q": "Obyektlar ishlab chiqarish turiga qarab nechta xavflilik sinfiga bo'linadi?",
+   "c": "Obyektlar besh xavflilik sinfiga bo'linadi",
+   "w": [
+    "Obyektlar uch xavflilik sinfiga bo'linadi",
+    "Obyektlar olti xavflilik sinfiga bo'linadi",
+    "Obyektlar ikki xavflilik sinfiga bo'linadi"
+   ],
+   "x": "«Obyektlar ishlab chiqarish turiga qarab besh xavflilik sinfiga bo'linadi»"
+  },
+  {
+   "q": "Birinchi sinfga qaysi parrandachilik fermalari kiradi?",
+   "c": "400 000 dan ortiq tovuq saqlanadigan parrandachilik fermalari",
+   "w": [
+    "40 000 dan ortiq tovuq saqlanadigan parrandachilik fermalari",
+    "4000 dan ortiq tovuq saqlanadigan parrandachilik fermalari",
+    "1000 dan ortiq tovuq saqlanadigan parrandachilik fermalari"
+   ],
+   "x": "«400 000 dan ortiq tovuq saqlanadigan parrandachilik fermalari kiradi»"
+  },
+  {
+   "q": "Qaysi korxonalar ikkinchi sinfga kiradi?",
+   "c": "Sement ishlab chiqarish, paxta tozalash va avtomobil sanoati",
+   "w": [
+    "Pestitsidlar va portlovchi moddalar ishlab chiqarish",
+    "Neftni qayta ishlash va parrandachilik fermalari",
+    "Qo'rg'oshin ishlatilmaydigan tipografiyalar"
+   ],
+   "x": "«Ikkinchi sinfda sement ishlab chiqarish, paxta tozalash va avtomobil sanoati»"
+  },
+  {
+   "q": "Zonani necha barobargacha kengaytirishga ayrim hollarda yo'l qo'yiladi?",
+   "c": "10 barobargacha kengaytirishga yo'l qo'yiladi",
+   "w": [
+    "2 barobargacha kengaytirishga yo'l qo'yiladi",
+    "5 barobargacha kengaytirishga yo'l qo'yiladi",
+    "20 barobargacha kengaytirishga yo'l qo'yiladi"
+   ],
+   "x": "«Zonani 10 barobargacha kengaytirishga ayrim hollarda yo'l qo'yiladi»"
+  },
+  {
+   "q": "Tabiiy gaz qazib olishda vodorod sulfidi 20 % va undan ko'p bo'lsa zona qancha belgilanadi?",
+   "c": "Zona 8000 m gacha",
+   "w": [
+    "Zona 5000 m gacha",
+    "Zona 6 km gacha",
+    "Zona 1000 m gacha"
+   ],
+   "x": "«vodorod sulfidi 20 % va undan ko'p bo'lsa 8000 m gacha»"
+  },
+  {
+   "q": "2 va 3-sinf obyektlar uchun zona maydonining qancha qismi ko'kalamzorlashtirilishi kerak?",
+   "c": "Zona maydonining 50 foizi",
+   "w": [
+    "Zona maydonining 40 foizi",
+    "Zona maydonining 60 foizi",
+    "Zona maydonining 10 foizi"
+   ],
+   "x": "«1-sinf obyektlar uchun zona maydonining 40 foizi, 2 va 3-sinf uchun 50 foizi, 4 va 5-sinf uchun 60 foizi»"
+  },
+  {
+   "q": "Ko'kalamzorlashtirilgan zonadan o'tgan sanoat changi va gazlari konsentratsiyasi qanday bo'ladi?",
+   "c": "Ikki baravar kam bo'ladi",
+   "w": [
+    "Uch baravar kam bo'ladi",
+    "Besh baravar kam bo'ladi",
+    "Ikki baravar ko'p bo'ladi"
+   ],
+   "x": "«konsentratsiyasi ko'kalamzorlashtirilmagan shunday zonaga nisbatan ikki baravar kam bo'ladi»"
+  }
+ ],
+ "026": [
+  {
+   "q": "Xavflilik oshgan sari SMZ masofasi 50 m dan 1000 m gacha necha baravar kengayadi?",
+   "c": "Yigirma baravar kengayadi",
+   "w": [
+    "Ikki baravar kengayadi",
+    "Uch baravar kengayadi",
+    "Besh baravar kengayadi"
+   ],
+   "x": "«masofa 50 m dan 1000 m gacha, ya'ni yigirma baravar kengayadi»"
+  },
+  {
+   "q": "2-sinf SMZ masofasi birinchi sinfdagidan necha baravar qisqa?",
+   "c": "Ikki baravar qisqa",
+   "w": [
+    "Uch baravar qisqa",
+    "Besh baravar qisqa",
+    "Yigirma baravar qisqa"
+   ],
+   "x": "«SMZ masofasi 500 m, ya'ni birinchi sinfdagidan ikki baravar qisqa»"
+  },
+  {
+   "q": "3-sinf SMZ masofasi ikkinchi sinfga nisbatan qancha qisqaradi?",
+   "c": "200 m ga qisqaradi",
+   "w": [
+    "100 m ga qisqaradi",
+    "300 m ga qisqaradi",
+    "50 m ga qisqaradi"
+   ],
+   "x": "«SMZ masofasi 300 m bo'lib, ikkinchi sinfga nisbatan 200 m ga qisqaradi»"
+  },
+  {
+   "q": "Beshinchi sinfga qaysi korxonalar kiradi?",
+   "c": "Qo'rg'oshin ishlatilmaydigan tipografiyalar, gilam, qozon",
+   "w": [
+    "Pestitsidlar, portlovchi moddalar, neftni qayta ishlash",
+    "Sement, paxta tozalash va avtomobil sanoati",
+    "Sovun, glitserin, parfyumeriya va poliuretan"
+   ],
+   "x": "«Beshinchi sinf eng kam xavfli obyektlarni qamrab oladi: makulaturadan qog'oz, gugurt va qozon ishlab chiqarish, metallni qayta ishlash, qo'rg'oshin ishlatilmaydigan tipografiyalar, ip va jun gazlamalar, ipak to'qish, gilam»"
+  },
+  {
+   "q": "Tarkibida 1,5 dan 3 foizgacha vodorod sulfidi bo'lgan tabiiy gaz konlarida masofa qancha bo'lishi mumkin?",
+   "c": "Masofa 5000 m gacha",
+   "w": [
+    "Masofa 1000 m gacha",
+    "Masofa 8000 m gacha",
+    "Masofa 6 km gacha"
+   ],
+   "x": "«Tarkibida 1,5 dan 3 foizgacha vodorod sulfidi bo'lgan tabiiy gaz konlarida masofa 5000 m gacha»"
+  },
+  {
+   "q": "Qaysi xomashyoni qayta ishlashda 1-sinf uchun 1000 m yetarli bo'lmaydi?",
+   "c": "Og'irlik bo'yicha 1 foizdan ko'p oltingugurt birikmasi bor uglevodorod xomashyosi",
+   "w": [
+    "Og'irlik bo'yicha 1 foizdan kam oltingugurt birikmasi bor uglevodorod xomashyosi",
+    "Og'irlik bo'yicha 20 foizdan ko'p oltingugurt birikmasi bor uglevodorod xomashyosi",
+    "Og'irlik bo'yicha 5 foizdan kam oltingugurt birikmasi bor uglevodorod xomashyosi"
+   ],
+   "x": "«Og'irlik bo'yicha 1 foizdan ko'p oltingugurt birikmasi bor uglevodorod xomashyosini qayta ishlashda zona oshiriladi»"
+  },
+  {
+   "q": "Oqova suv qurilmalarida shamol yo'nalishida joylashmagan turar joylar uchun o'lcham qanday o'zgaradi?",
+   "c": "O'lcham 25 foizgacha qisqartiriladi",
+   "w": [
+    "O'lcham 25 foizgacha oshiriladi",
+    "O'lcham ikki baravargacha qisqartiriladi",
+    "O'lcham ikki baravargacha oshiriladi"
+   ],
+   "x": "«shamol yo'nalishida joylashmagan turar joylar uchun esa 25 foizgacha qisqartiriladi»"
+  },
+  {
+   "q": "Patogenligi bo'yicha 1-2-guruhga kiruvchi spora hosil qiluvchi mikroorganizmlarni ishlab chiqarishda SMZ qancha belgilanishi mumkin?",
+   "c": "SMZ 6 km gacha",
+   "w": [
+    "SMZ 500 m gacha",
+    "SMZ 8 km gacha",
+    "SMZ 2 km gacha"
+   ],
+   "x": "«spora hosil qiluvchi turlar uchun SMZ 6 km gacha belgilanishi mumkin»"
+  },
+  {
+   "q": "Kuchlanishi 500 kV gacha bo'lgan liniyalarda aholi yashamaydigan hududlarda elektr maydoni qanchadan oshmasligi kerak?",
+   "c": "Elektr maydoni 20 kV/m dan oshmasligi kerak",
+   "w": [
+    "Elektr maydoni 10 kV/m dan oshmasligi kerak",
+    "Elektr maydoni 1 kV/m dan oshmasligi kerak",
+    "Elektr maydoni 0,5 kV/m dan oshmasligi kerak"
+   ],
+   "x": "«aholi yashamaydigan hududlarda 20 kV/m dan oshmasligi kerak»"
+  },
+  {
+   "q": "Ochiq avtoturargohda 101-300 ta avtomobil uchun turar joy derazali tomonigacha masofa qancha?",
+   "c": "101-300 ta uchun 25 m",
+   "w": [
+    "101-300 ta uchun 10 m",
+    "101-300 ta uchun 12 m",
+    "101-300 ta uchun 35 m"
+   ],
+   "x": "«101-300 ta uchun 25 m va 300 dan ortiq uchun 35 m talab etiladi»"
+  }
+ ],
+ "027": [
+  {
+   "q": "SMZ qanday o'simliklar bilan ko'kalamzorlashtirilishi lozim?",
+   "c": "Gazlar ta'siriga chidamli o'simliklar",
+   "w": [
+    "Mevali daraxtlar va sabzavot ekinlari",
+    "Oziq-ovqat yetishtirish uchun ekinlar",
+    "Ifloslanishga chidamsiz o'simliklar"
+   ],
+   "x": "«SMZ gazlar ta'siriga chidamli o'simliklar bilan ko'kalamzorlashtirilishi lozim»"
+  },
+  {
+   "q": "Havo changlanishi quyosh radiatsiyasini qancha foizga kamaytiradi?",
+   "c": "Quyosh radiatsiyasini 15-20 foizga kamaytiradi",
+   "w": [
+    "Quyosh radiatsiyasini 5 foizga kamaytiradi",
+    "Quyosh radiatsiyasini 30 foizga kamaytiradi",
+    "Quyosh radiatsiyasini 90 foizga kamaytiradi"
+   ],
+   "x": "«Havo changlanishi quyosh radiatsiyasini 15-20 foizga kamaytiradi»"
+  },
+  {
+   "q": "Chang zarrachasi qanday o'lchamda bo'lsa o'pkaga tushadi?",
+   "c": "Chang zarrachasi 0,3 mkm bo'lsa",
+   "w": [
+    "Chang zarrachasi 1-5 mkm bo'lsa",
+    "Chang zarrachasi 15 mkm bo'lsa",
+    "Chang zarrachasi 90 mkm bo'lsa"
+   ],
+   "x": "«Chang zarrachasi 0,3 mkm bo'lsa o'pkaga tushadi»"
+  },
+  {
+   "q": "Avtotransport gazlari bilan kuchli gazlangan hududlarda eng yaxshi sanitar vazifani qaysi daraxt bajaradi?",
+   "c": "Balzamli terak",
+   "w": [
+    "Mayda bargli jo'ka",
+    "Shumtol",
+    "Siren"
+   ],
+   "x": "«eng yaxshi sanitar vazifasini balzamli terak bajaradi»"
+  },
+  {
+   "q": "Kuchsiz davriy gazlanish zonasida qaysi o'simliklar ko'p miqdorda oltingugurt yutadi?",
+   "c": "Qayrag'och, zarang, qoraqarag'ay va tuya",
+   "w": [
+    "Balzamli terak, jo'ka, shumtol va siren",
+    "Jo'ka, shumtol va terak",
+    "Ignabargli turlar va maysazorlar"
+   ],
+   "x": "«qayrag'och, zarang, qoraqarag'ay va tuya barglari ko'p miqdorda oltingugurt yutadi»"
+  },
+  {
+   "q": "Qaysi turlar chorvachilik fermalari va hojatxonalardan tarqaladigan hidni yaxshi yo'qotadi?",
+   "c": "Ignabargli turlar",
+   "w": [
+    "Bargli daraxtlar",
+    "Mayda bargli turlar",
+    "Maysazorlar"
+   ],
+   "x": "«Ignabargli turlar chorvachilik fermalari, mol qo'ralari, kompost chuqurlari va hojatxonalardan tarqaladigan hidni yaxshi yo'qotadi»"
+  },
+  {
+   "q": "Bargli daraxtlar tovush energiyasining qancha qismini yutadi?",
+   "c": "Tovush energiyasining 25 foizini yutadi",
+   "w": [
+    "Tovush energiyasining 74 foizini yutadi",
+    "Tovush energiyasining 50 foizini yutadi",
+    "Tovush energiyasining 90 foizini yutadi"
+   ],
+   "x": "«Bargli daraxtlar tovush energiyasining 25 foizini yutadi, 74 foizini qaytaradi va sochadi»"
+  },
+  {
+   "q": "Yaxshi rivojlangan daraxtlar shovqinni qancha pasaytiradi?",
+   "c": "Shovqinni 17-23 dB ga pasaytiradi",
+   "w": [
+    "Shovqinni 6-8 dB ga pasaytiradi",
+    "Shovqinni 15-24 dB ga pasaytiradi",
+    "Shovqinni 40-60 dB ga pasaytiradi"
+   ],
+   "x": "«Yaxshi rivojlangan daraxtlar shovqinni 17-23 dB ga pasaytiradi»"
+  },
+  {
+   "q": "SMZning ko'kalamzorlashtirilgan qismlari qaysi guruhga kiradi?",
+   "c": "Maxsus maqsadli guruhga",
+   "w": [
+    "Umumiy foydalanish guruhiga",
+    "Cheklangan foydalanish guruhiga",
+    "Dam olish guruhiga"
+   ],
+   "x": "«SMZning ko'kalamzorlashtirilgan qismlari, yo'l bo'yi ekinlari va ko'chatzorlar maxsus maqsadli guruhga kiradi»"
+  },
+  {
+   "q": "Daraxtsiz hududlarda katta va o'rta shaharlar uchun shamol tomonidan himoya polosasi qancha kenglikda yaratiladi?",
+   "c": "Katta va o'rta shaharlar uchun 100 m",
+   "w": [
+    "Katta va o'rta shaharlar uchun 500 m",
+    "Katta va o'rta shaharlar uchun 50 m",
+    "Katta va o'rta shaharlar uchun 20 m"
+   ],
+   "x": "«eng yirik va yirik shaharlar uchun 500 m, katta va o'rta shaharlar uchun 100 m»"
+  }
+ ]
+}
