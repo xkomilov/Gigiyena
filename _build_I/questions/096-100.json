@@ -1,0 +1,512 @@
+{
+  "096": [
+    {
+      "q": "Koagulyatsiya usulida suv qanday rangsizlantiriladi?",
+      "c": "Koagulyant va flokulyant qo'shilganda kolloid zarrachalar yiriklashib cho'kadi",
+      "w": [
+        "Ammiak va xlor ketma-ket qo'shilib xloraminlar hosil bo'ladi",
+        "Suvga yuqori dozada xlor qo'shilib qoldiq xlor 1–5 mg ga yetkaziladi",
+        "Suvga ozon qo'shilib, qoldiq ozon aralashtirish kamerasidan keyin aniqlanadi"
+      ],
+      "x": "«Rangsizlantirishning keng tarqalgan usuli koagulyatsiya: suvga koagulyant va flokulyant qo'shilganda mayda kolloid zarrachalar yiriklashib cho'kadi»"
+    },
+    {
+      "q": "Suvning rangi nimalarga bog'liq?",
+      "c": "Erigan va kolloid holatdagi organik moddalarga",
+      "w": [
+        "Suv oqimining tezligi va sarfiga",
+        "Suvdagi qoldiq xlor konsentratsiyasiga",
+        "Havzaning kengligi va o'rtacha chuqurligiga"
+      ],
+      "x": "«Suvning rangi unda erigan va kolloid holatdagi organik moddalarga bog'liq»"
+    },
+    {
+      "q": "Ozonlashning afzalligi nimada?",
+      "c": "Suvga o'zining maza va hidini bermaydi, pH va haroratiga bog'liq bo'lmay ishlaydi",
+      "w": [
+        "Qoldiq xlor 1–5 mg ga yetadi va suvni darrov ichish mumkin",
+        "Bakteritsid ta'siri oddiy xlorlashga nisbatan uzoqroq davom etadi",
+        "Fenol va neft mahsulotlari bo'lgan suvning hid va ta'mini yo'qotadi"
+      ],
+      "x": "«suvga o'zining maza va hidini bermaydi, suvning pH va haroratiga bog'liq bo'lmay ishlaydi»"
+    },
+    {
+      "q": "Ozonlash natijasi qanday qoldiq ozon bilan nazorat qilinadi?",
+      "c": "1 litr suvda 0,1–0,3 mg qoldiq ozon",
+      "w": [
+        "1 litr suvda 0,2–0,5 mg qoldiq xlor",
+        "1 litr suvda 0,8–1,2 mg bog'langan xlor",
+        "1 litr suvda 1–5 mg qoldiq xlor"
+      ],
+      "x": "«aralashtirish kamerasidan keyin 1 litr suvda 0,1–0,3 mg qoldiq ozon bo'lishi kerak»"
+    },
+    {
+      "q": "Ammonizatsiyada xlor va ammiak odatda qanday nisbatda beriladi?",
+      "c": "1:4, 1:6 yoki 1:8 nisbatda",
+      "w": [
+        "1:2, 1:3 yoki 1:5 nisbatda",
+        "1:10, 1:20 yoki 1:30 nisbatda",
+        "1:1, 1:2 yoki 1:3 nisbatda"
+      ],
+      "x": "«Xlor va ammiak odatda 1:4, 1:6 yoki 1:8 nisbatda beriladi»"
+    },
+    {
+      "q": "Havzaning asosiy ifloslantiruvchilari qaysi guruhlarga bo'linadi?",
+      "c": "Sanoat va maishiy-xo'jalik oqavalari, yomg'ir va qor oqimlari hamda qum qazib olish",
+      "w": [
+        "Cho'milish joylari, hayvonlarni sug'orish joylari, irmoqlar va qirg'oqlar holati",
+        "Reagent ombori, zararsizlantirish inshooti, tozalash stansiyasi va sanitariya himoya mintaqalari",
+        "Poliz ekinlari, yoqimsiz hid, shovqin va tuproq hamda suv havzalarining ifloslanishi"
+      ],
+      "x": "«Havzaning asosiy ifloslantiruvchilari to'rtta guruhga bo'linadi: sanoat oqava suvlari, maishiy-xo'jalik oqava suvlari, yomg'ir va qor erishidan hosil bo'ladigan oqimlar hamda havza bo'ylarida qum qazib olish va shu kabi ishlar»"
+    },
+    {
+      "q": "Havzani joyida sanitariya tekshirish dasturi nechta bandni qamrab oladi?",
+      "c": "23 bandni",
+      "w": [
+        "13 bandni",
+        "12 bandni",
+        "5 bandni"
+      ],
+      "x": "«Tekshiruv dasturi 23 bandni qamrab oladi»"
+    },
+    {
+      "q": "Sanitariya shifokorining tozalash inshootlari bo'yicha dasturi qanday vazifalarni hal qiladi?",
+      "c": "Obyekt pasportini tuzish, ish samaradorligi nazorati va mos kelmaslik sabablarini aniqlash",
+      "w": [
+        "Obyekt hududini o'rash, obodonlashtirish va yoritish hamda poliz ekinlarini tekshirish",
+        "Rangsizlantirish, dexlorlash va dezodoratsiya usulini tanlash hamda reagent ombori holatini baholash",
+        "Aholi punktlari xaritasini tuzish, havza uzunligini o'lchash va suv hayvonlari kasalliklarini aniqlash"
+      ],
+      "x": "«Sanitariya shifokorining tozalash inshootlari bo'yicha dasturi uchta vazifani hal qiladi: obyekt pasportini tuzish, tozalash inshootlarining ish samaradorligi ustidan sanitariya nazorati va tozalash sifati pasaygan hamda favqulodda holatlarda oqava tashlash sharoitlari mos kelmasligi sabablarini aniqlash»"
+    },
+    {
+      "q": "Sanitariya-topografik tekshiruvning maqsadi nima?",
+      "c": "Hududni, inshootlarni va sanitariya himoya mintaqalarini o'rganib, gigienik talablar buzilganini aniqlash",
+      "w": [
+        "Inshoot yuklamasini o'rganib, tozalash jarayoni buzilishi sabablarini aniqlash",
+        "Aholi orasida ichak kasalliklari holatini o'rganib, kasallanish sabablarini aniqlash",
+        "Oqava suvning miqdori va tarkibini o'rganib, tarqalish chegaralarini belgilash"
+      ],
+      "x": "«Sanitariya-topografik tekshiruvning maqsadi hududni, alohida inshootlarni va sanitariya himoya mintaqalarini o'rganib, ishlatishga qo'yilgan gigienik talablar buzilganini aniqlash»"
+    },
+    {
+      "q": "Tozalash stansiyalarining salbiy ta'siri nimalarda namoyon bo'ladi?",
+      "c": "Yoqimsiz hid, shovqin va tuproq hamda suv havzalarining ifloslanishida",
+      "w": [
+        "Suv rangining kamayishi va kolloid zarrachalarning cho'kishida",
+        "Elektr quvvatining ko'p sarflanishi va havo quruqligida",
+        "Xloraminlar hosil bo'lishi va suvning yoqimsiz ta'mida"
+      ],
+      "x": "«Tozalash stansiyalarining salbiy ta'siri yoqimsiz hidning tarqalishi, shovqin, tuproq, yer osti va ochiq suv havzalarining bakteriya va kimyoviy moddalar bilan ifloslanishi hamda yaqin atrofda yetishtirilgan poliz ekinlari va mevalar orqali yuqumli kasalliklarning tarqalishi bilan namoyon bo'lishi mumkin»"
+    }
+  ],
+  "097": [
+    {
+      "q": "Donadorlik (mexanik tarkib) nimani ko'rsatadi?",
+      "c": "Qum, chang va loy zarralarining nisbatini ko'rsatadi",
+      "w": [
+        "Tuproqdagi bo'shliqlarning umumiy hajmini foizda ko'rsatadi",
+        "Chuqur qatlamlardagi namlikni yuqoriga ko'tarish xususiyatini ko'rsatadi",
+        "Shimish va kapillyar kuchlar yordamida namlikni ushlab qolishni ko'rsatadi"
+      ],
+      "x": "«Donadorlik, ya'ni mexanik tarkib qum, chang va loy zarralarining nisbatini ko'rsatadi»"
+    },
+    {
+      "q": "G'ovaklik nima?",
+      "c": "Tuproqdagi bo'shliqlarning umumiy hajmi bo'lib, foizda ifodalanadi",
+      "w": [
+        "Qum, chang va loy zarralarining nisbati bo'lib, mexanik tarkibni ifodalaydi",
+        "Kattaligi 0,1 dan 3 mm gacha bo'lgan zarralar yig'indisi bo'lib, skeletni tashkil qiladi",
+        "Yuza suvlarni shimib olish xususiyati bo'lib, filtratsiya boshlanishini ifodalaydi"
+      ],
+      "x": "«G'ovaklik tuproqdagi bo'shliqlarning umumiy hajmi bo'lib, foizda ifodalanadi»"
+    },
+    {
+      "q": "Tarkibida 90 foiz qum va 10 foiz loy bo'lgan tuproq qanday ataladi?",
+      "c": "Qumloq tuproq",
+      "w": [
+        "Soz tuproq (loytuproq)",
+        "Loy tuproq",
+        "Toshloq tuproq"
+      ],
+      "x": "«Tarkibida 90 foiz qum va 10 foiz loy bo'lsa — qumloq»"
+    },
+    {
+      "q": "G'ovaklik donadorlikka qanday bog'liq?",
+      "c": "Tuproq qancha mayda bo'lsa, g'ovakligi shuncha kam bo'ladi",
+      "w": [
+        "Zarralari qancha mayda bo'lsa, g'ovakligi shuncha ko'p bo'ladi",
+        "Namligi qancha ko'p bo'lsa, havo o'tkazuvchanligi shuncha yuqori bo'ladi",
+        "G'ovaklik qancha kichik bo'lsa, kapillyarligi shuncha past bo'ladi"
+      ],
+      "x": "«G'ovaklik donadorlikka bog'liq: tuproq qancha mayda bo'lsa, g'ovakligi shuncha kam bo'ladi»"
+    },
+    {
+      "q": "G'ovaklik qancha bo'lganda tuproqning o'z-o'zini tozalash jarayoni yaxshi o'tadi?",
+      "c": "60–65 foiz bo'lganda",
+      "w": [
+        "40 foiz bo'lganda",
+        "82 foiz bo'lganda",
+        "25 foiz bo'lganda"
+      ],
+      "x": "«G'ovaklik 60–65 foiz bo'lganda tuproqning o'z-o'zini tozalash jarayoni yaxshi o'tadi»"
+    },
+    {
+      "q": "Bir daqiqada yirik qumdan qancha hajm havo o'tadi?",
+      "c": "961 hajm",
+      "w": [
+        "84 hajm",
+        "5195 hajm",
+        "1 hajm"
+      ],
+      "x": "«yirik qumdan 961 hajm»"
+    },
+    {
+      "q": "Mayda qum qanchagacha suv ushlaydi?",
+      "c": "65 foizgacha",
+      "w": [
+        "7 foizgacha",
+        "23 foizgacha",
+        "47 foizgacha"
+      ],
+      "x": "«mayda qum 65 foizgacha suv ushlaydi»"
+    },
+    {
+      "q": "Kapillyarlik nima?",
+      "c": "Tuproqning chuqur qatlamlaridagi namlikni yuqoriga ko'tarish xususiyati",
+      "w": [
+        "Yuza suvlarni shimib olish xususiyati",
+        "Shimish va kapillyar kuchlar yordamida namlikni ushlab qolish xususiyati",
+        "Suvni filtrlash qatlamida ushlab turish xususiyati"
+      ],
+      "x": "«Kapillyarlik tuproqning chuqur qatlamlaridagi namlikni yuqoriga ko'tarish xususiyatidir»"
+    },
+    {
+      "q": "Nima uchun kapillyarligi yuqori tuproqqa poydevor qurish gigiyenik talabga mos kelmaydi?",
+      "c": "Bino qurilgach, podvalga suv sizib chiqishi mumkin",
+      "w": [
+        "Havo o'tkazuvchanligi nolga tenglashib, tuproq quriydi",
+        "Filtrlash xususiyati yuqori bo'lib, organik moddalar parchalanadi",
+        "Zarralari yirik bo'lib, ifloslantiruvchi modda pastga tushadi"
+      ],
+      "x": "«Kapillyarligi yuqori tuproqqa poydevor qurish gigiyenik talabga mos kelmaydi, chunki bino qurilgach, podvalga suv sizib chiqishi mumkin»"
+    },
+    {
+      "q": "Laboratoriyada tuproq namunasi teshiklari necha mm bo'lgan elakdan o'tkaziladi?",
+      "c": "Teshiklari 3 mm bo'lgan elakdan",
+      "w": [
+        "Teshiklari 0,1 mm bo'lgan elakdan",
+        "Teshiklari 25 mm bo'lgan elakdan",
+        "Teshiklari 5 mm bo'lgan elakdan"
+      ],
+      "x": "«teshiklari 3 mm bo'lgan elakdan o'tkaziladi»"
+    }
+  ],
+  "098": [
+    {
+      "q": "Tuproqning ifloslanishi nima sifatida aniqlanadi?",
+      "c": "Zararli kimyoviy va radioaktiv moddalar, neft hamda mikroorganizmlarning to'planishi sifatida",
+      "w": [
+        "Poligon atrofida yer osti suvi chuqurligining oshishi sifatida",
+        "Chiqindi qavatlari orasiga yotqizilgan tuproq qatlamining qalinlashishi sifatida",
+        "Ishchi hudud havosidagi xavflilik sinfining pasayishi sifatida"
+      ],
+      "x": "«Tuproqning ifloslanishi tuproqqa tushgan zararli kimyoviy va radioaktiv moddalar, neft, neft mahsulotlari hamda mikroorganizmlarning to'planishi sifatida aniqlanadi»"
+    },
+    {
+      "q": "Bolalar maydonchalarida tuproq namunasi qancha chuqurlikdan olinadi?",
+      "c": "0–10 sm chuqurlikdan",
+      "w": [
+        "0–25 sm chuqurlikdan",
+        "0–50 sm chuqurlikdan",
+        "0–5 sm chuqurlikdan"
+      ],
+      "x": "«Aholi punktlarida bolalar maydonchalarida namuna 0–10 sm, qishloq xo'jaligi yerlarida haydalma qatlam (0–25 sm) chuqurligidan olinadi»"
+    },
+    {
+      "q": "Zaharli kimyoviy moddalar bo'yicha tuproq nima bilan solishtiriladi?",
+      "c": "REMK yoki TREK bilan solishtiriladi",
+      "w": [
+        "LD50 va ishchi hudud havosidagi sinf bilan solishtiriladi",
+        "Atmosfera havosidagi ruxsat etilgan konsentratsiya bilan solishtiriladi",
+        "Nazorat nuqtasi tuprog'ining koli-titri bilan solishtiriladi"
+      ],
+      "x": "«Zaharli kimyoviy moddalar bo'yicha tuproq ruxsat etilgan maksimal konsentratsiya (REMK) yoki taxminiy ruxsat etilgan konsentratsiya (TREK) bilan solishtiriladi»"
+    },
+    {
+      "q": "Tuproqda benz(a)piren uchun qancha ruxsat etiladi?",
+      "c": "0,02 mg/kg gacha ruxsat etiladi",
+      "w": [
+        "0,1 mg/kg gacha ruxsat etiladi",
+        "2,0 mg/kg gacha ruxsat etiladi",
+        "32,0 mg/kg gacha ruxsat etiladi"
+      ],
+      "x": "«benz(a)piren uchun 0,02 mg/kg, mishyak va simob uchun 2,0 va 2,1 mg/kg, qo'rg'oshin uchun yalpi miqdorda 32,0 mg/kg, rux uchun 100–220 mg/kg gacha ruxsat etiladi»"
+    },
+    {
+      "q": "Sanoat chiqindilaridagi zararli moddalar xavflilik darajasiga ko'ra nechta sinfga bo'linadi?",
+      "c": "To'rt sinfga: o'ta xavfli, yuqori xavfli, o'rtacha xavfli va kam xavfli",
+      "w": [
+        "Uch sinfga: xavfli, o'rtacha xavfli va kam xavfli",
+        "Besh sinfga: o'ta xavfli, yuqori xavfli, o'rtacha xavfli, kam xavfli va xavfsiz",
+        "Ikki sinfga: o'ta xavfli va kam xavfli"
+      ],
+      "x": "«Sanoat chiqindilaridagi zararli moddalar tuproqdagi xavflilik darajasiga ko'ra to'rt sinfga bo'linadi: 1-sinf o'ta xavfli, 2-sinf yuqori xavfli, 3-sinf o'rtacha xavfli, 4-sinf kam xavfli»"
+    },
+    {
+      "q": "Poligon bilan aholi punkti orasidagi sanitariya-muhofaza zonasi qancha bo'lishi lozim?",
+      "c": "500 m bo'lishi lozim",
+      "w": [
+        "100 m bo'lishi lozim",
+        "1,5 m bo'lishi lozim",
+        "50 m bo'lishi lozim"
+      ],
+      "x": "«Poligon bilan aholi punkti orasidagi sanitariya-muhofaza zonasi 500 m bo'lishi lozim»"
+    },
+    {
+      "q": "Trancheya tubi qayerda joylashishi kerak?",
+      "c": "Yer osti suvi chuqurligidan kamida 0,5 m yuqorida",
+      "w": [
+        "Aholi punktidan kamida 500 m uzoqlikda",
+        "Tashqi izolyatsiya qatlami ostida, qalinligi 1,5 m dan kam bo'lmagan holda",
+        "Chiqindi qavatlari orasiga tuproq yotqizilgan holda"
+      ],
+      "x": "«Trancheya tubi yer osti suvi chuqurligidan kamida 0,5 m yuqorida bo'ladi»"
+    },
+    {
+      "q": "Poligonning sanitariya-muhofaza zonasi qanday muntazamlikda tozalanadi?",
+      "c": "Har 10 kunda bir marta",
+      "w": [
+        "Oyda kamida bir marta",
+        "Kuniga kamida bir marta",
+        "Rekultivatsiya qilingandan keyin bir marta"
+      ],
+      "x": "«Poligonning sanitariya-muhofaza zonasi har 10 kunda bir marta tozalanadi»"
+    },
+    {
+      "q": "Chiqindini zararsizlantirish deganda nima tushuniladi?",
+      "c": "Uni neytral holatga keltirish, dezinfeksiya, yoqib yuborish va ko'mib tashlash bilan bog'liq faoliyat",
+      "w": [
+        "Uni poligonga olib chiqish va qavatlar orasiga tuproq yotqizish bilan bog'liq faoliyat",
+        "Namuna olish, tamg'alash va ro'yxatga olish bilan bog'liq faoliyat",
+        "Chiqindi yig'ish maydonchasini tashkil etish bilan bog'liq faoliyat"
+      ],
+      "x": "«Chiqindini zararsizlantirish deganda uni neytral holatga keltirish, dezaktivatsiya, dezinfeksiya, demerkurizatsiya, chirish, yoqib yuborish, termik qayta ishlash va ko'mib tashlash bilan bog'liq faoliyat tushuniladi»"
+    },
+    {
+      "q": "Qattiq maishiy chiqindi yig'ish maydonchasi turar joy derazalaridan qancha masofada bo'lishi kerak?",
+      "c": "20–100 m masofada",
+      "w": [
+        "500 m masofada",
+        "5–10 m masofada",
+        "100–220 m masofada"
+      ],
+      "x": "«turar joy va bolalar muassasalari derazalaridan 20–100 m masofada»"
+    }
+  ],
+  "099": [
+    {
+      "q": "Shahar hududi qisman kanalizatsiya bilan ta'minlangan bo'lsa, tarmoqsiz hududlarda chiqindilar qanday olib ketiladi?",
+      "c": "Suyuq chiqindi assenizatsiya tizimi, qattiq chiqindi sanitariya tozalash tizimi bilan olib ketiladi",
+      "w": [
+        "Suyuq chiqindilar to'liq tarmoq orqali oqiziladi, qattiq chiqindi olib ketiladi",
+        "Ikkala chiqindi turi ham sanitariya tozalash tizimi bilan tashib ketiladi",
+        "Qattiq chiqindi kanalizatsiya orqali oqiziladi, suyuq chiqindi poligonga olib chiqiladi"
+      ],
+      "x": "«tarmoqsiz hududlarda suyuq chiqindi assenizatsiya tizimi bilan, qattiq chiqindi sanitariya tozalash tizimi bilan olib ketiladi»"
+    },
+    {
+      "q": "Xonadonlardan olib ketish tizimida chiqindi qanday yig'iladi?",
+      "c": "Axlat mashinalari aniq jadval bo'yicha va belgilangan vaqtda keladi",
+      "w": [
+        "Chiqindilar yirik hajmli maxsus axlat qutilariga yig'iladi",
+        "Assenizatsiya tizimi bilan o'ralardan olib ketiladi",
+        "Kompostlash maydonlariga dalolatnoma bilan topshiriladi"
+      ],
+      "x": "«xonadonlardan olib ketish tizimida esa axlat mashinalari aniq jadval bo'yicha va belgilangan vaqtda keladi»"
+    },
+    {
+      "q": "Qishda bir kishidan kuniga qancha qattiq maishiy chiqindi yig'iladi (eng kam)?",
+      "c": "Kuniga 0,8 kg yig'iladi",
+      "w": [
+        "Kuniga 1,6 kg yig'iladi",
+        "Kuniga 1,2 kg yig'iladi",
+        "Yiliga 453 kg yig'iladi"
+      ],
+      "x": "«eng kam qishda (kuniga 0,8 kg)»"
+    },
+    {
+      "q": "Shaharlarda bir kishi uchun qattiq maishiy chiqindi me'yori qancha deb olinadi?",
+      "c": "O'rtacha kuniga 1,2 kg yoki yiliga 453 kg",
+      "w": [
+        "Kuniga 0,8 kg yoki yiliga 453 kg",
+        "Yiliga 1,5–2,0 m³ yoki kuniga 1,2 kg",
+        "Kuniga 1,6 kg yoki yiliga 1,1 m³"
+      ],
+      "x": "«Shaharlarda bir kishi uchun qattiq maishiy chiqindi me'yori o'rtacha kuniga 1,2 kg (0,0032 m³) yoki yiliga 453 kg (1,1 m³) deb olinadi»"
+    },
+    {
+      "q": "Suyuq chiqindi o'ralarining hajmi hisoblanganda qanday zaxira koeffitsiyenti qo'llanadi?",
+      "c": "1,3 zaxira koeffitsiyenti",
+      "w": [
+        "1,25 zaxira koeffitsiyenti",
+        "1,05 zaxira koeffitsiyenti",
+        "0,9 zaxira koeffitsiyenti"
+      ],
+      "x": "«1,3 zaxira koeffitsiyenti (olib chiqish jadvali buzilgan hollar uchun)»"
+    },
+    {
+      "q": "Obyektlar ishga tushirilganda qabul necha bosqichda o'tadi?",
+      "c": "Ikki bosqichda: texnik qabul va davlat qabul hay'ati",
+      "w": [
+        "Uch bosqichda: texnik qabul, dalolatnoma va davlat qabul hay'ati",
+        "Bir bosqichda: texnik qabul buyurtmachi tomonidan",
+        "Ikki bosqichda: loyiha pasporti va aholi punkti tavsifi"
+      ],
+      "x": "«Obyektlar ishga tushirilganda qabul ikki bosqichda o'tadi: texnik qabul (buyurtmachi, qurilish tashkiloti, kommunal xo'jalik bo'limi, davlat sanitariya-epidemiologiya nazorati vakillari) va davlat qabul hay'ati»"
+    },
+    {
+      "q": "Axlat qutilarining kerakli soni hisoblanganda ta'mirdagi qutilar koeffitsiyenti qanday qo'llanadi?",
+      "c": "1,05 ga ko'paytirilib hisoblanadi",
+      "w": [
+        "1,25 ga ko'paytirilib hisoblanadi",
+        "1,3 ga ko'paytirilib hisoblanadi",
+        "0,9 ga ko'paytirilib hisoblanadi"
+      ],
+      "x": "«va ta'mirdagi qutilar koeffitsiyenti (1,05) ga ko'paytirilib»"
+    },
+    {
+      "q": "Joriy sanitariya nazoratida sanitariya shifokori nimani tekshiradi?",
+      "c": "Transport harakat jadvaliga rioya qilinishini va chiqindi olib ketilishining muntazamligini",
+      "w": [
+        "Kanalizatsiya tarmog'idagi nazorat quduqlari va sarf o'lchash qurilmalarining ishlashini",
+        "Sanitariya tozalash loyihasining chizma qismlari, tushuntirish xati va ilovalarini",
+        "Axlat qutilarining hajmi, to'lish koeffitsiyenti va ta'mirdagi qutilar sonini"
+      ],
+      "x": "«Joriy sanitariya nazoratida sanitariya shifokori transport vositalarining harakat jadvaliga rioya qilinishini va chiqindi olib ketilishining muntazamligini tekshiradi»"
+    },
+    {
+      "q": "Zararsizlantirish inshootlarini tekshirish natijalari dalolatnomada qanday qismlardan iborat bo'ladi?",
+      "c": "Kirish, qayd va xulosa qismlari hamda sog'lomlashtirish tadbirlarini bajarish muddatlari",
+      "w": [
+        "Loyiha pasporti, aholi punkti tavsifi, kasallanish holati va tozalashni baholash tartibi",
+        "Texnik qabul, davlat qabul hay'ati va yer maydonlarini tanlashdagi ishtirok",
+        "Chizma qismlar, tushuntirish xati va ilovalar hamda amaldagi me'yoriy hujjatlar"
+      ],
+      "x": "«Natijalar dalolatnomaga yoziladi: kirish qismi, qayd qismi, xulosa qismi va kerakli sog'lomlashtirish tadbirlarini bajarish muddatlari»"
+    },
+    {
+      "q": "Toza tuproqda Xlebnikov sanitariya soni qancha bo'lishi kerak?",
+      "c": "0,98 bo'lishi kerak",
+      "w": [
+        "0,7 bo'lishi kerak",
+        "1,0 bo'lishi kerak",
+        "0,1 bo'lishi kerak"
+      ],
+      "x": "«Xlebnikov sanitariya soni 0,98 bo'lishi kerak»"
+    }
+  ],
+  "100": [
+    {
+      "q": "Loyihalash ishlari qaysi bosqichlardan iborat?",
+      "c": "Eskiz loyiha, loyiha-topshiriq, texnik loyiha va ishchi chizmalar",
+      "w": [
+        "Reja-topshiriq, bosh reja, vaziyatli reja va tushuntirish xati",
+        "Uchastka tanlash, eskiz loyiha, texnik qabul va davlat qabul",
+        "Tuman rejasi, bosh loyiha, ishchi chizmalar va xulosa"
+      ],
+      "x": "«Loyihalash ishlari to'rt bosqichdan iborat: eskiz loyiha, loyiha-topshiriq, texnik loyiha va ishchi chizmalar»"
+    },
+    {
+      "q": "Eskiz loyihada nimalar ko'rsatiladi?",
+      "c": "Obyektlar joylashuvi, hududni zonalarga ajratish, suv ta'minoti va kanalizatsiya sxemalari",
+      "w": [
+        "Ko'chalarning bo'ylama va ko'ndalang kesimlari, ichimlik suvi va kanalizatsiya tarmoqlari",
+        "Vaziyatli va bosh reja, muhandislik jihozlanishi sxemasi va tushuntirish xati",
+        "Bosh reja, vaziyatli reja va loyihaning tik hamda ko'ndalang kesimi"
+      ],
+      "x": "«Eskiz loyihada qurilishi rejalashtirilgan obyektlarning joylashuvi, hududni zonalarga ajratish, suv ta'minoti va kanalizatsiya sxemalari»"
+    },
+    {
+      "q": "Loyiha tarkibidagi ilovalarga nimalar kiradi?",
+      "c": "Yer tanlash dalolatnomalari, mahalliy kengash qarori va tekshiruv natijalari",
+      "w": [
+        "Obyektlar joylashuvi, hududni zonalarga ajratish va suv ta'minoti hamda kanalizatsiya sxemalari",
+        "Ko'chalarning bo'ylama va ko'ndalang kesimlari hamda ichimlik suvi tarmoqlari chizmalari",
+        "Bosh reja, vaziyatli reja, muhandislik jihozlari va loyihaning tik kesimi chizmalari"
+      ],
+      "x": "«ilovalar (yer tanlash va ajratish dalolatnomalari, mahalliy kengash qarori, sanitariya-epidemiologiya nazorati markazlarining xulosasi, suv va boshqa materiallarning sanitariya tekshiruvi natijalari)»"
+    },
+    {
+      "q": "Qurilish maydoniga qanday talablar qo'yiladi?",
+      "c": "Botqoqliklardan xoli, suv bosmaydigan va tuprog'i quruq bo'lishi kerak",
+      "w": [
+        "Pastqam, nam va yer osti suvlari yuza joylashgan bo'lishi kerak",
+        "Sanoat korxonalariga nisbatan shamolga teskari tomonda bo'lishi kerak",
+        "Muhofaza etiladigan hududlar va sanitariya-muhofaza zonalarida bo'lishi kerak"
+      ],
+      "x": "«Qurilish maydoni botqoqliklardan xoli, suv bosmaydigan, yer osti suvlari chuqurroq joylashgan, tuprog'i quruq bo'lishi»"
+    },
+    {
+      "q": "Qurilish maydonining relefi qancha nishablikda bo'lishi kerak?",
+      "c": "0,5–10 foiz nishablikda",
+      "w": [
+        "5–25 foiz nishablikda",
+        "20–45 foiz nishablikda",
+        "0,1–1 foiz nishablikda"
+      ],
+      "x": "«relefi 0,5–10 foiz nishablikda bo'lib yomg'ir suvlari oqib ketishi»"
+    },
+    {
+      "q": "SanQvaN 0102-25 uylarni qanday yo'nalishda joylashtirishni talab qiladi?",
+      "c": "G'arb-sharq yo'nalishida 45° burchak ostida",
+      "w": [
+        "Shimol-janub yo'nalishida 90° burchak ostida",
+        "Janub-g'arb yo'nalishida 10° burchak ostida",
+        "Sharq-janub yo'nalishida 25° burchak ostida"
+      ],
+      "x": "«uylarni g'arb-sharq yo'nalishida 45° burchak ostida joylashtirishni talab qiladi»"
+    },
+    {
+      "q": "Mikroiqlim nima?",
+      "c": "Kichik hududdagi, bir necha o'n metr masofada ham o'zgarishi mumkin bo'lgan iqlim",
+      "w": [
+        "Ob-havoning joyga xos rejimi",
+        "Joyning bioiqlimi va ultrabinafsha nurlarining biologik faolligi",
+        "Yirik shaharlarda havoning tutun bilan ifloslanishi darajasi"
+      ],
+      "x": "«Mikroiqlim kichik hududdagi, bir necha o'n metr masofada ham o'zgarishi mumkin bo'lgan iqlimdir»"
+    },
+    {
+      "q": "Ultrabinafsha nurlar xaritasida V–VII mintaqada nurlar qanday bo'ladi?",
+      "c": "Yetarli bo'ladi",
+      "w": [
+        "Ular yetishmaydi",
+        "Uzoq vaqt ortiqcha bo'ladi",
+        "Tutun bilan 20–25 foizgacha kamayadi"
+      ],
+      "x": "«V–VII mintaqada yetarli»"
+    },
+    {
+      "q": "Yirik shaharlarda tosh va temir-betonli uylar yoz faslida mikroiqlimga qanday ta'sir qiladi?",
+      "c": "Havoning o'rtacha haroratini 1–3° ga ko'taradi, nisbiy namlikni 5–10 foizga kamaytiradi",
+      "w": [
+        "Havo haroratini 2–4 °C pasaytiradi, namlikni oshiradi",
+        "Shamol tezligini ikki baravar va undan ko'proq kamaytiradi",
+        "Ko'rish funksiyasi va ultrabinafsha nurlarni 20–25 foizgacha kamaytiradi"
+      ],
+      "x": "«tosh va temir-betonli uylar yoz faslida qizib ketib, havoning o'rtacha haroratini 1–3° ga ko'taradi, nisbiy namlikni 5–10 foizga kamaytiradi»"
+    },
+    {
+      "q": "Yangi quriladigan turar joy obyektlariga tutash hududlarning qancha qismida ko'kalamzorlashtirish amalga oshiriladi?",
+      "c": "25 foizida",
+      "w": [
+        "40 foizida",
+        "82 foizida",
+        "90 foizida"
+      ],
+      "x": "«hududlarning 25 foizida ko'kalamzorlashtirish amalga oshiriladi»"
+    }
+  ]
+}
