@@ -1,0 +1,308 @@
+{
+ "103": [
+  {
+   "q": "Xlorning bakteritsid ta'sirida asosiy rolni qaysi modda o'ynaydi?",
+   "c": "Gipoxlorit kislota",
+   "w": [
+    "Gipoxlorit ioni",
+    "Xlorid kislota",
+    "Kaliy yodid"
+   ],
+   "x": "«Xlorning bakteritsid ta'sirida asosiy rolni gipoxlorit kislota o'ynaydi»"
+  },
+  {
+   "q": "Faol xlor deb nima aytiladi?",
+   "c": "Kislota va gipoxlorit ioni ko'rinishidagi xlor",
+   "w": [
+    "Xlorid kislota va xlorli ohak ko'rinishidagi xlor",
+    "Gazsimon xlor va natriy giposulfit ko'rinishidagi xlor",
+    "Qoldiq xlor va xloramin ko'rinishidagi xlor"
+   ],
+   "x": "«Kislota va gipoxlorit ioni ko'rinishidagi xlor faol xlor deyiladi»"
+  },
+  {
+   "q": "Katta vodoprovodlarda qaysi xlor ishlatiladi?",
+   "c": "Gazsimon xlor",
+   "w": [
+    "Xlorli ohak",
+    "Xlor tutuvchi tabletkalar",
+    "Natriy giposulfit"
+   ],
+   "x": "«Katta vodoprovodlarda gazsimon xlor, kichiklarida xlorli ohak ishlatiladi»"
+  },
+  {
+   "q": "Yaxshi saqlangan xlorli ohakda faol xlor qancha bo'ladi?",
+   "c": "35 foizdan kam bo'lmaydi",
+   "w": [
+    "20 foizdan kam bo'lmaydi",
+    "50 foizdan kam bo'lmaydi",
+    "12 foizdan kam bo'lmaydi"
+   ],
+   "x": "«faol xlor 35 foizdan kam bo'lmaydi»"
+  },
+  {
+   "q": "Katta daryo va ko'l suvlari uchun 1 litrga kerakli faol xlor miqdori qancha?",
+   "c": "Daryo va ko'l suvlari uchun 2–3 mg",
+   "w": [
+    "Daryo va ko'l suvlari uchun 1–1,5 mg",
+    "Daryo va ko'l suvlari uchun 3–5 mg",
+    "Daryo va ko'l suvlari uchun 5–10 mg"
+   ],
+   "x": "«katta daryo va ko'l suvlari uchun 2–3 mg»"
+  },
+  {
+   "q": "Oqava suvlar uchun 1 litrga kerakli faol xlor miqdori qancha?",
+   "c": "Oqava suvlar uchun 3–5 mg",
+   "w": [
+    "Oqava suvlar uchun 1–1,5 mg",
+    "Oqava suvlar uchun 1,5–2 mg",
+    "Oqava suvlar uchun 5–10 mg"
+   ],
+   "x": "«loyqa quduq suvi, ariq va oqava suvlar uchun 3–5 mg»"
+  },
+  {
+   "q": "Aholiga uzatishda xlorlangan suvda qoldiq xlor qancha bo'lishi kerak?",
+   "c": "0,3–0,5 mg/l qoldiq xlor",
+   "w": [
+    "0,8–1,2 mg/l qoldiq xlor",
+    "2–3 mg/l qoldiq xlor",
+    "10–20 mg/l qoldiq xlor"
+   ],
+   "x": "«bunda qoldiq xlor 0,3–0,5 mg/l bo'lishi kerak»"
+  },
+  {
+   "q": "Gazsimon xlor qanday keltiriladi?",
+   "c": "Po'lat ballonlarda keltiriladi",
+   "w": [
+    "Xlorli ohak shaklida keltiriladi",
+    "Tabletkalar shaklida keltiriladi",
+    "Distillangan suvda keltiriladi"
+   ],
+   "x": "«Gazsimon xlor po'lat ballonlarda keltirilib»"
+  },
+  {
+   "q": "Toza suv rezervuaridan keyin erkin qoldiq xlor qancha bo'lishi kerak?",
+   "c": "Erkin qoldiq xlor 0,2–0,5 mg/dm³",
+   "w": [
+    "Erkin qoldiq xlor 0,8–1,2 mg/dm³",
+    "Erkin qoldiq xlor 10–20 mg/dm³",
+    "Erkin qoldiq xlor 2–3 mg/dm³"
+   ],
+   "x": "«erkin qoldiq xlor toza suv rezervuaridan keyin 0,2–0,5 mg/dm³»"
+  },
+  {
+   "q": "Ichimlik suvidagi qoldiq faol xlor qaysi usul bilan aniqlanadi?",
+   "c": "Iodometrik usul",
+   "w": [
+    "Distillash usuli",
+    "Dexlorlash usuli",
+    "Aminlash usuli"
+   ],
+   "x": "«Ichimlik suvidagi qoldiq faol xlor iodometrik usul bilan aniqlanadi»"
+  }
+ ],
+ "104": [
+  {
+   "q": "Suvning xlorga bo'lgan talabi deb nimaga aytiladi?",
+   "c": "1 litr suvni 30 daqiqa ichida zararsizlantirish uchun sarflangan faol xlor miqdoriga",
+   "w": [
+    "1 litr suvda 30 daqiqadan keyin saqlanib qolgan faol xlor miqdoriga",
+    "1 litr suvga ammiak qo'shilgandan keyin hosil bo'lgan xloramin miqdoriga",
+    "1 litr suvni dexlorlash uchun sarflangan natriy giposulfit miqdoriga"
+   ],
+   "x": "«1 litr suvni xona haroratida 30 daqiqa ichida zararsizlantirish uchun sarflangan faol xlor miqdoriga aytiladi»"
+  },
+  {
+   "q": "Qaysi suvda xlorga talab yuqori bo'ladi?",
+   "c": "Loyqa va organik moddalarga boy, ifloslangan suvda",
+   "w": [
+    "Tiniq artezian suvida",
+    "Faol ko'mir suzgichidan o'tgan suvda",
+    "Tiniq va organik moddalardan xoli suvda"
+   ],
+   "x": "«loyqa va organik moddalarga boy, ifloslangan suvda esa yuqori»"
+  },
+  {
+   "q": "Xlor talabini aniqlashda sinama suvga qaysi eritma turli miqdorda qo'shiladi?",
+   "c": "1 foizli tindirilgan xlorli ohak eritmasi",
+   "w": [
+    "10 foizli sulfat kislota eritmasi",
+    "0,01 n giposulfit eritmasi",
+    "Kaliy yodid eritmasi"
+   ],
+   "x": "«1 foizli tindirilgan xlorli ohak eritmasidan turli miqdorda (masalan, 2, 4 va 6 tomchi) qo'shiladi»"
+  },
+  {
+   "q": "Qoldiq xlor miqdori ko'k suvni qaysi eritma bilan titrlab hisoblanadi?",
+   "c": "0,01 n giposulfit eritmasi",
+   "w": [
+    "10 foizli sulfat kislota eritmasi",
+    "1 foizli xlorli ohak eritmasi",
+    "Kaliy yodid va kraxmal eritmasi"
+   ],
+   "x": "«Qoldiq xlor miqdori ko'k suvni 0,01 n giposulfit eritmasi bilan oqarguncha titrlab hisoblanadi»"
+  },
+  {
+   "q": "Qoldiq xlor nima?",
+   "c": "Zararsizlantirish jarayoni tugagach suvda saqlanib qolgan faol xlor miqdori",
+   "w": [
+    "Suvni zararsizlantirish uchun sarflangan faol xlor miqdori",
+    "Suvdagi moddalar tomonidan yutilgan xlor miqdori",
+    "Tarmoqqa uzatilgunga qadar qo'shiladigan xlor miqdori"
+   ],
+   "x": "«Qoldiq xlor — zararsizlantirish jarayoni tugagach, suvda saqlanib qolgan faol xlor miqdori»"
+  },
+  {
+   "q": "Suvni aminlashda tarqatish nuqtalaridagi zararsizlantirish ishonchliligi qaysi xlor konsentratsiyasi bilan nazorat qilinadi?",
+   "c": "Bog'langan xlor konsentratsiyasi",
+   "w": [
+    "Erkin xlor konsentratsiyasi",
+    "Xlorga talab konsentratsiyasi",
+    "Gipoxlorit ioni konsentratsiyasi"
+   ],
+   "x": "«ishonchliligi erkin emas, balki bog'langan xlor konsentratsiyasi bilan nazorat qilinadi»"
+  },
+  {
+   "q": "Xloraminli zararsizlantirishda aloqa muddati kamida qancha bo'lishi kerak?",
+   "c": "Kamida 2 soat",
+   "w": [
+    "Kamida 30 daqiqa",
+    "Kamida 15 daqiqa",
+    "Kamida 60 daqiqa"
+   ],
+   "x": "«aloqa muddati kamida 2 soat bo'lishi kerak»"
+  },
+  {
+   "q": "Gipoxlorlashda suvga qancha xlor qo'shiladi?",
+   "c": "10–20 mg/l xlor",
+   "w": [
+    "0,3–0,5 mg/l xlor",
+    "1–1,5 mg/l xlor",
+    "3,5 mg/l xlor"
+   ],
+   "x": "«10–20 mg/l xlor qo'shiladi»"
+  },
+  {
+   "q": "Har 1 mg qoldiq xlorga qancha natriy giposulfit qo'shiladi?",
+   "c": "3,5 mg natriy giposulfit",
+   "w": [
+    "0,3 mg natriy giposulfit",
+    "1 mg natriy giposulfit",
+    "10 mg natriy giposulfit"
+   ],
+   "x": "«har 1 mg qoldiq xlorga 3,5 mg natriy giposulfit qo'shiladi»"
+  },
+  {
+   "q": "Suvni qayta (ikki marta) xlorlash qanday o'tkaziladi?",
+   "c": "Tindirishdan oldin va filtrlashdan keyin xlorlash",
+   "w": [
+    "Filtrlashdan keyin ammiak qo'shib xlorlash",
+    "Tindirishdan keyin va dexlorlashdan oldin xlorlash",
+    "Suv tarmoqqa uzatilgandan keyin xlorlash"
+   ],
+   "x": "«Suvni qayta (ikki marta) xlorlash — tindirishdan oldin va filtrlashdan keyin yuqori dozadagi xlor bilan xlorlash»"
+  }
+ ],
+ "105": [
+  {
+   "q": "Suvni sun'iy ftorlash qaysi kasallikning oldini olish maqsadida qo'llanadi?",
+   "c": "Kariyes kasalligi",
+   "w": [
+    "Flyuoroz kasalligi",
+    "Surunkali sepsis kasalligi",
+    "Revmatizm kasalligi"
+   ],
+   "x": "«Kariyes kasalligining oldini olish maqsadida suvni sun'iy ftorlash qo'llanadi»"
+  },
+  {
+   "q": "Sovuq iqlimda suvdagi ftor miqdori qancha tavsiya etilgan?",
+   "c": "Sovuq iqlimda 1 mg/l",
+   "w": [
+    "Sovuq iqlimda 0,9 mg/l",
+    "Sovuq iqlimda 0,7–0,8 mg/l",
+    "Sovuq iqlimda 0,5 mg/l"
+   ],
+   "x": "«Ftorning suvdagi miqdori sovuq iqlimda 1 mg/l»"
+  },
+  {
+   "q": "Issiq iqlimda suvdagi ftor miqdori qancha tavsiya etilgan?",
+   "c": "Issiq iqlimda 0,7–0,8 mg/l",
+   "w": [
+    "Issiq iqlimda 1 mg/l",
+    "Issiq iqlimda 0,9 mg/l",
+    "Issiq iqlimda 0,1 mg/l"
+   ],
+   "x": "«issiq iqlimda 0,7–0,8 mg/l atrofida»"
+  },
+  {
+   "q": "Suvni ortiqcha ftordan tozalash uchun suv qanday suzgichdan o'tkaziladi?",
+   "c": "Anion almashtiruvchi suzgichdan",
+   "w": [
+    "Kationit almashtiruvchi suzgichdan",
+    "Gazlama-ko'mirli suzgichdan",
+    "Faol ko'mir suzgichidan"
+   ],
+   "x": "«suv anion almashtiruvchi suzgichdan o'tkaziladi»"
+  },
+  {
+   "q": "Deftorlashda qaysi modda yaxshi natija beradi?",
+   "c": "Faollashtirilgan alyuminiy oksidi",
+   "w": [
+    "Faollashtirilgan ko'mir va kaliy permanganat",
+    "Natriy kremniyftorid va ammoniy kremniyftorid",
+    "Anionit–OH va natriy giposulfit"
+   ],
+   "x": "«ion almashtiruvchi modda sifatida faollashtirilgan alyuminiy oksidi yaxshi natija beradi»"
+  },
+  {
+   "q": "Dezodoratsiya nima?",
+   "c": "Suvning ta'mini yaxshilash, qo'lansa hiddan xoli qilish",
+   "w": [
+    "Suvni erigan va erimagan radioaktiv moddalardan tozalash",
+    "Suvdan ortiqcha ftorni ajratib olish",
+    "Suvdan ikki valentli temirni cho'ktirish"
+   ],
+   "x": "«Dezodoratsiya — suvning ta'mini yaxshilash, qo'lansa hiddan xoli qilish»"
+  },
+  {
+   "q": "Ichimlik suvida temir miqdori qanchadan oshmasligi kerak?",
+   "c": "Temir 0,3 mg/dm³ dan oshmasligi",
+   "w": [
+    "Temir 0,1 mg/dm³ dan oshmasligi",
+    "Temir 1,0 mg/dm³ dan oshmasligi",
+    "Temir 7 mg/dm³ dan oshmasligi"
+   ],
+   "x": "«uning miqdori 0,3 mg/dm³ dan oshmasligi kerak»"
+  },
+  {
+   "q": "Suvning umumiy qattiqligi qanchadan oshmasligi kerak?",
+   "c": "Umumiy qattiqlik 7 mg-ekv/dm³",
+   "w": [
+    "Umumiy qattiqlik 200 mg-ekv/dm³",
+    "Umumiy qattiqlik 3,5 mg-ekv/dm³",
+    "Umumiy qattiqlik 4 mg-ekv/dm³"
+   ],
+   "x": "«Suvning umumiy qattiqligi 7 mg-ekv/dm³»"
+  },
+  {
+   "q": "Ionitlar regeneratsiyasida kationitlar nima bilan yuviladi?",
+   "c": "Suyultirilgan kislota yoki osh tuzining to'yingan eritmasi",
+   "w": [
+    "Suyultirilgan ishqor eritmasi va natriy giposulfit",
+    "Faollashtirilgan ko'mir va xlorid kislota eritmasi",
+    "Ohakli ishqor va kaliy yodid eritmasi"
+   ],
+   "x": "«kationitlar suyultirilgan kislota yoki osh tuzining to'yingan eritmasi bilan»"
+  },
+  {
+   "q": "Ichimlik suvida umumiy alfa-radioaktivlik qanchadan oshmasligi kerak?",
+   "c": "Alfa-radioaktivlik 0,1 Bk/dm³ dan oshmasligi",
+   "w": [
+    "Alfa-radioaktivlik 1,0 Bk/dm³ dan oshmasligi",
+    "Alfa-radioaktivlik 100 Bk/dm³ dan oshmasligi",
+    "Alfa-radioaktivlik 0,3 Bk/dm³ dan oshmasligi"
+   ],
+   "x": "«umumiy alfa-radioaktivlik 0,1 Bk/dm³ dan»"
+  }
+ ]
+}
