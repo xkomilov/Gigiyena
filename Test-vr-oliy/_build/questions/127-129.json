@@ -1,0 +1,308 @@
+{
+ "127": [
+  {
+   "q": "PDK qancha soat va haftalik ish davomida belgilanadi?",
+   "c": "Kuniga 8 soat va haftasiga 40 soatdan ko'p bo'lmagan",
+   "w": [
+    "Kuniga 4 soat va haftasiga 15 soatdan ko'p bo'lmagan",
+    "Kuniga 8 soat va haftasiga 75 soatdan ko'p bo'lmagan",
+    "Kuniga 15 soat va haftasiga 40 soatdan ko'p bo'lmagan"
+   ],
+   "x": "«kuniga (dam olish kunlaridan tashqari) 8 soat va haftasiga 40 soatdan ko'p bo'lmagan ish davomida»"
+  },
+  {
+   "q": "Maksimal bir martalik PDK ga teng konsentratsiyaning ta'sir davomiyligi qanchadan oshmasligi kerak?",
+   "c": "15 daqiqadan oshmasligi",
+   "w": [
+    "40 daqiqadan oshmasligi",
+    "4 daqiqadan oshmasligi",
+    "75 daqiqadan oshmasligi"
+   ],
+   "x": "«ta'sir davomiyligi 15 daqiqadan (asosan fibrogen ta'sirli aerozollar uchun 30 daqiqadan) oshmasligi»"
+  },
+  {
+   "q": "O'rtacha smenali PDK uchun havo namunalari smena davomiyligining kamida necha foizi hajmida olinadi?",
+   "c": "Kamida 75 foizi",
+   "w": [
+    "Kamida 15 foizi",
+    "Kamida 40 foizi",
+    "Kamida 50 foizi"
+   ],
+   "x": "«kamida smena davomiyligining 75 foizi hajmida olib»"
+  },
+  {
+   "q": "LD₅₀ (o'rtacha o'ldiruvchi miqdor) nima?",
+   "c": "Hayvonlarning 50 foizini o'ldiradigan miqdor",
+   "w": [
+    "Barcha hayvonlarni o'limga olib keluvchi eng kam miqdor",
+    "Hayvonlarning 10 foizini o'ldiradigan miqdor",
+    "O'limga olib kelmaydigan eng kam miqdor"
+   ],
+   "x": "«o'rtacha o'ldiruvchi miqdor (LD₅₀, LK₅₀) — hayvonlarning 50 foizini o'ldiradigan miqdor»"
+  },
+  {
+   "q": "Absolyut o'ldiruvchi miqdor (LD₁₀₀) nima?",
+   "c": "Barcha hayvonlarni o'limga olib keluvchi eng kam miqdor",
+   "w": [
+    "Hayvonlarning 50 foizini o'ldiradigan miqdor",
+    "Hayvonlarning 10 foizini o'ldiradigan miqdor",
+    "O'limga olib kelmaydigan eng kam miqdor"
+   ],
+   "x": "«absolyut o'ldiruvchi miqdor (LD₁₀₀, LK₁₀₀) — tajribadagi barcha hayvonlarni o'limga olib keluvchi eng kam miqdor»"
+  },
+  {
+   "q": "1-sinf (o'ta xavfli) moddalar uchun nafas havosida REM qancha?",
+   "c": "REM 0,1 mg/m³ dan kam",
+   "w": [
+    "REM 0,1–1 mg/m³ oralig'ida",
+    "REM 1,1–10 mg/m³ oralig'ida",
+    "REM 10 mg/m³ dan ko'p"
+   ],
+   "x": "«nafas havosida REM 0,1 mg/m³ dan kam»"
+  },
+  {
+   "q": "Kam xavfli (4-sinf) moddalar uchun REM qancha?",
+   "c": "Kam xavfli (10 dan ko'p)",
+   "w": [
+    "O'ta xavfli (0,1 mg/m³ dan kam)",
+    "Yuqori xavfli (0,1–1)",
+    "O'rtacha xavfli (1,1–10)"
+   ],
+   "x": "«4-sinf — kam xavfli (10 dan ko'p)»"
+  },
+  {
+   "q": "Har bir tajriba uchun kamida nechta hayvon olinadi?",
+   "c": "Kamida oltita hayvon",
+   "w": [
+    "Kamida to'rtta hayvon",
+    "Kamida ikkita hayvon",
+    "Kamida 4 hayvon"
+   ],
+   "x": "«kamida oltita hayvon»"
+  },
+  {
+   "q": "Kumulyativ xususiyatni o'rganish uchun modda hayvonlarga qancha muddat kiritiladi?",
+   "c": "4 oy (haftasiga 5 marta)",
+   "w": [
+    "2 hafta (haftasiga 5 marta)",
+    "4 hafta (haftasiga 40 marta)",
+    "15 oy (haftasiga 5 marta)"
+   ],
+   "x": "«modda hayvonlarga 4 oy (haftasiga 5 marta) kiritiladi»"
+  },
+  {
+   "q": "Kumulyatsiya koeffitsiyenti bo'yicha o'ta kumulyatsiya qanday belgilanadi?",
+   "c": "O'ta kumulyatsiya — KK < 1",
+   "w": [
+    "O'ta kumulyatsiya — KK 1–3",
+    "O'ta kumulyatsiya — KK 3–5",
+    "O'ta kumulyatsiya — KK 5 dan ko'p"
+   ],
+   "x": "«o'ta kumulyatsiya — KK < 1»"
+  }
+ ],
+ "128": [
+  {
+   "q": "Changning eng muhim fizik xossasi qaysi?",
+   "c": "Dispersligi",
+   "w": [
+    "Zaryadlanishi",
+    "Eruvchanligi",
+    "Qattiqligi"
+   ],
+   "x": "«Eng muhim fizik xossa dispersligi»"
+  },
+  {
+   "q": "Alveolalarga asosan qanday zarralar yetib boradi?",
+   "c": "5 mkm gacha zarralar",
+   "w": [
+    "10 mkm dan yirik zarralar",
+    "0,25 mkm dan kichik zarralar",
+    "85 mkm dan yirik zarralar"
+   ],
+   "x": "«alveolalarga asosan 5 mkm gacha zarralar yetib boradi»"
+  },
+  {
+   "q": "Fibrogen changning kuchi nimaga bog'liq?",
+   "c": "Erkin kremniy dioksidi (SiO₂) miqdoriga",
+   "w": [
+    "Zarralarning qattiqligiga",
+    "Changning zaryadlanishiga",
+    "Zarralarning solishtirma yuzasiga"
+   ],
+   "x": "«Fibrogen changning kuchi erkin kremniy dioksidi (SiO₂) miqdoriga bog'liq»"
+  },
+  {
+   "q": "Aerozollar uchun jami PDK qanchadan oshmasligi kerak?",
+   "c": "10 mg/m³ dan oshmasligi",
+   "w": [
+    "3 mg/m³ dan oshmasligi",
+    "1 mg/m³ dan oshmasligi",
+    "6 mg/m³ dan oshmasligi"
+   ],
+   "x": "«aerozollar uchun jami PDK 10 mg/m³ dan oshmasligi kerak»"
+  },
+  {
+   "q": "Silikoz qaysi changdan rivojlanadi?",
+   "c": "Erkin kremniy dioksidi changi",
+   "w": [
+    "Kremniy kislotasi tuzlari changi",
+    "Uglerodli changlar",
+    "Metall changlari"
+   ],
+   "x": "«silikoz — erkin kremniy dioksidi changi»"
+  },
+  {
+   "q": "Silikatoz qaysi changdan rivojlanadi?",
+   "c": "Kremniy kislotasi tuzlari changi",
+   "w": [
+    "Erkin kremniy dioksidi changi",
+    "Organik changlar",
+    "Uglerodli changlar"
+   ],
+   "x": "«silikatoz — kremniy kislotasi tuzlari changi»"
+  },
+  {
+   "q": "Antrakoz qaysi changdan rivojlanadi?",
+   "c": "Ko'mir changi",
+   "w": [
+    "Grafit changi",
+    "Un changi",
+    "Paxta changi"
+   ],
+   "x": "«silikatoz — kremniy kislotasi tuzlari changi; karbokonioz — uglerodli changlar (antrakoz — ko'mir, grafitoz — grafit)»"
+  },
+  {
+   "q": "Un changidan kelib chiqadigan pnevmokonioz qanday nomlanadi?",
+   "c": "Aminoz",
+   "w": [
+    "Tabakoz",
+    "Bissinoz",
+    "Baritoz"
+   ],
+   "x": "«bissinoz — organik changlar (un — aminoz, tamaki — tabakoz, paxta — bissinoz)»"
+  },
+  {
+   "q": "Changli ishlarda davriy tibbiy ko'rik qanchalik tez-tez o'tkaziladi?",
+   "c": "12–24 oyda bir marta",
+   "w": [
+    "6 oyda bir marta",
+    "20 oyda bir marta",
+    "4 oyda bir marta"
+   ],
+   "x": "«changning turiga qarab 12–24 oyda bir marta»"
+  },
+  {
+   "q": "Yer ostida chang hosil bo'ladigan ish joylariga necha yoshgacha shaxslar qo'yilmaydi?",
+   "c": "20 yoshgacha",
+   "w": [
+    "6 yoshgacha",
+    "40 yoshgacha",
+    "15 yoshgacha"
+   ],
+   "x": "«yer ostida chang hosil bo'ladigan ish joylariga 20 yoshgacha shaxslar qo'yilmaydi»"
+  }
+ ],
+ "129": [
+  {
+   "q": "Eshitish yo'qolishi 80 dBA gacha shovqinda qanday bo'ladi?",
+   "c": "80 dBA gacha eshitish yo'qolmaydi",
+   "w": [
+    "80 dBA da eshitish 8 foiz yo'qoladi",
+    "80 dBA da eshitish 16 foiz yo'qoladi",
+    "80 dBA da eshitish 1 foiz yo'qoladi"
+   ],
+   "x": "«80 dBA gacha eshitish yo'qolmaydi»"
+  },
+  {
+   "q": "Adaptatsiyada eshitish bo'sag'asi qanchadan oshmaydi?",
+   "c": "15 dB dan oshmaydi",
+   "w": [
+    "3 dB dan oshmaydi",
+    "85 dB dan oshmaydi",
+    "135 dB dan oshmaydi"
+   ],
+   "x": "«adaptatsiya (bo'sag'a 15 dB dan oshmaydi»"
+  },
+  {
+   "q": "Eshitish analizatorining charchashida tiklanish qancha vaqt oladi?",
+   "c": "Tiklanish 3 daqiqadan ko'p",
+   "w": [
+    "Tiklanish 3 daqiqagacha",
+    "Tiklanish 20 daqiqagacha",
+    "Tiklanish 15 daqiqadan ko'p"
+   ],
+   "x": "«tiklanish 3 daqiqadan ko'p»"
+  },
+  {
+   "q": "Ultratovush eshitish orqali ta'sir etsa nimaga olib keladi?",
+   "c": "Labirintopatiyaga",
+   "w": [
+    "Parezga",
+    "Bradikardiyaga",
+    "Gipotoniyaga"
+   ],
+   "x": "«eshitish orqali ta'sir etsa labirintopatiyaga olib keladi»"
+  },
+  {
+   "q": "Infratovush qanday ta'sir qiladi?",
+   "c": "Charchash, bosh og'rig'i, bosh aylanishi va vestibulyar apparat buzilishi",
+   "w": [
+    "Astenovegetativ sindrom, parez va paresteziyalar",
+    "Bradikardiya, gipotoniya va labirintopatiya",
+    "Kapillyarlar torayishi va qo'l panja terisi haroratining pasayishi"
+   ],
+   "x": "«Infratovush charchash, bosh og'rig'i, bosh aylanishi, vestibulyar apparat buzilishi»"
+  },
+  {
+   "q": "Past chastotali umumiy tebranishga organizmning javobi qanday?",
+   "c": "Vestibulyar apparat holatining o'zgarishi, tana muvozanatining buzilishi",
+   "w": [
+    "Qon tomirlar boshqarilishining buzilishi va kapillyarlar torayishi",
+    "Teri analizatorining o'zgarishi va tebranish sezuvchanligi pasayishi",
+    "Mushak kuchi va tonusi kamayishi"
+   ],
+   "x": "«Past chastotali tebranishga javob — vestibulyar apparat holatining o'zgarishi, tana muvozanatining buzilishi»"
+  },
+  {
+   "q": "Mahalliy tebranishda qancha chastotadan yuqori tebranish qo'l to'qimalarida so'nadi?",
+   "c": "63 Hz dan yuqori",
+   "w": [
+    "125 Hz dan yuqori",
+    "250 Hz dan yuqori",
+    "15 Hz dan yuqori"
+   ],
+   "x": "«63 Hz dan yuqori chastotali tebranish qo'l to'qimalarida so'nadi»"
+  },
+  {
+   "q": "Mahalliy tebranishning eng xavfli diapazoni qancha?",
+   "c": "Eng xavfli diapazon 125–250 Hz",
+   "w": [
+    "Eng xavfli diapazon 63–125 Hz",
+    "Eng xavfli diapazon 15–30 Hz",
+    "Eng xavfli diapazon 20–30 Hz"
+   ],
+   "x": "«eng erta tebranish sezuvchanligi (eng xavfli diapazon 125–250 Hz)»"
+  },
+  {
+   "q": "Eshitish analizatorining funksional holati qaysi usul bilan tekshiriladi?",
+   "c": "Audiometriya",
+   "w": [
+    "Kapillyaroskopiya",
+    "Xronorefleksometriya",
+    "Vibrotester"
+   ],
+   "x": "«Eshitish analizatorining funksional holati audiometriya bilan tekshiriladi»"
+  },
+  {
+   "q": "Tebranish ta'sirining dastlabki belgilarini aniqlash uchun qaysi usul qo'llanadi?",
+   "c": "Kapillyaroskopiya",
+   "w": [
+    "Audiometriya",
+    "Xronorefleksometriya",
+    "Fizioterapiya"
+   ],
+   "x": "«dastlabki belgilarini aniqlash uchun kapillyaroskopiya (kapillyarlarning torayishi, deformatsiyasi)»"
+  }
+ ]
+}
