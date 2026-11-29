@@ -1,0 +1,512 @@
+{
+  "066": [
+    {
+      "q": "Nisbiy namlik nima?",
+      "c": "Absolyut namlikning maksimal namlikka nisbati",
+      "w": [
+        "Maksimal namlikning absolyut namlikka nisbati",
+        "Bir kub metr havodagi suv bug'i miqdori",
+        "Quruq termometr ko'rsatkichining ho'l termometrga nisbati"
+      ],
+      "x": "«Nisbiy namlik esa absolyut namlikning maksimal namlikka nisbati bo'lib, foizda ifodalanadi»"
+    },
+    {
+      "q": "Absolyut namlik nima?",
+      "c": "Bir kub metr havoda bor bo'lgan suv bug'i miqdori",
+      "w": [
+        "Bir kub metr havoni to'liq to'yintiradigan suv bug'i miqdori",
+        "Absolyut namlikning maksimal namlikka nisbati foizi",
+        "Ho'l va quruq termometr o'rtasidagi harorat farqi"
+      ],
+      "x": "«Absolyut namlik bir kub metr havoda tekshiruv sharoitida bor bo'lgan suv bug'i miqdoridir»"
+    },
+    {
+      "q": "Yilning sovuq davrida ishlab chiqarish xonalarida nisbiy namlikning optimal darajasi qancha?",
+      "c": "40–60 foiz",
+      "w": [
+        "30–45 foiz",
+        "60–75 foiz",
+        "35–70 foiz"
+      ],
+      "x": "«Ishlab chiqarish xonalarida nisbiy namlikning optimal darajasi yilning sovuq davrida 40–60 foiz»"
+    },
+    {
+      "q": "Yilning issiq davrida yengil Ia ishda havo harorati 32°C bo'lganda nisbiy namlik qancha foizdan oshmasligi lozim?",
+      "c": "30 foizdan oshmasligi lozim",
+      "w": [
+        "35 foizdan oshmasligi lozim",
+        "40 foizdan oshmasligi lozim",
+        "45 foizdan oshmasligi lozim"
+      ],
+      "x": "«yengil Ia ishda havo harorati 32°C bo'lganda nisbiy namlik 30 foizdan, yengil Ib ishda 31°C da 35 foizdan, o'rtacha IIa ishda 30°C da 40 foizdan, IIb ishda 29°C da 45 foizdan oshmasligi lozim»"
+    },
+    {
+      "q": "Aspiratsion psixrometrda qanday ikkita termometr bor?",
+      "c": "Quruq va xo'llangan (ho'l) termometr",
+      "w": [
+        "Quruq va nurlanishdan himoyalangan termometr",
+        "Ho'l va kalibrlangan davlat termometri",
+        "Harorat va namlik termograf termometri"
+      ],
+      "x": "«Unda ikkita termometr bor: quruq va xo'llangan (ho'l) termometr»"
+    },
+    {
+      "q": "Nurlanish manbalari bor va psixrometr ko'rsatkichi buzilishi mumkin bo'lgan joylarda namlik qaysi asboblar yordamida baholanadi?",
+      "c": "Sutkalik va haftalik termograf hamda gigrograflar",
+      "w": [
+        "Sutkalik va haftalik aspiratsion psixrometrlar",
+        "Kalibrlangan ho'l va quruq termometrlar",
+        "Davlat tekshiruvidan o'tgan quruq termometrlar"
+      ],
+      "x": "«Nurlanish manbalari bo'lib, psixrometr ko'rsatkichi buzilishi mumkin bo'lgan joylarda esa harorat va nisbiy namlik sutkalik va haftalik termograf hamda gigrograflar yordamida baholanadi»"
+    },
+    {
+      "q": "Nisbiy namlikni o'lchash asbobining ruxsat etilgan xatoligi qancha?",
+      "c": "±5 foiz xatolik",
+      "w": [
+        "±10 foiz xatolik",
+        "±0,2 foiz xatolik",
+        "±0,05 foiz xatolik"
+      ],
+      "x": "«nisbiy namlikni o'lchash oralig'i 10 dan 90 foizgacha, ruxsat etilgan xatolik ±5 foiz»"
+    },
+    {
+      "q": "Ho'l termometr sharchasini namlash uchun qanday suv ishlatiladi?",
+      "c": "Distillangan suv",
+      "w": [
+        "Havodagi suv bug'i",
+        "Issiq suvli vannadagi suv",
+        "Ter bug'lanishidan hosil bo'lgan suv"
+      ],
+      "x": "«Psixrometrni tayyorlash uchun ho'l termometr sharchasi distillangan suv bilan namlanadi»"
+    },
+    {
+      "q": "Tik turib bajariladigan ishda namlik poldan qancha balandlikda o'lchanadi?",
+      "c": "1,5 m balandlikda",
+      "w": [
+        "1,0 m balandlikda",
+        "2 m balandlikda",
+        "10 m balandlikda"
+      ],
+      "x": "«Havo harorati, nisbiy namligi va harakat tezligi o'tirib bajariladigan ishda poldan 1,0 m balandlikda, tik turib bajariladigan ishda 1,5 m balandlikda o'lchanadi»"
+    },
+    {
+      "q": "Og'ir ishlar (III toifa) uchun soatiga energiya sarfi qancha?",
+      "c": "250 kkal dan ortiq",
+      "w": [
+        "120 kkal gacha",
+        "150–200 kkal",
+        "200–250 kkal"
+      ],
+      "x": "«Og'ir ishlar (III toifa) soatiga 250 kkal dan ortiq bo'lib, doimiy ravishda 10 kg dan ortiq yuk ko'chirishni o'z ichiga oladi»"
+    }
+  ],
+  "067": [
+    {
+      "q": "Monitor ekrani va ko'z orasidagi minimal masofa qancha?",
+      "c": "500 mm, ya'ni 50 sm",
+      "w": [
+        "600 mm, ya'ni 60 sm",
+        "700 mm, ya'ni 70 sm",
+        "400 mm, ya'ni 40 sm"
+      ],
+      "x": "«Demak, minimal masofa 500 mm, ya'ni 50 sm»"
+    },
+    {
+      "q": "Monitor ekrani va ko'z orasidagi optimal masofa qancha?",
+      "c": "600–700 mm masofa",
+      "w": [
+        "500–600 mm masofa",
+        "600–700 sm masofa",
+        "60–70 mm masofa"
+      ],
+      "x": "«Optimal masofa esa 600–700 mm»"
+    },
+    {
+      "q": "Xodimlar va begona shaxslarning monitorning orqa yoki yon yuzasiga qanchadan yaqin bo'lishi istisno qilinishi kerak?",
+      "c": "500 mm dan yaqin bo'lishi",
+      "w": [
+        "1,2 m dan yaqin bo'lishi",
+        "2 m dan yaqin bo'lishi",
+        "600 mm dan yaqin bo'lishi"
+      ],
+      "x": "«xodimlar va begona shaxslarning monitorning orqa yoki yon yuzasiga 500 mm dan yaqin bo'lishini istisno qilishi kerak»"
+    },
+    {
+      "q": "Qo'shni ish joylari displeylarining yon yuzalari orasi kamida qancha bo'lishi lozim?",
+      "c": "Kamida 1,2 m bo'lishi",
+      "w": [
+        "Kamida 2 m bo'lishi",
+        "Kamida 6,0 m bo'lishi",
+        "Kamida 10 sm bo'lishi"
+      ],
+      "x": "«bitta displeyning orqa yuzasi bilan boshqasining ekrani orasi kamida 2 m, qo'shni ish joylari displeylarining yon yuzalari orasi kamida 1,2 m bo'lishi lozim»"
+    },
+    {
+      "q": "Kompyuter xonasida bir ish joyiga kamida qancha maydon to'g'ri keladi?",
+      "c": "6,0 m² maydon",
+      "w": [
+        "2,0 m² maydon",
+        "20,0 m² maydon",
+        "1,2 m² maydon"
+      ],
+      "x": "«Kompyuter xonasida bir ish joyiga kamida 6,0 m² maydon va kamida 20,0 m³ hajm to'g'ri keladi»"
+    },
+    {
+      "q": "Shaxsiy kompyuter bilan ishlashda umumiy yoritishda yoritilganlik qancha bo'lishi kerak?",
+      "c": "200–500 lk yoritilganlik",
+      "w": [
+        "400–2000 lk yoritilganlik",
+        "2–400 lk yoritilganlik",
+        "5–400 lk yoritilganlik"
+      ],
+      "x": "«kombinatsiyalashgan yoritishda yoritilganlik 400–2000 lk, umumiy yoritishda 200–500 lk bo'lishi kerak»"
+    },
+    {
+      "q": "Kompyuterda tanaffussiz uzluksiz ishlash necha soatdan oshmasligi kerak?",
+      "c": "2 soatdan oshmasligi kerak",
+      "w": [
+        "4 soatdan oshmasligi kerak",
+        "1 soatdan oshmasligi kerak",
+        "6 soatdan oshmasligi kerak"
+      ],
+      "x": "«Kompyuterda tanaffussiz uzluksiz ishlash 2 soatdan oshmasligi kerak, kompyuterda ishlashning umumiy davomiyligi esa 4 soatdan oshmaydi»"
+    },
+    {
+      "q": "Ko'z gimnastikasida 6 variantdan nechtasi bajariladi?",
+      "c": "Istalgan 3 tasi bajariladi",
+      "w": [
+        "Istalgan 4 tasi bajariladi",
+        "Istalgan 5 tasi bajariladi",
+        "Istalgan 6 tasi bajariladi"
+      ],
+      "x": "«6 variantdan istalgan 3 tasi bajariladi, har biri 4–5 marta takrorlanadi»"
+    },
+    {
+      "q": "Ekran yuzasida va undan 10 sm masofada rentgen nurlanishi quvvati qancha bo'lishi kerak?",
+      "c": "1 mkSv/soat dan oshmasligi",
+      "w": [
+        "20 kV/m dan oshmasligi",
+        "25 V/m dan oshmasligi",
+        "5 A/m dan oshmasligi"
+      ],
+      "x": "«Rentgen nurlanishi quvvati ekran yuzasida va undan 10 sm masofada 1 mkSv/soat dan oshmasligi kerak»"
+    },
+    {
+      "q": "Elektromagnit maydon darajasi qanchalik tez-tez nazorat qilinadi?",
+      "c": "Yilda kamida bir marta",
+      "w": [
+        "Yilda kamida ikki marta",
+        "Har ikki yilda bir marta",
+        "Har kuni kamida bir marta"
+      ],
+      "x": "«Elektromagnit maydon darajasi yilda kamida bir marta, shuningdek ta'mirdan keyin va yangi ish joyi ochilganda nazorat qilinadi»"
+    }
+  ],
+  "068": [
+    {
+      "q": "Havo harakatining 0,3 m/s dan kam tezliklari qaysi asboblar bilan o'lchanadi?",
+      "c": "Elektroanemometrlar hamda silindrsimon yoki sharsimon katatermometrlar",
+      "w": [
+        "Parrakli (rotatsion) anemometrlar hamda kosachali anemometrlar",
+        "Silindrsimon yoki sharsimon katatermometrlar hamda parrakli anemometrlar",
+        "Elektroanemometrlar hamda parrakli (rotatsion) anemometrlar"
+      ],
+      "x": "«Havo harakatining kichik miqdordagi, ya'ni 0,3 m/s dan kam tezliklari, ayniqsa turli yo'nalishdagi oqimlar mavjud bo'lganda elektroanemometrlar hamda silindrsimon yoki sharsimon katatermometrlar bilan o'lchanadi»"
+    },
+    {
+      "q": "Katatermometrda spirt soviyotganda qaysi harorat oralig'ida tushish vaqti belgilanadi?",
+      "c": "38 dan 35°C gacha",
+      "w": [
+        "45 dan 38°C gacha",
+        "35 dan 25°C gacha",
+        "38 dan 18°C gacha"
+      ],
+      "x": "«Spirt soviyotganda uning 38 dan 35°C gacha tushish vaqti (sekund) belgilanadi»"
+    },
+    {
+      "q": "Katatermometrning ishlashi nimaga asoslangan?",
+      "c": "Havoning sovitish qobiliyatiga",
+      "w": [
+        "Havoning namlik darajasiga",
+        "Shisha asbob rezervuariga",
+        "Havo qatlamlari harorati farqiga"
+      ],
+      "x": "«Katatermometr ichida spirt solingan shisha asbob bo'lib, uning ishlashi havoning sovitish qobiliyatiga asoslangan»"
+    },
+    {
+      "q": "Katatermometr bilan o'lchashdan oldin uning rezervuari nimaga solinadi?",
+      "c": "Qaynoq suvga",
+      "w": [
+        "Sovuq suvga",
+        "Spirt solingan shisha asbobga",
+        "Spirt rezervuariga"
+      ],
+      "x": "«katatermometr rezervuari qaynoq suvga solinadi va spirt yuqori rezervuarning yarmigacha ko'tarilguncha kutiladi»"
+    },
+    {
+      "q": "Parrakli (rotatsion) anemometrlar qaysi tezliklarni o'lchash uchun qo'llaniladi?",
+      "c": "Kattaroq tezliklarni",
+      "w": [
+        "Faqat 0,3 m/s dan kam tezliklarni",
+        "Turli yo'nalishdagi sust oqimlarni",
+        "Havoning sovitish ta'sirini"
+      ],
+      "x": "«Parrakli (rotatsion) anemometrlar esa kattaroq tezliklar uchun qo'llaniladi»"
+    },
+    {
+      "q": "Yilning sovuq davrida optimal sharoitda og'ir III ishda havo harakati tezligi qancha qiymatdan oshmasligi kerak?",
+      "c": "0,3 m/s dan oshmasligi kerak",
+      "w": [
+        "0,1 m/s dan oshmasligi kerak",
+        "0,2 m/s dan oshmasligi kerak",
+        "0,5 m/s dan oshmasligi kerak"
+      ],
+      "x": "«Yilning sovuq davrida optimal sharoitda havo harakati tezligi yengil Ia va Ib ishda 0,1 m/s dan, o'rtacha IIa va IIb ishda 0,2 m/s dan, og'ir III ishda 0,3 m/s dan oshmasligi kerak»"
+    },
+    {
+      "q": "Havo tezligini 0 dan 0,5 m/s gacha o'lchashda ruxsat etilgan xatolik qancha?",
+      "c": "±0,05 m/s xatolik",
+      "w": [
+        "±0,1 m/s xatolik",
+        "±0,2 m/s xatolik",
+        "±5 m/s xatolik"
+      ],
+      "x": "«Havo harakati tezligini o'lchash oralig'i 0 dan 0,5 m/s gacha bo'lganda ruxsat etilgan xatolik ±0,05 m/s»"
+    },
+    {
+      "q": "Tadqiqot maqsadida ishchi hududning tikligi bo'yicha qaysi balandliklarda o'lchanadi?",
+      "c": "0,1; 1,0 va 1,7 m balandliklarda",
+      "w": [
+        "0,5; 1,0 va 1,5 m balandliklarda",
+        "1,0; 1,5 va 2 m balandliklarda",
+        "0,1; 0,5 va 1,5 m balandliklarda"
+      ],
+      "x": "«tadqiqot maqsadida ishchi hududning tikligi bo'yicha 0,1; 1,0 va 1,7 m balandliklarda ham o'lchanadi»"
+    },
+    {
+      "q": "Katatermometr havo tezligini qanday aniqlaydi?",
+      "c": "Uning sovitish ta'siri orqali",
+      "w": [
+        "Havo tezligini bevosita o'lchash orqali",
+        "Havo namligini bevosita o'lchash orqali",
+        "Spirt harorati farqi orqali"
+      ],
+      "x": "«Demak, katatermometr havo tezligini bevosita emas, uning sovitish ta'siri orqali aniqlaydi»"
+    },
+    {
+      "q": "Yilning issiq davrida havo harakati tezligining ruxsat etilgan ko'rsatkichlari qancha oraliqda bo'ladi?",
+      "c": "0,3 dan 0,7 m/s gacha",
+      "w": [
+        "0,1 dan 0,3 m/s gacha",
+        "0,5 dan 1,0 m/s gacha",
+        "0,2 dan 0,5 m/s gacha"
+      ],
+      "x": "«Yilning issiq davrida esa tezlik chegarasi kengroq: ruxsat etilgan ko'rsatkichlar 0,3 dan 0,7 m/s gacha»"
+    }
+  ],
+  "069": [
+    {
+      "q": "Yuqori havo harakati tezligi qaysi asboblar bilan o'lchanadi?",
+      "c": "Parrakli (qanotli) va kosachali anemometrlar",
+      "w": [
+        "Elektroanemometr va katatermometr",
+        "Parrakli (qanotli) anemometr va termograf",
+        "Kosachali anemometr va katatermometr"
+      ],
+      "x": "«Shunday qilib, yuqori havo harakati tezligi parrakli (qanotli) va kosachali anemometrlar bilan o'lchanadi»"
+    },
+    {
+      "q": "Anemometr richagi ishchi holatga necha daqiqaga o'tkaziladi?",
+      "c": "3 daqiqaga o'tkaziladi",
+      "w": [
+        "1 daqiqaga o'tkaziladi",
+        "5 daqiqaga o'tkaziladi",
+        "10 daqiqaga o'tkaziladi"
+      ],
+      "x": "«Keyin asbob richagi ishchi holatga 3 daqiqaga o'tkaziladi (T, sekund)»"
+    },
+    {
+      "q": "Anemometr bilan o'lchashda avval nima yoziladi?",
+      "c": "Asbob shkalasining boshlang'ich ko'rsatkichi",
+      "w": [
+        "Parrak aylanishi sonining oxirgi qiymati",
+        "Havo oqimining maksimal tezligi",
+        "Asbobning ruxsat etilgan xatoligi"
+      ],
+      "x": "«Avval asbob shkalasining boshlang'ich ko'rsatkichi yoziladi»"
+    },
+    {
+      "q": "Havo tezligi 0,5 m/s dan yuqori bo'lganda asbobning ruxsat etilgan xatoligi qancha?",
+      "c": "±0,1 m/s xatolik",
+      "w": [
+        "±0,05 m/s xatolik",
+        "±0,5 m/s xatolik",
+        "±0,3 m/s xatolik"
+      ],
+      "x": "«Havo harakati tezligi 0,5 m/s dan yuqori bo'lganda asbob ruxsat etilgan xatoligi ±0,1 m/s»"
+    },
+    {
+      "q": "Yilning issiq davrida yengil Ia ishda ruxsat etilgan havo tezligi qancha oraliqda bo'ladi?",
+      "c": "0,3–0,5 m/s oraliqda",
+      "w": [
+        "0,4–0,7 m/s oraliqda",
+        "0,1–0,3 m/s oraliqda",
+        "0,5–0,7 m/s oraliqda"
+      ],
+      "x": "«Ruxsat etilgan tezlik yengil Ia ishda 0,3–0,5 m/s, III ishda 0,4–0,7 m/s oralig'ida bo'ladi»"
+    },
+    {
+      "q": "Yilning issiq davrida nima uchun havo harakatining ancha yuqori tezligi ruxsat etiladi?",
+      "c": "U ter bug'lanishi va konveksiyani kuchaytirib, issiqlikni chiqarishga yordam beradi",
+      "w": [
+        "U tana yuzasidan issiqlikni kamaytirib, sovuqqotishga yordam beradi",
+        "U havo qatlamlari orasidagi haroratdagi farqni kamaytirib, shamollashga sabab bo'ladi",
+        "U katatermometr ko'rsatkichini oshirib, issiqlik nurlanishini kuchaytiradi"
+      ],
+      "x": "«Yilning issiq davrida havo harakatining ancha yuqori tezligi ruxsat etiladi, chunki u ter bug'lanishi va konveksiyani kuchaytirib, issiqlikni chiqarishga yordam beradi»"
+    },
+    {
+      "q": "Yilning sovuq davrida ruxsat etilgan sharoitda havo tezligi qancha qiymatdan oshmaydi?",
+      "c": "0,5 m/s dan oshmaydi",
+      "w": [
+        "0,1 m/s dan oshmaydi",
+        "0,3 m/s dan oshmaydi",
+        "0,7 m/s dan oshmaydi"
+      ],
+      "x": "«Yilning sovuq davrida esa tezlik yuqori bo'lmasligi kerak: optimal sharoitda yengil ishda 0,1 m/s, og'ir ishda 0,3 m/s dan ortmaydi, ruxsat etilgan sharoitda esa 0,5 m/s dan oshmaydi»"
+    },
+    {
+      "q": "Havo dushi issiq sexda qanday chora vazifasini bajaradi?",
+      "c": "Xodimni qizib ketishdan himoya qiluvchi chora",
+      "w": [
+        "Xodimni sovuqqotishdan himoya qiluvchi chora",
+        "Chang ko'tarilishini kamaytiruvchi chora",
+        "Namlikni o'lchovchi nazorat chorasi"
+      ],
+      "x": "«Havo dushi issiq sexda xodimni qizib ketishdan himoya qiluvchi chora sifatida tezlikni oshiradi»"
+    },
+    {
+      "q": "Yilning issiq davrida og'ir III ishda optimal havo tezligi qancha?",
+      "c": "0,4 m/s tezlik",
+      "w": [
+        "0,1 m/s tezlik",
+        "0,3 m/s tezlik",
+        "0,7 m/s tezlik"
+      ],
+      "x": "«Yilning issiq davrida optimal tezlik yengil Ia ishda 0,1 m/s, og'ir III ishda 0,4 m/s, ya'ni ish og'irligi ortgani sari oshadi»"
+    },
+    {
+      "q": "Anemometr kabi asboblar qanday bo'lishi kerak?",
+      "c": "Davlat tekshiruvidan o'tgan va kalibrlangan",
+      "w": [
+        "Elektroanemometr bilan ishlovchi va doimiy o'rnatilgan",
+        "Doimiy ish joyida o'rnatilgan va qotirilgan",
+        "Elektroanemometr bilan birga ishlatiladigan"
+      ],
+      "x": "«Asboblar davlat tekshiruvidan o'tgan va kalibrlangan bo'lishi kerak»"
+    }
+  ],
+  "070": [
+    {
+      "q": "Ultrabinafsha nur ta'sirida kelib chiqadigan asosiy ishlab chiqarish kasalligi qaysi?",
+      "c": "Elektroftalmiya (fotooftalmiya)",
+      "w": [
+        "Dermatit va teri yallig'lanishi",
+        "Raxit va osteoporoz kasalligi",
+        "Konyunktiva giperemiyasi va blefarospazm"
+      ],
+      "x": "«Ultrabinafsha nur ta'sirida kelib chiqadigan asosiy ishlab chiqarish kasalligi elektroftalmiya (fotooftalmiya) bo'lib»"
+    },
+    {
+      "q": "Ultrabinafsha nur qaysi to'lqin uzunligidagi elektromagnit nurlanishdir?",
+      "c": "200 dan 400 nm gacha",
+      "w": [
+        "280 dan 315 nm gacha",
+        "315 dan 400 nm gacha",
+        "200 dan 280 nm gacha"
+      ],
+      "x": "«Ultrabinafsha nur to'lqin uzunligi 200 dan 400 nm gacha bo'lgan elektromagnit nurlanishdir»"
+    },
+    {
+      "q": "O'rta to'lqinli UB-B nur qaysi to'lqin uzunligi oralig'ida joylashgan?",
+      "c": "280–315 nm to'lqinli",
+      "w": [
+        "315–400 nm to'lqinli",
+        "200–280 nm to'lqinli",
+        "200–400 nm to'lqinli"
+      ],
+      "x": "«UB-A (315–400 nm) uzun to'lqinli, UB-B (280–315 nm) o'rta to'lqinli va UB-C (200–280 nm) qisqa to'lqinli nurlar»"
+    },
+    {
+      "q": "O'rta to'lqinli ultrabinafsha nur ta'sirida teridagi 7-degidroxolesteringdan qaysi vitamin sintezlanadi?",
+      "c": "D vitamini",
+      "w": [
+        "Kalsiy-fosfor almashinuvi",
+        "Bakteritsid ta'sir",
+        "Ozon qatlami"
+      ],
+      "x": "«O'rta to'lqinli (290–315 nm) nur ta'sirida teridagi 7-degidroxolesteringdan D vitamini sintezlanadi»"
+    },
+    {
+      "q": "Qisqa to'lqinli ultrabinafsha nur qanday ta'sirga ega?",
+      "c": "Bakteritsid ta'sirga",
+      "w": [
+        "Suyaklarni siyraklashtiruvchi ta'sirga",
+        "Ko'zdan yosh oqishi bilan namoyon bo'ladigan ta'sirga",
+        "Teri yallig'lanishiga olib keladigan ta'sirga"
+      ],
+      "x": "«qisqa to'lqinli (290 nm dan kam) ultrabinafsha nur bakteritsid ta'sirga ega»"
+    },
+    {
+      "q": "Fotooftalmiya qanday belgilar bilan namoyon bo'ladi?",
+      "c": "Konyunktiva giperemiyasi va shishishi, blefarospazm, ko'zdan yosh oqishi",
+      "w": [
+        "Teri shishi va ekssudatsiya, tana haroratining ko'tarilishi",
+        "Kamqonlik, kapillyarlar mustahkamligining buzilishi",
+        "Suyaklarning siyraklashishi va sekin bitishi"
+      ],
+      "x": "«Ko'zga ultrabinafsha nur ta'sir qilganda fotooftalmiya rivojlanadi: konyunktiva giperemiyasi va shishishi, blefarospazm, ko'zdan yosh oqishi va yorug'likka qaray olmaslik bilan namoyon bo'ladi»"
+    },
+    {
+      "q": "O'tkir kasbiy kasallik aniqlanganda shoshilinch xabarnoma necha kun ichida yuboriladi?",
+      "c": "3 kun ichida yuboriladi",
+      "w": [
+        "7 kun ichida yuboriladi",
+        "1 kun ichida yuboriladi",
+        "10 kun ichida yuboriladi"
+      ],
+      "x": "«shoshilinch xabarnoma 3 kun ichida yuboriladi, sabablar 7 kun ichida aniqlanadi»"
+    },
+    {
+      "q": "Organizmning ultrabinafsha nur bilan yetarli nurlanmasligi nima deb ataladi?",
+      "c": "Yorug'lik tanqisligi",
+      "w": [
+        "Elektroftalmiya holati",
+        "Ozon qatlami tanqisligi",
+        "Kalsiy-fosfor tanqisligi"
+      ],
+      "x": "«Organizmning ultrabinafsha nur bilan yetarli nurlanmasligi yorug'lik tanqisligi (yorug'likka yolchimaslik) deb ataladi»"
+    },
+    {
+      "q": "Bolalarda D vitamini yetarli sintezlanmasa qaysi kasallik rivojlanadi?",
+      "c": "Raxit kasalligi",
+      "w": [
+        "Osteoporoz kasalligi",
+        "Elektroftalmiya kasalligi",
+        "Dermatit kasalligi"
+      ],
+      "x": "«Bolalarda D vitamini yetarli sintezlanmasa, raxit rivojlanadi»"
+    },
+    {
+      "q": "Ko'zni himoyalash uchun nurni qaytaruvchi vositalar kamida qanday himoya burchagiga ega bo'lishi kerak?",
+      "c": "25° himoya burchagiga",
+      "w": [
+        "45° himoya burchagiga",
+        "65° himoya burchagiga",
+        "15° himoya burchagiga"
+      ],
+      "x": "«ular ko'ndalang va bo'ylama tekisliklarda kamida 25° himoya burchagiga ega bo'lishi kerak»"
+    }
+  ]
+}

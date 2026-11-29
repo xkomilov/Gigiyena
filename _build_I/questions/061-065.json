@@ -1,0 +1,512 @@
+{
+  "061": [
+    {
+      "q": "Mukammal sanitariya tekshiruvi dalolatnomasi nechta qismdan iborat?",
+      "c": "To'rt qismdan iborat",
+      "w": [
+        "Ikki qismdan iborat",
+        "Uch qismdan iborat",
+        "Bir qismdan iborat"
+      ],
+      "x": "«Dalolatnoma to'rt qismdan iborat»"
+    },
+    {
+      "q": "Sanitariya tavsifi qaysi uch darajada tuziladi?",
+      "c": "Korxona, sex va kasb bo'yicha",
+      "w": [
+        "Korxona, hudud va sex bo'yicha",
+        "Hudud, uskuna va kasb bo'yicha",
+        "Sex, ishchi va xizmatchi bo'yicha"
+      ],
+      "x": "«Tavsif uch darajada tuziladi: butun korxona bo'yicha, alohida sexlar bo'yicha va alohida kasblar bo'yicha»"
+    },
+    {
+      "q": "Korxona bo'yicha sanitariya tavsifi ayni paytda qanday hujjat vazifasini bajaradi?",
+      "c": "Korxonaning sanitariya pasporti",
+      "w": [
+        "Sanitariya-himoya zonasi xaritasi",
+        "Ishchilar soni va tarkibi ro'yxati",
+        "Reja-topshiriq mazmuni shakli"
+      ],
+      "x": "«Korxona bo'yicha tavsif ayni paytda uning sanitariya pasporti vazifasini bajaradi»"
+    },
+    {
+      "q": "Mukammal tekshiruv ma'lumotlari asosida dalolatnomada qanday choralar belgilanadi?",
+      "c": "Texnik, sanitariya-texnik va tibbiy-profilaktik choralar",
+      "w": [
+        "Texnik jarayonni o'rganish va laboratoriya choralari",
+        "Ishchilarni ishga qo'yish va smenalar choralari",
+        "Hududni ta'riflash va yozma baho berish choralari"
+      ],
+      "x": "«sanitariya-epidemiologik holatni yaxshilash uchun texnik, sanitariya-texnik va tibbiy-profilaktik choralar belgilanadi»"
+    },
+    {
+      "q": "Sex kartasi nima bilan yakunlanadi?",
+      "c": "Umumiy sanitariya xulosasi va o'zgarishlar yozuvi",
+      "w": [
+        "Ish joylaridagi omillar va kurash choralari ro'yxati",
+        "Uskunalar tavsifi, bino turi va o'lchamlari yozuvi",
+        "Kurash choralari samaradorligi va ish joylari yozuvi"
+      ],
+      "x": "«Sex kartasi umumiy sanitariya xulosasi va sex sanitariya holatidagi o'zgarishlar yozuvi bilan yakunlanadi»"
+    },
+    {
+      "q": "Kasb bo'yicha tavsifda ish operatsiyalarining nimasi yoziladi?",
+      "c": "Xronometraji va ish kuni tartibi",
+      "w": [
+        "Bino hajmi va foydali hajmi",
+        "Sanitariya-himoya zonasining o'lchami",
+        "Hovli yoritilishi va transport xavfsizligi"
+      ],
+      "x": "«Unda mehnat jarayonining ketma-ket tavsifi, qo'llaniladigan material va uskunalar, ish operatsiyalarining xronometraji, ish kuni tartibi yoziladi»"
+    },
+    {
+      "q": "Sog'lomlashtirish rejasi qaysi tomonlar rahbariyati bilan kelishiladi?",
+      "c": "Korxona ma'muriyati, kasaba uyushmasi va tibbiy-sanitariya qismi",
+      "w": [
+        "Korxona ma'muriyati, nazorat organi va laboratoriya xodimlari",
+        "Kasaba uyushmasi, aholi va nazorat organi vakillari",
+        "Tibbiy-sanitariya qismi, ishchilar va korxona shifokorlari"
+      ],
+      "x": "«Reja korxona ma'muriyati, kasaba uyushmasi va tibbiy-sanitariya qismi rahbariyati bilan kelishiladi»"
+    },
+    {
+      "q": "Katta mablag' talab qiladigan sog'lomlashtirish tadbirlari qayerga kiritiladi?",
+      "c": "Korxonaning ijtimoiy rivojlanish rejasiga",
+      "w": [
+        "Sanitariya pasportining o'zgarishlar bo'limiga",
+        "Sex kartasining yakuniy xulosasiga",
+        "Reja-topshiriq mazmuniga"
+      ],
+      "x": "«Katta mablag' talab qiladigan tadbirlar korxonaning ijtimoiy rivojlanish rejasiga kiritiladi»"
+    },
+    {
+      "q": "Dalolatnoma bilan birga yana nimalar rasmiylashtiriladi?",
+      "c": "Omillarni tekshirish protokollari va reja-topshiriq",
+      "w": [
+        "Sanitariya pasporti, sex kartasi va kasb tavsifi",
+        "Kasallanish va jarohatlanishni o'rganish dasturi",
+        "Sog'lomlashtirish rejasi va ijtimoiy rivojlanish rejasi"
+      ],
+      "x": "«u bilan birga barcha omillarni tekshirish protokollari, qoidabuzarlik haqidagi protokol va reja-topshiriq rasmiylashtiriladi»"
+    },
+    {
+      "q": "Dalolatnoma bilan birga rasmiylashtiriladigan qaydnoma necha nusxada yoziladi?",
+      "c": "Ikki nusxada yoziladi",
+      "w": [
+        "Uch nusxada yoziladi",
+        "Bir nusxada yoziladi",
+        "To'rt nusxada yoziladi"
+      ],
+      "x": "«Qaydnoma ikki nusxada yoziladi»"
+    }
+  ],
+  "062": [
+    {
+      "q": "Termoregulyatsiya nima?",
+      "c": "Issiqlik hosil bo'lishi va berilishi jarayonlarining uyg'unligi",
+      "w": [
+        "Havo harorati va namligi o'rtasidagi muvozanatning saqlanishi jarayoni",
+        "Teri tomirlari tonusini o'zgartirish va ter chiqarish",
+        "Modda almashinuvining tashqi muhitga bog'liq holda o'zgarishi"
+      ],
+      "x": "«Termoregulyatsiya asab-endokrin yo'l bilan boshqariladigan, issiqlik hosil bo'lishi va issiqlik berilishi jarayonlarining o'zaro uyg'unligidir»"
+    },
+    {
+      "q": "Organizm tashqi muhit bilan qaysi to'rt yo'l orqali issiqlik almashadi?",
+      "c": "Konveksiya, kondukciya, nurlanish, bug'lanish",
+      "w": [
+        "Konveksiya, namlik, nurlanish, shamollatish",
+        "Kondukciya, konveksiya, namlik, bug'lanish",
+        "Harorat, namlik, nurlanish, havo harakati"
+      ],
+      "x": "«issiqlik almashinuvining to'rt yo'li (konveksiya, kondukciya, nurlanish, bug'lanish)»"
+    },
+    {
+      "q": "Termoregulyatsiyaning kimyoviy qismi nima bilan bog'liq?",
+      "c": "Issiqlik hosil bo'lishi, ya'ni modda almashinuvi",
+      "w": [
+        "Issiqlikning tashqi muhit bilan almashinuvi",
+        "Ter bug'lanishi va konveksiya orqali issiqlik berilishi",
+        "Teri tomirlari tonusi va hansirash"
+      ],
+      "x": "«Kimyoviy qismi issiqlik hosil bo'lishi, ya'ni modda almashinuvi bilan bog'liq»"
+    },
+    {
+      "q": "Qulay (komfort) sharoitda organizm issiqlikning taxminan qancha qismini nurlanish orqali beradi?",
+      "c": "45 foizini",
+      "w": [
+        "30 foizini",
+        "25 foizini",
+        "35 foizini"
+      ],
+      "x": "«Qulay (komfort) sharoitda organizm issiqlikning taxminan 30 foizini konveksiya va kondukciya, 45 foizini nurlanish, 25 foizini ter bug'lanishi orqali beradi»"
+    },
+    {
+      "q": "1 g ter bug'langanda organizmdan qancha issiqlik sarflanadi?",
+      "c": "0,6 kkal",
+      "w": [
+        "0,3 kkal",
+        "0,1 kkal",
+        "1,0 kkal"
+      ],
+      "x": "«1 g ter bug'langanda organizmdan 0,6 kkal issiqlik sarflanadi»"
+    },
+    {
+      "q": "Havo harorati 18–25°C oralig'ida bo'lganda organizmda nima saqlanadi?",
+      "c": "Issiqlik chiqishi va hosil bo'lishi o'rtasida muvozanat",
+      "w": [
+        "Modda almashinuvining pasayishi va ter ko'p yo'qotilishi",
+        "Ter bug'lanishi orqali issiqlik chiqishining kuchayishi",
+        "Konveksiya va nurlanish yo'llarining yopilishi"
+      ],
+      "x": "«Havo harorati 18–25°C oralig'ida organizmdan issiqlik chiqishi va hosil bo'lishi o'rtasida muvozanat saqlanadi»"
+    },
+    {
+      "q": "Havo harorati 35–40°C bo'lganda issiqlik chiqarishning qaysi yo'li qoladi?",
+      "c": "Ter bug'lanishi yo'li",
+      "w": [
+        "Konveksiya va kondukciya yo'li",
+        "Nurlanish va konveksiya yo'li",
+        "Kondukciya va nurlanish yo'li"
+      ],
+      "x": "«Harorat 35–40°C bo'lganda esa modda almashinuvi pasayadi, chunki konveksiya, kondukciya va nurlanish orqali issiqlik chiqarish yo'llari yopiladi va faqat ter bug'lanishi qoladi»"
+    },
+    {
+      "q": "Yilning sovuq davrida yengil ishda havo harakati tezligi qancha qiymatdan oshmasligi kerak?",
+      "c": "0,1 m/s dan oshmasligi kerak",
+      "w": [
+        "0,2 m/s dan oshmasligi kerak",
+        "0,3 m/s dan oshmasligi kerak",
+        "0,5 m/s dan oshmasligi kerak"
+      ],
+      "x": "«yilning sovuq davrida yengil ishda havo harakati tezligi 0,1 m/s dan oshmasligi, og'ir ishda esa 0,3 m/s dan oshmasligi kerak»"
+    },
+    {
+      "q": "Issiqlik nurlanishi qaysi to'lqin uzunligidagi elektromagnit to'lqinlardan iborat?",
+      "c": "760 nm dan 1 mm gacha",
+      "w": [
+        "100 nm dan 760 nm gacha",
+        "25 nm dan 1 mm gacha",
+        "760 nm dan 140 mm gacha"
+      ],
+      "x": "«Issiqlik, ya'ni infraqizil nurlanish to'lqin uzunligi 760 nm dan 1 mm gacha bo'lgan elektromagnit to'lqinlar bo'lib»"
+    },
+    {
+      "q": "Optimal sharoitda ish zonasini o'rab turgan yuzalar harorati havo haroratidan qanchaga farq qilishi mumkin?",
+      "c": "Havo haroratidan 2°C dan ortiq farq qilmasligi",
+      "w": [
+        "Havo haroratidan 5°C dan ortiq farq qilmasligi",
+        "Havo haroratidan 10°C dan ortiq farq qilmasligi",
+        "Havo haroratidan 18°C dan ortiq farq qilmasligi"
+      ],
+      "x": "«tashqi yuzasining harorati optimal sharoitda havo haroratidan 2°C dan ortiq farq qilmasligi kerak»"
+    }
+  ],
+  "063": [
+    {
+      "q": "Toliqish nima?",
+      "c": "Ish qobiliyatini pasaytiradigan, organizmdagi qaytar jarayonlar majmuasi",
+      "w": [
+        "Ish qobiliyatini oshiradigan, organizmdagi qaytmas jarayonlar majmuasi",
+        "Dam olishdan keyin ham tiklanmaydigan kasallik holati",
+        "Faqat mushaklarda boradigan energetik zaxira kamayishi"
+      ],
+      "x": "«Toliqish davomli, jadal yoki statik ish bajarilganda paydo bo'ladigan va ish qobiliyatini pasaytiradigan, organizmdagi qaytar jarayonlar majmuasidir»"
+    },
+    {
+      "q": "Toliqishning kuch yo'qotish nazariyasiga ko'ra toliqish nima bilan bog'liq?",
+      "c": "Mushaklarning energetik resurslari va uglevodlar kamayishi hamda kislorod yetishmasligi",
+      "w": [
+        "To'qima mahsulotlari almashinuvining buzilishi yoki sut kislotasi yig'ilishi",
+        "Jigarda glikogen zaxirasining yetarli saqlanishi va ishning to'xtashi",
+        "Markaziy asab tizimida ishlash qo'zg'alishining kuchayishi va davomiyligi"
+      ],
+      "x": "«Birinchisiga ko'ra toliqish mushaklarning energetik resurslari va uglevodlar kamayishi, kislorod yetishmasligi bilan bog'liq»"
+    },
+    {
+      "q": "Hozirgi bilimlarga ko'ra sut kislotasi ishga qanday ta'sir qiladi?",
+      "c": "Ishni to'xtatmaydi, aksincha rag'batlantiradi",
+      "w": [
+        "Ishni to'xtatadi va toliqishni kuchaytiradi",
+        "Jigarda glikogen zaxirasini kamaytiradi",
+        "Mushak chidamliligini birinchi bo'lib pasaytiradi"
+      ],
+      "x": "«Sut kislotasi ishni to'xtatmaydi, aksincha rag'batlantiradi, ish to'xtashi qonda sut kislotasining kamayishiga mos keladi»"
+    },
+    {
+      "q": "Markaziy asab tizimidagi qaysi faza toliqish belgisi hisoblanadi?",
+      "c": "Himoya tormozlanishi",
+      "w": [
+        "Inersion tormozlanish",
+        "Ishlash qo'zg'alishi",
+        "Ishdan keyingi qo'zg'alish"
+      ],
+      "x": "«Uchinchisi himoya tormozlanishi, ya'ni toliqish belgisi»"
+    },
+    {
+      "q": "Toliqishning subyektiv belgilari qaysilar?",
+      "c": "Charchash hissi, holsizlik, ishni davom ettirishga istakning pasayishi",
+      "w": [
+        "Mehnat unumdorligining o'zgarishi va ish sifatining pasayishi",
+        "Mushak chidamliligi va dinamometr ko'rsatkichining o'zgarishi",
+        "Puls oshishi, holsizlik va tana haroratining pasayishi"
+      ],
+      "x": "«Birinchisi subyektiv belgi bo'lib, bu charchash hissi, holsizlik, ishni davom ettirishga istakning pasayishi»"
+    },
+    {
+      "q": "Puls ishdan oldingiga nisbatan necha zarbadan ortiq o'zgarsa, chora ko'rish zarur deb hisoblanadi?",
+      "c": "20 zarbadan ortiq",
+      "w": [
+        "10 zarbadan ortiq",
+        "30 zarbadan ortiq",
+        "15 zarbadan ortiq"
+      ],
+      "x": "«puls ish davomida keskin oshadi va ishdan oldingiga nisbatan 20 zarbadan ortiq o'zgarsa, chora ko'rish zarur deb hisoblanadi»"
+    },
+    {
+      "q": "Dinamometr bilan o'lchanganda qaysi ko'rsatkich toliqishning boshlanishini oldinroq ko'rsatadi?",
+      "c": "Mushak chidamliligi",
+      "w": [
+        "Mushak kuchi",
+        "Ish unumdorligi",
+        "Ish sifati va miqdori"
+      ],
+      "x": "«Mushak kuchi va chidamliligini dinamometr bilan o'lchash ham ob'ektiv ko'rsatkich hisoblanadi. Chidamlilik kuchga qaraganda sezgirroq bo'lgani uchun u toliqishning boshlanishini oldinroq ko'rsatadi»"
+    },
+    {
+      "q": "Ish qobiliyatining eng muhim omillari qaysilar?",
+      "c": "Trenirovka va mashq, emotsional holat, toliqish va atrofdagi muhit sharoiti",
+      "w": [
+        "Ish rejimi, dam olish tartibi, mexanizatsiya va avtomatlashtirish",
+        "Mushak kuchi, puls, nafas tezligi va tana harorati",
+        "Sanitariya-gigiyenik sharoit va dam olish tartibi"
+      ],
+      "x": "«ularning eng muhimlari trenirovka va mashq, emotsional holat, toliqish va atrofdagi muhit sharoitidir»"
+    },
+    {
+      "q": "Toliqishning oldini olishda umumtexnik choralar nimalarni o'z ichiga oladi?",
+      "c": "Ishlab chiqarishni mexanizatsiyalash va avtomatlashtirish",
+      "w": [
+        "Ishlab chiqarish gimnastikasi va funksional musiqa qo'llash",
+        "Ish va dam olish tartibini mukammallashtirish, mashq",
+        "Statik ishni kamaytirish va mushaklar ishini almashtirish"
+      ],
+      "x": "«Umumtexnik choralar ishlab chiqarishni mexanizatsiyalash va avtomatlashtirish, ishlab chiqarishni ilg'or usullar bilan tashkil etish, og'ir yordamchi qo'l ishlarini bartaraf etish, dastgoh va uskunalarni takomillashtirishni o'z ichiga oladi»"
+    },
+    {
+      "q": "Ish vaqtidan tashqari dam olishni tashkil etishda nimalar ishlatiladi?",
+      "c": "Ishlab chiqarish gimnastikasi va funksional musiqa",
+      "w": [
+        "Mexanizatsiyalash va avtomatlashtirish vositalari",
+        "Dinamik stereotipni shakllantirish va mashq",
+        "Boshqaruv pultidagi ma'lumot hajmini cheklash"
+      ],
+      "x": "«Ish vaqtidan tashqari dam olishni tashkil etish ham kiradi: ishlab chiqarish gimnastikasi va funksional musiqa ishlatiladi»"
+    }
+  ],
+  "064": [
+    {
+      "q": "Tuproq nima?",
+      "c": "Yer yuzasining unumdorlikka ega bir necha qatlamdan iborat ustki qismi",
+      "w": [
+        "Yer yuzasidagi zararli moddalar to'planadigan ustki qatlam",
+        "Ochiq suv manbalari bilan tutashgan bir necha qatlamli hudud",
+        "Qattiq jinslardan tashkil topgan zich chuqur qatlam"
+      ],
+      "x": "«Tuproq yer yuzasining tabiiy yoki antropogen omillar ta'sirida shakllangan, o'simlik yashashi uchun zarur unumdorlikka ega bo'lgan, bir necha qatlamdan iborat ustki qismidir»"
+    },
+    {
+      "q": "Tuproqning ifloslanishi nima?",
+      "c": "Sifatini yomonlashtiradigan zararli moddalarning tuproqqa tushishi va to'planishi",
+      "w": [
+        "Tuproq zarrachalarining mayda va yirik jinslarga bo'linishi",
+        "Tuproq havosida uglerod oksidi va suv bug'i to'planishi",
+        "Bakteriyalarning tuproq yuzasida quyosh nuri ta'sirida kamayishi"
+      ],
+      "x": "«Tuproqning ifloslanishi esa sifatini yomonlashtiradigan zararli kimyoviy va radioaktiv moddalar, neft, neft mahsulotlari hamda mikroorganizmlarning tuproqqa tushishi va to'planishidir»"
+    },
+    {
+      "q": "Bolalar o'yin maydonchalari tuprog'i qaysi moddalar bilan ifloslanishiga yo'l qo'yilmaydi?",
+      "c": "Qo'rg'oshin va boshqa zararli moddalar",
+      "w": [
+        "Qum va boshqa mayda zarralar",
+        "Ammoniy azoti va boshqa gazlar",
+        "Loy va boshqa qattiq jinslar"
+      ],
+      "x": "«Shu sababli bolalar o'yin maydonchalari tuprog'i qo'rg'oshin va boshqa zararli moddalar bilan ifloslanishiga yo'l qo'yilmaydi»"
+    },
+    {
+      "q": "Qumtuproq skeletini qanday kattalikdagi zarralar tashkil qiladi?",
+      "c": "0,1 dan 3 mm gacha",
+      "w": [
+        "0,3 dan 10 mm gacha",
+        "1 dan 5 mm gacha",
+        "0,1 dan 30 mm gacha"
+      ],
+      "x": "«Kattaligi 0,1 dan 3 mm gacha bo'lgan zarralar qumtuproq skeletini tashkil qiladi»"
+    },
+    {
+      "q": "Loyligi 10–30 foiz bo'lgan tuproq qanday nomlanadi?",
+      "c": "Soz tuproq",
+      "w": [
+        "Qumloq tuproq",
+        "Loy tuproq",
+        "Qumtuproq skeleti"
+      ],
+      "x": "«tarkibida 90 foiz qum va 10 foiz loy bo'lsa — qumloq, loyligi 10–30 foiz bo'lsa — soz tuproq, 50 foizdan ortiq bo'lsa — loy tuproq»"
+    },
+    {
+      "q": "Qanday tuproqning havo va suv o'tkazuvchanligi yuqori bo'ladi?",
+      "c": "Teshiklarining hajmi katta va zarralari yirik tuproqning",
+      "w": [
+        "Zarralari mayda va g'ovakligi kam tuproqning",
+        "Loyligi 50 foizdan ortiq bo'lgan tuproqning",
+        "Tarkibida bakteriyalar ko'p bo'lgan yuza tuproqning"
+      ],
+      "x": "«teshiklarining hajmi katta va zarralari yirik tuproqning esa havo va suv o'tkazuvchanligi yuqori bo'ladi»"
+    },
+    {
+      "q": "Tuproqdagi bakteriyalar qaysi chuqurlikda eng yuqori darajaga yetadi?",
+      "c": "10 sm chuqurlikda",
+      "w": [
+        "25 sm chuqurlikda",
+        "1 sm chuqurlikda",
+        "2 sm chuqurlikda"
+      ],
+      "x": "«1 sm dan keyin ko'payib 10 sm chuqurlikda eng yuqori darajaga yetadi»"
+    },
+    {
+      "q": "Har necha gektargacha bo'lgan maydon uchun kamida bitta namuna olish uchastkasi tashkil etiladi?",
+      "c": "15 gektargacha",
+      "w": [
+        "5 gektargacha",
+        "25 gektargacha",
+        "50 gektargacha"
+      ],
+      "x": "«Tekshiriladigan hududda har 15 gektargacha bo'lgan maydon uchun kamida bitta namuna olish uchastkasi tashkil etiladi»"
+    },
+    {
+      "q": "Bitta aralash (kompozit) namuna nechta nuqtaviy namunani birlashtirishdan hosil qilinadi?",
+      "c": "5–10 ta nuqtaviy namunani",
+      "w": [
+        "15–25 ta nuqtaviy namunani",
+        "20–50 ta nuqtaviy namunani",
+        "100–500 ta nuqtaviy namunani"
+      ],
+      "x": "«Har uchastkadan teng hajmda olingan 5–10 ta nuqtaviy namuna birlashtirilib, bitta aralash (kompozit) namuna hosil qilinadi»"
+    },
+    {
+      "q": "Qishloq xo'jaligi yerlarida namuna qaysi chuqurlikdan olinadi?",
+      "c": "Haydalma qatlam, ya'ni 0–25 sm",
+      "w": [
+        "Ustki qatlam, ya'ni 0–10 sm",
+        "Chuqur qatlam, ya'ni 50–100 sm",
+        "O'rta qatlam, ya'ni 10–50 sm"
+      ],
+      "x": "«aholi punktlari va bolalar maydonchalarida 0–10 sm, qishloq xo'jaligi yerlarida haydalma qatlam, ya'ni 0–25 sm»"
+    }
+  ],
+  "065": [
+    {
+      "q": "Mushak chidamliligi deb nimaga aytiladi?",
+      "c": "Odam ma'lum kuchni qancha vaqt ushlab tura olishiga",
+      "w": [
+        "Odamning bir lahzada qancha zo'r bera olishiga",
+        "Dinamometr o'qining orqaga qayta boshlashiga",
+        "Ish kunidan oldin va keyin o'lchangan farqqa"
+      ],
+      "x": "«Mushak chidamliligi deb odam ma'lum kuchni qancha vaqt ushlab tura olishiga aytiladi»"
+    },
+    {
+      "q": "Chidamlilikni aniqlashda ushlab turiladigan kuch maksimal mushak kuchining qanday qismiga teng bo'lishi kerak?",
+      "c": "Dinamometrda o'lchangan kuchning aynan yarmiga",
+      "w": [
+        "Dinamometrda o'lchangan kuchning to'liq qiymatiga",
+        "Dinamometrda o'lchangan kuchning uchdan biriga",
+        "Dinamometrda o'lchangan kuchning ikki barobariga"
+      ],
+      "x": "«u dinamometrda o'lchangan maksimal mushak kuchining aynan yarmiga teng bo'lishi kerak»"
+    },
+    {
+      "q": "Nima uchun chidamlilik mushak kuchiga nisbatan toliqishning boshlanishini aniqroq ko'rsatadi?",
+      "c": "Toliqish boshlanganda kuch yuqori turadi, chidamlilik esa allaqachon pasayadi",
+      "w": [
+        "Chidamlilik kuchdan oldin ortadi, kuch esa allaqachon pasayadi",
+        "Kuch va chidamlilik bir vaqtda bir xil darajada pasayadi",
+        "Chidamlilik faqat mushak holatini, kuch esa asab tizimini aks ettiradi"
+      ],
+      "x": "«Mushak toliqa boshlaganda kuch hali yuqori darajada turishi mumkin, chidamlilik esa allaqachon pasayadi»"
+    },
+    {
+      "q": "Maksimal mushak ish qobiliyati (MMR) qanday hisoblanadi?",
+      "c": "Kuchni sekundlarda ifodalangan chidamlilikka ko'paytirib",
+      "w": [
+        "Chidamlilikni kuchga bo'lib foizda hisoblab",
+        "Ishdan keyingi chidamlilikni ishgacha qiymatdan ayirib",
+        "Ergogramma amplitudasini qisqarishlar soniga ko'paytirib"
+      ],
+      "x": "«Ularning ko'paytmasi maksimal mushak ish qobiliyati (MMR) deb ataladi: kuchni sekundlarda ifodalangan chidamlilikka ko'paytirib hisoblanadi»"
+    },
+    {
+      "q": "Dinamometr bilan chidamlilik o'lchanganda sekundomer qachon to'xtatiladi?",
+      "c": "Kuch dastlabki darajadan pasayganda",
+      "w": [
+        "Tekshiriluvchi dinamometrni ikkinchi marta siqqanda",
+        "Ikki natijadan kattasi qayd etilganda",
+        "Dinamometr shkalasi kilogrammlarda darajalanganda"
+      ],
+      "x": "«Dinamometr o'qi orqaga qayta boshlab, kuch dastlabki darajadan pasayganda sekundomer to'xtatiladi»"
+    },
+    {
+      "q": "Elektr dinamometr simobli dinamometrdan nima uchun xavfsizroq?",
+      "c": "Simob to'kilib ketmaydi",
+      "w": [
+        "Shkalasi kilogrammlarda darajalangan",
+        "Tekshiriluvchi kuchni ikki marta siqadi",
+        "Chidamlilik vaqti kuch ushlab turilguncha o'lchanadi"
+      ],
+      "x": "«U simobli dinamometrdan xavfsizroq, chunki simob to'kilib ketmaydi»"
+    },
+    {
+      "q": "Muayyan mushak guruhining chidamliligini to'liq toliqquncha kuzatish uchun qaysi usul qo'llanadi?",
+      "c": "Ergografiya usuli",
+      "w": [
+        "Dinamometr usuli",
+        "Elektr dinamometr usuli",
+        "Hisoblash usuli"
+      ],
+      "x": "«Muayyan mushak guruhining chidamliligini bir necha takroriy zo'riqishda, to'liq toliqquncha kuzatish uchun ergografiya qo'llanadi»"
+    },
+    {
+      "q": "Ergografiyada yuk ayollar uchun necha kg bo'lishi mos keladi?",
+      "c": "2 kg yuk",
+      "w": [
+        "3 kg yuk",
+        "1 kg yuk",
+        "5 kg yuk"
+      ],
+      "x": "«Yuk ayollar uchun 2 kg, erkaklar uchun 3 kg bo'lishi mos keladi»"
+    },
+    {
+      "q": "Ishgacha chidamlilik 90 soniya, ishdan keyin 63 soniya bo'lsa, chidamlilik necha foizga pasaygan?",
+      "c": "30% ga teng bo'ladi",
+      "w": [
+        "27% ga teng bo'ladi",
+        "43% ga teng bo'ladi",
+        "25% ga teng bo'ladi"
+      ],
+      "x": "«Foizda bu 27 ni 90 ga bo'lib 100 ga ko'paytirilsa, 30% ga teng bo'ladi»"
+    },
+    {
+      "q": "Chidamlilik ko'rsatkichini baholashning eng ishonchli yo'li qaysi?",
+      "c": "Bir xodimni ish kuni boshida va oxirida bir xil sharoitda o'lchash",
+      "w": [
+        "Bitta o'lchovdan xulosa chiqarish va natijani darhol baholash",
+        "Ish kuni oxirida faqat kuch ko'rsatkichini o'lchash",
+        "Xodimning yoshi va jinsiga qarab me'yor belgilash"
+      ],
+      "x": "«Eng ishonchli yo'l — bir xodimni ish kuni boshida va oxirida, bir xil sharoitda, bir xil asbob bilan o'lchab, o'z ko'rsatkichlarini bir-biri bilan solishtirishdir»"
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "146": [
+    {
+      "q": "Inson qulog'i qaysi chastotali tebranishlarni tovush sifatida qabul qiladi?",
+      "c": "Bir soniyada 16 dan 20 000 Gts gacha bo'lgan tebranishlarni",
+      "w": [
+        "Bir soniyada 500 dan 4000 Gts gacha bo'lgan tebranishlarni",
+        "Bir soniyada 250 dan 8000 Gts gacha bo'lgan tebranishlarni",
+        "Bir soniyada 1000 dan 20 000 Gts gacha bo'lgan tebranishlarni"
+      ],
+      "x": "«Inson qulog'i bir soniyada 16 dan 20 000 Gts gacha bo'lgan tebranishlarni tovush sifatida qabul qiladi»"
+    },
+    {
+      "q": "Shovqin nima?",
+      "c": "Turli chastotali, turli jadallikdagi va balandlikdagi tovushlarning tartibsiz majmuasi",
+      "w": [
+        "Tashqi kuch ta'sirida tebranma harakatga kelgan jismning havoni tebrantirishi",
+        "Bir soniyadagi tebranishlar soni bilan o'lchanadigan tovushlarning tartibli majmuasi",
+        "Eshitish bo'sag'asidan og'riq bo'sag'asigacha bo'lingan logarifmik shkala"
+      ],
+      "x": "«Shovqin — turli chastotali, turli jadallikdagi va balandlikdagi tovushlarning tartibsiz majmuasidir»"
+    },
+    {
+      "q": "Shovqin jadalligini miqdoriy baholash uchun qanday shkaladan foydalaniladi?",
+      "c": "Detsibel va bellarda ifodalanadigan maxsus logarifmik shkaladan",
+      "w": [
+        "Gerts va oktavalarda ifodalanadigan maxsus logarifmik shkaladan",
+        "Soniyadagi tebranishlar soni bilan ifodalanadigan maxsus spektral shkaladan",
+        "Detsibel va dBA bilan ifodalanadigan 14 bellik bir xil shkaladan"
+      ],
+      "x": "«tovush kuchi detsibel va bellarda ifodalanadigan maxsus logarifmik shkaladan foydalaniladi»"
+    },
+    {
+      "q": "Spektrning tavsifiga ko'ra shovqin qanday turlarga bo'linadi?",
+      "c": "Keng yo'lli va tonli tor yo'lli turlarga",
+      "w": [
+        "Doimiy va doimiy bo'lmagan turlarga",
+        "Tebranuvchi, uzilib turuvchi va impulsli turlarga",
+        "Umumiy va ekvivalent darajali turlarga"
+      ],
+      "x": "«keng yo'lli (bir oktavadan keng uzluksiz spektrli) va tonli tor yo'lli (spektrida bir oktavadan kichik, uzuq-yuluq diskret tonlar bo'lgan) turlarga bo'linadi»"
+    },
+    {
+      "q": "Impulsli shovqin qanday shovqin?",
+      "c": "Davomiyligi 1 soniyadan kam bo'lmagan bir yoki bir necha tovushdan iborat shovqin",
+      "w": [
+        "Darajasi vaqt davomida to'xtovsiz o'zgarib turadigan shovqin",
+        "Darajasi pog'onali o'zgaradigan va doimiy daraja 1 soniya saqlanadigan shovqin",
+        "Spektrida bir oktavadan kichik diskret tonlar bo'lgan shovqin"
+      ],
+      "x": "«impulsli (davomiyligi 1 soniyadan kam bo'lmagan bir yoki bir necha tovushdan iborat)»"
+    },
+    {
+      "q": "Shovqinning chastota tarkibisiz, faqat umumiy darajasini aniqlash uchun qaysi shovqin o'lchagichlar qo'llaniladi?",
+      "c": "Germaniya va Daniyaning (Bryul va Kyer) shovqin o'lchagichlari",
+      "w": [
+        "Tovush analizatori o'rnatilgan ISHV-1 va ShVK-1 shovqin o'lchagichlari",
+        "Ossillograf va dozimetr bilan jihozlangan laboratoriya asboblari",
+        "SVAN 943 rusumli zamonaviy shovqin o'lchagich"
+      ],
+      "x": "«Shovqinning chastota tarkibisiz, faqat umumiy darajasini aniqlash uchun Germaniya va Daniyaning (Bryul va Kyer) shovqin o'lchagichlari qo'llaniladi»"
+    },
+    {
+      "q": "O'lchash vaqtida mikrofon qanday o'rnatiladi?",
+      "c": "1,5 m balandlikda va mashinalardan 0,5–1 m masofada",
+      "w": [
+        "0,5 m balandlikda va mashinalardan 1,5 m masofada",
+        "1,5 m balandlikda va mashinalardan 3 m masofada",
+        "1 m balandlikda va o'lchayotgan kishidan 0,5 m masofada"
+      ],
+      "x": "«Mikrofon 1,5 m balandlikda va mashinalardan 0,5–1 m masofada (kabinalarda ularning markazida), o'lchayotgan kishidan kamida 0,5 m uzoqlikda o'rnatiladi»"
+    },
+    {
+      "q": "Ishlab chiqarish korxonalarining doimiy ish joylarida shovqinning umumiy darajasi qancha dBA dan oshmasligi lozim?",
+      "c": "80 dBA gacha",
+      "w": [
+        "120 dBA gacha",
+        "76–78 dBA gacha",
+        "90–110 dBA gacha"
+      ],
+      "x": "«Shovqinning umumiy va ekvivalent darajasi ishlab chiqarish korxonalarining doimiy ish joylarida va korxona ichki hududida 80 dBA dan oshmasligi lozim»"
+    },
+    {
+      "q": "Mehnatning og'irligi va keskinligi ortgan sari shovqinning me'yor darajasi qanday o'zgaradi?",
+      "c": "Shovqinning me'yor darajasi 50 dBA gacha pasayadi",
+      "w": [
+        "Shovqinning me'yor darajasi 80 dBA gacha ko'tariladi",
+        "Shovqinning me'yor darajasi 120 dBA gacha oshadi",
+        "Shovqinning umumiy darajasi 3 nuqtada o'lchanadi"
+      ],
+      "x": "«mehnatning og'irligi va keskinligi ortgan sari shovqinning me'yor darajasi 50 dBA gacha pasayadi»"
+    },
+    {
+      "q": "Audiometriya nima?",
+      "c": "Eshitish sezuvchanligini o'lchash, eshitish analizatori holatini tekshirish usullaridan biri",
+      "w": [
+        "Shovqin spektri tarkibini o'lchash, shovqin darajasini dBA da aniqlash usullaridan biri",
+        "Ishlab chiqarishdagi shovqinni magnitofonga yozib olib, laboratoriyada tahlil qilish usullaridan biri",
+        "Shovqin jadalligini detsibel va bellarda baholash, logarifmik shkala usullaridan biri"
+      ],
+      "x": "«Eshitish analizatori funksional holatini tekshirishning eng keng qo'llaniladigan usullaridan biri — audiometriya, ya'ni eshitish sezuvchanligini o'lchash»"
+    }
+  ],
+  "147": [
+    {
+      "q": "Mikroiqlim nima?",
+      "c": "Yer yuzasining cheklangan qismidagi, uni o'rab turgan hudud iqlimidan farq qiladigan iqlim",
+      "w": [
+        "Yer yuzasining muayyan qismida ma'lum vaqtda mavjud bo'ladigan atmosfera meteorologik komponentlarining yig'indisi",
+        "Geografik kenglik va relyef ta'sirida vujudga kelgan ob-havo holati",
+        "Havo harorati, namligi, harakat tezligi va nur quvvatining birgalikdagi ta'siri"
+      ],
+      "x": "«Mikroiqlim esa yer yuzasining cheklangan qismidagi, uni o'rab turgan hudud iqlimidan farq qiladigan iqlimdir»"
+    },
+    {
+      "q": "Meteorologik omillar deganda nima tushuniladi?",
+      "c": "Havo harorati, namligi, harakat tezligi va nur quvvatining birgalikdagi ta'siri",
+      "w": [
+        "Geografik kenglik, dengiz sathidan balandlik va joy relyefining birgalikdagi ta'siri",
+        "Ob-havo komponentlari yig'indisi va o'simlik qoplamining atmosferaga ta'siri",
+        "Texnologik jarayon xususiyatlari va ishlab chiqarish jihozlari haroratining birgalikdagi ta'siri"
+      ],
+      "x": "«Meteorologik omillar deganda havo harorati, namligi, harakat tezligi va nur quvvatining birgalikdagi ta'siri tushuniladi»"
+    },
+    {
+      "q": "Qaysi mikroiqlim turi konvektsion issiqlik va infraqizil nurlanish ta'sirida yuzaga keladi?",
+      "c": "Isituvchi mikroiqlim",
+      "w": [
+        "Sovituvchi mikroiqlim",
+        "Komfort mikroiqlim",
+        "O'zgaruvchan mikroiqlim"
+      ],
+      "x": "«isituvchi mikroiqlim (konvektsion issiqlik va infraqizil nurlanish ta'sirida)»"
+    },
+    {
+      "q": "Optimal mikroiqlim sharoiti uzoq muddat ta'sir etsa, organizmga qanday ta'sir qiladi?",
+      "c": "Organizmning issiqlik va funksional holatini me'yorda saqlaydi, ish qobiliyatini yuqori darajada saqlashni ta'minlaydi",
+      "w": [
+        "Issiqlik almashinuvini keskinlashtiradi, ish qobiliyatini pasaytiradi va issiqlik sezishda noqulaylik hosil qiladi",
+        "Tana haroratini sezilarli o'zgartirmaydi, ammo suv almashinuvini buzadi va elektrolitlarni chiqarib yuboradi",
+        "Periferik tomirlarni toraytiradi, mushak tonusini oshiradi va titrashni keltirib chiqaradi"
+      ],
+      "x": "«Optimal mikroiqlim sharoiti odamga uzoq muddat va muntazam ta'sir etsa ham organizmning issiqlik va funksional holatini me'yorda saqlaydi, ish qobiliyatini yuqori darajada saqlashni ta'minlaydi»"
+    },
+    {
+      "q": "Havo harorati qaysi oraliqda (befarqlik mintaqasi) issiqlik chiqishi bilan hosil bo'lishi o'rtasida muvozanat kuzatiladi?",
+      "c": "18–25 °C oralig'ida",
+      "w": [
+        "35–40 °C oralig'ida",
+        "42–45 °C oralig'ida",
+        "10 °C dan baland haroratda"
+      ],
+      "x": "«Havo harorati 18–25 °C oralig'ida (befarqlik mintaqasi) issiqlik chiqishi bilan hosil bo'lishi o'rtasida muvozanat kuzatiladi»"
+    },
+    {
+      "q": "Organizm tashqi muhit bilan issiqlikni qaysi yo'llar orqali almashadi?",
+      "c": "Konveksiya, konduksiya, nurlanish va ter bug'lanishi orqali",
+      "w": [
+        "Gipotalamus, simpatik nerv tizimi, teri tomirlari va ter bezlari orqali",
+        "Kimyoviy va fizikaviy boshqarilish, akklimatizatsiya va dinamik stereotip orqali",
+        "Flyuktuatsiya, gipotermiya, anemizatsiya va titrash orqali"
+      ],
+      "x": "«Organizm tashqi muhit bilan issiqlikni konveksiya (tana yuzasidan oqib o'tuvchi havo orqali), konduksiya (atrof buyumlarga bevosita tegish orqali), nurlanish (infraqizil nurlar vositasida) va ter bug'lanishi yo'llari bilan almashadi»"
+    },
+    {
+      "q": "Isituvchi mikroiqlimda ter bilan qaysi moddalar chiqib ketadi?",
+      "c": "Natriy xlorid va boshqa elektrolitlar — kaliy, magniy",
+      "w": [
+        "Glyukoza va sut kislotasi hamda noradrenalin",
+        "Oqsil, qand va yog' hamda oshqozon kislotali muhiti",
+        "Oqsil va qon hamda oshqozon kislotali muhiti"
+      ],
+      "x": "«ter bilan natriy xlorid (sutkasiga 20–50 g) va boshqa elektrolitlar — kaliy, magniy chiqib ketadi»"
+    },
+    {
+      "q": "Sovituvchi mikroiqlimda barmoq va yuz tomirlarining torayishi qisman kengayishi bilan almashinib turishi nima deyiladi?",
+      "c": "Flyuktuatsiya, sovib ketishdan saqlovchi moslashuv",
+      "w": [
+        "Akklimatizatsiya, bosh miya po'stlog'ida yangi dinamik stereotip hosil bo'lishi",
+        "Gipotermiya, issiqlik chiqishi ortishi natijasida tana haroratining pasayishi",
+        "Anemizatsiya, to'qimalarda qon kamayishi bilan bog'liq turg'un tomir spazmi"
+      ],
+      "x": "«Barmoq va yuz tomirlarining torayishi qisman kengayishi bilan almashinib turadi — bu flyuktuatsiya sovib ketishdan saqlovchi moslashuvdir»"
+    },
+    {
+      "q": "Isituvchi mikroiqlimda o'tkir kasallik — gipertermiya qanday belgilar bilan ifodalanadi?",
+      "c": "Tana haroratining 40–41 °C gacha keskin ko'tarilishi va yurak urishining 2–2,5 marta tezlashishi",
+      "w": [
+        "Mushaklarda og'riq va uyushish hamda suv-tuz almashinuvining buzilishi",
+        "Bosh og'rig'i, bosh aylanishi, ko'z gavharining xiralashishi va katarakta paydo bo'lishi",
+        "Bel-dumg'aza radikuliti, yuz nervi nevralgiyasi va umumiy shamollash kasalliklari"
+      ],
+      "x": "«gipertermiya (tana haroratining 40–41 °C gacha keskin ko'tarilishi, yurak urishining 2–2,5 marta tezlashishi, ko'p ter ketishi, mushak sustligi, ko'z jimirlashi, ba'zan ong chalkashishi)»"
+    },
+    {
+      "q": "Odam organizmining yangi iqlim sharoitiga asta-sekin moslashishi nima deb ataladi?",
+      "c": "Akklimatizatsiya",
+      "w": [
+        "Flyuktuatsiya",
+        "Gipotermiya",
+        "Gipertermiya"
+      ],
+      "x": "«Odam organizmining yangi iqlim sharoitiga asta-sekin moslashishi akklimatizatsiya deb ataladi»"
+    }
+  ],
+  "148": [
+    {
+      "q": "Ishlab chiqarish changi nima?",
+      "c": "Ishlab chiqarish jarayonida hosil bo'ladigan va ma'lum vaqt havoda muallaq holatda turadigan qattiq mayda zarrachalar",
+      "w": [
+        "Dispersion muhiti qattiq zarrachalardan, dispers fazasi esa havodan tashkil topgan aerodinamik tizim",
+        "Texnologik jarayonda havoga chiqadigan va darrov yerga tushadigan yirik zarrachalar",
+        "Metall bug'larining sovishi natijasida havoda hosil bo'ladigan va yerga darrov tushadigan zarrachalar"
+      ],
+      "x": "«Ishlab chiqarish changi deb ishlab chiqarish jarayonida hosil bo'ladigan va ma'lum vaqt havoda muallaq holatda turadigan qattiq mayda zarrachalarga aytiladi»"
+    },
+    {
+      "q": "Chang organizmga ta'siriga ko'ra qanday turlarga bo'linadi?",
+      "c": "Fibrogen, zaharli, allergen, kanserogen, bezovta qiluvchi va ionlantiruvchi turlarga",
+      "w": [
+        "O'simlik changi, hayvon changi va sun'iy changlar, shuningdek polimer va plastmassa changi",
+        "Ko'rinadigan chang, mikroskopik chang va submikroskopik chang, zarracha o'lchamiga ko'ra",
+        "Kondensatsiya aerozoli va dezintegratsiya aerozollari, hosil bo'lish yo'liga ko'ra"
+      ],
+      "x": "«Shu bo'yicha chang oltita turga bo'linadi: fibrogen, zaharli, allergen, kanserogen, bezovta qiluvchi (qitiqlovchi) va ionlantiruvchi»"
+    },
+    {
+      "q": "Kelib chiqishiga ko'ra organik changlar qaysi turlarga ajratiladi?",
+      "c": "O'simlik changi, hayvon changi va sun'iy changlar",
+      "w": [
+        "Metall, ko'mir va grafit changlari, shuningdek un changi",
+        "Kvars, amorf kremniy va kraxmal changlari, shuningdek tuz changi",
+        "Qand, kraxmal va ayrim tuzlar changlari, shuningdek simob changi"
+      ],
+      "x": "«o'simlik changi (tegirmon, mebel fabrikalari, paxtani qayta ishlash), hayvon changi (pilla, teriga ishlov berish, hayvon mahsulotlarini qayta ishlash, to'qimachilik, baliqchilik) va sun'iy changlar (polimer, plastmassa)»"
+    },
+    {
+      "q": "Kondensatsiya aerozoli qanday hosil bo'ladi?",
+      "c": "Yuqori haroratli jarayonlarda metall bug'larining sovishi natijasida havoda qattiq zarrachalar paydo bo'ladi",
+      "w": [
+        "Qattiq jismlarning maydalanishi natijasida havoda kondensatsiya aerozollariga qaraganda ko'proq zaryadli zarrachalar paydo bo'ladi",
+        "Submikroskopik qattiq zarrachalar havoda uzoq aylanib yuradi va Broun harakati qonuniga bo'ysunadi",
+        "Zarrachalar yuzasiga gaz va zararli bug'larni biriktirib olib, zaharliligini oshiradi"
+      ],
+      "x": "«Kondensatsiya aerozoli yuqori haroratli jarayonlarda metall bug'larining sovishi va kondensatsiyalanishi natijasida havoda qattiq zarrachalar paydo bo'lishidir»"
+    },
+    {
+      "q": "Zarrachalar o'lchamiga qarab chang qanday uch turga bo'linadi?",
+      "c": "Ko'rinadigan chang, mikroskopik chang va submikroskopik chang",
+      "w": [
+        "Fibrogen chang, zaharli chang va allergen chang",
+        "O'simlik changi, hayvon changi va sun'iy chang",
+        "Silikoz changi, karbokonioz changi va bissinoz changi"
+      ],
+      "x": "«Zarrachalar o'lchamiga qarab chang uchga bo'linadi: ko'rinadigan chang (kattaligi 10 mkm dan yuqori), mikroskopik chang (10 dan 0,25 mkm gacha) va submikroskopik chang (0,25 mkm dan kichik)»"
+    },
+    {
+      "q": "Nafas olganda alveolalarga asosan qanday kattalikdagi zarrachalar kiradi?",
+      "c": "5 mkm gacha kattalikdagi zarrachalar",
+      "w": [
+        "10 mkm dan yuqori kattalikdagi zarrachalar",
+        "100 mkm va undan yirik zarrachalar",
+        "0,25 mkm dan kichik kattalikdagi zarrachalar"
+      ],
+      "x": "«Nafas olganda alveolalarga asosan 5 mkm gacha kattalikdagi zarrachalar kiradi»"
+    },
+    {
+      "q": "Qaysi chang eng agressiv fibrogen chang hisoblanadi?",
+      "c": "Erkin kristall kremniy oksidi, ya'ni kvars changi",
+      "w": [
+        "Eruvchanligi yuqori bo'lgan amorf kremniy changi",
+        "Qattiqligi yuqori bo'lgan olmos changi",
+        "Yaxshi eriydigan qand va kraxmal changi"
+      ],
+      "x": "«erkin kristall kremniy oksidi, ya'ni kvars changi eng agressiv fibrogen changdir»"
+    },
+    {
+      "q": "Silikoz qanday chang ta'sirida rivojlanadi?",
+      "c": "Erkin kremniy (IV) oksidi ta'sirida",
+      "w": [
+        "Uglerodli changlar ta'sirida",
+        "Organik changlar ta'sirida",
+        "Metall changlari ta'sirida"
+      ],
+      "x": "«silikoz (erkin kremniy (IV) oksidi ta'sirida)»"
+    },
+    {
+      "q": "Chang kasalliklarining oldini olish qaysi yo'nalishdagi tadbirlar majmuasi bilan olib boriladi?",
+      "c": "Texnologik, sanitar-texnik va tibbiy-profilaktik",
+      "w": [
+        "Fibrogen, kanserogen va ionlantiruvchi",
+        "Ventilyatsiya, respirator va suvli parmalash",
+        "Mahalliy, umumiy va shaxsiy himoya"
+      ],
+      "x": "«uch yo'nalishdagi tadbirlar majmuasi bilan olib boriladi: texnologik, sanitar-texnik va tibbiy-profilaktik»"
+    },
+    {
+      "q": "Nima uchun texnologik choralar changga qarshi eng samarali hisoblanadi?",
+      "c": "Changni hosil bo'lish manbaida kamaytirish yoki butunlay bartaraf etish mumkin",
+      "w": [
+        "Changni havodagi muallaq holatda ushlab qolib, respirator bilan tozalash mumkin",
+        "Changni ishchi organizmiga kirgandan keyin tibbiy ko'riklar orqali kamaytirish mumkin",
+        "Changni mahalliy ventilyatsiya bilan faqat umumiy xona havosida yo'qotish mumkin"
+      ],
+      "x": "«Texnologik choralar eng samarali, chunki changni hosil bo'lish manbaida kamaytirish yoki butunlay bartaraf etish mumkin»"
+    },
+    {
+      "q": "Pnevmokonioz qanday hosil bo'ladi?",
+      "c": "Fibrogen ta'sirli changlarning uzoq vaqt nafas yo'llari orqali tushishidan",
+      "w": [
+        "Zaharli changlarning teri orqali so'rilishidan va qonga o'tishidan",
+        "Radioaktiv gazlarning chang yuzasiga adsorbsiya bo'lishidan",
+        "Metall changlarining qizdirilib havoga ajralib chiqishidan"
+      ],
+      "x": "«Pnevmokonioz eng ko'p tarqalgan kasb kasalliklaridan biri bo'lib, fibrogen ta'sirli changlarning uzoq vaqt nafas yo'llari orqali tushishidan hosil bo'ladi»"
+    }
+  ]
+}

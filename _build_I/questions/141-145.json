@@ -1,0 +1,512 @@
+{
+  "141": [
+    {
+      "q": "Ibn Sino suvni qanday iste'mol qilishni tavsiya etgan?",
+      "c": "Suvni qaynatib yoki suzgichdan o'tkazib iste'mol qilishni",
+      "w": [
+        "Suvni havo va ovqat bilan birga iste'mol qilishni",
+        "Suvni hammom va uyqu bilan birga iste'mol qilishni",
+        "Suvni jismoniy tarbiya bilan birga iste'mol qilishni"
+      ],
+      "x": "«shu sababli suvni qaynatib yoki suzgichdan o'tkazib iste'mol qilishni tavsiya etgan»"
+    },
+    {
+      "q": "Ibn Sino fikricha, kasallik paydo bo'lishida qaysi omillar muhim o'rin tutadi?",
+      "c": "Ovqat, havo, suv, iqlim va turmush sharoitlari",
+      "w": [
+        "Shovqin, tebranish, radioaktiv va elektromagnit nurlar ta'siri",
+        "Gipodinamiya, atmosfera havosi va asabiy-ruhiy zo'riqish",
+        "Yangicha quvvat, uskunalar va yuqori darajadagi shovqin"
+      ],
+      "x": "«ovqat, havo, suv, iqlim, turmush sharoitlari — kasallik paydo bo'lishida muhim o'rin tutishini»"
+    },
+    {
+      "q": "Rossiyada birinchi gigiyena kafedrasi qayerda va kim rahbarligida tashkil etilgan?",
+      "c": "1871-yilda Peterburg Harbiy-tibbiy akademiyasida, A.N. Dobroslavin boshqargan",
+      "w": [
+        "1882-yilda Moskva dorilfununi qoshida, F.F. Erisman boshqargan",
+        "1871-yilda Moskva dorilfununi qoshida, G.V. Xlopin boshqargan",
+        "1882-yilda Peterburg Harbiy-tibbiy akademiyasida, N.A. Semashko boshqargan"
+      ],
+      "x": "«birinchi gigiyena kafedrasi 1871-yilda Peterburg Harbiy-tibbiy akademiyasida tashkil etilib, uni A.N. Dobroslavin boshqargan»"
+    },
+    {
+      "q": "Kommunal gigiyena fanining asoschisi kim hisoblanadi?",
+      "c": "A.Z. Zohidov, tibbiyot fanlari doktori, professor",
+      "w": [
+        "K.S. Zoirov, tibbiyot fanlari doktori, professor",
+        "S.N. Bobojonov, tibbiyot fanlari doktori, professor",
+        "Sh.T. Otaboyev, tibbiyot fanlari doktori, professor"
+      ],
+      "x": "«A.Z. Zohidov ko'p qirrali gigiyenist olim, tibbiyot fanlari doktori, professor, Tibbiyot fanlari akademiyasining muxbir a'zosi, O'zbekiston va Qoraqalpog'istonda xizmat ko'rsatgan fan arbobi, u kommunal gigiyena fanining asoschisi hisoblanadi»"
+    },
+    {
+      "q": "Gigiyenaning asosiy va eng mas'uliyatli vazifalaridan biri nima?",
+      "c": "Atrof-muhitning gigiyenik me'yorlarini asoslab berish",
+      "w": [
+        "Ishlab turgan muassasalarning sanitariya holatini tekshirish",
+        "Sanitariya-epidemiologiya laboratoriyalarini mutaxassislar bilan ta'minlash",
+        "Aholi orasida profilaktika ishlarini rejalashtirish"
+      ],
+      "x": "«Gigiyenaning asosiy va eng mas'uliyatli vazifalaridan biri atrof-muhitning gigiyenik me'yorlarini asoslab berishdir»"
+    },
+    {
+      "q": "Ehtiyotkorlik (oldindan) sanitariya nazorati qanday amalga oshiriladi?",
+      "c": "Loyihalash va qurish jarayonida gigiyena me'yorlariga rioya etilganini tekshirish orqali",
+      "w": [
+        "Ishlab turgan muassasalarning sanitariya holatini muntazam tekshirib borish orqali",
+        "Gigiyena, bakteriologiya va radiologiya laboratoriyalarini mutaxassislar bilan ta'minlash orqali",
+        "Sog'liqni saqlash vazirligi tasdiqlagan sanitariya qoidalarini qabul qilish orqali"
+      ],
+      "x": "«ehtiyotkorlik (oldindan) nazorati muassasalarni loyihalash va qurish jarayonida gigiyena me'yorlariga rioya etilganini tekshirib, ularni qabul qilib olish bilan yakunlanadi»"
+    },
+    {
+      "q": "Sanitariya qonunchiligining asosini nima tashkil etadi?",
+      "c": "Sog'liqni saqlash vazirligi tasdiqlagan gigiyena me'yorlari va sanitariya qoidalari",
+      "w": [
+        "Sanitariya-epidemiologiya xizmati laboratoriyalarining gigiyena, bakteriologiya va radiologiya bo'limlari",
+        "Aholi salomatligini muhofaza qilish bo'yicha davlat organlari va muassasalarining vazifasi",
+        "Sanitariya tekshirish dalolatnomalaridagi takliflar va ijro muddatlari"
+      ],
+      "x": "«uning asosini Sog'liqni saqlash vazirligi tasdiqlagan gigiyena me'yorlari va sanitariya qoidalari tashkil etadi»"
+    },
+    {
+      "q": "Laboratoriya tekshirish usullari nimani o'rganadi?",
+      "c": "Havo, suv, tuproq, oziq-ovqat va boshqa omillarni fizikaviy, kimyoviy, bakteriologik, toksikologik va radiologik jihatdan tadqiq qilish",
+      "w": [
+        "Havo, suv va tuproqni faqat statistika usulida tadqiq qilish hamda natijalarni tibbiy ko'riklar bilan solishtirish",
+        "Bemorlarda klinik kuzatuv orqali fizikaviy va kimyoviy omillarning ta'sirini baholash hamda tajriba o'tkazish",
+        "Muassasalarni loyihalash bosqichida sanitariya holatini tekshirish va kamchiliklarni bartaraf etish takliflarini tuzish"
+      ],
+      "x": "«laboratoriya tekshirish usullari (havo, suv, tuproq, oziq-ovqat va boshqa omillarni fizikaviy, kimyoviy, bakteriologik, toksikologik va radiologik jihatdan tadqiq qilish)»"
+    },
+    {
+      "q": "Ilmiy-texnika taraqqiyotining sog'liqqa ta'siri qanday?",
+      "c": "Bir tomondan og'irlikni yengillatib, moddiy farovonlikni ta'minlasa, ikkinchi tomondan sog'liq uchun aniq va yashirin xavf tug'diradi",
+      "w": [
+        "Bir tomondan urbanizatsiyani sekinlashtirib, ikkinchi tomondan gipodinamiyani kuchaytirib, sog'liqqa ta'sir ko'rsatmaydi",
+        "Ikki tomondan ham mehnat sharoitini o'zgartirib, atmosfera havosining ifloslanishini va shovqinni kamaytirib boradi",
+        "Faqat moddiy farovonlikni ta'minlab, sog'liq uchun xavf tug'dirmasdan rivojlanib boradi"
+      ],
+      "x": "«u bir tomondan og'irlikni yengillatib, moddiy farovonlikni ta'minlasa, ikkinchi tomondan sog'liq uchun aniq va yashirin xavf tug'diradi»"
+    },
+    {
+      "q": "Tibbiyot xodimi nima sababdan gigiyena fani yutuqlarini chuqur bilishi kerak?",
+      "c": "U asosiy profilaktik tadbirlar targ'ibotchisi hisoblanadi",
+      "w": [
+        "U kommunal gigiyena fanining asoschisi hisoblanadi",
+        "U sanitariya-epidemiologiya laboratoriyalari mutaxassisi hisoblanadi",
+        "U muassasalarni qabul qilib oluvchi nazoratchi hisoblanadi"
+      ],
+      "x": "«Tibbiyot xodimi asosiy profilaktik tadbirlar targ'ibotchisi bo'lgani uchun gigiyena fani yutuqlarini chuqur bilishi kerak»"
+    }
+  ],
+  "142": [
+    {
+      "q": "Atmosfera havosi ifloslanishining asosiy manbalari qaysilar?",
+      "c": "Sanoat korxonalari, issiqlik elektr stansiyalari qozonxonalari, temir yo'l va avtomobil transporti hamda tuproq",
+      "w": [
+        "Sanoat korxonalari, ko'kalamzorlashtirilgan sanitariya-himoya zonalari, tramvay, trolleybus va metro",
+        "Qozonxonalar, halqa yo'llar, yer osti tunnellari hamda ravon yo'llar, shuningdek elektrlashtirilgan temir yo'llar",
+        "Siklonlar, elektrostatik filtrlar, nam tozalash apparatlari hamda gazlamali filtrlar va changushlagichlar"
+      ],
+      "x": "«Ifloslanishning asosiy manbalari sanoat korxonalari, issiqlik elektr stansiyalari qozonxonalari, temir yo'l va avtomobil transporti hamda tuproqdir»"
+    },
+    {
+      "q": "Texnologik chora-tadbirlar nimani ko'zda tutadi?",
+      "c": "Texnologik jarayonni o'zgartirish yo'li bilan zararli moddalarning atmosferaga chiqishini kamaytirish yoki yo'qotish",
+      "w": [
+        "Shahar hududini shamol yo'nalishini hisobga olib rejalashtirish va ishlab chiqarish zonalarini taqsimlash",
+        "Sanoat chiqindilarini chang va gazlarni ushlab qolish xususiyati bilan farq qiluvchi inshootlarda tozalash",
+        "Korxonalarni turar joylardan ajratib turadigan sanitariya-himoya zonalarini yaratish va ko'kalamzorlashtirish"
+      ],
+      "x": "«Texnologik tadbirlar texnologik jarayonni o'zgartirish yo'li bilan zararli moddalarning atmosferaga chiqishini kamaytirish yoki yo'qotishni ko'zda tutadi»"
+    },
+    {
+      "q": "I sanitariya sinfidagi korxona uchun sanitariya-himoya zonasining kengligi qancha?",
+      "c": "1000 m",
+      "w": [
+        "500 m",
+        "300 m",
+        "100 m"
+      ],
+      "x": "«I sinf uchun 1000 m, II sinf uchun 500 m, III sinf uchun 300 m, IV sinf uchun 100 m, V sinf uchun 50 m»"
+    },
+    {
+      "q": "Sanoat zonalari yashash massivlariga nisbatan qayerda joylashtiriladi?",
+      "c": "Shamol yo'nalishida",
+      "w": [
+        "Sanitariya-himoya zonasi ichida",
+        "Turar joylar orasida",
+        "Aholi yashaydigan joylar ichida"
+      ],
+      "x": "«Odatda sanoat zonalari yashash massivlariga nisbatan shamol yo'nalishida joylashtiriladi»"
+    },
+    {
+      "q": "Eng oddiy chang ushlovchi qurilma qaysi va u qanday ishlaydi?",
+      "c": "Siklon, unda havo aylanma harakat qiladi",
+      "w": [
+        "Nam tozalash kamerasi, ho'l shag'alli to'r bilan jihozlangan",
+        "Quruq mexanik chang ushlagich, gazlamali filtr bilan jihozlangan",
+        "Elektrostatik filtr, unda havo kameraga beriladi"
+      ],
+      "x": "«Eng oddiy chang ushlovchi qurilma siklon bo'lib, unda havo aylanma harakat qiladi»"
+    },
+    {
+      "q": "Ekspluatatsiya davrida havodagi ifloslanish qanday darajadan oshmasligi ta'minlanadi?",
+      "c": "Ruxsat etilgan konsentratsiyadan yoki uning 0,8 qismidan",
+      "w": [
+        "Ruxsat etilgan chegaraviy chiqindilar darajasidan yoki uning 0,5 qismidan",
+        "Taxminiy xavfsiz ta'sir darajasidan yoki uning 1000 qismidan",
+        "Sanitariya-himoya zonasi o'lchamidan yoki uning 0,8 qismidan"
+      ],
+      "x": "«Shuningdek ular ifloslanish ruxsat etilgan konsentratsiyadan yoki uning 0,8 qismidan oshmasligini ta'minlaydi»"
+    },
+    {
+      "q": "RCHCH qisqartmasi nimani anglatadi?",
+      "c": "Ruxsat etilgan chegaraviy chiqindilar",
+      "w": [
+        "Ruxsat etilgan konsentratsiya",
+        "Taxminiy xavfsiz ta'sir darajasi",
+        "Atrof-muhitga ta'sirni baholash"
+      ],
+      "x": "«ruxsat etilgan chegaraviy chiqindilar (RCHCH)»"
+    },
+    {
+      "q": "Ifloslanish ruxsat etilgandan yuqori hududda mavjud obyektni kengaytirish qaysi shartda mumkin?",
+      "c": "Chiqindilar RCHCH darajasigacha kamaytirilgan taqdirdagina",
+      "w": [
+        "Sanitariya-himoya zonasi ko'kalamzorlashtirilgan taqdirdagina",
+        "Ishlab chiqarish quvvati oshirilgan taqdirdagina",
+        "Atrof-muhitga ta'sir baholangan taqdirdagina"
+      ],
+      "x": "«faqat chiqindilar ruxsat etilgan chegaraviy chiqindilar (RCHCH) darajasigacha kamaytirilgan taqdirdagina mumkin»"
+    },
+    {
+      "q": "Havoga ta'sir qilishi mumkin bo'lgan faoliyatning barcha loyiha bosqichlarida qaysi baholash o'tkaziladi?",
+      "c": "Atrof-muhitga ta'sirni baholash",
+      "w": [
+        "Aholi salomatligiga xavfni baholash",
+        "Tozalash samaradorligini baholash",
+        "Sanitariya-himoya zonasini baholash"
+      ],
+      "x": "«atrof-muhitga ta'sirni baholash (ATB) o'tkaziladi»"
+    },
+    {
+      "q": "Nam tozalashda havo qanday tozalanadi?",
+      "c": "Havo kameraga beriladi va ho'l shag'alli to'rdan o'tganda tozalanadi",
+      "w": [
+        "Havo aylanma harakat qilib, chang zarrachalari kamera devorlariga urilib cho'kadi",
+        "Havo turli gazlamalardan iborat filtrlovchi yuzadan o'tganda tozalanadi",
+        "Havo elektrostatik filtrdagi quruq mexanik ushlagichdan o'tganda tozalanadi"
+      ],
+      "x": "«Nam tozalashda havo kameraga beriladi va ho'l shag'alli to'rdan o'tganda tozalanadi»"
+    }
+  ],
+  "143": [
+    {
+      "q": "Inson salomatligiga xavfli ta'sir ko'rsatadigan moslamalar qanday qurilmalar?",
+      "c": "O'zidan elektromagnit maydon, shovqin yoki tebranish chiqaradigan qurilma va mexanizmlar",
+      "w": [
+        "Ionlashtirilmaydigan elektromagnit energiyasi ta'sir qiladigan ish joylarini ko'paytiruvchi radioelektronika generatorlari",
+        "Radiochastotali maydonning diapazonlarini ifodalovchi yuqori kuchlanishli liniyalar va transformatorlar",
+        "Spektral tahlil usulida ishlaydigan va tebranish tavsifini o'lchaydigan asboblar hamda datchiklar"
+      ],
+      "x": "«Inson salomatligiga xavfli ta'sir ko'rsatadigan moslamalar o'zidan jismoniy omil — elektromagnit maydon, shovqin yoki tebranish chiqaradigan qurilma va mexanizmlardir»"
+    },
+    {
+      "q": "Elektromagnit maydon chastotasiga ko'ra qanday turlarga bo'linadi?",
+      "c": "Sanoat chastotali va radiochastotali turlarga",
+      "w": [
+        "Elektrostatik doimiy va past chastotali turlarga",
+        "Umumiy va lokal yoki mahalliy turlarga",
+        "Transport va texnologik turlarga"
+      ],
+      "x": "«Chastotasiga ko'ra elektromagnit maydon sanoat chastotali (50–1000 Gts) va radiochastotali turlarga bo'linadi»"
+    },
+    {
+      "q": "Sanoat chastotasidagi elektromagnit maydon manbalari qaysilar?",
+      "c": "Yuqori kuchlanishli elektr uzatish liniyalari, ochiq elektr taqsimlash moslamalari va transformatorlar",
+      "w": [
+        "Antenna tizimlari va radiomoslamalardagi ekranlarning tirqishlari hamda fider yo'llari",
+        "Generatorlar, fider yo'llari va fizioterapiyada ishlayotgan apparatlar elektrodlari",
+        "Pnevmatik asboblar, vibroplatformalar va transport vositalari hamda shtamplash dastgohlari"
+      ],
+      "x": "«Sanoat chastotasidagi maydon manbalari yuqori kuchlanishli elektr uzatish liniyalari, ochiq elektr taqsimlash moslamalari va transformatorlardir»"
+    },
+    {
+      "q": "Me'yordan ortiq elektromagnit maydon ta'sirida vujudga keladigan «radio to'lqin kasalligi» qanday namoyon bo'ladi?",
+      "c": "Ko'zda katarakta, markaziy asab va yurak-qon tomir tizimida o'zgarishlar",
+      "w": [
+        "Vestibulyar apparat holatidagi o'zgarishlar va tana muvozanati turg'unligining buzilishi",
+        "Qo'l panja terisi haroratining pasayishi va kapillyarlar torayishi hamda tomirlar o'zgarishi",
+        "Mushaklar atrofiyasi va suyak-bo'g'im apparatidagi o'zgarishlar hamda mushak kuchi pasayishi"
+      ],
+      "x": "«ko'zda katarakta, markaziy asab va yurak-qon tomir tizimida o'zgarishlar»"
+    },
+    {
+      "q": "Elektromagnit maydon ta'siri organizmda qanday xususiyatga ega?",
+      "c": "Adaptatsiya vujudga kelmaydi, ta'siri organizmda to'planadi",
+      "w": [
+        "Adaptatsiya vujudga keladi, ta'siri organizmda to'planmaydi",
+        "Issiqlik ta'siri faqat qon bilan yaxshi ta'minlanadigan a'zolarda namoyon bo'ladi",
+        "Eng kuchli o'zgarishlar sanoat chastotasida va doimiy turda qayd etiladi"
+      ],
+      "x": "«Bu omil ta'sirida adaptatsiya vujudga kelmaydi, ta'siri organizmda to'planadi»"
+    },
+    {
+      "q": "Elektromagnit maydonning issiqlik ta'siri qaysi a'zo va to'qimalarda yaqqol namoyon bo'ladi?",
+      "c": "Qon bilan kam ta'minlanadigan a'zo va to'qimalarda, masalan ko'z gavhari va urug'donda",
+      "w": [
+        "Teri va mushak to'qimalarida, ayniqsa qo'l kaftida",
+        "Oshqozon-ichak yo'li va jinsiy a'zolarda, ayniqsa gastrit rivojlanganda",
+        "Vestibulyar apparat va teri analizatorida, ayniqsa 125–250 Gts diapazonida"
+      ],
+      "x": "«ayniqsa qon bilan kam ta'minlanadigan a'zo va to'qimalarda (ko'z gavhari, miya qorinchalari, ko'z suyuqligi, urug'don) issiqlik ta'siri yaqqol namoyon bo'ladi»"
+    },
+    {
+      "q": "Tebranish organizmga beriladigan tarziga ko'ra qanday turlarga bo'linadi?",
+      "c": "Umumiy va lokal yoki mahalliy turlarga",
+      "w": [
+        "Transport va texnologik turlarga",
+        "Sanoat chastotali va radiochastotali turlarga",
+        "Doimiy va doimiy bo'lmagan turlarga"
+      ],
+      "x": "«umumiy (o'tirgan yoki turgan kishining tanasiga uzatiladigan) va lokal yoki mahalliy (asosan qo'l kafti orqali ta'sir qiladigan) turlarga bo'linadi»"
+    },
+    {
+      "q": "Mahalliy tebranishning dastlabki belgilaridan biri nima?",
+      "c": "Qon tomirlar boshqarilishining buzilishi, ayniqsa kapillyarlar torayishi",
+      "w": [
+        "Ko'ngil aynishi va bosh aylanishi, tana muvozanati turg'unligining buzilishi",
+        "Mushak kuchi va tonusining kamayishi, mushaklar atrofiyasi",
+        "Taktil va harorat sezuvchanligining pasayishi, ayniqsa 125–250 Gts diapazonida"
+      ],
+      "x": "«Mahalliy tebranishning dastlabki belgilaridan biri qon tomirlar boshqarilishining buzilishi, ayniqsa kapillyarlar torayishi va qo'l panja terisi haroratining pasayishi»"
+    },
+    {
+      "q": "Elektromagnit maydonning zararli ta'siridan himoya choralari qaysi guruhlarga bo'linadi?",
+      "c": "Tashkiliy, muhandis-texnik va tibbiy-profilaktik",
+      "w": [
+        "Transport, transport-texnologik va texnologik",
+        "Umumiy, lokal va mahalliy",
+        "Sanoat chastotali, radiochastotali va ultrayuqori"
+      ],
+      "x": "«shu sababli tashkiliy, muhandis-texnik va tibbiy-profilaktik choralar qo'llanadi»"
+    },
+    {
+      "q": "Tebranish tavsifi qaysi ko'rsatkichlar bilan beriladi?",
+      "c": "Chastotasi (Gts), vibrotezligi (m/s) va vibrotezlanishi (m/s²)",
+      "w": [
+        "Kuchlanganligi (kV/m), chastotasi (Gts) va ta'sir vaqti (daqiqa)",
+        "Uzunligi (m), to'lqin jadalligi (Gts) va tezligi (m/s)",
+        "Chastotasi (Gts), kuchlanganligi (kV/m) va tezlanishi (daqiqa)"
+      ],
+      "x": "«Tebranish tavsifi chastotasi (Gts), vibrotezligi (m/s) va vibrotezlanishi (m/s²) bilan beriladi»"
+    }
+  ],
+  "144": [
+    {
+      "q": "Tibbiy profilaktikaning asosiy yo'nalishlari qaysilar?",
+      "c": "Dastlabki, birlamchi va ikkilamchi profilaktika",
+      "w": [
+        "Emlash, skrining va tibbiy ko'rik profilaktikasi",
+        "Sog'lom ovqatlanish, jismoniy faollik va gigiyena profilaktikasi",
+        "Aholi, jamoat va tibbiy profilaktika"
+      ],
+      "x": "«tibbiy profilaktikaning asosiy yo'nalishlari belgilangan: dastlabki, birlamchi va ikkilamchi profilaktika»"
+    },
+    {
+      "q": "Dastlabki profilaktika nimalardan iborat?",
+      "c": "Aholi salomatligiga salbiy ta'sir etuvchi mahsulotlar ishlab chiqarilishining oldini olish, unni fortifikatsiyalash va tuzni yodlashtirish",
+      "w": [
+        "Emlash, maqsadli skrining va tibbiy ko'riklarni amalga oshirish hamda shaxsiy gigiyena qoidalariga rioya qilish",
+        "Immun holatning kamayishi sababli yuzaga keladigan kasalliklarning qaytalanishiga olib keluvchi xavf omillarini bartaraf etish",
+        "Axloq va sog'lom turmush tarzi ko'nikmalarini mustahkamlash hamda aholining tibbiy madaniyatini oshirish"
+      ],
+      "x": "«aholi salomatligiga salbiy ta'sir etuvchi mahsulotlar ishlab chiqarilishining oldini olish, oziq-ovqat mahsulotlarini, jumladan unni fortifikatsiyalash, tuzni yodlashtirishdir»"
+    },
+    {
+      "q": "Birlamchi profilaktika tarkibiga nimalar kiradi?",
+      "c": "Emlash, maqsadli skrining va tibbiy ko'riklarni amalga oshirish, oqilona mehnat va dam olish",
+      "w": [
+        "Qulay atrof-muhitni yaratish, unni fortifikatsiyalash va tuzni yodlashtirish hamda ekologik ahvolni yaxshilash",
+        "Aniq xavf omillarini bartaraf etish va tibbiy-sanitariya yordami muassasalari faoliyatini muvofiqlashtirish",
+        "Sanitariya maorifi tadbirlarini o'tkazish va aholini savol-javob hamda ko'riklardan o'tkazish orqali maslahat berish"
+      ],
+      "x": "«Birlamchi profilaktika — emlash, maqsadli skrining va tibbiy ko'riklarni amalga oshirish, oqilona mehnat va dam olish»"
+    },
+    {
+      "q": "Ikkilamchi profilaktika nimani nazarda tutadi?",
+      "c": "Aniq xavf omillarini bartaraf etish bo'yicha chora-tadbirlar majmuini ishlab chiqish va amaliyotga tatbiq qilish",
+      "w": [
+        "Ekologik ahvol, mehnat, yashash va dam olish sharoitlarini yaxshilash hamda tuzni yodlashtirish",
+        "Emlash, maqsadli skrining va ko'riklarni amalga oshirish hamda aholining tibbiy madaniyatini oshirish",
+        "Axloq va sog'lom turmush tarzi ko'nikmalarini mustahkamlash va rivojlantirish tizimini yaratish"
+      ],
+      "x": "«aniq xavf omillarini bartaraf etish bo'yicha chora-tadbirlar majmuini ishlab chiqish va amaliyotga tatbiq qilish, shuningdek tibbiy-sanitariya yordami muassasalari faoliyatini muvofiqlashtirishdir»"
+    },
+    {
+      "q": "Yurak-qon tomir xavfini aniqlash bo'yicha tizimli skrining qaysi yoshdagi fuqarolarda o'tkaziladi?",
+      "c": "40 va undan yuqori yoshdagi fuqarolarda",
+      "w": [
+        "Maktabgacha ta'lim tashkilotlaridagi bolalarda",
+        "Nafaqadagi shifokorlar va o'qituvchilarda",
+        "Umumta'lim maktablari o'quvchilarida"
+      ],
+      "x": "«2021-yil 1-yanvardan boshlab 40 va undan yuqori yoshdagi fuqarolarda yurak-qon tomir xavfini (gipertoniya, infarkt, insult, qandli diabet va boshqa xavf omillarini) aniqlash bo'yicha tizimli skrining tekshiruvlari o'tkaziladi»"
+    },
+    {
+      "q": "Aholini savol-javob va ko'riklardan o'tkazish orqali jamoat salomatligi mutaxassislari nimani amalga oshiradi?",
+      "c": "Yuqumsiz kasalliklar xavf omillarini aniqlash va individual maslahat berish",
+      "w": [
+        "Yuqumli kasalliklar ro'yxatga olingan hududlar ro'yxatini shakllantirish va nazorat qilish",
+        "Hududda faoliyat ko'rsatayotgan korxonalar ro'yxatini shakllantirish va targ'ibot tashkil etish",
+        "Sog'lom ovqatlanish tamoyillari bo'yicha volontyorlar jamiyatlarini tuzish va nazorat qilish"
+      ],
+      "x": "«aholini savol-javob va ko'riklardan o'tkazish orqali ularda yuqumsiz kasalliklar xavf omillarini aniqlash va individual maslahat berish»"
+    },
+    {
+      "q": "Sog'lom turmush tarzini shakllantirishga ko'maklashuvchi volontyorlar jamiyatlari kimlardan tashkil qilinadi?",
+      "c": "Nafaqadagi shifokorlar, o'qituvchilar va ziyolilardan",
+      "w": [
+        "Ko'p tarmoqli markaziy poliklinikalar xodimlaridan",
+        "Jamoat salomatligi tizimi mutaxassislaridan",
+        "Kasalliklar profilaktikasi komissiyasi a'zolaridan"
+      ],
+      "x": "«volontyorlar (nafaqadagi shifokorlar, o'qituvchilar, ziyolilar) jamiyatlari tashkil qilinadi»"
+    },
+    {
+      "q": "Vazirlar Mahkamasi huzurida qanday komissiya tashkil etilgan?",
+      "c": "Kasalliklar profilaktikasi va jamoat salomatligi masalalari bo'yicha muvofiqlashtiruvchi komissiya",
+      "w": [
+        "Aholining sog'lom turmush tarzini qo'llab-quvvatlash va jismoniy faolligini oshirish bo'yicha markaz",
+        "Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi nazorati bo'yicha komissiya",
+        "Tibbiy-sanitariya yordami muassasalari faoliyatini muvofiqlashtiruvchi tuman bo'limi"
+      ],
+      "x": "«Vazirlar Mahkamasi huzurida Kasalliklar profilaktikasi va jamoat salomatligi masalalari bo'yicha muvofiqlashtiruvchi komissiya tashkil etilgan»"
+    },
+    {
+      "q": "Sanitariya maorifi nima?",
+      "c": "Aholining sanitariya-gigiyena madaniyatini oshirishga qaratilgan davlat, jamoat va tibbiy tadbirlar tizimi",
+      "w": [
+        "Gigiyena tavsiyalarini amaliyotga joriy qiluvchi sanitariya muassasalari faoliyatini muvofiqlashtirish tizimi",
+        "Aholi salomatligi holatini monitoring qilishning yagona interaktiv tizimini yaratishga qaratilgan tadbirlar",
+        "Kasalliklarning oldini olish tadbirlarini o'zida mujassam etgan profilaktik tibbiyotga nazariy asos bo'luvchi tizim"
+      ],
+      "x": "«aholining sanitariya-gigiyena madaniyatini oshirishga qaratilgan davlat, jamoat va tibbiy tadbirlar tizimidan iborat»"
+    },
+    {
+      "q": "Gigiyena nima?",
+      "c": "Kasalliklarning oldini olish tadbirlarini ko'rish yo'li bilan sog'liqni saqlash va uni yaxshilash haqidagi fan",
+      "w": [
+        "Tibbiyot xodimlarining davolash va kasallikning kelib chiqish sabablarini bartaraf etish haqidagi amaliy bilim",
+        "Sanitariya muassasalari tomonidan gigiyena tavsiyalarini amaliyotga joriy qilish haqidagi tashkiliy tizim",
+        "Organizm bilan muhit o'rtasidagi tabiiy muvozanatning buzilishi haqidagi fan"
+      ],
+      "x": "«gigiyena, ya'ni kasalliklarning oldini olish tadbirlarini ko'rish yo'li bilan sog'liqni saqlash va uni yaxshilash haqidagi fan beradi»"
+    }
+  ],
+  "145": [
+    {
+      "q": "Salomatlik nima?",
+      "c": "Nafaqat kasallik va jismoniy nuqsonlarning yo'qligi, balki to'liq jismoniy, ruhiy, aqliy va ijtimoiy xotirjamlik holati",
+      "w": [
+        "Faqat kasallik va jismoniy nuqsonlarning yo'qligi hamda organizm moslashuvchanligining chegarasiz bo'lishi holati",
+        "Odam organizmining tashqi muhitning noqulay sharoitlari ta'siriga qarshi tura olish imkoniyatlarini mustahkamlash holati",
+        "Organizm energiya ehtiyojining iste'mol qilinayotgan oziq-ovqat hisobiga to'la qondirilishi holati"
+      ],
+      "x": "«Salomatlik — inson organizmida nafaqat kasallik va jismoniy nuqsonlarning yo'qligi, balki organizm to'liq jismoniy, ruhiy, aqliy va ijtimoiy xotirjamlik holatiga ega bo'lgan holatdir»"
+    },
+    {
+      "q": "Valeologiya qanday fan?",
+      "c": "Inson salomatligi va sog'lom turmush tarzi haqidagi fan",
+      "w": [
+        "Kasalliklarning oldini olish tadbirlarini ko'rish yo'li bilan sog'liqni saqlash haqidagi fan",
+        "Tashqi muhit omillarining inson salomatligiga ta'sirini o'rganuvchi fan",
+        "Aholining sanitariya-gigiyena madaniyatini oshirish haqidagi fan"
+      ],
+      "x": "«Inson salomatligi va sog'lom turmush tarzi haqidagi fan valeologiya deb ataladi»"
+    },
+    {
+      "q": "Salomatlikning qancha qismi turmush tarzimizga bog'liq?",
+      "c": "50 foizdan ko'prog'i",
+      "w": [
+        "8–10 foizi",
+        "20 foizi irsiy omillarga",
+        "Atigi 20 foizi"
+      ],
+      "x": "«salomatlikning 20 foizi irsiy omillarga, yana 20 foizi atrof-muhitga va 50 foizdan ko'prog'i turmush tarzimizga, ya'ni bevosita o'zimizga bog'liq»"
+    },
+    {
+      "q": "Biologik nuqtai nazardan sog'lom turmush tarzi nimaga asoslanadi?",
+      "c": "Organizmning yoshga bog'liq xususiyatlari va salomatlik holatiga mos kelishiga",
+      "w": [
+        "Zararli odatlardan xoli bo'lish va stress holatlarining oqilona yechimini topa bilishga",
+        "Shaxsiy va jamoat gigiyenasiga rioya qilish hamda atrof-muhitni muhofaza qilishga",
+        "Tashqi muhitning noqulay sharoitlariga qarshi tura olish imkoniyatlarini mustahkamlashga"
+      ],
+      "x": "«Biologik nuqtai nazardan sog'lom turmush tarzi organizmning yoshga bog'liq xususiyatlari va salomatlik holatiga mos kelishi»"
+    },
+    {
+      "q": "Ma'naviy va ijtimoiy nuqtai nazardan sog'lom turmush tarzi nimani talab etadi?",
+      "c": "Axloqiy pok bo'lish, irodani mustahkamlash, estetik jihatdan o'zini tarbiyalash, madaniyatli va mas'uliyatli bo'lish",
+      "w": [
+        "Belgilangan kun tartibiga rioya qilish, mehnat va dam olishni mutanosib tashkil qilish hamda hayot ritmlariga mos kelish",
+        "Organizmning mustahkam va jismonan faol bo'lishi hamda hayot ritmlariga mos kelishi va kun tartibiga rioya etish",
+        "Organizm energiya ehtiyojini iste'mol qilinayotgan oziq-ovqat hisobiga to'la qondirish va mehnatni dam olish bilan mutanosib qilish"
+      ],
+      "x": "«Ma'naviy va ijtimoiy nuqtai nazardan esa axloqiy pok bo'lish, irodani mustahkamlash, estetik jihatdan o'zini tarbiyalash, madaniyatli va mas'uliyatli bo'lish talab etiladi»"
+    },
+    {
+      "q": "Sog'lom turmush tarzida qaysi zararli odatlardan tiyilish talab qilinadi?",
+      "c": "Chekish, spirtli ichimliklar ichish va giyohvandlik",
+      "w": [
+        "Jinsiy tarbiya, sog'lom oila va muomala madaniyati",
+        "Harakatli turmush, badantarbiya va ratsional ovqatlanish",
+        "Atrof-muhitni muhofaza qilish va shaxsiy gigiyena qoidalari"
+      ],
+      "x": "«zararli odatlardan (chekish, spirtli ichimliklar ichish, giyohvandlik) tiyilish»"
+    },
+    {
+      "q": "Sanitariya maorifining maqsadi nima?",
+      "c": "Aholining sanitariya madaniyatini oshirish, gigiyenaga oid bilimlarni egallash va yuksak saviyali madaniy axloqni shakllantirish",
+      "w": [
+        "Aholi orasida ommaviy sportni rivojlantirish, tuz, qand va yog' miqdorini kamaytirish hamda mahallalarda fitnes tashkil etish",
+        "Kasalliklarning oldini olish tadbirlarini ko'rish yo'li bilan sog'liqni saqlash va uni yaxshilash haqidagi fanni rivojlantirish",
+        "Organizm bilan tashqi muhit o'rtasidagi tabiiy muvozanatni saqlash va moslashuvchanlik chegarasini kengaytirish"
+      ],
+      "x": "«Sanitariya maorifining maqsadi aholining sanitariya madaniyatini oshirish, salomatligini mustahkamlashda muhim zamin bo'lgan gigiyenaga oid bilimlarni egallash, yuksak saviyali madaniy axloqni shakllantirish, mehnat qobiliyatini oshirish va uzoq umr ko'rishni ta'minlashdan iborat»"
+    },
+    {
+      "q": "Tibbiyot xodimlarining vazifasi nimadan iborat?",
+      "c": "Aholi o'rtasida sog'lom turmush tarzining mazmunini ochib berish, kasalliklarning oldini olish, salomatlikni muhofaza qilish",
+      "w": [
+        "Aholi o'rtasida valeologiya fanini rivojlantirish, irsiy omillarni o'zgartirish va tibbiy xizmat ulushini oshirish",
+        "Sog'lom ovqatlanish tamoyillari bo'yicha volontyorlar jamiyatlarini tashkil etish va ko'riklarni o'tkazish",
+        "Aholi orasida ommaviy sportni rivojlantirish, tuz, qand va yog' miqdorini kamaytirish va fitnes tashkil etish"
+      ],
+      "x": "«Tibbiyot xodimlarining vazifasi aholi o'rtasida sog'lom turmush tarzining mazmunini ochib berish, kasalliklarning oldini olish, salomatlikni muhofaza qilish»"
+    },
+    {
+      "q": "Oqilona turmush tarzi nima sababdan har kim uchun individual hisoblanadi?",
+      "c": "U har bir inson aql-farosati bilan yaratiladi",
+      "w": [
+        "U irsiy omillar va atrof-muhitga to'liq bog'liq bo'ladi",
+        "U tibbiy xizmat orqali salomatlikning asosiy qismini ta'minlaydi",
+        "U davlat organlari belgilagan yagona me'yor sifatida shakllanadi"
+      ],
+      "x": "«Oqilona turmush tarzi har bir inson aql-farosati bilan yaratiladi va har kim uchun individualdir»"
+    },
+    {
+      "q": "Organizm bilan tashqi muhit o'rtasidagi tabiiy muvozanat buzilsa, nima yuz beradi?",
+      "c": "Xastalikka zamin yaratiladi, chunki moslashuvchanlikning chegarasi bor",
+      "w": [
+        "Organizmning to'liq jismoniy va ruhiy xotirjamligi mustahkamlanadi",
+        "Salomatlikning yarmidan ko'pi irsiy omillarga bog'liq bo'lib qoladi",
+        "Tibbiy xizmat salomatlikning asosiy qismini ta'minlay boshlaydi"
+      ],
+      "x": "«Organizm bilan tashqi muhit o'rtasidagi tabiiy muvozanatning buzilishi xastalikka zamin yaratadi, chunki moslashuvchanlikning chegarasi bor»"
+    }
+  ]
+}
