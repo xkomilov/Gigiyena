@@ -1,0 +1,512 @@
+{
+ "111": [
+  {
+   "q": "Pestitsidlar nima?",
+   "c": "Zararli organizmlarga qarshi kurashishda ishlatiladigan kimyoviy yoki biologik moddalar",
+   "w": [
+    "Tuproq, suv va havoni ifloslantiradigan zaharli birikmalar yig'indisi",
+    "Oziq-ovqat mahsulotlarida qoldiq miqdori cheklanadigan ozuqa moddalari",
+    "Hasharotlar bilan kurashishda ishlatiladigan biologik moddalar yig'indisi"
+   ],
+   "x": "«Pestitsidlar zararli organizmlarga (hasharot, o'simlik kasalliklari qo'zg'atuvchilari, begona o'tlar, kemiruvchilar) qarshi kurashishda ishlatiladigan kimyoviy yoki biologik moddalardir»"
+  },
+  {
+   "q": "Zaharliligi va xavfliligiga ko'ra I guruh pestitsidlar qanday ta'riflanadi?",
+   "c": "O'ta zaharli va xavfli",
+   "w": [
+    "Zaharli va xavfli",
+    "O'rtacha zaharli va xavfli",
+    "Kam zaharli va xavfli"
+   ],
+   "x": "«I — o'ta zaharli va xavfli, II — zaharli va xavfli, III — o'rtacha zaharli va xavfli, IV — kam zaharli va xavfli.»"
+  },
+  {
+   "q": "Kumulyatsiya koeffitsienti qancha kichik bo'lsa, nima yuz beradi?",
+   "c": "Modda organizmda shuncha ko'p to'planadi va uzoq muddatli ta'sir xavfi shuncha yuqori bo'ladi",
+   "w": [
+    "Modda organizmdan chiqib ketadi va zaharlilik darajasi pasayadi",
+    "Modda tuproqda barqaror bo'lmaydi va qoldiq miqdori kamayadi",
+    "Modda suv ekosistemasida to'planmaydi va o'tkir zaharlanish xavfi ortadi"
+   ],
+   "x": "«Bu koeffitsient qancha kichik bo'lsa, modda organizmda shuncha ko'p to'planadi va uzoq muddatli ta'sir xavfi shuncha yuqori bo'ladi»"
+  },
+  {
+   "q": "Kumulyatsiya koeffitsienti qaysi nisbat orqali topiladi?",
+   "c": "Ko'p marta yuborilgan o'rtacha o'lim dozasining bir marta yuborilgan dozaga nisbati",
+   "w": [
+    "Havodagi o'rtacha o'lim konsentratsiyasining to'yingan konsentratsiyaga nisbati",
+    "Oshqozonga yuboriladigan dozaning teriga yuboriladigan dozaga nisbati",
+    "Tuproqdagi barqarorlikning suv ekosistemasida to'planish koeffitsientiga nisbati"
+   ],
+   "x": "«Pestitsidlarning kumulyatsiya koeffitsienti hayvonlarga ko'p marta yuborilgan o'rtacha o'lim dozasining bir marta yuborilgan dozaga nisbati bilan topiladi»"
+  },
+  {
+   "q": "Pestitsidlar bilan ishlashga kimlar jalb etilmaydi?",
+   "c": "18 yoshga to'lmagan shaxslar, emizikli yoki homilador ayollar va nosog'lom deb topilganlar",
+   "w": [
+    "Maxsus xavfsizlik qoidalari bilan tanish, oldindan tibbiy ko'rikdan o'tgan shaxslar",
+    "Ishlashga ruxsat beruvchi tibbiy-sanitariya guvohnomasi bor sog'lom shaxslar",
+    "Hududiy davlat sanitariya nazorati bilan oldindan kelishilgan xodimlar"
+   ],
+   "x": "«Bu ishga 18 yoshga to'lmagan shaxslar, emizikli yoki homilador ayollar, 55 yoshdan yuqori erkaklar va 50 yoshdan yuqori ayollar hamda tibbiy ko'rikda nosog'lom deb topilganlar jalb etilmaydi.»"
+  },
+  {
+   "q": "Pestitsid ko'zga tushsa, birinchi yordam sifatida nima qilinadi?",
+   "c": "2 foizli ichimlik sodasi bilan suvda yuvib tashlanadi",
+   "w": [
+    "Teriga tushgan joy oqar suvda sovun bilan yuviladi",
+    "Ichish uchun bir necha stakan iliq suv beriladi",
+    "Bemor pestitsiddan xoli hududga olib chiqiladi"
+   ],
+   "x": "«ko'zga tushsa 2 foizli ichimlik sodasi (yoki bor kislotasi) bilan suvda yuvib tashlanadi»"
+  },
+  {
+   "q": "Insektitsidlar saqlanadigan idishda qaysi rangli yo'l bilan belgilanadi?",
+   "c": "Qora rangli yo'l bilan belgilanadi",
+   "w": [
+    "Qizil rangli yo'l bilan belgilanadi",
+    "Yashil rangli yo'l bilan belgilanadi",
+    "Sariq rangli yo'l bilan belgilanadi"
+   ],
+   "x": "«Ta'sir yo'nalishi rangli yo'llar bilan belgilanadi: gerbitsidlar — qizil, defoliantlar — oq, insektitsidlar — qora, fungitsidlar — yashil, urug' ishlovi preparatlari — ko'k, zootsidlar — sariq.»"
+  },
+  {
+   "q": "Ish kunida pestitsidlar bilan necha soat ishlashga ruxsat etiladi?",
+   "c": "4 soatgacha, zaharliligi kam preparatlar bilan esa 6 soatgacha",
+   "w": [
+    "6 soatgacha, zaharliligi kam preparatlar bilan esa 4 soatgacha",
+    "4 soatgacha, o'ta zaharli preparatlar bilan esa 6 soatgacha",
+    "6 soatgacha, o'ta zaharli preparatlar bilan esa 4 soatgacha"
+   ],
+   "x": "«Ish kunida pestitsidlar bilan 4 soatgacha, zaharliligi kam (III–IV sinf) preparatlar bilan 6 soatgacha ishlashga ruxsat etiladi»"
+  },
+  {
+   "q": "Pestitsidlarning surunkali ta'sir xavfi nimalar bilan bog'liq?",
+   "c": "Organizmda to'planishi, tuproqdagi barqarorligi va oziq-ovqatlardagi qoldiq miqdori",
+   "w": [
+    "Pestitsidning o'rtacha o'lim dozasi va havodagi o'rtacha o'lim konsentratsiyasi darajasi",
+    "Teriga yuborilgan dozasi va nafas yo'llari orqali organizmga tushish yo'li",
+    "Ko'z shox pardasini kuydirishi, allergen ta'siri va qo'zg'atuvchi xususiyati"
+   ],
+   "x": "«Surunkali ta'sir xavfi pestitsidning organizmda to'planishi (kumulyatsiya), tuproqdagi barqarorligi va oziq-ovqat mahsulotlaridagi qoldiq miqdori bilan bog'liq.»"
+  },
+  {
+   "q": "O'tkir zaharlanish qachon kelib chiqadi?",
+   "c": "Pestitsid nafas yo'llari, teri yoki ovqat hazm qilish yo'li orqali ko'p miqdorda tushganda",
+   "w": [
+    "Pestitsid organizmda ko'p marta to'planib, qoldiq miqdori oshganda",
+    "Pestitsid tuproq, suv va havoni ifloslantirib, ichimlik suviga tushganda",
+    "Pestitsid ishchi eritma va konsentratlar ta'sirida allergen xususiyat ko'rsatganda"
+   ],
+   "x": "«O'tkir zaharlanish pestitsid nafas yo'llari, teri yoki ovqat hazm qilish yo'li orqali ko'p miqdorda tushganda kelib chiqadi»"
+  }
+ ],
+ "112": [
+  {
+   "q": "Bolalar ovqatlanishi kattalar ovqatlanishidan nima sababli farq qiladi?",
+   "c": "Bola organizmi o'sish va rivojlanish jarayonida bo'ladi",
+   "w": [
+    "Bola organizmi almashinuv sekinlashishi sharoitida bo'ladi",
+    "Bola organizmida ferment tizimlarining imkoniyati pasayadi",
+    "Bola organizmida plastik jarayonlar qizg'inligi kamayadi"
+   ],
+   "x": "«Bola organizmi o'sish va rivojlanish jarayonida, keksa organizm esa almashinuv sekinlashishi sharoitida bo'lgani uchun ularning ovqatlanishiga qo'yiladigan talablar kattalar ovqatlanishidan farq qiladi.»"
+  },
+  {
+   "q": "Tabiiy ovqatlantirishda 3 oylikdan boshlab qanday qo'shimcha ovqat kiritiladi?",
+   "c": "Meva sharbati va meva pyuresi",
+   "w": [
+    "Sabzavot pyuresi va sutli bo'tqa",
+    "Tuxum sarig'i va go'sht pyuresi",
+    "Baliq pyuresi va kefir"
+   ],
+   "x": "«3 oylikdan meva sharbati (5–30 ml) va meva pyuresi»"
+  },
+  {
+   "q": "Go'dak yoshidagi bolalar ovqatlanishining ikkinchi kritik davri qaysi?",
+   "c": "1 yoshdan 3 yoshgacha bo'lgan davr",
+   "w": [
+    "3 yoshdan 6 yoshgacha bo'lgan davr",
+    "6 yoshdan 17 yoshgacha bo'lgan davr",
+    "6 oylikdan 9–12 oylikkacha bo'lgan davr"
+   ],
+   "x": "«Go'dak yoshidagi bolalar ovqatlanishining ikkinchi kritik davri 1 yoshdan 3 yoshgacha bo'lib»"
+  },
+  {
+   "q": "Maktabgacha ta'lim muassasasidagi uch martalik ovqat sutkalik ehtiyojning necha foizini ta'minlashi kerak?",
+   "c": "Sutkalik ehtiyojning 75–80 foizini",
+   "w": [
+    "Sutkalik ehtiyojning 20–25 foizini",
+    "Sutkalik ehtiyojning 25 foizini",
+    "Sutkalik ehtiyojning 50 foizini"
+   ],
+   "x": "«Maktabgacha ta'lim muassasasidagi barcha bolalar ozuqa moddalari va quvvatga sutkalik ehtiyojning 75–80 foizini ta'minlovchi uch martalik ovqat olishi kerak»"
+  },
+  {
+   "q": "Maktabda ovqatlanishning eng maqbul shakli qaysi?",
+   "c": "O'zi tayyorlovchi oshxona",
+   "w": [
+    "Tarqatuvchi tamaddixona",
+    "Ikki bosqichli ovqatlanish jarayoni",
+    "Vitaminlar yo'qotiladigan tamaddixona"
+   ],
+   "x": "«Maktabda ovqatlanishning eng maqbul shakli o'zi tayyorlovchi oshxona hisoblanadi, chunki taom tashish va qayta issiqlik ishlovi bosqichi yo'q»"
+  },
+  {
+   "q": "Oqsilga boy mahsulotlar kunning qaysi qismida beriladi?",
+   "c": "Kunning birinchi yarmida, nonushta va tushlikda",
+   "w": [
+    "Kunning ikkinchi yarmida, tushlik va kechki ovqatda",
+    "Kechki ovqatda sutli va o'simlik asosli taomlar beriladi",
+    "Nonushtadan oldin, kuniga 5–6 marta"
+   ],
+   "x": "«Oqsilga boy mahsulotlar (go'sht, baliq, tuxum) kunning birinchi yarmida, nonushta va tushlikda beriladi»"
+  },
+  {
+   "q": "Keksa yoshda organizmda qanday o'zgarishlar yuz beradi?",
+   "c": "Plastik jarayonlar qizg'inligi kamayadi, ferment tizimlarining funksional imkoniyati pasayadi",
+   "w": [
+    "Almashinuv faolligi oshadi, organizmning himoya-moslashuv imkoniyati kengayadi",
+    "Oshqozon-ichak yo'llarining sekretor va motor funksiyasi kuchayadi, ovqat hazmi yaxshilanadi",
+    "Sekretor funksiya kuchayadi, ferment tizimlarining funksional imkoniyati ortadi"
+   ],
+   "x": "«plastik jarayonlar (assimilyatsiya) qizg'inligi kamayadi, ferment tizimlarining funksional imkoniyati pasayadi»"
+  },
+  {
+   "q": "Keksalar ovqatlanishi qaysi ko'rsatkichlar bo'yicha cheklanadi?",
+   "c": "Hayvon yog'lari, mono- va disaxaridlar, osh tuzi miqdori",
+   "w": [
+    "Almashtirib bo'lmaydigan aminokislotalar, ovqat tolalari, vitaminlar miqdori",
+    "Ko'p to'yinmagan yog' kislotalari, o'simlik sterinlari, kalsiy miqdori",
+    "Antioksidant vitaminlar, folat va B₁₂ vitaminlari miqdori"
+   ],
+   "x": "«hayvon yog'lari, mono- va disaxaridlar, osh tuzi miqdori bo'yicha cheklanadi»"
+  },
+  {
+   "q": "Keksalar uchun qanday ovqatlanish tartibi ma'qul?",
+   "c": "Kuniga 4–5 marta bo'lib-bo'lib ovqatlanish",
+   "w": [
+    "Kuniga 5–6 marta bo'lib-bo'lib ovqatlanish",
+    "Kuniga uch marta katta tanaffuslar bilan ovqatlanish",
+    "Kuniga ikki marta nonushta va tushlikda ovqatlanish"
+   ],
+   "x": "«kuniga 4–5 marta bo'lib-bo'lib ovqatlanish ma'qul»"
+  },
+  {
+   "q": "Qari va keksa yoshdagilarda ovqat holati qaysi ko'rsatkichlar bo'yicha kuzatiladi?",
+   "c": "Tana vazni indeksi, umumiy xolesterin, ferritin, glikozillangan gemoglobin",
+   "w": [
+    "Oqsil, yog' va uglevodlar nisbati, quvvat sarfi, osh tuzi",
+    "Taomnomadagi har bir taomning energetik qiymati va texnologik karta",
+    "Tana massasining kilogrammi hisobidagi quvvat va oqsilga ehtiyoj"
+   ],
+   "x": "«Qari va keksa yoshdagilarda ovqat holati yilda kamida ikki marta tana vazni indeksi, mikronutriyent yetishmovchiligining klinik belgilari, yog' kislotalari spektri, umumiy xolesterin, ferritin, gomosistein, glikozillangan gemoglobin kabi ko'rsatkichlar bo'yicha kuzatiladi.»"
+  }
+ ],
+ "113": [
+  {
+   "q": "Teri gigiyenasi qanday maqsadda zarur?",
+   "c": "Terini parvarish qilish, uning faoliyatini me'yorida saqlash va kasalliklardan muhofazalash maqsadida",
+   "w": [
+    "Terini sovqotish, qizib ketish va mexanik shikastlanishdan himoya qilish maqsadida",
+    "Terining ochiq qismlarini kun bo'yi chang bilan qoplab turish maqsadida",
+    "Teri sathida vitamin D sintezlanishini va moy ajralishini to'xtatish maqsadida"
+   ],
+   "x": "«Teri gigiyenasi terini parvarish qilish, uning faoliyatini me'yorida saqlash va kasalliklardan muhofazalash uchun zarur»"
+  },
+  {
+   "q": "Lizotsim birikmasi terida qanday vazifani bajaradi?",
+   "c": "Teriga tushadigan ko'pgina bakteriyalarni nobud qiladi",
+   "w": [
+    "Teri orqali ajraladigan moy bilan terini yumshatadi",
+    "Terida kalsiy tuzlari almashinuvini yaxshilaydi",
+    "Teri orqali ajraladigan osh tuzi va vitamin C miqdorini oshiradi"
+   ],
+   "x": "«teriga tushadigan ko'pgina bakteriyalar lizotsim ta'sirida nobud bo'ladi»"
+  },
+  {
+   "q": "Teri sathida vitamin D qanday sharoitda sintezlanadi?",
+   "c": "Quyosh nuri ta'sirida",
+   "w": [
+    "Teri orqali ajraladigan moy ta'sirida",
+    "Terlash vaqtida ter bilan birga",
+    "Melanin pigmenti to'planganda yuza qatlamlarda"
+   ],
+   "x": "«Quyosh nuri ta'sirida teri sathida vitamin D sintezlanadi, bu kalsiy tuzlari almashinuvini yaxshilab, suyaklarning to'g'ri rivojlanishini ta'minlaydi»"
+  },
+  {
+   "q": "Odam terlaganda ter bilan birga qaysi muhim moddalar ajraladi?",
+   "c": "Osh tuzi va vitamin C",
+   "w": [
+    "Kalsiy tuzlari va vitamin D",
+    "Lizotsim va melanin pigmenti",
+    "Moy va suyaklar uchun tuzlar"
+   ],
+   "x": "«Odam terlaganda teri orqali organizm uchun keraksiz va zararli moddalar bilan birga muhim ahamiyatli osh tuzi va vitamin C ham ajraladi.»"
+  },
+  {
+   "q": "Shaxsiy gigiyena qoidalariga rioya qilinmasa, terining ifloslanishi qanday oqibatga olib keladi?",
+   "c": "Changlar ter va yog' bilan aralashib, ter va yog' bezlarining chiqaruv yo'llarini berkitib qo'yadi",
+   "w": [
+    "Melanin pigmenti teri sathida to'planib, nurlarning ichkariga kirishiga yo'l qo'ymaydi",
+    "Lizotsim birikmasi ajralib, teriga tushgan bakteriyalarni nobud qiladi",
+    "Teri moy ajratib, qurib qolishdan va shikastlanishdan saqlanadi"
+   ],
+   "x": "«changlar ter va yog' bilan aralashib, ter va yog' bezlarining chiqaruv yo'llarini berkitib qo'yadi»"
+  },
+  {
+   "q": "Terini ifloslanishdan saqlash uchun qanday cho'milish kerak?",
+   "c": "Haftada bir marta (yaxshisi ikki marta) issiq suvda cho'milish",
+   "w": [
+    "Har kuni ertalab sovuq suvda cho'milish",
+    "Haftada bir marta sovunsiz iliq suvda cho'milish",
+    "Oyda ikki marta hammomda cho'milish"
+   ],
+   "x": "«Terini ifloslanishdan saqlash uchun muntazam ravishda haftada bir marta (yaxshisi ikki marta) hammomda yoki uyda issiq suvda cho'milish kerak»"
+  },
+  {
+   "q": "Badanni ho'l sochiq bilan ishqalab artishda qo'l harakatlari qaysi yo'nalishda bo'ladi?",
+   "c": "Chetdan yurak tomon yo'naltiriladi",
+   "w": [
+    "Yurak tomondan chetga yo'naltiriladi",
+    "Badan qizarguncha aylana bo'ylab yo'naltiriladi",
+    "Yuqori qismdan boshlab, badan qizarguncha yo'naltiriladi"
+   ],
+   "x": "«Qo'l harakatlari chetdan yurak tomon yo'naltiriladi»"
+  },
+  {
+   "q": "Melanin pigmenti qanday vazifani bajaradi?",
+   "c": "Ultrabinafsha nurlarning ichkariga chuqur kirishiga yo'l qo'ymaydi",
+   "w": [
+    "Teriga tushadigan ko'pgina bakteriyalarni nobud qiladi",
+    "Teri sathida vitamin D sintezlanishini ta'minlaydi",
+    "Ter va yog' bezlarining chiqaruv yo'llarini ochadi"
+   ],
+   "x": "«bu pigment ultrabinafsha nurlarning ichkariga chuqur kirishiga yo'l qo'ymaydi va organizmni quyosh nurining zararli ta'siridan qisman saqlaydi»"
+  },
+  {
+   "q": "Chiniqtirish organizmning nimasini oshiradi?",
+   "c": "Tashqi muhit sharoitlariga chidamliligini va kasalliklarga qarshiligini",
+   "w": [
+    "Teri bezlari orqali moy ajratishini va ter chiqarishini",
+    "Teri sathida ajraladigan lizotsim birikmasi miqdorini",
+    "Quyoshda bo'lish muddatini va ultrabinafsha nurlarni yutishini"
+   ],
+   "x": "«Chiniqtirish teri va butun organizmning tashqi muhit sharoitlariga chidamliligini, kasalliklarga qarshiligini oshiradi.»"
+  },
+  {
+   "q": "Tish kasalliklarining oldini olish uchun stomatologga qanday borish kerak?",
+   "c": "Har yili 2–3 marta stomatologga borib profilaktik tekshiruvdan o'tiladi",
+   "w": [
+    "Har yili bir marta stomatologga borib profilaktik tekshiruvdan o'tiladi",
+    "Har oyda 2–3 marta stomatologga borib profilaktik tekshiruvdan o'tiladi",
+    "Haftada 2–3 marta stomatologga borib profilaktik tekshiruvdan o'tiladi"
+   ],
+   "x": "«Tish kasalliklarining oldini olish uchun har yili 2–3 marta stomatologga borib profilaktik tekshiruvdan o'tiladi»"
+  }
+ ],
+ "114": [
+  {
+   "q": "O'zbek milliy hammomlari qaysi xonalardan iborat?",
+   "c": "Yechinish va kiyinish xonasi, sovuq xona, yuvinish xonasi va bug'xona",
+   "w": [
+    "Kutish xonasi, yechinish xonasi, yuvinish xonasi, dush xonasi va vanna xonasi",
+    "Yo'lak va garderob, kutish xonasi, sovuq xona, yuvinish xonasi va bug'xona",
+    "Kirxona, toza xona, yuvinish xonasi, dush xonasi va vanna xonasi"
+   ],
+   "x": "«O'zbek milliy hammomlari to'rt xonadan iborat: yechinish va kiyinish uchun umumiy katta xona, sovuq xona, yuvinish xonasi va bug'xona.»"
+  },
+  {
+   "q": "Rim hammomi bilan rus hammomining bug'xonasi havosi qanday farq qiladi?",
+   "c": "Rim hammomida havo quruq, rus hammomining bug'xonasida nam bo'ladi",
+   "w": [
+    "Rim hammomida havo nam, rus hammomining bug'xonasida quruq bo'ladi",
+    "Sauna havosi nam, Rim hammomi havosi quruq bo'ladi",
+    "Rus hammomida havo quruq, sauna bug'xonasida nam bo'ladi"
+   ],
+   "x": "«Rim hammomida eng issiq xonadagi havo quruq, rus hammomining bug'xonasida nam bo'ladi.»"
+  },
+  {
+   "q": "Sauna (fin hammomi) havosi qanday bo'ladi?",
+   "c": "Quruq: 90 °C haroratda havo namligi 10–15 foiz bo'ladi",
+   "w": [
+    "Nam: 90 °C haroratda havo namligi 95 foiz bo'ladi",
+    "Quruq: 30 °C haroratda havo namligi 65–70 foiz bo'ladi",
+    "Nam: 45–60 °C haroratda havo namligi 85–90 foiz bo'ladi"
+   ],
+   "x": "«Sauna (fin hammomi)ning havosi quruq: elektr spiral granit toshlarni qizdirib, harorat 90 °C ga ko'tarilganda havo namligi 10–15 foiz bo'ladi.»"
+  },
+  {
+   "q": "Hammomga tushuvchilar qanday qoidalarga rioya qiladi?",
+   "c": "Bug'xonaga kirgach darrov yuqori tokchaga chiqmaydi, hammomdan keyin chekmaydi",
+   "w": [
+    "Och qoringa yoki spirtli ichimlik ichib bug'xonaga kiradi",
+    "Bug'xonaga kirgach darrov yuqori tokchaga chiqadi, hammomdan keyin chekadi",
+    "Haftada ikki marta to'q qorin bilan hammomga tushadi"
+   ],
+   "x": "«Hammomga tushuvchilar quyidagilarga rioya qiladi: bug'xonaga kirgach darrov yuqori tokchaga chiqmaslik; och qoringa yoki to'q qorin bilan, shuningdek spirtli ichimlik ichib kirmaslik; hammomdan keyin chekmaslik»"
+  },
+  {
+   "q": "Hammomlar vazifasiga ko'ra qaysi uch turga bo'linadi?",
+   "c": "Yuvinish (tualet), aralash va epidemiya nuqtai nazaridan tozalanish (propusknoy) turlari",
+   "w": [
+    "Rim hammomi, rus hammomi va sauna kabi qadimiy hammomlar turlari",
+    "Yechinish, sovuq, yuvinish va bug'xona kabi o'zbek hammomi xonalari turlari",
+    "Shahar, qishloq va kichik aholi punktlari uchun mo'ljallangan hammomlar turlari"
+   ],
+   "x": "«Shu maqsadda hammomlar vazifasiga ko'ra uch turga bo'linadi: yuvinish (tualet), aralash va epidemiya nuqtai nazaridan tozalanish (propusknoy) uchun»"
+  },
+  {
+   "q": "Hammomda kiyimlarni dorilash qaysi kasalliklar tarqalishining oldini olishda muhim omil hisoblanadi?",
+   "c": "Bit tarqalishi va toshmali tif, qaytalama tif, parazitli tif kabi o'tkir yuqumli kasalliklar",
+   "w": [
+    "Yurak mushaklari va buyrak kasalliklari hamda qon aylanishi buzilishlari",
+    "Qon aylanishi va moddalar almashinuvi buzilishi hamda dimlanish hodisalari",
+    "Skleroz va shamollash kasalliklari hamda mushak, bo'g'im, boylamlar kasalliklari"
+   ],
+   "x": "«Hammomda yuvinish bilan birga kiyimlarni dorilash (zararsizlantirish) bit tarqalishining va toshmali tif, qaytalama tif, parazitli tif kabi o'tkir yuqumli kasalliklar tarqalishining oldini olishda muhim omil hisoblanadi.»"
+  },
+  {
+   "q": "Yechinish joyida nima uchun har bir kishiga shaxsiy shkaf ajratiladi?",
+   "c": "Yuvinib chiqayotgan kishi kirayotgan odam bilan to'qnashishi mumkin",
+   "w": [
+    "Kiyimlarni zararsizlantirish uchun shart-sharoit yaratish zarur",
+    "Soatiga 20 kishiga xizmat qilish talab etiladi",
+    "Ayollar va erkaklar bo'limlari orasidagi eshik ochiladi"
+   ],
+   "x": "«Yechinish joyida qat'iy sanitariya nazorati o'rnatilishi lozim, chunki yuvinib chiqayotgan kishi kirayotgan odam bilan to'qnashishi mumkin, shu sababli har bir kishiga shaxsiy shkaf ajratiladi»"
+  },
+  {
+   "q": "Hammom xodimining shaxsiy tibbiy kitobida nimalar qayd etiladi?",
+   "c": "Tibbiy ko'rik va laboratoriya sinovlari natijalari, emlashlar, yuqumli kasalliklar",
+   "w": [
+    "Hammom xonalarining hisobiy harorati, nisbiy namligi va havo almashinuvi",
+    "O'rindiqlar soni, joylar sig'imi, o'rindiq o'lchamlari va yo'laklar kengligi",
+    "Ish kiyimlarini yuvish tartibi va rezina etik, qo'lqop, fartuk bilan ta'minlash"
+   ],
+   "x": "«Har bir xodimda shaxsiy tibbiy kitob bo'lib, unda tibbiy ko'rik va laboratoriya sinovlari natijalari, emlashlar, yuqumli kasalliklar, kasbiy gigienik o'qitish va ishga qabul qilish haqida ma'lumotlar qayd etiladi»"
+  },
+  {
+   "q": "Hammom organizmga qanday ta'sir qiladi?",
+   "c": "Qon aylanishi va buyrakda suv-tuz almashinuvi yaxshilanadi, moddalar almashinuvi kuchayadi",
+   "w": [
+    "Qon aylanishi sekinlashadi, moddalar almashinuvi va buyrak faoliyati susayadi",
+    "Odam ko'p suyuqlik yo'qotmaydi, tuz va vitaminlar almashinuvi o'zgarmaydi",
+    "Kapillyarlar torayib, ichki a'zolarda dimlanish hodisalari kuchayadi"
+   ],
+   "x": "«Hammom yurak mushaklariga yaxshi ta'sir qiladi, qon aylanishi va buyrakda suv-tuz almashinuvi yaxshilanadi, moddalar almashinuvi kuchayadi»"
+  },
+  {
+   "q": "Issiqdan kengaygan kapillyarlar hammomda qanday ta'sir ko'rsatadi?",
+   "c": "Ichki a'zolardan qonni tortib, dimlanish hodisalarini bartaraf etadi",
+   "w": [
+    "Qon aylanishini sekinlashtirib, buyrak faoliyatini yengillashtiradi",
+    "Terini ifloslanishdan saqlab, buyrak faoliyatini yengillashtiradi",
+    "Mushak, bo'g'im va boylamlarni fitonsidlar bilan ta'minlaydi"
+   ],
+   "x": "«Issiqdan kengaygan kapillyarlar ichki a'zolardan qonni tortib, dimlanish hodisalarini bartaraf etadi»"
+  }
+ ],
+ "115": [
+  {
+   "q": "Kiyim tana yuzasida qanday vazifani bajaradi?",
+   "c": "Tana yuzasida o'ziga xos mikroiqlim hosil qiladi",
+   "w": [
+    "Quyosh nurini yutib, tana haroratini muvozanatda saqlaydi",
+    "Elektrostatik zaryadlarni to'plab, issiqlikni saqlaydi",
+    "Teri bezlari faoliyatini kamaytirib, namni shimadi"
+   ],
+   "x": "«Kiyim tana yuzasida o'ziga xos mikroiqlim hosil qiladi.»"
+  },
+  {
+   "q": "Kiyimga qo'yiladigan asosiy gigienik shart nima?",
+   "c": "Havo haroratidan qat'i nazar organizm haroratini muvozanatda saqlay olish",
+   "w": [
+    "Quyosh nurini qaytarib, teriga ta'sir qilishiga yo'l qo'ymaslik xususiyati",
+    "Nam tortganda uzoq quriydi, organizmdan ko'p issiqlik tortib olish xususiyati",
+    "Elektrostatik zaryad to'plab, badanga yopishib turish xususiyati"
+   ],
+   "x": "«Havo harorati qanday bo'lishidan qat'i nazar, organizm haroratini muvozanatda saqlay olish xususiyati kiyimga qo'yiladigan asosiy gigienik shart hisoblanadi.»"
+  },
+  {
+   "q": "Ichki kiyim qanday bo'lishi kerak?",
+   "c": "Namlikni va havoni yaxshi o'tkazadigan hamda gigroskopik bo'lishi kerak",
+   "w": [
+    "Namni kam singdiradigan hamda elektrostatik zaryad to'playdigan bo'lishi kerak",
+    "Dag'al gazlamadan tikilgan va badanga yopishib turadigan bo'lishi kerak",
+    "Sun'iy toladan to'qilgan va issiqlikni ko'p o'tkazadigan bo'lishi kerak"
+   ],
+   "x": "«Ichki kiyim (badanga tegib turadigan) namlikni va havoni yaxshi o'tkazadigan hamda gigroskopik bo'lishi kerak.»"
+  },
+  {
+   "q": "Matoning havo o'tkazuvchanligi bilan issiqlik saqlash xususiyati o'rtasida qanday bog'liqlik bor?",
+   "c": "Havo o'tkazuvchanligi qancha yuqori bo'lsa, issiqlik saqlash xususiyati shuncha past bo'ladi",
+   "w": [
+    "Havo o'tkazuvchanligi qancha yuqori bo'lsa, issiqlik saqlash xususiyati shuncha yuqori bo'ladi",
+    "Havo o'tkazuvchanligi qancha past bo'lsa, issiqlik saqlash xususiyati shuncha past bo'ladi",
+    "Havo o'tkazuvchanligi matoning rangiga bog'liq va issiqlik saqlashga ta'sir qilmaydi"
+   ],
+   "x": "«Matoning havo o'tkazuvchanligi qancha yuqori bo'lsa, uning issiqlik saqlash xususiyati shuncha past bo'ladi.»"
+  },
+  {
+   "q": "Gigroskopiklik deb nimaga aytiladi?",
+   "c": "Gazlamalarning havodagi suv bug'larini singdirib saqlash qobiliyatiga",
+   "w": [
+    "Gazlamaning quyosh nurini qaytarish va teriga ta'sir qilishiga yo'l qo'ymaslik qobiliyatiga",
+    "Gazlamada elektr zaryadlari to'planishiga olib keladigan xususiyatga",
+    "Gazlamaning issiqlikni kam o'tkazish va qalinligiga bog'liq qobiliyatiga"
+   ],
+   "x": "«Gazlamalarning havodagi suv bug'larini singdirib saqlash qobiliyati gigroskopiklik deyiladi.»"
+  },
+  {
+   "q": "Sun'iy tolalardan tikilgan kiyimning asosiy kamchiligi nimada?",
+   "c": "Nam tortganda uzoq quriydi va quriyotganda ko'p issiqlik tortib oladi",
+   "w": [
+    "Namni yaxshi shimadi va quriyotganda organizmdan issiqlik tortib olmaydi",
+    "Havoni yaxshi o'tkazib, ter va yog' bezlari faoliyatiga ijobiy ta'sir qiladi",
+    "Quyosh nuriga chidamli bo'lib, elektrostatik zaryadlardan xoli bo'ladi"
+   ],
+   "x": "«Sun'iy tolalardan tikilgan kiyimning asosiy kamchiligi shundaki, u nam tortganda uzoq quriydi, quriyotganda organizmdan ko'p issiqlik tortib oladi»"
+  },
+  {
+   "q": "Qora va jigarrang kiyimlar sovuq fasllarda nima sababdan kiyiladi?",
+   "c": "Quyosh nurini yutadigan matodan tikilgan bo'ladi",
+   "w": [
+    "Quyosh nurini qaytaradigan matodan tikilgan bo'ladi",
+    "Havoni yaxshi o'tkazadigan matodan tikilgan bo'ladi",
+    "Namni kam singdiradigan matodan tikilgan bo'ladi"
+   ],
+   "x": "«Qora va jigarrang matodan tikilgan kiyimlar quyosh nurini yutgani uchun yilning sovuq fasllarida kiyiladi.»"
+  },
+  {
+   "q": "Yoz oylarida bosh kiyim qanday matodan tikiladi?",
+   "c": "Issiqni kam, havoni yaxshi o'tkazadigan, quyosh nurini ko'proq qaytaradigan yengil va g'ovak matodan",
+   "w": [
+    "Issiqni ko'p o'tkazadigan, havoni kam o'tkazadigan, quyosh nurini yutadigan zich va og'ir matodan",
+    "Havoni kam o'tkazadigan, namni shimmaydigan, quyosh nurini yutadigan sun'iy va qalin matodan",
+    "Qora va jigarrang, issiqni yaxshi o'tkazadigan, quyosh nurini yutadigan qalin matodan"
+   ],
+   "x": "«U issiqni kam, havoni yaxshi o'tkazadigan, quyosh nurini ko'proq qaytaradigan yengil va g'ovak matodan tikiladi.»"
+  },
+  {
+   "q": "Lavsanning xususiyatlari qanday?",
+   "c": "Jun tolasidan uch baravar mustahkam, issiqqa, kimyoviy ta'sirga va quyosh nuriga chidamli",
+   "w": [
+    "Namni juda ko'p singdiradi, issiqlikni kam o'tkazadi va quyosh nuriga chidamsiz",
+    "Nam shimmaydi, issiqlikni ko'p o'tkazadi va quyosh nuriga chidamsiz",
+    "Elektrostatik zaryaddan xoli, namni uzoq quritadi va terini qichishtiradi"
+   ],
+   "x": "«jun tolasidan uch baravar mustahkam, issiqqa, kimyoviy ta'sirga va quyosh nuriga chidamli»"
+  },
+  {
+   "q": "Go'daklar kiyimi va ichki kiyimi qanday tayyorlanadi?",
+   "c": "Tabiiy materiallardan tayyorlanadi, choklari tashqi tomonda joylashadi",
+   "w": [
+    "Sintetik materiallardan tayyorlanadi, choklari ichki tomonda joylashadi",
+    "Tabiiy materiallardan tayyorlanadi, choklari ichki tomonda joylashadi",
+    "Sintetik materiallardan tayyorlanadi, dekorativ elementlar terisiga tegib turadi"
+   ],
+   "x": "«Go'daklar kiyimi va ichki kiyimi tabiiy materiallardan tayyorlanadi (qishki kiyim to'ldiruvchisi sintepon va sintepux bundan mustasno), choklari tashqi tomonda joylashadi»"
+  }
+ ]
+}

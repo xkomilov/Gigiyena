@@ -1,0 +1,512 @@
+{
+ "116": [
+  {
+   "q": "Sanitariya maorifi nima?",
+   "c": "Aholining sanitariya-gigiyena madaniyatini oshirishga qaratilgan davlat, jamoat va tibbiy tadbirlar tizimi",
+   "w": [
+    "Kasalliklarni davolash va bemorlarga tibbiy yordam ko'rsatishga qaratilgan tadbirlar tizimi",
+    "Ishlab chiqarish muhiti omillarini aniqlashga qaratilgan gigienik tadbirlar tizimi",
+    "Sanitariya qoidalari va me'yorlarini ishlab chiqishga qaratilgan davlat tadbirlari tizimi"
+   ],
+   "x": "«aholining sanitariya-gigiyena madaniyatini oshirishga qaratilgan davlat, jamoat va tibbiy tadbirlar tizimidir»"
+  },
+  {
+   "q": "Sanitariya maorifining ilmiylik prinsipi nimani bildiradi?",
+   "c": "Faqat fanda isbotlangan va tasdiqlangan dalillarni oddiy va hammabop ommalashtirish mumkin",
+   "w": [
+    "Aholiga sanitariya bilimlarini singdirish va tibbiy yordamga o'z vaqtida murojaat qilishga o'rgatish",
+    "Davlat organlari va sog'liqni saqlash muassasalari tomonidan hamkorlikda olib borilishi",
+    "Targ'ibot usullarining ommaviy bo'lishi, shaxsiy suhbatlar zarurligini inkor etmaslik"
+   ],
+   "x": "«Ilmiylik: faqat fanda isbotlangan va tasdiqlangan dalillarni ommalashtirish mumkin, ular oddiy va hammabop bayon etiladi.»"
+  },
+  {
+   "q": "Sanitariya maorifi bo'yicha ilmiy va metodik markaz vazifasini kim bajaradi?",
+   "c": "Sanitariya maorifi markaziy ilmiy-tadqiqot instituti",
+   "w": [
+    "Sog'liqni saqlash vazirligi huzuridagi ilmiy markaz",
+    "Respublika, viloyat, shahar va tuman sanitariya maorifi uylari",
+    "Shahar poliklinikalari qoshidagi gigienik tarbiya kabinetlari"
+   ],
+   "x": "«umumiy rahbarlikni Sog'liqni saqlash vazirligi, ilmiy va metodik markaz vazifasini sanitariya maorifi markaziy ilmiy-tadqiqot instituti bajaradi»"
+  },
+  {
+   "q": "Sanitariya maorifi kabineti instruktori kim?",
+   "c": "Sanitariya maorifi bo'yicha maxsus tayyorgarlikdan o'tgan o'rta maxsus tibbiyot xodimi",
+   "w": [
+    "Sog'liqni saqlash vazirligi tomonidan umumiy rahbarlikni amalga oshiruvchi xodim",
+    "Shahar poliklinikalari qoshida ochiladigan sanitariya maorifi uylari xodimi",
+    "Ma'ruzaga tayyorlanib, reja va tezislar yozadigan mutaxassis lektor"
+   ],
+   "x": "«Kabinet instruktori sanitariya maorifi bo'yicha maxsus tayyorgarlikdan o'tgan o'rta maxsus tibbiyot xodimi bo'lib»"
+  },
+  {
+   "q": "Ma'ruza uchun tuziladigan uchta asosiy yozma shakl qaysilar?",
+   "c": "Reja, tezislar va konspekt",
+   "w": [
+    "Reja, suhbat va konspekt",
+    "Kirish, asosiy qism va xulosa",
+    "Tezislar, byulleten va plakat"
+   ],
+   "x": "«uchta asosiy yozma shakl tuziladi: reja (ma'ruzada ketma-ket yoritiladigan keng savollar ro'yxati), tezislar (asosiy fikrlarning qisqacha bayoni) va konspekt (lektor uchun esdalik ko'chirmalari, raqamlar, misollar, ko'rgazmali qurollarga izohlari bo'lgan reja)»"
+  },
+  {
+   "q": "Ma'ruza konspekti nima?",
+   "c": "Lektor uchun esdalik ko'chirmalari, raqamlar va misollar bo'lgan reja",
+   "w": [
+    "Ma'ruzada ketma-ket yoritiladigan keng savollar ro'yxatidan iborat reja",
+    "Ma'ruzaning asosiy fikrlari qisqacha bayon etilgan yozma shakl",
+    "Ma'ruzaning kirish, asosiy qismi va xulosasidan iborat yozma reja"
+   ],
+   "x": "«konspekt (lektor uchun esdalik ko'chirmalari, raqamlar, misollar, ko'rgazmali qurollarga izohlari bo'lgan reja)»"
+  },
+  {
+   "q": "Sanitariya byulleteni qanday bo'ladi?",
+   "c": "Qisqa bo'lib, bitta muhim mavzuni yoritadi",
+   "w": [
+    "Uzoq bo'lib, bir necha mavzuni birgalikda yoritadi",
+    "Ma'ruza mazmunini yozma bayon etadigan reja bo'ladi",
+    "Ochiq rangli bo'lib, salomatlikka tegishli qisqa tushuncha beradi"
+   ],
+   "x": "«byulleten qisqa bo'lib, bitta muhim mavzuni (donorlik, grippning oldini olish, ko'chadagi shikastlanishlar) yoritadi»"
+  },
+  {
+   "q": "Tashviqot plakati qanday bo'ladi?",
+   "c": "Ochiq rangli bo'lib, salomatlikka tegishli muhim masala haqida qisqa tushuncha beradi",
+   "w": [
+    "Oqilona munosabatni talab etib, salomatlikka tegishli masalada targ'ibot olib boradi",
+    "Stasionar yoki ko'chma ko'rgazma shaklida sanitariya maorifi uylarida joylashtiriladi",
+    "Katta taxtaga montaj qilinib, ko'rinarli joyga osiladigan xabar, maqola va suratlardan iborat"
+   ],
+   "x": "«tashviqot plakati ochiq rangli bo'lib, salomatlikka tegishli muhim masala haqida qisqa tushuncha beradi»"
+  },
+  {
+   "q": "Maqsadli auditoriyaga qarab sanitariya maorifi qanday turlarga bo'linadi?",
+   "c": "Guruhli va yakka tartibdagi turlarga",
+   "w": [
+    "Og'zaki, bosma, ko'rgazmali va aralash turlarga",
+    "Davlat, jamoat va tibbiy tadbirlar turlariga",
+    "Ilmiy, profilaktik va ommaviy prinsip turlariga"
+   ],
+   "x": "«Maqsadli auditoriyaga qarab sanitariya maorifi guruhli (ma'ruza, suhbat, savol-javob kechasi, ko'rgazma) va yakka tartibdagi (hamshiraning bemorga uyiga borganida, poliklinika va kasalxonada sog'ayayotgan bemorlar va oila a'zolari bilan kundalik suhbati) turlarga bo'linadi.»"
+  },
+  {
+   "q": "Sanitariya maorifining samaradorligi qaysi ko'rsatkichlar bo'yicha baholanadi?",
+   "c": "Sanitariya madaniyati, gigiyena bilimlari va atrof-muhitning sanitariya holati bo'yicha",
+   "w": [
+    "Ma'ruzalar, suhbatlar va ko'rgazmalar soni bo'yicha",
+    "Kabinet instruktorlarining oylik soatlari va hisobotlari bo'yicha",
+    "Tinglovchilar soni, suhbat davomiyligi va savol-javob kechalari bo'yicha"
+   ],
+   "x": "«Sanitariya maorifining samaradorligi sanitariya madaniyati (ayniqsa bolalar sanitariya madaniyati) darajasi, gigiyena bilimlari, atrof-muhitning sanitariya holati, oiladagi turmush tarzi va maktabning gigienik ta'siri bo'yicha baholanadi.»"
+  }
+ ],
+ "117": [
+  {
+   "q": "Mehnat nima?",
+   "c": "Ishchi kuchining aniq foydali mehnatni bajarishga sarflanishi",
+   "w": [
+    "Turli mushaklar faoliyati, masalan, yugurish va cho'milish",
+    "Ishchi salomatligiga salbiy ta'sir qiladigan sharoitda ishlash",
+    "Asab tizimining ortiqcha zo'riqishi va noto'g'ri mehnat tartibi"
+   ],
+   "x": "«mehnat esa ishchi kuchining aniq foydali mehnatni bajarishga sarflanishidir»"
+  },
+  {
+   "q": "Qanday sharoitda kasb zararli hisoblanadi?",
+   "c": "Ishchi salomatligiga salbiy ta'sir qiladigan, ish qobiliyatini pasaytiradigan sharoitda ishlansa",
+   "w": [
+    "Mehnat organizmda biologik jarayonlarning me'yorda kechishini ta'minlaydigan sharoitda ishlansa",
+    "Qulay ijtimoiy va fiziologik-gigienik sharoitda mehnat qilinsa",
+    "Ish jarayonida organizmdagi fiziologik o'zgarishlar aniqlansa"
+   ],
+   "x": "«Ishchi salomatligiga salbiy ta'sir qiladigan, ish qobiliyatini pasaytiradigan va turli kasalliklar paydo qiladigan sharoitda ishlansa, bu kasb zararli hisoblanadi»"
+  },
+  {
+   "q": "Kasbiy zararlarning birinchi guruhiga qaysi omillar kiradi?",
+   "c": "Mehnatni noto'g'ri tashkil qilish bilan bog'liq omillar",
+   "w": [
+    "Ishlab chiqarish jarayoniga aloqador fizikaviy va kimyoviy zararlar",
+    "Mehnat sharoitiga aloqador ventilyatsiya va yoritilish zararlari",
+    "Kasbga aloqador immunobiologik xususiyatlarni pasaytiradigan omillar"
+   ],
+   "x": "«Birinchi guruh mehnatni noto'g'ri tashkil qilish bilan bog'liq omillar»"
+  },
+  {
+   "q": "Kasbiy zararlarning ikkinchi guruhiga qaysi omillar kiradi?",
+   "c": "Fizikaviy, kimyoviy, biologik va radiologik omillar",
+   "w": [
+    "Havo almashinuvi, ventilyatsiya va yoritilish omillari",
+    "Asab tizimining zo'riqishi va noto'g'ri mehnat tartibi omillari",
+    "Maydon sathi va kubaturaning yetarli bo'lmasligi omillari"
+   ],
+   "x": "«Ikkinchi guruh ishlab chiqarish jarayoniga aloqador zararlar: fizikaviy omillar (noqulay mikroiqlim, atmosfera bosimi o'zgarishi, shovqin va boshqalar), kimyoviy va fizik-kimyoviy omillar (gazlar, chang, bug'lar), biologik omillar (mikroorganizmlar, gijja tuxumlari va boshqalar), radiologik omillar»"
+  },
+  {
+   "q": "Kasbiy zararlarning uchinchi guruhiga qaysi omillar kiradi?",
+   "c": "Havo almashinuvi, ventilyatsiya, yoritilish, maydon sathi va kubaturaning yetarli bo'lmasligi",
+   "w": [
+    "Noqulay mikroiqlim, atmosfera bosimi o'zgarishi, shovqin va boshqa fizikaviy omillar ta'siri",
+    "Asab tizimining ortiqcha zo'riqishi, harakat apparati va sezgi a'zolarining zo'riqishi",
+    "Gazlar, chang, bug'lar, mikroorganizmlar va gijja tuxumlari ta'siri"
+   ],
+   "x": "«Uchinchi guruh mehnat sharoitiga aloqador zararlar: havo almashinuvi, ventilyatsiya, yoritilish, maydon sathi va kubaturaning yetarli bo'lmasligi»"
+  },
+  {
+   "q": "Shaxtyorlarda silikoz nima natijasida paydo bo'ladi?",
+   "c": "O'pkada ozod kremniy oksidi changi yig'ilishi natijasida",
+   "w": [
+    "Tebratuvchi asboblar bilan ishlaganda tebranish ta'siri natijasida",
+    "Benzoldan surunkali zaharlanish natijasida qon yaratish a'zolari zararlanishi",
+    "Uzoq yillar tik turib ishlash natijasida oyoq venasi kengayishi"
+   ],
+   "x": "«shaxtyorlarda o'pkada ozod kremniy oksidi changi yig'ilishi natijasida silikoz paydo bo'ladi»"
+  },
+  {
+   "q": "Benzoldan surunkali zaharlanishda nima zararlanadi?",
+   "c": "Qon yaratish a'zolari zararlanadi",
+   "w": [
+    "Ko'z shox pardasida katarakta o'zgarishlari paydo bo'ladi",
+    "O'pkada ozod kremniy oksidi changi yig'iladi",
+    "Harakat apparati va sezgi a'zolari zo'riqadi"
+   ],
+   "x": "«benzoldan surunkali zaharlanishda qon yaratish a'zolari zararlanadi»"
+  },
+  {
+   "q": "Yengil ishda kislorod va energiya sarfi qancha bo'ladi?",
+   "c": "0,5 l/daqiqadan kam kislorod va sutkada 2300–3000 kkal",
+   "w": [
+    "0,5–1 l/daqiqa kislorod va sutkada 3100–3900 kkal",
+    "1 l/daqiqadan ko'p kislorod va sutkada 4000–4500 kkal",
+    "0,5 l/daqiqadan kam kislorod va sutkada 3100–3900 kkal"
+   ],
+   "x": "«Yengil ishda kislorod 0,5 l/daqiqadan kam talab qilinadi va sutkada o'rtacha 2300–3000 kkal sarflanadi»"
+  },
+  {
+   "q": "Infraqizil nurlar uzoq ta'sir qilganda nimaga sabab bo'lishi mumkin?",
+   "c": "Terining kuyishi va badanning umumiy qizib ketishiga",
+   "w": [
+    "To'r pardaning yallig'lanishiga (retinit)",
+    "Ko'z o'tkirligi va farqlash tezligining pasayishiga",
+    "Asab-ruhiy zo'riqish va holdan toyishga"
+   ],
+   "x": "«Infraqizil nurlar uzoq ta'sir qilganda terining kuyishi va badanning umumiy qizib ketishiga»"
+  },
+  {
+   "q": "Ishlab chiqarish estetikasi nimalarni o'z ichiga oladi?",
+   "c": "Xonalarning toza va badiiy bezatilgani, yaxshi yoritilgani, jihozlarning rangi va yoqimli musiqa",
+   "w": [
+    "Ishchilar o'rtasida kasallanish sabablarini aniqlash va profilaktik tadbirlar ishlab chiqish",
+    "Odamning sezgi a'zolari o'tkaza oladigan ma'lumotlar hajmini va javob reaksiyalarining ishonchliligini o'rganish",
+    "Ish joylarida meteorologik omillar, shovqin darajasi va yoritilganlikni tekshirish"
+   ],
+   "x": "«Ishlab chiqarish estetikasi esa xonalarning toza va badiiy bezatilgani, yaxshi yoritilgani, dastgohlar va jihozlarning rangi va chiroyliligi, ish jarayonida, ayniqsa dam olish daqiqalarida yoqimli musiqa tashkil qilinishini o'z ichiga oladi»"
+  }
+ ],
+ "118": [
+  {
+   "q": "Mehnat fiziologiyasi nimani o'rganadi?",
+   "c": "Ish jarayonida hosil bo'ladigan funksional o'zgarishlarni",
+   "w": [
+    "Jismoniy, asabiy-ruhiy va emotsional omillar ta'sirini",
+    "Mushak qisqarishining energiya manbalari va tiklanish davrini",
+    "Ishlab chiqarish estetikasi vositalari va mehnat tartibini"
+   ],
+   "x": "«Mehnat fiziologiyasi mehnat gigiyenasining ajralmas qismi bo'lib, ish jarayonida hosil bo'ladigan funksional o'zgarishlarni o'rganadi»"
+  },
+  {
+   "q": "Aqliy mehnatda asosan kuch qaysi bo'limga tushadi?",
+   "c": "Bosh miya katta yarim sharlari va po'stlog'iga",
+   "w": [
+    "Asab-mushak apparati va yurak-tomirlarga",
+    "Nafas va issiqlikni idora etadigan tizimlarga",
+    "Markaziy nerv tizimidan tashqari sezgi a'zolariga"
+   ],
+   "x": "«Aqliy mehnatda asosan kuch asab tizimining oliy bo'limi — bosh miya katta yarim sharlari va po'stlog'iga tushadi.»"
+  },
+  {
+   "q": "Og'ir yoki jadal ishda bosh miya po'stlog'ida nima ustunlik qila boshlaydi?",
+   "c": "Muhofaza tormozlanishi, shartli reflekslar ko'lami pasayadi",
+   "w": [
+    "Qo'zg'alish kuchayib, shartli reflekslarning yashirin davri qisqaradi",
+    "Shartli refleks faoliyati yaxshilanib, analizatorlar yozuvchanligi oshadi",
+    "Ko'ruv-motor reaksiyasi yaxshilanib, tormozlanish jarayoni susayadi"
+   ],
+   "x": "«og'ir yoki jadal ishda esa muayyan daqiqadan boshlab shartli reflektor faoliyat susayadi va bosh miya po'stlog'ida muhofaza tormozlanishi ustunlik qila boshlaydi: shartli reflekslar ko'lami pasayadi, ularning yashirin davri uzayadi»"
+  },
+  {
+   "q": "Mushak qisqarishi uchun energiya qanday hosil bo'ladi?",
+   "c": "Adenozintrifosfat kislotaning adenozindifosfat va fosfor kislotagacha parchalanishidan",
+   "w": [
+    "Sut kislotaning 1/5–1/4 qismi karbonat kislota va suvgacha oksidlanishidan",
+    "Glikogenning sut kislotaga aylanib, qayta tiklanmasligidan, kislorodsiz fazada",
+    "Kreatin-fosfatning insulin va qalqonsimon bez gormonlari ta'sirida parchalanishidan"
+   ],
+   "x": "«Qisqarish uchun energiya adenozintrifosfat kislotaning (ATFK) adenozindifosfat va fosfor kislotagacha parchalanishidan hosil bo'ladi»"
+  },
+  {
+   "q": "Mushak qisqarishining aerob bosqichida nima sodir bo'ladi?",
+   "c": "Sut kislotaning 1/5–1/4 qismi karbonat kislota va suvgacha oksidlanadi, qolgani glikogenga tiklanadi",
+   "w": [
+    "ATFK va kreatinfosfat tiklanadi, glikogen sut kislotaga aylanib, qayta tiklanmaydi",
+    "Sut kislotaning hammasi karbonat kislota va suvgacha oksidlanib, glikogen hosil bo'lmaydi",
+    "ATFK va glikogen kislorod ishtirokisiz sut kislotaga parchalanadi"
+   ],
+   "x": "«aerob (kislorod ishtirokidagi) bosqichda sut kislotaning 1/5–1/4 qismi karbonat kislota va suvgacha oksidlanadi, qolgan sut kislota glikogenga qayta tiklanadi»"
+  },
+  {
+   "q": "Tiklanish davri nima?",
+   "c": "Ish tugagandan boshlab organizm dastlabki holatga qaytguncha o'tadigan vaqt",
+   "w": [
+    "Ish boshlanishidan oldin shartli reflektor siljishlar kuzatiladigan vaqt",
+    "Ishlayotgan mushaklarda ATFK qayta sintezlanadigan vaqt",
+    "Nafas va puls ish davomida ortgan holda turadigan vaqt"
+   ],
+   "x": "«Ish tugagandan boshlab organizm dastlabki holatga qaytguncha o'tadigan vaqt tiklanish davri deyiladi»"
+  },
+  {
+   "q": "Toliqish nima?",
+   "c": "Uzoq vaqt yoki zo'r berib ishlash natijasida yuzaga keladigan, ish qobiliyatining pasayishi bilan ifodalanadigan alohida fiziologik holat",
+   "w": [
+    "Mehnat tartibiga rioya qilinmaganda yuzaga keladigan, markaziy asab tizimining o'ta qo'zg'alishi bilan ifodalanadigan patologik holat",
+    "Kasb omillari ta'sirida paydo bo'ladigan va mehnat qobiliyatini yo'qotishga olib keladigan o'ziga xos kasallik",
+    "Muayyan mushak ishini muntazam takrorlash orqali organizmning ish qobiliyati va chidamliligi oshishi holati"
+   ],
+   "x": "«Toliqish uzoq vaqt yoki zo'r berib ishlash natijasida yuzaga keladigan, ish qobiliyatining pasayishi bilan ifodalanadigan alohida fiziologik holat»"
+  },
+  {
+   "q": "Holdan toyish qanday holat?",
+   "c": "Patologik holat: markaziy asab tizimining o'ta qo'zg'alishi, jahldorlik, uyqusizlik kuzatiladi",
+   "w": [
+    "Fiziologik holat: diqqat faoliyati yomonlashadi, hordiq chiqargandan keyin yo'qoladi",
+    "Qaytar hodisa: charchoq hissi dam olish zarurligidan xabar beradi",
+    "Ishga moyillik holati: harakatlar chaqqon va bexato bo'ladi"
+   ],
+   "x": "«Holdan toyish patologik holat: markaziy asab tizimining o'ta qo'zg'alishi, kayfiyatning yomonlashuvi, jahldorlik, uyqusizlik kuzatiladi»"
+  },
+  {
+   "q": "Ishga moyillik deb nimaga aytiladi?",
+   "c": "Muayyan mushak ishini muntazam takrorlash orqali organizmning ish qobiliyati va chidamliligi oshishiga",
+   "w": [
+    "Mushak ishida tana a'zosining makonda surilishiga",
+    "Mehnat jarayonida bosh miya po'stlog'ida tarqalgan tormozlanish paydo bo'lishiga",
+    "Ish boshlashdan oldin moddalar almashinuvi oshib, puls va nafas ortishiga"
+   ],
+   "x": "«muayyan mushak ishini muntazam takrorlash orqali organizmning ish qobiliyati va chidamliligi oshishi ishga moyillik deyiladi»"
+  },
+  {
+   "q": "Mushakning dinamik va statik ishi bir-biridan qanday farq qiladi?",
+   "c": "Dinamik ishda tana a'zosi makonda suriladi, statik ishda esa surilmaydi",
+   "w": [
+    "Dinamik ishda tana a'zosi surilmaydi, statik ishda esa makonda suriladi",
+    "Ikkala ishda ham tana a'zosi makonda suriladi, kislorod sarfi oshadi",
+    "Dinamik ishda kislorod sarflanadi, statik ishda esa sarflanmaydi"
+   ],
+   "x": "«Mushakning dinamik ishida tana a'zosi makonda suriladi (yukni ko'tarish), statik ishida esa surilmaydi (yukni ko'tarib turish)»"
+  }
+ ],
+ "119": [
+  {
+   "q": "Odam organizmida issiqlik qanday hosil bo'ladi?",
+   "c": "Hujayra va to'qimalardagi oksidlanish jarayonlari hisobiga",
+   "w": [
+    "Teri yuzasidan ter bug'lanishi va havoni isitish hisobiga",
+    "Quyosh nurining atmosferada yutilib, havoni qizdirishi hisobiga",
+    "Tuproq va devorlardan qaytadigan issiqlik nurlari hisobiga"
+   ],
+   "x": "«Odam organizmida issiqlik hujayra va to'qimalarda boradigan oksidlanish jarayonlari hisobiga hosil bo'ladi.»"
+  },
+  {
+   "q": "Termoregulyatsiya muvozanati nimaga asoslanadi?",
+   "c": "Issiqlik hosil bo'lishi va uning tashqariga chiqarilishi tengligiga",
+   "w": [
+    "Havo harorati amplitudasi va absolyut kattaligi tengligiga",
+    "Teri harorati va devorlar harorati tengligiga",
+    "Ter bug'lanishi va havo namligining o'zaro tengligiga"
+   ],
+   "x": "«Muvozanat issiqlik hosil bo'lishi va uning tashqariga chiqarilishi tengligiga asoslanadi»"
+  },
+  {
+   "q": "O'tkazish (konveksiya) yo'li bilan issiqlik yo'qotishda issiqlik nimaga sarflanadi?",
+   "c": "Tana atrofidagi havoni isitishga sarflanadi",
+   "w": [
+    "Atrofdagi devor va buyumlarga nurlanish yo'li bilan uzatiladi",
+    "Teri yuzasidan namning bug'lanishiga sarflanadi",
+    "Ovqat, suv va o'pkada suvning bug'lanishiga sarflanadi"
+   ],
+   "x": "«O'tkazish yo'li bilan issiqlik tana atrofidagi havoni isitishga sarflanadi.»"
+  },
+  {
+   "q": "Havo harorati ko'tarilgani sari konveksiya yo'li bilan yo'qotish qanday o'zgaradi?",
+   "c": "Kamayib, +35–36 °C haroratda butunlay to'xtaydi",
+   "w": [
+    "Ortib, +35–36 °C haroratda eng yuqori darajaga yetadi",
+    "Kamayib, +18 °C haroratda butunlay to'xtaydi",
+    "O'zgarmaydi, chunki nurlanish yo'li bilan yo'qotish kuchayadi"
+   ],
+   "x": "«Havo harorati ko'tarilgani sari bu yo'l bilan yo'qotish kamayib, +35–36 °C haroratda butunlay to'xtaydi»"
+  },
+  {
+   "q": "1 g ter bug'langanda organizm qancha issiqlik yo'qotadi?",
+   "c": "0,6 kkal issiqlik",
+   "w": [
+    "30 kkal issiqlik",
+    "1225 kJ issiqlik",
+    "6000 kkal issiqlik"
+   ],
+   "x": "«1 g ter bug'langanda organizm 0,6 kkal issiqlik yo'qotadi.»"
+  },
+  {
+   "q": "Tashqi muhit harorati yuqori bo'lganda issiqlik chiqarishning yagona imkoniyati qaysi?",
+   "c": "Bug'lanish hisobiga issiqlik chiqarish",
+   "w": [
+    "Nurlanish yo'li bilan issiqlik chiqarish",
+    "O'tkazish yo'li bilan issiqlik chiqarish",
+    "Ovqat va suvni isitishga issiqlik sarflash"
+   ],
+   "x": "«Tashqi muhit harorati yuqori bo'lsa, yagona imkoniyat bug'lanish hisobiga issiqlik chiqarish bo'lib qoladi»"
+  },
+  {
+   "q": "Infraqizil nurlar terida qanday ta'sir ko'rsatadi?",
+   "c": "Terining chuqur qavatlariga kirib, to'qimalarning bir tekisda qizishiga sabab bo'ladi",
+   "w": [
+    "Terining yuza qavatlarida yutilib, subyektiv sezgilarni kuchaytiradi",
+    "Havoni qizdirib, ko'z shox pardasida katarakta paydo qiladi",
+    "Quyosh nurini qaytarib, tana haroratini bir me'yorda saqlaydi"
+   ],
+   "x": "«Infraqizil nurlar terining chuqur qavatlariga kirib, to'qimalarning bir tekisda qizishiga sabab bo'ladi va subyektiv sezgilar kam ifodalanadi.»"
+  },
+  {
+   "q": "Absolyut namlik deb nimaga aytiladi?",
+   "c": "1 m³ havodagi suv bug'i miqdoriga (g hisobida)",
+   "w": [
+    "Suv havzalari va tuproqdan havoga chiqadigan suv bug'i miqdoriga",
+    "Havo harorati, namligi, harakat tezligi va nur quvvatining birgalikdagi ta'siriga",
+    "Tuproq qabul qilgan issiqlikning havoga berilgan foiziga"
+   ],
+   "x": "«1 m³ havodagi suv bug'i miqdori (g hisobida) absolyut namlik deb ataladi.»"
+  },
+  {
+   "q": "Havo qanday issiqlik hisobiga isiydi?",
+   "c": "Quyosh radiatsiyasini yutib, uni issiqlikka aylantiruvchi tuproqning issiqligi hisobiga",
+   "w": [
+    "Quyosh nuri atmosferadan o'tayotganda havoni bevosita qizdirishi hisobiga",
+    "Suv havzalari va o'simliklardan chiqadigan suv bug'i hisobiga",
+    "Ter bug'lanishi va konveksiya yo'li bilan issiqlik yo'qotish hisobiga"
+   ],
+   "x": "«havo quyosh radiatsiyasini yutib, uni issiqlikka aylantiruvchi tuproqning issiqligi hisobiga isiydi»"
+  },
+  {
+   "q": "Akklimatizatsiya nima?",
+   "c": "Odam organizmining yangi sharoitga asta-sekin moslashishi",
+   "w": [
+    "Odam organizmining issiqlik muvozanatini bug'lanish yo'li bilan saqlashi",
+    "Havo namligi va harakat tezligining birgalikdagi ta'siri",
+    "Tana haroratining doimiyligini oksidlanish hisobiga ushlab turishi"
+   ],
+   "x": "«Odam organizmining yangi sharoitga asta-sekin moslashishi akklimatizatsiya deb ataladi.»"
+  }
+ ],
+ "120": [
+  {
+   "q": "Havo quyosh nuridan qanday isiydi?",
+   "c": "Quyosh radiatsiyasini yutib, uni boshqa shaklga aylantiradigan tuproqning issiqlik qaytarishi hisobiga",
+   "w": [
+    "Quyosh nuri atmosferadan o'tayotganda havoni qizdirishi va issiqlik qaytarishi hisobiga",
+    "Iliq havoning yuqoriga ko'tarilib, sovuqroq qatlamlarga o'rin bo'shatishi hisobiga",
+    "Iqlim zonasi, faslga va kun vaqtiga qarab haroratning o'zgarishi hisobiga"
+   ],
+   "x": "«Havo quyosh radiatsiyasini yutib, uni boshqa shaklga aylantiradigan tuproqning issiqlik qaytarishi hisobiga isiydi.»"
+  },
+  {
+   "q": "Organizm tashqi muhitga issiqlikni qaysi yo'llar bilan beradi?",
+   "c": "Ter bug'lanishi, nurlanish va konveksiya",
+   "w": [
+    "Ter bug'lanishi, termograf va konveksiya",
+    "Nurlanish, tuproq issiqligi va konveksiya",
+    "Konveksiya, harorat amplitudasi va ter bug'lanishi"
+   ],
+   "x": "«Organizm tashqi muhitga issiqlikni uch yo'l bilan beradi: teri yuzasidan ter bug'lanishi (1 g ter bug'langanda organizm 2,5 kJ atrofida issiqlik yo'qotadi), issiqlikning sovuqroq predmetlarga nurlanish yo'li bilan uzatilishi va teriga yondashib turgan havo qatlamlarining isishi hisobiga bo'ladigan konveksiya»"
+  },
+  {
+   "q": "Uy haroratida tinch holatdagi odam issiqlikni qanday nisbatda yo'qotadi?",
+   "c": "45 foizini nurlanish, 30 foizini konveksiya va 25 foizini ter bug'lanishi hisobiga",
+   "w": [
+    "30 foizini nurlanish, 45 foizini konveksiya va 25 foizini ter bug'lanishi hisobiga",
+    "25 foizini nurlanish, 30 foizini konveksiya va 45 foizini ter bug'lanishi hisobiga",
+    "45 foizini konveksiya, 25 foizini nurlanish va 30 foizini ter bug'lanishi hisobiga"
+   ],
+   "x": "«Uy haroratida tinch holatdagi odam issiqlikning 45 foizini nurlanish, 30 foizini konveksiya va 25 foizini ter bug'lanishi hisobiga yo'qotadi.»"
+  },
+  {
+   "q": "Xona havo harorati qaysi asboblarda aniqlanadi?",
+   "c": "Simobli va spirtli termometrlarda",
+   "w": [
+    "Termograf va maksimal termometrda",
+    "Devorga o'rnatiladigan maxsus termometrda",
+    "Minimal termometr va aylanuvchi barabanda"
+   ],
+   "x": "«Xona havo harorati simobli va spirtli termometrlarda aniqlanadi.»"
+  },
+  {
+   "q": "Maksimal va minimal termometr nimani ko'rsatadi?",
+   "c": "Ma'lum vaqt oralig'ida harorat qanchagacha ko'tarilgani va tushganini",
+   "w": [
+    "Harorat o'zgarishini aylanayotgan barabanga o'ralgan qog'ozda chiziq shaklida",
+    "Devor haroratini pol sathidan 10–15 sm balandlikda",
+    "Xonaning to'rt burchagi va o'rtasidagi haroratni solishtirishni"
+   ],
+   "x": "«Bunday termometr ma'lum vaqt oralig'ida (sutka, hafta va hokazo) harorat qanchagacha ko'tarilgani va tushganini ko'rsatadi»"
+  },
+  {
+   "q": "Termograf nima?",
+   "c": "Tashqi muhit haroratini uzluksiz va ob'ektiv qayd etadigan o'zi yozuvchi asbob",
+   "w": [
+    "Xonaning eng yuqori va eng past haroratini aniqlaydigan asbob",
+    "Devorga mum yoki alebastr bilan mahkamlanadigan maxsus termometr",
+    "Shkala bo'linma qiymatini aniqlaydigan simobli asbob"
+   ],
+   "x": "«Tashqi muhit haroratini uzluksiz va ob'ektiv qayd etish uchun o'zi yozuvchi asbob termograf ishlatiladi.»"
+  },
+  {
+   "q": "Xona havosining o'rtacha haroratini aniqlash uchun o'lchash nechta nuqtada o'tkaziladi?",
+   "c": "5 nuqtada: xonaning to'rt burchagida va xona o'rtasida",
+   "w": [
+    "3 nuqtada: poldan 10 sm, poldan 1,5 m va shiftdan 15–20 sm pastda",
+    "2 nuqtada: tashqi devor yonida va ichki devor yonida",
+    "4 nuqtada: xonaning to'rt burchagida devordan 10 sm nariroqda"
+   ],
+   "x": "«O'lchash 5 nuqtada: xonaning to'rt burchagida (devordan va isitish moslamalaridan 10 sm nariroqda) va xona o'rtasida o'tkaziladi, so'ng o'rtacha arifmetik qiymat olinadi»"
+  },
+  {
+   "q": "Vertikal yo'nalishdagi harorat o'zgarishi qaysi balandliklarda aniqlanadi?",
+   "c": "Poldan 10 sm, poldan 1,5 m va shiftdan 15–20 sm pastda",
+   "w": [
+    "Poldan 1,5 m, devordan 10 sm va shiftdan 15–20 sm pastda",
+    "Poldan 10–15 sm va 1,5 m balandlikda, devor burchaklarida",
+    "Poldan 10 sm, devordan 0,2 m va shiftdan 1,5 m pastda"
+   ],
+   "x": "«Vertikal yo'nalishdagi o'zgarish 3 balandlikda aniqlanadi: poldan 10 sm, poldan 1,5 m va shiftdan 15–20 sm pastda.»"
+  },
+  {
+   "q": "Yashash xonasida havo harorati me'yori qanday?",
+   "c": "Sovuq davrda 20–23 °C, iliq davrda 26–28 °C",
+   "w": [
+    "Sovuq davrda 18 °C, iliq davrda 25 °C",
+    "Sovuq davrda 12 °C, iliq davrda 15 °C",
+    "Sovuq davrda 25 °C, iliq davrda 28 °C"
+   ],
+   "x": "«yashash xonasida sovuq davrda 20–23 °C, iliq davrda 26–28 °C»"
+  },
+  {
+   "q": "Xonada haroratning gorizontal va vertikal bo'yicha o'zgarishi qanchadan oshmasligi kerak?",
+   "c": "Gorizontal bo'yicha 2° dan, vertikal bo'yicha 1,5–2,0 °C dan oshmasligi kerak",
+   "w": [
+    "Gorizontal bo'yicha 1,5–2,0 °C dan, vertikal bo'yicha 2° dan oshmasligi kerak",
+    "Gorizontal va vertikal bo'yicha ±3 °C dan oshmasligi kerak",
+    "Gorizontal bo'yicha 2° dan, vertikal bo'yicha 12 °C dan oshmasligi kerak"
+   ],
+   "x": "«Haroratning gorizontal bo'yicha o'zgarishi tashqi devordan ichki devorgacha 2° dan, vertikal bo'yicha poldan 1,5 m balandlikda 1,5–2,0 °C dan oshmasligi kerak»"
+  }
+ ]
+}
