@@ -1,0 +1,512 @@
+{
+  "076": [
+    {
+      "q": "Mehnat gigiyenasi vrachi surunkali kasbiy kasallik bo'yicha taftishni qancha vaqt ichida tugatishi kerak?",
+      "c": "Yetti kun ichida",
+      "w": [
+        "24 soat ichida",
+        "Bir oy ichida",
+        "Olti oy ichida"
+      ],
+      "x": "«Surunkali kasbiy kasalliklar sabablarini aniqlash, ya'ni taftish, xabarnoma olingandan keyin yetti kun ichida tugatilishi kerak.»"
+    },
+    {
+      "q": "Yakuniy tashxis qo'yilgandan keyin davolash muassasasi xabarnomani qancha vaqt ichida yuboradi?",
+      "c": "3 kun ichida",
+      "w": [
+        "Qaydnoma tuzilgandan keyin",
+        "Hisobot topshirilgach",
+        "Qaydnoma tuzilgach"
+      ],
+      "x": "«Surunkali kasbiy kasallikka yakuniy tashxis qo'yilgandan keyin 3 kun ichida davolash muassasasi 151/u shaklidagi xabarnomani bemor ishlaydigan obyekt ustidan davlat sanitariya nazoratini olib boruvchi sanitariya-epidemiologik osoyishtalik markaziga yuboradi.»"
+    },
+    {
+      "q": "Maxsus komissiyada mehnat gigiyenasi vrachi qanday rol bajaradi?",
+      "c": "Komissiyaning ilmiy-uslubiy rahbari",
+      "w": [
+        "Xabarnomalar jurnalini yurituvchi mas'ul xodim",
+        "Korxona ma'muriyatining vakili",
+        "Qaydnomani tasdiqlovchi bosh vrach"
+      ],
+      "x": "«Vrach komissiyaning ilmiy-uslubiy rahbari sifatida tekshiruv mazmunini belgilaydi.»"
+    },
+    {
+      "q": "Taftish yakunida qaysi shakldagi qaydnoma tuziladi?",
+      "c": "362/u shaklidagi tekshiruv qaydnomasi",
+      "w": [
+        "363/u shaklidagi kasb kasalliklarini hisobga olish jurnali",
+        "152/u shaklidagi hisobot kartasi",
+        "151/u shaklidagi xabarnoma"
+      ],
+      "x": "«Taftish yakunida 362/u shaklidagi kasb kasalliklari (zaharlanishlari) tekshiruv qaydnomasi tuziladi.»"
+    },
+    {
+      "q": "Hisobot yuqori turuvchi markazga qancha muddatda va qaysi shaklda topshiriladi?",
+      "c": "Yiliga ikki marta, har olti oyda, 152/u shaklidagi karta orqali",
+      "w": [
+        "Yetti kun ichida, 362/u shaklidagi qaydnoma orqali",
+        "Xabarnoma olingan kunda, 151/u shaklidagi xabarnoma orqali",
+        "Har bir tekshiruvdan keyin, 363/u shaklidagi jurnal orqali"
+      ],
+      "x": "«Hisobot yuqori turuvchi markazga yiliga ikki marta, har olti oyda, 152/u shaklidagi karta orqali topshiriladi.»"
+    },
+    {
+      "q": "Qaysi hollarda ish tergov organlariga topshiriladi?",
+      "c": "Ishlovchi mehnat qobiliyatini butunlay yo'qotsa yoki o'lim yuz bersa",
+      "w": [
+        "Taftish yetti kundan ortiq cho'zilsa yoki dalillar yo'qolsa",
+        "Komissiya a'zolarining hammasi tekshiruvda ishtirok etmasa",
+        "Qaydnoma to'rt nusxada tuzilmasa yoki jurnalga yozilmasa"
+      ],
+      "x": "«Ishlovchi mehnat qobiliyatini butunlay yo'qotsa, nogiron bo'lib qolsa, bir sabab oqibatida ikki va undan ortiq kishi kasallansa yoki o'lim yuz bersa, ish tergov organlariga topshiriladi.»"
+    },
+    {
+      "q": "Qaydnomaning 16-bandida nimalar ko'rsatiladi?",
+      "c": "Kasallikka sabab bo'lgan omillarni yo'qotish choralari",
+      "w": [
+        "Komissiya a'zolarining ro'yxati va ularning imzolari",
+        "Bemorning kasbi, ish staji va ish joylari",
+        "Zararli moddalarning havodagi konsentratsiyalari"
+      ],
+      "x": "«Qaydnomaning 16-bandida kasallikka sabab bo'lgan omillarni yo'qotish va takrorlanishni oldini olish choralari ko'rsatiladi.»"
+    },
+    {
+      "q": "Kasb kasalliklarini hisobga olish jurnali qaysi shaklda yuritiladi?",
+      "c": "363/u shaklidagi jurnal",
+      "w": [
+        "362/u shaklidagi jurnal",
+        "151/u shaklidagi jurnal",
+        "152/u shaklidagi jurnal"
+      ],
+      "x": "«Tekshiruvdan keyin kasallik 363/u shaklidagi kasb kasalliklarini hisobga olish jurnaliga yoziladi»"
+    },
+    {
+      "q": "Taftishni yetti kundan ortiq cho'zish nimaga olib keladi?",
+      "c": "Ish joyi sharoitining o'zgarib ketishiga va dalillarning yo'qolishiga",
+      "w": [
+        "Komissiya tarkibining o'zgarib ketishiga va qaydnomaning yo'qolishiga",
+        "Xabarnomalar jurnalining to'ldirilishiga va hisobotning topshirilishiga",
+        "Hisobotning yiliga ikki marta topshirilishiga va jurnalning yuritilishiga"
+      ],
+      "x": "«Taftishni yetti kundan ortiq cho'zish ish joyi sharoitining o'zgarib ketishiga, dalillarning yo'qolishiga va tekshiruvning ishonchsizligiga olib keladi.»"
+    },
+    {
+      "q": "Taftish muddatining boshlanish nuqtasi qaysi sana hisoblanadi?",
+      "c": "Xabarnoma qabul qilingan sana",
+      "w": [
+        "Yakuniy tashxis qo'yilgan sana",
+        "Qaydnoma tuzilgan sana",
+        "Korxonaga borilgan sana"
+      ],
+      "x": "«Xabarnoma qabul qilingan sana taftish muddatining boshlanish nuqtasi hisoblanadi.»"
+    }
+  ],
+  "077": [
+    {
+      "q": "Ogohlantiruvchi sanitariya nazoratidan maqsad nima?",
+      "c": "Sanitariya-gigiyena qoidalariga rioya qilinganini tekshirish",
+      "w": [
+        "Qurilish ishlarini to'xtatib qo'yish va qaror tuzish",
+        "Obyektni foydalanishga qabul qilish komissiyasini tuzish",
+        "Yer maydonini ajratish xulosasini qayd etish jurnalini yuritish"
+      ],
+      "x": "«OSNdan maqsad yangi texnika, texnologik jarayonlar va kimyoviy moddalarni ishlab chiqarishga joriy etishda, yangi ishlab chiqarish obyektlarini loyihalash, qurish va foydalanishga qabul qilishda amaldagi sanitariya-gigiyena qoidalariga rioya qilinganini tekshirishdir.»"
+    },
+    {
+      "q": "Yer maydonini ajratish bo'yicha xulosa qaysi shaklda tuziladi?",
+      "c": "301/u shakldagi xulosa",
+      "w": [
+        "303/u shakldagi xulosa",
+        "305/u shakldagi OSN kartasi",
+        "315/u shakldagi qaydnoma"
+      ],
+      "x": "«Bu bosqichda yer maydonini ajratish xususida 301/u shakldagi xulosa tuziladi va u xulosalarni qayd etuvchi 302/u shakldagi jurnalga kiritiladi.»"
+    },
+    {
+      "q": "Loyiha ekspertizasi odatda necha kun ko'rib chiqiladi?",
+      "c": "15 kun, zarur bo'lsa 30 kungacha",
+      "w": [
+        "30 kun, zarur bo'lsa 15 kungacha",
+        "Bir oy, zarur bo'lsa 15 kungacha",
+        "Oyiga bir marta, zarur bo'lsa 15 kungacha"
+      ],
+      "x": "«Loyiha ekspertizasi odatda 15 kun, zarur bo'lsa 30 kungacha ko'rib chiqiladi.»"
+    },
+    {
+      "q": "Qurilish davomidagi nazorat natijalari qaysi hujjatlar bilan rasmiylashtiriladi?",
+      "c": "Sanitariya-gigiyenik tekshirishlar qaydnomasi, 315/u shakl, va OSN kartasi, 305/u shakl",
+      "w": [
+        "Yer maydonini ajratish xulosasi, 301/u shakl, va xulosalar jurnali, 302/u shakl",
+        "Loyiha bo'yicha xulosa, 303/u shakl, va loyihalar jurnali, 304/u shakl",
+        "To'xtatish bo'yicha qaror, 306-shakl, va davlat qabul komissiyasi qaydnomasi"
+      ],
+      "x": "«Natijalar sanitariya-gigiyenik tekshirishlar qaydnomasi, 315/u shakl, va OSN kartasi, 305/u shakl, bilan rasmiylashtiriladi.»"
+    },
+    {
+      "q": "Davlat sanitariya vrachi qurilish ishlarini to'xtatib qo'ysa, qaysi hujjat tuziladi?",
+      "c": "306-shakldagi qaror",
+      "w": [
+        "301/u shakldagi xulosa",
+        "305/u shakldagi OSN kartasi",
+        "315/u shakldagi qaydnoma"
+      ],
+      "x": "«bunday holda 306-shakldagi qaror tuziladi.»"
+    },
+    {
+      "q": "Qurilish tashkilotlari bo'lajak qurilish haqida markazga qachon xabar beradi?",
+      "c": "Mablag' ajratilishidan bir oy oldin",
+      "w": [
+        "Foydalanishga topshirishdan bir oy oldin",
+        "Loyiha ekspertizasidan 15 kun oldin",
+        "Qurilish tugagandan bir oy keyin"
+      ],
+      "x": "«Qurilish tashkilotlari mablag' ajratilishidan bir oy oldin markazga bo'lajak qurilish haqida xabar beradi.»"
+    },
+    {
+      "q": "Foydalanishga qabul qilish bosqichida qaysi hujjatlar rasmiylashtiriladi?",
+      "c": "Ishchi qabul komissiyasining qaydnomasi va davlat qabul komissiyasining qaydnomasi",
+      "w": [
+        "Qurilish davomida OSN kartasi va sanitariya-gigiyenik tekshirishlar qaydnomasi",
+        "Yer maydonini ajratish bo'yicha xulosa va xulosalarni qayd etuvchi jurnal",
+        "Loyiha bo'yicha xulosa va loyihalar xulosalarini qayd etuvchi jurnal"
+      ],
+      "x": "«Rasmiylashtiriladigan hujjatlar: ishchi qabul komissiyasining qaydnomasi va davlat qabul komissiyasining qaydnomasi.»"
+    },
+    {
+      "q": "Obyektlarni foydalanishga topshirishda mehnat gigiyenasi vrachining qabul komissiyasidagi ishi qaysi sanitariya qoidasida belgilangan?",
+      "c": "SanPiN 0007-94",
+      "w": [
+        "SanPiN 0006-93",
+        "SanPiN 0013-94",
+        "SanPiN 0011-94"
+      ],
+      "x": "«qurib bitkazilgan obyektlarni foydalanishga topshirishda mehnat gigiyenasi vrachining qabul komissiyasidagi ishi (SanPiN 0007-94)»"
+    },
+    {
+      "q": "Davlat sanitariya nazorati shakllaridan qaysi biri eng yuqori samara beradi?",
+      "c": "Ogohlantiruvchi sanitariya nazorati",
+      "w": [
+        "Joriy sanitariya nazorati",
+        "Qabul komissiyasi nazorati",
+        "Loyiha ekspertizasi nazorati"
+      ],
+      "x": "«Davlat sanitariya nazorati shakllaridan eng yuqori samara beradigani ogohlantiruvchi sanitariya nazoratidir.»"
+    },
+    {
+      "q": "Loyiha bo'yicha xulosa qanday ko'rinishda bo'ladi?",
+      "c": "Davlat sanitariya nazorati loyihani ma'qullaydi yoki ma'qullamaydi",
+      "w": [
+        "Loyiha qurilishga tasdiqlanadi yoki yer ajratishga qaytariladi",
+        "Markaz rahbari loyihani 15 kunda yoki 30 kunda ko'rib chiqadi",
+        "Komissiya loyihani qurishga ruxsat beradi yoki to'xtatib qo'yadi"
+      ],
+      "x": "«Xulosalar ikki ko'rinishda bo'ladi: shahar, tuman yoki viloyat davlat sanitariya nazorati loyihani ma'qullaydi yoki ma'qullamaydi.»"
+    }
+  ],
+  "078": [
+    {
+      "q": "Kanopga birlamchi ishlov beruvchi zavod uchun sanitariya-himoya mintaqasi masofasi qancha?",
+      "c": "500 m bo'lishi kerak",
+      "w": [
+        "50 m bo'lishi kerak",
+        "10 m bo'lishi kerak",
+        "70 m bo'lishi kerak"
+      ],
+      "x": "«aholi turar joylari bilan atmosfera havosini ifloslantiruvchi manba orasida sanitariya-himoya mintaqasi 500 m bo'lishi kerak.»"
+    },
+    {
+      "q": "Zavod mintaqasining qancha qismi ko'kalamzorlashtirilishi lozim?",
+      "c": "50 foizi",
+      "w": [
+        "10 foizi",
+        "70 foizi",
+        "6 foizi"
+      ],
+      "x": "«Mintaqaning 50 foizi ko'kalamzorlashtirilishi lozim.»"
+    },
+    {
+      "q": "Vrach zavodga chiqqach navbatchi mas'ul shaxsdan nimani aniqlaydi?",
+      "c": "Ventilyatsiya va chang tozalash qurilmasi haqida ma'lumot oladi va hodisani qayd etadi",
+      "w": [
+        "Chang tozalash qurilmasini ta'mirlaydi va ventilyatsiya tizimini o'zi sozlaydi",
+        "Atmosfera havosidan namuna olib, natijani dalolatnomaga yozadi",
+        "Zavod rahbariga ishlab chiqarishni to'xtatish haqida qaror tuzadi"
+      ],
+      "x": "«U navbatchi mas'ul shaxsdan ventilyatsiya va chang tozalash qurilmasi qachondan va nima sababdan ishlamayotgani, qanday jihozlar ishlab turgani haqida ma'lumot oladi va hodisani qayd etadi.»"
+    },
+    {
+      "q": "Chang namunasi ish joylarida nechta nuqtada va necha martadan olinadi?",
+      "c": "Beshta nuqtada, har biridan uch martadan",
+      "w": [
+        "Uchta nuqtada, har biridan uch martadan",
+        "Ikkita nuqtada, har biridan bir martadan",
+        "Beshta nuqtada, har biridan ikki martadan"
+      ],
+      "x": "«Namuna ish joylarida, doimiy ish o'rinlarida va chang chiqish manbasida beshta nuqtada, har biridan uch martadan, olinadi.»"
+    },
+    {
+      "q": "Chang miqdori qaysi usulda aniqlanadi?",
+      "c": "Chang tortish usuli bilan aspirator va AFA filtri orqali",
+      "w": [
+        "Havo namunasini shamol guli bo'yicha xona eskizida belgilash orqali",
+        "Atmosfera havosini ruxsat etilgan qiymat bilan solishtirish orqali",
+        "Texnologik jarayonni o'rganib, chang chiqish manbasini belgilash orqali"
+      ],
+      "x": "«Chang tortish usuli bilan aspirator va AFA filtri orqali aniqlanadi.»"
+    },
+    {
+      "q": "Chang tarkibidagi SiO2 miqdori qanchadan yuqori bo'lsa, ruxsat etilgan qiymat 1 mg/m3 bo'ladi?",
+      "c": "70 foizdan yuqori",
+      "w": [
+        "10-70 foiz bo'lsa",
+        "2-10 foiz bo'lsa",
+        "2 foizgacha bo'lsa"
+      ],
+      "x": "«70 foizdan yuqori bo'lsa 1 mg/m3, 10-70 foiz bo'lsa 2 mg/m3, 2-10 foiz bo'lsa 4 mg/m3, 2 foizgacha bo'lsa 6 mg/m3.»"
+    },
+    {
+      "q": "Havo ifloslanishining sabablaridan biri qaysi?",
+      "c": "Chang tozalash qurilmasining ishdan chiqishi yoki o'chirib qo'yilishi",
+      "w": [
+        "Sanitariya-himoya mintaqasining ko'kalamzorlashtirilishi",
+        "Texnologik jarayonni o'rganish va chang ajralib chiqish joylarini belgilash",
+        "Namuna olish sharoitlarini maxsus protokolga yozib borish"
+      ],
+      "x": "«chang tozalash qurilmasining ishdan chiqishi yoki o'chirib qo'yilishi.»"
+    },
+    {
+      "q": "Kanop zavodi birlamchi ishlov berish jarayonida qanday chiqindilar hosil qiladi?",
+      "c": "Chang va tolali chiqindilar",
+      "w": [
+        "Tolali va ventilyatsiya chiqindilari",
+        "Filtr va tozalash chiqindilari",
+        "Gaz va chang tutgich chiqindilari"
+      ],
+      "x": "«Kanop zavodi birlamchi ishlov berish jarayonida chang va tolali chiqindilar hosil qiladi.»"
+    },
+    {
+      "q": "Chora-tadbirlar bajarilgandan keyin nima o'tkaziladi?",
+      "c": "Takroriy o'lchash o'tkaziladi va natijalar solishtiriladi",
+      "w": [
+        "Namuna olish sharoitlari protokolga yoziladi va natija baholanadi",
+        "Sanitariya-himoya mintaqasi 500 m ga kengaytiriladi",
+        "Texnologik jarayon va chang ajralib chiqish joylari belgilanadi"
+      ],
+      "x": "«Choralar bajarilgandan keyin takroriy o'lchash o'tkaziladi va natijalar solishtiriladi.»"
+    },
+    {
+      "q": "Vrach zavod rahbariga havoni yaxshilash uchun qaysi chorani talab qiladi?",
+      "c": "Chang tozalash qurilmasini tiklash va ish tartibiga qo'yish",
+      "w": [
+        "Sanitariya-himoya mintaqasini 500 m ga kamaytirish",
+        "Ishchilarni tibbiy ko'rikdan o'tkazmaslik",
+        "Atmosfera havosidan namuna olishni to'xtatish"
+      ],
+      "x": "«chang tozalash qurilmasini tiklash va ish tartibiga qo'yish»"
+    }
+  ],
+  "079": [
+    {
+      "q": "Sanitariya-himoya mintaqasi nima?",
+      "c": "Ishlab chiqarish obyekti bilan aholi turar joylari orasidagi himoya hududi",
+      "w": [
+        "Obyekt tarkibiga kiruvchi aholi dam olish joyi",
+        "Atmosfera havosini tozalaydigan ko'kalamzor maydon",
+        "Obyekt va suv havzasi orasidagi qurilish taqiqlangan masofa"
+      ],
+      "x": "«Sanitariya-himoya mintaqasi, ya'ni SHM, ishlab chiqarish obyekti bilan aholi turar joylari orasidagi himoya hududi bo'lib»"
+    },
+    {
+      "q": "Sanitariya-himoya mintaqasida qaysi inshootlarni qurish taqiqlanadi?",
+      "c": "Aholi turar joylari, oziq-ovqat korxonalari va ichimlik suvi inshootlari",
+      "w": [
+        "Xavflilik sinfi past obyektlar, poliklinika va ilmiy-tadqiqot laboratoriyalari",
+        "Obyekt tarkibiga kiruvchi o'quv binolari va umumiy ovqatlanish shoxobchalari",
+        "Ishlab chiqarishga taalluqli savdo shoxobchalari va poliklinika"
+      ],
+      "x": "«Bu hududda aholi turar joylari, oziq-ovqat korxonalari, ichimlik suvi inshootlari, ijtimoiy soha obyektlari va boshqa ayrim inshootlarni qurish taqiqlanadi.»"
+    },
+    {
+      "q": "Mintaqada qaysi obyektni joylashtirish mumkin?",
+      "c": "Poliklinika va ilmiy-tadqiqot laboratoriyalari",
+      "w": [
+        "Maktabgacha ta'lim va sog'liqni saqlash muassasalari",
+        "Aholi dam olish joylari va sport inshootlari",
+        "Oziq-ovqat omborxonalari va ichimlik suvi inshootlari"
+      ],
+      "x": "«poliklinika va ilmiy-tadqiqot laboratoriyalari»"
+    },
+    {
+      "q": "1-sinf obyekt uchun sanitariya-himoya mintaqasi masofasi qancha?",
+      "c": "1000 m",
+      "w": [
+        "500 m",
+        "300 m",
+        "100 m"
+      ],
+      "x": "«1-sinf uchun 1000 m, 2-sinf uchun 500 m, 3-sinf uchun 300 m, 4-sinf uchun 100 m, 5-sinf uchun 50 m.»"
+    },
+    {
+      "q": "Xavflilik bo'yicha 1-sinfga kiruvchi obyektlar mintaqaning necha foizini ko'kalamzorlashtirishi kerak?",
+      "c": "40 foizini",
+      "w": [
+        "50 foizini",
+        "60 foizini",
+        "10 foizini"
+      ],
+      "x": "«Xavflilik bo'yicha 1-sinfga kiruvchi obyektlar mintaqaning 40 foizini, 2 va 3-sinflarga kiruvchi obyektlar 50 foizini, 4 va 5-sinflarga kiruvchi obyektlar 60 foizini ko'kalamzorlashtirishi va obodonlashtirishi kerak.»"
+    },
+    {
+      "q": "Masofani qisqartirish uchun 1 va 2-sinf obyektlarda laboratoriya-instrumental tahlillar qancha o'tkaziladi?",
+      "c": "Kamida ellik kun",
+      "w": [
+        "Kamida o'ttiz kun",
+        "Kamida bir oy",
+        "Kamida 10 kun"
+      ],
+      "x": "«laboratoriya-instrumental tahlillar 1 va 2-sinf obyektlar uchun kamida ellik kun, 3-5-sinflar uchun kamida o'ttiz kun o'tkazilganda»"
+    },
+    {
+      "q": "Mintaqani necha barobargacha kengaytirishga yo'l qo'yiladi?",
+      "c": "10 barobargacha",
+      "w": [
+        "2 barobargacha",
+        "5 barobargacha",
+        "50 barobargacha"
+      ],
+      "x": "«Mintaqani 10 barobargacha kengaytirishga quyidagi hollarda yo'l qo'yiladi»"
+    },
+    {
+      "q": "Mintaqani kengaytirish qaysi holda mumkin?",
+      "c": "Tumanli ob-havo sharoitida yoki tozalash usuli mavjud bo'lmaganda",
+      "w": [
+        "Xavflilik sinfi o'zgartirilganda yoki chiqindilarni kamaytiruvchi texnologiyalar qo'llanilganda",
+        "Atmosfera havosidagi moddalar ruxsat etilgan qiymatlardan oshmaganda",
+        "Laboratoriya-instrumental tahlillar kamida o'ttiz kun o'tkazilganda"
+      ],
+      "x": "«tumanli ob-havo sharoitida; tozalash usuli mavjud bo'lmaganda yoki samarasiz bo'lganda.»"
+    },
+    {
+      "q": "Elektr uzatish tarmoqlari yaqinida mintaqa nimani himoya qilish uchun belgilanadi?",
+      "c": "Aholini elektr maydonidan himoya qilish",
+      "w": [
+        "Aholini shovqin va tebranishdan himoya qilish",
+        "Aholini atmosfera havosi ifloslanishidan himoya qilish",
+        "Aholini tumanli ob-havo ta'siridan himoya qilish"
+      ],
+      "x": "«Yuqori kuchlanishli elektr uzatish tarmoqlari yaqinida aholini elektr maydonidan himoya qilish uchun tarmoq radiusi bo'ylab mintaqa bo'lishi kerak»"
+    },
+    {
+      "q": "Mintaqa masofasini aniqlashda qaysi omil hisobga olinadi?",
+      "c": "Hududda ustunlik qiluvchi shamol yo'nalishlari",
+      "w": [
+        "Obyektning xavflilik sinfiga mos ko'kalamzorlashtirish ulushi",
+        "Elektr uzatish tarmog'ining kuchlanishi va radiusi",
+        "Hayvonlarni saqlash joylari bilan turar joylar orasidagi masofa"
+      ],
+      "x": "«Masofa hududda ustunlik qiluvchi shamol yo'nalishlarini hisobga olgan holda belgilanadi.»"
+    }
+  ],
+  "080": [
+    {
+      "q": "Ogohlantiruvchi sanitariya nazoratining birinchi bosqichi qaysi?",
+      "c": "Yer ajratish bosqichi",
+      "w": [
+        "Loyiha ekspertizasi bosqichi",
+        "Qurilish jarayoni ustidan nazorat bosqichi",
+        "Foydalanishga qabul qilish bosqichi"
+      ],
+      "x": "«Yer ajratish ogohlantiruvchi sanitariya nazoratining birinchi bosqichi hisoblanadi.»"
+    },
+    {
+      "q": "Mehnat gigiyenasi vrachi yer ajratish komissiyasida nimani hal etadi?",
+      "c": "Obyektni ajratilgan yer maydoniga joylashtirish mumkinligini",
+      "w": [
+        "Loyihani sanitariya ekspertizasidan o'tkazish mumkinligini",
+        "Qurib bitkazilgan obyektni foydalanishga qabul qilish mumkinligini",
+        "Ajratilgan yerdagi chiqindilarni zararsizlantirish mumkinligini"
+      ],
+      "x": "«Mehnat gigiyenasi vrachi yer ajratish komissiyasi tarkibida ishlab chiqarish obyektini ajratilgan yer maydoniga sanitariya-gigiyena talablariga rioya qilgan holda joylashtirish mumkinligini hal etadi.»"
+    },
+    {
+      "q": "Vrach yer maydonini tanlash bosqichida qaysi masalani hal etadi?",
+      "c": "Sanitariya-himoya mintaqasining o'lchami va uning qulay joylashuvi",
+      "w": [
+        "Ishchilarning mehnat sharoitini o'lchash natijalari va ularning soni",
+        "Mavjud ochiq suv havzalarining o'lchami va ularning joylashuvi",
+        "Qurilish loyihasining ekspertizasi va uning muddati"
+      ],
+      "x": "«sanitariya-himoya mintaqasining o'lchami va uning qulay joylashuvi»"
+    },
+    {
+      "q": "Vrach texnologik jarayondan kutiladigan qaysi zararli omillarni oldindan baholaydi?",
+      "c": "Chang, gaz, shovqin va tebranish",
+      "w": [
+        "Atmosfera havosi, tuproq va suv havzalari ifloslanishi",
+        "Yer osti suvlari, shamol guli va yer relyefi",
+        "Suv manbasi, oqava suvlar hajmi va tarkibi"
+      ],
+      "x": "«chang, gaz, shovqin, tebranish va boshqalarni»"
+    },
+    {
+      "q": "Yer maydonini ajratish bo'yicha xulosa qaysi shaklda yoziladi?",
+      "c": "301-shakldagi xulosa",
+      "w": [
+        "302-shakldagi maxsus qayd daftari",
+        "283-sonli buyruqqa ilova shaklidagi daftar",
+        "Sog'liqni saqlash vazirligining 302-shakldagi xulosasi"
+      ],
+      "x": "«yer maydonini ajratish bo'yicha 301-shakldagi xulosa, Sog'liqni saqlash vazirligining 283-sonli buyrug'iga ilova.»"
+    },
+    {
+      "q": "Yer osti suvlarining joylashish balandligi haqidagi ma'lumot qaysi xizmatdan olinadi?",
+      "c": "Gidrogeologik xizmat",
+      "w": [
+        "Geodeziya xizmati",
+        "Hokimiyat bo'limlari",
+        "Tabiatni muhofaza qilish qo'mitasi"
+      ],
+      "x": "«yer osti suvlarining joylashish balandligi, gidrogeologik xizmat ma'lumoti»"
+    },
+    {
+      "q": "Mintaqa uchun joy yetarli bo'lmasa, vrach obyektni qanday baholaydi?",
+      "c": "Obyektni bu yerga joylashtirish mumkin emas deb baholaydi",
+      "w": [
+        "Obyektni sanitariya talablariga mos deb baholab, xulosa beradi",
+        "Obyektni mintaqa uchun yetarli joy bor deb baholaydi",
+        "Obyektni suv havzalariga zarar yetkazmaydi deb baholaydi"
+      ],
+      "x": "«Agar mintaqa uchun joy yetarli bo'lmasa, obyektni bu yerga joylashtirish mumkin emas deb baholanadi.»"
+    },
+    {
+      "q": "Suv ta'minoti va oqava suvlar masalasida qaysi vrach bilan hamkorlik qilinadi?",
+      "c": "Kommunal gigiyena vrachi",
+      "w": [
+        "Hokimiyat bo'limi mutaxassisi",
+        "Loyihalash tashkiloti vakili",
+        "Tabiatni muhofaza qilish qo'mitasi vakili"
+      ],
+      "x": "«Bu masalalar kommunal gigiyena vrachi bilan birga hal etiladi, chunki ular suv havzalarini muhofaza qilishga bog'liq.»"
+    },
+    {
+      "q": "Yer ajratish bosqichidagi xulosa qaysi bosqichlar uchun asos bo'ladi?",
+      "c": "Loyiha ekspertizasi, qurilish jarayoni ustidan nazorat va foydalanishga qabul qilish",
+      "w": [
+        "Yer ajratish, loyiha ekspertizasi va qurilish jarayoni ustidan nazorat",
+        "Qurilish jarayoni ustidan nazorat va qurib bitkazilgan obyektni qabul qilish",
+        "Faqat foydalanishga qabul qilish va loyiha ekspertizasi bosqichlari"
+      ],
+      "x": "«Yer ajratish bosqichidagi xulosa ogohlantiruvchi sanitariya nazoratining qolgan uchta bosqichi uchun asos bo'ladi: loyiha ekspertizasi, qurilish jarayoni ustidan nazorat va qurib bitkazilgan obyektni foydalanishga qabul qilish.»"
+    },
+    {
+      "q": "Vrach chiqindilar masalasida nimani tekshiradi?",
+      "c": "Loyihadagi chiqindilarni tozalash va zararsizlantirish yechimi yetarli ekanini",
+      "w": [
+        "Chiqindilar tozalanmasa, atmosfera havosi va tuproq ifloslanishini",
+        "Suv manbasidan olinadigan suvning sanitariya-gigiyenik tavsifini",
+        "Yer osti suvlarining joylashish balandligi va yer relyefini"
+      ],
+      "x": "«Shu sababli loyihada chiqindilarni tozalash va zararsizlantirish ko'zda tutilishi kerak, vrach esa bu yechimning yetarli ekanini tekshiradi.»"
+    }
+  ]
+}

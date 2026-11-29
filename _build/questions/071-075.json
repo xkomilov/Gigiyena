@@ -1,0 +1,512 @@
+{
+  "071": [
+    {
+      "q": "Oktava polosalarida va dBA da me'yorlash qaysi shovqinga xos?",
+      "c": "Doimiy shovqinga",
+      "w": [
+        "Impulsli shovqinga",
+        "Tebranuvchi shovqinga",
+        "Uzilib turuvchi shovqinga"
+      ],
+      "x": "«Ish joylarida tovush bosimi darajalarini oktava polosalarida va dBA da me'yorlash doimiy shovqinga xos.»"
+    },
+    {
+      "q": "Doimiy bo'lmagan shovqin uchun asosiy ko'rsatkich nima hisoblanadi?",
+      "c": "Ekvivalent tovush darajasi",
+      "w": [
+        "Oktava polosalaridagi daraja",
+        "A shkalali shovqin o'lchagich",
+        "Ruxsat etilgan oktava darajasi"
+      ],
+      "x": "«Doimiy bo'lmagan shovqin uchun esa asosiy ko'rsatkich ekvivalent, ya'ni vaqt bo'yicha o'rtacha, tovush darajasi hisoblanadi.»"
+    },
+    {
+      "q": "Qanday shovqin doimiy shovqin deb hisoblanadi?",
+      "c": "8 soatlik smenada 5 dBA dan ortiq o'zgarmaydigan shovqin",
+      "w": [
+        "Smena davomida 5 dBA dan ortiq o'zgaradigan shovqin",
+        "Tebranuvchi, uzilib turuvchi yoki impulsli shovqin",
+        "Tonli yoki impulsli xarakterdagi shovqin"
+      ],
+      "x": "«Doimiy shovqin, ya'ni 8 soatlik smenada o'lchaganda 5 dBA dan ortiq o'zgarmaydigan shovqin, uchun oktava polosalaridagi tovush bosimi darajalari va dBA dagi tovush darajasi ruxsat etilgan qiymatlar bilan to'g'ridan-to'g'ri solishtiriladi.»"
+    },
+    {
+      "q": "Impulsli va tonli shovqinning ekvivalent darajasi qancha orttiriladi?",
+      "c": "5 dBA ga orttiriladi",
+      "w": [
+        "6 dBA ga orttiriladi",
+        "12 dBA ga orttiriladi",
+        "24 dBA ga orttiriladi"
+      ],
+      "x": "«Impulsli va tonli shovqinning hisoblangan yoki o'lchangan ekvivalent darajasi 5 dBA ga orttiriladi, shundan keyingina uni ruxsat etilgan daraja bilan solishtirish mumkin.»"
+    },
+    {
+      "q": "Keng polosali shovqinda 1-4 soat ta'sirda ruxsat etilgan darajalarga qancha tuzatish qo'shiladi?",
+      "c": "6 dB qo'shiladi",
+      "w": [
+        "12 dB qo'shiladi",
+        "18 dB qo'shiladi",
+        "24 dB qo'shiladi"
+      ],
+      "x": "«ruxsat etilgan darajalarga tuzatish qo'shiladi: keng polosali shovqinda 4-8 soat ta'sirda tuzatish yo'q, 1-4 soatda +6, 15 daqiqa-1 soatda +12, 5-15 daqiqada +18 va 5 daqiqadan kam ta'sirda +24 dB.»"
+    },
+    {
+      "q": "Mehnat og'irligi va tig'izligi ortgani sari ruxsat etilgan daraja qanday o'zgaradi?",
+      "c": "Pasayadi, ayrim hollarda 50 dBA gacha",
+      "w": [
+        "Oshadi, ayrim hollarda 85 dBA gacha",
+        "Oshadi, ayrim hollarda 80 dBA gacha",
+        "O'zgarmaydi, ayrim hollarda 63 dBA gacha"
+      ],
+      "x": "«Shu sababli shovqinning differensiallashgan normalarida mehnatning og'irligi va tig'izligi ortgani sari ruxsat etilgan daraja pasayadi, ayrim hollarda 50 dBA gacha.»"
+    },
+    {
+      "q": "Korxonalarning doimiy ish joylarida shovqinning umumiy va ekvivalent darajasi qancha qiymatdan oshmasligi lozim?",
+      "c": "80 dBA dan oshmasligi lozim",
+      "w": [
+        "85 dBA dan oshmasligi lozim",
+        "50 dBA dan oshmasligi lozim",
+        "71 dB dan oshmasligi lozim"
+      ],
+      "x": "«Korxonalarning doimiy ish joylarida va ichki hududida shovqinning umumiy va ekvivalent darajasi 80 dBA dan oshmasligi lozim.»"
+    },
+    {
+      "q": "Shovqinni o'lchashda mikrofon qanday joylashtiriladi?",
+      "c": "1,5 metr balandlikda, mashinalardan 0,5-1 metr uzoqlikda",
+      "w": [
+        "0,5-1 metr balandlikda, mashinalardan 1,5 metr uzoqlikda",
+        "1,5 metr balandlikda, mashinalardan 5 metr uzoqlikda",
+        "0,5 metr balandlikda, mashinalardan 1-1,5 metr uzoqlikda"
+      ],
+      "x": "«Mikrofon 1,5 metr balandlikda, mashinalardan 0,5-1 metr uzoqlikda o'rnatiladi.»"
+    },
+    {
+      "q": "Shovqin spektr tarkibini aniqlash uchun qaysi asbob qo'llanadi?",
+      "c": "Uchinchi oktavali analizator",
+      "w": [
+        "Maxsus shovqin o'lchagich",
+        "A shkalali shovqin o'lchagich",
+        "Impulsli shovqin o'lchagich"
+      ],
+      "x": "«Spektr tarkibini aniqlash uchun uchinchi oktavali analizator qo'llanib, natijalar oktava darajalariga keltiriladi.»"
+    },
+    {
+      "q": "Biror oktava polosasida ruxsat etilgan darajadan oshish bo'lsa, shovqin qanday baholanadi?",
+      "c": "Shovqin ruxsat etilgan darajadan yuqori hisoblanadi",
+      "w": [
+        "Natija dBA dagi umumiy daraja bo'yicha baholanadi",
+        "Oktava spektri hisobga olinmaydi, dBA ga tayaniladi",
+        "Ruxsat etilgan daraja 5 dB ga pasaytiriladi"
+      ],
+      "x": "«Agar biror polosada oshish bo'lsa, shovqin ruxsat etilgan darajadan yuqori hisoblanadi, hatto dBA dagi umumiy daraja yetarli bo'lsa ham.»"
+    }
+  ],
+  "072": [
+    {
+      "q": "Shovqinni me'yorlashdan maqsad nima?",
+      "c": "Ishchilarning sog'lig'ini saqlash va shovqin kasalligining oldini olish",
+      "w": [
+        "Shovqin jadalligi va dBA ko'rsatkichini o'lchab borish",
+        "Infratovush va ultratovush uchun zararlilik sinflarini belgilash",
+        "Eshitish bo'sag'asini 25 dB ga pasaytirish"
+      ],
+      "x": "«Shovqinni me'yorlashdan maqsad ishchilarning sog'lig'ini saqlash, eshitishining pasayishi va shovqin kasalligining oldini olish, shuningdek mehnat unumdorligini ta'minlashdir.»"
+    },
+    {
+      "q": "Ruxsat etilgan daraja qanday qiymat sifatida belgilanadi?",
+      "c": "Shovqinning organizmda o'zgarish chaqirmaydigan eng yuqori qiymati",
+      "w": [
+        "Shovqinning eshitish bo'sag'asini 25 dB ga pasaytiradigan eng past qiymati",
+        "Shovqinning ish joyida o'lchangan o'rtacha ekvivalent qiymati",
+        "Shovqinning nutq diapazonida eshitiladigan eng past qiymati"
+      ],
+      "x": "«Ruxsat etilgan daraja shovqinning organizmda o'zgarish chaqirmaydigan eng yuqori qiymati sifatida belgilanadi.»"
+    },
+    {
+      "q": "Inson qulog'i qaysi chastota oralig'ida eng yaxshi eshitadi?",
+      "c": "500-4000 Gs oralig'ida",
+      "w": [
+        "63 dan 8000 Gs gacha oralig'ida",
+        "Uchinchi oktavali polosalar oralig'ida",
+        "Nutq diapazonidan past oralig'ida"
+      ],
+      "x": "«Inson qulog'i 500-4000 Gs oralig'ida, ya'ni nutq diapazonida, eng yaxshi eshitadi»"
+    },
+    {
+      "q": "Tonli shovqin qanday shovqin?",
+      "c": "Uchinchi oktavali polosalarda 10 dB dan ortiq farq qiluvchi shovqin",
+      "w": [
+        "Smena davomida 5 dBA dan ortiq o'zgaruvchi shovqin",
+        "Tebranuvchi, uzilib turuvchi va impulsli shovqin",
+        "Barcha chastotalarda bir xil darajali keng polosali shovqin"
+      ],
+      "x": "«tonli shovqin, ya'ni uchinchi oktavali polosalarda 10 dB dan ortiq farq qiluvchi, noqulayroq bo'lgani uchun uning ruxsat etilgan darajasi past belgilanadi.»"
+    },
+    {
+      "q": "Transport vositalari va qishloq xo'jaligi mashinalari kabinalari uchun ruxsat etilgan daraja qancha?",
+      "c": "85 dBA gacha",
+      "w": [
+        "80 dBA gacha",
+        "50 dBA gacha",
+        "71 dBA gacha"
+      ],
+      "x": "«transport vositalari va qishloq xo'jaligi mashinalari kabinalari uchun 85 dBA gacha belgilanadi.»"
+    },
+    {
+      "q": "Eshitishning pasayishi mezoni sifatida nima qabul qilingan?",
+      "c": "500-1000 va 2000 Gs chastotalarda eshitish bo'sag'asining o'rtacha 25 dB va undan ortiq pasayishi",
+      "w": [
+        "63 dan 8000 Gs gacha chastotalarda eshitish bo'sag'asining o'rtacha 5 dB pasayishi",
+        "500-4000 Gs chastotalarda eshitish bo'sag'asining o'rtacha 14 dB va undan ortiq oshishi",
+        "1000 va 2000 Gs chastotalarda eshitish bo'sag'asining o'rtacha 37 dB pasayishi"
+      ],
+      "x": "«Mezon sifatida 500-1000 va 2000 Gs chastotalarda eshitish bo'sag'asining o'rtacha 25 dB va undan ortiq pasayishi qabul qilingan.»"
+    },
+    {
+      "q": "90 dBA shovqinda 15 yilda eshitishi yo'qolgan kishilar ulushi qancha?",
+      "c": "14 foiz kishida",
+      "w": [
+        "37 foiz kishida",
+        "71 foiz kishida",
+        "80 foiz kishida"
+      ],
+      "x": "«80 dBA gacha yo'qolish bo'lmaydi, 90 dBA da 15 yilda 14 foiz, 100 dBA da 37 foiz, 110 dBA da 71 foiz kishida kuzatiladi.»"
+    },
+    {
+      "q": "Mehnat og'irligi va tig'izligi shovqin bilan birga ta'sir qilganda nima yuz beradi?",
+      "c": "Organizm uchun qo'shimcha yuklama bo'ladi",
+      "w": [
+        "Shovqinning ruxsat etilgan darajasi ortadi",
+        "Shovqinning ekvivalent darajasi 5 dBA ga orttiriladi",
+        "Ish joyining turi bo'yicha tuzatish qo'shiladi"
+      ],
+      "x": "«Mehnat og'irligi va tig'izligi shovqin bilan birga ta'sir qilganda organizm uchun qo'shimcha yuklama bo'ladi.»"
+    },
+    {
+      "q": "Shovqin o'lchash ish zonasining kamida nechta nuqtasida o'tkaziladi?",
+      "c": "Ish zonasining kamida uchta nuqtasida",
+      "w": [
+        "Ish zonasining kamida beshta nuqtasida",
+        "Ish zonasining bitta nuqtasida",
+        "Mashinadan 0,5-1 metr uzoqlikdagi bitta nuqtada"
+      ],
+      "x": "«O'lchash doimiy ish joylarida va xizmat ko'rsatish xonalarida ish zonasining kamida uchta nuqtasida o'tkaziladi»"
+    },
+    {
+      "q": "Ogohlantiruvchi sanitariya nazoratida gigiyenist nimani baholaydi?",
+      "c": "Yangi korxona va uskunalarning shovqin darajasini normalarga mosligini",
+      "w": [
+        "Ishchilarning shaxsiy himoya vositalaridan foydalanishini",
+        "Ishchilarning eshitish a'zosi kasalliklari ro'yxatini",
+        "Ovoz yutuvchi qoplamalar va izolyatsiya narxini"
+      ],
+      "x": "«Gigiyenist ogohlantiruvchi sanitariya nazoratida yangi korxona va uskunalarning shovqin darajasini normalarga mosligini baholaydi.»"
+    }
+  ],
+  "073": [
+    {
+      "q": "O'tkir yo'nalishli moddalar tushishi mumkin bo'lgan holatda qancha sinama olinadi?",
+      "c": "Sinama soni belgilanmaydi, chunki uzluksiz nazorat ta'minlanishi kerak",
+      "w": [
+        "Bitta nuqtada smena davomida kamida uchta ketma-ket sinama olinadi",
+        "Bitta sinama olish yetarli, chunki natija o'rtacha qiymat bilan solishtiriladi",
+        "Sinama oyda bir marta olinadi, chunki xavflilik sinfi ikkinchi hisoblanadi"
+      ],
+      "x": "«O'tkir yo'nalishli ta'sir mexanizmiga ega moddalar tushishi mumkin bo'lgan holatda sinama soni belgilanmaydi, chunki bunda uzluksiz nazorat ta'minlanishi kerak»"
+    },
+    {
+      "q": "Boshqa zararli moddalar uchun bitta nuqtada smena davomida nechta sinama olinadi?",
+      "c": "Kamida uchta ketma-ket sinama",
+      "w": [
+        "Smena davomiyligining kamida 75 foizida sinama",
+        "Kamida uchta smenada sinama",
+        "Yiliga bir marta ketma-ket sinama"
+      ],
+      "x": "«Smena davomida yoki texnologik jarayonning alohida bosqichlarida bitta nuqtada kamida uchta sinama ketma-ket olinishi kerak.»"
+    },
+    {
+      "q": "Qaysi aerozollar uchun bitta sinama olish yetarli deb hisoblanadi?",
+      "c": "Asosan fibrogen ta'sirli aerozollar",
+      "w": [
+        "Toksik ta'sirli aerozollar",
+        "O'tkir yo'nalishli aerozollar",
+        "Xavflilik sinfi birinchi aerozollar"
+      ],
+      "x": "«Faqat asosan fibrogen ta'sirli aerozollar uchun bitta sinama olish yetarli deb hisoblanadi.»"
+    },
+    {
+      "q": "Toksik moddalar uchun sinama olishning umumiy davomiyligi qancha?",
+      "c": "15 daqiqa",
+      "w": [
+        "10 daqiqa",
+        "30 daqiqa",
+        "75 daqiqa"
+      ],
+      "x": "«sinama olishning umumiy davomiyligi toksik moddalar uchun 15 daqiqa, asosan fibrogen moddalar uchun 30 daqiqa qilib belgilangan.»"
+    },
+    {
+      "q": "Birinchi xavflilik sinfidagi moddalar uchun sinama olish davriyligi qanday?",
+      "c": "Kamida 10 kunda bir marta",
+      "w": [
+        "Kamida oyda bir marta",
+        "Kamida chorakda bir marta",
+        "Kamida yiliga bir marta"
+      ],
+      "x": "«birinchi sinfda kamida 10 kunda bir marta, ikkinchi sinfda oyda bir marta, uchinchi va to'rtinchi sinflarda chorakda bir marta.»"
+    },
+    {
+      "q": "O'rtacha smena konsentratsiyasini aniqlashda kuzatuv qanday o'tkaziladi?",
+      "c": "Smena davomiyligining kamida 75 foizida va kamida uchta smenada",
+      "w": [
+        "Ish smenasining kamida 25 foizida va kamida uchta smenada",
+        "Kamida 75 foizida, lekin bitta smenada",
+        "Texnologik jarayonning alohida bosqichlarida va kamida uchta smenada"
+      ],
+      "x": "«O'rtacha smena konsentratsiyasini aniqlashda kuzatuv smena davomiyligining kamida 75 foizida va kamida uchta smenada o'tkaziladi.»"
+    },
+    {
+      "q": "Sinamani tahlil qilishda umumiy o'lchash xatoligi qancha foizdan oshmasligi lozim?",
+      "c": "25 foizdan oshmasligi lozim",
+      "w": [
+        "75 foizdan oshmasligi lozim",
+        "10 foizdan oshmasligi lozim",
+        "1 foizdan oshmasligi lozim"
+      ],
+      "x": "«Umumiy o'lchash xatoligi 25 foizdan oshmasligi lozim.»"
+    },
+    {
+      "q": "Bir yo'nalishli ta'sir qiluvchi bir necha modda bo'lsa, qanday talab qo'yiladi?",
+      "c": "Haqiqiy konsentratsiyalarning ruxsat etilgan darajalarga nisbati yig'indisi birdan oshmasligi kerak",
+      "w": [
+        "Haqiqiy konsentratsiyalar yig'indisi 10 mg/m3 dan oshmasligi kerak",
+        "Haqiqiy konsentratsiyalarning o'rtacha qiymati ruxsat etilgan darajadan oshmasligi kerak",
+        "Ruxsat etilgan konsentratsiyalar nisbati yig'indisi 1 mg/m3 dan oshmasligi kerak"
+      ],
+      "x": "«Bir yo'nalishli ta'sir qiluvchi bir necha moddalar bo'lsa, haqiqiy konsentratsiyalarning ruxsat etilgan darajalarga nisbati yig'indisi birdan oshmasligi kerak.»"
+    },
+    {
+      "q": "Havodagi aerozollar yig'indisi qancha qiymatdan oshmasligi talab etiladi?",
+      "c": "10 mg/m3 dan oshmasligi talab etiladi",
+      "w": [
+        "1 mg/m3 dan oshmasligi talab etiladi",
+        "15 mg/m3 dan oshmasligi talab etiladi",
+        "30 mg/m3 dan oshmasligi talab etiladi"
+      ],
+      "x": "«Havodagi aerozollar yig'indisi 10 mg/m3 dan oshmasligi talab etiladi.»"
+    },
+    {
+      "q": "Sinamalar qaysi joyda olinadi?",
+      "c": "Nafas zonasida, ya'ni ishchining nafas olish balandligida",
+      "w": [
+        "Xona chetida, ya'ni ishchining ish zonasidan uzoq joyda",
+        "Texnologik jarayon bosqichlarida, ya'ni ish smenasining oxirida",
+        "Rejada belgilangan joyda, ya'ni sinama nuqtalari ro'yxatida"
+      ],
+      "x": "«Sinamalar eng xarakterli ish joylarida olinadi va nafas zonasida, ya'ni ishchining nafas olish balandligida, xarakterli ishlab chiqarish sharoitida o'tkaziladi.»"
+    }
+  ],
+  "074": [
+    {
+      "q": "Qichishtiruvchi gazlarning o'lim tezligi nimalarga bog'liq?",
+      "c": "Gazning konsentratsiyasiga, ta'sir vaqtiga, bemorning holatiga va xonaning yopiqligiga",
+      "w": [
+        "Gazning suvda erishiga, ta'sir mexanizmiga va birinchi yordam tezligiga",
+        "Ishlab chiqarish uskunasiga, havo namligiga va qutqaruvchining himoya vositasiga",
+        "Gazning hidiga, ruxsat etilgan darajasiga va nafas yo'llari spazmiga"
+      ],
+      "x": "«Hech bir gaz mutlaqo hamma sharoitda bir daqiqada o'ldiradi deb aytib bo'lmaydi: o'lim tezligi gazning konsentratsiyasiga, ta'sir vaqtiga, bemorning holatiga va xonaning yopiqligiga bog'liq.»"
+    },
+    {
+      "q": "IDLH qaysi konsentratsiyani bildiradi?",
+      "c": "Hayot va sog'liq uchun darhol xavfli konsentratsiyani",
+      "w": [
+        "Odam uchun eng past o'ldiruvchi konsentratsiyani",
+        "Odam uchun yarim o'ldiruvchi konsentratsiyani",
+        "Ish joyi uchun ruxsat etilgan konsentratsiyani"
+      ],
+      "x": "«Xavflilikni baholash uchun hayot va sog'liq uchun darhol xavfli konsentratsiya, ya'ni NIOSH IDLH, ishlatiladi»"
+    },
+    {
+      "q": "Xlor uchun hayot uchun darhol xavfli daraja qancha?",
+      "c": "10 ppm",
+      "w": [
+        "30 ppm",
+        "60 ppm",
+        "100 ppm"
+      ],
+      "x": "«Hayot uchun darhol xavfli daraja 10 ppm, 30 ppm da yo'tal va qusish, 60 ppm da o'pka shikastlanishi kuzatiladi.»"
+    },
+    {
+      "q": "Vodorod sulfid qanday mexanizm orqali zaharlaydi?",
+      "c": "Hujayra nafasini ingibirlash orqali",
+      "w": [
+        "Nafas yo'llari spazmini chaqirish orqali",
+        "Alveolalarda suyuqlik to'plash orqali",
+        "Xlorid kislota hosil qilish orqali"
+      ],
+      "x": "«Vodorod sulfid hujayra nafasini ingibirlash orqali zaharlaydi.»"
+    },
+    {
+      "q": "Vodorod sulfidning 100-150 ppm konsentratsiyasida nima yuz beradi?",
+      "c": "Hid sezish yo'qoladi, odam gaz borligini sezmaydi",
+      "w": [
+        "Bitta nafasdan keyin zudlik bilan hushdan ketish yuz beradi",
+        "O'pka shishi va o'lim mumkin bo'ladi",
+        "Markaziy asab tizimi qo'zg'alishi va nafas to'xtashi kuzatiladi"
+      ],
+      "x": "«100-150 ppm da hid sezish yo'qoladi, bu xavfli, chunki odam gaz borligini sezmaydi.»"
+    },
+    {
+      "q": "Ammiak uchun odam uchun eng past o'ldiruvchi konsentratsiya qancha?",
+      "c": "5 daqiqada 5000 ppm",
+      "w": [
+        "5 daqiqada 3000 ppm",
+        "10 daqiqada 1000 ppm",
+        "1 daqiqada 500 ppm"
+      ],
+      "x": "«Odam uchun eng past o'ldiruvchi konsentratsiya 5 daqiqada 5000 ppm deb belgilangan, hayot uchun darhol xavfli daraja 300 ppm.»"
+    },
+    {
+      "q": "Xlorovodorod havo namligi bilan birikib nima hosil qiladi?",
+      "c": "Oq tuman, ya'ni xlorid kislota",
+      "w": [
+        "Pushti ko'pikli balg'am, ya'ni toksik o'pka shishi",
+        "Hidi yangi o'rilgan pichanga o'xshash gaz",
+        "Ko'karish va taxikardiya, ya'ni nafas qisishi"
+      ],
+      "x": "«Xlorovodorod havo namligi bilan birikib oq tuman, ya'ni xlorid kislota, hosil qiladi.»"
+    },
+    {
+      "q": "Fosgen zaharlanishida o'lim qachon yuz beradi?",
+      "c": "24-48 soatda, ayrim hollarda 2-3 sutkagacha yuz beradi",
+      "w": [
+        "Bir daqiqada, bir necha chuqur nafasdan keyin yuz beradi",
+        "5 daqiqada, ayrim hollarda bir necha nafasdan keyin yuz beradi",
+        "10 daqiqada, ayrim hollarda 12 soatdan keyin yuz beradi"
+      ],
+      "x": "«o'lim 24-48 soatda, ayrim hollarda bir necha soatdan 2-3 sutkagacha yuz beradi.»"
+    },
+    {
+      "q": "Qaysi gaz suvda yomon eruvchi bo'lgani uchun alveolalarni zararlaydi?",
+      "c": "Fosgen",
+      "w": [
+        "Xlorovodorod",
+        "Ammiak",
+        "Oltingugurt dioksidi"
+      ],
+      "x": "«suvda yaxshi eruvchi gazlar yuqori nafas yo'llarini, yomon eruvchi, ya'ni fosgen, alveolalarni zararlaydi.»"
+    },
+    {
+      "q": "Qutqaruvchi birinchi yordam ko'rsatishda nimaga rioya qilishi kerak?",
+      "c": "Himoya vositasisiz xavfli joyga kirmasligi kerak",
+      "w": [
+        "Zararlangan kiyimni yechmasdan, ko'z va terini yuvmasligi kerak",
+        "Xavfli joydagi ishchilarni niqobsiz evakuatsiya qilishi kerak",
+        "Ko'z va terini oqar suv bilan yuvmasligi kerak"
+      ],
+      "x": "«Qutqaruvchi o'zi himoya vositasisiz xavfli joyga kirmasligi kerak»"
+    }
+  ],
+  "075": [
+    {
+      "q": "O'tkir kasb kasalligi aniqlanganda shoshilinch xabarnoma qancha vaqt ichida yuborilishi shart?",
+      "c": "12 soat ichida",
+      "w": [
+        "Bir sutka ichida",
+        "Zaharlanish aniqlangan zahoti",
+        "Kasbiy tabiati tasdiqlangach"
+      ],
+      "x": "«kasallikni aniqlagan muassasa 12 soat ichida tuman sanitariya-epidemiologik osoyishtalik markaziga 058/u shaklidagi shoshilinch xabarnomani yuborishi shart.»"
+    },
+    {
+      "q": "Zaharlanishning kasbiy tabiati qanday tasdiqlanadi?",
+      "c": "Ish joyida o'tkazilgan maxsus tekshiruv va sanitariya-gigiyenik tavsifnoma asosida",
+      "w": [
+        "Vrachning dastlabki xulosasi va qondagi qo'rg'oshin darajasi asosida",
+        "Xabarnomani yuborish muddatiga rioya qilish asosida",
+        "Telefon orqali yuqori turuvchi markazga xabar berish asosida"
+      ],
+      "x": "«Zaharlanishning kasbiy tabiati faqat ish joyida o'tkazilgan maxsus tekshiruv va sanitariya-gigiyenik tavsifnoma asosida tasdiqlanadi.»"
+    },
+    {
+      "q": "Sababi aniqlanmagan holatda xabarnomada tashxis qanday ko'rsatilishi lozim?",
+      "c": "Shubhali, ya'ni gumon qilingan tashxis sifatida",
+      "w": [
+        "Yakuniy, ya'ni qat'iy kasbiy tashxis sifatida",
+        "Aniq, ya'ni tasdiqlangan kasbiy tashxis sifatida",
+        "Umumiy zaharlanish, ya'ni maishiy tashxis sifatida"
+      ],
+      "x": "«Tashxis ham shubhali, ham aniq bo'lishi mumkin, ya'ni gumon qilingan yoki aniqlangan.»"
+    },
+    {
+      "q": "Tashxis o'zgarsa yoki aniqlashtirilsa, markazga yangi xabar qancha vaqt ichida beriladi?",
+      "c": "24 soat ichida",
+      "w": [
+        "Xabarnoma yuborilgan kuni",
+        "Tashxis rad etilgan kuni",
+        "Zudlik bilan telefon orqali"
+      ],
+      "x": "«Xabarnoma yuborilgandan keyin tashxis o'zgarsa yoki aniqlashtirilsa, bu haqida markazga 24 soat ichida yangi xabar beriladi.»"
+    },
+    {
+      "q": "Qaysi hollarda xabarnomadan tashqari telefon yoki telegraf orqali darhol xabar beriladi?",
+      "c": "Ikki va undan ortiq kishi zaharlansa yoki zaharlanish o'limga olib kelsa",
+      "w": [
+        "Bir kishi zaharlansa va xabarnoma 12 soat ichida berilsa",
+        "Tashxis o'zgarsa yoki aniqlashtirilsa va markazga xabar kechiksa",
+        "Kasbiy tashxis tekshiruvdan keyin tasdiqlansa yoki rad etilsa"
+      ],
+      "x": "«ikki va undan ortiq kishi zaharlansa, zaharlanish o'limga olib kelsa, yoki kuydirgi, ot toshmasi, qoqshol, quturish kasbiy faoliyat bilan bog'liq bo'lsa.»"
+    },
+    {
+      "q": "Bir kishi zaharlangan bo'lsa, mehnat gigiyenasi vrachi sabablarni aniqlashni qancha vaqt ichida boshlashi kerak?",
+      "c": "24 soat ichida boshlashi kerak",
+      "w": [
+        "Tekshiruv natijalari tayyor bo'lgach",
+        "Xabarnoma yuborilgach",
+        "Tekshiruv boshlangach"
+      ],
+      "x": "«Xabarnoma olingach, mehnat gigiyenasi vrachi sabablarni aniqlashni 24 soat ichida boshlashi kerak, agar ikki yoki undan ko'p kishi zararlansa yoki o'lim yuz bersa, xabarnoma olingan zahoti.»"
+    },
+    {
+      "q": "Shoshilinch xabarnomada nimalar ko'rsatiladi?",
+      "c": "O'tkir kasb kasalligining dastlabki yoki yakuniy tashxisi, taxmin qilinadigan zararli omil va sabablar",
+      "w": [
+        "Ish joyi, ishlatiladigan qo'rg'oshin birikmalari, ventilyatsiya va himoya vositalari",
+        "Qondagi qo'rg'oshin darajasi, ish staji va ish joyidagi havo namunalari natijalari",
+        "Tekshiruv qaydnomasi, kechikish sabablari va ish joyi sharoiti eskizi"
+      ],
+      "x": "«Shoshilinch xabarnomada o'tkir kasb kasalligining dastlabki yoki yakuniy tashxisi, taxmin qilinadigan zararli ishlab chiqarish omili va kasallikni keltirib chiqargan sabablar ko'rsatiladi.»"
+    },
+    {
+      "q": "Qo'rg'oshin bilan zaharlanishda asosiy ko'rsatkich nima hisoblanadi?",
+      "c": "Qondagi qo'rg'oshin darajasi",
+      "w": [
+        "Ish joyidagi qo'rg'oshin birikmalari miqdori",
+        "Xabarnomani yuborish vaqti",
+        "Ish joyidagi ventilyatsiya holati"
+      ],
+      "x": "«Qo'rg'oshin bilan zaharlanishda qondagi qo'rg'oshin darajasi asosiy ko'rsatkich hisoblanadi»"
+    },
+    {
+      "q": "Xabarnoma bir sutkadan keyin yuborilishi qanday baholanadi?",
+      "c": "Qoida buzilishi, chunki 12 soat ichida yuborilishi shart edi",
+      "w": [
+        "Qoidaga mos, chunki xabar berish tashxisga shubha tug'ilishi bilan boshlanadi",
+        "Qoidaga mos, chunki tashxisning kasbiy tabiati aniqlanguncha kutiladi",
+        "Qisman mos, chunki zaharlanganlar soni noma'lum edi"
+      ],
+      "x": "«Shoshilinch xabarnomaning bir sutkadan keyin yuborilishi qoida buzilishidir, chunki u 12 soat ichida yuborilishi shart edi.»"
+    },
+    {
+      "q": "Xabarnomani kechiktirgan tibbiyot xodimiga nisbatan qanday chora ko'riladi?",
+      "c": "Muassasa rahbari tomonidan tashkiliy va intizomiy choralar ko'rilishi mumkin",
+      "w": [
+        "Korxona ma'muriyatiga ko'rsatma beriladi va ma'muriy chora ko'riladi",
+        "Zaharlanish kasbiy emas deb baholanadi va umumiy zaharlanish sifatida hisobga olinadi",
+        "Tekshiruv kechiktirilib, kechikish sabablari yozib qo'yiladi"
+      ],
+      "x": "«Xabarnomani kechiktirgan tibbiyot xodimiga nisbatan muassasa rahbari tomonidan tashkiliy va intizomiy choralar ko'rilishi mumkin.»"
+    }
+  ]
+}
