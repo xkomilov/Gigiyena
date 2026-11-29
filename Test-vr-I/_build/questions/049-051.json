@@ -1,0 +1,328 @@
+{
+ "049": [
+  {
+   "q": "Atrof muhit omillari ta'sirini baholashda salomatlikning qaysi to'rt guruh ko'rsatkichi qo'llanadi?",
+   "c": "Demografik, kasallanish, jismoniy rivojlanish va nogironlik",
+   "w": [
+    "Demografik, nospetsifik, surunkali va yuqumli ko'rsatkichlar",
+    "Kasallanish, o'lim, umr uzunligi va tug'ilish ko'rsatkichlari",
+    "Umumiy, yosh guruhlari, yuqumli va yuqumsiz ko'rsatkichlar"
+   ],
+   "x": "«salomatlikning to'rt guruh ko'rsatkichi qo'llanadi: demografik (tug'ilish, o'lik tug'ilish, o'lim, o'rtacha umr uzunligi), kasallanish, jismoniy rivojlanish va nogironlik»"
+  },
+  {
+   "q": "Atmosfera ifloslanishining ta'siri odatda qaysi jamoalarda o'rganiladi?",
+   "c": "Bolalar jamoalarida",
+   "w": [
+    "Kasbiy anamnezi bor kattalar jamoalarida",
+    "Yuqumli kasalliklar bilan og'riganlar jamoalarida",
+    "Homilador ayollar jamoalarida"
+   ],
+   "x": "«Atmosfera ifloslanishining ta'siri odatda bolalar jamoalarida o'rganiladi»"
+  },
+  {
+   "q": "Ekologik shartlangan kasalliklarga qaysilar misol bo'ladi?",
+   "c": "Kariyes, flyuoroz va boshqa mikroelementozlar",
+   "w": [
+    "Nafas, yurak-qon tomir va asab tizimlarining turli kasalliklari",
+    "Miksedema, kretinizm va revmatizm",
+    "Gripp, o'tkir respirator infeksiyalar va pnevmoniya"
+   ],
+   "x": "«Ekologik shartlangan kasalliklarda ekologik omillarning roli isbotlangan, masalan endemik kasalliklarda: kariyes, flyuoroz va boshqa mikroelementozlar»"
+  },
+  {
+   "q": "Suvda toksik moddalar PDK dan 100 marta yuqori bo'lsa, zaharlanish belgilari qachon paydo bo'lishi mumkin?",
+   "c": "Bir necha sutkadan keyin",
+   "w": [
+    "1-2 oydan keyin",
+    "0,5 oydan keyin",
+    "Bir necha yildan keyin"
+   ],
+   "x": "«100 marta yuqori bo'lsa bir necha sutkadan keyin paydo bo'lishi mumkin»"
+  },
+  {
+   "q": "Havoda PDK necha marta oshganda aholi orasida o'lim bilan tugaydigan zaharlanish ehtimoli bor?",
+   "c": "PDK 500 marta oshganda",
+   "w": [
+    "PDK 3-5 marta oshganda",
+    "PDK 10 marta oshganda",
+    "PDK 100 marta oshganda"
+   ],
+   "x": "«Havoda PDK 500 marta oshganda aholi orasida o'lim bilan tugaydigan zaharlanish ehtimoli bor»"
+  },
+  {
+   "q": "Surunkali maxsus ta'sirda qaysi kasalliklar tipik hisoblanadi?",
+   "c": "Itay-Itay, Minamata, Yusho, flyuoroz va asbestoz",
+   "w": [
+    "Revmatizm, astma, bronxit, pnevmoniya va gripp",
+    "Miksedema, kretinizm va boshqa endokrin kasalliklar",
+    "Yurak-qon tomir, asab va nafas tizimlari kasalliklari"
+   ],
+   "x": "«Itay-Itay, Minamata, Yusho, flyuoroz, berilliyoz va asbestoz kabi tipik kasalliklarga olib keladi»"
+  },
+  {
+   "q": "Teratogenlar qatoriga qaysi moddalar kiradi?",
+   "c": "Simob, PXB, dioksinlar, pestitsidlar va benzol",
+   "w": [
+    "Kanserogen, mutagen, gonadotrop va allergen moddalar",
+    "Embriotoksik, allergen va immunodepressiv moddalar",
+    "Fosfororganik birikmalar, anilin va kadmiy nitrati"
+   ],
+   "x": "«Teratogenlar qatoriga simob va uning birikmalari, PXB, dioksinlar, pestitsidlar va benzol kiradi»"
+  },
+  {
+   "q": "O'tkir nur kasalligi to'qimalarda qancha doza hosil bo'lganda rivojlanadi?",
+   "c": "1000 mZv dan ortiq doza",
+   "w": [
+    "10 mZv dan ortiq doza",
+    "100 mZv dan ortiq doza",
+    "1 mZv dan ortiq doza"
+   ],
+   "x": "«O'tkir nur kasalligi to'qimalarda 1000 mZv dan ortiq doza hosil bo'lganda rivojlanadi»"
+  },
+  {
+   "q": "Nur kataraktasi qancha yashirin davrdan keyin rivojlanadi?",
+   "c": "2-7 yillik yashirin davrdan keyin",
+   "w": [
+    "2-7 haftalik yashirin davrdan keyin",
+    "20-70 yillik yashirin davrdan keyin",
+    "2-7 kunlik yashirin davrdan keyin"
+   ],
+   "x": "«Nur kataraktasi bir martalik 0,5-2,0 Zv dozadan so'ng 2-7 yillik yashirin davrdan keyin rivojlanadi»"
+  },
+  {
+   "q": "Amaliy sog'lom deb hisoblanganlarning qancha qismida qoniqarsiz moslashuv aniqlangan?",
+   "c": "Qoniqarsiz moslashuv 25,8 foizida",
+   "w": [
+    "Qoniqarsiz moslashuv 37,9 foizida",
+    "Qoniqarsiz moslashuv 8,9 foizida",
+    "Qoniqarsiz moslashuv 3,5 foizida"
+   ],
+   "x": "«37,9 foizida moslashuv mexanizmlarining zo'riqishi, 25,8 foizida qoniqarsiz moslashuv, 8,9 foizida moslashuvning buzilishi aniqlangan»"
+  }
+ ],
+ "050": [
+  {
+   "q": "Gigiyenik normalashning yaxlit nazariyasi XX asrning 20-yillarida qaysi sohada yaratildi?",
+   "c": "Mehnat gigiyenasida",
+   "w": [
+    "Ogohlantiruvchi nazoratda",
+    "Tuproq normalashda",
+    "Suv normalashda"
+   ],
+   "x": "«Yaxlit nazariya XX asrning 20-yillarida mehnat gigiyenasida yaratildi»"
+  },
+  {
+   "q": "Suv, havo, tuproq va oziq-ovqatdagi kimyoviy moddalarni normalash uslubiyoti qaysi yillarda asoslandi?",
+   "c": "XX asrning 30-50-yillarida",
+   "w": [
+    "XX asrning 20-yillarida",
+    "XX asrning 60-80-yillarida",
+    "XX asrning 50-70-yillarida"
+   ],
+   "x": "«normalash uslubiyoti XX asrning 30-50-yillarida asoslandi»"
+  },
+  {
+   "q": "Reglamentlashning birinchi tamoyili nimadan iborat?",
+   "c": "Tibbiy ko'rsatkichlarning ustuvorligi",
+   "w": [
+    "Texnik-iqtisodiy ko'rsatkichlarning ustuvorligi",
+    "Ishlab chiqarish imkoniyatiga moslashtirish",
+    "Tozalash xarajatlarining ustuvorligi"
+   ],
+   "x": "«Birinchi tamoyil tibbiy ko'rsatkichlarning ustuvorligidir»"
+  },
+  {
+   "q": "Ta'sir aniqlanmaydigan ostona osti daraja qanday ataladi?",
+   "c": "NOAEL",
+   "w": [
+    "LOAEL",
+    "PDK",
+    "OBUV"
+   ],
+   "x": "«ta'sir aniqlanmaydigan ostona osti daraja, ya'ni NOAEL»"
+  },
+  {
+   "q": "Biologik javob nechta darajaga bo'linadi?",
+   "c": "Biologik javob besh darajaga bo'linadi",
+   "w": [
+    "Biologik javob uch darajaga bo'linadi",
+    "Biologik javob to'rt darajaga bo'linadi",
+    "Biologik javob olti darajaga bo'linadi"
+   ],
+   "x": "«Biologik javob besh darajaga bo'linadi»"
+  },
+  {
+   "q": "Aggravatsiya tamoyilida moddaning havoga o'tish xususiyatini aniqlash uchun tuproq qancha darajagacha qizdiriladi?",
+   "c": "Tuproq 60 darajagacha qizdiriladi",
+   "w": [
+    "Tuproq 20 darajagacha qizdiriladi",
+    "Tuproq 100 darajagacha qizdiriladi",
+    "Tuproq 6 darajagacha qizdiriladi"
+   ],
+   "x": "«moddaning havoga o'tish xususiyatini aniqlash uchun tuproq 60 darajagacha qizdiriladi»"
+  },
+  {
+   "q": "Eng past ostona konsentratsiyani beradigan belgi qanday ataladi?",
+   "c": "Limitlovchi belgi",
+   "w": [
+    "Organoleptik belgi",
+    "Umumsanitariya belgi",
+    "Toksikologik belgi"
+   ],
+   "x": "«Eng past ostona konsentratsiyani beradigan belgi limitlovchi deb ataladi»"
+  },
+  {
+   "q": "Tuproqdagi DDT uchun PDK qanchagacha pasaytirilgan?",
+   "c": "DDT uchun PDK 1 dan 0,1 mg/kg ga pasaytirilgan",
+   "w": [
+    "DDT uchun PDK 1,8 dan 0,2 mg/kg ga pasaytirilgan",
+    "DDT uchun PDK 0,1 dan 1 mg/kg ga oshirilgan",
+    "DDT uchun PDK 10 dan 5 mg/kg ga pasaytirilgan"
+   ],
+   "x": "«tuproqdagi DDT uchun PDK 1 dan 0,1 mg/kg ga»"
+  },
+  {
+   "q": "Suv havzalarida 500 dan ortiq PDK ning qancha qismi organoleptik belgi bo'yicha asoslangan?",
+   "c": "Taxminan 80 foizi",
+   "w": [
+    "Taxminan 10-15 foizi",
+    "Taxminan 5-10 foizi",
+    "Taxminan 50 foizi"
+   ],
+   "x": "«500 dan ortiq PDK ning taxminan 80 foizi organoleptik»"
+  },
+  {
+   "q": "Ish joylarida doimiy shovqinning ekvivalent tovush darajasi qanchadan oshmasligi kerak?",
+   "c": "80 dBA dan oshmasligi kerak",
+   "w": [
+    "110 dBA dan oshmasligi kerak",
+    "125 dBA dan oshmasligi kerak",
+    "40 dBA dan oshmasligi kerak"
+   ],
+   "x": "«Ish joylarida doimiy shovqinning ekvivalent tovush darajasi 80 dBA dan oshmasligi kerak»"
+  },
+  {
+   "q": "OBUV nimani bildiradi?",
+   "c": "Havo uchun orientirovchi xavfsiz ta'sir darajasini",
+   "w": [
+    "Havo uchun ruxsat etilgan miqdorni",
+    "Suv uchun chegaraviy konsentratsiyani",
+    "Tuproq uchun eng ko'p ruxsat etilgan darajani"
+   ],
+   "x": "«havo uchun OBUV, ya'ni orientirovchi xavfsiz ta'sir darajasi»"
+  }
+ ],
+ "051": [
+  {
+   "q": "Ogohlantiruvchi sanitariya nazorati ishi nechta bosqichdan iborat?",
+   "c": "Ish to'rt bosqichdan iborat",
+   "w": [
+    "Ish uch bosqichdan iborat",
+    "Ish besh bosqichdan iborat",
+    "Ish ikki bosqichdan iborat"
+   ],
+   "x": "«Ish to'rt bosqichdan iborat»"
+  },
+  {
+   "q": "Ogohlantiruvchi nazoratning birinchi bosqichida nima bajariladi?",
+   "c": "Yer uchastkasi tanlanadi",
+   "w": [
+    "Qurilish loyihasi sanitariya ekspertizasidan o'tadi",
+    "Qurilish davomida sanitariya talablarining bajarilishi nazorat qilinadi",
+    "Tugallangan obyekt komissiyalar tomonidan qabul qilinadi"
+   ],
+   "x": "«birinchisida yer uchastkasi tanlanadi»"
+  },
+  {
+   "q": "Vrach komissiyada qaysi masala bo'yicha xulosa beradi?",
+   "c": "Obyektni ajratilgan uchastkada joylashtirish mumkinligi haqida",
+   "w": [
+    "Obyektni qurish uchun buyurtmachini tanlash va tasdiqlash haqida",
+    "Ishlab chiqarish quvvatini oshirish va kengaytirish haqida",
+    "Loyihalash tashkilotini almashtirish va qayta tanlash haqida"
+   ],
+   "x": "«Vrach komissiyada obyektni ajratilgan uchastkada gigiyenik jihatdan joylashtirish mumkinligi haqida xulosa beradi»"
+  },
+  {
+   "q": "Turar joy qurilishi uchun tanlanadigan hududda nishablikning optimal qiymati qancha?",
+   "c": "1,5-10 foizdan oshmasligi kerak",
+   "w": [
+    "5-7 foizdan oshmasligi kerak",
+    "10-20 foizdan oshmasligi kerak",
+    "20-30 foizdan oshmasligi kerak"
+   ],
+   "x": "«nishablik bo'lsa optimal qiymati 1,5-10 foizdan oshmasligi kerak»"
+  },
+  {
+   "q": "Ruhiy, yuqumli va sil shifoxonalari 1000 va undan ortiq o'rinli bo'lsa turar joylardan qancha uzoqlikda bo'ladi?",
+   "c": "Kamida 500 m",
+   "w": [
+    "Kamida 100 m",
+    "Kamida 50 m",
+    "Kamida 30 m"
+   ],
+   "x": "«turar joylardan kamida 100 m, 1000 va undan ortiq o'rinli bo'lsa kamida 500 m uzoqlikda bo'ladi»"
+  },
+  {
+   "q": "Yuz o'rindan katta muassasalar turar hududda bo'lsa, davolash binolari qizil chiziqdan qancha uzoqda joylashadi?",
+   "c": "Kamida 30 m",
+   "w": [
+    "Kamida 100 m",
+    "Kamida 500 m",
+    "Kamida 10 m"
+   ],
+   "x": "«davolash binolari qizil chiziqdan kamida 30 m uzoqda joylashadi»"
+  },
+  {
+   "q": "Yer uchastkasi bo'yicha xulosa berish uchun ish vaqti normasi qancha?",
+   "c": "Ish vaqti normasi 12 soat",
+   "w": [
+    "Ish vaqti normasi 3 soat",
+    "Ish vaqti normasi 18 soat",
+    "Ish vaqti normasi 6 soat"
+   ],
+   "x": "«Sanitariya-epidemiologik xizmatda bu ish uchun ish vaqti normasi 12 soat»"
+  },
+  {
+   "q": "Tugallangan obyektni qabul qilishda ishtirok etish uchun qancha soat nazarda tutiladi?",
+   "c": "18 soat nazarda tutiladi",
+   "w": [
+    "12 soat nazarda tutiladi",
+    "3 soat nazarda tutiladi",
+    "6 soat nazarda tutiladi"
+   ],
+   "x": "«Tugallangan obyektni qabul qilishda ishtirok etish uchun esa 18 soat nazarda tutiladi»"
+  },
+  {
+   "q": "Radiologik obyektlar loyihasi ekspertizasida xulosa nechta ko'rinishda bo'ladi?",
+   "c": "Uch ko'rinishda",
+   "w": [
+    "Ikki ko'rinishda",
+    "To'rt ko'rinishda",
+    "Bir ko'rinishda"
+   ],
+   "x": "«Radiologik obyektlar loyihasi ekspertizasida xulosa uch ko'rinishda bo'ladi»"
+  },
+  {
+   "q": "Xulosani kim tasdiqlaydi?",
+   "c": "Bosh sanitariya vrachi tasdiqlaydi",
+   "w": [
+    "Soha vrachining o'zi tasdiqlaydi",
+    "Hokimiyat vakili tasdiqlaydi",
+    "Buyurtmachi tashkilot tasdiqlaydi"
+   ],
+   "x": "«Uni soha vrachi tuzadi, bosh sanitariya vrachi tasdiqlaydi»"
+  },
+  {
+   "q": "Sanitariya-gigiyenik ahamiyatga ega kamchilik topilsa, ishchi komissiya dalolatnomasi qanday rasmiylashtiriladi?",
+   "c": "Kamchilik dalolatnomaga ilova qilinadi va dalolatnoma imzolanmaydi",
+   "w": [
+    "Kamchilik e'tiborga olinmaydi va dalolatnoma imzolanadi",
+    "Kamchilik bartaraf etilguncha dalolatnoma tuzilmaydi",
+    "Kamchilik loyihaga ilova qilinadi va dalolatnoma imzolanadi"
+   ],
+   "x": "«Sanitariya-gigiyenik ahamiyatga ega kamchilik topilsa, u ishchi komissiya dalolatnomasiga ilova qilinadi va dalolatnoma imzolanmaydi»"
+  }
+ ]
+}

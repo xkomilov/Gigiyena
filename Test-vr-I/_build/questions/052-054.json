@@ -1,0 +1,338 @@
+{
+ "052": [
+  {
+   "q": "Kasbiy karlikda dastlab qaysi chastotali tovushlarni eshitish pasayadi?",
+   "c": "Yuqori chastotali tovushlarni",
+   "w": [
+    "O'rta chastotali tovushlarni",
+    "Past chastotali tovushlarni",
+    "Barcha chastotali tovushlarni"
+   ],
+   "x": "«Dastlab yuqori chastotali tovushlarni eshitish pasayadi, keyin o'rta va past chastotalar zararlanadi»"
+  },
+  {
+   "q": "Korti a'zosi nerv oxirlaridagi atrofik o'zgarish qanday ataladi?",
+   "c": "Koxleyar nevrit",
+   "w": [
+    "Akustik jarohat",
+    "Eshitish adaptatsiyasi",
+    "Eshitish charchashi"
+   ],
+   "x": "«Bu o'zgarish koxleyar nevrit deb ataladi»"
+  },
+  {
+   "q": "Eshitish adaptatsiyasida eshitish chegarasi qanchaga ko'tariladi?",
+   "c": "Eshitish chegarasi 10-15 dB ga ko'tariladi",
+   "w": [
+    "Eshitish chegarasi 15-20 dB ga ko'tariladi",
+    "Eshitish chegarasi 80 dB ga ko'tariladi",
+    "Eshitish chegarasi 5-9 dB ga ko'tariladi"
+   ],
+   "x": "«Eshitish adaptatsiyasida eshitish chegarasi 10-15 dB ga ko'tarilib, 1-3 daqiqada tiklanadi»"
+  },
+  {
+   "q": "Eshitish charchashida eshitish o'tkirligi qanchaga pasayadi?",
+   "c": "O'tkirlik 15-20 dB ga pasayadi",
+   "w": [
+    "O'tkirlik 10-15 dB ga pasayadi",
+    "O'tkirlik 80 dB ga pasayadi",
+    "O'tkirlik 125 dB ga pasayadi"
+   ],
+   "x": "«Eshitish charchashida esa o'tkirlik 15-20 dB ga pasayadi»"
+  },
+  {
+   "q": "Ish joyida tovush darajasi qanchadan yuqori bo'lganda IHV ishlatiladi?",
+   "c": "80 dBA dan yuqori bo'lganda",
+   "w": [
+    "110 dBA dan yuqori bo'lganda",
+    "125 dBA dan yuqori bo'lganda",
+    "135 dBA dan yuqori bo'lganda"
+   ],
+   "x": "«Ish joyida tovush darajasi 80 dBA dan yuqori bo'lganda IHV ishlatiladi»"
+  },
+  {
+   "q": "Qanday darajali ish o'rinlarida ishlash man etiladi?",
+   "c": "Har qanday oktava polosasida 135 dB va undan yuqori",
+   "w": [
+    "Har qanday oktava polosasida 110 dB va undan yuqori",
+    "Har qanday oktava polosasida 125 dB va undan yuqori",
+    "Har qanday oktava polosasida 80 dB va undan yuqori"
+   ],
+   "x": "«Har qanday oktava polosasida 135 dB va undan yuqori darajali ish o'rinlarida ishlash man etiladi»"
+  },
+  {
+   "q": "Eshituv a'zosini himoyalovchi vositalar tuzilishiga ko'ra qaysi uch turga bo'linadi?",
+   "c": "Naushniklar, tiqinlar va shlemlar",
+   "w": [
+    "Naushniklar, kostyumlar va kaskalar",
+    "Tiqinlar, ekranlar va qoplamalar",
+    "Shlemlar, kostyumlar va qoplamalar"
+   ],
+   "x": "«Tuzilishiga ko'ra ular uch turga bo'linadi: quloq suprasini qoplovchi naushniklar, tashqi eshituv yo'lini yopuvchi tiqinlar va boshning bir qismi bilan quloqni berkituvchi shlemlar»"
+  },
+  {
+   "q": "Qayta ishlatiladigan tiqinlar qanday o'lchamlarda tayyorlanishi lozim?",
+   "c": "5,6 dan 9 mm gacha bir necha o'lchamda",
+   "w": [
+    "1 dan 3 mm gacha bir necha o'lchamda",
+    "15 dan 30 mm gacha bir necha o'lchamda",
+    "56 dan 90 mm gacha bir necha o'lchamda"
+   ],
+   "x": "«5,6 dan 9 mm gacha bir necha o'lchamda tayyorlanishi lozim»"
+  },
+  {
+   "q": "IHV shovqinning quloqqa kirishini qanchaga kamaytiradi?",
+   "c": "10-50 dB ga kamaytiradi",
+   "w": [
+    "5-12 dB ga kamaytiradi",
+    "80-110 dB ga kamaytiradi",
+    "1-3 dB ga kamaytiradi"
+   ],
+   "x": "«Naushniklar, tiqinlar, antifonlar va shlemofonlar shovqinning quloqqa kirishini 10-50 dB ga kamaytiradi»"
+  },
+  {
+   "q": "Himoya samaradorligi, massasi va kuchiga ko'ra shovqinga qarshi vositalar qanday guruhlarga bo'linadi?",
+   "c": "A, B va V guruhlariga",
+   "w": [
+    "Naushnik, tiqin va shlem guruhlariga",
+    "Mustaqil, o'rnatilgan va bir martalik guruhlarga",
+    "Yengil, o'rtacha va og'ir guruhlarga"
+   ],
+   "x": "«shovqinga qarshi vositalar A, B va V guruhlariga bo'linadi»"
+  },
+  {
+   "q": "Uzoq vaqt shovqinda ishlovchilar IHV ga qancha vaqt davomida asta-sekin ko'nikadi?",
+   "c": "Bir-ikki oy davomida",
+   "w": [
+    "Bir-ikki kun davomida",
+    "Bir-ikki yil davomida",
+    "Bir-ikki hafta davomida"
+   ],
+   "x": "«Uzoq vaqt shovqinda ishlovchilar IHV ga bir-ikki oy davomida asta-sekin ko'nikadi»"
+  }
+ ],
+ "053": [
+  {
+   "q": "Shrift qancha suv qatlami orqali o'qilsa suv tiniq hisoblanadi?",
+   "c": "20 sm dan ortiq suv qatlami orqali",
+   "w": [
+    "5-20 sm suv qatlami orqali",
+    "5 sm dan kam suv qatlami orqali",
+    "50 sm dan ortiq suv qatlami orqali"
+   ],
+   "x": "«shrift 20 sm dan ortiq suv qatlami orqali o'qilsa suv tiniq, 5-20 sm bo'lsa loyqa, 5 sm dan kam bo'lsa iflos hisoblanadi»"
+  },
+  {
+   "q": "Dala sharoitida bir kishiga sutkasiga jami qancha suv ajratiladi?",
+   "c": "Sutkasiga jami 15 l",
+   "w": [
+    "Sutkasiga jami 4 l",
+    "Sutkasiga jami 6 l",
+    "Sutkasiga jami 150 l"
+   ],
+   "x": "«Bir kishiga sutkasiga jami 15 l suv ajratiladi»"
+  },
+  {
+   "q": "Ichimlik suvida umumiy mikroblar soni 1 sm3 da ko'pi bilan qancha bo'lishi kerak?",
+   "c": "Ko'pi bilan 100",
+   "w": [
+    "Ko'pi bilan 3",
+    "Ko'pi bilan 10",
+    "Ko'pi bilan 30"
+   ],
+   "x": "«umumiy mikroblar soni 1 sm3 da ko'pi bilan 100, koli-indeks ko'pi bilan 3 bo'lishi»"
+  },
+  {
+   "q": "Aluminiy sulfat koagulyant miqdori 1 l suvga qancha orasida tanlanadi?",
+   "c": "1 l suvga 30-200 mg orasida tanlanadi",
+   "w": [
+    "1 l suvga 30-200 g orasida tanlanadi",
+    "1 l suvga 3-20 mg orasida tanlanadi",
+    "1 l suvga 5-60 mg orasida tanlanadi"
+   ],
+   "x": "«1 l suvga uning miqdori 30-200 mg orasida tanlanadi»"
+  },
+  {
+   "q": "Spora hosil qiluvchi mikroblar bo'lganda suv qaynab chiqqandan keyin qancha qaynatiladi?",
+   "c": "Kamida 1 soat qaynatiladi",
+   "w": [
+    "10 daqiqa qaynatiladi",
+    "30 daqiqa qaynatiladi",
+    "3-5 daqiqa qaynatiladi"
+   ],
+   "x": "«spora hosil qiluvchi mikroblar bo'lganda qaynab chiqqandan keyin kamida 1 soat qaynatiladi»"
+  },
+  {
+   "q": "Xlorli ohakda amalda qancha faol xlor bo'ladi?",
+   "c": "Xlorli ohakda 20-25 foiz faol xlor bo'ladi",
+   "w": [
+    "Xlorli ohakda 2-5 foiz faol xlor bo'ladi",
+    "Xlorli ohakda 50-60 foiz faol xlor bo'ladi",
+    "Xlorli ohakda 80-90 foiz faol xlor bo'ladi"
+   ],
+   "x": "«Xlorli ohakda amalda 20-25 foiz faol xlor bo'ladi»"
+  },
+  {
+   "q": "Oddiy dozada xlorlashda kontaktdan keyin suvda qancha qoldiq xlor aniqlanishi kerak?",
+   "c": "0,3-0,5 mg/l qoldiq xlor",
+   "w": [
+    "3-5 mg/l qoldiq xlor",
+    "0,03-0,05 mg/l qoldiq xlor",
+    "10-20 mg/l qoldiq xlor"
+   ],
+   "x": "«kontaktdan keyin suvda 0,3-0,5 mg/l qoldiq xlor aniqlanishi kerak»"
+  },
+  {
+   "q": "Ortiqcha xlor bilan ishlov berishda suvga qancha xlor qo'shiladi?",
+   "c": "10-20 mg/l xlor",
+   "w": [
+    "0,3-0,5 mg/l xlor",
+    "1-2 mg/l xlor",
+    "100-200 mg/l xlor"
+   ],
+   "x": "«Suvga 10-20 mg/l xlor qo'shilsa, 15 daqiqada ishonchli bakteritsid ta'sir yuzaga keladi»"
+  },
+  {
+   "q": "Ortiqcha xlor bilan ishlovdan keyin qaysi mikroorganizmlar saqlanib qoladi?",
+   "c": "Sibir yarasi sporalari va gijja tuxumlari",
+   "w": [
+    "Bernet rikketsiyasi va ichburug' amyobasi",
+    "Sil tayoqchasi va viruslar",
+    "Ichburug' amyobasi va sil tayoqchasi"
+   ],
+   "x": "«biroq sibir yarasi sporalari va gijja tuxumlari saqlanib qoladi»"
+  },
+  {
+   "q": "Pantotsidning bitta tabletkasi qancha suvga mo'ljallangan?",
+   "c": "Pantotsidning bitta tabletkasi 700 ml suvga mo'ljallangan",
+   "w": [
+    "Pantotsidning bitta tabletkasi 70 ml suvga mo'ljallangan",
+    "Pantotsidning bitta tabletkasi 7 l suvga mo'ljallangan",
+    "Pantotsidning bitta tabletkasi 100 ml suvga mo'ljallangan"
+   ],
+   "x": "«Pantotsidning bitta tabletkasi 700 ml suvga mo'ljallangan»"
+  },
+  {
+   "q": "TUF-200 filtrida ko'mir qancha soat almashtirilmasdan ishlaydi?",
+   "c": "Ko'mir 15-20 soat almashtirilmasdan ishlaydi",
+   "w": [
+    "Ko'mir 4-6 soat almashtirilmasdan ishlaydi",
+    "Ko'mir 1-2 soat almashtirilmasdan ishlaydi",
+    "Ko'mir 150-200 soat almashtirilmasdan ishlaydi"
+   ],
+   "x": "«gazlamali qop 4-6 soat, ko'mir 15-20 soat almashtirilmasdan ishlaydi»"
+  }
+ ],
+ "054": [
+  {
+   "q": "Kabina tizimlari mikroiqlimning maqbul parametrlarini uzluksiz harakat boshlanganidan qancha vaqt ichida ta'minlashi kerak?",
+   "c": "30 daqiqa ichida",
+   "w": [
+    "3 daqiqa ichida",
+    "3 soat ichida",
+    "60 daqiqa ichida"
+   ],
+   "x": "«maqbul yoki ruxsat etilgan parametrlarini uzluksiz harakat boshlanganidan 30 daqiqa ichida ta'minlashi kerak»"
+  },
+  {
+   "q": "Sovuq faslda yengil avtomobilda maqbul harorat qancha?",
+   "c": "Sovuq faslda yengil avtomobilda 21-23 °C",
+   "w": [
+    "Sovuq faslda yengil avtomobilda 18-20 °C",
+    "Sovuq faslda yengil avtomobilda 24-26 °C",
+    "Sovuq faslda yengil avtomobilda 23-25 °C"
+   ],
+   "x": "«Maqbul harorat sovuq faslda yengil avtomobilda 21-23 °C, yuk avtomobili va avtobusda 18-20 °C»"
+  },
+  {
+   "q": "Issiq faslda kabina balandligi bo'yicha harorat farqi qanchadan oshmaydi?",
+   "c": "3 °C dan oshmaydi",
+   "w": [
+    "13 °C dan oshmaydi",
+    "0,3 °C dan oshmaydi",
+    "30 °C dan oshmaydi"
+   ],
+   "x": "«Issiq faslda kabina balandligi bo'yicha harorat farqi 3 °C dan oshmaydi»"
+  },
+  {
+   "q": "Is gazi gemoglobinga kislorodga nisbatan necha marta kuchli birikadi?",
+   "c": "300 marta kuchli birikadi",
+   "w": [
+    "30 marta kuchli birikadi",
+    "3 marta kuchli birikadi",
+    "3000 marta kuchli birikadi"
+   ],
+   "x": "«gemoglobinga kislorodga nisbatan 300 marta kuchli birikib, karboksigemoglobin hosil qiladi»"
+  },
+  {
+   "q": "Chiqindi (ishlangan) gazda is gazi miqdori qanchagacha yetadi?",
+   "c": "Is gazi miqdori 13 foizgacha yetadi",
+   "w": [
+    "Is gazi miqdori 3 foizgacha yetadi",
+    "Is gazi miqdori 30 foizgacha yetadi",
+    "Is gazi miqdori 1,3 foizgacha yetadi"
+   ],
+   "x": "«chiqindi (ishlangan) gazda uning miqdori 13 foizgacha yetadi»"
+  },
+  {
+   "q": "Yuk avtomobili kabinasida tovush darajasi qanchadan oshmasligi kerak?",
+   "c": "Yuk avtomobili kabinasida 70 dBA dan oshmasligi kerak",
+   "w": [
+    "Yuk avtomobili kabinasida 60 dBA dan oshmasligi kerak",
+    "Yuk avtomobili kabinasida 80 dBA dan oshmasligi kerak",
+    "Yuk avtomobili kabinasida 110 dBA dan oshmasligi kerak"
+   ],
+   "x": "«Yuk avtomobili kabinasida tovush darajasi 70 dBA dan, yengil avtomobil va avtobus kabinasida 60 dBA dan oshmasligi kerak»"
+  },
+  {
+   "q": "Birinchi tanaffus harakat boshlanganidan qancha vaqt o'tgach beriladi?",
+   "c": "2-3 soat o'tgach",
+   "w": [
+    "10 daqiqa o'tgach",
+    "8 soat o'tgach",
+    "45-60 daqiqa o'tgach"
+   ],
+   "x": "«Birinchi tanaffus harakat boshlanganidan 2-3 soat o'tgach»"
+  },
+  {
+   "q": "Dam olish va ovqatlanish tanaffusi qanchadan oshmaydi?",
+   "c": "45-60 daqiqadan oshmaydi",
+   "w": [
+    "2-3 soatdan oshmaydi",
+    "10 daqiqadan oshmaydi",
+    "4-5 soatdan oshmaydi"
+   ],
+   "x": "«Dam olish va ovqatlanish tanaffusi ishning to'rtinchi soatidan kechikmaydi va 45-60 daqiqadan oshmaydi»"
+  },
+  {
+   "q": "Haydovchilar ovqatlanishida oqsil, yog' va uglevodlar nisbati qanday bo'ladi?",
+   "c": "11:30:59 yoki 13:30:57",
+   "w": [
+    "30:11:59 yoki 30:13:57",
+    "59:30:11 yoki 57:30:13",
+    "11:59:30 yoki 13:57:30"
+   ],
+   "x": "«Oqsil, yog' va uglevodlar nisbati 11:30:59 yoki 13:30:57»"
+  },
+  {
+   "q": "Qo'rg'oshin va uning birikmalari uchun smena davomidagi o'rtacha REK qancha?",
+   "c": "Oqsil, yog' va uglevodlar nisbati 11:30:59 yoki 13:30:57",
+   "w": [
+    "Oqsil, yog' va uglevodlar nisbati 30:11:59 yoki 30:13:57",
+    "Oqsil, yog' va uglevodlar nisbati 59:30:11 yoki 57:30:13",
+    "Oqsil, yog' va uglevodlar nisbati 11:59:30 yoki 13:57:30"
+   ],
+   "x": "«Oqsil, yog' va uglevodlar nisbati 11:30:59 yoki 13:30:57»"
+  },
+  {
+   "q": "Avtobus va trolleybus parklari uchun sanitariya-muhofaza zonasi qancha?",
+   "c": "Sanitariya-muhofaza zonasi 300 m",
+   "w": [
+    "Sanitariya-muhofaza zonasi 100 m",
+    "Sanitariya-muhofaza zonasi 50 m",
+    "Sanitariya-muhofaza zonasi 500 m"
+   ],
+   "x": "«Sanitariya-muhofaza zonasi avtobus va trolleybus parklari (ta'mirlash bo'limi bilan) hamda yuk avtomobillariga xizmat ko'rsatuvchi obyektlar uchun 300 m»"
+  }
+ ]
+}
