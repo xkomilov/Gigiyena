@@ -1,0 +1,308 @@
+{
+ "124": [
+  {
+   "q": "Zaharli qo'ziqorinlardan zaharlanishdan yagona himoya nima?",
+   "c": "Ularni ovqatda ishlatmaslik",
+   "w": [
+    "Qaynatish va quritish",
+    "Muzlatish va tuzlash",
+    "Marinadlash va ivitish"
+   ],
+   "x": "«yagona himoya — ularni ovqatda ishlatmaslik»"
+  },
+  {
+   "q": "Rangpar poganka qanday ta'sirga ega?",
+   "c": "Gepatotrop va neyrotrop",
+   "w": [
+    "Psixotrop va gastrointestinal",
+    "Gastrointestinal va tubulyar",
+    "Psixotrop va nekrotik"
+   ],
+   "x": "«Rangpar poganka gepatotrop va neyrotrop ta'sirli»"
+  },
+  {
+   "q": "Rangpar pogankaning asosiy zaharli birikmalari qaysilar?",
+   "c": "Amanitinlar va ladoidinlar",
+   "w": [
+    "Muskarin va mussimol",
+    "Koprin va asetaldegid",
+    "Ibotenat kislota"
+   ],
+   "x": "«amanitinlar (siklik oktapeptidlar) va ladoidinlar»"
+  },
+  {
+   "q": "Rangpar pogankadan zaharlanishda inkubatsion davr o'rtacha qancha?",
+   "c": "O'rtacha 6–15 soat",
+   "w": [
+    "O'rtacha 1–4 soat",
+    "O'rtacha 3–14 kun",
+    "O'rtacha 6–10 soat"
+   ],
+   "x": "«Inkubatsion davr o'rtacha 6–15 soat»"
+  },
+  {
+   "q": "Muxomorlarning toksik moddalari qaysilar?",
+   "c": "Muskarin, ibotenat kislota va mussimol",
+   "w": [
+    "Amanitinlar, ladoidinlar va siklik oktapeptidlar",
+    "Girometrin, orellanin, koprin va asetaldegid",
+    "Koprin, asetaldegid va siklik oktapeptidlar"
+   ],
+   "x": "«toksik moddalari muskarin, ibotenat kislota va mussimol»"
+  },
+  {
+   "q": "Strochok va smorchoklarda qaysi gepatotrop modda bor?",
+   "c": "Girometrin",
+   "w": [
+    "Orellanin",
+    "Amanitin",
+    "Koprin"
+   ],
+   "x": "«Strochok va smorchoklarda gepatotrop girometrin bor»"
+  },
+  {
+   "q": "Pautinnik qaysi modda bilan zaharlaydi?",
+   "c": "Orellanin",
+   "w": [
+    "Girometrin",
+    "Muskarin",
+    "Mussimol"
+   ],
+   "x": "«Pautinnik orellanin bilan zaharlanish»"
+  },
+  {
+   "q": "Kulrang kalham ach qaysi holatda zaharlanish beradi?",
+   "c": "Alkogol bilan birga keyingi 72 soat davomida",
+   "w": [
+    "Qaynatilmasdan iste'mol qilinganda",
+    "Germetik idishda saqlanganda",
+    "Quritilgandan keyin iste'mol qilinganda"
+   ],
+   "x": "«kulrang kalham ach (Coprinus atramentarius) faqat alkogol bilan birga (keyingi 72 soat davomida) zaharlanish beradi»"
+  },
+  {
+   "q": "Yovvoyi zaharli o'simliklar mevalaridan zaharlanishda inkubatsion davr qancha?",
+   "c": "Inkubatsion davr 30 daqiqa–1 soat",
+   "w": [
+    "Inkubatsion davr 3–14 kun yashirin",
+    "Inkubatsion davr 6–15 soat atrofida",
+    "Inkubatsion davr 1–4 soat atrofida"
+   ],
+   "x": "«inkubatsion davrning juda qisqaligi (30 daqiqadan 1 soatgacha)»"
+  },
+  {
+   "q": "Ko'kmarak (geliotrop) urug'laridan zaharlanishda qanday belgilar paydo bo'ladi?",
+   "c": "Jigar kattalashadi va sariqlik paydo bo'ladi",
+   "w": [
+    "Buyrak yetishmovchiligi va tubulyar nekroz rivojlanadi",
+    "Markaziy tormozlanish va gallyutsinatsiyalar paydo bo'ladi",
+    "Ko'ngil aynishi, jiqqa ter va mioz paydo bo'ladi"
+   ],
+   "x": "«jigar kattalashadi, sariqlik paydo bo'ladi»"
+  }
+ ],
+ "125": [
+  {
+   "q": "Ovqat tayyorlash xizmati va patologoanatomik binolar orasidagi masofa kamida qancha?",
+   "c": "Kamida 30 m",
+   "w": [
+    "Kamida 15 m",
+    "Kamida 20 m",
+    "Kamida 25 m"
+   ],
+   "x": "«ovqat tayyorlash xizmati va patologoanatomik binolar orasidagi masofa kamida 30 m»"
+  },
+  {
+   "q": "Transformator podstansiyasi va palatalar orasidagi masofa kamida qancha?",
+   "c": "Kamida 25 m",
+   "w": [
+    "Kamida 30 m",
+    "Kamida 20 m",
+    "Kamida 15 m"
+   ],
+   "x": "«transformator podstansiyasi va palatalar orasida kamida 25 m»"
+  },
+  {
+   "q": "Shifoxona binolari, tug'ruqxona va statsionarli dispanserlar bir-biridan qancha masofada joylashtiriladi?",
+   "c": "Bir-biridan 20 m",
+   "w": [
+    "Bir-biridan 15 m",
+    "Bir-biridan 30 m",
+    "Bir-biridan 25 m"
+   ],
+   "x": "«tug'ruqxona va statsionarli dispanserlar bir-biridan 20 m»"
+  },
+  {
+   "q": "Yuqumli kasalliklar bo'limi uchun ovqat tarqatish ekspeditsiya xonasi maydoni kamida qancha bo'lishi kerak?",
+   "c": "Maydoni kamida 6 m²",
+   "w": [
+    "Maydoni kamida 10 m²",
+    "Maydoni kamida 12 m²",
+    "Maydoni kamida 4 m²"
+   ],
+   "x": "«maydoni kamida 6 m² bo'lgan ovqat tarqatish ekspeditsiya xonasi»"
+  },
+  {
+   "q": "Qozon va idish yuvish joylarida suv isitish uchun nima o'rnatilishi kerak?",
+   "c": "Zaxira titanlar",
+   "w": [
+    "Elektr suv isitish qurilmalari",
+    "Yog'-moyni ushlovchi qurilma",
+    "Suv uzilishi voronkasi"
+   ],
+   "x": "«suv isitish uchun zaxira titanlar o'rnatilishi kerak»"
+  },
+  {
+   "q": "Yuvish vannalari oqova suv tarmog'iga qancha suv uzilishi bilan ulanadi?",
+   "c": "Kamida 20 mm suv uzilishi",
+   "w": [
+    "Kamida 6 mm suv uzilishi",
+    "Kamida 50 mm suv uzilishi",
+    "Kamida 25 mm suv uzilishi"
+   ],
+   "x": "«kamida 20 mm suv uzilishi bilan oqova suv tarmog'iga ulanadi»"
+  },
+  {
+   "q": "Qanday o'rinli shifoxonada oshxonadan chiqadigan oqova suv uchun yog'-moyni ushlovchi qurilma o'rnatiladi?",
+   "c": "1000 va undan ortiq o'rinli shifoxonada",
+   "w": [
+    "500 va undan ortiq o'rinli shifoxonada",
+    "15 o'ringacha bo'lgan shifoxonada",
+    "600 va undan ortiq o'rinli shifoxonada"
+   ],
+   "x": "«1000 va undan ortiq o'rinli shifoxona oshxona binosidan chiqadigan oqova suvlarni tozalash uchun binodan tashqarida yog'-moyni ushlovchi qurilma o'rnatiladi»"
+  },
+  {
+   "q": "Pol sathidan qancha balandlikda sirlangan plitka qoplanadi?",
+   "c": "1,6 m balandlikda",
+   "w": [
+    "0,5 m balandlikda",
+    "2 m balandlikda",
+    "1 m balandlikda"
+   ],
+   "x": "«pol sathidan 1,6 m balandlikda sirlangan plitka»"
+  },
+  {
+   "q": "Yerto'la qavatlarida nimalarni joylashtirishga yo'l qo'yilmaydi?",
+   "c": "Palata bo'limlari, tug'ruq bo'limlari va operatsiya xonalari",
+   "w": [
+    "Xo'jalik jihozlari omborxonalari va ventilyatsiya kameralari",
+    "Tibbiy kislorod saqlovchi xona va issiqlik punktlari",
+    "Xodimlar uchun sanitariya-maishiy xonalar"
+   ],
+   "x": "«Binolarning yerto'la va yarim yerto'la qavatlarida palata bo'limlari, tug'ruq bo'limlari, operatsiya xonalari»"
+  },
+  {
+   "q": "Tibbiy xodimlar oshxona yoki bufetida o'rindiqlar soni qancha bo'lishi kerak?",
+   "c": "Har 100 xodimga 10–12 o'rin",
+   "w": [
+    "Har 100 xodimga 20 o'rin",
+    "Har 100 xodimga 6 o'rin",
+    "Har 100 xodimga 4 o'rin"
+   ],
+   "x": "«o'rindiqlar soni har 100 xodimga 10–12 o'rin»"
+  }
+ ],
+ "126": [
+  {
+   "q": "Zararli ishlab chiqarish omili nima?",
+   "c": "Ta'siri ishchining kasb kasalligiga chalinishiga olib kelishi mumkin bo'lgan omil",
+   "w": [
+    "Ta'siri ishchining jarohat olishiga sabab bo'lishi mumkin bo'lgan omil",
+    "Ish o'rnida doimo yoki vaqtincha bo'lish joyi",
+    "Ishchining ish layoqati va sog'lig'iga ta'sir ko'rsatuvchi omillar yig'indisi"
+   ],
+   "x": "«Zararli ishlab chiqarish omili — ta'siri ishchining kasb kasalligiga chalinishiga olib kelishi mumkin bo'lgan omil»"
+  },
+  {
+   "q": "Xavfli ishlab chiqarish omili nima?",
+   "c": "Ta'siri ishchining jarohat olishiga sabab bo'lishi mumkin bo'lgan omil",
+   "w": [
+    "Ta'siri ishchining kasb kasalligiga chalinishiga olib kelishi mumkin bo'lgan omil",
+    "Ishlab chiqarish muhiti va mehnat jarayoni omillari yig'indisi",
+    "Organizmning fiziologik va psixologik funksiyalari imkoniyatlari bilan belgilanadigan holat"
+   ],
+   "x": "«Xavfli ishlab chiqarish omili — ta'siri ishchining jarohat olishiga sabab bo'lishi mumkin bo'lgan omil»"
+  },
+  {
+   "q": "REK va RED haftasiga necha soatdan oshmagan ishlaganda belgilanadi?",
+   "c": "Haftasiga 40 soatdan",
+   "w": [
+    "Haftasiga 36 soatdan",
+    "Haftasiga 48 soatdan",
+    "Haftasiga 15 soatdan"
+   ],
+   "x": "«haftasiga 40 soatdan oshmagan holda ishlaganda»"
+  },
+  {
+   "q": "1-sinf mehnat sharoitlari qanday nomlanadi?",
+   "c": "Maqbul",
+   "w": [
+    "Ruxsat etilgan",
+    "Zararli",
+    "O'ta xavfli"
+   ],
+   "x": "«1-sinf (maqbul) — ishchilar sog'lig'i saqlanishini ta'minlash bilan birga ish qobiliyatining yuqori darajasini»"
+  },
+  {
+   "q": "2-sinf mehnat sharoitlari qanday nomlanadi?",
+   "c": "Ruxsat etilgan",
+   "w": [
+    "Maqbul",
+    "Zararli",
+    "O'ta xavfli"
+   ],
+   "x": "«2-sinf (ruxsat etilgan) — omillar darajasi ish o'rni uchun belgilangan normativlardan oshmaydi»"
+  },
+  {
+   "q": "4-sinf mehnat sharoitlari nima bilan tavsiflanadi?",
+   "c": "Smena davomida o'limga sabab bo'lishi mumkin bo'lgan omillar",
+   "w": [
+    "Gigiyenik normativlardan oshadigan zararli omillar",
+    "Funksional o'zgarishlar omil bilan aloqa uzilgach tiklanishi",
+    "Omillar darajasi ish o'rni normativlaridan oshmasligi"
+   ],
+   "x": "«4-sinf — smena davomida o'limga sabab bo'lishi mumkin bo'lgan omillar bilan tavsiflanadigan o'ta xavfli mehnat sharoitlari»"
+  },
+  {
+   "q": "3.4 darajada qanday holat kuzatiladi?",
+   "c": "Kasbiy kasalliklarning og'ir shakllari",
+   "w": [
+    "Funksional o'zgarishlarning aloqa uzilgach tiklanishi",
+    "Kasb kasalliklarining dastlabki belgilari",
+    "Kasb kasalliklarining yengil va o'rtacha rivojlanishi"
+   ],
+   "x": "«3.4 — kasbiy kasalliklarning og'ir shakllari»"
+  },
+  {
+   "q": "Bir necha moddaning haqiqiy miqdorlarining REK ga nisbatlari yig'indisi qancha bo'lishi kerak?",
+   "c": "1 dan oshmasligi kerak",
+   "w": [
+    "2 dan oshmasligi kerak",
+    "5 dan oshmasligi kerak",
+    "10 dan oshmasligi kerak"
+   ],
+   "x": "«nisbatlari yig'indisi 1 dan oshmasligi kerak»"
+  },
+  {
+   "q": "Impuls va tonal shovqinning ekvivalent darajasi necha dBA ga oshiriladi?",
+   "c": "5 dBA ga oshiriladi",
+   "w": [
+    "1 dBA ga oshiriladi",
+    "10 dBA ga oshiriladi",
+    "15 dBA ga oshiriladi"
+   ],
+   "x": "«ekvivalent darajasi 5 dBA ga oshiriladi»"
+  },
+  {
+   "q": "Ish zonasi nima?",
+   "c": "Pol yoki maydondan 2 m balandlikkacha bo'lgan fazo",
+   "w": [
+    "Pol yoki maydondan 5 m balandlikkacha bo'lgan fazo",
+    "Ishchi vaqtining yarmidan ko'pini o'tkazadigan joy",
+    "Pol yoki maydondan 1 m balandlikkacha bo'lgan fazo"
+   ],
+   "x": "«ish zonasi — pol yoki maydondan 2 m balandlikkacha bo'lgan, ishchining doimiy yoki vaqtincha bo'lish joylari joylashgan fazo»"
+  }
+ ]
+}
