@@ -1,0 +1,328 @@
+{
+ "058": [
+  {
+   "q": "Yog'ning har grammi qancha energiya beradi?",
+   "c": "Yog'ning har grammi 9 kkal beradi",
+   "w": [
+    "Yog'ning har grammi 4 kkal beradi",
+    "Yog'ning har grammi 1,5 kkal beradi",
+    "Yog'ning har grammi 20 kkal beradi"
+   ],
+   "x": "«oqsil va uglevod (har gramm 4 kkal) hamda yog' (9 kkal)»"
+  },
+  {
+   "q": "Bolalarda asosiy almashinuv kattalarnikidan qanchaga farq qiladi?",
+   "c": "Kattalarnikidan 1,5-2 marta yuqori",
+   "w": [
+    "Kattalarnikidan 1,5-2 marta past",
+    "Kattalarnikidan 10-20 marta yuqori",
+    "Kattalarnikiga teng"
+   ],
+   "x": "«bolalarda asosiy almashinuv kattalarnikidan 1,5-2 marta yuqori bo'ladi»"
+  },
+  {
+   "q": "Oqsilning ishonchli minimal miqdori sutkada 1 kg tana massasiga qancha?",
+   "c": "1 kg tana massasiga 0,6 g to'laqonli protein",
+   "w": [
+    "1 kg tana massasiga 0,8-1,2 g to'laqonli protein",
+    "1 kg tana massasiga 6 g to'laqonli protein",
+    "1 kg tana massasiga 60 g to'laqonli protein"
+   ],
+   "x": "«Oqsilning ishonchli minimal miqdori sutkada 1 kg tana massasiga 0,6 g to'laqonli protein»"
+  },
+  {
+   "q": "14-17 yoshli o'g'il bolalar uchun sutkalik oqsil qancha?",
+   "c": "O'g'il bolalar uchun sutkalik oqsil 98 g",
+   "w": [
+    "O'g'il bolalar uchun sutkalik oqsil 90 g",
+    "O'g'il bolalar uchun sutkalik oqsil 59 g",
+    "O'g'il bolalar uchun sutkalik oqsil 54 g"
+   ],
+   "x": "«14-17 yoshli o'g'il bolalar uchun sutkalik oqsil 98 g (shundan 59 g hayvon oqsili), qizlar uchun 90 g (54 g)»"
+  },
+  {
+   "q": "Tanadagi kalsiyning qancha qismi suyakda to'plangan?",
+   "c": "99 foizi suyakda to'plangan",
+   "w": [
+    "9 foizi suyakda to'plangan",
+    "50 foizi suyakda to'plangan",
+    "1,2 foizi suyakda to'plangan"
+   ],
+   "x": "«tanadagi taxminan 1,2 kg kalsiyning 99 foizi suyakda to'plangan»"
+  },
+  {
+   "q": "14-17 yoshda sutkalik kalsiy ehtiyoji qancha?",
+   "c": "14-17 yoshda sutkalik kalsiy ehtiyoji 1300 mg",
+   "w": [
+    "14-17 yoshda sutkalik kalsiy ehtiyoji 1100 mg",
+    "14-17 yoshda sutkalik kalsiy ehtiyoji 1200 mg",
+    "14-17 yoshda sutkalik kalsiy ehtiyoji 800 mg"
+   ],
+   "x": "«sutkalik kalsiy ehtiyoji 7-10 yoshda 1100 mg, 11-13 yoshda 1200 mg, 14-17 yoshda 1300 mg ga teng»"
+  },
+  {
+   "q": "Aralash ratsiondagi temirning qancha qismi o'zlashadi?",
+   "c": "Aralash ratsiondagi temirning 10-15 foizi o'zlashadi",
+   "w": [
+    "Aralash ratsiondagi temirning 40-50 foizi o'zlashadi",
+    "Aralash ratsiondagi temirning 99 foizi o'zlashadi",
+    "Aralash ratsiondagi temirning 80 foizi o'zlashadi"
+   ],
+   "x": "«Aralash ratsiondagi temirning 10-15 foizi, tanqislikda esa 40-50 foizi o'zlashadi»"
+  },
+  {
+   "q": "Bolalarda yod tanqisligi nimaga olib keladi?",
+   "c": "Endemik buqoq va rivojlanishdan orqada qolish",
+   "w": [
+    "Kamqonlik va gemoglobin kamayishi sababli",
+    "Semirish va qandli diabet kasalliklari",
+    "Arterial bosim ortishi va insult xavfi"
+   ],
+   "x": "«Bolalarda yod tanqisligi endemik buqoq bilan birga aqliy va jismoniy rivojlanishdan orqada qolish»"
+  },
+  {
+   "q": "Emizish davrida sutkalik energiya ehtiyoji qanchaga ko'payadi?",
+   "c": "Emizish davrida 500 kkal ko'payadi",
+   "w": [
+    "Emizish davrida 100 kkal ko'payadi",
+    "Emizish davrida 300 kkal ko'payadi",
+    "Emizish davrida 30 kkal ko'payadi"
+   ],
+   "x": "«Sutkalik energiya ehtiyoji homiladorlikning birinchi uch oyida 100 kkal, keyingi ikki uch oylikda 300 kkal, emizish davrida 500 kkal ko'payadi»"
+  },
+  {
+   "q": "Ayollarning energiya ehtiyoji erkaklarnikidan qanchaga farq qiladi?",
+   "c": "O'rtacha 15 foiz past",
+   "w": [
+    "O'rtacha 15 foiz yuqori",
+    "O'rtacha 50 foiz past",
+    "O'rtacha 1,5 foiz past"
+   ],
+   "x": "«Ayollarning energiya ehtiyoji erkaklarnikidan o'rtacha 15 foiz past»"
+  }
+ ],
+ "059": [
+  {
+   "q": "Muvozanatlangan ovqatlanish konsepsiyasini kim va qachon shakllantirgan?",
+   "c": "A.A. Pokrovskiy 1964-yilda shakllantirgan",
+   "w": [
+    "M.N. Shaternikov 1964-yilda shakllantirgan",
+    "A.A. Pokrovskiy 1930-yilda shakllantirgan",
+    "M.N. Shaternikov 1930-yilda shakllantirgan"
+   ],
+   "x": "«zamonaviy asosi bo'lgan muvozanatlangan ovqatlanish konsepsiyasini 1964-yilda A.A. Pokrovskiy shakllantirgan»"
+  },
+  {
+   "q": "Muvozanat qaysi uch daraja bo'yicha ko'riladi?",
+   "c": "Energiya, makronutriyentlar, mikronutriyentlar",
+   "w": [
+    "Oqsil, yog' va uglevod nisbati",
+    "Vitaminlar, minerallar, ovqat tolalari",
+    "Ratsion, rejim va sharoit"
+   ],
+   "x": "«Muvozanat uch darajada ko'riladi: energiya, makronutriyentlar va mikronutriyentlar bo'yicha»"
+  },
+  {
+   "q": "Ratsional ovqatlanish qaysi uchta talabga javob berishi kerak?",
+   "c": "Ovqatlanish ratsioni, tartibi va sharoitlari",
+   "w": [
+    "Ovqatlanish energiyasi, oqsili va vitaminlari",
+    "Ovqatlanish miqdori, tartibi va narxi",
+    "Ovqatlanish sharoitlari, interyeri va narxi"
+   ],
+   "x": "«Birinchisi ovqatlanish ratsioni: nutriyent tarkibi, mutanosiblik, organoleptik xususiyatlar hamda sanitariya-epidemiologik xavfsizlik talablariga mos bo'lishi. Ikkinchisi ovqatlanish tartibi: ovqat qabul qilish ma'lum davomiylik, son va intervalga ega bo'lishi lozim»"
+  },
+  {
+   "q": "Ovqatning spesifik dinamik ta'siri qancha?",
+   "c": "Ovqatning spesifik dinamik ta'siri taxminan 10 foiz",
+   "w": [
+    "Ovqatning spesifik dinamik ta'siri taxminan 30 foiz",
+    "Ovqatning spesifik dinamik ta'siri taxminan 1 foiz",
+    "Ovqatning spesifik dinamik ta'siri taxminan 50 foiz"
+   ],
+   "x": "«ovqatning spesifik dinamik ta'siri (taxminan 10 foiz)»"
+  },
+  {
+   "q": "Oqsil ratsion energiyasining qancha qismini tashkil etishi kerak?",
+   "c": "Oqsil ratsion energiyasining 10-15 foizini",
+   "w": [
+    "Oqsil ratsion energiyasining 30 foizidan oshmagan qismini",
+    "Oqsil ratsion energiyasining 55-65 foizini",
+    "Oqsil ratsion energiyasining 80 foizini"
+   ],
+   "x": "«Oqsil ratsion energiyasining 10-15 foizini (o'rtacha 12 foiz)»"
+  },
+  {
+   "q": "Uglevod ratsion energiyasining qancha qismini tashkil etishi kerak?",
+   "c": "55-65 foizini",
+   "w": [
+    "10-15 foizini",
+    "30 foizidan oshmagan qismini",
+    "10 foizidan oshmagan qismini"
+   ],
+   "x": "«uglevod 55-65 foizini (o'rtacha 58 foiz) tashkil etishi kerak»"
+  },
+  {
+   "q": "Oqsilning qancha qismi hayvon mahsulotlaridan olinishi kerak?",
+   "c": "Oqsilning kamida 55 foizi",
+   "w": [
+    "Oqsilning kamida 5 foizi",
+    "Oqsilning kamida 25 foizi",
+    "Oqsilning kamida 80 foizi"
+   ],
+   "x": "«Oqsilning kamida 55 foizi hayvon mahsulotlaridan olinishi kerak»"
+  },
+  {
+   "q": "Xolesterin sutkada qanchadan oshmasligi kerak?",
+   "c": "300 mg dan oshmasligi kerak",
+   "w": [
+    "30 mg dan oshmasligi kerak",
+    "3000 mg dan oshmasligi kerak",
+    "100 mg dan oshmasligi kerak"
+   ],
+   "x": "«Xolesterin sutkada 300 mg dan»"
+  },
+  {
+   "q": "Ovqatlanish kuniga kamida necha marta bo'lishi tavsiya etiladi?",
+   "c": "Kuniga kamida to'rt marta",
+   "w": [
+    "Kuniga kamida bir marta",
+    "Kuniga kamida ikki marta",
+    "Kuniga kamida uch marta"
+   ],
+   "x": "«ovqatlanish kuniga kamida to'rt marta, imkon bo'lsa besh-olti marta»"
+  },
+  {
+   "q": "Sutkalik ovqat hajmining qancha qismi kunning birinchi yarmida iste'mol qilinadi?",
+   "c": "Kamida 60 foizi kunning birinchi yarmida",
+   "w": [
+    "Kamida 10 foizi kunning birinchi yarmida",
+    "Kamida 90 foizi kunning birinchi yarmida",
+    "Kamida 30 foizi kunning birinchi yarmida"
+   ],
+   "x": "«Sutkalik ovqat hajmining kamida 60 foizi kunning birinchi yarmida»"
+  },
+  {
+   "q": "Mehnat og'irligi bo'yicha 1-guruhga kimlar kiradi?",
+   "c": "Aqliy mehnat xodimlari, o'qituvchilar va talabalar",
+   "w": [
+    "Haydovchilar, tikuvchilar, savdo xodimlari va hamshiralar",
+    "Chilangar, traktorchi, jarroh va umumiy ovqatlanish xodimlari",
+    "Konchilar va yuk ishchilari"
+   ],
+   "x": "«1-guruhga asosan aqliy mehnat xodimlari, o'qituvchilar va talabalar»"
+  }
+ ],
+ "060": [
+  {
+   "q": "Adekvatlik nechta qonun bilan tavsiflanadi?",
+   "c": "Adekvatlik beshta qonun bilan tavsiflanadi",
+   "w": [
+    "Adekvatlik uchta qonun bilan tavsiflanadi",
+    "Adekvatlik to'rtta qonun bilan tavsiflanadi",
+    "Adekvatlik oltita qonun bilan tavsiflanadi"
+   ],
+   "x": "«Adekvatlik beshta qonun bilan tavsiflanadi»"
+  },
+  {
+   "q": "Biotik adekvatlik nimani bildiradi?",
+   "c": "Ovqat zararli moddalarning ruxsat etilgan darajasidan oshmaydi",
+   "w": [
+    "Ovqat tarkibi ferment tizimlariga mos keladi",
+    "Ratsion energiyasi sarfga mos keladi",
+    "Ovqat qabul qilish tartibi hazm ritmiga moslashadi"
+   ],
+   "x": "«biotik adekvatlikda ovqat patogen mikroorganizmlar, pestitsidlar, og'ir metallar, nitratlar, mikotoksinlar va radionuklidlarning ruxsat etilgan darajasidan oshmaydi»"
+  },
+  {
+   "q": "Enzimatik adekvatlikda nima mos keladi?",
+   "c": "Ovqat tarkibi ferment tizimlariga mos keladi",
+   "w": [
+    "Ratsion energiyasi sarfga mos keladi",
+    "Ovqat tarkibi mahalliy urf-odatlarga mos keladi",
+    "Ovqat qabul qilish tartibi hazm tizimi ritmiga mos keladi"
+   ],
+   "x": "«Enzimatik adekvatlikda ovqat tarkibi ferment tizimlariga mos keladi»"
+  },
+  {
+   "q": "0007-20 sanitariya qoidalari qaysi qoidalar o'rnini egalladi?",
+   "c": "0105-01 qoidalarining o'rnini egalladi",
+   "w": [
+    "0036-95 qoidalarining o'rnini egalladi",
+    "0347-17 qoidalarining o'rnini egalladi",
+    "0007-20 qoidalarining o'rnini egalladi"
+   ],
+   "x": "«0007-20 sanitariya qoidalari 0105-01 qoidalarining o'rnini egalladi»"
+  },
+  {
+   "q": "Hisoblarda ayollar uchun o'rtacha normal tana massasi qancha qabul qilinadi?",
+   "c": "Ayollar uchun 60 kg qabul qilinadi",
+   "w": [
+    "Ayollar uchun 70 kg qabul qilinadi",
+    "Ayollar uchun 50 kg qabul qilinadi",
+    "Ayollar uchun 80 kg qabul qilinadi"
+   ],
+   "x": "«erkaklar uchun 70 kg, ayollar uchun 60 kg o'rtacha normal tana massasi qabul qilinadi»"
+  },
+  {
+   "q": "Xronometrajda uyqu uchun jismoniy faollik koeffitsiyenti qancha?",
+   "c": "Uyqu uchun 1,0",
+   "w": [
+    "Uyqu uchun 1,6",
+    "Uyqu uchun 1,5",
+    "Uyqu uchun 3,3"
+   ],
+   "x": "«Uyqu uchun koeffitsiyent 1,0, o'qish uchun 1,6, ovqatlanish uchun 1,5, uy yumushlari uchun 3,3 qabul qilinadi»"
+  },
+  {
+   "q": "Laboratoriya usuli ratsionning kimyoviy tarkibini qancha vaqt davomida tahlil qiladi?",
+   "c": "Har mavsumda 7-10 kun davomida",
+   "w": [
+    "Har mavsumda 1-2 kun davomida",
+    "Har oyda 7-10 kun davomida",
+    "Har yili 7-10 kun davomida"
+   ],
+   "x": "«Laboratoriya usuli har mavsumda 7-10 kun davomida sutkalik ratsionning kimyoviy tarkibi va energetik qiymatini bevosita tahlil qiladi»"
+  },
+  {
+   "q": "Yozib olish usulida tekshiriluvchi ovqat qabulini qancha vaqt davomida kundalikka kiritadi?",
+   "c": "Bir hafta davomida",
+   "w": [
+    "Bir kun davomida",
+    "Bir oy davomida",
+    "Bir yil davomida"
+   ],
+   "x": "«Yozib olishda tekshiriluvchi bir hafta davomida har ovqat qabulidan keyin taom va mahsulot nomini hamda miqdorini kundalikka kiritadi»"
+  },
+  {
+   "q": "Energiyani hisoblashda yog' uchun qanday koeffitsiyent qo'llanadi?",
+   "c": "Yog' uchun 9,0 kkal/g",
+   "w": [
+    "Yog' uchun 4,0 kkal/g",
+    "Yog' uchun 1,0 kkal/g",
+    "Yog' uchun 90 kkal/g"
+   ],
+   "x": "«Energiya oqsil va o'zlashtiriladigan uglevodlar uchun 4,0 kkal/g, yog' uchun 9,0 kkal/g koeffitsiyent bilan topiladi»"
+  },
+  {
+   "q": "C vitaminining pazandalik yo'qotishi qancha hisoblanadi?",
+   "c": "C vitaminining pazandalik yo'qotishi 50 foiz hisoblanadi",
+   "w": [
+    "C vitaminining pazandalik yo'qotishi 10 foiz hisoblanadi",
+    "C vitaminining pazandalik yo'qotishi 25 foiz hisoblanadi",
+    "C vitaminining pazandalik yo'qotishi 5 foiz hisoblanadi"
+   ],
+   "x": "«C vitaminining pazandalik yo'qotishi esa 50 foiz hisoblanadi»"
+  },
+  {
+   "q": "Tana vazni indeksining maqbul diapazoni qancha?",
+   "c": "Maqbul diapazon 18,5-25",
+   "w": [
+    "Maqbul diapazon 25,1-30",
+    "Maqbul diapazon 30,1 dan yuqori",
+    "Maqbul diapazon 18,5 dan past"
+   ],
+   "x": "«Maqbul diapazon 18,5-25, ortiqcha tana vazni 25,1-30, semizlik 30,1 dan yuqori qiymatlar»"
+  }
+ ]
+}

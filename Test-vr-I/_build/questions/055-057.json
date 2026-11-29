@@ -1,0 +1,328 @@
+{
+ "055": [
+  {
+   "q": "Pestitsidlarning III guruhi qanday nomlanadi?",
+   "c": "O'rtacha zaharli va xavfli",
+   "w": [
+    "O'ta zaharli va xavfli",
+    "Zaharli va xavfli",
+    "Kam zaharli va xavfli"
+   ],
+   "x": "«I guruh o'ta zaharli va xavfli, II zaharli va xavfli, III o'rtacha zaharli va xavfli, IV kam zaharli va xavfli»"
+  },
+  {
+   "q": "I guruh pestitsidlar uchun qattiq preparatning me'daga yuboriladigan o'rtacha o'lim dozasi qancha?",
+   "c": "10 mg/kg va undan kam",
+   "w": [
+    "11-100 mg/kg",
+    "101-1000 mg/kg",
+    "1000 mg/kg va undan ko'p"
+   ],
+   "x": "«Qattiq preparatning me'daga yuboriladigan o'rtacha o'lim dozasi I guruhda 10 mg/kg va undan kam, II guruhda 11-100, III guruhda 101-1000 mg/kg, IV guruhda 1000 mg/kg va undan ko'p»"
+  },
+  {
+   "q": "Zaharli ximikatlar saqlanadigan ombor quvvati 500 t dan ortiq bo'lsa, u qaysi sinf obyektlarga kiradi?",
+   "c": "2-sinf obyektlarga kiradi",
+   "w": [
+    "1-sinf obyektlarga kiradi",
+    "3-sinf obyektlarga kiradi",
+    "5-sinf obyektlarga kiradi"
+   ],
+   "x": "«Zaharli ximikatlar saqlanadigan ombor quvvati 500 t dan ortiq bo'lsa, u 2-sinf obyektlarga kiradi»"
+  },
+  {
+   "q": "Qanday yonish haroratiga ega suyuqliklar portlash hamda yong'in xavfi bo'lgan moddalarga kiradi?",
+   "c": "Yonish haroratining quyi chegarasi 55 °C va undan past",
+   "w": [
+    "Yonish haroratining quyi chegarasi 5 °C va undan past",
+    "Yonish haroratining quyi chegarasi 155 °C va undan past",
+    "Yonish haroratining quyi chegarasi 255 °C va undan past"
+   ],
+   "x": "«Yonish haroratining quyi chegarasi 55 °C va undan past suyuqliklar portlash hamda yong'in xavfi bo'lgan moddalarga kiradi»"
+  },
+  {
+   "q": "Fungitsidlar uchun qaysi rangli chiziq qo'llanadi?",
+   "c": "Yashil rangli chiziqlar",
+   "w": [
+    "Qizil rangli chiziqlar",
+    "Qora rangli chiziqlar",
+    "Sariq rangli chiziqlar"
+   ],
+   "x": "«Ishlatilish yo'nalishini bildiruvchi ogohlantiruvchi rangli chiziqlar qo'llanadi: gerbitsidlar uchun qizil, defoliantlar uchun oq, insektitsidlar (nematodlar va akaritsidlar) uchun qora, fungitsidlar uchun yashil»"
+  },
+  {
+   "q": "Dorilangan urug' qaysi rangga bo'yaladi?",
+   "c": "Qizil rangga",
+   "w": [
+    "Yashil rangga",
+    "Qora rangga",
+    "Ko'k rangga"
+   ],
+   "x": "«dorilangan urug' qizil rangga bo'yaladi»"
+  },
+  {
+   "q": "Pestitsidlar bilan ishlashga qancha yoshdan oshgan erkaklar qo'yilmaydi?",
+   "c": "55 yoshdan oshgan erkaklar",
+   "w": [
+    "18 yoshdan oshgan erkaklar",
+    "50 yoshdan oshgan erkaklar",
+    "60 yoshdan oshgan erkaklar"
+   ],
+   "x": "«55 yoshdan oshgan erkaklar, 50 yoshdan oshgan ayollar hamda tibbiy jihatdan yaroqsizlar qo'yilmaydi»"
+  },
+  {
+   "q": "III-IV guruh preparatlari bilan ishlaganda ish vaqti qancha bo'ladi?",
+   "c": "Ish vaqti 6 soatgacha",
+   "w": [
+    "Ish vaqti 4 soatgacha",
+    "Ish vaqti 8 soatgacha",
+    "Ish vaqti 2 soatgacha"
+   ],
+   "x": "«Ish vaqti 4 soatgacha, III-IV guruh preparatlari bilan 6 soatgacha bo'ladi»"
+  },
+  {
+   "q": "Pestitsid ombori qanchalik tez-tez yig'ishtirib tozalanadi?",
+   "c": "Oyiga kamida ikki marta",
+   "w": [
+    "Haftada kamida ikki marta",
+    "Oyiga kamida bir marta",
+    "Yilda kamida ikki marta"
+   ],
+   "x": "«Ombor oyiga kamida ikki marta yig'ishtirib tozalanadi, bu kun sanitariya kuni deb e'lon qilinadi»"
+  },
+  {
+   "q": "Smena oxirida rezina qo'lqop nima bilan yuviladi?",
+   "c": "Soda eritmasi yoki ohak suti",
+   "w": [
+    "Sovun-soda eritmasi yoki sovun",
+    "Kerosin yoki benzin eritmasi",
+    "Xlorli ohak bo'tqasi eritmasi"
+   ],
+   "x": "«3-5 foizli soda eritmasi yoki ohak suti bilan yuviladi»"
+  }
+ ],
+ "056": [
+  {
+   "q": "Ish zonasi pol yoki maydondan qanday balandlikkacha bo'lgan fazoni bildiradi?",
+   "c": "Pol yoki maydondan 2 m balandlikkacha",
+   "w": [
+    "Pol yoki maydondan 1 m balandlikkacha",
+    "Pol yoki maydondan 5 m balandlikkacha",
+    "Pol yoki maydondan 10 m balandlikkacha"
+   ],
+   "x": "«Ish zonasi deb pol yoki maydondan 2 m balandlikkacha bo'lgan, doimiy yoki vaqtincha ishlanadigan joylar fazosi tushuniladi»"
+  },
+  {
+   "q": "Fortochka yoki framuga umumiy yuzasi xona pol yuzasining qancha qismini tashkil etishi kerak?",
+   "c": "Pol yuzasining 1-1,5 foizini",
+   "w": [
+    "Pol yuzasining 10-15 foizini",
+    "Pol yuzasining 0,1-0,15 foizini",
+    "Pol yuzasining 20-25 foizini"
+   ],
+   "x": "«umumiy yuzasi xona pol yuzasining 1-1,5 foizini tashkil etishi»"
+  },
+  {
+   "q": "Havo olish teshigining pastki cheti yer sathidan qancha yuqorida joylashadi?",
+   "c": "Yer sathidan kamida 2 m yuqorida",
+   "w": [
+    "Yer sathidan kamida 10 m yuqorida",
+    "Yer sathidan kamida 6 m yuqorida",
+    "Yer sathidan kamida 0,5 m yuqorida"
+   ],
+   "x": "«Havo olish teshigining pastki cheti yer sathidan kamida 2 m»"
+  },
+  {
+   "q": "Tashqi havodagi zararli moddalar ish zonasi PDK sining qancha qismidan oshmasligi kerak?",
+   "c": "0,3 qismidan oshmasligi kerak",
+   "w": [
+    "0,8 qismidan oshmasligi kerak",
+    "3 qismidan oshmasligi kerak",
+    "0,03 qismidan oshmasligi kerak"
+   ],
+   "x": "«Tashqi havodagi zararli moddalar ish zonasi PDK sining 0,3 qismidan oshmasligi kerak»"
+  },
+  {
+   "q": "Ishlab chiqarish xonalaridan chiqariladigan havo olish teshigidan qancha gorizontal masofada tashlanadi?",
+   "c": "Kamida 10 m gorizontal masofada",
+   "w": [
+    "Kamida 2 m gorizontal masofada",
+    "Kamida 6 m gorizontal masofada",
+    "Kamida 3 m gorizontal masofada"
+   ],
+   "x": "«chiqariladigan havo olish teshigidan kamida 10 m gorizontal masofada tashlanadi»"
+  },
+  {
+   "q": "Havo tortuvchi shkafda tortish tezligi qanchadan kam bo'lmasligi kerak?",
+   "c": "0,5-1,5 m/s dan kam bo'lmasligi kerak",
+   "w": [
+    "5-15 m/s dan kam bo'lmasligi kerak",
+    "0,05-0,15 m/s dan kam bo'lmasligi kerak",
+    "8 m/s dan kam bo'lmasligi kerak"
+   ],
+   "x": "«Tortish tezligi moddaning zaharlilik darajasiga qarab tanlanadi va 0,5-1,5 m/s dan kam bo'lmasligi kerak»"
+  },
+  {
+   "q": "Tamburda ortiqcha bosim qancha bo'ladi?",
+   "c": "Tamburda ortiqcha bosim 20 Pa",
+   "w": [
+    "Tamburda ortiqcha bosim 10 Pa",
+    "Tamburda ortiqcha bosim 100 Pa",
+    "Tamburda ortiqcha bosim 250 Pa"
+   ],
+   "x": "«Tamburda ortiqcha bosim 20 Pa, havo sarfi kamida 250 m3/soat bo'ladi»"
+  },
+  {
+   "q": "Ishlab chiqarish binolariga kiritiladigan havodagi chang ish zonasi PDK sining qancha foizidan oshmasligi kerak?",
+   "c": "30 foizidan oshmasligi kerak",
+   "w": [
+    "3 foizidan oshmasligi kerak",
+    "50 foizidan oshmasligi kerak",
+    "80 foizidan oshmasligi kerak"
+   ],
+   "x": "«ishlab chiqarish va maishiy xizmat binolari uchun ish zonasi PDK sining 30 foizidan oshmasligi kerak»"
+  },
+  {
+   "q": "Kechayu kunduz ishlaydigan tizimda bitta konditsioner ishdan chiqsa sovuq faslda havo almashinuvi qancha saqlanadi?",
+   "c": "Kamida 50 foiz havo almashinuvi",
+   "w": [
+    "Kamida 10 foiz havo almashinuvi",
+    "Kamida 90 foiz havo almashinuvi",
+    "Kamida 100 foiz havo almashinuvi"
+   ],
+   "x": "«biri ishdan chiqsa sovuq faslda kamida 50 foiz havo almashinuvi saqlanadi»"
+  },
+  {
+   "q": "Havo dushi issiqlik nurlanishining sirt zichligi qanchadan yuqori ish joylarida qo'llanadi?",
+   "c": "140 Vt/m2 dan yuqori",
+   "w": [
+    "14 Vt/m2 dan yuqori",
+    "100 Vt/m2 dan yuqori",
+    "35 Vt/m2 dan yuqori"
+   ],
+   "x": "«Havo dushi issiqlik nurlanishining sirt zichligi 140 Vt/m2 dan yuqori ish joylarida»"
+  },
+  {
+   "q": "1-sinf moddalar bo'yicha ish zonasi havosi qanchalik tez-tez nazorat qilinadi?",
+   "c": "Kamida 10 kunda bir marta nazorat qilinadi",
+   "w": [
+    "Oyda bir marta nazorat qilinadi",
+    "Chorakda bir marta nazorat qilinadi",
+    "Yilda bir marta nazorat qilinadi"
+   ],
+   "x": "«1-sinf uchun kamida 10 kunda, 2-sinf uchun oyda, 3 va 4-sinf uchun chorakda bir marta»"
+  }
+ ],
+ "057": [
+  {
+   "q": "Ishlab chiqarish zaharlarini normallash nechta bosqichda olib boriladi?",
+   "c": "Normallash uch bosqichda olib boriladi",
+   "w": [
+    "Normallash to'rt bosqichda olib boriladi",
+    "Normallash ikki bosqichda olib boriladi",
+    "Normallash besh bosqichda olib boriladi"
+   ],
+   "x": "«Normallash uch bosqichda olib boriladi»"
+  },
+  {
+   "q": "Normallashning birinchi bosqichida nima hisoblanadi?",
+   "c": "Vaqtincha qo'llanadigan taxminiy xavfsiz ta'sir darajasi (OBUV)",
+   "w": [
+    "Surunkali ta'sir ostonasi qiymati zaxira koeffitsientiga bo'linadi",
+    "Ish joyi havosining eng yuqori bir martalik konsentratsiyasi",
+    "Xodimlar salomatligi kuzatuvlari asosida tuzatilgan qiymat"
+   ],
+   "x": "«Birinchi bosqichda moddaning fizik-kimyoviy xossalari va o'tkir ta'sirning yuqori toksiklik ko'rsatkichlari asosida, odatda formulalar yordamida, vaqtincha qo'llanadigan taxminiy xavfsiz ta'sir darajasi (OBUV) hisoblanadi»"
+  },
+  {
+   "q": "Gigiyenik normallashning uchinchi tamoyili nimadan iborat?",
+   "c": "Tibbiy va biologik ko'rsatkichlarning iqtisodiy va texnologik mulohazalardan ustunligi",
+   "w": [
+    "Ta'sirning ostonaviyligiga tayanib, ruxsat etilgan qiymatni ostonadan pastroq olish",
+    "Oldindan normallash: yangi modda joriy etilgunga qadar chegaraviy qiymatni asoslash",
+    "Yangi moddani joriy etgandan keyin chegaraviy qiymatni asoslash va tuzatish"
+   ],
+   "x": "«Uchinchi tamoyil tibbiy va biologik ko'rsatkichlarning iqtisodiy hamda texnologik mulohazalardan ustunligidir»"
+  },
+  {
+   "q": "Nafas yo'li orqali o'rtacha o'ldiruvchi konsentratsiya qanday belgilanadi?",
+   "c": "LK50",
+   "w": [
+    "LD50",
+    "Lim ac",
+    "Lim ch"
+   ],
+   "x": "«nafas yo'li orqali o'rtacha o'ldiruvchi konsentratsiya (LK50)»"
+  },
+  {
+   "q": "Kumulyatsiya koeffitsienti nimaga teng?",
+   "c": "LD50 ning surunkali va o'tkir qiymatlari nisbatiga",
+   "w": [
+    "LD50 ning o'tkir va surunkali qiymatlari ko'paytmasiga",
+    "Lim ac ning Lim ch ga nisbatiga",
+    "LK50 ning Lim ac ga nisbatiga"
+   ],
+   "x": "«Kumulyatsiya koeffitsienti LD50 ning surunkali va o'tkir qiymatlari nisbatiga teng»"
+  },
+  {
+   "q": "REK qaysi ish davomiyligi uchun belgilangan?",
+   "c": "Har kuni 8 soat va haftasiga 40 soatdan oshmagan",
+   "w": [
+    "Har kuni 12 soat va haftasiga 60 soatdan oshmagan",
+    "Har kuni 6 soat va haftasiga 30 soatdan oshmagan",
+    "Har kuni 4 soat va haftasiga 20 soatdan oshmagan"
+   ],
+   "x": "«Ish zonasi havosidagi ruxsat etilgan konsentratsiya (REK) har kuni 8 soat, haftasiga 40 soatdan oshmagan holda»"
+  },
+  {
+   "q": "Smena o'rtacha REK uchun o'lchash smena davomiyligining qancha qismini qamrab olishi kerak?",
+   "c": "Kamida 75 foizini",
+   "w": [
+    "Kamida 25 foizini",
+    "Kamida 50 foizini",
+    "Kamida 100 foizini"
+   ],
+   "x": "«smena davomiyligining kamida 75 foizini qamrab olishi kerak»"
+  },
+  {
+   "q": "Doimiy ish joyi deb qanday joy hisoblanadi?",
+   "c": "Xodim ish vaqtining 50 foizdan ortig'ini yoki uzluksiz 2 soatdan ortiq o'tkazadigan joy",
+   "w": [
+    "Xodim ish vaqtining 10 foizini yoki uzluksiz 30 daqiqa o'tkazadigan joy",
+    "Xodim ish vaqtining 25 foizini yoki uzluksiz 4 soat o'tkazadigan joy",
+    "Xodim ish vaqtining 75 foizidan ko'pini yoki uzluksiz 8 soat o'tkazadigan joy"
+   ],
+   "x": "«Doimiy ish joyi deb xodim ish vaqtining yarmidan ko'pini (50 foizdan ortiq) yoki uzluksiz 2 soatdan ortiq o'tkazadigan joy hisoblanadi»"
+  },
+  {
+   "q": "Havodagi REK 0,1-1,0 mg/m3 bo'lsa, modda qaysi sinfga mansub bo'ladi?",
+   "c": "2-sinfga mansub",
+   "w": [
+    "1-sinfga mansub",
+    "3-sinfga mansub",
+    "4-sinfga mansub"
+   ],
+   "x": "«Havodagi REK 0,1 mg/m3 dan kam bo'lsa 1-sinf, 0,1-1,0 bo'lsa 2-sinf, 1,0-10,0 bo'lsa 3-sinf, 10,0 dan yuqori bo'lsa 4-sinfga mansub bo'ladi»"
+  },
+  {
+   "q": "Xlor uchun eng yuqori bir martalik REK va xavflilik sinfi qanday?",
+   "c": "1 mg/m3, 2-sinfga mansub",
+   "w": [
+    "2 mg/m3, 3-sinfga mansub",
+    "0,01 mg/m3, 1-sinfga mansub",
+    "20 mg/m3, 4-sinfga mansub"
+   ],
+   "x": "«Xlor uchun eng yuqori bir martalik REK 1 mg/m3, u 2-sinfga mansub»"
+  },
+  {
+   "q": "++ belgisi bo'lgan birikmalarda havo qanday sezgirlikdagi usul bilan nazorat qilinadi?",
+   "c": "Havo 0,001 mg/m3 sezgirlikdagi usul bilan nazorat qilinadi",
+   "w": [
+    "Havo 0,01 mg/m3 sezgirlikdagi usul bilan nazorat qilinadi",
+    "Havo 0,1 mg/m3 sezgirlikdagi usul bilan nazorat qilinadi",
+    "Havo 1 mg/m3 sezgirlikdagi usul bilan nazorat qilinadi"
+   ],
+   "x": "«havo esa 0,001 mg/m3 sezgirlikdagi usul bilan nazorat qilinadi»"
+  }
+ ]
+}
