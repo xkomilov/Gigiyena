@@ -1,0 +1,512 @@
+{
+  "101": [
+    {
+      "q": "Shovqin deganda nima tushuniladi?",
+      "c": "Har qanday yoqimsiz ovoz yoki ovozlar aralashmasi",
+      "w": [
+        "Qattiq muhitning qaytalanib olg'a intiluvchi tebranishi",
+        "Eshitish bo'sag'asidan og'riq bo'sag'asigacha bo'lgan oraliq",
+        "Ovoz bosimining logarifmik shkala bilan baholanishi"
+      ],
+      "x": "«Shovqin deganda har qanday yoqimsiz ovoz yoki ovozlar aralashmasi tushuniladi, u organizmga noxush ta'sir qiladi»"
+    },
+    {
+      "q": "Qanday shovqin doimiy bo'lmagan shovqin hisoblanadi?",
+      "c": "Ovoz bosimi 5 dB dan ko'p o'zgaradigan shovqin",
+      "w": [
+        "Ovoz bosimi 5 dB dan kam o'zgaradigan shovqin",
+        "Chastotasi yuqori bo'lgan har qanday shovqin",
+        "Quloqqa eshitiladigan qattiq muhit tebranishi"
+      ],
+      "x": "«ovoz bosimi 5 dB dan kam o'zgaradigan shovqin doimiy, 5 dB dan ko'p o'zgaradigani doimiy bo'lmagan hisoblanadi»"
+    },
+    {
+      "q": "Ovoz kuchining 10 marta o'zgarishi nima deb ataladi?",
+      "c": "Bel",
+      "w": [
+        "Detsibel (dB)",
+        "Tebranish chastotasi",
+        "Ovoz bosimi darajasi"
+      ],
+      "x": "«Ovoz kuchining 10 marta o'zgarishi bel, uning o'ndan biri esa detsibel (dB) deyiladi»"
+    },
+    {
+      "q": "Bir xil bosimda organizmga eng zararli ta'sirni qaysi chastotali shovqin ko'rsatadi?",
+      "c": "Yuqori chastotali shovqin",
+      "w": [
+        "Past chastotali shovqin",
+        "O'rta chastotali shovqin",
+        "Doimiy bo'lmagan shovqin"
+      ],
+      "x": "«bir xil bosimda organizmga eng zararli ta'sirni yuqori chastotali shovqin ko'rsatadi»"
+    },
+    {
+      "q": "Yashash xonalarida kunduzi shovqinning ruxsat etilgan ekvivalent va maksimal darajalari qanday?",
+      "c": "Ekvivalent 40 dBA, maksimal 55 dBA",
+      "w": [
+        "Ekvivalent 30 dBA, maksimal 45 dBA",
+        "Ekvivalent 35 dBA, maksimal 50 dBA",
+        "Ekvivalent 55 dBA, maksimal 70 dBA"
+      ],
+      "x": "«kunduzi (soat 7 dan 23 gacha) ekvivalent daraja 40 dBA, maksimal daraja 55 dBA»"
+    },
+    {
+      "q": "Shovqin impulsli yoki tonal bo'lsa, jadvaldagi me'yor qanday o'zgartiriladi?",
+      "c": "Jadvaldagi me'yor 5 dBA ga pasaytirib olinadi",
+      "w": [
+        "Jadvaldagi me'yor 5 dBA ga oshirib olinadi",
+        "Jadvaldagi me'yor 15 dBA ga pasaytirib olinadi",
+        "Jadvaldagi me'yor 10 dBA ga oshirib olinadi"
+      ],
+      "x": "«Tashqi yoki ichki manbadan hosil bo'lgan shovqin impulsli yoki tonal bo'lsa, jadvaldagi me'yor 5 dBA ga pasaytirib olinadi»"
+    },
+    {
+      "q": "Shovqin o'lchash yer sathidan qanday balandlikda o'tkaziladi?",
+      "c": "Yer sathidan 1,2 m balandlikda",
+      "w": [
+        "Yer sathidan 0,5 m balandlikda",
+        "Yer sathidan 7 m balandlikda",
+        "Yer sathidan 50 m balandlikda"
+      ],
+      "x": "«O'lchash yer sathidan 1,2 m balandlikda o'tkaziladi»"
+    },
+    {
+      "q": "Qatnov soatiga 500 mashina bo'lganda transport shovqini necha daqiqa davomida o'lchanadi?",
+      "c": "30 daqiqa davomida",
+      "w": [
+        "20 daqiqa davomida",
+        "10 daqiqa davomida",
+        "15 daqiqa davomida"
+      ],
+      "x": "«Transport shovqinini o'lchash transport qatnovi eng ko'p bo'lgan paytda (soatiga 500 mashina) 30 daqiqa davomida olib boriladi»"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri injener-texnik chora hisoblanadi?",
+      "c": "Shovqinni himoyalovchi maxsus ekranlar o'rnatish va daraxtzorlar tashkil etish",
+      "w": [
+        "Kunduzi 80 dBA dan yuqori shovqin chiqaradigan transport harakatini cheklash",
+        "Aholi yashaydigan hududlarda radiofikatsiyani imkon qadar cheklash",
+        "Tantanalarda ovoz kuchaytirgichlar darajasini soat 23.00 dan keyin cheklash"
+      ],
+      "x": "«Injener-texnik choralarga tovushni izolyatsiya qilish, binolarni akustik jihatdan oqilona loyihalash, ventilyatsiya va konditsionerlash tarmoqlarida shovqinni pasaytirish, xonalarga akustik ishlov berish, shovqinni himoyalovchi maxsus ekranlar o'rnatish va daraxtzorlar tashkil etish kiradi»"
+    },
+    {
+      "q": "Joriy nazoratda shumomer bilan o'lchash qurilish chizig'idan qancha masofada o'tkaziladi?",
+      "c": "Qurilish chizig'idan 7 m masofada",
+      "w": [
+        "Qurilish chizig'idan 50 m masofada",
+        "Qurilish chizig'idan 1,2 m masofada",
+        "Qurilish chizig'idan 0,5 m masofada"
+      ],
+      "x": "«Joriy nazoratda qurilish chizig'idan 7 m masofada shumomer bilan o'lchash o'tkaziladi»"
+    }
+  ],
+  "102": [
+    {
+      "q": "Shahar hududi funksional zonalarga nima maqsadda bo'linadi?",
+      "c": "Shovqin-surondan saqlash va havoning ifloslanishining oldini olish",
+      "w": [
+        "Sanoat korxonalarini turar joy markaziga joylashtirish",
+        "Omborlar maydonini turar joylar hisobiga kengaytirish",
+        "Temir yo'l vokzallarini shahar ichida joylashtirish"
+      ],
+      "x": "«Shahar aholisining turmush sharoitini yaxshilash, ularning dam olishini ta'minlash, shovqin-surondan saqlash va havoning zararli moddalar bilan ifloslanishining oldini olish maqsadida shahar hududi funksional zonalarga bo'linadi»"
+    },
+    {
+      "q": "Aholi soni qancha bo'lgan kichik shaharlar 2-guruhga kiradi?",
+      "c": "10 000 dan 20 000 gacha aholi",
+      "w": [
+        "10 000 gacha aholi",
+        "20 000 dan 50 000 gacha aholi",
+        "50 000 dan ortiq aholi"
+      ],
+      "x": "«10 000 dan 20 000 gacha — 2-guruh»"
+    },
+    {
+      "q": "I sinf korxonalari uchun sanitariya-himoya zonasi o'lchami qancha?",
+      "c": "1000 m kenglikda",
+      "w": [
+        "500 m kenglikda",
+        "300 m kenglikda",
+        "100 m kenglikda"
+      ],
+      "x": "«I sinf korxonalari uchun 1000 m, II sinf — 500 m, III sinf — 300 m, IV sinf — 100 m, V sinf — 50 m»"
+    },
+    {
+      "q": "Sanitariya-himoya zonasi kengligi nima bilan belgilanadi?",
+      "c": "Joylashtirilayotgan ishlab chiqarishning sinfi belgilaydi",
+      "w": [
+        "Shahar aholisining umumiy soni belgilaydi",
+        "Korxonadagi ishchilar soni belgilaydi",
+        "Korxona va vokzal orasidagi masofa belgilaydi"
+      ],
+      "x": "«uning kengligi joylashtirilayotgan ishlab chiqarishning sinfi bilan belgilanadi»"
+    },
+    {
+      "q": "Katta I va II sinf korxonalari majmuasi uchun sanitariya-himoya zonasi qanchaga kengaytirilishi mumkin?",
+      "c": "5 baravar va undan ko'p, 10 baravardan oshmaydigan",
+      "w": [
+        "10 baravar va undan ko'p, 50 baravardan oshmaydigan",
+        "3 baravar va undan ko'p, 5 baravardan oshmaydigan",
+        "12,5 baravar va undan ko'p, 25 baravardan oshmaydigan"
+      ],
+      "x": "«Katta I va II sinf korxonalari majmuasi uchun SHZ zarur bo'lganda asoslab 5 baravar va undan ko'p, lekin 10 baravardan oshmaydigan qilib kengaytirilishi mumkin»"
+    },
+    {
+      "q": "Himoya zonasi maydonining necha foiziga daraxt ekiladi?",
+      "c": "Himoya zonasi maydonining 35–40 foizi",
+      "w": [
+        "Himoya zonasi maydonining 12,5 foizi",
+        "Himoya zonasi maydonining 50 foizi",
+        "Himoya zonasi maydonining 25 foizi"
+      ],
+      "x": "«Himoya zonasi maydonining 35–40 foiziga daraxt ekilib, kichik o'rmon (eni 30–40 m, uzunligi 100–200 m) tashkil qilinsa yoki ko'kalamzorlashtirilsa»"
+    },
+    {
+      "q": "Gigiyena talabiga ko'ra sanoat korxonalari turar joylarga nisbatan qanday joylashtiriladi?",
+      "c": "Shamol yo'nalishi tomon quriladi",
+      "w": [
+        "Shamol yo'nalishiga qarshi quriladi",
+        "Daryoning yuqori qismi tomon quriladi",
+        "Shahar markazida quriladi"
+      ],
+      "x": "«turar joylar shamol yo'nalishiga qarshi, sanoat korxonalari esa turar joylarga nisbatan shamol yo'nalishi tomon qurilishi shahar havosini gazlardan xalos qiladi»"
+    },
+    {
+      "q": "Shahar atmosfera havosining harakat tezligi qancha bo'lishi kerak?",
+      "c": "Sekundiga 1–1,5 m bo'lishi kerak",
+      "w": [
+        "Sekundiga 5–7 m bo'lishi kerak",
+        "Sekundiga 25 m bo'lishi kerak",
+        "Sekundiga 12,5 m bo'lishi kerak"
+      ],
+      "x": "«shahar atmosfera havosining harakat tezligi sekundiga 1–1,5 m bo'lishi kerak»"
+    },
+    {
+      "q": "Daryo bo'ylarida yuk qabul qilish va tushirish portlari qayerga joylashtiriladi?",
+      "c": "Suv oqimining quyi qismiga",
+      "w": [
+        "Suv oqimining yuqori qismiga",
+        "Aholi turar joylari yaqiniga",
+        "Sanatoriy va kurortlar yaqiniga"
+      ],
+      "x": "«Daryo bo'ylarida yuk qabul qilish va tushirish portlari suv oqimining quyi qismiga joylashtiriladi»"
+    },
+    {
+      "q": "Ishchilarning yashash joyidan korxonagacha masofa qancha bo'lsa, ular jamoa transporti bilan ta'minlanadi?",
+      "c": "25 km dan ortiq bo'lsa",
+      "w": [
+        "5–10 km dan ortiq bo'lsa",
+        "3000 m dan ortiq bo'lsa",
+        "100 m dan ortiq bo'lsa"
+      ],
+      "x": "«Ishchilarning yashash joyidan korxonagacha masofa 25 km dan ortiq bo'lsa, ular jamoa transporti bilan ta'minlanadi»"
+    }
+  ],
+  "103": [
+    {
+      "q": "Turar joylarni loyihalash va qurishda davlat sanitariya nazorati qaysi shaklda o'tadi?",
+      "c": "Ogohlantiruvchi sanitariya nazorati",
+      "w": [
+        "Joriy sanitariya nazorati o'tkazish",
+        "Qurilish davridagi texnik nazorat",
+        "Foydalanishga qabul qilish nazorati"
+      ],
+      "x": "«Turar joylarni loyihalash, qurish va obodonlashtirishda davlat sanitariya nazorati ogohlantiruvchi sanitariya nazorati shaklida o'tadi»"
+    },
+    {
+      "q": "Obyektni qabul qilishning texnik bosqichida kimlar ishtirok etadi?",
+      "c": "Buyurtmachi, qurilish tashkiloti, kommunal xo'jalik bo'limi va sanitariya-epidemiologiya xizmati vakillari",
+      "w": [
+        "Me'moriy-qurilish nazorati, o't o'chirish boshqarmasi va tarmoq boshqarmasi vakillari",
+        "Sanitariya shifokori, loyiha tashkiloti va davlat qabul hay'ati vakillari",
+        "Buyurtmachi, o't o'chirish boshqarmasi va me'moriy-qurilish nazorati vakillari"
+      ],
+      "x": "«Texnik bosqichda buyurtmachi, qurilish tashkiloti, kommunal xo'jalik bo'limi va sanitariya-epidemiologiya xizmati vakillari ishtirok etadi»"
+    },
+    {
+      "q": "Qurilish maydonida chang chiqaruvchi qurilish materiallaridan qaysilari alohida e'tibor bilan tekshiriladi?",
+      "c": "Qum, ohak va sement tashilishi",
+      "w": [
+        "Asfalt va beton tayyorlanishi",
+        "Gidroizolyatsiya va paroizolyatsiya",
+        "Panellar montaji va pol qoplamalari"
+      ],
+      "x": "«Chang chiqaruvchi qurilish materiallari (qum, ohak, sement)ning tashilishi va joyida tayyorlanadigan materiallar (asfalt, beton) jarayoniga alohida e'tibor beriladi»"
+    },
+    {
+      "q": "Tinch holatda odam issiqlikni qanday nisbatda yo'qotadi?",
+      "c": "45 foiz nurlanish, 30 foiz konveksiya, 25 foiz ter bug'lanishi",
+      "w": [
+        "45 foiz konveksiya, 30 foiz nurlanish, 25 foiz ter bug'lanishi",
+        "25 foiz nurlanish, 30 foiz konveksiya, 45 foiz ter bug'lanishi",
+        "30 foiz nurlanish, 45 foiz konveksiya, 25 foiz ter bug'lanishi"
+      ],
+      "x": "«tinch holatda odam issiqlikning 45 foizini nurlanish, 30 foizini konveksiya, 25 foizini ter bug'lanishi orqali yo'qotadi»"
+    },
+    {
+      "q": "Odatdagi meteorologik sharoitda qanday nisbiy namlik eng qulay hisoblanadi?",
+      "c": "40–60 foiz nisbiy namlik",
+      "w": [
+        "30–65 foiz nisbiy namlik",
+        "30–45 foiz nisbiy namlik",
+        "45 foiz nisbiy namlik"
+      ],
+      "x": "«odatdagi meteorologik sharoitda 40–60 foiz nisbiy namlik eng qulay hisoblanadi»"
+    },
+    {
+      "q": "Xonalar havosida yengil musbat ionlarning eng kam miqdori qancha bo'lishi kerak?",
+      "c": "400–600 ion/sm³ bo'lishi kerak",
+      "w": [
+        "1500–5000 ion/sm³ bo'lishi kerak",
+        "5000 ion/sm³ dan ko'p bo'lishi kerak",
+        "30–45 ion/sm³ bo'lishi kerak"
+      ],
+      "x": "«Xonalar havosida yengil musbat ionlarning eng kam miqdori 400–600 ion/sm³»"
+    },
+    {
+      "q": "Insolyatsiyaning davomiyligi nimalarga bog'liq?",
+      "c": "Joyning geografik kengligi, relefi, ob-havo holati, binolarning yo'nalishi va shakliga",
+      "w": [
+        "Iqlimning yorug'ligiga, atrofdagi binolar soni va kattaligiga, deraza konstruksiyasiga",
+        "Xonadondagi foydalanish maydoni va xonalar soniga, qavatlilikka",
+        "Devorlarning qurilish materiallari va shovqindan himoyaga"
+      ],
+      "x": "«Insolyatsiyaning davomiyligi joyning geografik kengligi, relefi, ob-havo holati, binolarning yo'nalishi va shakli hamda binolar orasidagi masofaga bog'liq»"
+    },
+    {
+      "q": "Bahor-kuz mavsumida kamida nechta xonaga davomiy quyosh nuri tushishi kerak?",
+      "c": "Kamida bitta xonaga davomiy quyosh nuri tushishi kerak",
+      "w": [
+        "Kamida ikkita xonaga davomiy quyosh nuri tushishi kerak",
+        "Barcha xonalarga davomiy quyosh nuri tushishi kerak",
+        "Oshxonaga davomiy quyosh nuri tushishi kerak"
+      ],
+      "x": "«bahor-kuz mavsumida kamida bitta xonaga davomiy quyosh nuri tushishi kerak»"
+    },
+    {
+      "q": "Gidroizolyatsiya sifatsiz bajarilsa nima yuz berishi mumkin?",
+      "c": "Quduqlar grunt suvlari va yog'in suvlarining manbaiga aylanishi mumkin",
+      "w": [
+        "Fundament mustahkamligi oshib, yerto'la namdan himoyalanadi",
+        "Yog'och konstruksiyalar namdan himoyalanadi",
+        "Panellar orasidagi choklar mustahkamlanadi"
+      ],
+      "x": "«Gidroizolyatsiya sifatsiz bajarilsa, quduqlar grunt suvlari va yog'in suvlarining manbaiga aylanishi, kanalizatsiya quduqlari esa tuproq va grunt suvlarini ifloslantirishi mumkin»"
+    },
+    {
+      "q": "Havo namligi yuqori harorat sharoitida organizmga qanday ta'sir qiladi?",
+      "c": "Ter bug'lanishini kamaytirib qizib ketishga olib keladi",
+      "w": [
+        "Konveksiya hisobiga issiqlik chiqarilishini oshiradi",
+        "Sovib ketishni tezlashtirishga olib keladi",
+        "Issiqlikning 45 foizini nurlanish orqali yo'qotadi"
+      ],
+      "x": "«Havo namligi yuqori harorat sharoitida ter bug'lanishini kamaytirib qizib ketishga, past haroratda esa sovib ketishni tezlashtirishga olib keladi»"
+    }
+  ],
+  "104": [
+    {
+      "q": "Xonadonni tekshirishda bir kishiga to'g'ri keladigan maydon kamida qancha bo'lishi kerak?",
+      "c": "Kamida 16 m² maydon",
+      "w": [
+        "6–8 m² maydon",
+        "4 m² maydon",
+        "3,5–4 m² maydon"
+      ],
+      "x": "«bir kishiga to'g'ri keladigan maydon (kamida 16 m²) aniqlanadi»"
+    },
+    {
+      "q": "Mikroiqlim qaysi ko'rsatkichlar bilan baholanadi?",
+      "c": "Havo harorati, nisbiy namlik, havo harakati tezligi va xonani o'rab turuvchi sirt harorati",
+      "w": [
+        "Havo harorati, yoritilganlik, shovqin va tebranish darajasi",
+        "Xona maydoni, deraza yo'nalishi, yashovchilar soni va xonalar vazifasi",
+        "Suv ta'minoti, kanalizatsiya, isitish tizimi va ventilyatsiya holati"
+      ],
+      "x": "«Mikroiqlim havo harorati, nisbiy namlik, havo harakati tezligi va xonani o'rab turuvchi sirt harorati bilan baholanadi»"
+    },
+    {
+      "q": "Harorat va namlik qaysi asbob bilan o'lchanadi?",
+      "c": "Aspiratsion psixrometr",
+      "w": [
+        "Elektrotermoanemometr",
+        "Katatermometr",
+        "Kosachali anemometr"
+      ],
+      "x": "«Harorat va namlik aspiratsion psixrometr bilan»"
+    },
+    {
+      "q": "O'rtacha harorat xonada qanday balandlikda o'lchanadi?",
+      "c": "Xona o'rtasida poldan 1,5 m balandlikda",
+      "w": [
+        "Yer sathidan 1,2 m balandlikda",
+        "2,5–2,8 m balandlikdagi shiftda",
+        "Tashqi devor yaqinida poldan 24 m balandlikda"
+      ],
+      "x": "«O'rtacha harorat xona o'rtasida poldan 1,5 m balandlikda va 3–5 nuqtada o'lchanadi»"
+    },
+    {
+      "q": "Yashash xonasida sovuq davrda havo harorati qancha bo'lishi kerak?",
+      "c": "20–23 °C bo'lishi kerak",
+      "w": [
+        "26–28 °C bo'lishi kerak",
+        "18 °C bo'lishi kerak",
+        "25 °C bo'lishi kerak"
+      ],
+      "x": "«yashash xonasida havo harorati sovuq davrda 20–23 °C, iliq davrda 26–28 °C, oshxonada 18 °C (sovuq davrda), vannada 25 °C, alohida hojatxonada 18 °C bo'lishi kerak»"
+    },
+    {
+      "q": "Tashqi devor va havo harorati farqi 6 °C dan oshsa nima bo'ladi?",
+      "c": "Devor namlanadi",
+      "w": [
+        "Odam devor yaqinida sovqotadi",
+        "Burchak xonalarda harorat 2 °C ga ortadi",
+        "Tashqi devorga qo'shimcha isitish moslamasi o'rnatiladi"
+      ],
+      "x": "«tashqi devor havodan 5–6 °C past bo'lsa, odam devor yaqinida sovqotadi, farq 6 °C dan oshsa, devor namlanadi»"
+    },
+    {
+      "q": "Ko'p qavatli uyda oshxona uchun havo almashinuvi qancha bo'lishi kerak?",
+      "c": "Kamida 60 m³ havo almashinuvi",
+      "w": [
+        "80 m³ oqim havo almashinuvi",
+        "80–100 m³ tortgich havo almashinuvi",
+        "3 martalik havo almashinuvi"
+      ],
+      "x": "«Ko'p qavatli uyda xonalarning havo almashinuvi yashash xonasi uchun oqim havo 80 m³, tortgich 80–100 m³; oshxona uchun kamida 60 m³»"
+    },
+    {
+      "q": "10–15 m kenglikdagi 4–5 qatorli daraxtzor shovqinni necha dBA ga kamaytiradi?",
+      "c": "4–5 dBA kamaytiradi",
+      "w": [
+        "10–15 dBA kamaytiradi",
+        "5–6 dBA kamaytiradi",
+        "3–5 dBA kamaytiradi"
+      ],
+      "x": "«yashil to'siq (10–15 m kenglikdagi 4–5 qatorli daraxtzor shovqinni 4–5 dBA ga kamaytiradi)»"
+    },
+    {
+      "q": "Dalolatnoma qaysi qismlardan iborat bo'ladi?",
+      "c": "Kirish, qayd, xulosa qismlaridan va tadbirlarni bajarish muddatlaridan",
+      "w": [
+        "Obyektning manzili, tekshiruv sanasi va o'lchangan qiymatlar qismlaridan",
+        "Kirish, qayd va ruxsat etilgan qiymatlar jadvali qismlaridan",
+        "Xulosa, kamchiliklar va bartaraf etish choralari qismlaridan"
+      ],
+      "x": "«Dalolatnoma kirish, qayd, xulosa qismlaridan va tadbirlarni bajarish muddatlaridan iborat bo'ladi»"
+    },
+    {
+      "q": "Turar joy binolariga bevosita tutash hududlarda kunduzi shovqinning ruxsat etilgan ekvivalent va maksimal darajalari qanday?",
+      "c": "55 va 70 dBA",
+      "w": [
+        "40 va 55 dBA",
+        "45 va 60 dBA",
+        "30 va 45 dBA"
+      ],
+      "x": "«turar joy binolariga bevosita tutash hududlarda kunduzi 55 va 70, kechasi 45 va 60 dBA»"
+    }
+  ],
+  "105": [
+    {
+      "q": "Ruhiy kasalliklar shifoxonalari turar joy hududidan kamida qancha uzoqlikda bo'ladi?",
+      "c": "Kamida 100 m uzoqlikda",
+      "w": [
+        "Kamida 500 m uzoqlikda",
+        "Kamida 30 m uzoqlikda",
+        "Kamida 1000 m uzoqlikda"
+      ],
+      "x": "«Ruhiy kasalliklar shifoxonalari, yuqumli va sil kasalliklari yo'nalishidagi DPMlar turar joy hududidan kamida 100 m»"
+    },
+    {
+      "q": "Shifoxona va dispanserlar umumiy yer maydonining necha foizida qurilib, qolgani ko'kalamzorlashtiriladi?",
+      "c": "50 foizida qurilib",
+      "w": [
+        "30 foizida qurilib",
+        "60 foizida qurilib",
+        "10 foizida qurilib"
+      ],
+      "x": "«Shifoxona va dispanserlar umumiy yer maydonining 50 foizida qurilib, qolgan 50 foizi ko'kalamzorlashtiriladi»"
+    },
+    {
+      "q": "Shifoxonaning asosiy xonalari balandligi polidan shiftgacha kamida qancha bo'ladi?",
+      "c": "Kamida 2,7 m balandlikda",
+      "w": [
+        "Kamida 3,0 m balandlikda",
+        "Kamida 2,0 m balandlikda",
+        "Kamida 2,4 m balandlikda"
+      ],
+      "x": "«Asosiy xonalar balandligi polidan shiftgacha kamida 2,7 m, operatsiya bloklarida kamida 3,0 m bo'ladi»"
+    },
+    {
+      "q": "Tug'ruq komplekslarida akusherlik o'rinlari necha foizni tashkil etishi kerak?",
+      "c": "60 foiz o'rin",
+      "w": [
+        "30 foiz o'rin",
+        "10 foiz o'rin",
+        "16 foiz o'rin"
+      ],
+      "x": "«Tug'ruq komplekslarida akusherlik o'rinlari 60 foiz, homiladorlar patologiyasi bo'limi 30 foiz, ginekologiya bo'limi 10 foiz bo'lishi, akusherlik bo'limlaridagi tug'ruq zallari o'rinlari esa 16 foizni tashkil etishi kerak»"
+    },
+    {
+      "q": "Qabul bo'limidagi vaqtincha gospitalizatsiya palatalari soni qanday aniqlanadi?",
+      "c": "Bir sutkada qabul qilinadigan bemorlar sonining 10 foizi",
+      "w": [
+        "Bir sutkada qabul qilinadigan bemorlar sonining 30 foizi",
+        "Umumiy o'rinlar sonining 50 foizi",
+        "Bir sutkada qabul qilinadigan bemorlar sonining 60 foizi"
+      ],
+      "x": "«Qabul bo'limi bemorlarni vaqtincha gospitalizatsiya qilish uchun palatalarga ega bo'lishi kerak, ularning soni bir sutkada qabul qilinadigan bemorlar sonining 10 foizini tashkil etadi»"
+    },
+    {
+      "q": "Shoshilinch yordam shifoxonalarida nechta o'ringa 1 ta qabul bo'limi tashkil etiladi?",
+      "c": "150 o'ringa 1 ta qabul bo'limi",
+      "w": [
+        "800 o'ringa 1 ta qabul bo'limi",
+        "600 o'ringa 1 ta qabul bo'limi",
+        "250 o'ringa 1 ta qabul bo'limi"
+      ],
+      "x": "«shoshilinch yordam shifoxonalarida 150 o'ringa 1 ta»"
+    },
+    {
+      "q": "Tabiiy yoritilganlik koeffitsienti (TYoK) nima?",
+      "c": "Ichki yoritilganlikning tashqi yoritilganlikka foizdagi nisbati",
+      "w": [
+        "Tashqi yoritilganlikning ichki yoritilganlikka foizdagi nisbati",
+        "Insolyatsiyaning uzluksiz davomiyligi foizdagi nisbati",
+        "Sun'iy yoritilganlikning lyuksmetr ko'rsatkichi"
+      ],
+      "x": "«Tabiiy yoritilganlik koeffitsienti (TYoK) ichki yoritilganlikning tashqi yoritilganlikka foizdagi nisbati bo'lib»"
+    },
+    {
+      "q": "Binolar joylashuvi 22 martdan 22 sentabrgacha insolyatsiyaning uzluksiz necha soatlik davomiyligini ta'minlashi kerak?",
+      "c": "3 soatlik davomiylik",
+      "w": [
+        "2 soatlik davomiylik",
+        "8 soatlik davomiylik",
+        "6 soatlik davomiylik"
+      ],
+      "x": "«Binolar joylashuvi 22 martdan 22 sentabrgacha insolyatsiyaning uzluksiz 3 soatlik davomiyligini ta'minlashi kerak»"
+    },
+    {
+      "q": "Operatsiya xonasida sun'iy yoritilganlik qancha bo'lishi kerak?",
+      "c": "400 lk yoritilganlik",
+      "w": [
+        "500 lk yoritilganlik",
+        "150 lk yoritilganlik",
+        "100 lk yoritilganlik"
+      ],
+      "x": "«operatsiya xonasida 400 lk, bemor qabul va muolaja xonalarida 500 lk, bog'lov xonasida 500 lk, yo'laklarda 150 lk»"
+    },
+    {
+      "q": "Asept rejimda ishlovchi bo'linmalar qayerda joylashtirilmaydi?",
+      "c": "O'tish yo'laklarida",
+      "w": [
+        "Qabul bo'limida",
+        "Operatsiya blokida",
+        "Palata bo'limlarida"
+      ],
+      "x": "«Asept rejimda ishlovchi bo'linmalar (xonalar), palatalar, nur diagnostikasi, laboratoriya, oshxona, markazlashgan sterilizatsiya, dorixona va kirxona o'tish yo'laklarida joylashtirilmaydi»"
+    }
+  ]
+}

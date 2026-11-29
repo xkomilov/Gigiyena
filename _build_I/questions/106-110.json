@@ -1,0 +1,512 @@
+{
+  "106": [
+    {
+      "q": "Yuqumli kasalliklar shifoxonasining asosiy vazifasi nima?",
+      "c": "Bemorlarni ishonchli izolyatsiyalash, tashxislash va davolash imkonini berish",
+      "w": [
+        "Bemorlarni ko'p tarmoqli shifoxona qabulxonasi orqali qabul qilish imkonini berish",
+        "Xodimlarni davriy tibbiy ko'rikdan o'tkazish imkonini berish",
+        "Bemorlarning shaxsiy kiyimlarini qarindoshlarga berish imkonini berish"
+      ],
+      "x": "«Uning vazifasi bemorlar va xizmat ko'rsatuvchi xodimlarga shifoxona ichi kasalliklari yuqishini, shuningdek infeksiyalarning shifoxona hududidan tashqariga chiqishini istisno etish uchun bemorlarni ishonchli izolyatsiyalash, tashxislash va davolash imkonini berish, sanitariya va epidemiyaga qarshi tartibga talab darajasida rioya qilinishini ta'minlashdir»"
+    },
+    {
+      "q": "Har bir yuqumli kasalliklar shifoxonasi qabul bo'limida kamida nechta ko'rik xonasi bo'lishi kerak?",
+      "c": "Kamida ikkita ko'rik xonasi",
+      "w": [
+        "Kamida bitta ko'rik xonasi",
+        "Kamida uchta ko'rik xonasi",
+        "Kamida o'nta ko'rik xonasi"
+      ],
+      "x": "«Har bir yuqumli kasalliklar shifoxonasida (bo'limida) kamida ikkita ko'rikdan o'tkazish xonasiga ega qabul bo'limi bo'lishi kerak»"
+    },
+    {
+      "q": "Qabul bo'limida bir xonada ikki yoki undan ko'p bemorning bir vaqtda kutib turishi qachon mumkin?",
+      "c": "Faqat bir xil infeksion patologiyada mumkin",
+      "w": [
+        "Nafas yo'llari infeksiyalarida har qanday kasallikda mumkin",
+        "Tashxis aniqlanmagan holatlarda mumkin",
+        "Bemor buyumlari zararsizlantirilgandan keyin mumkin"
+      ],
+      "x": "«Bemorlarni qabul qilish qat'iy alohida olib boriladi: bir xonada ikki yoki undan ko'p bemorning bir vaqtda kutib turishi faqat bir xil infeksion patologiyada mumkin»"
+    },
+    {
+      "q": "Nafas yo'llari infeksiyali bemorlar palatasiga kirishda xodimlar to'rt qavatli niqobni qanday almashtiradi?",
+      "c": "Niqoblar har 4 soatda almashtiriladi",
+      "w": [
+        "Niqoblar haftasiga kamida 2 marta almashtiriladi",
+        "Niqoblar har 7 kunda almashtiriladi",
+        "Niqoblar har 14 kunda almashtiriladi"
+      ],
+      "x": "«Nafas yo'llari infeksiyali bemorlar palatasiga va gripp hamda boshqa respirator infeksiyalar davrida barcha palatalarga kirishda xodimlar to'rt qavatli niqob taqadi, niqoblar har 4 soatda almashtiriladi»"
+    },
+    {
+      "q": "Bemorlarning choyshab to'plamlari kamida necha kunda bir marta almashtiriladi?",
+      "c": "Kamida 7 kunda bir marta",
+      "w": [
+        "Kamida 2 kunda bir marta",
+        "Kamida 3 kunda bir marta",
+        "Kamida 14 kunda bir marta"
+      ],
+      "x": "«Bemorlarning choyshab to'plamlari ifloslanish darajasiga qarab muntazam yoki kamida 7 kunda bir marta almashtiriladi»"
+    },
+    {
+      "q": "Kattalar uchun yuqumli va sil kasalliklari palatasida bitta o'rin uchun qancha maydon ajratiladi?",
+      "c": "Bitta o'rin uchun 9 m²",
+      "w": [
+        "Bitta o'rin uchun 7 m²",
+        "Bitta o'rin uchun 12 m²",
+        "Bitta o'rin uchun 22 m²"
+      ],
+      "x": "«kattalar uchun yuqumli va sil kasalliklari palatasida bitta o'rin uchun 9 m² (har bir qo'shimcha o'rin uchun 7 m²)»"
+    },
+    {
+      "q": "Ichak infeksiyalariga chalingan bemorlar nima bilan ta'minlanadi?",
+      "c": "Markirovkalangan alohida tuvaklar bilan ta'minlanadi",
+      "w": [
+        "Alohida kirish joyiga ega maxsus palata bilan ta'minlanadi",
+        "Boks yoki izolyatsiya xonasi bilan ta'minlanadi",
+        "To'rt qavatli niqoblar bilan ta'minlanadi"
+      ],
+      "x": "«Ichak infeksiyalariga chalingan bemorlar markirovkalangan alohida tuvaklar bilan ta'minlanadi»"
+    },
+    {
+      "q": "Bemorda pedikulyoz aniqlansa, qanday choralar ko'riladi?",
+      "c": "Hududiy sanitariya-epidemiologiya markaziga xabar beriladi va dezinseksiya ishlovi beriladi",
+      "w": [
+        "Bemor shifoxonadan chiqariladi va buyumlari qarindoshlarga beriladi",
+        "Faqat bemorning sochi qirqiladi va kasallik tarixiga yozilmaydi",
+        "Bemor diagnostika bo'limiga yotqiziladi va laboratoriya tekshiruvi o'tkazilmaydi"
+      ],
+      "x": "«Bemor majburiy tartibda pedikulyozning barcha turlariga tekshirilib, kasallik tarixiga yoziladi, aniqlansa hududiy sanitariya-epidemiologiya markaziga xabar beriladi va bemor hamda uning buyumlariga dezinseksiya ishlovi beriladi»"
+    },
+    {
+      "q": "Yakuniy dezinfeksiya qachon o'tkaziladi?",
+      "c": "Bemor palatadan chiqarilgandan keyin va bo'lim ta'mirlanishidan oldin",
+      "w": [
+        "Har bir bemorni ko'rgandan keyin xodimlar qo'lini yuvganda",
+        "Har yili bosh vrach buyrug'iga asosan komissiya tuzilganda",
+        "Tozalash anjomlari ishlatilgandan keyin yuvilganda"
+      ],
+      "x": "«Yakuniy dezinfeksiya bemor palatadan chiqarilgandan keyin, bo'lim ta'mirlanishidan oldin va bo'limning qayta ixtisoslashuvida o'tkaziladi»"
+    },
+    {
+      "q": "Infeksion nazorat bo'yicha komissiya qachon tuziladi?",
+      "c": "Har yili bosh vrach buyrug'iga asosan tuziladi",
+      "w": [
+        "Har yili hududiy sanitariya-epidemiologiya markazi buyrug'iga asosan tuziladi",
+        "Har 7 kunda bosh vrach buyrug'iga asosan tuziladi",
+        "Har yili dezinfeksiya kamerasi buyrug'iga asosan tuziladi"
+      ],
+      "x": "«Har bir infeksion stasionarda har yili bosh vrach buyrug'iga asosan infeksion nazorat bo'yicha komissiya tuziladi»"
+    }
+  ],
+  "107": [
+    {
+      "q": "Aseptik blok nima?",
+      "c": "Havosi toza, aseptik sharoitda dori tayyorlashga mo'ljallangan binolar",
+      "w": [
+        "Tayyor dori vositalari va tibbiy buyumlarni saqlash bo'limi",
+        "Dori vositalari va tibbiy buyumlarni chakana realizatsiya qilish tuzilmasi",
+        "Distillash va sterilizatsiya xonalarida dori tayyorlashga mo'ljallangan binolar"
+      ],
+      "x": "«aseptik blok — mexanik zarralar va mikroorganizmlar bilan me'yorlashtirilgan havosi toza, aseptik sharoitda dori tayyorlashga mo'ljallangan binolar»"
+    },
+    {
+      "q": "Bakteritsid lampalar xona hajmining har 1 m³ ga qancha quvvat bilan o'rnatiladi?",
+      "c": "Xona hajmining har 1 m³ ga 2–2,5 W",
+      "w": [
+        "Xona hajmining har 1 m³ ga 3–5 W",
+        "Xona hajmining har 1 m³ ga 1,8–2,0 W",
+        "Xona hajmining har 1 m³ ga 50–60 W"
+      ],
+      "x": "«bakteritsid lampalar (poldan 1,8–2,0 m balandlikda, xona hajmining har 1 m³ ga 2–2,5 W)»"
+    },
+    {
+      "q": "Bakteritsid lampa o'chirilgandan keyin xonaga kirishga necha daqiqadan so'ng ruxsat etiladi?",
+      "c": "15 daqiqadan so'ng",
+      "w": [
+        "10 daqiqadan so'ng",
+        "30 daqiqadan so'ng",
+        "20–25 daqiqadan so'ng"
+      ],
+      "x": "«xonaga kirishga lampa o'chirilgandan 15 daqiqa keyin ruxsat etilishi kerak»"
+    },
+    {
+      "q": "Sterilizatsiya qilingan yordamchi materiallar yopiq holda necha kungacha saqlanadi?",
+      "c": "3 kungacha saqlanadi",
+      "w": [
+        "24 soat ichida saqlanadi",
+        "14 kungacha saqlanadi",
+        "7 kungacha saqlanadi"
+      ],
+      "x": "«Yordamchi materiallar (paxta, doka, pergament, filtrlar) biks yoki zich yopiladigan bankalarda sterilizatsiya qilinib, yopiq holda 3 kungacha saqlanadi»"
+    },
+    {
+      "q": "Yuvilgan idishning tozaligi qanday tekshiriladi?",
+      "c": "Ichki yuzasini 3–5 ml bo'yoqli eritma bilan 10 soniya chayqatib",
+      "w": [
+        "Ichki yuzasini 3 foizli vodorod peroksid bilan 10 daqiqa ivitib",
+        "Idishni 50–60 °C gacha qizdirilgan yuvish vositasida 20–25 daqiqa ivitib",
+        "Ichki yuzasini 70 foizli etil spirti bilan 15 daqiqa artib"
+      ],
+      "x": "«Yuvilgan idishning tozaligi ichki yuzasini 3–5 ml bo'yoqli eritma bilan 10 soniya chayqatib tekshiriladi»"
+    },
+    {
+      "q": "Nosteril sharoitda byuretkali idishlar va pipetkalar qanchalik tez-tez yuviladi?",
+      "c": "10 kunda kamida 1 marta",
+      "w": [
+        "3 kunda kamida 1 marta",
+        "Har smenaning boshida",
+        "Haftada 2 marta"
+      ],
+      "x": "«Byuretkali idishlar va pipetkalar 10 kunda kamida 1 marta xantal kukuni yoki 0,5 foizli yuvish vositasi va 3 foizli vodorod peroksid aralashmasi bilan issiq suvda (50–60 °C) yuviladi»"
+    },
+    {
+      "q": "Distillangan suv aseptik sharoitda necha kundan ortiq saqlanmaydi?",
+      "c": "3 kundan ortiq saqlanmaydi",
+      "w": [
+        "14 kundan ortiq saqlanmaydi",
+        "10 kundan ortiq saqlanmaydi",
+        "24 soatdan ortiq saqlanmaydi"
+      ],
+      "x": "«Distillangan suv aseptik sharoitda 3 kundan ortiq saqlanmaydi»"
+    },
+    {
+      "q": "Inyeksiya uchun suv qancha muddatda ishlatiladi?",
+      "c": "24 soatdan ko'p bo'lmagan muddatda",
+      "w": [
+        "3 kundan ko'p bo'lmagan muddatda",
+        "14 kundan ko'p bo'lmagan muddatda",
+        "10 kundan ko'p bo'lmagan muddatda"
+      ],
+      "x": "«inyeksiya uchun suv esa 24 soatdan ko'p bo'lmagan muddatda ishlatiladi»"
+    },
+    {
+      "q": "Aseptik sharoitda dori tayyorlovchi xodimlarning dokali niqobi qanchalik tez-tez almashtiriladi?",
+      "c": "Har 4 soatda almashtiriladi",
+      "w": [
+        "Haftada 2 marta almashtiriladi",
+        "Har smenaning boshida almashtiriladi",
+        "14 kunda 1 marta almashtiriladi"
+      ],
+      "x": "«Aseptik sharoitda dori tayyorlovchi xodimlar shlyuzga kirishda sterilizatsiyalangan xalat, 4 qavat dokali niqob, qalpoq va bahilla kiyadi, dokali niqob har 4 soatda almashtiriladi»"
+    },
+    {
+      "q": "Dalolatnomaga ko'ra dorixona savdo zalida mikroiqlim harorati kamida qancha bo'lishi kerak?",
+      "c": "Kamida 16 °C",
+      "w": [
+        "Kamida 18 °C",
+        "Kamida 25 °C",
+        "Kamida 50 °C"
+      ],
+      "x": "«mikroiqlim (savdo zalida kamida 16 °C)»"
+    }
+  ],
+  "108": [
+    {
+      "q": "Hammomda yuvinish xonasining sig'imi qancha foizni tashkil etadi?",
+      "c": "70 foiz sig'im",
+      "w": [
+        "35 foiz sig'im",
+        "100 foiz sig'im",
+        "20 foiz sig'im"
+      ],
+      "x": "«yuvinish xonasi 70, bug'xona 20 foiz»"
+    },
+    {
+      "q": "Yuvinish xonasining hisobiy harorati va nisbiy namligi qanday?",
+      "c": "30 °C va 85–90 foiz",
+      "w": [
+        "25 °C va 65–70 foiz",
+        "30 °C va 95 foiz",
+        "18 °C va 60 foiz"
+      ],
+      "x": "«yuvinish xonasida 30 °C va 85–90 foiz»"
+    },
+    {
+      "q": "Hammomda dush har necha kishiga bittadan o'rnatiladi?",
+      "c": "15 kishiga bittadan o'rnatiladi",
+      "w": [
+        "12 kishiga bittadan o'rnatiladi",
+        "20 kishiga bittadan o'rnatiladi",
+        "35 kishiga bittadan o'rnatiladi"
+      ],
+      "x": "«suv jo'mraklari 12 kishiga bir juftdan, dush har 15 kishiga bittadan o'rnatiladi»"
+    },
+    {
+      "q": "Hovuz suvining qaysi ko'rsatkichi 0,2–0,5 mg/l oralig'ida bo'lishi kerak?",
+      "c": "Erkin qoldiq xlor",
+      "w": [
+        "Loyqalik ko'rsatkichi",
+        "Rang ko'rsatkichi",
+        "Hid ko'rsatkichi"
+      ],
+      "x": "«erkin qoldiq xlor 0,2–0,5 mg/l»"
+    },
+    {
+      "q": "Hovuz suvining 100 ml da qaysi ko'rsatkich bittadan ko'p bo'lmasligi kerak?",
+      "c": "Umumiy koliform bakteriyalar",
+      "w": [
+        "Termotolerant koliform bakteriyalar",
+        "Kolifag va stafilokokk bakteriyalar",
+        "Oltin rang stafilokokk"
+      ],
+      "x": "«100 ml da umumiy koliform bakteriyalar 1 tadan ko'p emas, termotolerant koliform, kolifag va oltin rang stafilokokk bo'lmasligi kerak»"
+    },
+    {
+      "q": "Sartaroshxonada ish o'rinlari (kreslolar) orasi qancha bo'lishi kerak?",
+      "c": "Kreslolar orasi 1,8 m",
+      "w": [
+        "Kreslolar orasi 0,7 m",
+        "Kreslolar orasi 1,2 m",
+        "Kreslolar orasi 2,8 m"
+      ],
+      "x": "«Ish o'rinlari (kreslolar) orasi 1,8 m, chekka kresloda devorgacha 0,7 m bo'lishi»"
+    },
+    {
+      "q": "Manikyur, pedikyur va kosmetik xonalarida tabiiy yoritilganlik koeffitsienti kamida qancha bo'lishi kerak?",
+      "c": "Kamida 1,5 foiz",
+      "w": [
+        "Kamida 1 foiz",
+        "Kamida 2 foiz",
+        "Kamida 3 foiz"
+      ],
+      "x": "«Tabiiy yoritilganlik koeffitsienti (TYoK) manikyur, pedikyur va kosmetik xonalarida kamida 1,5 foiz, sartarosh zalida kamida 1 foiz bo'lishi kerak»"
+    },
+    {
+      "q": "Sartaroshxonada elektr ustara pichoqlari qanday dezinfeksiya qilinadi?",
+      "c": "15 daqiqa oralatib ikki marta 70° spirt bilan artiladi",
+      "w": [
+        "Dezinfeksiyalovchi eritmada ishlanadi",
+        "Har bir mijozdan keyin sterilizatsiya qilinadi",
+        "Bakteritsid nurlatgichda ishlanadi"
+      ],
+      "x": "«elektr ustara pichoqlari 15 daqiqa oralatib ikki marta 70° spirt bilan artiladi»"
+    },
+    {
+      "q": "Sartaroshxonada umumiy tozalash qanchalik tez-tez o'tkaziladi?",
+      "c": "Har hafta kamida bir marta",
+      "w": [
+        "Kuniga kamida 2 marta",
+        "Har bir mijozdan keyin",
+        "Oyiga kamida bir marta"
+      ],
+      "x": "«Joriy tozalash: nam yig'ishtirish kuniga kamida 2 marta, har hafta kamida bir marta umumiy tozalash»"
+    },
+    {
+      "q": "Sartaroshxonada bit aniqlansa, kesilgan sochlar bilan nima qilinadi?",
+      "c": "Soch yig'ilib sinkli chelakda yoqiladi",
+      "w": [
+        "Soch yopiluvchi chiqindi idishga yig'iladi",
+        "Soch germetik idishda saqlanadi",
+        "Soch dezinfeksiyalovchi eritmada ishlanadi"
+      ],
+      "x": "«bit aniqlansa, soch yig'ilib sinkli chelakda yoqiladi»"
+    }
+  ],
+  "109": [
+    {
+      "q": "Sport hovuzlarida bir kishiga suv ko'zgusi maydoni kamida qancha bo'lishi kerak?",
+      "c": "Kamida 8 m² suv ko'zgusi",
+      "w": [
+        "Kamida 5 m² suv ko'zgusi",
+        "Kamida 3 m² suv ko'zgusi",
+        "Kamida 4 m² suv ko'zgusi"
+      ],
+      "x": "«Sport hovuzlarida bir kishiga suv ko'zgusi maydoni kamida 8 m² (maydon 1000 m² dan oshsa 10 m²)»"
+    },
+    {
+      "q": "Sport hovuzlarida suvning to'liq almashinuv vaqti qancha?",
+      "c": "8 soat vaqt",
+      "w": [
+        "6–8 soat vaqt",
+        "0,5 soat vaqt",
+        "2 soat vaqt"
+      ],
+      "x": "«Sport hovuzlarida suvning to'liq almashinuv vaqti 8 soat»"
+    },
+    {
+      "q": "Recirkulyatsion almashinuvda har bir tashrif buyuruvchi uchun sutkasiga kamida qancha yangi vodoprovod suvi qo'shiladi?",
+      "c": "Kamida 50 litr",
+      "w": [
+        "Kamida 30 litr",
+        "Kamida 2 m³",
+        "Kamida 10–15 foiz"
+      ],
+      "x": "«har bir tashrif buyuruvchi uchun sutkasiga kamida 50 litr yangi vodoprovod suvi doimiy qo'shib turiladi»"
+    },
+    {
+      "q": "Xlorlashda va suv tayyorlashning har qanday usulida pH qanday ushlab turiladi?",
+      "c": "pH 7,2–7,6 oralig'ida",
+      "w": [
+        "pH 6–9 oralig'ida",
+        "pH 7,8–9 oralig'ida",
+        "pH 6–7,2 oralig'ida"
+      ],
+      "x": "«Xlorlashda va suv tayyorlashning har qanday usulida pH 7,2–7,6 oralig'ida, 7,8 dan oshmagan holda ushlab turiladi»"
+    },
+    {
+      "q": "Hovuz suvida erkin qoldiq xlor miqdori qancha bo'lishi kerak?",
+      "c": "Kamida 0,2 va ko'pi bilan 0,5 mg/l",
+      "w": [
+        "Kamida 0,8 va ko'pi bilan 1,2 mg/l",
+        "Kamida 0,1 va ko'pi bilan 0,3 mg/l",
+        "Kamida 1,5 va ko'pi bilan 2,0 mg/l"
+      ],
+      "x": "«Erkin qoldiq xlor kamida 0,2 va ko'pi bilan 0,5 mg/l, qoldiq brom 0,8–1,2 mg/l»"
+    },
+    {
+      "q": "Qancha suvda lyamblia kistalari bo'lmasligi shart?",
+      "c": "50 litr suvda",
+      "w": [
+        "25 litr suvda",
+        "100 ml suvda",
+        "1 m³ suvda"
+      ],
+      "x": "«50 litr suvda lyamblia kistalari, 25 litr suvda gijja tuxumlari va lichinkalari bo'lmasligi shart»"
+    },
+    {
+      "q": "Yopiq hovuzlar vanna zallarida havo harorati suv haroratiga nisbatan qanday bo'lishi kerak?",
+      "c": "Havo harorati suv haroratidan 1–2° yuqori",
+      "w": [
+        "Havo harorati suv haroratidan 1–2° past",
+        "Havo harorati suv haroratiga teng",
+        "Havo harorati suv haroratidan 5° yuqori"
+      ],
+      "x": "«Yopiq hovuzlar vanna zallarida havo harorati suv haroratidan 1–2° yuqori»"
+    },
+    {
+      "q": "Sakrash hovuzlarida suv sathining yoritilganligi kamida qancha bo'lishi kerak?",
+      "c": "150 lk yoritilganlik",
+      "w": [
+        "100 lk yoritilganlik",
+        "200 lk yoritilganlik",
+        "5 lk yoritilganlik"
+      ],
+      "x": "«Suv sathining yoritilganligi kamida 100 lk (sakrash hovuzlarida 150, suv polosida 200 lk)»"
+    },
+    {
+      "q": "Hovuzda umumiy tozalash qanchalik tez-tez o'tkaziladi?",
+      "c": "Oyiga kamida bir marta",
+      "w": [
+        "Chorakda kamida bir marta",
+        "Yiliga kamida bir marta",
+        "Har kuni ish kuni oxirida"
+      ],
+      "x": "«Umumiy tozalash profilaktik ta'mirlash va keyingi dezinfeksiya bilan oyiga kamida bir marta o'tkaziladi»"
+    },
+    {
+      "q": "Suvda ichak infeksiyalari qo'zg'atuvchilari aniqlansa, nima qilinadi?",
+      "c": "Hovuz turidan qat'i nazar suv to'liq almashtiriladi",
+      "w": [
+        "Filtrlar, balans rezervuari va quvurlar yuviladi",
+        "Smenalar orasida tanaffus kiritiladi",
+        "Suv viruslarga ham tekshiriladi"
+      ],
+      "x": "«Ichak infeksiyalari yoki parazit kasalliklari qo'zg'atuvchilari yoki ko'k yiring tayoqchasi aniqlansa, hovuz turidan qat'i nazar suv to'liq almashtiriladi»"
+    }
+  ],
+  "110": [
+    {
+      "q": "Ekzogen zararli moddalar deb nimaga aytiladi?",
+      "c": "Antropogen manbalardan tuproqqa tushadigan kimyoviy moddalar",
+      "w": [
+        "Tuproqda tabiiy fon miqdorida uchraydigan kimyoviy moddalar",
+        "Neft mahsulotlari va erituvchilardan hosil bo'lgan moddalar",
+        "Tuproqqa tushadigan radioaktiv moddalar va mikroorganizmlar"
+      ],
+      "x": "«Ekzogen zararli moddalar deb tabiiy fon miqdoridan ortiq miqdorda yoki tuproq uchun xos bo'lmagan holda sanoat, qishloq xo'jaligi, transport, maishiy va boshqa antropogen manbalardan tuproqqa tushadigan, inson salomatligiga, o'simlik va hayvonot dunyosiga yoki atrof-muhitga zararli ta'sir ko'rsatishi mumkin bo'lgan kimyoviy moddalarga aytiladi»"
+    },
+    {
+      "q": "Sanoat chiqindilaridagi zaharli moddalarning 1-xavflilik sinfi qanday nomlanadi?",
+      "c": "O'ta xavfli",
+      "w": [
+        "Yuqori xavfli",
+        "O'rtacha xavfli",
+        "Kam xavfli"
+      ],
+      "x": "«1-sinf o'ta xavfli, 2-sinf yuqori xavfli, 3-sinf o'rtacha xavfli, 4-sinf kam xavfli»"
+    },
+    {
+      "q": "LD50 bo'yicha I sinf shartli chegarasi qanday?",
+      "c": "15 mg/kg gacha",
+      "w": [
+        "15–150 mg/kg",
+        "150–5000 mg/kg",
+        "5000 mg/kg dan ortiq"
+      ],
+      "x": "«LD50 bo'yicha shartli sinflar: I sinf 15 mg/kg gacha, II sinf 15–150, III sinf 150–5000, IV sinf 5000 mg/kg dan ortiq»"
+    },
+    {
+      "q": "Qaysi moddalar guruhi o'simlikka o'tishni cheklovchi ko'rsatkich bo'yicha belgilanadi?",
+      "c": "Mishyak, simob, surma, toluol, ftor, rux",
+      "w": [
+        "Benzol, stirol, vodorod sulfid, formaldegid",
+        "O'g'itlar, nitratlar, kaliy xlorid",
+        "Benz(a)piren, vanadiy, marganes, volfram, kobalt"
+      ],
+      "x": "«To'rtinchi guruh o'simlikka o'tishni cheklovchi ko'rsatkichlar: mishyak, simob, surma, toluol, ftor, rux»"
+    },
+    {
+      "q": "Nitratlar tuproqdan qayerga o'tadi?",
+      "c": "Suvga o'tadi",
+      "w": [
+        "Havoga uchadi",
+        "O'simlik orqali oziq-ovqatga tushadi",
+        "Tuproqda o'zi turadi"
+      ],
+      "x": "«benzol va stirol uchib havoni ifloslaydi, nitratlar esa suvga o'tadi, mishyak va simob o'simlik orqali oziq-ovqatga tushadi»"
+    },
+    {
+      "q": "Ruxsat etilgan maksimal konsentratsiya (REMK) nima?",
+      "c": "Moddaning ruxsat etilgan eng ko'p miqdori",
+      "w": [
+        "Moddaning yalpi miqdori uchun beriladigan taxminiy qiymat",
+        "Moddaning LD50 ko'rsatkichi bo'yicha xavflilik sinfi",
+        "Ishchi hudud havosidagi xavflilik sinfi"
+      ],
+      "x": "«REMK moddaning ruxsat etilgan eng ko'p miqdori bo'lib»"
+    },
+    {
+      "q": "Qo'rg'oshin uchun yalpi taxminiy konsentratsiya (TREK) qancha?",
+      "c": "Yalpi TREK 32,0 mg/kg",
+      "w": [
+        "Yalpi TREK 6,0 mg/kg",
+        "Yalpi TREK 10,0 mg/kg",
+        "Yalpi TREK 250 mg/kg"
+      ],
+      "x": "«qo'rg'oshin 6,0 mg/kg (ammoniy-atsetatli bufer), 10,0 mg/kg (1 N azot kislotasi), yalpi TREK 32,0 mg/kg»"
+    },
+    {
+      "q": "Tuproqda benz(a)piren uchun me'yor qancha?",
+      "c": "Benz(a)piren 0,02 mg/kg",
+      "w": [
+        "Benz(a)piren 0,3 mg/kg",
+        "Benz(a)piren 0,1 mg/kg",
+        "Benz(a)piren 2,0 mg/kg"
+      ],
+      "x": "«benz(a)piren 0,02 mg/kg, vanadiy 150»"
+    },
+    {
+      "q": "Qishloq xo'jaligi yerlarida zararli moddalar bo'yicha nimaga yo'l qo'yilmaydi?",
+      "c": "Zararli moddaning ekin va oziq-ovqat mahsulotiga o'tishiga",
+      "w": [
+        "Bolalar maydonchalarida qo'rg'oshin bilan ifloslanishga",
+        "Qo'rg'oshin 250 mg/kg dan yuqori bo'lishiga",
+        "Mis 1500 mg/kg dan yuqori bo'lishiga"
+      ],
+      "x": "«Bunda zararli moddaning ekin va oziq-ovqat mahsulotiga o'tishiga yo'l qo'yilmaydi»"
+    },
+    {
+      "q": "Pestitsidlardan geptaxlor uchun taxminiy konsentratsiya (TREK) qancha?",
+      "c": "Geptaxlor 0,1 mg/kg",
+      "w": [
+        "Geptaxlor 0,15 mg/kg",
+        "Geptaxlor 0,5 mg/kg",
+        "Geptaxlor 1,15 mg/kg"
+      ],
+      "x": "«DDT 0,5, geptaxlor 0,1, malation 0,15, diazinon 1,15, dimetoat 1,15, abamektin 0,5 mg/kg»"
+    }
+  ]
+}
