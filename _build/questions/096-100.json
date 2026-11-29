@@ -1,0 +1,512 @@
+{
+  "100": [
+    {
+      "q": "Suvning rangi qanday aniqlanadi?",
+      "c": "Distillangan suv bilan solishtirib, graduslarda",
+      "w": [
+        "Kolbada chayqatib, besh balli tizimda",
+        "Termometrni suvga 15-30 sm botirib",
+        "Gener silindri va shrift yordamida, 30 sm dan kam emas"
+      ],
+      "x": "«Rang distillangan suv bilan solishtirib, graduslarda aniqlanadi va 20 gradusdan oshmasligi kerak.»"
+    },
+    {
+      "q": "Suvning hid va ta'mi qanday tizimda baholanadi?",
+      "c": "Besh balli tizimda baholanadi",
+      "w": [
+        "Graduslarda baholanadi, 20 gradusdan oshmasligi kerak",
+        "Tiniqlik silindrida baholanadi, 30 sm dan kam emas",
+        "Loyqalik bo'yicha baholanadi, 1,5 mg/dm3 dan oshmaydi"
+      ],
+      "x": "«Hid va ta'm besh balli tizimda baholanadi va O'zMSt 133:2024 bo'yicha ikki balldan oshmasligi kerak.»"
+    },
+    {
+      "q": "Suv harorati qanday o'lchanadi?",
+      "c": "Termometr suvga 15-30 sm botirilib, 5 daqiqadan so'ng",
+      "w": [
+        "Termometr suvga 0,5-1 metr botirilib, 5 daqiqadan so'ng",
+        "Termometr suvga 15-30 sm botirilib, 2 soatdan so'ng",
+        "Termometr suvga 15-30 sm botirilib, 10-15 daqiqadan so'ng"
+      ],
+      "x": "«Haroratni termometr suvga 15-30 sm botirilib, 5 daqiqadan so'ng o'lchanadi.»"
+    },
+    {
+      "q": "Varaqada olingan soat aniq yozilmasa, laboratoriya nimani baholay olmaydi?",
+      "c": "Natijaning saqlash muddatiga mosligini",
+      "w": [
+        "Suvning manbadagi haroratini",
+        "Namuna olish sharoitini",
+        "Ob-havo sharoitining ta'sirini"
+      ],
+      "x": "«Aniq vaqt bo'lmasa, laboratoriya natijaning saqlash muddatiga mosligini baholay olmaydi.»"
+    },
+    {
+      "q": "Sanitar-topografik tavsiflash xaritasida suv olish nuqtasi atrofidagi qaysi ma'lumotlar yoziladi?",
+      "c": "Ifloslovchi o'choqlar: oqava chiqarish joylari va axlatxonalar",
+      "w": [
+        "Tiniqlik, rang, hid va ta'm ballari, namuna olingan kun va soat",
+        "Xulosa va suvni tozalash bo'yicha zarur tadbirlar",
+        "Namunalar soni, idish va hajm, namuna olish joyi va usuli"
+      ],
+      "x": "«Xaritada shuningdek suv olish nuqtasi atrofida ifloslovchi o'choqlar, ya'ni oqava chiqarish joylari va axlatxonalar, qishloq xo'jaligi maydonlari bilan bog'liqligi, pestitsid va mineral o'g'it qo'llanilishi, mumkin bo'lgan suv olish usullari, sanitar himoya hududi borligi, suv orqali tarqaladigan kasalliklar kuzatilganligi hamda laboratoriya va joyida o'tkazilgan organoleptik, fizik-kimyoviy natijalar yoziladi.»"
+    },
+    {
+      "q": "Dalolatnomaning oxiridagi xulosa nimani asoslashi kerak?",
+      "c": "Manbaning suv ta'minoti uchun yaroqliligi haqidagi fikrni",
+      "w": [
+        "Namunalar soni va idish hajmini",
+        "Joyida aniqlangan organoleptik ko'rsatkichlarni",
+        "Tekshirish sanasi va namuna olish usulini"
+      ],
+      "x": "«Xulosa manbaning suv ta'minoti uchun yaroqliligi haqidagi fikrni asoslashi va suvni tozalash bo'yicha zarur tadbirlarni ko'rsatishi kerak.»"
+    },
+    {
+      "q": "Joyida aniqlangan ko'rsatkichlar qaysi qiymatlar bilan solishtiriladi?",
+      "c": "O'zMSt 133:2024 qiymatlari",
+      "w": [
+        "Sanitariya-topografik tekshirish qiymatlari",
+        "Namuna olish varaqasidagi qiymatlar",
+        "Laboratoriya mudiri belgilagan qiymatlar"
+      ],
+      "x": "«Joyida aniqlangan ko'rsatkichlar O'zMSt 133:2024 qiymatlari bilan solishtiriladi: ta'm va hid 2 ball, rangdorlik 20 daraja, loyqalik 1,5 mg/dm3, pH 6-9.»"
+    },
+    {
+      "q": "Natija ruxsat etilgan chegaradan chiqsa, sabab qayerdan izlanadi?",
+      "c": "Manba atrofidagi ifloslanish yoki tozalash inshooti holati",
+      "w": [
+        "Daryo kengligi, o'rtacha chuqurligi yoki suv sarfi",
+        "Tekshirish sanasi, namunalar soni yoki idish hajmi",
+        "Qirg'oqlar va tubning xarakteri yoki suv sarfi"
+      ],
+      "x": "«Chegaradan chiqsa, sabab izlanadi: manba atrofidagi ifloslanish, tozalash inshootining holati yoki quvur sharoiti.»"
+    },
+    {
+      "q": "Namuna manbadagi suvning qaysi qismlaridan olinadi?",
+      "c": "Manbadagi suvning ustki qismidan va manba tubidan",
+      "w": [
+        "Daryo o'rtasidan va qirg'oqdan",
+        "Vodoprovod jo'mragidan va quduqdan",
+        "Qirg'oqdan, o'rtadan va sathdan 0,5-1 metr chuqurlikdan"
+      ],
+      "x": "«Namuna manbadagi suvning ustki qismidan va manba tubidan 2 litrdan kam bo'lmagan hajmda olinadi.»"
+    },
+    {
+      "q": "Fizik-kimyoviy tekshirish namuna olingandan keyin qancha vaqt ichida o'tkaziladi?",
+      "c": "2 soat ichida",
+      "w": [
+        "10-15 daqiqa ichida",
+        "5 daqiqa ichida",
+        "15-30 daqiqa ichida"
+      ],
+      "x": "«Fizik-kimyoviy tekshirish namuna olingandan keyin 2 soat ichida o'tkaziladi.»"
+    }
+  ],
+  "096": [
+    {
+      "q": "Mikroiqlim deganda nima tushuniladi?",
+      "c": "Bino ichki muhitining iqlimi",
+      "w": [
+        "Xonadagi havo namligining kun davomidagi o'zgarishi",
+        "Atmosfera bosimining kun davomidagi o'zgarishi",
+        "Simobli termometr ko'rsatkichlarining umumiy yig'indisi"
+      ],
+      "x": "«Mikroiqlim deganda harorat, namlik, havo harakatining tezligi hamda atrofdagi yuzalarning, shu jumladan ishlab chiqarish jihozlarining, harorati bilan tavsiflanadigan bino ichki muhitining iqlimi tushuniladi.»"
+    },
+    {
+      "q": "Kattalar uchun o'rtacha havo harorati qaysi balandlikda va nechta nuqtada o'lchanadi?",
+      "c": "Poldan 1,5 m balandlikda, beshta nuqtada",
+      "w": [
+        "Poldan 10 sm balandlikda, uchta nuqtada",
+        "Shiftdan 15-20 sm pastda, beshta nuqtada",
+        "Devor yonida 10-15 sm balandlikda, beshta nuqtada"
+      ],
+      "x": "«O'rtacha harorat kattalar uchun poldan 1,5 m balandlikda, beshta nuqtada, ya'ni xonaning to'rt burchagida va o'rtasida, o'lchanib, o'rtacha arifmetik qiymat olinadi.»"
+    },
+    {
+      "q": "Yopiq xonalarda kichik havo tezligi qaysi asbob yordamida aniqlanadi?",
+      "c": "Katatermometr",
+      "w": [
+        "Qanotli anemometr",
+        "Kosachali anemometr",
+        "Aspiratsion psixrometr"
+      ],
+      "x": "«Yopiq xonalarda kichik tezlik, 0,1-0,2 m/s gacha, katatermometr bilan aniqlanadi: spirtning 38 dan 35 darajagacha tushish vaqti o'lchanadi va sovish tezligi H = F / a formulasi bilan hisoblanadi.»"
+    },
+    {
+      "q": "Qanotli anemometr havo harakati tezligini qaysi oraliqda o'lchaydi?",
+      "c": "0,3-12 m/s oralig'ida",
+      "w": [
+        "1-20 m/s oralig'ida",
+        "0,1-0,2 m/s oralig'ida",
+        "0,1-0,3 m/s oralig'ida"
+      ],
+      "x": "«Havo harakati tezligi qanotli anemometr bilan 0,3-12 m/s, kosachali anemometr bilan 1-20 m/s oralig'ida o'lchanadi.»"
+    },
+    {
+      "q": "Katatermometr yordamida sovish tezligini hisoblash uchun nima o'lchanadi?",
+      "c": "Spirtning 38 dan 35 darajagacha tushish vaqti",
+      "w": [
+        "Quruq va ho'llangan termometr ko'rsatkichlari farqi",
+        "Odam tana harorati va atrof harorati orasidagi farq",
+        "Quticha devorlarining ko'tarilish vaqti"
+      ],
+      "x": "«Yopiq xonalarda kichik tezlik, 0,1-0,2 m/s gacha, katatermometr bilan aniqlanadi: spirtning 38 dan 35 darajagacha tushish vaqti o'lchanadi va sovish tezligi H = F / a formulasi bilan hisoblanadi.»"
+    },
+    {
+      "q": "Xonada vertikal bo'yicha haroratning o'zgarishi qancha chegaradan oshmasligi kerak?",
+      "c": "1,5-2,0 darajadan oshmasligi kerak",
+      "w": [
+        "2 darajadan oshmasligi kerak",
+        "0,1-0,2 darajadan oshmasligi kerak",
+        "10-15 darajadan oshmasligi kerak"
+      ],
+      "x": "«Gorizontal yo'nalishda o'zgarish 2 darajadan, vertikalda 1,5-2,0 darajadan oshmasligi kerak.»"
+    },
+    {
+      "q": "Kattalar uchun komfort zonada havo harorati va havo tezligi qancha bo'ladi?",
+      "c": "17-18 daraja, 0,1 m/s",
+      "w": [
+        "24-25 daraja, 0,1-0,2 m/s",
+        "21-22 daraja, 0,1-0,2 m/s",
+        "18-19 daraja, 0,2-0,4 m/s"
+      ],
+      "x": "«Kattalar uchun komfort zonada havo harorati 17-18 daraja, nisbiy namlik 40-60 foiz va havo tezligi 0,1 m/s bo'ladi.»"
+    },
+    {
+      "q": "Yangi tug'ilgan bolalar uchun yozda havo harorati qancha bo'lgani ma'qul?",
+      "c": "18-19 daraja",
+      "w": [
+        "24-25 daraja",
+        "21-22 daraja",
+        "17-18 daraja"
+      ],
+      "x": "«Yangi tug'ilgan bolalar uchun havo harorati qishda 24-25, bahor va kuzda 21-22, yozda 18-19 daraja, nisbiy namlik 40-60 foiz, havo tezligi 0,1-0,2 m/s atrofida bo'lgani ma'qul.»"
+    },
+    {
+      "q": "Xona haroratini tekshirish nima sababdan kun davomida takrorlanadi?",
+      "c": "Ko'rsatkich faslga va odamlar soniga bog'liq",
+      "w": [
+        "Barometr bosimi namlik hisobiga ta'sir qiladi",
+        "Termometr turg'unlashgandan keyin ko'rsatkich yoziladi",
+        "Quticha devorlari bosim o'zgarganda ko'tariladi"
+      ],
+      "x": "«Xona haroratini bir marta tekshirish natijasi to'liq emas, chunki ko'rsatkich faslga, isitish moslamasining turiga, odamlar soniga va ularning bo'lish vaqtiga bog'liq.»"
+    },
+    {
+      "q": "Maktab xonasida harorat va nisbiy namlik qancha bo'lishi lozim?",
+      "c": "Harorat 20 daraja, nisbiy namlik 40-60 foiz",
+      "w": [
+        "Harorat 17-18 daraja, nisbiy namlik 40-60 foiz",
+        "Harorat 20 daraja, havo tezligi 0,1 m/s",
+        "Harorat 24-25 daraja, nisbiy namlik 40-60 foiz"
+      ],
+      "x": "«Ular xona vazifasiga mos qiymatlar bilan solishtiriladi, masalan maktab xonasida harorat 20 daraja, nisbiy namlik 40-60 foiz bo'lishi lozim.»"
+    }
+  ],
+  "097": [
+    {
+      "q": "Absolyut namlik nima?",
+      "c": "Havodagi suv bug'ining miqdori",
+      "w": [
+        "Nam termometr ko'rsatishi bo'yicha maksimal namlik jadvaldan",
+        "Quruq va ho'llangan termometr ko'rsatkichlarining farqi",
+        "Tekshirish vaqtidagi barometr bosimi"
+      ],
+      "x": "«Absolyut namlik havodagi suv bug'ining miqdori bo'lib, simob ustunining millimetrlarida ifodalanadi.»"
+    },
+    {
+      "q": "Maksimal namlik nima?",
+      "c": "Berilgan haroratda havo sig'dira oladigan eng ko'p suv bug'i miqdori",
+      "w": [
+        "Havodagi suv bug'ining simob ustunidagi miqdori",
+        "Havoning to'yinish darajasini ko'rsatuvchi foiz",
+        "Quruq termometr harorati bo'yicha jadvaldan olingan qiymat"
+      ],
+      "x": "«Maksimal namlik berilgan haroratda havo sig'dira oladigan eng ko'p suv bug'i miqdori.»"
+    },
+    {
+      "q": "Nisbiy namlik nima?",
+      "c": "Absolyut namlikning maksimal namlikka foizlardagi nisbati",
+      "w": [
+        "Nam termometr ko'rsatishi bo'yicha maksimal namlik",
+        "Quruq termometr harorati bo'yicha maksimal namlik",
+        "Quruq va ho'llangan termometrlar farqining foizi"
+      ],
+      "x": "«Nisbiy namlik esa absolyut namlikning maksimal namlikka foizlardagi nisbatidir.»"
+    },
+    {
+      "q": "Gigiyenik baholashda asosan nisbiy namlik nima sababdan ishlatiladi?",
+      "c": "Havoning to'yinish darajasini ko'rsatadi",
+      "w": [
+        "Simob ustunining millimetrlarida ifodalanadi",
+        "Termometrlarni radiatsion nur ta'siridan himoya qiladi",
+        "Asbob turi natija aniqligiga ta'sir qiladi"
+      ],
+      "x": "«Gigiyenik baholashda asosan nisbiy namlik ishlatiladi, chunki u havoning to'yinish darajasini ko'rsatadi.»"
+    },
+    {
+      "q": "Havo quruq bo'lsa, quruq va ho'llangan termometr ko'rsatkichlari farqi qanday bo'ladi?",
+      "c": "Shunchalik katta bo'ladi",
+      "w": [
+        "Absolyut namlikka teng bo'ladi",
+        "Barometr bosimiga teng bo'ladi",
+        "Maksimal namlikka teng bo'ladi"
+      ],
+      "x": "«Havo qanchalik quruq bo'lsa, ikki termometr ko'rsatkichining farqi shunchalik katta bo'ladi.»"
+    },
+    {
+      "q": "Absolyut namlik formulasida F nimani bildiradi?",
+      "c": "Nam termometr ko'rsatishi bo'yicha maksimal namlikni",
+      "w": [
+        "Quruq termometr harorati bo'yicha maksimal namlikni",
+        "Tekshirish vaqtidagi barometr bosimini",
+        "Quruq termometr ko'rsatishini"
+      ],
+      "x": "«Birinchisi nam termometr ko'rsatishi bo'yicha maksimal namlik F, ikkinchisi quruq termometr harorati bo'yicha maksimal namlik F1.»"
+    },
+    {
+      "q": "Absolyut namlik formulasida barometr bosimining 755 ga bo'linishi nimani hisobga oladi?",
+      "c": "Bosim o'zgarishi hisobga olinadi",
+      "w": [
+        "Harorat o'zgarishi hisobga olinadi",
+        "Namlik o'zgarishi hisobga olinadi",
+        "Termometrlar farqi hisobga olinadi"
+      ],
+      "x": "«Shu tarzda bosim o'zgarishi hisobga olinadi.»"
+    },
+    {
+      "q": "Hisoblash misolida nisbiy namlik qancha chiqdi va qanday baholandi?",
+      "c": "Taxminan 59 foiz, 40-60 foiz oraliqda",
+      "w": [
+        "Taxminan 12,8 foiz, 40 foizdan past",
+        "Taxminan 10,3 foiz, havo quruq",
+        "Taxminan 17,5 foiz, 60 foizdan yuqori"
+      ],
+      "x": "«Nisbiy namlik K1 = 10,3 / 17,5 x 100 = taxminan 59 foiz. Bu qiymat aholi yashaydigan xonalar uchun 40-60 foiz oraliqda, demak havo namligi qulay.»"
+    },
+    {
+      "q": "Nisbiy namlik natijasi 40 foizdan past chiqsa, havo qanday baholanadi?",
+      "c": "Havo quruq deb baholanadi",
+      "w": [
+        "Havo nam deb baholanadi",
+        "Havo qulay deb baholanadi",
+        "Havo to'yingan deb baholanadi"
+      ],
+      "x": "«Agar natija 40 foizdan past chiqsa, havo quruq, 60 foizdan yuqori bo'lsa nam deb baholanadi va xonani shamollatish yoki namlikni sozlash choralari ko'riladi.»"
+    },
+    {
+      "q": "Davolash-profilaktika muassasalari palatalarida qish faslida nisbiy namlik qancha bo'lishi kerak?",
+      "c": "Qishda 30-50 foiz bo'lishi kerak",
+      "w": [
+        "Qishda 40-60 foiz bo'lishi kerak",
+        "Fasldan qat'i nazar 40-60 foiz bo'lishi ma'qul",
+        "Bolalar muassasalarida 40-60 foiz bo'lishi kerak"
+      ],
+      "x": "«Nisbiy namlik xonaning vazifasiga mos oraliq bilan solishtiriladi: aholi yashaydigan xonalarda, maktab va bolalar muassasalarida 40-60 foiz, davolash-profilaktika muassasalarining palatalarida qish faslida 30-50 foiz bo'lishi kerak.»"
+    }
+  ],
+  "098": [
+    {
+      "q": "Ishlab chiqarish xonalari havosining kimyoviy tarkibiga ta'sir etuvchi asosiy omil qaysi?",
+      "c": "Texnologik jarayon",
+      "w": [
+        "Ventilyatsiya tizimi",
+        "Namuna olish nuqtalari",
+        "Yutish muhitlari"
+      ],
+      "x": "«Asosiysi texnologik jarayon bo'lib, kimyoviy moddalar xom ashyo sifatida qo'llanishi yoki hosil bo'lishi bilan bog'liq.»"
+    },
+    {
+      "q": "Ish joyi havosi deb nimaga aytiladi?",
+      "c": "Yer sathidan 2 m balandlikdagi ish joylari joylashgan kenglikka",
+      "w": [
+        "Ish kunining 50 foizi yoki kamida 2 soati o'tadigan joyga",
+        "Havo tezligi reometr bilan belgilanadigan kenglikka",
+        "Namuna beshta nuqtada olinadigan kenglikka"
+      ],
+      "x": "«Ish joyi havosi deb yer sathidan 2 m balandlikdagi doimiy yoki vaqtinchalik ish joylari joylashgan kenglikka aytiladi.»"
+    },
+    {
+      "q": "Doimiy ish joyi deb nimaga aytiladi?",
+      "c": "Ish kunining 50 foizi yoki kamida 2 soati o'tadigan joyga",
+      "w": [
+        "Yer sathidan 2 m balandlikdagi ish joylari joylashgan kenglikka",
+        "Namuna beshta nuqtada olinadigan joyga",
+        "Havo tezligi reometr bilan belgilanadigan joyga"
+      ],
+      "x": "«Doimiy ish joyi deb ish kunining 50 foizi yoki kamida 2 soati o'tadigan joyga aytiladi.»"
+    },
+    {
+      "q": "Bir vaqtlik usul qachon qo'llanadi?",
+      "c": "Modda havoda ko'p bo'lganda",
+      "w": [
+        "Modda havoda kam bo'lganda, aspirator yordamida",
+        "Ventilyatsiya tizimi ishlamaganda, reometr yordamida",
+        "Namuna uch ish joyidan olinganda, protokolga"
+      ],
+      "x": "«Bir vaqtlik usul yuqori sezgir bo'lib, modda havoda ko'p bo'lganda qo'llanadi.»"
+    },
+    {
+      "q": "Havo namunasini olishning aspiratsion usuli nimadan iborat?",
+      "c": "Ma'lum miqdordagi havoni yutish muhitlari orqali o'tkazib, moddani ajratib olish",
+      "w": [
+        "Ma'lum hajmdagi idishni tekshiriladigan havo bilan bir yo'la to'ldirish",
+        "Havoni changyutgich yordamida reometr orqali tortib olish",
+        "Namunani 330-shakldagi protokolga yozib, qiymatlarni solishtirish"
+      ],
+      "x": "«Havo namunalari ikki usul bilan olinadi: aspiratsion usul, ya'ni ma'lum miqdordagi havoni maxsus yutish muhitlari orqali o'tkazib, aniqlanayotgan moddani ajratib olish; bir vaqtlik usul, ya'ni ma'lum hajmdagi idishni tekshiriladigan havo bilan bir yo'la to'ldirish.»"
+    },
+    {
+      "q": "Suyuq yutish muhitlari qaysi moslamalarga joylanadi?",
+      "c": "Petri, Polejayev, Drexsler, Zaytsev moslamalariga",
+      "w": [
+        "AFA filtr, silikagel, faollashtirilgan ko'mir moslamalariga",
+        "Allonj, filtr va ushlagichlarga",
+        "Reometr, aspirator va changyutgich moslamalariga"
+      ],
+      "x": "«Qattiq muhitlar allonj, filtr va ushlagichlarga, suyuq muhitlar esa Petri, Polejayev, Drexsler, Zaytsev moslamalariga joylanadi.»"
+    },
+    {
+      "q": "Yutish muhitidan o'tayotgan havo tezligi qaysi asbob bilan belgilanadi?",
+      "c": "Reometr",
+      "w": [
+        "Aspirator",
+        "Changyutgich",
+        "Allonj"
+      ],
+      "x": "«Yutish muhitidan o'tayotgan havo tezligi reometr bilan belgilanadi.»"
+    },
+    {
+      "q": "Havodagi kimyoviy moddalar natijalari qaysi hujjat bo'yicha baholanadi?",
+      "c": "GOST 12.1.005-88 bo'yicha",
+      "w": [
+        "330-shakldagi protokol bo'yicha",
+        "Reometr ko'rsatkichi bo'yicha",
+        "Texnologik jarayon bo'yicha"
+      ],
+      "x": "«Natijalar GOST 12.1.005-88 bo'yicha baholanadi: aniqlangan konsentratsiya shu modda uchun ish zonasi havosidagi ruxsat etilgan qiymat bilan solishtiriladi.»"
+    },
+    {
+      "q": "Birinchi xavflilik sinfidagi kimyoviy moddalar ustidan davriy nazorat qanday o'tkaziladi?",
+      "c": "10 kunda bir marta",
+      "w": [
+        "Oyda bir marta",
+        "Kamida chorakda bir marta",
+        "Ish kunida bir marta"
+      ],
+      "x": "«Kimyoviy moddalar ustidan davriy nazorat xavflilik sinfiga qarab o'tkaziladi: birinchi sinf moddalar 10 kunda bir marta, ikkinchi sinf oyda bir marta, uchinchi va to'rtinchi sinf kamida chorakda bir marta.»"
+    },
+    {
+      "q": "Havo namunasini aniqlash usulining umumiy xatosi qancha chegaradan oshmasligi kerak?",
+      "c": "25 foizdan oshmaydigan bo'lishi",
+      "w": [
+        "50 foizdan oshmaydigan bo'lishi",
+        "20 foizdan oshmaydigan bo'lishi",
+        "2 foizdan oshmaydigan bo'lishi"
+      ],
+      "x": "«Aniqlash usuli ruxsat etilgan qiymatning kamida yarmini topa oladigan, umumiy xatosi 25 foizdan oshmaydigan bo'lishi shart.»"
+    }
+  ],
+  "099": [
+    {
+      "q": "Taomning o'rtacha massasi qanday topiladi?",
+      "c": "Uch porsiyani alohida tortib, yig'indini 3 ga bo'lish",
+      "w": [
+        "Turli patnislardan tasodifiy olingan 10 donani tortib aniqlash",
+        "Bir porsiyani tortib, natijani 3 ga ko'paytirish",
+        "Uch porsiyani tortib, yig'indini 10 ga bo'lish"
+      ],
+      "x": "«Taomning o'rtacha massasi uch porsiyani alohida tortib, yig'indini 3 ga bo'lish bilan topiladi, massaning chetlanishi ± 3 foizdan oshmasligi kerak.»"
+    },
+    {
+      "q": "Shtukali yarim tayyor mahsulotning o'rtacha massasi qanday aniqlanadi?",
+      "c": "Turli patnislardan tasodifiy olingan 10 donani tortib",
+      "w": [
+        "Uch porsiyani alohida tortib, yig'indini 3 ga bo'lib",
+        "Bitta patnisdan olingan 10 donani tortib",
+        "Uch donani tortib, yig'indini 3 ga bo'lib"
+      ],
+      "x": "«Shtukali yarim tayyor mahsulot va qandolat mahsulotining o'rtacha massasi turli patnislardan tasodifiy olingan 10 donani tortib aniqlanadi.»"
+    },
+    {
+      "q": "Taomning kaloriyasi nima bo'yicha hisoblanadi?",
+      "c": "Oqsil, yog' va uglevod miqdori bo'yicha",
+      "w": [
+        "Mikroorganizmlar umumiy soni bo'yicha",
+        "Ishlatilgan premiks miqdori bo'yicha",
+        "Porsiya massasi bo'yicha"
+      ],
+      "x": "«Taomning kaloriyasi uning kimyoviy tarkibi, ya'ni oqsil, yog' va uglevod miqdori bo'yicha hisoblanadi, shu sababli namuna taomning laboratoriyada kimyoviy tahlil qilishga yetarli bo'lgan haqiqiy ulushini ifodalashi kerak.»"
+    },
+    {
+      "q": "Bakteriologik ekspertizada sifat ko'rsatkichi nimani bildiradi?",
+      "c": "Ichak tayoqchasi guruhi va patogen mikroorganizmlar bor-yo'qligini",
+      "w": [
+        "Mahsulot massasi birligidagi mikroorganizmlar umumiy sonini",
+        "Ishlatilgan premiks miqdori va vaqtini",
+        "Taomning qattiq va suyuq qismlari massasini"
+      ],
+      "x": "«Tayyor taomlar va mahsulotlarning bakteriyalar bilan ifloslanishi sanitariya-epidemiologik ekspertizada aniqlanadi: miqdoriy ko'rsatkich mahsulot massasi birligidagi mikroorganizmlar umumiy sonini, sifat ko'rsatkichi esa ichak tayoqchasi guruhi va patogen mikroorganizmlar, ya'ni salmonella va listeriya, bor-yo'qligini bildiradi.»"
+    },
+    {
+      "q": "Bakteriologik tekshiruv uchun namuna qanday olinadi?",
+      "c": "Steril idishga, steril asbob bilan, boshqa namunalardan oldin",
+      "w": [
+        "Toza idishga, oddiy asbob bilan, boshqa namunalardan keyin",
+        "Plombalanadigan idishga, pergamentga o'rab, aktdagi tartibda",
+        "Steril idishga, tarqatishdan keyin, qozon aralashtirilgach"
+      ],
+      "x": "«Namuna steril idishga, steril asbob bilan, boshqa namunalardan oldin olinadi.»"
+    },
+    {
+      "q": "Sutkalik namuna qachon olinib saqlanadi?",
+      "c": "Taomlar tarqatilishidan oldin har bir ovqat tayyorlash partiyasidan",
+      "w": [
+        "Taomlar tarqatilgandan keyin har bir tashrif buyuruvchidan",
+        "Vitaminlashtirishdan oldin har bir premiks partiyasidan",
+        "Tekshiruv oxirida har bir porsiyadan"
+      ],
+      "x": "«Taomlar tarqatilishidan oldin har bir ovqat tayyorlash partiyasidan sutkalik namuna olinib saqlanadi.»"
+    },
+    {
+      "q": "Vitaminlashtirilgan taomni isitish nima sababdan tavsiya etilmaydi?",
+      "c": "Vitamin issiqda buziladi",
+      "w": [
+        "Boyitish tibbiyot xodimi nazorati ostida amalga oshiriladi",
+        "Vitamin miqdori laboratoriyada aniqlanadi",
+        "Mikroblar issiqda ko'payadi"
+      ],
+      "x": "«Vitaminlashtirilgan taomni isitish tavsiya etilmaydi, chunki vitamin issiqda buziladi, aralashma, ya'ni premiks, ko'rsatmadagi tartib bo'yicha qo'llanadi.»"
+    },
+    {
+      "q": "Boyitilgan taomdan namuna qachon olinadi?",
+      "c": "Vitaminlashtirishdan keyin, tarqatishdan oldin",
+      "w": [
+        "Vitaminlashtirishdan oldin, tarqatishdan keyin",
+        "Tekshiruv boshida, vitaminlashtirishdan oldin",
+        "Tarqatishdan keyin, premiks qo'shishdan oldin"
+      ],
+      "x": "«Boyitilgan taomdan namuna vitaminlashtirishdan keyin, tarqatishdan oldin olinadi, bunda ishlatilgan premiks miqdori va vaqti yozib qo'yiladi.»"
+    },
+    {
+      "q": "Sut kokteyllari namunasi laboratoriyaga qancha vaqt ichida topshiriladi?",
+      "c": "2 soat ichida topshiriladi",
+      "w": [
+        "4-6 soat ichida topshiriladi",
+        "4-8 soat ichida topshiriladi",
+        "6 soat ichida topshiriladi"
+      ],
+      "x": "«Namunalar zudlik bilan laboratoriyaga yetkaziladi, imkon bo'lmasa 4-6 soatdan kechiktirmay, sut kokteyllari 2 soat ichida topshiriladi.»"
+    },
+    {
+      "q": "Qoldiq namunalarni yo'q qilish uchun kimning ruxsati zarur?",
+      "c": "Laboratoriya mudirining ruxsati",
+      "w": [
+        "Tibbiyot xodimining nazorati",
+        "Namunani olgan shaxsning imzosi",
+        "Sanitariya vrachining xulosasi"
+      ],
+      "x": "«Qoldiq namunalar tekshiruv tugaguncha va natija berilguncha 4-8 daraja haroratda sovitgichda saqlanadi, keyin laboratoriya mudiri ruxsati bilan yo'q qilinadi.»"
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "091": [
+    {
+      "q": "Aneroid atmosfera bosimining o'zgarishini qanday ifodalaydi?",
+      "c": "Quticha devorlarining ko'tarilishi yoki puchayishi orqali",
+      "w": [
+        "Simobning naycha bo'ylab ko'tarilishi va pasayishi orqali",
+        "Havo yo'nalishini bir tekisda tashkil qilish orqali",
+        "Ayol sochi uzunligining o'zgarishi orqali"
+      ],
+      "x": "«Metall barometr, ya'ni aneroid, bosim o'zgarishini quticha devorlarining ko'tarilishi yoki puchayishi bilan ifodalaydi.»"
+    },
+    {
+      "q": "Simobli barometr ko'rsatkichi nima sababdan haroratga qarab to'g'rilanadi?",
+      "c": "Harorat ko'tarilganda simob kengayadi va naycha orqali yuqoriroq ko'tariladi",
+      "w": [
+        "Harorat ko'tarilganda simob puchayadi va naycha orqali pastroq ko'tariladi",
+        "Ho'llangan termometr bug'lanish tufayli pastroq haroratni ko'rsatadi",
+        "Quticha devorlari ko'tarilishi yoki puchayishi tufayli shkala o'zgaradi"
+      ],
+      "x": "«Simobli barometr ko'rsatkichini tashqi muhit haroratiga qarab to'g'rilash kerak, chunki harorat ko'tarilganda simob kengayadi va naycha orqali yuqoriroq ko'tariladi.»"
+    },
+    {
+      "q": "Simobli barometr ko'rsatkichiga tuzatish kiritishda qanday amal bajariladi?",
+      "c": "Kengayish koeffitsienti barometr va termometr ko'rsatkichiga ko'paytiriladi",
+      "w": [
+        "Barometr ko'rsatkichi termometr ko'rsatkichiga bo'linadi",
+        "Quruq termometr ko'rsatkichidan ho'llangan termometr ko'rsatkichi ayriladi",
+        "Kengayish koeffitsienti 755 ga bo'linib, barometr ko'rsatkichiga qo'shiladi"
+      ],
+      "x": "«Tuzatish simobning kengayish koeffitsienti 0,000163 ni barometr ko'rsatkichiga va termometr ko'rsatkichiga ko'paytirish bilan topiladi.»"
+    },
+    {
+      "q": "Termometr ko'rsatkichi musbat bo'lsa, topilgan tuzatish barometr ko'rsatkichiga nisbatan qanday qo'llanadi?",
+      "c": "Barometr ko'rsatkichidan ayriladi",
+      "w": [
+        "Barometr ko'rsatkichiga qo'shiladi",
+        "Barometr ko'rsatkichiga ko'paytiriladi",
+        "Barometr ko'rsatkichiga bo'linadi"
+      ],
+      "x": "«Termometr ko'rsatkichi musbat bo'lsa, topilgan tuzatish barometr ko'rsatkichidan ayriladi, manfiy bo'lsa qo'shiladi.»"
+    },
+    {
+      "q": "Barograf qanday asbob?",
+      "c": "Atmosfera bosimini uzluksiz yozib boruvchi asbob",
+      "w": [
+        "Havo namligini uzluksiz yozib boruvchi asbob",
+        "Havo yo'nalishini bir tekisda tashkil qiluvchi asbob",
+        "Termometrlarni radiatsion nur ta'siridan himoya qiluvchi asbob"
+      ],
+      "x": "«Barograf atmosfera bosimini uzluksiz yozib boruvchi asbob bo'lib, mikroiqlim kuzatuvlarida termograf va gigrograf bilan birga qo'llanadi.»"
+    },
+    {
+      "q": "Aspiratsion psixrometr statik psixrometrdan nimasi bilan farq qiladi?",
+      "c": "Termometrlarni radiatsion nur ta'siridan himoya qiladi",
+      "w": [
+        "Namlikni aylanuvchi barabandagi qog'oz lentaga yozib boradi",
+        "Quruq termometr o'rniga faqat ho'llangan termometrdan foydalanadi",
+        "Simob ustunini maxsus ventil yordamida nolga tenglaydi"
+      ],
+      "x": "«Aspiratsion psixrometr statik psixrometrdan shu bilan farq qiladiki, unga o'rnatilgan moslama termometr ko'rsatkichlarini aniqlashdan oldin havo yo'nalishini bir tekisda tashkil qiladi va termometrlarni radiatsion nur ta'siridan himoya qiladi.»"
+    },
+    {
+      "q": "Psixrometrdagi ho'llangan termometr nimani ko'rsatadi?",
+      "c": "Bug'lanish tufayli pastroq haroratni",
+      "w": [
+        "Havo haroratini, ya'ni quruq termometr ko'rsatkichini",
+        "Maksimal namlikni jadvaldan",
+        "Tekshirish vaqtidagi barometr bosimini"
+      ],
+      "x": "«Psixrometr ikkita termometrdan iborat: quruq termometr havo haroratini, ho'llangan termometr esa bug'lanish tufayli pastroq haroratni ko'rsatadi.»"
+    },
+    {
+      "q": "Absolyut namlikni nisbiy namlikka o'tkazish formulasida F1 nimani bildiradi?",
+      "c": "Quruq termometr harorati bo'yicha maksimal namlikni",
+      "w": [
+        "Nam termometr ko'rsatishi bo'yicha maksimal namlikni",
+        "Tekshirish vaqtidagi barometr bosimini",
+        "Quruq va nam termometr ko'rsatkichlari farqini"
+      ],
+      "x": "«Bu yerda K1 nisbiy namlik, K absolyut namlik, F1 esa quruq termometr harorati bo'yicha maksimal namlik bo'lib, ilovadagi jadvaldan olinadi.»"
+    },
+    {
+      "q": "Gigrografning asosiy qismi nimadan iborat?",
+      "c": "Yog'sizlantirilgan ayol sochi yoki ot yoli",
+      "w": [
+        "Simob solingan kosachaga tutashtirilgan shisha naycha",
+        "Quruq va ho'llangan termometrlar jufti",
+        "Yupqa metalldan yasalgan quticha"
+      ],
+      "x": "«Uning asosiy qismi yog'sizlantirilgan ayol sochi yoki ot yoli bo'lib, namlik o'zgarganda uning uzunligi o'zgaradi.»"
+    },
+    {
+      "q": "Komfort zona nimaning birgalikdagi ta'siri bilan belgilanadi?",
+      "c": "Harorat, namlik va havo harakati tezligining",
+      "w": [
+        "Simobli barometr ko'rsatkichi tuzatishining",
+        "Psixrometrdagi ikkita termometr farqining",
+        "Absolyut va nisbiy namlik farqining"
+      ],
+      "x": "«Natijalar harorat va havo harakati tezligi bilan birga baholanadi, chunki komfort zona uch ko'rsatkichning birgalikdagi ta'siri bilan belgilanadi.»"
+    }
+  ],
+  "092": [
+    {
+      "q": "Bakteriologik tekshirish uchun suv namunasi qanday idishga olinadi?",
+      "c": "Toza steril idishga",
+      "w": [
+        "0,5 litrli shisha idishga",
+        "Uch marta chayilgan toza idishga",
+        "Batometr asbobi o'rnatilgan idishga"
+      ],
+      "x": "«Fizik-kimyoviy tekshirish uchun namuna toza idishga, bakteriologik tekshirish uchun esa toza steril idishga olinadi.»"
+    },
+    {
+      "q": "Namuna olishdan oldin idish qanday chayiladi?",
+      "c": "Kamida uch marta o'sha suv bilan chayiladi",
+      "w": [
+        "Kamida ikki marta o'sha suv bilan chayiladi",
+        "Bir marta toza suv bilan chayiladi",
+        "2 soat ichida o'sha suv bilan chayiladi"
+      ],
+      "x": "«Namuna olishdan oldin idish kamida uch marta o'sha suv bilan chayiladi, shu bilan idish devoridagi begona qoldiq namunaga o'tmaydi.»"
+    },
+    {
+      "q": "Daryodan namuna nima sababdan bir necha joydan olinadi?",
+      "c": "Suv sifati daryoning turli qismlarida farq qiladi",
+      "w": [
+        "Idish devoridagi begona qoldiq namunaga o'tadi",
+        "Quvurda to'planib qolgan suv namunaga o'tadi",
+        "Suv harorati 5 daqiqadan so'ng ko'rsatkich beradi"
+      ],
+      "x": "«Bu usul suv sifati daryoning turli qismlarida farq qilishini hisobga olishga imkon beradi.»"
+    },
+    {
+      "q": "Vodoprovod jo'mragidan namuna olishda suv qancha vaqt oqizib turiladi?",
+      "c": "10-15 daqiqa oqizib turiladi",
+      "w": [
+        "5 daqiqa oqizib turiladi",
+        "2 soat oqizib turiladi",
+        "6 soat oqizib turiladi"
+      ],
+      "x": "«Vodoprovod jo'mragidan namuna olishda suv 10-15 daqiqa oqizib turiladi, bakteriologik tahlil uchun esa jo'mrakka termik ishlov beriladi.»"
+    },
+    {
+      "q": "Bakteriologik tahlil uchun namuna qanday muddatda tekshirilishi zarur?",
+      "c": "2 soat ichida, konservatsiya qilinganda 6 soat ichida",
+      "w": [
+        "6 soat ichida, konservatsiya qilinganda 2 soat ichida",
+        "5 daqiqa ichida, konservatsiya qilinganda 2 soat ichida",
+        "10 daqiqa ichida, konservatsiya qilinganda 15 daqiqa ichida"
+      ],
+      "x": "«Bakteriologik tahlil uchun namuna 2 soat ichida, konservatsiya qilinganda 6 soat ichida tekshirilishi zarur.»"
+    },
+    {
+      "q": "Ammiak va suvning oksidlanishini aniqlash uchun namuna qanday konservatsiya qilinadi?",
+      "c": "1 litr namunaga 2 ml 20 foizli sulfat kislota qo'shiladi",
+      "w": [
+        "Har 1 litr suvga 2 ml xloroform qo'shiladi",
+        "Namuna sovuq o'tkazmaydigan materiallar bilan o'raladi",
+        "Namuna 2 soat ichida batometr bilan olinadi"
+      ],
+      "x": "«Konservatsiya qilish uchun ammiak va suvning oksidlanishini aniqlashda 1 litr namunaga 2 ml 20 foizli sulfat kislota, boshqa qoldiq birikmalarni aniqlashda har 1 litr suvga 2 ml xloroform qo'shiladi.»"
+    },
+    {
+      "q": "Qish faslida namuna tekshirishgacha muzlashdan qanday saqlanadi?",
+      "c": "Sovuq o'tkazmaydigan materiallar bilan o'raladi",
+      "w": [
+        "Namuna 2 ml xloroform bilan konservatsiya qilinadi",
+        "Idish uch marta o'sha suv bilan chayiladi",
+        "Namuna 10-15 daqiqa oqizib turilgan suvdan olinadi"
+      ],
+      "x": "«Qish faslida namuna tekshirishgacha muzlashdan saqlash uchun sovuq o'tkazmaydigan materiallar bilan o'raladi.»"
+    },
+    {
+      "q": "Namuna olish varaqasidagi ma'lumotlar nimaga zarur?",
+      "c": "Tahlil natijasini to'g'ri izohlashga",
+      "w": [
+        "Suv olish inshootlarini tanlashga",
+        "Sulfat kislota hajmini hisoblashga",
+        "Idishni uch marta chayishga"
+      ],
+      "x": "«Bu ma'lumotlar tahlil natijasini to'g'ri izohlash uchun zarur.»"
+    },
+    {
+      "q": "Namuna olish joyi qanday tanlanadi?",
+      "c": "Ifloslantiruvchi manbalarni va suv olish inshootlarini hisobga olib",
+      "w": [
+        "Sanitariya vrachi tanlagan manbaning bir nuqtasidan olinadi",
+        "Tasodifiy ravishda, qirg'oqdagi bir nuqtadan olinadi",
+        "Faqat suv sathidan, batometr yordamisiz tanlanadi"
+      ],
+      "x": "«Shu sababli namuna olish joyi tasodifiy emas, balki ifloslantiruvchi manbalarni va suv olish inshootlarini hisobga olib tanlanadi.»"
+    },
+    {
+      "q": "Ichimlik suvi sifatini baholashda qaysi talablar asos bo'ladi?",
+      "c": "O'zMSt 133:2024 talablari",
+      "w": [
+        "Sanitariya ko'rsatmalari talablari",
+        "Namuna olish varaqasi talablari",
+        "Batometr asbobi talablari"
+      ],
+      "x": "«Ichimlik suvining sifati O'zMSt 133:2024 talablari bilan solishtiriladi.»"
+    }
+  ],
+  "093": [
+    {
+      "q": "Suvning tiniqligi qanday aniqlanadi?",
+      "c": "Tubi yassi rangsiz silindr va Snellen shrifti yordamida",
+      "w": [
+        "Distillangan suv bilan oq qog'oz ustida taqqoslab",
+        "Kolbada chayqatib, besh balli tizimda baholab",
+        "Yog'och tayoqqa bog'langan termometr yordamida"
+      ],
+      "x": "«Suvning tiniqligi tubi yassi rangsiz silindr va 1 raqamli Snellen shrifti yordamida aniqlanadi.»"
+    },
+    {
+      "q": "Ichimlik suvida tiniqlik qancha bo'lishi kerak?",
+      "c": "30 sm dan kam bo'lmasligi",
+      "w": [
+        "20-30 sm kuchsiz loyqa hisoblanadi",
+        "10-20 sm juda loyqa hisoblanadi",
+        "20 sm dan kam bo'lmasligi"
+      ],
+      "x": "«Ichimlik suvida tiniqlik 30 sm dan kam bo'lmasligi, 20-30 sm kuchsiz loyqa, 10-20 sm juda loyqa hisoblanadi.»"
+    },
+    {
+      "q": "Suvning rangi qanday ifodalanadi va qanday chegaradan oshmasligi kerak?",
+      "c": "Graduslarda ifodalanadi va 20 gradusdan oshmasligi kerak",
+      "w": [
+        "Ballarda ifodalanadi va 2 balldan oshmasligi kerak",
+        "Santimetrda ifodalanadi va 30 sm dan oshmasligi kerak",
+        "Darajada ifodalanadi va 5 darajadan oshmasligi kerak"
+      ],
+      "x": "«Rang graduslarda ifodalanadi va 20 gradusdan oshmasligi kerak; O'zMSt 133:2024 bo'yicha chegara 20, ayrim hollarda 25 daraja.»"
+    },
+    {
+      "q": "Botqoq suvining sarg'ish rangi nimadan kelib chiqadi?",
+      "c": "O'simliklar kolloid moddalari parchalanishidan",
+      "w": [
+        "Temir kolloid birikmalari bo'lishidan",
+        "Ko'k-yashil suv o'tlari bo'lishidan",
+        "Ammoniy tuzlari borligidan"
+      ],
+      "x": "«Rang turli sabablarga bog'liq: botqoq suvi o'simliklar kolloid moddalari parchalanishidan sarg'ish, temir kolloid birikmalari yashil-sarg'ish, ko'k-yashil suv o'tlari bo'lsa yashil tusda bo'ladi.»"
+    },
+    {
+      "q": "Suvning ta'mi qachon aniqlanadi?",
+      "c": "Xavfsizligiga ishonch hosil qilingandan keyin",
+      "w": [
+        "Namuna olingandan keyin darhol joyida",
+        "Tiniqlik aniqlangandan keyin kolbada",
+        "Hid 2 balldan oshgandan keyin"
+      ],
+      "x": "«Suvning ta'mi uning xavfsizligiga ishonch hosil qilingandan keyin, ya'ni kimyoviy va bakteriologik tekshiruvdan so'ng, aniqlanadi.»"
+    },
+    {
+      "q": "O'zMSt 133:2024 bo'yicha suvning hid va ta'mi necha balldan oshmasligi kerak?",
+      "c": "Ikki balldan oshmasligi kerak",
+      "w": [
+        "Besh balldan oshmasligi kerak",
+        "Bir balldan oshmasligi kerak",
+        "Uch balldan oshmasligi kerak"
+      ],
+      "x": "«O'zMSt 133:2024 bo'yicha hid va ta'm 2 balldan oshmasligi kerak.»"
+    },
+    {
+      "q": "Qanday haroratli ichimlik suv odamga rohat bag'ishlaydi?",
+      "c": "7-12 daraja haroratli",
+      "w": [
+        "15 darajadan yuqori haroratli",
+        "5 darajadan past haroratli",
+        "22-26 daraja haroratli"
+      ],
+      "x": "«7-12 daraja haroratli ichimlik suv odamga rohat bag'ishlaydi, 15 darajadan yuqori bo'lganda tetiklantirish xususiyati kamayadi, 5 darajadan past bo'lsa shamollash kasalliklarini keltirib chiqarishi mumkin.»"
+    },
+    {
+      "q": "Ammoniyli azotga sifat reaksiyasida ammoniy bo'lsa suvda qanday rang hosil bo'ladi?",
+      "c": "Sariq rang",
+      "w": [
+        "Pushti rang",
+        "Yashil rang",
+        "Ko'k rang"
+      ],
+      "x": "«Ammoniyli azotga sifat reaksiyasi: probirkaga 5-10 ml suv solinib, 5 tomchi 50 foizli segnet tuzi va 4 tomchi Nessler reaktivi tomiziladi; ammoniy bo'lsa suvda sariq rang hosil bo'ladi.»"
+    },
+    {
+      "q": "Nitritga sifat reaksiyasida qaysi reaktiv qo'shiladi?",
+      "c": "Griss reaktivi",
+      "w": [
+        "Nessler reaktivi",
+        "Segnet tuzi",
+        "Platina-kobalt aralashmasi"
+      ],
+      "x": "«Nitritga sifat reaksiyasi: probirkaga 8-10 ml suv solinib, pichoq uchida Griss reaktivi qo'shiladi va spirt lampasi alangasida qizdiriladi; pushti rang nitrit borligini bildiradi.»"
+    },
+    {
+      "q": "Suvda ammoniy va nitrit topilsa, nima taxmin qilinadi?",
+      "c": "Suv yaqinda ifloslanganligi",
+      "w": [
+        "Suv harorati 15 darajadan yuqori bo'lishi",
+        "Suv tiniqligi 30 sm dan kam emasligi",
+        "Suv rangi 20 gradusdan oshmaganligi"
+      ],
+      "x": "«Ammoniy va nitrit topilsa, suv yaqinda ifloslanganligi taxmin qilinadi va bakteriologik tekshirish kuchaytiriladi.»"
+    }
+  ],
+  "094": [
+    {
+      "q": "Turar joyni tekshirish kartasi oxirida nimalar yoziladi?",
+      "c": "Tekshiruv o'tkazilgan kun va tekshiruvchi imzosi",
+      "w": [
+        "Aholi shikoyatlari va qo'shimcha ma'lumotlar",
+        "Har bir odamga to'g'ri keladigan maydon va havo kubi",
+        "Oilalar soni va yashovchilar jami"
+      ],
+      "x": "«Karta oxirida tekshiruv o'tkazilgan kun yoziladi va tekshiruvchi imzo qo'yadi.»"
+    },
+    {
+      "q": "Yorug'lik koeffitsienti nimaning nisbati hisoblanadi?",
+      "c": "Deraza oynalangan umumiy yuzasining pol maydoniga nisbati",
+      "w": [
+        "Ichki va tashqi yoritilganlikning foiz nisbati",
+        "Lampalar umumiy quvvatining xona maydoniga nisbati",
+        "Xona maydonining yashovchilar soniga nisbati"
+      ],
+      "x": "«Yorug'lik koeffitsienti deraza oynalangan umumiy yuzasining pol maydoniga nisbati: masalan, oynalangan yuza 2,2 m2 bo'lgan to'rtta deraza uchun jami 8,8 m2, pol maydoni 48 m2 bo'lsa, koeffitsient 1:5 bo'ladi.»"
+    },
+    {
+      "q": "Tabiiy yoritilganlik koeffitsienti nima?",
+      "c": "Ichki va tashqi yoritilganlikning foiz nisbati",
+      "w": [
+        "Deraza oynalangan yuzasining pol maydoniga nisbati",
+        "Lampalar umumiy quvvatining xona maydoniga nisbati",
+        "Xona kubaturasining yashovchilar soniga nisbati"
+      ],
+      "x": "«Tabiiy yoritilganlik koeffitsienti ichki va tashqi yoritilganlikning foiz nisbati bo'lib, luksmetr bilan aniqlanadi, turar joy xonalari uchun kamida 0,5-0,7 foiz bo'lishi kerak.»"
+    },
+    {
+      "q": "Turar joy xonalarida havo buzilmagan hisoblanishi uchun karbonat angidrid miqdori qancha bo'lishi kerak?",
+      "c": "0,07 foizdan oshmasligi",
+      "w": [
+        "0,1 foizdan oshishi",
+        "0,5-0,7 foiz bo'lishi",
+        "370 Bk/m3 dan oshmasligi"
+      ],
+      "x": "«Turar joy xonalarida havodagi karbonat angidrid miqdori 0,07 foizdan oshmasa, havo buzilmagan hisoblanadi, 0,1 foizdan oshishi xonaning yetarli shamollatilmaganini ko'rsatadi.»"
+    },
+    {
+      "q": "Shamollatish hajmi bir kishi uchun soatiga qancha bo'lishi kerak?",
+      "c": "30-35 kub metrdan kam bo'lmasligi",
+      "w": [
+        "3 kub metrdan kam bo'lmasligi",
+        "90 kub metrdan kam bo'lmasligi",
+        "370 kub metrdan oshmasligi"
+      ],
+      "x": "«Shamollatish hajmi bir kishi uchun soatiga 30-35 kub metrdan kam bo'lmasligi kerak.»"
+    },
+    {
+      "q": "Zaxning sabablari nimalardan iborat?",
+      "c": "Devor tuproq namligidan yetarlicha himoyalanmagani va xonadan noto'g'ri foydalanish",
+      "w": [
+        "Devor g'ishtdan yoki yog'ochdan qurilgani va oshxona holati",
+        "Ventilyatsiya markaziy emasligi va fortochka bo'lmasligi",
+        "Yashovchilar zichligi oshishi va yoritilganlik koeffitsienti kamayishi"
+      ],
+      "x": "«Zaxning sabablari: devor tuproq namligidan yetarlicha himoyalanmagani va xonadan noto'g'ri foydalanish.»"
+    },
+    {
+      "q": "Havo harorati xonaning qayerida va qanday balandlikda o'lchanadi?",
+      "c": "Xona o'rtasida poldan 1,5 m balandlikda",
+      "w": [
+        "Xona o'rtasida shiftdan 1,5 m balandlikda",
+        "Deraza oldida poldan 1,5 m balandlikda",
+        "Xona o'rtasida poldan 10 sm balandlikda"
+      ],
+      "x": "«Harorat o'lchovi xona o'rtasida poldan 1,5 m balandlikda olinadi.»"
+    },
+    {
+      "q": "Yangi qurilgan uylarda radonning o'rtacha yillik ekvivalent hajmi qancha bo'lishi kerak?",
+      "c": "370 Bk/m3 dan oshmasligi kerak",
+      "w": [
+        "40-60 foizdan oshmasligi kerak",
+        "0,1 foizdan oshmasligi kerak",
+        "30-35 kub metrdan oshmasligi kerak"
+      ],
+      "x": "«Yangi qurilgan uylarda radonning o'rtacha yillik ekvivalent hajmi 370 Bk/m3 dan oshmasligi kerak.»"
+    },
+    {
+      "q": "Gaz plitali oshxonada nima uchun shamollatish yetarli bo'lishi muhim?",
+      "c": "Chala yonish havoni zararlaydi",
+      "w": [
+        "Zaxlik yog'och qismini chiritadi",
+        "Zichlik kasalliklar tarqalishiga qulay sharoit yaratadi",
+        "Karbonat angidrid miqdori 0,1 foizdan oshadi"
+      ],
+      "x": "«Gaz plitali oshxonada shamollatish yetarli bo'lishi, gaz tarmog'ining germetikligi muhim, chunki chala yonish havoni zararlaydi.»"
+    },
+    {
+      "q": "Yashovchilar zichligi me'yordan ortiq bo'lsa, nima bo'ladi?",
+      "c": "Kasalliklarning tarqalishiga qulay sharoit yaratadi",
+      "w": [
+        "Zax paydo bo'lib, yog'och qismini chiritadi",
+        "Havo almashinuvi soni kamayadi",
+        "Tabiiy yoritilganlik koeffitsienti ortadi"
+      ],
+      "x": "«Zichlik me'yordan ortiq bo'lsa, bu kasalliklarning tarqalishiga qulay sharoit yaratadi.»"
+    }
+  ],
+  "095": [
+    {
+      "q": "Rejali tekshiruv nimaga asoslanadi?",
+      "c": "Tasdiqlangan yillik reja-jadvalga",
+      "w": [
+        "Ilgari aniqlangan buzilishlarning bartaraf etilishini tekshirishga",
+        "To'satdan o'tkaziladigan reyd tekshiruviga",
+        "Tuman va shahar bo'limlari hisobotlariga"
+      ],
+      "x": "«Rejali tekshiruv tasdiqlangan yillik reja-jadvalga, nazorat tartibidagi tekshiruv ilgari aniqlangan buzilishlarning bartaraf etilishini tekshirishga qaratiladi.»"
+    },
+    {
+      "q": "Nazorat tartibidagi tekshiruv nimaga qaratiladi?",
+      "c": "Ilgari aniqlangan buzilishlarning bartaraf etilishini tekshirishga",
+      "w": [
+        "Tasdiqlangan yillik reja-jadvalni bajarishga",
+        "Xatolarni to'satdan aniqlashga",
+        "Barcha mutaxassislar va laboratoriya xizmatini jalb etishga"
+      ],
+      "x": "«Rejali tekshiruv tasdiqlangan yillik reja-jadvalga, nazorat tartibidagi tekshiruv ilgari aniqlangan buzilishlarning bartaraf etilishini tekshirishga qaratiladi.»"
+    },
+    {
+      "q": "Reyd tekshiruvlari nimaga qaratilgan?",
+      "c": "Xatolarni to'satdan aniqlashga",
+      "w": [
+        "Yillik reja-jadvalni tasdiqlashga",
+        "Barcha davolash bo'limlarini ketma-ket yozishga",
+        "Laboratoriya tekshiruvlari hajmini belgilashga"
+      ],
+      "x": "«Reyd tekshiruvlari xatolarni to'satdan aniqlash uchun bosh shifokor buyrug'i bilan o'tkaziladi, reanimatsiya, bolalar va shoshilinch yordam bo'limlari tekshiriladi.»"
+    },
+    {
+      "q": "Somatik stasionarlar va poliklinikalar qanday davriylikda tekshiriladi?",
+      "c": "Yiliga ikki marta",
+      "w": [
+        "Choragiga bir marta",
+        "Yiliga bir marta",
+        "Choragiga ikki marta"
+      ],
+      "x": "«Jarrohlik, tug'ruq, bolalar stasionarlari, qon quyish stansiyalari, yuqumli kasalliklar shifoxonalari choragiga bir marta, somatik stasionarlar va poliklinikalar yiliga ikki marta tekshiriladi.»"
+    },
+    {
+      "q": "Dalolatnoma qanday hujjat hisoblanadi?",
+      "c": "Hisob va operativ tibbiy hujjat",
+      "w": [
+        "Tekshiruvlar jurnalidagi yozuv",
+        "Mutaxassislar tushuntirish xati",
+        "Yillik reja-jadval hujjati"
+      ],
+      "x": "«U hisob va operativ tibbiy hujjat hisoblanib, joriy sanitariya nazoratini o'tkazgan mutaxassislar tomonidan rasmiylashtiriladi.»"
+    },
+    {
+      "q": "Dalolatnoma necha nusxada tuziladi va qayerda qoladi?",
+      "c": "Ikki nusxada: biri markazda, ikkinchisi muassasada qoladi",
+      "w": [
+        "Bir nusxada: markaz bosh shifokorida qoladi",
+        "Ikki nusxada: biri markazda, ikkinchisi laboratoriyada qoladi",
+        "Ikki nusxada: biri muassasada, ikkinchisi dorixonada qoladi"
+      ],
+      "x": "«Dalolatnoma ikki nusxada tuziladi: biri markazda, ikkinchisi muassasada qoladi.»"
+    },
+    {
+      "q": "Dalolatnomaning ikkinchi qismida nima yoziladi?",
+      "c": "Aniqlangan kamchiliklar va sanitariya qoidasining buzilgan bandi",
+      "w": [
+        "Tuzilgan sana, obyekt nomi va manzili",
+        "Belgilangan chora-tadbirlar nomi, ijro muddati va javobgar ijrochi",
+        "Tekshiruvchilarning lavozimi va F.I.Sh."
+      ],
+      "x": "«Ikkinchi qismda tekshiruvda aniqlangan kamchiliklar va sanitariya qoidasining qaysi bandi buzilgani yoziladi, kamchiliklar qanday oqibatlarga olib kelishi aniq ko'rsatiladi.»"
+    },
+    {
+      "q": "Ekologik muhit omillariga nimalar kiradi?",
+      "c": "Havo, suv, tuproq, shovqin, nurlanish, mikroiqlim va yoritilganlik",
+      "w": [
+        "Havo harorati, namlik, radon, gamma-nurlanish dozasi va ion miqdori",
+        "Dalolatnoma, bayonnoma, savolnoma, hisobot va ish rejasi",
+        "Qonunlar, qarorlar, buyruqlar, nizomlar va sanitariya qoidalari"
+      ],
+      "x": "«Ekologik muhit omillariga havo, suv, tuproq, shovqin, nurlanish, mikroiqlim va yoritilganlik kiradi.»"
+    },
+    {
+      "q": "Tadbirkorlik obyektlarini tekshirishda nimadan foydalaniladi?",
+      "c": "Sohaga oid savolnomadan",
+      "w": [
+        "Ish rejasi jadvalidan",
+        "Tushuntirish xatlaridan",
+        "Laboratoriya bayonnomalaridan"
+      ],
+      "x": "«Tadbirkorlik obyektlarini tekshirishda sohaga oid savolnomadan foydalaniladi: u ichimlik suvi inshootlari, oqava suv inshootlari va boshqa kommunal obyektlar uchun tekshirilishi lozim talablar ro'yxatini beradi.»"
+    },
+    {
+      "q": "Jarima birinchi navbatda kimlarga qo'llanadi?",
+      "c": "Rahbarlarga va infeksion nazorat komissiyasi raisiga",
+      "w": [
+        "Tuman va shahar bo'limlari xodimlariga",
+        "Sanitariya vrachi va vrach yordamchisiga",
+        "Markaz bosh shifokoriga va laboratoriya mudiriga"
+      ],
+      "x": "«Jarima birinchi navbatda rahbarlarga va infeksion nazorat komissiyasi raisiga, bo'limlardagi kamchiliklar uchun bo'lim mudirlariga, reydlarda navbatchi vrachlarga, o'rta tibbiyot xodimlariga esa ularning shaxsan yo'l qo'ygan xatolari uchun qo'llanadi.»"
+    }
+  ]
+}
