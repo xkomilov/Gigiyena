@@ -1,0 +1,308 @@
+{
+ "106": [
+  {
+   "q": "Tuproq nimalardan iborat?",
+   "c": "Mineral va organik birikmalar, tuproq eritmalari, havo va mikroflorasi",
+   "w": [
+    "Mineral va organik birikmalar, grunt suvlari, tuproq changi va bakteriofaglar",
+    "Gumus kislotalari, qum skeleti, tuproq eritmalari va ultrabinafsha nur",
+    "Organik birikmalar, kapillyarlik, havo o'tkazuvchanlik va grunt suvlari"
+   ],
+   "x": "«Tuproq mineral va organik birikmalar, organomineral komplekslar, tuproq eritmalari, havo va mikroflorasidan iborat»"
+  },
+  {
+   "q": "Gumus uglerodining o'simlik kelib chiqishli uglerodga nisbati nima deyiladi?",
+   "c": "Gumifikatsiya koeffitsiyenti",
+   "w": [
+    "Namlik sig'imi koeffitsiyenti",
+    "G'ovaklik koeffitsiyenti",
+    "Nitrifikatsiya koeffitsiyenti"
+   ],
+   "x": "«Gumus uglerodining o'simlik kelib chiqishli uglerodga nisbati gumifikatsiya koeffitsiyenti deyiladi»"
+  },
+  {
+   "q": "Tarkibida 90 foiz qum va 10 foiz loy bo'lgan tuproq nima deyiladi?",
+   "c": "Qumloq",
+   "w": [
+    "Loytuproq",
+    "Qum skeleti",
+    "Haydalma qatlam"
+   ],
+   "x": "«tarkibida 90 foiz qum va 10 foiz loy bo'lsa — qumloq»"
+  },
+  {
+   "q": "Tuproq g'ovakligi katta bo'lsa, suv filtrlanishi qanday kechadi?",
+   "c": "Suv oz filtrlanadi va tuproqda ushlanib qoladi",
+   "w": [
+    "Suv ko'p filtrlanadi va tuproq quruqroq bo'ladi",
+    "Havo yaxshi o'tadi va o'z-o'zini tozalash tezlashadi",
+    "Grunt suvlari zaxirasi ko'p bo'lib, kapillyarlik kamayadi"
+   ],
+   "x": "«G'ovaklik katta bo'lsa, tuproqdan suv oz filtrlanadi va u tuproqda ushlanib qoladi»"
+  },
+  {
+   "q": "Kapillyarlik qancha katta bo'lsa, nima sodir bo'ladi?",
+   "c": "Grunt suvlari shuncha yuqoriga ko'tariladi",
+   "w": [
+    "Havo o'tkazuvchanlik shuncha oshadi",
+    "O'z-o'zini tozalash shuncha tezlashadi",
+    "Tuproq g'ovakligi shuncha kamayadi"
+   ],
+   "x": "«Kapillyarlik qancha katta bo'lsa, grunt suvlari shuncha yuqoriga ko'tariladi»"
+  },
+  {
+   "q": "Haydalma qatlam qancha chuqurlikkacha bo'ladi?",
+   "c": "Haydalma qatlam 25 sm gacha",
+   "w": [
+    "Haydalma qatlam 1 m gacha",
+    "Haydalma qatlam 10 sm gacha",
+    "Haydalma qatlam 1–2 m gacha"
+   ],
+   "x": "«haydalma qatlam (25 sm gacha)»"
+  },
+  {
+   "q": "Tuproqda bakteriyalar soni qaysi chuqurlikda eng yuqori darajaga yetadi?",
+   "c": "10 sm da eng yuqori darajaga yetadi",
+   "w": [
+    "1 sm da eng yuqori darajaga yetadi",
+    "25 sm da eng yuqori darajaga yetadi",
+    "1–2 sm da eng yuqori darajaga yetadi"
+   ],
+   "x": "«1 sm chuqurlikdan boshlab ko'payadi va 10 sm da eng yuqori darajaga yetadi»"
+  },
+  {
+   "q": "Tuproqning endemik ahamiyati nimada?",
+   "c": "Biogeokimyoviy provinsiyalar hosil bo'lishining asosiy obyekti",
+   "w": [
+    "Ichak infeksiyalari qo'zg'atuvchilarining uzoq saqlanish joyi",
+    "Ifloslantiruvchilarning to'planish va aylanish muhiti",
+    "Chiqindilarni zararsizlantirish muhiti"
+   ],
+   "x": "«biogeokimyoviy provinsiyalar hosil bo'lishining asosiy obyekti»"
+  },
+  {
+   "q": "Kuydirgi tayoqchasi sporalari tuproqda qancha saqlanadi?",
+   "c": "10 yildan ortiq saqlanadi",
+   "w": [
+    "1 yilgacha saqlanadi",
+    "2 oygacha saqlanadi",
+    "9 oy saqlanadi"
+   ],
+   "x": "«kuydirgi tayoqchasi sporalari 10 yildan ortiq saqlanadi»"
+  },
+  {
+   "q": "Kemiruvchilar to'planadigan joylarda tuproq qaysi kasalliklar rezervuari bo'ladi?",
+   "c": "Vabo va quturish rezervuari",
+   "w": [
+    "Sil va poliomielit rezervuari",
+    "Kuydirgi va bruselloz rezervuari",
+    "Ich terlama va dizenteriya rezervuari"
+   ],
+   "x": "«kemiruvchilar to'planadigan joylarda tuproq vabo va quturish rezervuaridir»"
+  }
+ ],
+ "107": [
+  {
+   "q": "UNEP ta'rifiga ko'ra tuproq ifloslanishi nima?",
+   "c": "Tuproqda noto'g'ri joyda, noto'g'ri vaqtda va noto'g'ri miqdorda uchraydigan kimyoviy moddalar",
+   "w": [
+    "Tuproqqa tabiiy fon miqdoridan ortiq miqdorda tushadigan antropogen kimyoviy moddalar",
+    "Tuproqning o'z-o'zini tozalash jarayoniga to'sqinlik qiladigan kimyoviy moddalar",
+    "Tuproqdan yer osti suvlariga filtrlanadigan zararli kimyoviy moddalar"
+   ],
+   "x": "«tuproq ifloslanishi — tuproqda noto'g'ri joyda, noto'g'ri vaqtda va noto'g'ri miqdorda uchraydigan kimyoviy moddalar»"
+  },
+  {
+   "q": "Organik birikmalarning parchalanishi qaysi bosqichlarda o'tadi?",
+   "c": "Avval mineralizatsiya, so'ng nitrifikatsiya",
+   "w": [
+    "Avval nitrifikatsiya, so'ng mineralizatsiya",
+    "Avval gumifikatsiya, so'ng adsorbsiya",
+    "Avval adsorbsiya, so'ng nitrifikatsiya"
+   ],
+   "x": "«avval mineralizatsiya, so'ng nitrifikatsiya»"
+  },
+  {
+   "q": "Nitrozobakteriyalar ta'sirida nima sodir bo'ladi?",
+   "c": "Ammiak nitrit kislotagacha oksidlanadi",
+   "w": [
+    "Nitrit nitrat kislotagacha oksidlanadi",
+    "Ammiak nitrat kislotagacha oksidlanadi",
+    "Uglevodlar suv va karbonat kislotagacha parchalanadi"
+   ],
+   "x": "«nitrozobakteriyalar ta'sirida ammiak nitrit kislotagacha oksidlanadi»"
+  },
+  {
+   "q": "Tuproqda nitritning bo'lishi nimani bildiradi?",
+   "c": "Organik birikmalar bilan yaqinda ifloslanganini",
+   "w": [
+    "Tuproq ifloslanganiga ancha bo'lganini",
+    "Tuproq ifloslardan xoli ekanini",
+    "Tuproqda gumus sintezi buzilganini"
+   ],
+   "x": "«tuproqda nitritning bo'lishi organik birikmalar bilan yaqinda ifloslanganini»"
+  },
+  {
+   "q": "Qaysi tuproqlarda o'z-o'zini tozalash tez kechadi?",
+   "c": "Yirik donador (qumli, qumloq) tuproqlarda",
+   "w": [
+    "Mayda donador (loytuproq, torfli) tuproqlarda",
+    "Namlik sig'imi yuqori tuproqlarda",
+    "Organik chiqindilar ko'p solingan tuproqlarda"
+   ],
+   "x": "«Yirik donador (qumli, qumloq) tuproqlarda suv va havo yaxshi singadi, shu sababli ular quruq bo'ladi, aeratsiyalanadi va tez o'z-o'zidan tozalanadi»"
+  },
+  {
+   "q": "Gijja tuxumlari yer sathida quyosh nuri ta'sirida qancha vaqtda o'ladi?",
+   "c": "7 soatdan 5 kungacha vaqt ichida o'ladi",
+   "w": [
+    "1 yil vaqt ichida o'ladi",
+    "2,5 soatdan 10 kungacha vaqt ichida o'ladi",
+    "7 oydan 5 yilgacha vaqt ichida o'ladi"
+   ],
+   "x": "«quyosh nuri ta'sirida 7 soatdan 5 kungacha vaqt ichida o'ladi»"
+  },
+  {
+   "q": "Xlebnikov sanitariya soni nima?",
+   "c": "Gumus tarkibidagi oqsil azoti miqdorining organik azot miqdoriga nisbati",
+   "w": [
+    "Organik birikmalar mineralizatsiyasi va nitrifikatsiya nisbati",
+    "Ichak tayoqchasi titrining bakteriyalar soniga nisbati",
+    "Tuproq zarrachalari adsorbsiyasining gumus sintezi nisbati"
+   ],
+   "x": "«gumus tarkibidagi oqsil azoti miqdorining tuproqdagi organik azot miqdoriga nisbati»"
+  },
+  {
+   "q": "Sanitariya soni deyarli toza tuproqda qancha bo'ladi?",
+   "c": "Deyarli toza tuproqda 0,98",
+   "w": [
+    "Deyarli toza tuproqda 0,70",
+    "Deyarli toza tuproqda 0,86",
+    "Deyarli toza tuproqda 0,001"
+   ],
+   "x": "«deyarli toza tuproqda 0,98 bo'ladi»"
+  },
+  {
+   "q": "Juda ifloslangan tuproqda koli-titr qancha bo'ladi?",
+   "c": "Koli-titr 0,001 va undan past",
+   "w": [
+    "Koli-titr 1,0 va undan yuqori",
+    "Koli-titr 0,98 va undan past",
+    "Koli-titr 0,70 va undan yuqori"
+   ],
+   "x": "«juda ifloslangan tuproqda koli-titr 0,001 va undan past»"
+  },
+  {
+   "q": "Gumifikatsiya koeffitsiyentining necha marta kamayishi organik ifloslanishni bildiradi?",
+   "c": "2 marta kamayishi",
+   "w": [
+    "10 marta kamayishi",
+    "3 marta kamayishi",
+    "25 marta kamayishi"
+   ],
+   "x": "«Gumifikatsiya koeffitsiyentining 2 marta kamayishi organik ifloslanishni bildiradi»"
+  }
+ ],
+ "108": [
+  {
+   "q": "Sanoat chiqindilaridagi zararli moddalarning 1-sinfi qanday xavflilikka ega?",
+   "c": "O'ta xavfli",
+   "w": [
+    "Yuqori xavfli",
+    "O'rtacha xavfli",
+    "Kam xavfli"
+   ],
+   "x": "«1-sinf — o'ta xavfli»"
+  },
+  {
+   "q": "Tibbiy monitoring nimani o'rganadi?",
+   "c": "Tuproq ifloslanishi bilan bog'liq endemik va epidemik kasalliklarni",
+   "w": [
+    "Tuproq mikroflorasi va boshqa biotani",
+    "Chiqindixonalar va chiqindi poligonlarini joylashtirishni",
+    "Tuproqni ifloslantiruvchi obyektlar loyihalari ekspertizasini"
+   ],
+   "x": "«Tibbiy monitoring — tuproq ifloslanishi bilan bog'liq endemik va epidemik kasalliklarni o'rganish»"
+  },
+  {
+   "q": "Ekologik monitoring nimani nazorat qiladi?",
+   "c": "Tuproq mikroflorasi va boshqa biotani",
+   "w": [
+    "Endemik va epidemik kasalliklarni",
+    "Zonalashtirish va poligon joylashuvini",
+    "Ifloslanish darajasini to'g'ri va bilvosita belgilar bo'yicha"
+   ],
+   "x": "«ekologik monitoring — tuproq mikroflorasi va boshqa biotani nazorat qilish»"
+  },
+  {
+   "q": "Pestitsidlar va o'g'itlar tuproqda to'planishining sabablari qaysilar?",
+   "c": "Turg'un preparatlarni qo'llash, sarflash me'yorlari va ishlov karraligining buzilishi",
+   "w": [
+    "Gijja tuxumlarining ko'p saqlanishi va kompostlash muddatining buzilishi",
+    "Biotermik kameralar va nazorat qilinadigan axlatxonalar yetishmasligi",
+    "Namuna olish nuqtalari va uchastkalar sonining kamayishi"
+   ],
+   "x": "«turg'un preparatlarni qo'llash, sarflash me'yorlari va ishlov karraligining buzilishi»"
+  },
+  {
+   "q": "Inson salomatligiga xavf tug'diradigan moddalar uchun tuproqda qanday chora ko'riladi?",
+   "c": "Me'yor belgilanmaydi, ularni ishlatish taqiqlanadi",
+   "w": [
+    "Me'yor belgilanadi va ishlatish cheklanadi",
+    "Me'yor belgilanadi, ularni tuproqqa ko'mish tavsiya etiladi",
+    "Ruxsat etilgan maksimal konsentratsiya yer osti suvlari bo'yicha belgilanadi"
+   ],
+   "x": "«Inson salomatligiga xavf tug'diradigan moddalar uchun me'yor belgilanmaydi, ularni ishlatish taqiqlanadi»"
+  },
+  {
+   "q": "Magistral yo'llar ta'sirini baholash uchun namunalar asfalt chetidan qaysi masofalarda olinadi?",
+   "c": "0–10, 10–50 va 50–100 m masofalarda",
+   "w": [
+    "0–5, 5–10 va 10–20 m masofalarda",
+    "0–25, 25–100 va 100–250 m masofalarda",
+    "100 m dan 5000 m gacha masofalarda"
+   ],
+   "x": "«namunalar asfalt chetidan 0–10, 10–50 va 50–100 m masofalarda olinadi»"
+  },
+  {
+   "q": "Hovlidagi hojatxona turar joy binolaridan kamida qancha narida quriladi?",
+   "c": "Kamida 20 m narida",
+   "w": [
+    "Kamida 1 km narida",
+    "Kamida 0,5 km narida",
+    "Kamida 5 m narida"
+   ],
+   "x": "«Hovlidagi hojatxona turar joy binolaridan kamida 20 m narida quriladi»"
+  },
+  {
+   "q": "Qattiq axlat tarkibida qancha organik modda bor?",
+   "c": "25 foizgacha organik moddalar",
+   "w": [
+    "1 foizgacha organik moddalar",
+    "0,7 foizgacha organik moddalar",
+    "50 foizgacha organik moddalar"
+   ],
+   "x": "«Qattiq axlat tarkibida 25 foizgacha organik moddalar»"
+  },
+  {
+   "q": "Kompostlash dalasi turar joydan kamida qancha narida quriladi?",
+   "c": "Kamida 1 km narida",
+   "w": [
+    "Kamida 0,5 km narida",
+    "Kamida 20 m narida",
+    "Kamida 3 km narida"
+   ],
+   "x": "«kompostlash dalasi turar joydan kamida 1 km narida quriladi»"
+  },
+  {
+   "q": "Sanitariya-entomologik holat qachon qoniqarsiz baholanadi?",
+   "c": "20 × 20 cm maydonda sinantrop pashshalarning lichinka yoki g'umbaklari aniqlansa",
+   "w": [
+    "5 × 5 m maydonda sinantrop pashshalarning lichinka yoki g'umbaklari aniqlansa",
+    "50 × 50 cm maydonda sinantrop pashshalarning tuxumlari aniqlansa",
+    "100 g tuproqda sinantrop pashshalarning lichinka yoki g'umbaklari aniqlansa"
+   ],
+   "x": "«20 × 20 cm maydonda sinantrop pashshalarning lichinka yoki g'umbaklari aniqlansa, sanitariya-entomologik holat qoniqarsiz deb baholanadi»"
+  }
+ ]
+}
