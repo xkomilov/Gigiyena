@@ -1,0 +1,308 @@
+{
+ "112": [
+  {
+   "q": "Tana vazni indeksi (TVI) qaysi qiymatga mos kelganda tana vazni me'yorda saqlanadi?",
+   "c": "TVI 18,5–25 ga mos keladi",
+   "w": [
+    "TVI 25,1–30 ga mos keladi",
+    "TVI 30,1 va undan yuqori",
+    "TVI 18,5 dan kam"
+   ],
+   "x": "«tana vazni indeksi (TVI) 18,5–25 ga mos keladigan»"
+  },
+  {
+   "q": "Erkaklarda bel aylanasi qanchadan oshmasligi kerak?",
+   "c": "Erkaklarda bel aylanasi 102 sm dan oshmasligi",
+   "w": [
+    "Erkaklarda bel aylanasi 88 sm dan oshmasligi",
+    "Erkaklarda bel aylanasi 85 sm dan oshmasligi",
+    "Erkaklarda bel aylanasi 25 sm dan oshmasligi"
+   ],
+   "x": "«erkaklarda bel aylanasi 102 sm dan, ayollarda 88 sm dan oshmasligi kerak»"
+  },
+  {
+   "q": "Quvvat tushishining sarflanishiga nisbatan muntazam 15–20 foiz oshishi tana vaznini yiliga qancha ko'paytiradi?",
+   "c": "Yiliga 2–3 kg",
+   "w": [
+    "Yiliga 5 kg",
+    "Yiliga 15–20 kg",
+    "Yiliga 1 kg"
+   ],
+   "x": "«tana vaznining yiliga 2–3 kg ko'payishiga olib keladi»"
+  },
+  {
+   "q": "Semizlik rivojlanishiga ta'sir qiluvchi omillar qaysi guruhlarga bo'linadi?",
+   "c": "Isbotlangan, yuqori ehtimolli, ehtimoliy va taxminiy",
+   "w": [
+    "Isbotlangan, kamaytiruvchi, oshiruvchi va taxminiy",
+    "Xavfni kamaytiruvchi, xavfni oshiruvchi va ehtimoliy",
+    "Isbotlangan, yuqori ehtimolli va muntazam"
+   ],
+   "x": "«isbotlangan, yuqori ehtimolli, ehtimoliy va taxminiy»"
+  },
+  {
+   "q": "Semizlik xavfini kamaytiruvchi isbotlangan omillar qaysilar?",
+   "c": "Muntazam jismoniy faollik va ratsiondagi ovqat tolalarining yuqori miqdori",
+   "w": [
+    "Shirin salqin ichimliklar va sharbatlarni muntazam ichish",
+    "Kam harakatli hayot tarzi va muntazam yuqori kaloriyali ovqatlar",
+    "Katta porsiya iste'mol qilish odati va spirtli ichimliklar"
+   ],
+   "x": "«xavfni kamaytiruvchi — muntazam jismoniy faollik, ratsiondagi ovqat tolalarining yuqori miqdori»"
+  },
+  {
+   "q": "Semizlik xavfini oshiruvchi isbotlangan omillar qaysilar?",
+   "c": "Kam harakatli hayot tarzi, muntazam yuqori kaloriyali ovqatlar",
+   "w": [
+    "Muntazam jismoniy faollik va ovqat tolalarining yuqori miqdori",
+    "Bolalikdan ovqatlanishni to'g'ri shakllantirish va ko'krak suti",
+    "Ovqatni oz-ozdan va ko'p marta iste'mol qilish"
+   ],
+   "x": "«xavfni oshiruvchi — kam harakatli hayot tarzi, muntazam yuqori kaloriyali ovqatlar»"
+  },
+  {
+   "q": "II turdagi qandli diabet qanday diabet hisoblanadi?",
+   "c": "Insulinga bog'liq bo'lmagan qandli diabet",
+   "w": [
+    "Insulinga bog'liq qandli diabet",
+    "Retinopatiya bilan kechuvchi diabet",
+    "Tug'ilgandagi gipotrofiya diabeti"
+   ],
+   "x": "«II turdagi (insulinga bog'liq bo'lmagan) qandli diabet»"
+  },
+  {
+   "q": "Yurak-qon tomir kasalliklari xavfini kamaytiruvchi omillar qaysilar?",
+   "c": "Muntazam jismoniy faollik, mevalar, tar mevalar, sabzavotlar va kaliy",
+   "w": [
+    "Natriy, to'yingan yog' kislotalari va trans-shakllar iste'moli",
+    "Ortiqcha tana vazni, semizlik va natriy iste'moli",
+    "Miristin va palmitin kislotalari va diabet"
+   ],
+   "x": "«muntazam jismoniy faollik, mevalar, tar mevalar, sabzavotlar, kaliy»"
+  },
+  {
+   "q": "Katta yoshlilarda optimal natija hisoblanadigan tana vazni tebranishi qancha?",
+   "c": "Tana vaznining 5 kg dan oshmaydigan tebranishlari",
+   "w": [
+    "Tana vaznining 2–3 kg dan oshmaydigan tebranishlari",
+    "Tana vaznining 15 kg dan oshmaydigan tebranishlari",
+    "Tana vaznining 30 kg dan oshmaydigan tebranishlari"
+   ],
+   "x": "«umr davomida tana vaznining 5 kg dan oshmaydigan tebranishlari optimal natija hisoblanadi»"
+  },
+  {
+   "q": "Semizlik profilaktikasida har kuni kamida necha daqiqa yuqori jismoniy faollik saqlanadi?",
+   "c": "Kamida 30 daqiqa",
+   "w": [
+    "Kamida 5 daqiqa",
+    "Kamida 20 daqiqa",
+    "Kamida 15 daqiqa"
+   ],
+   "x": "«har kuni kamida 30 daqiqa yuqori jismoniy faollikni saqlash»"
+  }
+ ],
+ "113": [
+  {
+   "q": "Tabiatda uchraydigan 150 ga yaqin aminokislotadan nechtasi oqsil hosil bo'lishida ishtirok etadi?",
+   "c": "Aminokislotalardan 20 tasi",
+   "w": [
+    "Aminokislotalardan 10 tasi",
+    "Aminokislotalardan 150 tasi",
+    "Aminokislotalardan 5 tasi"
+   ],
+   "x": "«150 ga yaqin aminokislotadan 20 tasi oqsil molekulalari hosil bo'lishida ishtirok etadi»"
+  },
+  {
+   "q": "Oqsil hosil qiluvchi aminokislotalardan nechtasi almashtirilmas?",
+   "c": "10 tasi almashtirilmas",
+   "w": [
+    "20 tasi almashtirilmas",
+    "150 tasi almashtirilmas",
+    "5 tasi almashtirilmas"
+   ],
+   "x": "«shulardan 10 tasi almashtirilmas»"
+  },
+  {
+   "q": "Eng kichik yoshdagi bolalarda qaysi aminokislota ham almashtirilmas hisoblanadi?",
+   "c": "Gistidin",
+   "w": [
+    "Lizin",
+    "Treonin",
+    "Oltingugurtli aminokislotalar"
+   ],
+   "x": "«eng kichik yoshdagi bolalarda gistidin ham almashtirilmas hisoblanadi»"
+  },
+  {
+   "q": "Aralash oqsilga optimal ehtiyoj 1 kg massaga qancha?",
+   "c": "1 kg massaga 0,8–1,2 g",
+   "w": [
+    "1 kg massaga 0,6 g",
+    "1 kg massaga 30 g",
+    "1 kg massaga 12 g"
+   ],
+   "x": "«aralash oqsilga optimal ehtiyoj 1 kg massaga 0,8–1,2 g»"
+  },
+  {
+   "q": "Oqsil quvvat sarfining o'rtacha necha foizini tashkil qilishi kerak?",
+   "c": "O'rtacha 12 foizini",
+   "w": [
+    "O'rtacha 55 foizini",
+    "O'rtacha 30 foizini",
+    "O'rtacha 90 foizini"
+   ],
+   "x": "«Oqsil quvvat sarfining o'rtacha 12 foizini tashkil qilishi kerak»"
+  },
+  {
+   "q": "Yangi tug'ilgan chaqaloqlar va kichik yoshdagi o'quvchilarda oqsil-quvvat tanqisligi qanday namoyon bo'ladi?",
+   "c": "Kvashiorkor va alimentar marazm",
+   "w": [
+    "Alimentar distrofiya va gipovitaminoz",
+    "Alimentar distrofiya va aminokislotali skor",
+    "Aminokislotali skor va autointoksikatsiya"
+   ],
+   "x": "«oqsil-quvvat tanqisligi kvashiorkor va alimentar marazm tarzida namoyon bo'ladi»"
+  },
+  {
+   "q": "Alimentar distrofiyaning belgilari qaysilar?",
+   "c": "Tana vazni kamayishi, mehnat layoqatini yo'qotish va immunitet pasayishi",
+   "w": [
+    "Tana vazni oshishi, mehnat layoqati ortishi va immunitet kuchayishi",
+    "Qon zardobida albuminlar konsentratsiyasi ortishi va tana vazni oshishi",
+    "Teri kapillyarlari rezistentligi oshishi va qorong'ilikka moslashish"
+   ],
+   "x": "«tana vazni kamayishi (ozib ketish), mehnat layoqatini yo'qotish, chuqur vitamin yetishmasligi (gipovitaminoz) holatlari, immunitet pasayishi»"
+  },
+  {
+   "q": "Ratsionda oqsil yetishmasligi qon zardobida nimaga olib keladi?",
+   "c": "Umumiy oqsil va albuminlar konsentratsiyasi pasayadi",
+   "w": [
+    "Umumiy oqsil va albuminlar konsentratsiyasi oshadi",
+    "Gemoglobin konsentratsiyasi va eritrotsitlar miqdori oshadi",
+    "Immunoglobulinlar va ferment faolligi oshadi"
+   ],
+   "x": "«qon zardobida umumiy oqsil va albuminlar konsentratsiyasining hamda albumin-globulin koeffitsiyentining pasayishi»"
+  },
+  {
+   "q": "Kattalarda surunkali oqsil ochligida TVI qancha bo'ladi?",
+   "c": "TVI 18,5 dan kam",
+   "w": [
+    "TVI 25,1–30",
+    "TVI 18,5–25",
+    "TVI 12 dan kam"
+   ],
+   "x": "«Kattalarda surunkali oqsil ochligida TVI 18,5 dan kam bo'ladi»"
+  },
+  {
+   "q": "Oqsil izolatlarida protein qanchadan kam bo'lmasligi kerak?",
+   "c": "90 foizdan kam emas",
+   "w": [
+    "65 foizdan kam emas",
+    "30 foizdan kam emas",
+    "12 foizdan kam emas"
+   ],
+   "x": "«oqsil izolatlari (protein 90 foizdan kam emas)»"
+  }
+ ],
+ "114": [
+  {
+   "q": "Ovqatlanish holati qaysi yo'nalishlarda baholanadi?",
+   "c": "Haqiqiy ovqatlanish, salomatlik holati va ekologik status",
+   "w": [
+    "Haqiqiy ovqatlanish, ovqat statusi va antropometrik baholash",
+    "Salomatlik holati, ijtimoiy-iqtisodiy va ijtimoiy-gigiyenik usullar",
+    "Ovqatlanish tartibi, ovqatlanish sharoiti va nutriyent tarkibi"
+   ],
+   "x": "«Ovqatlanish holati uch yo'nalishda baholanadi: haqiqiy ovqatlanish, salomatlik holati va ekologik status»"
+  },
+  {
+   "q": "Ijtimoiy-iqtisodiy usullarga qaysilar kiradi?",
+   "c": "Byudjetli va balansli usullar",
+   "w": [
+    "Statistik va laboratoriyaviy usullar",
+    "Anketali va tasvirlash usullari",
+    "Yozib olish va tasvirlash usullari"
+   ],
+   "x": "«Ijtimoiy-iqtisodiy usullarga byudjetli va balansli usullar kiradi»"
+  },
+  {
+   "q": "Tashkillashtirilgan ovqatlanish uchun asosiy usul qaysi?",
+   "c": "Statistik usul",
+   "w": [
+    "Laboratoriyaviy usul",
+    "Anketali usul",
+    "Byudjetli usul"
+   ],
+   "x": "«asosiy usul — statistik»"
+  },
+  {
+   "q": "Laboratoriyaviy usulda har bir mavsumning necha kuni davomida ratsion tekshiriladi?",
+   "c": "7–10 kuni davomida",
+   "w": [
+    "1–2 kuni davomida",
+    "3–4 kuni davomida",
+    "30 kuni davomida"
+   ],
+   "x": "«har bir mavsumning 7–10 kuni davomida»"
+  },
+  {
+   "q": "Tashkillashtirilmagan tanlanmalar ovqatlanishi qaysi usul bilan o'rganiladi?",
+   "c": "Yozib olish usuli",
+   "w": [
+    "Statistik usul",
+    "Laboratoriyaviy usul",
+    "Balansli usul"
+   ],
+   "x": "«ovqatlanishi yozib olish usuli»"
+  },
+  {
+   "q": "24 soatli tasvirlash usulida shifokor tekshiriluvchilardan nimani so'raydi?",
+   "c": "So'nggi 24 soat ichidagi ovqatlanishi haqida",
+   "w": [
+    "So'nggi 7–10 kundagi ovqatlanishi haqida",
+    "Mahsulotlardan foydalanish chastotasi haqida",
+    "Salomatlik holati haqida"
+   ],
+   "x": "«shifokor tekshiriluvchilardan so'nggi 24 soat ichidagi ovqatlanishi haqida so'raydi»"
+  },
+  {
+   "q": "Ovqat statusi qanday turlarga bo'linadi?",
+   "c": "Optimal, oshiqcha va yetishmaydigan",
+   "w": [
+    "Optimal, tashkillashtirilgan va tashkillashtirilmagan",
+    "Oshiqcha, laboratoriyaviy va funksional",
+    "Yetishmaydigan, statistik va anketali"
+   ],
+   "x": "«U optimal, oshiqcha va yetishmaydigan turlarga bo'linadi»"
+  },
+  {
+   "q": "Tana vazni indeksi (Ketle indeksi) qaysi formula bo'yicha hisoblanadi?",
+   "c": "TVI = M/H² formulasi bo'yicha, M — tana vazni, H — bo'y",
+   "w": [
+    "TVI = M × H formulasi bo'yicha, M — tana vazni, H — bo'y",
+    "TVI = H/M² formulasi bo'yicha, M — tana vazni, H — bo'y",
+    "TVI = M/H formulasi bo'yicha, M — tana vazni, H — bo'y"
+   ],
+   "x": "«TVI = M/H² formulasi bo'yicha hisoblanadi (M — tana vazni, kg; H — bo'y, m)»"
+  },
+  {
+   "q": "Ortiqcha tana vazni uchun TVI qancha?",
+   "c": "Ortiqcha tana vazni 25,1–30",
+   "w": [
+    "Ortiqcha tana vazni 18,5–25",
+    "Ortiqcha tana vazni 30,1 va undan yuqori",
+    "Ortiqcha tana vazni 18,5 dan kam"
+   ],
+   "x": "«ortiqcha tana vazni 25,1–30»"
+  },
+  {
+   "q": "Tana vazni va bo'y qanday aniqlikda o'lchanadi?",
+   "c": "Tana vazni 100 g gacha, bo'y 0,5 sm gacha",
+   "w": [
+    "Tana vazni 500 g gacha, bo'y 1 sm gacha",
+    "Tana vazni 10 g gacha, bo'y 0,1 sm gacha",
+    "Tana vazni 1 kg gacha, bo'y 5 sm gacha"
+   ],
+   "x": "«tana vazni 100 g gacha, bo'y 0,5 sm gacha aniqlikda o'lchanadi»"
+  }
+ ]
+}
