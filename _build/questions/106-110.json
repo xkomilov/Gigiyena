@@ -1,0 +1,512 @@
+{
+  "106": [
+    {
+      "q": "Ish joyi havosi deb nimaga aytiladi?",
+      "c": "yer sathidan 2 m balandlikdagi doimiy ish joylari joylashgan kenglik",
+      "w": [
+        "ish kunining 50 foizi o'tadigan doimiy ish joylari joylashgan xona",
+        "ishchining nafas olish zonasidagi filtr joylashgan masofa",
+        "chang chiqish manbaidan 2 soat uzoqlikdagi ish joylari kengligi"
+      ],
+      "x": "«Ish joyi havosi deb yer sathidan 2 m balandlikdagi doimiy yoki vaqtinchalik ish joylari joylashgan kenglikka aytiladi.»"
+    },
+    {
+      "q": "Doimiy ish joyi deb ish kunining qancha vaqti o'tadigan joyga aytiladi?",
+      "c": "50 foizi yoki 2 soatdan kam bo'lmagan vaqti",
+      "w": [
+        "10 foizi yoki 5 soatdan kam bo'lmagan vaqti",
+        "20 foizi yoki 3 soatdan kam bo'lmagan vaqti",
+        "90 foizi yoki 1 soatdan kam bo'lmagan vaqti"
+      ],
+      "x": "«Doimiy ish joyi deb ish kunining 50 foizi yoki 2 soatdan kam bo'lmagan vaqti o'tadigan joyga aytiladi.»"
+    },
+    {
+      "q": "Chang omiliga gigiyenik baho berishda namuna qancha nuqtada va har biridan necha martadan olinadi?",
+      "c": "beshta nuqtada, har biridan uch martadan",
+      "w": [
+        "uchta nuqtada, har biridan uch martadan",
+        "beshta nuqtada, har biridan besh martadan",
+        "beshta nuqtada, har biridan bir martadan"
+      ],
+      "x": "«Ishlab chiqarish korxonalarida kimyoviy va chang omiliga gigiyenik baho berishda namuna doimiy ish joylarida, manbada, beshta nuqtada, har biridan uch martadan olinadi.»"
+    },
+    {
+      "q": "Aspiratsion usul nimaga asoslangan?",
+      "c": "havoni filtr orqali tortib o'tkazishga",
+      "w": [
+        "ma'lum hajmdagi idishni bir yo'la to'ldirishga",
+        "chang miqdorini oraliq muhitda aniqlashga",
+        "yutish muhitini reometr bilan almashtirishga"
+      ],
+      "x": "«Aspiratsion usul havoni tortib o'tkazishga asoslangan.»"
+    },
+    {
+      "q": "Chang uchun nima sababdan asosan aspiratsion usul qo'llanadi?",
+      "c": "filtr chang miqdorini to'g'ridan-to'g'ri tortish imkonini beradi",
+      "w": [
+        "idish tekshiriladigan havo bilan bir yo'la to'ldiriladi",
+        "yutish muhitlari Petri va Drexsler moslamalariga quyiladi",
+        "usul sezgir bo'lib, modda havoda ko'p bo'lganda qo'llanadi"
+      ],
+      "x": "«Chang uchun esa asosan aspiratsion usul qo'llanadi, chunki filtr chang miqdorini to'g'ridan-to'g'ri tortish imkonini beradi.»"
+    },
+    {
+      "q": "Namuna olishda filtr orqali tekshiriladigan havo qanday tezlik va vaqt davomida o'tkaziladi?",
+      "c": "15-20 l/min tezlikda 3-5 daqiqa davomida",
+      "w": [
+        "10 l/min tezlikda 15-20 daqiqa davomida",
+        "20 l/min tezlikda 5 daqiqa davomida",
+        "15 l/min tezlikda 2 soat davomida"
+      ],
+      "x": "«filtr orqali 15-20 l/min tezlikda 3-5 daqiqa davomida tekshiriladigan havo o'tkaziladi»"
+    },
+    {
+      "q": "Havo hajmi qaysi sharoitga hisoblanadi?",
+      "c": "20 daraja va 760 mm simob ustuni sharoitiga",
+      "w": [
+        "20 daraja va 100 mm simob ustuni sharoitiga",
+        "10 daraja va 760 mm simob ustuni sharoitiga",
+        "15 daraja va 760 mm simob ustuni sharoitiga"
+      ],
+      "x": "«Havo hajmi V20 = Vt x K formulasi bilan 20 daraja va 760 mm simob ustuni sharoitiga hisoblanadi.»"
+    },
+    {
+      "q": "K koeffitsienti nimaga bog'liq?",
+      "c": "harorat va bosimga",
+      "w": [
+        "filtr turi va havo tezligiga",
+        "chang tarkibidagi SiO2 miqdoriga",
+        "namuna olish vaqti va aspirator turiga"
+      ],
+      "x": "«K koeffitsienti harorat va bosimga bog'liq, o'rtacha 0,93 atrofida bo'ladi.»"
+    },
+    {
+      "q": "Metall quyish sexidagi misolda chang tarkibida 6-8 foiz SiO2 bo'lsa, GOST bo'yicha ruxsat etilgan qiymat qancha?",
+      "c": "4 mg/m3 ruxsat etilgan qiymat",
+      "w": [
+        "30 mg/m3 ruxsat etilgan qiymat",
+        "6 mg/m3 ruxsat etilgan qiymat",
+        "1 mg/m3 ruxsat etilgan qiymat"
+      ],
+      "x": "«GOST 12.1.005-88 bo'yicha ruxsat etilgan qiymat 4 mg/m3, ya'ni chang taxminan 7 marta ko'p.»"
+    },
+    {
+      "q": "Changni kamaytirish choralari qaysi guruhlarga bo'linadi?",
+      "c": "texnik-texnologik, sanitariya-texnik va tibbiy-profilaktik",
+      "w": [
+        "texnik-texnologik, tibbiy-profilaktik va shaxsiy himoya",
+        "sanitariya-texnik, ingalyatoriy va distansion boshqarish",
+        "mahalliy havo olib ketuvchi, umumiy ventilyatsiya va namlash"
+      ],
+      "x": "«Choralar uch guruhga bo'linadi: texnik-texnologik, ya'ni avtomatlashtirish, mexanizatsiyalash, distansion boshqarish; sanitariya-texnik, ya'ni mahalliy havo olib ketuvchi va umumiy havo olib keluvchi ventilyatsiya, manbada namlash; tibbiy-profilaktik, ya'ni chang ustidan doimiy nazorat, tibbiy ko'riklar, ingalyatoriylar, mehnat va dam olishni to'g'ri tashkil etish, shaxsiy himoya vositalari.»"
+    }
+  ],
+  "107": [
+    {
+      "q": "Shovqin jadalligi qaysi birliklarda ifodalanadi?",
+      "c": "decibel va bel birliklarida",
+      "w": [
+        "oktava va sekund birliklarida",
+        "Hz va Pa birliklarida",
+        "Pa va sekund birliklarida"
+      ],
+      "x": "«Shovqinning jadalligi decibel va bel birliklarida ifodalanadi: bu logarifmik shkala eshitish bo'sag'asidan og'riq bo'sag'asigacha butun tovush diapazonini 14 bel, ya'ni 140 dB, ga bo'ladi.»"
+    },
+    {
+      "q": "Shovqin shkalasining nol darajasi sifatida nima qabul qilingan?",
+      "c": "1000 Hz chastotali standart tovushning eshitish bo'sag'asi",
+      "w": [
+        "1000 Hz chastotali tovushning og'riq bo'sag'asi",
+        "500 Hz chastotali standart tovushning eshitish bo'sag'asi",
+        "4000 Hz chastotali tovushning eng yaxshi eshitish zonasi"
+      ],
+      "x": "«Shkalaning nol darajasi sifatida 1000 Hz chastotali standart tovushning eshitish bo'sag'asi qabul qilingan.»"
+    },
+    {
+      "q": "Shovqin qachon tonli hisoblanadi?",
+      "c": "oktava polosalari bir-biridan 10 dB dan ko'p farq qilsa",
+      "w": [
+        "o'lchash natijasi sekin rejimda 5 dBA dan ko'p o'zgarsa",
+        "shovqin kamida 1 sekund davom etib impuls bo'lsa",
+        "shovqin darajasi ish joylarida 80 dBA dan oshsa"
+      ],
+      "x": "«Shovqinning tonli tarkibi 1/3 oktavali shovqin o'lchagichlar bilan aniqlanadi: turli oktava polosalari bir-biridan 10 dB dan ko'p farq qilsa, shovqin tonli hisoblanadi.»"
+    },
+    {
+      "q": "Shovqin qachon doimiy hisoblanadi?",
+      "c": "sakkiz soatlik ish kunida sekin rejimda 5 dBA dan ko'p o'zgarmasa",
+      "w": [
+        "sakkiz soatlik ish kunida sekin rejimda 10 dBA dan ko'p o'zgarsa",
+        "kamida 1 sekund davom etib, keskin o'zgarib tursa",
+        "sekin rejimda o'lchanganda 80 dBA dan oshmasa"
+      ],
+      "x": "«Sakkiz soatlik ish kuni davomida shovqin darajasi shovqin o'lchagichning sekin rejimida 5 dBA dan ko'p o'zgarmasa, doimiy.»"
+    },
+    {
+      "q": "Impulsli shovqin kamida qancha davom etadi?",
+      "c": "1 sekund davom etadi",
+      "w": [
+        "5 sekund davom etadi",
+        "50 sekund davom etadi",
+        "10 sekund davom etadi"
+      ],
+      "x": "«Impulsli shovqin kamida 1 sekund davom etadi.»"
+    },
+    {
+      "q": "Shovqinni o'lchashda mikrofon qanday joylashtiriladi?",
+      "c": "1,5 m balandlikda, mashinalardan 0,5-1 m masofada",
+      "w": [
+        "2 m balandlikda, mashinalardan 5-10 m masofada",
+        "1,5 m balandlikda, mashinalardan 3 m masofada",
+        "0,5 m balandlikda, mashinalardan 1,5 m masofada"
+      ],
+      "x": "«Mikrofon 1,5 m balandlikda, mashinalardan 0,5-1 m masofada, kabinalarda ularning markazida, o'lchayotgan kishidan kamida 0,5 m uzoqlikda o'rnatiladi.»"
+    },
+    {
+      "q": "Shovqinni o'lchash natijalari qaysi shakldagi qayd varaqasiga yoziladi?",
+      "c": "334-shakl",
+      "w": [
+        "140-shakl",
+        "115-shakl",
+        "100-shakl"
+      ],
+      "x": "«Shovqinni o'lchashda olingan natijalar maxsus qayd varaqasiga, 334-shakl, to'ldiriladi.»"
+    },
+    {
+      "q": "Korxonaning doimiy ish joylarida shovqinning umumiy va ekvivalent darajasi necha dBA dan oshmasligi lozim?",
+      "c": "80 dBA",
+      "w": [
+        "50 dBA",
+        "85 dBA",
+        "120 dBA"
+      ],
+      "x": "«Korxonalarning doimiy ish joylarida va umuman korxonaning ichki hududida shovqinning umumiy va ekvivalent darajasi 80 dBA dan oshmasligi lozim.»"
+    },
+    {
+      "q": "Eng yaxshi eshitish zonasi qaysi chastota oralig'ida joylashgan?",
+      "c": "500-4000 Hz oralig'ida",
+      "w": [
+        "100-1000 Hz oralig'ida",
+        "80-500 Hz oralig'ida",
+        "85-115 Hz oralig'ida"
+      ],
+      "x": "«Eshitish a'zosi 1000 Hz chastotali tovushni eng yaxshi eshitadi, eng yaxshi eshitish zonasi 500-4000 Hz oralig'ida joylashgan.»"
+    },
+    {
+      "q": "100 dBA shovqinda 30 yillik stajda ishchilarning necha foizida eshitish pasayadi?",
+      "c": "44 foiz ishchida",
+      "w": [
+        "8 foiz ishchida",
+        "81 foiz ishchida",
+        "12 foiz ishchida"
+      ],
+      "x": "«Shovqin ta'sirida eshitish pasayishi shovqin darajasi va ish stajiga bog'liq: 80 dBA gacha shovqinda eshitish yo'qolmaydi, 85 dBA da 5 yillik stajda 1 foiz, 30 yilda 8 foiz, 100 dBA da 5 yilda 12 foiz, 30 yilda 44 foiz, 115 dBA da 5 yilda 36 foiz, 30 yilda 81 foiz ishchida eshitish pasayadi.»"
+    }
+  ],
+  "108": [
+    {
+      "q": "Ekspress usullar qaysi guruhlar bilan bajariladi?",
+      "c": "reaktiv qog'ozlar, standart shkala va indikator naychalar",
+      "w": [
+        "optik, elektrokimyoviy va xromatografik usullar",
+        "aspirator, mikroaspirator va gazoanalizator",
+        "UG-1, AM-5 va universal gazoanalizator"
+      ],
+      "x": "«Ekspress usullar reaktiv qog'ozlar, eritma rangini standart shkala bilan solishtirish va indikator naychalar bilan bajariladi.»"
+    },
+    {
+      "q": "Ekspress usullar nima sababdan faqat ayrim hollarda qo'llanadi?",
+      "c": "sezgirligi yetarli darajada emas",
+      "w": [
+        "ruxsat etilgan qiymatdan yuqori natija beradi",
+        "murakkab laboratoriya jihozlarini talab qiladi",
+        "faqat uglerod oksidini aniqlay oladi"
+      ],
+      "x": "«Ekspress usullarning sezgirligi yetarli darajada emas, shu sababli ular ayrim hollarda, tezlik va modda miqdori haqida ma'lumot kerak bo'lgan sharoitlarda, ishlatiladi.»"
+    },
+    {
+      "q": "Birinchi sinf moddalar ish joyi havosida qancha muddatda tekshiriladi?",
+      "c": "10 kunda bir marta",
+      "w": [
+        "bir oyda bir marta",
+        "kamida chorakda bir marta",
+        "20 kunda bir marta"
+      ],
+      "x": "«birinchi sinf moddalar 10 kunda bir marta, ikkinchi sinf bir oyda bir marta, uchinchi va to'rtinchi sinf kamida chorakda bir marta»"
+    },
+    {
+      "q": "Indikator naychada aniqlanayotgan modda bo'lsa, nima o'zgaradi?",
+      "c": "naychaning ma'lum qismi rangi o'zgaradi",
+      "w": [
+        "naychaning ikkala uchi payvandlanadi",
+        "suyuqlik pushti tusga kiradi",
+        "aspirator havoni tortishdan to'xtaydi"
+      ],
+      "x": "«Agar havoda aniqlanayotgan modda bo'lsa, naychaning ma'lum qismi rangi o'zgaradi.»"
+    },
+    {
+      "q": "Indikator naychada modda konsentratsiyasi nimaga qarab aniqlanadi?",
+      "c": "rangi o'zgargan qatlam uzunligiga qarab",
+      "w": [
+        "naychadan o'tgan havo tezligiga qarab",
+        "naycha ichidagi kukun og'irligiga qarab",
+        "aspirator tortgan havo haroratiga qarab"
+      ],
+      "x": "«Rangi o'zgargan qatlam uzunligiga qarab modda konsentratsiyasi aniqlanadi: uzunlik naychalar qutichasidagi shkala yoki rasm bilan solishtiriladi.»"
+    },
+    {
+      "q": "AM-5 asbobi nima?",
+      "c": "indikator naychalar bilan ishlaydigan mikroaspirator",
+      "w": [
+        "azot oksidini aniqlaydigan standart shkala",
+        "universal gazoanalizator kukuni",
+        "Griss-Ilosvay reaktivi solingan shpris"
+      ],
+      "x": "«AM-5 mikroaspiratori indikator naychalar bilan ishlaydigan mikroaspirator, uning rasmi o'quv qo'llanmada berilgan.»"
+    },
+    {
+      "q": "Azot oksidini aniqlash uchun shisha shprisga qancha reaktiv eritmasi olinadi?",
+      "c": "3 ml Griss-Ilosvay reaktivi eritmasi",
+      "w": [
+        "7 ml Griss-Ilosvay reaktivi eritmasi",
+        "3 ml tekshiriladigan havo",
+        "7 ml tekshiriladigan havo eritmasi"
+      ],
+      "x": "«Azot oksidini aniqlash uchun shisha shprisga 3 ml Griss-Ilosvay reaktivi eritmasi olinadi, uning ustiga 7 ml tekshiriladigan havo tortilib, suyuqlik chayqatiladi.»"
+    },
+    {
+      "q": "Uglerod oksidini aniqlashda ekspress usul nima uchun ayniqsa muhim?",
+      "c": "rangsiz va hidsiz gaz bo'lgani uchun sezgi a'zolari bilan aniqlab bo'lmaydi",
+      "w": [
+        "pushti tusga kirgani uchun standart shkala bilan solishtiriladi",
+        "birinchi sinf moddalar sirasiga kirgani uchun 10 kunda tekshiriladi",
+        "sezgirligi yuqori bo'lgani uchun laboratoriyasiz aniqlash mumkin"
+      ],
+      "x": "«Uglerod oksidi rangsiz va hidsiz gaz bo'lgani uchun uni sezgi a'zolari bilan aniqlab bo'lmaydi, shu sababli ekspress usul ayniqsa foydali va xavfsizlik uchun muhim.»"
+    },
+    {
+      "q": "Ekspress usul natijasi nima bilan tasdiqlanadi?",
+      "c": "aniq laboratoriya usullari, ya'ni fotometrik, xromatografik",
+      "w": [
+        "indikator naychalar rangi, ya'ni standart shkala",
+        "qayta ekspress o'lchash, ya'ni boshqa naycha",
+        "reaktiv qog'oz rangi, ya'ni vizual solishtirish"
+      ],
+      "x": "«Ammo natija taxminiy bo'lgani uchun asosiy sanitariya-gigiyenik baho aniq laboratoriya usullari bilan, ya'ni fotometrik, xromatografik, bilan tasdiqlanadi.»"
+    },
+    {
+      "q": "Qaysi sinf moddalar ish joyi havosida bir oyda bir marta tekshiriladi?",
+      "c": "ikkinchi sinf moddalar",
+      "w": [
+        "birinchi sinf moddalar",
+        "uchinchi sinf moddalar",
+        "to'rtinchi sinf moddalar"
+      ],
+      "x": "«birinchi sinf moddalar 10 kunda bir marta, ikkinchi sinf bir oyda bir marta, uchinchi va to'rtinchi sinf kamida chorakda bir marta»"
+    }
+  ],
+  "109": [
+    {
+      "q": "Nefelometrik usulda qaysi hodisadan foydalaniladi?",
+      "c": "Tindal hodisasi, ya'ni yorug'likning zarrachalardan sochilishi",
+      "w": [
+        "yorug'lik oqimining suspenziyadan o'tganda susayish hodisasi",
+        "zarrachalarning filtrda mexanik ushlanib qolish hodisasi",
+        "metallning kislotali eritmada erish hodisasi"
+      ],
+      "x": "«Nefelometrik usulda Tindal hodisasi, ya'ni yorug'likning eritmada muallaq turgan qattiq zarrachalardan sochilishi, ishlatiladi.»"
+    },
+    {
+      "q": "Turbidimetrik usul nimani o'lchashga asoslangan?",
+      "c": "suspenziyadan o'tgan yorug'lik oqimining susayishini",
+      "w": [
+        "muallaq zarrachalardan sochilgan yorug'likni",
+        "eritmaning loyqalanish zichligini vizual solishtirishni",
+        "filtrda ushlangan metall og'irligini"
+      ],
+      "x": "«Turbidimetrik usul suspenziyadan o'tgan yorug'lik oqimining susayishini o'lchashga asoslangan.»"
+    },
+    {
+      "q": "Loyqalanish zichligini asbob usulida o'lchash uchun qaysi asboblar ishlatiladi?",
+      "c": "FEK-M-57 yoki LMF-72 asboblari",
+      "w": [
+        "AFA filtri va allonj asboblari",
+        "aspirator va reometr asboblari",
+        "kolorimetr va spektrofotometr asboblari"
+      ],
+      "x": "«Asbob usulida universal fotoelektrik kolorimetr-nefelometr, ya'ni FEK-M-57 yoki LMF-72, ishlatiladi.»"
+    },
+    {
+      "q": "Vizual usulda loyqalanish zichligi qanday aniqlanadi?",
+      "c": "eritma qorong'i fonda ko'riladi va standart eritmalar bilan solishtiriladi",
+      "w": [
+        "eritma filtrdan o'tkazilib, ma'lum konsentratsiyali eritma bilan aralashtiriladi",
+        "eritma kalibrlash grafigi bo'yicha asbobda o'lchanadi",
+        "eritma reaktiv bilan aralashtirilib havo hajmiga bo'linadi"
+      ],
+      "x": "«Vizual usulda eritma qorong'i fonda ko'riladi va ma'lum konsentratsiyali standart eritmalar bilan solishtiriladi.»"
+    },
+    {
+      "q": "Metall aerozollar namunasi qanday olinadi?",
+      "c": "aspirator yordamida AFA filtri orqali havo o'tkazib",
+      "w": [
+        "reometr yordamida allonj orqali eritma o'tkazib",
+        "changyutgich yordamida suspenziya orqali filtr tortib",
+        "nefelometr yordamida kolorimetr orqali havo o'tkazib"
+      ],
+      "x": "«Metall aerozollar aspiratsion usul bilan olinadi: ma'lum miqdordagi havo aspirator yordamida filtr, ya'ni AFA filtri, orqali o'tkaziladi.»"
+    },
+    {
+      "q": "Aerozolni aniqlash usulining umumiy xatosi necha foizdan oshmasligi kerak?",
+      "c": "25 foizdan",
+      "w": [
+        "5 foizdan",
+        "10 foizdan",
+        "50 foizdan"
+      ],
+      "x": "«Aerozolni aniqlash usuli aniqlanayotgan moddani aniq topishi, ruxsat etilgan qiymatning kamida yarmini aniqlay oladigan sezgir bo'lishi va umumiy xatosi 25 foizdan oshmasligi kerak.»"
+    },
+    {
+      "q": "Metall aerozol tushgan filtr tekshirish uchun nima qilinadi?",
+      "c": "kislotali yoki boshqa eritmada eritiladi",
+      "w": [
+        "qorong'i fonda standart eritma bilan solishtiriladi",
+        "reaktiv bilan aralashtirilib barqaror loyqa hosil qilinadi",
+        "reometr bilan o'lchanib ruxsat etilgan qiymatga bo'linadi"
+      ],
+      "x": "«Metall aerozol tushgan filtr tekshirish uchun eritmaga o'tkaziladi, ya'ni metall kislotali yoki boshqa eritmada eritiladi.»"
+    },
+    {
+      "q": "Havodagi metall konsentratsiyasi qanday topiladi?",
+      "c": "ushbu miqdorni filtr orqali o'tgan havo hajmi V20 ga bo'lib",
+      "w": [
+        "ushbu miqdorni kalibrlash grafigi bo'yicha V20 ga ko'paytirib",
+        "havo hajmini ushbu miqdorga bo'lib, mg/m3 ga ko'paytirib",
+        "ushbu miqdorni K koeffitsientiga qo'shib V20 hosil qilib"
+      ],
+      "x": "«Havodagi konsentratsiya ushbu miqdorni filtr orqali o'tgan havo hajmiga, 20 daraja va 760 mm sharoitiga hisoblangan V20 ga, bo'lish bilan aniqlanadi va mg/m3 da ifodalanadi.»"
+    },
+    {
+      "q": "V20 = Vt x K formulasida K koeffitsienti o'rtacha qancha bo'ladi?",
+      "c": "0,93 atrofida",
+      "w": [
+        "20 atrofida",
+        "25 atrofida",
+        "760 atrofida"
+      ],
+      "x": "«Havo hajmi V20 = Vt x K formulasi bilan hisoblanadi, K koeffitsienti o'rtacha 0,93 atrofida bo'ladi.»"
+    },
+    {
+      "q": "Nefelometrik usul qanday cheklovga ega?",
+      "c": "yetarli darajada barqaror suspenziya hosil bo'lganda ishlaydi",
+      "w": [
+        "filtr eritmaga o'tkazilmasdan loyqa hosil qiladi",
+        "faqat ruxsat etilgan qiymatdan yuqori miqdorni aniqlaydi",
+        "xatosi har doim 25 foizdan oshmaydi"
+      ],
+      "x": "«Cheklovi shundaki, u faqat yetarli darajada barqaror suspenziya hosil bo'lganda ishlaydi, boshqa moddalar loyqalanishga xalaqit berishi mumkin.»"
+    }
+  ],
+  "110": [
+    {
+      "q": "Yorug'lik koeffitsienti nima?",
+      "c": "deraza oynasi yuzasining xona pol yuzasiga nisbati",
+      "w": [
+        "xona pol yuzasining devor yuzasiga nisbati",
+        "deraza balandligining xona chuqurligiga nisbati",
+        "tushish burchagining tuynuk burchagiga nisbati"
+      ],
+      "x": "«Yorug'lik koeffitsienti deraza oynasi yuzasining xona pol yuzasiga nisbati bo'lib, u tabiiy yoritilganlikni geometrik usulda baholashning eng oddiy ko'rsatkichidir.»"
+    },
+    {
+      "q": "Tabiiy yorug'lik koeffitsienti (TYoK) nima?",
+      "c": "xona ichidagi yoritilganlikning tashqi yoritilganlikka nisbati",
+      "w": [
+        "pol maydonining deraza maydoniga nisbati foizda",
+        "xona chuqurligining deraza balandligiga nisbati foizda",
+        "oyna maydonining xona umumiy maydoniga nisbati foizda"
+      ],
+      "x": "«Tabiiy yorug'lik koeffitsienti, TYoK, xona ichidagi yoritilganlikning tashqi yoritilganlikka nisbati bo'lib, foizda ifodalanadi va lyuksmetr bilan o'lchanadi.»"
+    },
+    {
+      "q": "Tabiiy yoritilganlikni baholashning to'rt ko'rsatkichi qaysilar?",
+      "c": "yorug'lik koeffitsienti, tushish burchagi, tuynuk burchagi va tabiiy yorug'lik koeffitsienti",
+      "w": [
+        "yorug'lik koeffitsienti, xona chuqurligi, devor qalinligi va tabiiy yorug'lik koeffitsienti",
+        "tushish burchagi, tuynuk burchagi, lyuksmetr va tabiiy yorug'lik koeffitsienti",
+        "yorug'lik koeffitsienti, pol maydoni, deraza maydoni va tuynuk burchagi"
+      ],
+      "x": "«Yorug'lik koeffitsienti tabiiy yoritilganlikni baholashning to'rt geometrik va svetotexnik ko'rsatkichlaridan biridir: yorug'lik koeffitsienti, tushish burchagi, tuynuk burchagi va tabiiy yorug'lik koeffitsienti.»"
+    },
+    {
+      "q": "Yorug'lik koeffitsientini aniqlashda oyna maydoniga nimalar kirmaydi?",
+      "c": "ramalar va to'siqlar",
+      "w": [
+        "oynaband o'lchamlari",
+        "xonaning uzunligi va kengligi",
+        "derazalarning yorug'lik o'tkazuvchi yuzasi"
+      ],
+      "x": "«Ramalar va to'siqlar oyna maydoniga kirmaydi.»"
+    },
+    {
+      "q": "Yorug'lik koeffitsienti qaysi formula bilan hisoblanadi?",
+      "c": "YoK = 1 : (pol maydoni / deraza maydoni)",
+      "w": [
+        "YoK = 1 : (deraza maydoni / pol maydoni)",
+        "YoK = pol maydoni x deraza maydoni",
+        "YoK = 1 : (pol maydoni + deraza maydoni)"
+      ],
+      "x": "«Hisoblashda deraza maydoni doim 1 deb qabul qilinadi, koeffitsient esa pol maydonining deraza maydoniga nisbati sifatida ifodalanadi: YoK = 1 : (pol maydoni / deraza maydoni).»"
+    },
+    {
+      "q": "Pol maydoni 48 m2, umumiy oyna yuzasi 8,8 m2 bo'lsa, yorug'lik koeffitsienti qancha bo'ladi?",
+      "c": "1:5 ga teng",
+      "w": [
+        "1:8 ga teng",
+        "1:10 ga teng",
+        "1:2 ga teng"
+      ],
+      "x": "«Pol maydoni 48 m2 bo'lsa, yorug'lik koeffitsienti 8,8 ning 48 ga nisbatiga teng, ya'ni taxminan 1:5.»"
+    },
+    {
+      "q": "Turar joy binolarida yorug'lik koeffitsienti qancha bo'lishi kerak?",
+      "c": "1:8 dan 1:10 gacha",
+      "w": [
+        "1:4 dan 1:5 gacha",
+        "1:5 dan 1:6 gacha",
+        "1:2 dan 1:4 gacha"
+      ],
+      "x": "«Turar joy binolarida u 1:8 dan 1:10 gacha, o'quv xonalarida 1:4 dan 1:5 gacha, kasalxona palatalari va shifokor xonalarida 1:5 dan 1:6 gacha, operatsiya xonalarida 1:2 dan 1:4 gacha bo'ladi.»"
+    },
+    {
+      "q": "Tushish burchagi kamida necha daraja bo'lishi kerak?",
+      "c": "27 darajadan kam bo'lmasligi kerak",
+      "w": [
+        "5 darajadan kam bo'lmasligi kerak",
+        "8 darajadan kam bo'lmasligi kerak",
+        "10 darajadan kam bo'lmasligi kerak"
+      ],
+      "x": "«Tushish burchagi ish joyidan deraza yuqori qirrasigacha va gorizontal tekislik orasidagi burchak bo'lib, u 27 darajadan kam bo'lmasligi kerak.»"
+    },
+    {
+      "q": "Tuynuk burchagi kamida necha daraja bo'lishi lozim?",
+      "c": "5 darajadan kam bo'lmasligi lozim",
+      "w": [
+        "27 darajadan kam bo'lmasligi lozim",
+        "8 darajadan kam bo'lmasligi lozim",
+        "1 darajadan kam bo'lmasligi lozim"
+      ],
+      "x": "«Tuynuk burchagi ish joyidan ramaning yuqori chetigacha va qarshidagi bino yoki daraxt tepasigacha o'tkazilgan chiziqlar orasidagi burchak, u 5 darajadan kam bo'lmasligi lozim.»"
+    },
+    {
+      "q": "Yorug'lik koeffitsienti qaysi omillarni hisobga olmaydi?",
+      "c": "xona chuqurligi, devor qalinligi va tushish burchagi",
+      "w": [
+        "pol maydoni, deraza maydoni va oynaband o'lchami",
+        "xonaning vazifasi, ramalar soni va rulet o'lchami",
+        "oyna yuzasi, pol yuzasi va koeffitsient nisbati"
+      ],
+      "x": "«Yorug'lik koeffitsienti xona yoritilishiga ta'sir qiluvchi bir qator omillarni hisobga olmaydi: xona chuqurligi, devor qalinligi, yorug'likning tushish burchagi, derazalarning qarama-qarshi binolar va daraxtlar bilan to'silishi, binoning joylashuvi.»"
+    }
+  ]
+}

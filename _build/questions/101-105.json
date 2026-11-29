@@ -1,0 +1,512 @@
+{
+  "101": [
+    {
+      "q": "Koli-indeks nimani ifodalaydi?",
+      "c": "1 litr suvdagi ichak tayoqchalari soni",
+      "w": [
+        "1 ml suv tarkibida aniqlangan mikroblar miqdori",
+        "bitta ichak tayoqchasi topiladigan suvning eng kam hajmi",
+        "300 cm3 suvda topiladigan esherixiyalar miqdori"
+      ],
+      "x": "«Koli-indeks 1 litr suvdagi ichak tayoqchalari soni, koli-titr esa bitta ichak tayoqchasi topiladigan suvning eng kam hajmi.»"
+    },
+    {
+      "q": "Koli-titr nimani ifodalaydi?",
+      "c": "bitta ichak tayoqchasi topiladigan suvning eng kam hajmi",
+      "w": [
+        "1 dm3 suvdagi BGKP miqdori",
+        "1 cm3 suvda o'sgan koloniyalar soni",
+        "300 cm3 suvda topiladigan esherixiyalar miqdori"
+      ],
+      "x": "«Koli-indeks 1 litr suvdagi ichak tayoqchalari soni, koli-titr esa bitta ichak tayoqchasi topiladigan suvning eng kam hajmi.»"
+    },
+    {
+      "q": "Ichak tayoqchalarining suvda topilishi nimani bildiradi?",
+      "c": "suvning najas bilan ifloslanganini",
+      "w": [
+        "suvda kolifaglar mavjud emasligini",
+        "suv namunasi steril olinganini",
+        "umumiy mikroblar soni 100 dan oshmasligini"
+      ],
+      "x": "«Ichak tayoqchalari guruhi bakteriyalari odam va hayvon ichagidan najas bilan ajraladi, shuning uchun ularning suvda topilishi suvning najas bilan ifloslanganini bildiradi.»"
+    },
+    {
+      "q": "Koli-titr 100 ml bo'lsa, suvning 1 litrida nechta bakteriya bo'ladi?",
+      "c": "1 litrda 10 ta bakteriya",
+      "w": [
+        "1 litrda 100 ta bakteriya",
+        "1 litrda 3 ta bakteriya",
+        "1 litrda 1000 ta bakteriya"
+      ],
+      "x": "«Masalan, koli-titr 100 ml bo'lsa, 1 litrda 10 ta bakteriya bo'ladi, ya'ni koli-indeks koli-titrga 1000 ni bo'lish bilan topiladi.»"
+    },
+    {
+      "q": "Koli-indeks qancha past bo'lsa, suv qanday hisoblanadi?",
+      "c": "suv shuncha toza hisoblanadi",
+      "w": [
+        "suv shuncha ifloslangan hisoblanadi",
+        "suv ichish uchun xavfsiz hisoblanmaydi",
+        "suv takroriy namuna olishni talab qiladi"
+      ],
+      "x": "«Koli-titr va koli-indeks o'zaro teskari bog'liq: koli-indeks qancha past bo'lsa, suv shuncha toza, koli-titr qancha katta bo'lsa, suv shuncha toza hisoblanadi.»"
+    },
+    {
+      "q": "Bakteriologik tekshirish uchun namuna qanday hajmda va qaysi asbob yordamida olinadi?",
+      "c": "1-2 litr hajmda, batometr yordamida",
+      "w": [
+        "100 ml hajmda, aspirator yordamida",
+        "300 cm3 hajmda, reometr yordamida",
+        "20 litr hajmda, allonj yordamida"
+      ],
+      "x": "«Bakteriologik tekshirish uchun namuna toza steril idishga, 1-2 litr hajmda, batometr yordamida olinadi.»"
+    },
+    {
+      "q": "Bakteriologik tahlil uchun konservatsiya qilinmagan namuna necha soat ichida tekshirilishi zarur?",
+      "c": "2 soat ichida",
+      "w": [
+        "6 soat ichida",
+        "3 soat ichida",
+        "5 soat ichida"
+      ],
+      "x": "«Bakteriologik tahlil uchun namuna 2 soat ichida, konservatsiya qilinganda esa 6 soat ichida tekshirilishi zarur.»"
+    },
+    {
+      "q": "Vodoprovod jo'mragidan namuna olishda suv qancha vaqt oqizib turiladi?",
+      "c": "10-15 daqiqa",
+      "w": [
+        "1-2 daqiqa",
+        "15 daqiqa",
+        "20 daqiqa"
+      ],
+      "x": "«Vodoprovod jo'mragidan olishda suv 10-15 daqiqa oqizib turiladi va jo'mrakka termik ishlov beriladi, quduqdan olishda suv avval aralashtiriladi.»"
+    },
+    {
+      "q": "Ichimlik suvi uchun koli-indeks (BGKP) 1 dm3 da ko'pi bilan nechta bo'lishi kerak?",
+      "c": "3 bo'lishi kerak",
+      "w": [
+        "20 bo'lishi kerak",
+        "100 bo'lishi kerak",
+        "300 bo'lishi kerak"
+      ],
+      "x": "«Ichimlik suvi uchun O'zMSt 133:2024 bo'yicha umumiy mikroblar soni 1 cm3 da ko'pi bilan 100, koli-indeks, ya'ni BGKP, 1 dm3 da ko'pi bilan 3 bo'lishi kerak, esherixiyalar 300 cm3 suvda va kolifaglar 200 cm3 suvda bo'lmasligi lozim.»"
+    },
+    {
+      "q": "Koli-indeks 20 dan ortiq bo'lsa, qanday chora ko'riladi?",
+      "c": "esherixiyalar topilishidan qat'i nazar, takroriy suv namunalari olinadi",
+      "w": [
+        "yiliga ko'pi bilan 5 foiz namuna og'ishi yo'l qo'yiladi",
+        "suv ichish uchun xavfsiz deb hisoblanadi",
+        "suv namunasi konservatsiya qilinib 6 soatda tekshiriladi"
+      ],
+      "x": "«Koli-indeks 3 dan ortiq bo'lsa, esherixiyalar tekshiriladi, 20 dan ortiq bo'lsa, esherixiyalar topilishidan qat'i nazar, takroriy suv namunalari olinadi.»"
+    }
+  ],
+  "102": [
+    {
+      "q": "Tuproqdan aralash namuna qanday usullarda olinadi?",
+      "c": "konvert yoki diagonal usulda",
+      "w": [
+        "shamol yo'nalishi bo'ylab transekt usulida",
+        "nazorat tuprog'i bilan solishtirish usulida",
+        "germetik idishda saqlash usulida"
+      ],
+      "x": "«Har bir uchastkada 5 x 5 m maydon doirasida konvert yoki diagonal usulda namuna olinadi.»"
+    },
+    {
+      "q": "Tuproq tekshiriladigan hududlarda har necha gektar maydon uchun kamida bitta namuna olish uchastkasi tashkil etiladi?",
+      "c": "15 gektargacha",
+      "w": [
+        "5 gektargacha",
+        "10 gektargacha",
+        "20 gektargacha"
+      ],
+      "x": "«Tuproq tekshiriladigan hududlarda har 15 gektargacha maydon uchun kamida bitta namuna olish uchastkasi tashkil etiladi.»"
+    },
+    {
+      "q": "Magistral avtomobil yo'llarining ta'sirini baholashda namunalar asfalt chetidan qaysi masofalarda olinadi?",
+      "c": "0-10 m, 10-50 m va 50-100 m",
+      "w": [
+        "100 dan 5000 m gacha oraliqda",
+        "200-500 m uzunlikdagi masofalarda",
+        "5-10 m, 20-50 m va 50-100 m"
+      ],
+      "x": "«Magistral avtomobil yo'llarining tuproq holatiga ta'sirini baholash uchun namunalar asfalt qoplamasi chetidan 0-10 m, 10-50 m va 50-100 m masofalardagi nuqtalardan olinadi.»"
+    },
+    {
+      "q": "Aralash namuna hosil qilish uchun har bir uchastkadan nechta nuqtaviy namuna olinadi?",
+      "c": "5-10 ta nuqtaviy namuna",
+      "w": [
+        "20 ta nuqtaviy namuna",
+        "15 ta nuqtaviy namuna",
+        "25 ta nuqtaviy namuna"
+      ],
+      "x": "«Har bir uchastkadan teng hajmda olingan 5-10 ta nuqtaviy namuna birlashtirilib, bitta aralash, ya'ni kompozit, tuproq namunasi hosil qilinadi.»"
+    },
+    {
+      "q": "Aholi punktlari hududlarida yuzaki ta'sirni baholash uchun namunalar qaysi qatlamdan olinadi?",
+      "c": "0-10 sm qatlamdan",
+      "w": [
+        "0-25 sm qatlamdan",
+        "0-100 sm qatlamdan",
+        "5-10 sm qatlamdan"
+      ],
+      "x": "«Aholi punktlari hududlarida va bolalar o'yin maydonchalarida yuzaki ta'sirni baholash uchun namunalar 0-10 sm qatlamdan, qishloq xo'jaligiga mo'ljallangan yerlarda esa haydalma qatlam chuqurligidan, 0-25 sm, olinadi.»"
+    },
+    {
+      "q": "Uchuvchan moddalar bilan ifloslanishni aniqlash uchun namunalar qanday idishga solinadi?",
+      "c": "germetik yopiladigan maxsus idishlarga",
+      "w": [
+        "toza polietilen paketlarga",
+        "zaxira namuna idishiga",
+        "raqamlangan polietilen paketlarga"
+      ],
+      "x": "«Uchuvchan moddalar bilan ifloslanishni aniqlash uchun namunalar germetik yopiladigan maxsus idishlarga solinadi.»"
+    },
+    {
+      "q": "Sanitariya raqami nimani ifodalaydi?",
+      "c": "tuproq gumusidagi oqsil azotining umumiy organik azotga nisbati",
+      "w": [
+        "ammoniy azotining nitrat azotiga nisbati",
+        "tuproqdagi og'ir metallar miqdorining REMK ga nisbati",
+        "tuproq gumusidagi organik azotning oqsil azotiga nisbati"
+      ],
+      "x": "«Sanitariya raqami tuproq gumusidagi oqsil azotining umumiy organik azotga nisbati.»"
+    },
+    {
+      "q": "Deyarli toza tuproqda sanitariya raqami qanchaga teng bo'ladi?",
+      "c": "0,98 bo'ladi",
+      "w": [
+        "0,70 bo'ladi",
+        "0,85 bo'ladi",
+        "0,86 bo'ladi"
+      ],
+      "x": "«Juda ifloslangan tuproqda u 0,70 dan kam, o'rtacha ifloslanganda 0,85-0,86, deyarli toza tuproqda 0,98 bo'ladi.»"
+    },
+    {
+      "q": "REMK qisqartmasi nimani bildiradi?",
+      "c": "ruxsat etilgan maksimal konsentratsiya",
+      "w": [
+        "ruxsat etilgan taxminiy konsentratsiya",
+        "ruxsat etilgan nazorat konsentratsiyasi",
+        "ekzogen kimyoviy moddalar konsentratsiyasi"
+      ],
+      "x": "«Tuproqdagi ekzogen kimyoviy moddalarning ruxsat etilgan maksimal konsentratsiyalari, ya'ni REMK, va taxminiy konsentratsiyalari, ya'ni TREK, sanitariya qoidalarining 11-ilovasida, pestitsidlarniki 12-ilovasida beriladi.»"
+    },
+    {
+      "q": "Tuproqning kimyoviy ifloslanish darajasi qanday aniqlanadi?",
+      "c": "zararli moddalarning haqiqiy miqdorini REMK yoki TREK qiymatlari bilan solishtirish asosida",
+      "w": [
+        "zararli moddalarning haqiqiy miqdorini sanitariya raqami bilan solishtirish asosida",
+        "ifloslanish manbasidan masofani 100 dan 5000 m gacha o'lchash asosida",
+        "namuna olish varaqasidagi raqamlarni nazorat tuprog'iga yozish asosida"
+      ],
+      "x": "«Tuproqning kimyoviy ifloslanish darajasi zararli moddalarning haqiqiy miqdorini ularning REMK yoki TREK qiymatlari bilan solishtirish asosida aniqlanadi.»"
+    }
+  ],
+  "103": [
+    {
+      "q": "Zarrachalar kattaligi qancha bo'lsa, ular qumtuproq skeletini tashkil qiladi?",
+      "c": "0,1 dan 3 mm gacha",
+      "w": [
+        "1 dan 3 mm gacha",
+        "10 dan 30 mm gacha",
+        "0,1 dan 30 mm gacha"
+      ],
+      "x": "«Zarrachalar kattaligi 0,1 dan 3 mm gacha bo'lsa, ular qumtuproq skeletini tashkil qiladi.»"
+    },
+    {
+      "q": "Tarkibida necha foizdan ortiq loy bo'lsa, tuproq loy tuproq deyiladi?",
+      "c": "50 foizdan ortiq",
+      "w": [
+        "10 foizdan ortiq",
+        "30 foizdan ortiq",
+        "90 foizdan ortiq"
+      ],
+      "x": "«Tuproq tarkibida 90 foiz qum va 10 foiz loy bo'lsa qumloq, 10-30 foiz loy bo'lsa soz tuproq, 50 foizdan ortiq loy bo'lsa loy tuproq deyiladi.»"
+    },
+    {
+      "q": "Qaysi tuproqlar yirik donador hisoblanib, suv va havoni yaxshi singdiradi?",
+      "c": "qumli va qumloq",
+      "w": [
+        "loy va torfli",
+        "soz va loy",
+        "soz va qumli"
+      ],
+      "x": "«Yirik donador tuproqda, ya'ni qumli va qumloqda, suv va havo yaxshi singadi.»"
+    },
+    {
+      "q": "Mayda donador tuproqda o'z-o'zidan tozalanish nega sekin kechadi?",
+      "c": "g'ovaklari tor bo'lib, suv va havoni yomon o'tkazadi",
+      "w": [
+        "g'ovaklari keng bo'lib, suv va havoni yaxshi o'tkazadi",
+        "zarrachalari yirik bo'lib, chiqindini tezroq zararsizlantiradi",
+        "tarkibida 90 foiz qum bo'lib, havo yaxshi singadi"
+      ],
+      "x": "«Mayda donador tuproqning, ya'ni loy va torfli tuproqning, g'ovaklari tor bo'lib, suv hamda havoni yomon o'tkazadi, shu sababli o'z-o'zidan tozalanishi sekin kechadi.»"
+    },
+    {
+      "q": "Ekstensiv ifloslanish ko'rsatkichi A qaysi formula bilan topiladi?",
+      "c": "A = B / C x 100 foiz",
+      "w": [
+        "A = B x C / 100 foiz",
+        "A = C / B x 100 foiz",
+        "A = B + C x 100 foiz"
+      ],
+      "x": "«Ekstensiv ifloslanish ko'rsatkichi A = B / C x 100 foiz formulasi bilan topiladi: B tuproqda qo'zg'atuvchilar aniqlangan namunalar soni, C tekshirilgan namunalarning umumiy soni.»"
+    },
+    {
+      "q": "Sanitariya-muhofaza hududlarida askarida, onkosfera va teniidlar tuxumlari qancha bo'lsa tuproq toza hisoblanadi?",
+      "c": "5 dona/kg gacha",
+      "w": [
+        "10 dona/kg gacha",
+        "20 dona/kg gacha",
+        "100 dona/kg gacha"
+      ],
+      "x": "«Sanitariya-muhofaza hududlarida askarida, onkosfera va teniidlar tuxumlari 5 dona/kg gacha bo'lsa tuproq toza, 5 dan ortiq bo'lsa ifloslangan hisoblanadi.»"
+    },
+    {
+      "q": "Tuproqning ichak tayoqchasi titri nimani ifodalaydi?",
+      "c": "bir grammida ichak tayoqchasi topiladigan eng kam miqdorni",
+      "w": [
+        "1 kg tuproqdagi gijja tuxumlari va lichinkalari sonini",
+        "20 x 20 sm maydondagi pashsha lichinkalari sonini",
+        "granulometrik tarkibdagi qum va loy foizini"
+      ],
+      "x": "«U tuproqning bir grammida ichak tayoqchasi topiladigan eng kam miqdor bilan ifodalanadi.»"
+    },
+    {
+      "q": "Juda ifloslangan tuproqning koli-titri qanday bo'ladi?",
+      "c": "0,001 va undan past",
+      "w": [
+        "1,0 va undan yuqori",
+        "10 va undan yuqori",
+        "100 va undan yuqori"
+      ],
+      "x": "«Juda ifloslangan tuproqning koli-titri 0,001 va undan past, toza yoki ifloslanmagan tuproqda 1,0 va undan yuqori bo'ladi.»"
+    },
+    {
+      "q": "Ichak tayoqchasi titri past bo'lsa, tuproq qanday holatda bo'ladi?",
+      "c": "ichak tayoqchasi shuncha ko'p va tuproq shuncha ifloslangan",
+      "w": [
+        "ichak tayoqchasi shuncha kam va tuproq shuncha toza",
+        "gijja tuxumlari shuncha kam va tuproq o'z-o'zidan tozalangan",
+        "pashsha lichinkalari topilmagan va tuproq entomologik toza"
+      ],
+      "x": "«Titr qancha past bo'lsa, ichak tayoqchasi shuncha ko'p va tuproq shuncha ifloslangan.»"
+    },
+    {
+      "q": "Tuproq entomologik jihatdan qachon qoniqarsiz hisoblanadi?",
+      "c": "20 x 20 sm maydonda pashsha lichinkalari topilsa",
+      "w": [
+        "5 x 5 m maydonda pashsha lichinkalari topilsa",
+        "0-10 sm qatlamda gijja tuxumlari topilsa",
+        "1 kg tuproqda ichak tayoqchasi topilsa"
+      ],
+      "x": "«Pashsha lichinkalari 20 x 20 sm maydonda topilsa, tuproq entomologik jihatdan qoniqarsiz hisoblanadi.»"
+    }
+  ],
+  "104": [
+    {
+      "q": "Chang aerozolida qaysi qism dispersion muhit, qaysi qism dispers faza hisoblanadi?",
+      "c": "havo dispersion muhit, qattiq zarrachalar dispers faza",
+      "w": [
+        "qattiq zarrachalar dispersion muhit, havo dispers faza",
+        "filtr dispersion muhit, havo dispers faza",
+        "chang dispersion muhit, aspirator dispers faza"
+      ],
+      "x": "«Uni aerozol deb ham yuritiladi: havo dispersion muhit, qattiq zarrachalar esa dispers faza hisoblanadi.»"
+    },
+    {
+      "q": "Changning miqdorini aniqlashda asosiy usul qaysi?",
+      "c": "tortish, ya'ni gravimetrik, usuli",
+      "w": [
+        "sanash, ya'ni zarrachalar soni, usuli",
+        "okulyar chizg'ich bilan o'lchash usuli",
+        "mikroskopda zarrachalar kattaligini o'lchash usuli"
+      ],
+      "x": "«Asosiy usul tortish, ya'ni gravimetrik, usuli hisoblanadi.»"
+    },
+    {
+      "q": "Gigiyenik tadqiqotlarda changning miqdori qaysi birlikda aniqlanadi?",
+      "c": "mg/m3 birligida",
+      "w": [
+        "l/min birligida",
+        "foiz birligida",
+        "mm simob ustuni birligida"
+      ],
+      "x": "«Gigiyenik tadqiqotlarda changning miqdori asosan mg/m3 birligida aniqlanadi, chunki amaldagi me'yoriy talablarda chang shu birlikda beriladi.»"
+    },
+    {
+      "q": "Sanash usuli amalda nima uchun juda kam qo'llanadi?",
+      "c": "natijaga baho berish uchun tasdiqlangan me'yor yo'q",
+      "w": [
+        "filtr orqali havo tezligi belgilanmaydi",
+        "aspirator havoni tortib o'tkaza olmaydi",
+        "A3-5 asbobi barcha korxonalarda mavjud emas"
+      ],
+      "x": "«Amalda bu usul juda kam qo'llanadi, chunki olingan natijaga baho berish uchun tasdiqlangan me'yor yo'q.»"
+    },
+    {
+      "q": "Tortish usulida filtrdan o'tgan havo hajmi qaysi asbob bilan o'lchanadi?",
+      "c": "reometr bilan o'lchanadi",
+      "w": [
+        "aspirator bilan o'lchanadi",
+        "analitik tarozi bilan o'lchanadi",
+        "allonj bilan o'lchanadi"
+      ],
+      "x": "«Filtr chang zarrachalarini ushlab qoladi, o'tgan havo hajmi esa reometr bilan o'lchanadi.»"
+    },
+    {
+      "q": "Chang aniqlashda filtrni tortish uchun qaysi asbob kerak?",
+      "c": "analitik tarozi",
+      "w": [
+        "aspirator yoki changyutgich",
+        "reometr yoki allonj",
+        "AFA filtri yoki paxta"
+      ],
+      "x": "«Havo tortuvchi asbob aspirator, o'tayotgan havo hajmini ko'rsatuvchi asbob reometr, filtrni tortish uchun analitik tarozi kerak.»"
+    },
+    {
+      "q": "Chang uchun filtr orqali o'tadigan havo tezligi qancha dan kam bo'lmasligi tavsiya etiladi?",
+      "c": "10 l/min dan kam bo'lmasligi",
+      "w": [
+        "20 l/min dan kam bo'lmasligi",
+        "100 l/min dan kam bo'lmasligi",
+        "1 l/min dan kam bo'lmasligi"
+      ],
+      "x": "«Chang uchun filtr orqali o'tadigan havo tezligi 10 l/min dan kam bo'lmasligi tavsiya etiladi.»"
+    },
+    {
+      "q": "Chang konsentratsiyasi qaysi formula bilan hisoblanadi?",
+      "c": "X = (m2 - m1) x 1000 / V20",
+      "w": [
+        "X = (m1 - m2) x 1000 / V20",
+        "X = (m2 - m1) / 1000 x V20",
+        "X = (m2 + m1) x 1000 / V20"
+      ],
+      "x": "«Chang konsentratsiyasi X = (m2 - m1) x 1000 / V20 formulasi bilan mg/m3 da hisoblanadi.»"
+    },
+    {
+      "q": "Chang tarkibida SiO2 70 foizdan yuqori bo'lsa, ruxsat etilgan konsentratsiya qancha?",
+      "c": "1 mg/m3 konsentratsiya",
+      "w": [
+        "2 mg/m3 konsentratsiya",
+        "4 mg/m3 konsentratsiya",
+        "6 mg/m3 konsentratsiya"
+      ],
+      "x": "«Chang tarkibida SiO2 70 foizdan yuqori bo'lsa, ruxsat etilgan konsentratsiya 1 mg/m3, 10-70 foiz bo'lsa 2 mg/m3, 2-10 foiz bo'lsa 4 mg/m3, 2 foizgacha bo'lsa 6 mg/m3.»"
+    },
+    {
+      "q": "Chang zarrachalari o'lchami qancha kichik bo'lsa, ular nafas yo'llariga qanday kiradi?",
+      "c": "chuqur qismlariga shuncha oson kiradi",
+      "w": [
+        "chuqur qismlariga shuncha qiyin kiradi",
+        "yuqori qismlarida shuncha oson ushlanadi",
+        "filtr sathida shuncha oson qoladi"
+      ],
+      "x": "«Zarrachalar o'lchami qancha kichik bo'lsa, ular nafas yo'llarining chuqur qismlariga shuncha oson kiradi.»"
+    }
+  ],
+  "105": [
+    {
+      "q": "Dozimetrlar qaysi ikki funksional blokdan iborat?",
+      "c": "detektor va elektron hisoblash bloki",
+      "w": [
+        "qabul qiluvchi va qayd etuvchi qism",
+        "detektor va fotoelektron ko'paytirgich",
+        "hisoblagich va alyuminiy tarelka"
+      ],
+      "x": "«Dozimetrlar ikki funksional blokdan iborat: detektor va elektron hisoblash bloki.»"
+    },
+    {
+      "q": "Radiometrlar qaysi qismlardan iborat?",
+      "c": "qabul qiluvchi va qayd etuvchi qismlardan",
+      "w": [
+        "detektor va elektron hisoblash blokidan",
+        "Pusk va Tekshirish tugmalaridan",
+        "hisoblagich va alyuminiy tarelkadan"
+      ],
+      "x": "«Turli radiometrlarning tuzilishi prinsipial bir xil: ular qabul qiluvchi va qayd etuvchi qismlardan iborat.»"
+    },
+    {
+      "q": "KID dozimetrlari individual dozani qanday oraliqda o'lchaydi?",
+      "c": "0,01 dan 50 rentgengacha",
+      "w": [
+        "0,1 dan 1000 mkR/s gacha",
+        "0,01 dan 37 Bk/kg gacha",
+        "0,1 dan 50 rentgengacha"
+      ],
+      "x": "«KID dozimetrlari avtoruchka shaklida bo'lib, individual dozani 0,01 dan 50 rentgengacha o'lchaydi.»"
+    },
+    {
+      "q": "Sintillyatsion hisoblagichlarning detektori nimadan iborat?",
+      "c": "talliy bilan to'yintirilgan NaI kristalli plastinka",
+      "w": [
+        "Geyger-Myuller hisoblagichi va dekatronli plastinka",
+        "alyuminiy tarelkaga zichlab joylangan namuna",
+        "dekatronlarda impulslar qayd etuvchi qism"
+      ],
+      "x": "«Ularning detektori talliy bilan to'yintirilgan NaI kristalli plastinkadan iborat bo'lib, fotoelektron ko'paytirgich bilan ulanadi.»"
+    },
+    {
+      "q": "PSO-2-2eM asbobida radioaktiv fon qancha vaqt davomida sanaladi?",
+      "c": "3-5 daqiqa davomida",
+      "w": [
+        "10 daqiqa davomida",
+        "1 daqiqa davomida",
+        "2 daqiqa davomida"
+      ],
+      "x": "«hisoblagich ostiga toza taglik qo'yilib, radioaktiv fon 3-5 daqiqa davomida sanaladi»"
+    },
+    {
+      "q": "Namunalarning radioaktivligi qanday hisoblanadi?",
+      "c": "dozimetr ko'rsatkichidan radioaktiv fon ko'rsatkichini olib tashlab",
+      "w": [
+        "dozimetr ko'rsatkichiga radioaktiv fon ko'rsatkichini qo'shib",
+        "sanash tezligini radioaktiv fonga ko'paytirib",
+        "fon ko'rsatkichini dozimetr ko'rsatkichiga bo'lib"
+      ],
+      "x": "«Namunalarning radioaktivligi dozimetr ko'rsatkichidan radioaktiv fon ko'rsatkichini olib tashlab hisoblanadi.»"
+    },
+    {
+      "q": "Beta nurlovchi moddalar aktivligi qanday o'lchanadi?",
+      "c": "maxsus alyuminiy tarelkaga solib o'lchanadi",
+      "w": [
+        "dozimetr ko'rsatkichidan fonni ayirib hisoblanadi",
+        "yorliqqa namuna miqdorini yozib qo'yiladi",
+        "statsionar radiometr bilan yuzada o'lchanadi"
+      ],
+      "x": "«Beta nurlovchi moddalar aktivligi namunaning standart hajmli miqdorini maxsus alyuminiy tarelkaga solib beta-radiometrlar bilan o'lchanadi.»"
+    },
+    {
+      "q": "Oziq-ovqat mahsulotlarining radioaktivligini aniqlashda eng sezgir radiometrlar qaysilar?",
+      "c": "RKB-4-1eM va KRVP-3AB",
+      "w": [
+        "UIM-1M va PSO-2-2eM",
+        "SRP-68-01 va DKG-105",
+        "IFK-1 va IFK-2"
+      ],
+      "x": "«Oziq-ovqat mahsulotlarining solishtirma va hajmiy radioaktivligini aniqlashda RKB-4-1eM va KRVP-3AB radiometrlari eng sezgir hisoblanadi, ular 37 Bk/kg gacha kichik radioaktivlikni ko'rsatadi.»"
+    },
+    {
+      "q": "Yuzalarning radioaktiv ifloslanishi qaysi asboblar bilan aniqlanadi?",
+      "c": "statsionar va ko'chma radiometrlar",
+      "w": [
+        "individual fotokimyoviy dozimetrlar",
+        "indikator turidagi Bella va RM-1710 asboblar",
+        "beta-radiometrlar va alyuminiy tarelka"
+      ],
+      "x": "«Yuzalarning radioaktiv ifloslanishi statsionar, masalan UIM-1M, va ko'chma radiometrlar bilan aniqlanadi.»"
+    },
+    {
+      "q": "Radiologik laboratoriya o'lchash natijalari asosidagi xulosani kim tasdiqlaydi?",
+      "c": "markaz bosh vrachi tomonidan",
+      "w": [
+        "soha vrachi tomonidan",
+        "radiatsion gigiyena vrachi tomonidan",
+        "asbob ishlab chiqaruvchisi tomonidan"
+      ],
+      "x": "«Xulosa soha vrachi yoki radiatsion gigiyena vrachi tomonidan tuziladi va markaz bosh vrachi tomonidan tasdiqlanadi.»"
+    }
+  ]
+}

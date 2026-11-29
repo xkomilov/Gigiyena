@@ -1,0 +1,512 @@
+{
+  "011": [
+    {
+      "q": "Pestitsidlar nafas yo'llari orqali zaharlaganda eng muhim chora nima?",
+      "c": "Jabrlanuvchini zararlangan muhitdan olib chiqish va toza havo bilan ta'minlash",
+      "w": [
+        "Jabrlanuvchiga kanakunjut moyini ichirib, uni kuzatuvsiz qoldirish",
+        "Bemorga sut va yog' berib, uni o'zi harakatlanishiga yo'l qo'yish",
+        "Halqumning orqa devoriga barmoq bosib qusish chaqirish va qoldirish"
+      ],
+      "x": "«Zaharli modda bug'i yoki changi nafas yo'llari orqali kirganda eng muhim chora jabrlanuvchini zararlangan muhitdan olib chiqish va toza havo bilan ta'minlashdir.»"
+    },
+    {
+      "q": "Nafas susayganda jabrlanuvchiga nima hidlatiladi?",
+      "c": "Novshadil spirti",
+      "w": [
+        "Vodorod peroksid eritmasi",
+        "Kaliy permanganat eritmasi",
+        "Bor kislotasi eritmasi"
+      ],
+      "x": "«Nafas susayganda novshadil spirti hidlatiladi, bu nafas markazini rag'batlantiradi.»"
+    },
+    {
+      "q": "Me'da-ichak yo'li orqali zaharlanganda me'dani yuvish uchun nima ichiriladi?",
+      "c": "Bir necha stakan iliq suv yoki och-pushti rangli kaliy permanganat eritmasi",
+      "w": [
+        "Yarim stakan suvga 1-2 osh qoshiq faollashtirilgan ko'mir qo'shib",
+        "Yarim stakan suvga 20 g surgi tuz solib tayyorlangan eritma",
+        "Kraxmaldan tayyorlangan shilimshiq yoki 2 foizli ichimlik sodasi"
+      ],
+      "x": "«Buning uchun bir necha stakan iliq suv yoki och-pushti rangli kaliy permanganat eritmasi ichiriladi va halqumning orqa devoriga barmoq bosib qusish chaqiriladi.»"
+    },
+    {
+      "q": "Ichakni tozalash uchun yarim stakan suvga nima solib beriladi?",
+      "c": "20 g surgi tuz",
+      "w": [
+        "1-2 osh qoshiq faollashtirilgan ko'mir",
+        "2 foizli ichimlik sodasi eritmasi",
+        "Och-pushti rangli kaliy permanganat eritmasi"
+      ],
+      "x": "«Ichakni tozalash uchun yarim stakan suvga 20 g surgi tuz solib beriladi.»"
+    },
+    {
+      "q": "Zahar teri orqali o'tganda terida qolgan preparat qanday olib tashlanadi?",
+      "c": "Oqib turgan suv bilan yuviladi yoki ishqalamasdan gazlama bilan sidiriladi",
+      "w": [
+        "Terini kraxmaldan tayyorlangan shilimshiq bilan ishqalab artiladi",
+        "Preparatni terini ishqalab surtish orqali oqib turgan suvsiz olinadi",
+        "Terini vodorod peroksidga ho'llangan tampon bilan ishqalab tozalanadi"
+      ],
+      "x": "«Zahar teri orqali o'tganda terida qolgan preparat oqib turgan suv bilan, yaxshisi sovun bilan yuviladi yoki ishqalamasdan bir bo'lak gazlama bilan sidirib olinadi.»"
+    },
+    {
+      "q": "Zahar ko'zga tushsa, ko'zlarni yuvish uchun nima ishlatiladi?",
+      "c": "Suv, 2 foizli ichimlik sodasi yoki bor kislotasi eritmasi",
+      "w": [
+        "Kaliy permanganat eritmasi yoki novshadil spirti",
+        "Sut, yog' yoki kraxmaldan tayyorlangan shilimshiq",
+        "Vodorod peroksidga ho'llangan tampon yoki ishqor eritmasi"
+      ],
+      "x": "«Zahar ko'zga tushsa, ko'zlar suv, 2 foizli ichimlik sodasi yoki bor kislotasi eritmasi bilan yaxshilab yuviladi.»"
+    },
+    {
+      "q": "Yurakni tashqaridan massaj qilishda yordam beruvchi daqiqasiga necha marta bosadi?",
+      "c": "60-70 marta",
+      "w": [
+        "3-5 marta",
+        "2-3 marta",
+        "1-2 marta"
+      ],
+      "x": "«Yordam beruvchi ikki qo'lini tosh suyagi sohasiga qo'yib, daqiqasiga 60-70 marta bir maromda bosadi.»"
+    },
+    {
+      "q": "Zaharlanganda bemorga nimalarni berish mumkin emas?",
+      "c": "Sut, yog' va alkogolli ichimliklar",
+      "w": [
+        "Kraxmaldan tayyorlangan shilimshiq",
+        "Faollashtirilgan ko'mir qo'shilgan suv",
+        "Och-pushti rangli kaliy permanganat eritmasi"
+      ],
+      "x": "«Sut, yog' va alkogolli ichimliklar berish mumkin emas.»"
+    },
+    {
+      "q": "Antidot kim tomonidan yuboriladi?",
+      "c": "Tibbiy xodim tomonidan yuboriladi",
+      "w": [
+        "Birinchi yordam ko'rsatuvchi ishchi tomonidan",
+        "Jabrlanuvchining o'zi tomonidan yuboriladi",
+        "Zaharlangan joydagi yordamchi tomonidan"
+      ],
+      "x": "«Antidot faqat tibbiy xodim tomonidan yuboriladi.»"
+    },
+    {
+      "q": "Pestitsidlar bilan ishlash kuniga necha soatdan oshmasligi kerak?",
+      "c": "6 soatdan",
+      "w": [
+        "2-3 soatdan",
+        "3-5 soatdan",
+        "1-2 soatdan"
+      ],
+      "x": "«Pestitsidlar bilan ishlash kuniga 6 soatdan oshmasligi, shaxsiy himoya vositalaridan foydalanish, ish kiyimini almashtirish va ishdan keyin dush qabul qilish zarur.»"
+    }
+  ],
+  "012": [
+    {
+      "q": "Karbokoniozlar qanday sababdan rivojlanadi?",
+      "c": "Tarkibida uglerod bo'lgan changni uzoq vaqt nafas yo'llari orqali qabul qilish",
+      "w": [
+        "Kremniy dioksidi changini qisqa muddat nafas yo'llari orqali qabul qilish",
+        "Metall changini ovqat hazm qilish yo'li orqali uzoq vaqt qabul qilish",
+        "Aralash changlarni teri orqali uzoq vaqt qabul qilish natijasida"
+      ],
+      "x": "«Karbokoniozlar tarkibida uglerod bo'lgan changni uzoq vaqt nafas yo'llari orqali qabul qilish natijasida o'pkada rivojlanadigan pnevmokoniozlarning bir guruhidir.»"
+    },
+    {
+      "q": "Karbokoniozlar pnevmokoniozlar orasida nechanchi guruhni tashkil etadi?",
+      "c": "Uchinchi guruhni",
+      "w": [
+        "Birinchi guruhni",
+        "Ikkinchi guruhni",
+        "Silikoz va silikatoz guruhini"
+      ],
+      "x": "«Pnevmokoniozlar chang turiga qarab oltita guruhga bo'linadi va karbokoniozlar ular orasida uchinchi guruhni tashkil etadi.»"
+    },
+    {
+      "q": "Kremniy dioksidi bilan aralashgan ko'mir changi ta'sirida rivojlanadigan antrakosilikoz toza antrakozga nisbatan qanday kechadi?",
+      "c": "Og'irroq kechishi mumkin",
+      "w": [
+        "Yengilroq kechishi mumkin",
+        "Faqat tibbiy ko'rikda aniqlanadi",
+        "Chang bilan aloqa to'xtagach to'xtaydi"
+      ],
+      "x": "«Kremniy dioksidi bilan aralashgan ko'mir changi ta'sirida antrakosilikoz rivojlanadi va u toza antrakozga nisbatan og'irroq kechishi mumkin.»"
+    },
+    {
+      "q": "Chang hosil bo'lishining ikki yo'li qaysilar?",
+      "c": "Dezintegratsiya va kondensatsiya",
+      "w": [
+        "Fagotsitoz va fibroz",
+        "Ventilyatsiya va dezintegratsiya",
+        "Kondensatsiya va fibroz"
+      ],
+      "x": "«Chang hosil bo'lishining ikki yo'li bor: dezintegratsiya, ya'ni qattiq jismlarning mexanik maydalanishi, va kondensatsiya, ya'ni yuqori haroratda bug'larning sovib qattiq zarrachalarga aylanishi.»"
+    },
+    {
+      "q": "Nafas yo'llariga kirish bo'yicha respirabel fraksiya o'lchami qancha?",
+      "c": "5 mkm atrofida",
+      "w": [
+        "1-2 mkm atrofida",
+        "1,5-4 mkm atrofida",
+        "2-3 mkm atrofida"
+      ],
+      "x": "«Nafas yo'llariga kirish bo'yicha respirabel fraksiya 5 mkm atrofida, fibrogen ta'sir bo'yicha esa 1-2 mkm hisoblanadi.»"
+    },
+    {
+      "q": "O'pka to'qimasiga tushgan chang zarralarini qaysi hujayralar fagotsitoz qiladi?",
+      "c": "Gistiotsitlar, ya'ni makrofaglar",
+      "w": [
+        "Fibroblastlar, ya'ni kollagen tolalari",
+        "Alveolalar, ya'ni nafas yuzasi",
+        "Bronxlar, ya'ni bronxial daraxt"
+      ],
+      "x": "«Keyin chang zarralarini gistiotsitlar, ya'ni makrofaglar fagotsitoz qiladi va ularning ta'sirida fibroblastlar faollashadi.»"
+    },
+    {
+      "q": "Fibroblastlar faollashgandan keyin o'pkada nima hosil bo'ladi?",
+      "c": "Kollagen tolalari, ya'ni biriktiruvchi to'qima",
+      "w": [
+        "Chang zarralari, ya'ni dezintegratsion aerozol",
+        "Tugunchali fibroz, ya'ni o'pka rasmi",
+        "Bronxial daraxt, ya'ni nafas yuzasi"
+      ],
+      "x": "«Natijada kollagen tolalari, ya'ni biriktiruvchi to'qima hosil bo'ladi va o'pkaning nafas yuzasi kamayadi.»"
+    },
+    {
+      "q": "Karbokoniozning klinikasi qaysi holatlar bilan namoyon bo'ladi?",
+      "c": "Nafas yetishmovchiligi, surunkali bronxit, emfizema va ba'zan pnevmoniya",
+      "w": [
+        "O'pka saratoni, sil kasalligi, bronxial astma va revmatoid artrit",
+        "Kataral bronxit, bronxospazm, gistiotsitlar va fibroblastlar",
+        "Interstitsial fibroz, tugunchali fibroz, massiv fibroz va deformatsiya"
+      ],
+      "x": "«Karbokoniozning klinikasi turli og'irlikdagi nafas yetishmovchiligi, surunkali bronxit, emfizema va ba'zan pnevmoniya bilan namoyon bo'ladi.»"
+    },
+    {
+      "q": "Rentgenologik tashxisning uchinchi bosqichida nima kuzatiladi?",
+      "c": "O'pkaning massiv fibrozi va bronxial daraxtning keskin deformatsiyasi",
+      "w": [
+        "Bronxlar bo'ylab kam sonli mayda tugunchalar va o'pka rasmining kuchayishi",
+        "Ko'plab mayda tugunchalar va o'pka rasmining yaqqol deformatsiyasi",
+        "Interstitsial fibroz fonida kam sonli tugunchalar va bronxit"
+      ],
+      "x": "«Uchinchi bosqichda o'pkaning massiv fibrozi, qo'shiluvchi biriktiruvchi to'qima tugunlari va bronxial daraxtning keskin deformatsiyasi kuzatiladi.»"
+    },
+    {
+      "q": "Texnologik choralar nima uchun eng samarali hisoblanadi?",
+      "c": "Changni hosil bo'lish manbaida kamaytiradi yoki butunlay bartaraf etadi",
+      "w": [
+        "Changni havodan ventilyatsiya yordamida tutib olishga yordam beradi",
+        "Ishchilarni dastlabki va davriy tibbiy ko'riklardan o'tkazishga qaratilgan",
+        "Ishchilarni shaxsiy himoya vositalari bilan to'laqonli ta'minlaydi"
+      ],
+      "x": "«Texnologik choralar eng samarali, chunki ular changni hosil bo'lish manbaida kamaytiradi yoki butunlay bartaraf etadi.»"
+    }
+  ],
+  "013": [
+    {
+      "q": "Mehnatga layoqatlilikni aniqlash nimani anglatadi?",
+      "c": "Bemorning sog'lig'i holati va ishi talablari o'rtasidagi mosligini baholash",
+      "w": [
+        "Bemorning tashxisi va kasbiy malakasi o'rtasidagi mosligini baholash",
+        "Xodimning ish haqi va ijtimoiy kafolatlari o'rtasidagi mosligini baholash",
+        "Kasallik bosqichi va zararlilik sinfi o'rtasidagi mosligini baholash"
+      ],
+      "x": "«Mehnatga layoqatlilikni aniqlash bemorning sog'lig'i holati va uning bajaradigan ishi talablari o'rtasidagi mosligini baholashdir.»"
+    },
+    {
+      "q": "Ish qobiliyati nima?",
+      "c": "Talab etilgan vaqt oralig'ida topshirilgan ishning aniq miqdorini bajarish qobiliyati",
+      "w": [
+        "Bemorning vaqtincha ishlay olmaslik holati va ijtimoiy kafolatlari",
+        "Organizmning funksional zaxirasi va charchash darajasidan iborat holat",
+        "Kasbiy talablar bilan bog'liq holda baholanadigan ish yuklamasi darajasi"
+      ],
+      "x": "«Ish qobiliyati insonning talab etilgan vaqt oralig'ida topshirilgan ishning aniq miqdorini bajarish qobiliyatini tavsiflaydigan holatdir.»"
+    },
+    {
+      "q": "Mehnat sharoitlarining qaysi sinflari xavfsiz hisoblanadi?",
+      "c": "Birinchi va ikkinchi sinflar",
+      "w": [
+        "Ikkinchi va uchinchi sinflar",
+        "Uchinchi va to'rtinchi sinflar",
+        "Birinchi va uchinchi sinflar"
+      ],
+      "x": "«Birinchi va ikkinchi sinflar xavfsiz hisoblanadi, uchinchi sinfda kasalliklar xavfi ortadi, to'rtinchi sinf esa smena davomida o'limga olib kelishi mumkin bo'lgan omillar bilan tavsiflanadi.»"
+    },
+    {
+      "q": "Mehnat sharoitining 3.4 darajasida nima paydo bo'lishi mumkin?",
+      "c": "Umumiy ish qobiliyatini yo'qotish bilan kechadigan og'ir shakllar",
+      "w": [
+        "Ish qobiliyatini vaqtincha yo'qotish bilan bog'liq kasalliklar ko'payishi",
+        "Kasb kasalliklari yengil va o'rtacha og'irlikda rivojlanishi",
+        "O'limga olib kelishi mumkin bo'lgan omillar ta'siri"
+      ],
+      "x": "«Uchinchi sinfning 3.2 darajasida ish qobiliyatini vaqtincha yo'qotish bilan bog'liq kasalliklar ko'payadi, 3.3 darajasida kasb kasalliklari yengil va o'rtacha og'irlikda rivojlanadi, 3.4 darajasida esa umumiy ish qobiliyatini yo'qotish bilan kechadigan og'ir shakllar paydo bo'lishi mumkin.»"
+    },
+    {
+      "q": "Mehnat tig'izligi nima bilan tavsiflanadi?",
+      "c": "Diqqat va asab-ruhiy zo'riqish",
+      "w": [
+        "Jismoniy yuklama, yuk ko'tarish va majburiy ish holati",
+        "Kasallikning qaytalanishi va ish qobiliyatining pasayishi",
+        "Zararli omilga mos laboratoriya va funksional sinamalar"
+      ],
+      "x": "«Og'irlik jismoniy yuklama, yuk ko'tarish va majburiy ish holati bilan bog'liq, tig'izlik esa diqqat va asab-ruhiy zo'riqish bilan tavsiflanadi.»"
+    },
+    {
+      "q": "Ionlovchi nurlanish bilan ishlashda qaysi o'zgarishlar tibbiy monelliklar qatoriga kiradi?",
+      "c": "Gemoglobin va leykotsitlar sonining pasayishi, nur kasalligi, katarakta hamda xavfli o'smalar",
+      "w": [
+        "Periferik nerv tizimining surunkali kasalliklari va venalarning varikoz kengayishi",
+        "Nafas yetishmovchiligi va tayanch-harakat apparati kasalligi",
+        "Arteriyalarning obliteratsiyalovchi kasalliklari va nafas yetishmovchiligi"
+      ],
+      "x": "«Ionlovchi nurlanish bilan ishlashda gemoglobin va leykotsitlar sonining pasayishi, nur kasalligi, katarakta hamda xavfli o'smalar monelliklar qatorida turadi.»"
+    },
+    {
+      "q": "Vaqtinchalik mehnatga layoqatsizlik kim tomonidan tasdiqlanadi?",
+      "c": "Davolovchi shifokor tomonidan",
+      "w": [
+        "Mehnat gigiyenasi vrachi tomonidan",
+        "Tibbiy mehnat ekspertizasi tomonidan",
+        "Terapevt va nevropatolog tomonidan"
+      ],
+      "x": "«Vaqtinchalik mehnatga layoqatsizlik davolovchi shifokor tomonidan tasdiqlanadi va mehnatga layoqatsizlik varaqasi bilan rasmiylashtiriladi.»"
+    },
+    {
+      "q": "Kasallik uzoq davom etib, funksional buzilishlar barqaror bo'lsa, bemor qayerga yuboriladi?",
+      "c": "Tibbiy mehnat ekspertizasiga",
+      "w": [
+        "Mehnat gigiyenasi vrachiga",
+        "Davolovchi shifokorga",
+        "Sanitariya-gigiyenik tavsifnomaga"
+      ],
+      "x": "«Kasallik uzoq davom etib, funksional buzilishlar barqaror bo'lsa, bemor tibbiy mehnat ekspertizasiga yuboriladi.»"
+    },
+    {
+      "q": "Layoqatlilik haqida qaror qabul qilishda birinchi navbatda nima aniqlanadi?",
+      "c": "Tashxis va funksional holat",
+      "w": [
+        "Ish sharoiti va mehnat sinfi",
+        "Tibbiy monelliklar ro'yxati",
+        "Xulosa va keyingi nazorat"
+      ],
+      "x": "«Amalda layoqatlilik haqida qaror qabul qilishda ketma-ketlik saqlanadi: avval tashxis va funksional holat aniqlanadi, keyin ish sharoiti va mehnat sinfi baholanadi, so'ng tibbiy monelliklar tekshiriladi va yakunda xulosa chiqariladi.»"
+    },
+    {
+      "q": "Kasb kasalligining kasbga bog'liqligini aniqlash uchun qaysi hujjatlar talab etiladi?",
+      "c": "Shoshilinch xabarnoma, tekshiruv qaydnomasi va sanitariya-gigiyenik tavsifnoma",
+      "w": [
+        "Mehnatga layoqatsizlik varaqasi, hisobga olish kartasi va ish haqi qaydnomasi",
+        "Hisobga olish jurnali, davriy ko'rik xulosasi va tibbiy mehnat ekspertizasi xulosasi",
+        "Tibbiy monelliklar ro'yxati, ish haqi qaydnomasi va sanitariya xulosasi"
+      ],
+      "x": "«Buning uchun shoshilinch xabarnoma yoki surunkali kasallik xabarnomasi, tekshiruv qaydnomasi va sanitariya-gigiyenik tavsifnoma talab etiladi.»"
+    }
+  ],
+  "014": [
+    {
+      "q": "Qo'rg'oshinli sanchiq klinik jihatdan qaysi kasalliklar bilan solishtiriladi?",
+      "c": "O'tkir appenditsit, ichak tutilishi, o'tkir xolesistit va buyrak sanchig'i",
+      "w": [
+        "Saturnizm, mikrosaturnizm, anemiya va astenovegetativ sindrom",
+        "Nevrit, polinevrit, ensefalopatiya va qo'l tremori",
+        "Toksik anemiya, saturnizm, mikrosaturnizm va polinevrit"
+      ],
+      "x": "«Qo'rg'oshinli sanchiq klinik jihatdan qorin bo'shlig'ining o'tkir kasalliklari, ya'ni o'tkir appenditsit, ichak tutilishi, o'tkir xolesistit va buyrak sanchig'i bilan, shuningdek me'da-ichak va o't pufagi surunkali kasalliklari bilan solishtiriladi.»"
+    },
+    {
+      "q": "Qo'rg'oshin organizmga asosan qaysi yo'l bilan kiradi?",
+      "c": "Nafas yo'llari orqali aerozol ko'rinishida",
+      "w": [
+        "Ovqat hazm qilish yo'li orqali changli ovqat iste'mol qilinganda",
+        "Teri orqali teriga ishqalangan holda kiradi",
+        "Ifloslangan qo'l bilan chekish orqali kiradi"
+      ],
+      "x": "«Qo'rg'oshin va uning birikmalari organizmga asosan nafas yo'llari orqali aerozol ko'rinishida kiradi.»"
+    },
+    {
+      "q": "Qo'rg'oshin organizmda qaysi a'zolarda depo hosil qiladi?",
+      "c": "Suyak, miya, jigar va mushaklarda",
+      "w": [
+        "Ichak, so'lak bezlari, jigar va buyrakda",
+        "Eritrotsitlar, retikulotsitlar va siydikda",
+        "Milk, teri, o't pufagi va me'dada"
+      ],
+      "x": "«Qo'rg'oshin organizmdan butunlay chiqmaydi: bir qismi suyak, miya, jigar va mushaklarda to'planib, depo hosil qiladi va uzoq vaqt davomida chiqib turadi.»"
+    },
+    {
+      "q": "Qo'rg'oshinli sanchiq qanday paydo bo'ladi?",
+      "c": "Ichakda silliq mushaklar spazmi yuzaga keladi",
+      "w": [
+        "Ichak tutilishi natijasida qorin devori yallig'lanadi",
+        "Eritrotsitlar parchalanib, gemoglobin miqdori kamayadi",
+        "Jigar va buyrak orqali qo'rg'oshin chiqishi to'xtaydi"
+      ],
+      "x": "«Ichakka ta'sir qilganda silliq mushaklar spazmi yuzaga keladi va qorinda xurujsimon og'riq, ya'ni sanchiq paydo bo'ladi.»"
+    },
+    {
+      "q": "Qo'rg'oshin zaharlanishida qon surtmasida qanday o'zgarish aniqlanadi?",
+      "c": "Bazofil donadorlik va retikulotsitlar ko'payishi",
+      "w": [
+        "Gemoglobin ko'payishi va eritrotsitlar yo'qolishi",
+        "Qo'rg'oshin chizig'i va koproporfirin paydo bo'lishi",
+        "Siydikda aminolevulin kislota va koproporfirin aniqlanishi"
+      ],
+      "x": "«Qon surtmasida bazofil donadorlik va retikulotsitlar ko'payishi aniqlanadi.»"
+    },
+    {
+      "q": "Qo'rg'oshin zaharlanishining asosiy laboratoriya ko'rsatkichi nima?",
+      "c": "Qondagi qo'rg'oshin darajasi",
+      "w": [
+        "Siydikda koproporfirin paydo bo'lishi",
+        "Qon surtmasida retikulotsitlar ko'payishi",
+        "Ish joyi havosida qo'rg'oshin konsentratsiyasi"
+      ],
+      "x": "«Qo'rg'oshin zaharlanishining asosiy laboratoriya ko'rsatkichi qondagi qo'rg'oshin darajasi hisoblanadi.»"
+    },
+    {
+      "q": "Dezintegratsion aerozollar bilan ishlovchilar uchun tibbiy ko'riklar qanchalik tez-tez o'tkaziladi?",
+      "c": "Ikki yilda bir marta",
+      "w": [
+        "Yiliga bir marta",
+        "Oyiga bir marta",
+        "Smena davomida bir marta"
+      ],
+      "x": "«Dastlabki va davriy tibbiy ko'riklar yiliga bir marta, dezintegratsion aerozollar bilan ishlovchilar uchun ikki yilda bir marta o'tkaziladi.»"
+    },
+    {
+      "q": "Qo'rg'oshinga duch keladigan doimiy ish joylarida kimlarning mehnati taqiqlanadi?",
+      "c": "Ayollar va o'smirlar",
+      "w": [
+        "Sanitariya xizmati va terapevt",
+        "Terapevt va nevropatolog",
+        "Dezintegratsion aerozollar bilan ishlovchilar"
+      ],
+      "x": "«Ovqatlanish, chekish va dam olish alohida xonalarda tashkil etiladi, qo'rg'oshinga duch keladigan doimiy ish joylarida ayollar va o'smirlar mehnati taqiqlanadi.»"
+    },
+    {
+      "q": "Qo'rg'oshinli sanchiqni boshqa kasalliklardan farqlashda hal qiluvchi mezon nima?",
+      "c": "Ish joyi, staj va qo'rg'oshin bilan aloqa",
+      "w": [
+        "Isitma va qorin devorining yallig'lanish belgilari",
+        "Shoshilinch operatsiya va qorin mushaklari taranglashishi",
+        "Ovqatlanish, chekish va dam olish joylari"
+      ],
+      "x": "«Ish joyi, staj va qo'rg'oshin bilan aloqa tashxisda hal qiluvchi mezonga aylanadi.»"
+    },
+    {
+      "q": "Qo'rg'oshin politrop zahar bo'lgani uchun nima sodir bo'ladi?",
+      "c": "Ko'p organ va to'qimalarni shikastlaydi",
+      "w": [
+        "Organizmdan butunlay chiqib ketadi",
+        "Faqat ichak silliq mushaklarini shikastlaydi",
+        "Nafas yo'llari orqali butunlay chiqariladi"
+      ],
+      "x": "«Qo'rg'oshin politrop zahar bo'lgani uchun ko'p organ va to'qimalarni shikastlaydi.»"
+    }
+  ],
+  "015": [
+    {
+      "q": "FOB bilan zaharlanishda atropin qanday ta'sir qiladi?",
+      "c": "Xolinergik retseptorlarni to'sib, muskarinsimon belgilarni kamaytiradi",
+      "w": [
+        "Xolinesteraza fermentining faolligini to'xtatib, atsetilxolinni to'playdi",
+        "Piridin oksimlari bilan birikib, nafas mushaklarini kuchsizlantiradi",
+        "Oraliq sindromning oldini olib, polinevropatiyani davolaydi"
+      ],
+      "x": "«U xolinergik retseptorlarni to'sib, muskarinsimon belgilarni, ya'ni so'lak va bronx sekretsiyasi, bradikardiya va boshqa belgilarni kamaytiradi.»"
+    },
+    {
+      "q": "FOB zaharlash mexanizmi qanday?",
+      "c": "Xolinesteraza faolligi to'xtab, asab uchlarida atsetilxolin to'planadi",
+      "w": [
+        "Atropin faolligi to'xtab, asab uchlarida xolinesteraza to'planadi",
+        "Fastikulyatsiyalar to'xtab, asab uchlarida diazepam to'planadi",
+        "Oksimlar faolligi pasayib, asab uchlarida kislorod to'planadi"
+      ],
+      "x": "«FOB xolinesteraza fermentining faolligini to'xtatadi, natijada asab uchlarida atsetilxolin to'planadi va xolinergik tizim haddan tashqari qo'zg'aladi.»"
+    },
+    {
+      "q": "Qaysi belgilar muskarinsimon belgilarga kiradi?",
+      "c": "So'lak va ko'z yoshining ko'payishi, qorachiqlar torayishi, bradikardiya",
+      "w": [
+        "Mushaklar tortishishi, fastikulyatsiyalar, holsizlik va falaj",
+        "Bezovtalik, bosh og'rig'i, tutqanoq va ataksiya",
+        "Oraliq sindrom, polinevropatiya, yuz va bo'yin mushaklari kuchsizlanishi"
+      ],
+      "x": "«Muskarinsimon belgilarga so'lak va ko'z yoshining ko'payishi, ter ajralishi, ich ketishi, qusish, qorachiqlar torayishi, bronxlar torayishi va xirillash, siydik ajralishining ko'payishi, bradikardiya kiradi.»"
+    },
+    {
+      "q": "Zaharlanishda dastlabki chora nima?",
+      "c": "Ifloslangan kiyimni yechish, terini sovun bilan yuvish va ko'zni toza suv bilan chayqash",
+      "w": [
+        "Me'dani yuvish, faollashtirilgan ko'mir berish va sun'iy nafas oldirish",
+        "Atropinni mustaqil yuborish, oksimlar berish va bemorni yolg'iz qoldirish",
+        "Antidotni kutib, ko'krak qafasi massajini boshlash va bemorni yolg'iz qoldirish"
+      ],
+      "x": "«Zaharlanishda dastlabki chora ifloslangan kiyimni yechish, terini sovun bilan yuvish va ko'zni toza suv bilan chayqashdir.»"
+    },
+    {
+      "q": "Oraliq sindrom qancha vaqtdan keyin rivojlanishi mumkin?",
+      "c": "24-96 soatdan keyin",
+      "w": [
+        "12 soat ichida",
+        "3-6 oy davomida",
+        "Taxminan ikki haftadan keyin"
+      ],
+      "x": "«FOB bilan zaharlanganda oraliq sindrom 24-96 soatdan keyin rivojlanishi mumkin: bunda yuz, bo'yin va nafas mushaklari kuchsizlanadi.»"
+    },
+    {
+      "q": "Tirishish va fastikulyatsiyalar paydo bo'lsa, qaysi dori beriladi?",
+      "c": "Diazepam beriladi",
+      "w": [
+        "Pralidoksim beriladi",
+        "Obidoksim beriladi",
+        "Trimedoksim beriladi"
+      ],
+      "x": "«Tirishish va fastikulyatsiyalar paydo bo'lsa diazepam beriladi.»"
+    },
+    {
+      "q": "FOB bilan zaharlanishda o'lim odatda nimadan yuz beradi?",
+      "c": "Nafas yetishmovchiligidan yuz beradi",
+      "w": [
+        "Yurak yetishmovchiligidan yuz beradi",
+        "Oraliq sindromdan yuz beradi",
+        "Qon ketishidan yuz beradi"
+      ],
+      "x": "«O'lim odatda nafas yetishmovchiligidan yuz beradi.»"
+    },
+    {
+      "q": "Piridin oksimlariga qaysi dorilar kiradi?",
+      "c": "Pralidoksim, trimedoksim va obidoksim",
+      "w": [
+        "Atropin, diazepam va pralidoksim",
+        "Karbofos, fozalon va larvin",
+        "Fosfamid, perineks va trimedoksim"
+      ],
+      "x": "«Piridin oksimlari, ya'ni pralidoksim, trimedoksim va obidoksim, ba'zan atropinga qo'shib qo'llanadi.»"
+    },
+    {
+      "q": "FOB bilan ishlovchilar uchun davriy tibbiy ko'rik dasturiga nima kiritilishi maqsadga muvofiq?",
+      "c": "Ferment faolligini aniqlash",
+      "w": [
+        "Atropin dozasini aniqlash",
+        "Me'da yuvish va ko'mir berish",
+        "Sun'iy nafas oldirish va massaj"
+      ],
+      "x": "«Shu sababli FOB bilan ishlovchilar uchun davriy tibbiy ko'rik dasturiga ferment faolligini aniqlash kiritilishi maqsadga muvofiq.»"
+    },
+    {
+      "q": "FOB bilan zaharlanish tashxisi klinik belgilar bilan birga qanday tasdiqlanadi?",
+      "c": "Qon plazmasidagi xolinesteraza faolligining pasayishi orqali",
+      "w": [
+        "Qon plazmasida atropin faolligining oshishi orqali",
+        "Oksimlarning samarasi va diazepam ta'siri orqali",
+        "Atsetilxolin miqdorining pasayishi va tirishish orqali"
+      ],
+      "x": "«Zaharlanish tashxisi klinik belgilar bilan birga qon plazmasidagi xolinesteraza faolligining pasayishi orqali tasdiqlanadi.»"
+    }
+  ]
+}

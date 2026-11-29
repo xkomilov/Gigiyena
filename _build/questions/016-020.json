@@ -1,0 +1,512 @@
+{
+  "016": [
+    {
+      "q": "Ichimlik suvida umumiy mikroblar soni 1 ml suvda qancha koloniyadan oshmasligi kerak?",
+      "c": "100 koloniyadan oshmasligi",
+      "w": [
+        "3 koloniyadan oshmasligi",
+        "300 koloniyadan oshmasligi",
+        "200 koloniyadan oshmasligi"
+      ],
+      "x": "«Ichimlik suvida bu ko'rsatkich 1 ml suvda 100 koloniyadan oshmasligi kerak.»"
+    },
+    {
+      "q": "Saprofit bakteriyalar nima?",
+      "c": "Suvda yashaydigan va odam uchun patogen bo'lmagan mikroorganizmlar",
+      "w": [
+        "Ichak tayoqchalari guruhiga kiradigan va najas ifloslanishini ko'rsatadigan bakteriyalar",
+        "Suvda parazitlik qiladigan lyambliya sistalari va gijja tuxumlari",
+        "Koliform bakteriyalar bilan birga 100 ml suvda aniqlanadigan kolifaglar"
+      ],
+      "x": "«Vodoprovod suvidagi saprofit bakteriyalar, ya'ni suvda yashaydigan va odam uchun patogen bo'lmagan mikroorganizmlar, suvning umumiy mikrob ifloslanishini ko'rsatadigan sanitariya ko'rsatkichidir.»"
+    },
+    {
+      "q": "Umumiy mikroblar soni qanday haroratda o'sadigan bakteriyalar koloniyalarining miqdoridir?",
+      "c": "37 daraja haroratda",
+      "w": [
+        "24 daraja haroratda",
+        "100 daraja haroratda",
+        "25 daraja haroratda"
+      ],
+      "x": "«Umumiy mikroblar soni 1 sm3 suvda 37 daraja haroratda o'sadigan bakteriyalar koloniyalarining miqdoridir.»"
+    },
+    {
+      "q": "Ekilgan sinama suv termostatda qancha vaqt va qanday haroratda saqlanadi?",
+      "c": "37 darajali termostatda 24 soat",
+      "w": [
+        "24 darajali termostatda 37 soat",
+        "37 darajali termostatda 100 soat",
+        "3 darajali termostatda 24 soat"
+      ],
+      "x": "«Umumiy mikroblar sonini aniqlash uchun 1 ml sinama suv go'sht-peptonli agarga ekiladi va 37 darajali termostatda 24 soat saqlanadi.»"
+    },
+    {
+      "q": "Vodoprovod suvida mikroblar soni 100 dan oshsa, nima deb baholanadi?",
+      "c": "Suv tarmog'ida ifloslanish yoki zararsizlantirish yetarli emasligi",
+      "w": [
+        "Suv mikrobiologik jihatdan yaroqli ekanligi",
+        "Faqat najas ifloslanishi bo'lganligi",
+        "Quvurlar germetikligi va xlor miqdori yetarli ekanligi"
+      ],
+      "x": "«Bundan ko'p bo'lsa, suv tarmog'ida ifloslanish, zararsizlantirish yetarli emasligi yoki tarmoqda mikroblarning ko'payishi yuz bergan deb baholanadi.»"
+    },
+    {
+      "q": "Koli-indeks 1 dm3 suvda ko'pi bilan nechta bo'lishi lozim?",
+      "c": "Ko'pi bilan 3 bo'lishi",
+      "w": [
+        "Ko'pi bilan 100 bo'lishi",
+        "Ko'pi bilan 300 bo'lishi",
+        "Ko'pi bilan 200 bo'lishi"
+      ],
+      "x": "«Koli-indeks 1 dm3 suvda ko'pi bilan 3 bo'lishi, esherixiyalar 300 sm3 va kolifaglar 200 sm3 suvda aniqlanmasligi lozim.»"
+    },
+    {
+      "q": "Ichak tayoqchalari guruhi bakteriyalariga nimalar kiradi?",
+      "c": "Koli-indeks, esherixiyalar va kolifaglar",
+      "w": [
+        "Lyambliya sistalari va gijja tuxumlari",
+        "Umumiy mikroblar soni va qoldiq xlor",
+        "Saprofit bakteriyalar va go'sht-peptonli agar"
+      ],
+      "x": "«Mikrobiologik ko'rsatkichlar majmuasiga umumiy mikroblar sonidan tashqari ichak tayoqchalari guruhi bakteriyalari, ya'ni koli-indeks, esherixiyalar va kolifaglar kiradi.»"
+    },
+    {
+      "q": "Umumiy mikroblar soni va koli-indeks suvdagi qaysi ifloslanishni ko'rsatadi?",
+      "c": "Birinchisi umumiy ifloslanishni, ikkinchisi najas ifloslanishini",
+      "w": [
+        "Birinchisi najas ifloslanishini, ikkinchisi umumiy ifloslanishni",
+        "Birinchisi lyambliya sistalarini, ikkinchisi gijja tuxumlarini",
+        "Ikkalasi ham najas ifloslanishini ko'rsatadi"
+      ],
+      "x": "«Birinchisi umumiy ifloslanishni, ikkinchisi najas ifloslanishini ko'rsatadi.»"
+    },
+    {
+      "q": "Lyambliya sistalari va gijja tuxumlari qancha suvda bo'lmasligi kerak?",
+      "c": "25 dm3 suvda",
+      "w": [
+        "1 dm3 suvda",
+        "300 sm3 suvda",
+        "200 sm3 suvda"
+      ],
+      "x": "«Parazitologik ko'rsatkichlar ham alohida nazorat qilinadi: lyambliya sistalari va gijja tuxumlari 25 dm3 suvda bo'lmasligi kerak.»"
+    },
+    {
+      "q": "Umumiy mikroblar soni 100 dan oshsa, avvalo nima qilinadi?",
+      "c": "Takroriy namuna olinadi",
+      "w": [
+        "Tarmoq yuviladi va qayta zararsizlantiriladi",
+        "Aholi suvni qaynatib ichishga o'tkaziladi",
+        "Quvurlar germetikligi va xlor miqdori tekshiriladi"
+      ],
+      "x": "«Umumiy mikroblar soni 100 dan oshsa, avvalo takroriy namuna olinadi va natija tasdiqlansa ifloslanish manbai qidiriladi.»"
+    }
+  ],
+  "017": [
+    {
+      "q": "Xona havosida karbonat angidrid qancha bo'lganda havo yoqimsiz hidga ega bo'ladi?",
+      "c": "0,07-0,1 foizdan ortiq bo'lganda",
+      "w": [
+        "0,03-0,04 foizdan ortiq bo'lganda",
+        "0,06 foizdan 1 foizgacha oshganda",
+        "10-12 foiz bo'lganda"
+      ],
+      "x": "«Xona havosidagi karbonat angidrid gazi miqdori 0,07-0,1 foizdan ortiq bo'lsa, havo yoqimsiz hidga ega bo'ladi va organizm funksional holatining yomonlashuvi sodir bo'lishi mumkin.»"
+    },
+    {
+      "q": "Atmosfera havosida karbonat angidrid qancha foizni tashkil etadi?",
+      "c": "0,03-0,04 foizni tashkil etadi",
+      "w": [
+        "0,07-0,1 foizni tashkil etadi",
+        "4,4 foizni tashkil etadi",
+        "0,1 foizni tashkil etadi"
+      ],
+      "x": "«Atmosfera havosida karbonat angidrid, ya'ni uglerod (IV) oksidi, 0,03-0,04 foizni tashkil etadi.»"
+    },
+    {
+      "q": "Odamning nafas chiqarish havosida karbonat angidrid miqdori qancha?",
+      "c": "4,4 foizni tashkil qiladi",
+      "w": [
+        "0,03-0,04 foizni tashkil qiladi",
+        "10-12 foizni tashkil qiladi",
+        "0,06 foizni tashkil qiladi"
+      ],
+      "x": "«Odamning nafas chiqarish havosida uning miqdori 4,4 foizni tashkil qiladi.»"
+    },
+    {
+      "q": "Karbonat angidrid 10-12 foiz bo'lganda qanday ta'sir ko'rsatadi?",
+      "c": "Narkotik ta'sir ko'rsatadi va o'limga olib kelishi mumkin",
+      "w": [
+        "Nafas markazining fiziologik qo'zg'atuvchisi bo'lib xizmat qiladi",
+        "Havo yoqimsiz hidga ega bo'ladi va charchash kuzatiladi",
+        "Ayrim funksional siljishlar yuzaga kelib, ish qobiliyati pasayadi"
+      ],
+      "x": "«Karbonat angidrid ko'p miqdorda, ya'ni 10-12 foiz bo'lganda narkotik ta'sir ko'rsatadi va o'limga olib kelishi mumkin.»"
+    },
+    {
+      "q": "Xona havosidagi yoqimsiz hid nimaga bog'liq?",
+      "c": "Odam hayot faoliyatining boshqa mahsulotlariga",
+      "w": [
+        "Karbonat angidridning o'zining hidiga",
+        "Atmosfera havosidagi gaz balansiga",
+        "Havo kubi va ventilyatsiya hisobiga"
+      ],
+      "x": "«Karbonat angidridning o'zi hidsiz gaz bo'lgani uchun yoqimsiz hid uning o'ziga emas, balki odam hayot faoliyatining boshqa mahsulotlariga bog'liq.»"
+    },
+    {
+      "q": "Havo kubi nima?",
+      "c": "Bir kishiga to'g'ri keladigan havo hajmi",
+      "w": [
+        "Bir soatda chiqariladigan karbonat angidrid hajmi",
+        "Xonadagi karbonat angidridning ruxsat etilgan miqdori",
+        "Odam nafas chiqarish havosidagi gaz hajmi"
+      ],
+      "x": "«Xona havosining asosiy gigiyenik ko'rsatkichi havo kubi, ya'ni bir kishiga to'g'ri keladigan havo hajmidir.»"
+    },
+    {
+      "q": "Havo kubini hisoblash uchun xona havosidagi karbonat angidridning ruxsat etilgan miqdori qancha qabul qilingan?",
+      "c": "0,1 foiz",
+      "w": [
+        "4,4 foiz",
+        "10-12 foiz",
+        "0,03-0,04 foiz"
+      ],
+      "x": "«Uni hisoblash uchun xona havosidagi karbonat angidridning ruxsat etilgan miqdori 1 promille, ya'ni 0,1 foiz qabul qilingan.»"
+    },
+    {
+      "q": "Odam tinch holatda soatiga qancha karbonat angidrid chiqaradi?",
+      "c": "22,6 litr",
+      "w": [
+        "37,7 litr",
+        "60 litr",
+        "4,4 litr"
+      ],
+      "x": "«Odam tinch holatda soatiga 22,6 litr karbonat angidrid chiqaradi.»"
+    },
+    {
+      "q": "Karbonat angidridni ruxsat etilgan darajada ushlab turish uchun bir kishiga soatiga qancha havo berilishi kerak?",
+      "c": "37,7 m3 havo",
+      "w": [
+        "22,6 m3 havo",
+        "60 m3 havo",
+        "4,4 m3 havo"
+      ],
+      "x": "«Shu miqdordagi gazni ruxsat etilgan darajada ushlab turish uchun bir kishiga soatiga 37,7 m3 havo berilishi kerak.»"
+    },
+    {
+      "q": "Karbonat angidrid nima uchun xona havosi ifloslanishining ishonchli ko'rsatkichi hisoblanadi?",
+      "c": "Uning miqdori odamlar soniga va ventilyatsiya intensivligiga bog'liq",
+      "w": [
+        "Uning miqdori formaldegid va uglerod oksidi miqdoriga bog'liq",
+        "Uning miqdori atmosfera havosidagi balansga va yog'in-sochinga bog'liq",
+        "Uning miqdori polimer materiallar va havo kubi hajmiga bog'liq"
+      ],
+      "x": "«Karbonat angidrid yopiq xona havosining umumiy ifloslanishini baholashda eng qulay va ishonchli ko'rsatkich hisoblanadi, chunki uning miqdori odamlar soniga, ularning bandligiga va ventilyatsiya intensivligiga to'g'ridan-to'g'ri bog'liq.»"
+    }
+  ],
+  "018": [
+    {
+      "q": "Terining yiringli kasalliklari qanday sabab natijasida rivojlanadi?",
+      "c": "Teriga mikroblar tushishi va uning himoya xususiyati pasayishi natijasida",
+      "w": [
+        "Teri yog' qatlamiga ishqorlar va erituvchilar ta'sir qilishi natijasida",
+        "Terining shaxsiy gigiyenaga rioya qilishi va namlikning kamayishi natijasida",
+        "Teri bezlariga ish kiyimining muntazam yuvilishi ta'siri natijasida"
+      ],
+      "x": "«Terining yiringli kasalliklari, ya'ni piodermiyalar, follikulit va furunkullar, teriga mikroblar tushishi va uning himoya xususiyati pasayishi natijasida rivojlanadi.»"
+    },
+    {
+      "q": "Qishloq xo'jaligi ishlarida, ayniqsa mexanizatorlar mehnatida qaysi omil yetakchi zararli omil hisoblanadi?",
+      "c": "Chang yetakchi zararli omil hisoblanadi",
+      "w": [
+        "Shovqin va tebranish yetakchi zararli omil hisoblanadi",
+        "Chiqindi gazlari yetakchi zararli omil hisoblanadi",
+        "Sovituvchi moylar yetakchi zararli omil hisoblanadi"
+      ],
+      "x": "«Chang qishloq xo'jaligi ishlarida, ayniqsa traktorchilar va mexanizatorlar mehnatida yetakchi zararli omil hisoblanadi.»"
+    },
+    {
+      "q": "Chang qancha mayda bo'lsa, teri bezlariga qanday ta'sir qiladi?",
+      "c": "Shuncha chuqurroq kirib boradi va yallig'lanishni kuchaytiradi",
+      "w": [
+        "Teri bezlariga kirib, mehnat qobiliyatini pasaytiradi",
+        "Ter bilan aralashib, himoya qatlamini tiklaydi",
+        "Faqat ish kiyimiga o'tirib, ishqalanish kuchayadi"
+      ],
+      "x": "«Chang qancha mayda bo'lsa, teri bezlariga va soch follikulalariga shuncha chuqurroq kirib boradi va yallig'lanishni kuchaytiradi.»"
+    },
+    {
+      "q": "Metallga ishlov berishda sovituvchi suyuqliklar va moylar teriga qanday ta'sir qiladi?",
+      "c": "Terining himoya qatlamini yuvib ketadi va yallig'lanishga sabab bo'ladi",
+      "w": [
+        "Terining yog' qatlamiga o'tirib, follikulit hosil qiladi",
+        "Teri mayda yorilishlarini keltirib chiqarib, kirish darvozasi bo'ladi",
+        "Terini quritib, ishqalanish va terlashni kamaytiradi"
+      ],
+      "x": "«Metallga ishlov berishda qo'llanadigan sovituvchi suyuqliklar va moylar teriga ta'sir qilib, terining himoya qatlamini yuvib ketadi va yallig'lanishga sabab bo'ladi.»"
+    },
+    {
+      "q": "Erituvchilar, ishqorlar va kislotalar teriga ta'sir qilib nimani keltirib chiqaradi?",
+      "c": "Terining mayda yorilishlarini",
+      "w": [
+        "Teri bezlarining yallig'lanishini",
+        "Ishchilarning immuniteti pasayishini",
+        "Oziq-ovqatning ifloslanishini"
+      ],
+      "x": "«Erituvchilar, ishqorlar, kislotalar va boshqa kimyoviy moddalar teriga ta'sir qilib, terining mayda yorilishlarini keltirib chiqaradi.»"
+    },
+    {
+      "q": "Oziq-ovqat xodimlarida terining yiringli kasalliklari nima uchun alohida xavf tug'diradi?",
+      "c": "Ular mahsulotni bakteriyalar bilan ifloslantirishi mumkin",
+      "w": [
+        "Ularning terisi kun davomida ochiq holatda chang bilan to'qnashadi",
+        "Ular bemorlar va bolalar bilan bevosita aloqada bo'ladi",
+        "Ularning ish kiyimi sababli terlash va ishqalanish kuchayadi"
+      ],
+      "x": "«Oziq-ovqat tayyorlash va tarqatish xodimlarida terining yiringli kasalliklari alohida xavf tug'diradi, chunki ular mahsulotni bakteriyalar bilan ifloslantirishi mumkin.»"
+    },
+    {
+      "q": "Qo'l terisida yiringli kasalliklar bo'lgan oziq-ovqat xodimlari qanday choraga tortiladi?",
+      "c": "Oziq-ovqat bilan ishlashdan chetlashtiriladi",
+      "w": [
+        "Himoya qo'lqoplari bilan ishlashda qoldiriladi",
+        "Himoya kremlari surtilib ishda qoldiriladi",
+        "Tayyor taomga tegmasdan ishlashda davom etadi"
+      ],
+      "x": "«Qo'l terisida yiringli kasalliklar bo'lgan xodimlar oziq-ovqat bilan ishlashdan chetlashtiriladi.»"
+    },
+    {
+      "q": "Oziq-ovqat xodimlarining qo'li yiringli kasalliklarni aniqlash uchun qachon tekshiriladi?",
+      "c": "Ish boshlanishidan oldin har kuni",
+      "w": [
+        "Ish tugagach dush qabul qilganda har kuni",
+        "Ishga kirishda va davriy ravishda",
+        "Ish kuni oxirida har kuni"
+      ],
+      "x": "«Yiringli kasalliklarni aniqlash uchun ish boshlanishidan oldin har kuni xodimlarning qo'li tekshiriladi va natija jurnalga yoziladi.»"
+    },
+    {
+      "q": "Bolalar muassasalari va kasalxona xodimlarida teri yiringli kasalliklari nima uchun muhim epidemiologik ahamiyatga ega?",
+      "c": "Bemorlar va bolalar bilan bevosita aloqada bo'ladi, infeksiya xavfi yuqori",
+      "w": [
+        "Ular mahsulotni bakteriyalar bilan ifloslantirib, ovqatdan zaharlanishga sabab bo'ladi",
+        "Ularning terisi chang va ter bilan to'qnashib, yog' qatlami yallig'lanadi",
+        "Ular sovituvchi suyuqliklar bilan ishlab, himoya qatlamini yuvib ketadi"
+      ],
+      "x": "«Bunday xodimlar bemorlar va bolalar bilan bevosita aloqada bo'lgani uchun infeksiyani tarqatish xavfi yuqori.»"
+    },
+    {
+      "q": "Terining yiringli kasalliklarining oldini olishda asosiy o'rinni qaysi choralar tutadi?",
+      "c": "Shaxsiy gigiyena, ish kiyimini almashtirish va yuvish, dush qabul qilish, himoya vositalarini qo'llash",
+      "w": [
+        "Chang manbalari, sovituvchi suyuqliklar, erituvchilar va ishqorlar bilan ishlash",
+        "Davriy tibbiy ko'rik, mehnatga layoqatsizlik varaqasi va ishdan chetlatish",
+        "Bolalar muassasalari, kasalxona va sanitariya xizmati xodimlarini tekshirish"
+      ],
+      "x": "«Terining yiringli kasalliklarining oldini olishda shaxsiy gigiyena, ish kiyimini almashtirish va muntazam yuvish, ish tugagach dush qabul qilish, terining mayda jarohatlarini darhol davolash va himoya vositalarini qo'llash asosiy o'rin tutadi.»"
+    }
+  ],
+  "019": [
+    {
+      "q": "Kasbiy egzema nima?",
+      "c": "Teriga ta'sir qiluvchi omillardan paydo bo'ladigan surunkali, qaytalanuvchi yallig'lanishli teri kasalligi",
+      "w": [
+        "Ish joyidagi allergen bilan aloqa natijasida paydo bo'ladigan o'tkir teri kasalligi",
+        "Teriga ta'sir qiluvchi omillardan paydo bo'ladigan o'tkir yallig'lanishli teri kasalligi",
+        "Kontakt dermatitning allergik shakliga qarshi o'tkaziladigan aplikatsion sinama"
+      ],
+      "x": "«Kasbiy egzema ishlab chiqarishda teriga ta'sir qiluvchi kimyoviy, fizik yoki allergik omillar natijasida paydo bo'ladigan surunkali, qaytalanuvchi yallig'lanishli teri kasalligidir.»"
+    },
+    {
+      "q": "Kontakt dermatit kasbiy teri kasalliklarining necha foizini tashkil etadi?",
+      "c": "90-95 foizini",
+      "w": [
+        "24-72 foizini",
+        "6 foizini",
+        "5 foizini"
+      ],
+      "x": "«Kontakt dermatit kasbiy teri kasalliklarining 90-95 foizini tashkil etadi.»"
+    },
+    {
+      "q": "Egzema kontakt dermatit jarayonining qanday ko'rinishi hisoblanadi?",
+      "c": "Jarayonning surunkali vesikulyar ko'rinishi",
+      "w": [
+        "Jarayonning o'tkir, kechikkan tipdagi ko'rinishi",
+        "Jarayonning irritant, 80 foizli ko'rinishi",
+        "Jarayonning allergik, patch test ko'rinishi"
+      ],
+      "x": "«Egzema shu jarayonning surunkali, vesikulyar ko'rinishidir.»"
+    },
+    {
+      "q": "Qaysi birikmalar teri va shilliq qavatga qo'zg'atuvchi va kuydiruvchi ta'sir ko'rsatib, dermatit va egzema chaqiradi?",
+      "c": "Xromatlar va bixromatlar",
+      "w": [
+        "Nikel sulfat va Peru balzami",
+        "Epoksid smolalar va akrilatlar",
+        "Erituvchilar va ishqorlar"
+      ],
+      "x": "«Egzema paydo bo'lishida xrom birikmalari alohida o'rin tutadi: xromatlar va bixromatlar teri va shilliq qavatga qo'zg'atuvchi va kuydiruvchi ta'sir ko'rsatadi, dermatit va egzema chaqiradi va allergik ta'sirga ega.»"
+    },
+    {
+      "q": "Xlor bilan surunkali zaharlanishda terida nima kuzatiladi?",
+      "c": "Xlorli husnbuzarlar, dermatit va egzema",
+      "w": [
+        "Qizil toshma, pufakchalar va qatqaloq",
+        "Lixenifikatsiya, yoriqlar va qurish",
+        "Vezikulalar, namlanish va og'riqli yoriqlar"
+      ],
+      "x": "«Xlor bilan surunkali zaharlanishda terida xlorli husnbuzarlar, dermatit va egzema kuzatiladi.»"
+    },
+    {
+      "q": "Kasbiy egzemali bemorlar eng avval nimadan shikoyat qiladi?",
+      "c": "Terining qichishishi va kuyishidan",
+      "w": [
+        "Terining qizarishi va shishishidan",
+        "Teri qalinlashib dag'allashishidan",
+        "Pufakchalar va qatqaloq hosil bo'lishidan"
+      ],
+      "x": "«Kasbiy egzemali bemorlar eng avval terining qichishishi va kuyishidan shikoyat qiladi.»"
+    },
+    {
+      "q": "Qichishish qachon ayniqsa kuchayadi?",
+      "c": "Ish joyida, zararli modda bilan aloqadan keyin",
+      "w": [
+        "Ish kuni oxirida nam saqlovchi krem surtilgandan keyin",
+        "Allergen bilan aloqa to'xtatilgandan keyin",
+        "Remissiya davrida aplikatsion sinamalardan keyin"
+      ],
+      "x": "«Qichishish ayniqsa ish joyida, zararli modda bilan aloqadan keyin kuchayadi va tunda bemorni bezovta qiladi.»"
+    },
+    {
+      "q": "Lixenifikatsiya nima?",
+      "c": "Surunkali jarayonda terining qalinlashib, dag'allashishi",
+      "w": [
+        "Qo'l terisining qurishi va og'riqli yorilishi",
+        "Pufakchalar, ya'ni vezikulalar hosil bo'lishi",
+        "Qizil toshma, namlanish va qatqaloq hosil bo'lishi"
+      ],
+      "x": "«Surunkali jarayonda teri qalinlashib, tuzilishi dag'allashadi, bu lixenifikatsiya deb ataladi.»"
+    },
+    {
+      "q": "Allergik kontakt dermatitda toshma qancha vaqt o'tgach rivojlanadi?",
+      "c": "24-72 soat o'tgach rivojlanadi",
+      "w": [
+        "Zararli modda ta'siridan keyin darhol rivojlanadi",
+        "Olti haftadan ko'proq vaqt o'tgach rivojlanadi",
+        "Aplikatsion sinamadan so'ng darhol rivojlanadi"
+      ],
+      "x": "«Irritant kontakt dermatitda belgilar zararli modda ta'siridan keyin darhol paydo bo'ladi, allergik shaklda esa toshma 24-72 soat o'tgach rivojlanadi.»"
+    },
+    {
+      "q": "Aplikatsion sinamalar qachon va kim nazoratida o'tkazilishi tavsiya etiladi?",
+      "c": "Dermatolog nazoratida va remissiya davrida",
+      "w": [
+        "Ish beruvchi nazoratida va kasallik zo'rayganda",
+        "Gigiyenist nazoratida va ish kuni davomida",
+        "Sanitariya vrachi nazoratida va allergen bilan aloqa vaqtida"
+      ],
+      "x": "«Aplikatsion sinamalar faqat dermatolog nazoratida va remissiya davrida o'tkazilishi tavsiya etiladi.»"
+    }
+  ],
+  "020": [
+    {
+      "q": "Kasbiy bronxial astmada birinchi yordamning asosiy sharti nima?",
+      "c": "Xurujni qo'zg'atgan omilni to'xtatish",
+      "w": [
+        "Dori dozalarini milliy davolash tartibi bilan solishtirish",
+        "Sanitariya-gigiyenik tavsifnoma tuzish va hisobga olish",
+        "Spirometriya va teri allergik testlarini o'tkazish"
+      ],
+      "x": "«Xuruj ish joyida, aynan zararli modda bilan aloqa vaqtida boshlanishi mumkin, shuning uchun uni qo'zg'atgan omilni to'xtatish birinchi yordamning asosiy sharti hisoblanadi.»"
+    },
+    {
+      "q": "Kasbiy astmaning ikki asosiy turi qaysilar?",
+      "c": "Sensibilizatorli va irritantli",
+      "w": [
+        "Irritantli va past molekulyar",
+        "Sensibilizatorli va ish bilan kuchayadigan",
+        "Bronxospastik va yuqori molekulyar"
+      ],
+      "x": "«Uning ikki asosiy turi bor: sensibilizatorli, ya'ni immunologik, va irritantli, ya'ni qo'zg'atuvchi moddalardan kelib chiqadigan, immunologik bo'lmagan shakl.»"
+    },
+    {
+      "q": "Ish bilan kuchayadigan astma nima?",
+      "c": "Ish tufayli yomonlashadigan, lekin undan kelib chiqmagan astma",
+      "w": [
+        "Ish joyidagi allergen ta'sirida birinchi marta paydo bo'lgan astma",
+        "Yuqori konsentratsiyali gazni bir marta nafas olishdan yuzaga kelgan astma",
+        "Haftalar yoki yillar davomida sensibilizator ta'sirida rivojlanadigan astma"
+      ],
+      "x": "«Ish bilan kuchayadigan astma esa ish tufayli yomonlashadigan, lekin undan kelib chiqmagan astmadir.»"
+    },
+    {
+      "q": "Bir marta yuqori konsentratsiyali gazni nafas olgandan keyin yuz beradigan irritantli shakl qanday ataladi?",
+      "c": "Reaktiv nafas yo'llari disfunksiyasi sindromi",
+      "w": [
+        "Ekzogen allergik alveolit sindromi",
+        "Ish bilan kuchayadigan astma sindromi",
+        "Yuqori sezuvchanlik pnevmoniti sindromi"
+      ],
+      "x": "«Irritantli shaklda belgilar bir marta, yuqori konsentratsiyali gazni nafas olgandan keyin yuz beradi va reaktiv nafas yo'llari disfunksiyasi sindromi deb ataladi.»"
+    },
+    {
+      "q": "Kasbiy bronxial astma xurujida qanday belgilar kuzatiladi?",
+      "c": "Nafas qisilishi, ko'krak qafasida siqilish hissi, xirillovchi nafas va yo'tal",
+      "w": [
+        "Isitma, yo'tal va allergik alveolit belgilari",
+        "Nafas yetishmovchiligi, emfizema va yurak-qon tomir yetishmovchiligi",
+        "Dermatit, egzema, isitma va ko'krak qafasida pufakchalar"
+      ],
+      "x": "«Kasbiy bronxial astma xurujida nafas qisilishi, ko'krak qafasida siqilish hissi, xirillovchi nafas va yo'tal kuzatiladi.»"
+    },
+    {
+      "q": "Xuruj vaqtida bemor qanday holatda joylashtiriladi?",
+      "c": "Tinch, qulay, ko'pincha o'tirgan holatda",
+      "w": [
+        "Zararli modda manbaida, ish joyida o'tirgan holatda",
+        "Tor kiyimda, yolg'iz qoldirilgan holatda",
+        "Nafasga xalaqit beruvchi kiyimda, ish joyida qoldirilgan holatda"
+      ],
+      "x": "«Bemor tinch, qulay, ko'pincha o'tirgan holatda joylashtiriladi va uni yolg'iz qoldirmaslik kerak.»"
+    },
+    {
+      "q": "Xuruj boshlanganda ish joyida avvalo nima qilinadi?",
+      "c": "Ish to'xtatilib, bemor toza havoga olib boriladi",
+      "w": [
+        "Bemor yolg'iz qoldirilib, ish davom ettiriladi",
+        "Bemorga inhalyatsion kortikosteroidlar va immunoterapiya o'tkaziladi",
+        "Bemor kasb kasalliklari klinikasiga yo'naltirilib, xabarnoma to'ldiriladi"
+      ],
+      "x": "«Xuruj boshlanganda ish darhol to'xtatiladi va bemor zararli modda manbaidan chiqarilib, toza havoga olib boriladi.»"
+    },
+    {
+      "q": "Bemorning o'zida bronxlarni kengaytiruvchi inhalyator bo'lsa, nima qilinadi?",
+      "c": "Shifokor ko'rsatmasiga muvofiq undan foydalanishga yordam beriladi",
+      "w": [
+        "Inhalyator olib qo'yilib, bemor yolg'iz qoldiriladi",
+        "Beta-agonistlar va immunoterapiya inhalyator o'rniga beriladi",
+        "Kislorod va statsionarga yotqizish inhalyator o'rniga tavsiya etiladi"
+      ],
+      "x": "«Bemorning o'zida bronxlarni kengaytiruvchi inhalyator bo'lsa, shifokor ko'rsatmasiga muvofiq undan foydalanishga yordam beriladi.»"
+    },
+    {
+      "q": "Tibbiy muassasada tibbiy xodim xurujni nima bilan to'xtatadi?",
+      "c": "Qisqa ta'sirli beta-agonistlar, ya'ni bronxodilatatorlar",
+      "w": [
+        "Uzoq ta'sirli beta-agonistlar va immunoterapiya",
+        "Inhalyatsion kortikosteroidlar va immunoterapiya",
+        "Kislorod, kuzatuv va statsionarga yotqizish"
+      ],
+      "x": "«Tibbiy xodim xurujni qisqa ta'sirli beta-agonistlar, ya'ni bronxodilatatorlar, bilan to'xtatadi.»"
+    },
+    {
+      "q": "Sensibilizator sabab bo'lgan astmada qaysi chora samaraliroq hisoblanadi?",
+      "c": "Ekspozitsiyani to'liq to'xtatish",
+      "w": [
+        "Ekspozitsiyani kamaytirish",
+        "Ish joyini o'zgartirmasdan inhalyator qo'llash",
+        "Chekuvchi shaxslarni alohida kuzatuvga olish"
+      ],
+      "x": "«Sensibilizator sabab bo'lgan astmada ekspozitsiyani to'liq to'xtatish, past molekulyar moddalar uchun uni kamaytirishdan ko'ra samarali hisoblanadi.»"
+    }
+  ]
+}
