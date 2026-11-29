@@ -1,0 +1,512 @@
+{
+ "021": [
+  {
+   "q": "Nur kasalligi nima?",
+   "c": "Yuqori doza yoki uzoq muddatli ta'sir natijasida rivojlanadigan umumiy kasallik",
+   "w": [
+    "Qizil suyak ko'migi va ichak epiteliysida rivojlanadigan mahalliy jarohat",
+    "Nurlanishning faqat genetik oqibati sifatida paydo bo'ladigan leykozlar",
+    "Doza ma'lum bo'sag'adan oshmaganda paydo bo'ladigan nur kuyishi"
+   ],
+   "x": "«Nur kasalligi ionlovchi nurlanishning yuqori dozasi yoki uzoq muddatli ta'siri natijasida rivojlanadigan umumiy kasallik bo'lib, uning o'tkir va surunkali shakllari farqlanadi.»"
+  },
+  {
+   "q": "Ionlovchi nurlanish ta'siri qanday guruhlarga bo'linadi?",
+   "c": "Uch guruhga: somatik, somato-stoxastik va genetik oqibatlar",
+   "w": [
+    "Ikki guruhga: somatik va genetik oqibatlar",
+    "Uch guruhga: o'tkir, surunkali va mahalliy nur kasalligi",
+    "To'rt guruhga: qon, ichak, asab va teri shikastlanishlari"
+   ],
+   "x": "«Ionlovchi nurlanish ta'siri uch guruhga bo'linadi: somatik, ya'ni o'tkir va surunkali nur kasalligi hamda mahalliy jarohatlar, somato-stoxastik, ya'ni leykozlar va o'smalar, hamda genetik oqibatlar.»"
+  },
+  {
+   "q": "Qaysi organlar eng radiosezgir hisoblanadi?",
+   "c": "Qizil suyak ko'migi, jinsiy a'zolar va taloq",
+   "w": [
+    "Teri, suyak to'qimasi hamda qo'l va oyoq panjalari",
+    "Mushaklar, qalqonsimon bez, yog' to'qimasi va jigar",
+    "Buyrak, o'pka, oshqozon-ichak yo'li va ko'z gavhari"
+   ],
+   "x": "«Eng radiosezgir organlar hujayralari doimiy yangilanib turadigan qizil suyak ko'migi, jinsiy a'zolar va taloqdir.»"
+  },
+  {
+   "q": "Yashirin davr doza bilan qanday bog'liq?",
+   "c": "Doza qancha yuqori bo'lsa, shuncha qisqa bo'ladi",
+   "w": [
+    "Doza qancha yuqori bo'lsa, shuncha uzun bo'ladi",
+    "Doza qancha past bo'lsa, shuncha qisqa bo'ladi",
+    "Doza va nurlanish turiga bog'liq bo'lmaydi"
+   ],
+   "x": "«Yashirin davr doza qancha yuqori bo'lsa, shuncha qisqa: 1-2 Gy da u taxminan 28-31 kun davom etadi, 8 Gy dan yuqori dozada deyarli bo'lmaydi.»"
+  },
+  {
+   "q": "O'tkir nur kasalligi qanday doza olinganda rivojlanadi?",
+   "c": "Qisqa vaqt ichida taxminan 0,7 Gy dan ortiq yuqori doza olinganda",
+   "w": [
+    "Uzoq vaqt davomida past dozalarda takroriy nurlanishda",
+    "Taxminan 0,25 Gy dan boshlab, faqat qon tarkibida o'zgarish bo'lganda",
+    "Taxminan 30 Gy dan yuqori dozada, qusish bo'lmaganda"
+   ],
+   "x": "«O'tkir nur kasalligi qisqa vaqt ichida yuqori doza, taxminan 0,7 Gy dan ortiq, olinganda rivojlanadi.»"
+  },
+  {
+   "q": "Qon yaratish sindromida nima rivojlanadi?",
+   "c": "Suyak ko'migi faoliyati buzilib, aplastik anemiya rivojlanadi",
+   "w": [
+    "Ichak epiteliysi zararlanib, ich ketishi rivojlanadi",
+    "Terida eritema, keyin pufakchalar va yaralar rivojlanadi",
+    "Bosh aylanishi va ongning pasayishi daqiqalar ichida rivojlanadi"
+   ],
+   "x": "«Qon yaratish sindromida suyak ko'migi faoliyati buzilib, aplastik anemiya rivojlanadi.»"
+  },
+  {
+   "q": "Qon yaratish sindromida eng muhim o'lim sababi nima?",
+   "c": "Infeksion asoratlar rivojlanishi",
+   "w": [
+    "Eritrotsitlar kamayishi, ya'ni kamqonlik",
+    "Teri fibrozi va sochlarning doimiy to'kilishi",
+    "Ko'z gavharining xiralashishi va ko'rishning pasayishi"
+   ],
+   "x": "«Infeksion asoratlar eng muhim o'lim sababi hisoblanadi.»"
+  },
+  {
+   "q": "Nurlanishning ichak sindromi qaysi dozada ustun bo'ladi?",
+   "c": "Taxminan 6-30 Gy dozada",
+   "w": [
+    "Taxminan 30 Gy dan yuqori dozada",
+    "Taxminan 0,25 Gy dan past dozada",
+    "Taxminan 1-2 Gy dozada"
+   ],
+   "x": "«Taxminan 6-30 Gy dozada nurlanishning ichak sindromi ustun bo'ladi»"
+  },
+  {
+   "q": "Asab-tomir sindromining qanday xususiyati bor?",
+   "c": "Deyarli har doim o'lim bilan tugaydi",
+   "w": [
+    "Qusish va ich ketishi bilan boshlanib, tiklanadi",
+    "Qon quyish va antibiotiklar bilan to'liq davolanadi",
+    "Ko'pincha ko'z gavhari va teri shikastlanishi bilan kechadi"
+   ],
+   "x": "«Bu shakl deyarli har doim o'lim bilan tugaydi, shuning uchun bemorga davolash simptomatik bo'ladi.»"
+  },
+  {
+   "q": "Ko'z gavharining nurlanishi nimaga olib keladi?",
+   "c": "Katarakta rivojlanishiga",
+   "w": [
+    "Teri fibrozi rivojlanishiga",
+    "Aplastik anemiya rivojlanishiga",
+    "Eritema va pufakchalar paydo bo'lishiga"
+   ],
+   "x": "«Ko'z gavharining nurlanishi katarakta rivojlanishiga olib keladi.»"
+  }
+ ],
+ "022": [
+  {
+   "q": "Yuqori chastotali elektromagnit nurlanish ta'sirida ko'zda qanday o'zgarish rivojlanadi?",
+   "c": "Katarakta, ya'ni gavharning xiralashishi",
+   "w": [
+    "Fotokimyoviy samara sifatida to'r pardalar shikastlanishi",
+    "Lazer ta'sirida ko'z va teri jarohatlari paydo bo'lishi",
+    "Elektr payvandlashda yuz beradigan elektroofthalmiya"
+   ],
+   "x": "«Ruxsat etilgan darajadan oshgan nurlanish ko'zda katarakta, ya'ni gavharning xiralashishini keltirib chiqaradi.»"
+  },
+  {
+   "q": "Issiqlik ta'siri qaysi a'zolarda eng yaqqol namoyon bo'ladi?",
+   "c": "Ko'z gavhari, miya qorinchalari, ko'z suyuqligi va urug'donda",
+   "w": [
+    "Yurak uchi, markaziy asab tizimi va shilliq qavatlarda",
+    "Teri, shox qavat epiteliysi va to'r pardalarda",
+    "Qon bilan yaxshi ta'minlanadigan a'zolarda, ya'ni mushaklarda"
+   ],
+   "x": "«Bu ta'sir qon bilan kam ta'minlanadigan a'zolarda, ya'ni ko'z gavhari, miya qorinchalari, ko'z suyuqligi va urug'donda eng yaqqol namoyon bo'ladi, chunki ular issiqlikni yaxshi tarqata olmaydi.»"
+  },
+  {
+   "q": "Elektromagnit maydon ta'sirida to'qimada issiqlik qanday hosil bo'ladi?",
+   "c": "Suvning dipol molekulalari va ionlari tebranib, issiqlik energiyasi hosil bo'ladi",
+   "w": [
+    "Maydon kuchlanganligi elektr va magnit tashkil etuvchilar bo'yicha jamlanib, harorat ortadi",
+    "Antennalar atrofidagi metall ekranlar energiyani yutib, to'qimani qizdiradi",
+    "Yutilgan energiya ko'z suyuqligida to'planib, to'lqin uzunligini oshiradi"
+   ],
+   "x": "«Maydon ta'sirida suvning dipol molekulalari va ionlari tebranib, issiqlik energiyasi hosil bo'ladi.»"
+  },
+  {
+   "q": "Ish sharoitida ruxsat etilgan energiya oqimi zichligi har qanday holatda qanchadan oshmasligi kerak?",
+   "c": "10 Vt/m2, ya'ni 1000 mkVt/sm2",
+   "w": [
+    "5-10 Vt/sm2, ya'ni termik ta'sir bo'sag'asi",
+    "Ta'sir vaqtiga to'g'ri bog'liq, soatlarda hisoblanadigan miqdor",
+    "PO-1 asbobi bilan o'lchanadigan maydon kuchlanganligi"
+   ],
+   "x": "«Ish sharoitida ruxsat etilgan energiya oqimi zichligi ta'sir vaqtiga teskari bog'liq bo'lib, har qanday holatda 10 Vt/m2, ya'ni 1000 mkVt/sm2 dan oshmasligi kerak.»"
+  },
+  {
+   "q": "Radiotulqin kasalligida adaptatsiya va ta'sir to'planishi haqida nima deyish mumkin?",
+   "c": "Adaptatsiya paydo bo'lmaydi, ta'sir esa organizmda to'planadi",
+   "w": [
+    "Organizm moslashadi, ta'sir esa organizmda to'planmaydi",
+    "Adaptatsiya paydo bo'ladi va ta'sir kamayadi",
+    "Moslashish sekin rivojlanib, kumulyatsiya yo'qoladi"
+   ],
+   "x": "«Bu omil ta'sirida adaptatsiya paydo bo'lmaydi, ya'ni organizm unga moslashmaydi, ta'sir esa organizmda to'planadi, ya'ni kumulyatsiya qiladi.»"
+  },
+  {
+   "q": "Radiotulqin kasalligida katarakta bilan birga qaysi tizimlarda o'zgarishlar kuzatiladi?",
+   "c": "Markaziy asab va yurak-qon tomir tizimida",
+   "w": [
+    "Ko'z gavhari va urug'don tizimida",
+    "Yurak uchi va miya qorinchalari tizimida",
+    "Teri va shilliq qavatlar tizimida"
+   ],
+   "x": "«Ko'zdagi katarakta bilan birga markaziy asab va yurak-qon tomir tizimida o'zgarishlar kuzatiladi»"
+  },
+  {
+   "q": "Infraqizil nurlanish ko'zga qanday ta'sir qiladi?",
+   "c": "Gavharda yutilib, uning markazidan boshlab xiralashishiga olib keladi",
+   "w": [
+    "Ko'z shilliq qavatining kuyishiga va to'r pardalar shikastlanishiga sabab bo'ladi",
+    "Shox qavat epiteliysini zararlab, ko'z og'rig'i va charchoqni keltiradi",
+    "Ko'z va teri jarohatlarini keltirib chiqaradi"
+   ],
+   "x": "«Infraqizil nurlanish gavharda yutilib, uning markazidan boshlab xiralashishiga olib keladi»"
+  },
+  {
+   "q": "Profilaktik choralar qanday guruhlarga bo'linadi?",
+   "c": "Tashkiliy, muhandis-texnik va tibbiy-profilaktik",
+   "w": [
+    "Texnik, sanitariya va tibbiy-profilaktik",
+    "Muhandis-texnik, tibbiy va sanitariya",
+    "Muhandis-texnik, laboratoriya va ijtimoiy"
+   ],
+   "x": "«Profilaktik choralar uch guruhga bo'linadi: tashkiliy, muhandis-texnik va tibbiy-profilaktik.»"
+  },
+  {
+   "q": "Tibbiy-profilaktik choralar nimadan iborat?",
+   "c": "Ish kunini to'g'ri tashkil etish va shaxsiy himoya vositalarini qo'llashdan",
+   "w": [
+    "Yaxlit metall ekranlar bilan manbadan tarqalish yo'llarini to'sishdan",
+    "Antennalar atrofini o'rash va sanitariya himoya mintaqasini belgilashdan",
+    "Loyihalash bosqichida odamlarni maydon ta'sir zonasiga tushirmaslikdan"
+   ],
+   "x": "«Tibbiy-profilaktik choralar ish kunini to'g'ri tashkil etish va shaxsiy himoya vositalarini, ya'ni metall ip aralashgan matodan tikilgan kiyim hamda yupqa kumush qatlamli ko'zoynakni, qo'llashdan iborat.»"
+  },
+  {
+   "q": "Elektromagnit maydon ta'siri bor ishlarda qaysi kasalliklar tibbiy monelliklar hisoblanadi?",
+   "c": "Katarakta, vegetativ distoniya va qon kasalliklari",
+   "w": [
+    "Bradikardiya, ensefalit va yurak uchida sistolik shovqin",
+    "Astenovegetativ sindrom, angiodistonik va diensefal sindromlar",
+    "Elektroofthalmiya, ko'z og'rig'i va to'r parda kuyishi"
+   ],
+   "x": "«Katarakta, vegetativ distoniya va qon kasalliklari tibbiy monelliklar hisoblanadi.»"
+  }
+ ],
+ "023": [
+  {
+   "q": "Bissinoz nima?",
+   "c": "Paxta, zig'ir, kanop va jut kabi o'simlik changi ta'sirida rivojlanadigan kasbiy o'pka kasalligi",
+   "w": [
+    "Un changi ta'sirida rivojlanadigan aminoz deb ataluvchi pnevmokonioz turi",
+    "Tamaki changi ta'sirida rivojlanadigan tabakoz deb ataluvchi kasbiy kasallik",
+    "Nafas yo'llarining surunkali obstruktiv kasalligi va bronxial astma"
+   ],
+   "x": "«Bissinoz paxta, zig'ir, kanop va jut kabi o'simlik changi ta'sirida rivojlanadigan kasbiy o'pka kasalligi bo'lib, pnevmokoniozlarning organik changdan kelib chiqadigan turiga kiradi.»"
+  },
+  {
+   "q": "Tamaki changidan qaysi kasallik kelib chiqadi?",
+   "c": "Tabakoz kasalligi",
+   "w": [
+    "Aminoz kasalligi",
+    "Bissinoz kasalligi",
+    "Emfizema kasalligi"
+   ],
+   "x": "«Un changidan aminoz, tamaki changidan tabakoz, paxta changidan bissinoz kelib chiqadi.»"
+  },
+  {
+   "q": "Bissinozning dastlabki belgisi qanday paydo bo'ladi?",
+   "c": "Dushanba kuni smena boshlanishida paydo bo'ladigan ko'krak qafasidagi siqilish va nafas qisilishi",
+   "w": [
+    "Ish haftasining oxirida paydo bo'ladigan doimiy balg'amli yo'tal va isitma belgilari",
+    "Smena davomida paydo bo'ladigan majburiy ekspirator hajmning kamayishi va lablar ko'karishi",
+    "Chang bilan aloqa boshlangandan bir necha soatdan keyin paydo bo'ladigan balg'amli yo'tal va xirillovchi nafas"
+   ],
+   "x": "«Bissinozning dastlabki belgisi ish haftasining birinchi kunida, ya'ni dushanba kuni, smena boshlanishida paydo bo'ladigan ko'krak qafasidagi siqilish va nafas qisilishidir.»"
+  },
+  {
+   "q": "Bissinozning eng ko'p uchraydigan asorati qaysi?",
+   "c": "Surunkali changli bronxit",
+   "w": [
+    "O'pka saratoni va sil kasalligi",
+    "O'pka yuragi yetishmovchiligi",
+    "Pnevmoniyaning yiringli shakli"
+   ],
+   "x": "«Bissinozning eng ko'p uchraydigan asorati surunkali changli bronxit bo'lib, u 8-10 yillik ish stajidan keyin rivojlanadi.»"
+  },
+  {
+   "q": "Bronxlar torayishi va o'pka to'qimasining chandiqlanishi nimaga olib keladi?",
+   "c": "Emfizemaga va nafas yetishmovchiligiga",
+   "w": [
+    "O'pka saratoniga va sil kasalligiga",
+    "Yiringli pnevmoniyaga va bronxitga",
+    "O'ng yurak zo'riqishiga va lablar ko'karishiga"
+   ],
+   "x": "«Uzoq davom etgan jarayonda bronxlar torayishi va o'pka to'qimasining chandiqlanishi kuzatiladi, bu emfizemaga va nafas yetishmovchiligiga olib keladi.»"
+  },
+  {
+   "q": "O'pka yuragi qanday rivojlanadi?",
+   "c": "Kichik qon aylanish doirasida bosim ortishi sabab o'ng yurak zo'riqishi rivojlanadi",
+   "w": [
+    "Kichik qon aylanish doirasida bosim ortishi sabab nafas yuzasi kengayadi",
+    "Nafas yuzasi kamayishi sabab o'pka ventilyatsiyasi buziladi",
+    "Bakterial infeksiya qo'shilishi sabab yiringli bronxit rivojlanadi"
+   ],
+   "x": "«Kichik qon aylanish doirasida bosim ortishi o'ng yurak zo'riqishiga, ya'ni o'pka yuragiga va yurak-qon tomir yetishmovchiligiga olib keladi.»"
+  },
+  {
+   "q": "Bissinoz tashxisi nimaga asoslanadi?",
+   "c": "Ish anamnezi, rentgen, o'pka funksiyasi va majburiy ekspirator hajmning kamayishiga",
+   "w": [
+    "Rasmiy tashxis mezonlari, qon tahlili va smena davomidagi yo'tal soniga",
+    "Havodagi paxta changi miqdori, ishchining yoshi va ish staji davomiyligiga",
+    "Elektrokardiogramma, ftiziatr va onkolog xulosasi hamda sil tekshiruviga"
+   ],
+   "x": "«Tashxis ish anamnezi, rentgen, o'pka funksiyasi va smena davomida majburiy ekspirator hajmning kamayishiga asoslanadi.»"
+  },
+  {
+   "q": "Bissinoz qaysi kasalliklar sifatida noto'g'ri tashxislanishi mumkin?",
+   "c": "O'pkaning surunkali obstruktiv kasalligi va bronxial astma",
+   "w": [
+    "Pnevmoniya va bronxitning yiringli shakllari qo'shilishi",
+    "O'pka saratoni va sil kasalligi qo'shilishi",
+    "Surunkali changli bronxit va emfizema asorati"
+   ],
+   "x": "«Bissinoz o'pkaning surunkali obstruktiv kasalligi va bronxial astma sifatida noto'g'ri tashxislanishi mumkin, chunki klinik belgilar o'xshash.»"
+  },
+  {
+   "q": "Kasallikka chalingan xodimga nima taklif etilishi lozim va nima uchun?",
+   "c": "Boshqa ish, chunki chang bilan aloqa davom etsa jarayon zo'rayadi",
+   "w": [
+    "Dam olish kunlari, chunki belgilar ish tugagach qisman tiklanadi",
+    "Chekishni tashlash, chunki chekuvchilarda xavf ko'proq",
+    "Avvalgi ish, chunki o'pkadagi shikastlanish qaytmaydi"
+   ],
+   "x": "«Kasallikka chalingan xodimga boshqa ish taklif etilishi lozim, chunki chang bilan aloqa davom etsa jarayon zo'rayadi.»"
+  },
+  {
+   "q": "Paxta changining bevosita ta'siri nafas yo'llarida nimani chaqiradi?",
+   "c": "Nafas yo'llari silliq mushaklarining spazmini",
+   "w": [
+    "Endotoksinlar yallig'lanishini va balg'am ajralishini",
+    "Kichik qon aylanish doirasida bosim ortishini",
+    "O'pka elastikligi pasayishi va fibroz o'sishini"
+   ],
+   "x": "«Paxta changining bevosita ta'siri nafas yo'llari silliq mushaklarining spazmini chaqiradi, endotoksinlar esa yallig'lanishni kuchaytiradi.»"
+  }
+ ],
+ "024": [
+  {
+   "q": "Ko'zga zahar tushganda birinchi yordam qanday ko'rsatiladi?",
+   "c": "Darhol toza suv, 2 foizli soda yoki bor kislotasi eritmasi bilan yuviladi",
+   "w": [
+    "Ko'zni ishqalab, ustidan sovuq kompress bilan yopib qo'yiladi",
+    "Ko'zga atropin tomizilib, bemor tinch qoldiriladi",
+    "Ko'z oftalmolog ko'rigigacha ochiq qoldirib kutiladi"
+   ],
+   "x": "«Zahar ko'zga tushsa, darhol ko'zlar toza suv bilan, shuningdek 2 foizli ichimlik sodasi yoki bor kislotasi eritmasi bilan yaxshilab yuviladi.»"
+  },
+  {
+   "q": "Nima uchun ko'zni ishqalash taqiqlanadi?",
+   "c": "Bu shilliq qavatni qo'shimcha jarohatlaydi",
+   "w": [
+    "Bu ko'z shilliq qavatini ochiq qoldiradi",
+    "Bu qorachiqlarning torayishini kuchaytiradi",
+    "Bu suv ko'zning ichki burchagidan oqishiga to'sqinlik qiladi"
+   ],
+   "x": "«Ko'zni ishqalash taqiqlanadi, chunki bu shilliq qavatni qo'shimcha jarohatlaydi.»"
+  },
+  {
+   "q": "Ko'zni yuvish paytida suv qaysi tomonga oqishi kerak?",
+   "c": "Ko'zning ichki burchagidan tashqi burchagi tomon",
+   "w": [
+    "Ko'zning tashqi burchagidan ichki burchagi tomon",
+    "Ko'z qovoqlaridan shox parda tomon",
+    "Shox pardadan to'r pardalar tomon"
+   ],
+   "x": "«Yuvish davomida ko'z qovoqlari ochiq tutiladi, suv ko'zning ichki burchagidan tashqi burchagi tomon oqadi.»"
+  },
+  {
+   "q": "Fosfor organik birikmalar bilan zaharlanishda qanday ko'z belgilari kuzatiladi?",
+   "c": "Qorachiqlar torayadi, ko'z yoshi va so'lak ko'payadi",
+   "w": [
+    "Qorachiqlar kengayadi, ko'z yoshi va so'lak kamayadi",
+    "Qorachiqlar torayib, ko'z yoshi va so'lak kamayadi",
+    "Ko'krak qafasida siqilish paydo bo'lib, ko'z yoshi kamayadi"
+   ],
+   "x": "«Fosfor organik birikmalar bilan zaharlanishda ko'z va nerv tizimi alohida belgilar beradi: qorachiqlar torayadi, ko'z yoshi va so'lak ko'payadi, ko'rish xiralashadi, ko'krak qafasida siqilish paydo bo'ladi.»"
+  },
+  {
+   "q": "Fosfor organik birikmalar bilan zaharlanishda asosiy antidot qaysi va uni kim yuboradi?",
+   "c": "Atropin, uni tibbiy xodim yuboradi",
+   "w": [
+    "Ichimlik sodasi eritmasi, uni ishchi o'zi ishlatadi",
+    "Bor kislotasi eritmasi, uni ko'zga mustaqil tomiziladi",
+    "Sovuq kompress, uni birinchi yordam ko'rsatuvchi qo'yadi"
+   ],
+   "x": "«Fosfor organik birikmalar bilan zaharlanishda asosiy antidot atropin hisoblanadi va uni tibbiy xodim yuboradi.»"
+  },
+  {
+   "q": "Ko'zga tomiziladigan dori vositalarini kim tayinlaydi?",
+   "c": "Faqat oftalmolog yoki toksikolog",
+   "w": [
+    "Dalada birinchi yordam ko'rsatuvchi shaxs",
+    "Ish joyidagi sanitariya vrachi yoki feldsher",
+    "Ishchining o'zi, belgilar kuchaygan holda"
+   ],
+   "x": "«ko'zga tomiziladigan dori vositalarini faqat oftalmolog yoki toksikolog tayinlaydi.»"
+  },
+  {
+   "q": "Nima uchun mustaqil ravishda ko'zga dori tomizish xavfli?",
+   "c": "Noto'g'ri tanlangan vosita ko'z holatini yomonlashtirishi mumkin",
+   "w": [
+    "Dori ko'zdan so'rilib, qorachiqni toraytiradi",
+    "Zaharning kislotali xossasini neytrallash to'xtaydi",
+    "Ko'z yoshi ajralishi ko'payib, shilliq qavat quriydi"
+   ],
+   "x": "«Mustaqil ravishda ko'zga dori tomizish xavfli, chunki noto'g'ri tanlangan vosita ko'z holatini yomonlashtirishi mumkin.»"
+  },
+  {
+   "q": "Dalada eritmalar bo'lmasa, ko'z nima bilan yuviladi?",
+   "c": "Birinchi navbatda oqayotgan toza suv ishlatiladi",
+   "w": [
+    "Eritma tayyorlanguncha toza kompress bilan yopib qo'yiladi",
+    "Yuvilmay, bemor zudlik bilan oftalmologga yuboriladi",
+    "Ishqoriy eritma tayyorlangunicha ko'zga atropin tomiziladi"
+   ],
+   "x": "«Dalada eritmalar bo'lmasa, birinchi navbatda oqayotgan toza suv ishlatiladi: vaqtni yo'qotib eritma tayyorlash kerak emas.»"
+  },
+  {
+   "q": "Pestitsid bilan ishlaganda qanday shaxsiy himoya vositalari qo'llanadi?",
+   "c": "Himoya ko'zoynagi, niqob yoki nafas himoya vositasi va maxsus kiyim",
+   "w": [
+    "Toza suv, ko'z yuvish uchun idish va birinchi yordam dorixonasi",
+    "Sovun, toza idish va tayyor turgan 2 foizli soda eritmasi",
+    "Oftalmolog, terapevt va nevropatolog ishtirokidagi tibbiy tekshiruv"
+   ],
+   "x": "«Ko'zni himoya qilish uchun pestitsid bilan ishlaganda himoya ko'zoynagi, niqob yoki nafas himoya vositasi va maxsus kiyim qo'llanadi.»"
+  },
+  {
+   "q": "Zaharli kimyoviy moddalar bilan ishlashga jalb etiladiganlarning tibbiy tekshiruvida qaysi mutaxassislar ishtirok etadi?",
+   "c": "Terapevt, nevropatolog va oftalmolog",
+   "w": [
+    "Toksikolog, terapevt va feldsher",
+    "Nevropatolog, feldsher va sanitariya vrachi",
+    "Oftalmolog, toksikolog va vrach"
+   ],
+   "x": "«Zaharli kimyoviy moddalar bilan ishlashga jalb etiladiganlar oldindan tibbiy tekshiruvdan o'tadi, unda terapevt, nevropatolog va oftalmolog albatta ishtirok etadi.»"
+  }
+ ],
+ "025": [
+  {
+   "q": "Me'da-ichak sindromi qanday belgilar bilan namoyon bo'ladi?",
+   "c": "Qorin og'rig'i, qabziyat, ko'ngil aynishi, qusish va ishtaha pasayishi",
+   "w": [
+    "Milkda chiziq, terining kulrang-oqish rangi va retikulotsitlar ko'payishi",
+    "Astenovegetativ sindrom, nevrit va polinevrit",
+    "Gemoglobinning keskin kamayishi va bazofil donador eritrotsitlar"
+   ],
+   "x": "«Me'da-ichak sindromi qorin og'rig'i, qabziyat, ko'ngil aynishi, qusish va ishtaha pasayishi bilan namoyon bo'ladi.»"
+  },
+  {
+   "q": "Qo'rg'oshin ichakka qanday ta'sir qiladi?",
+   "c": "Vegetativ nerv tizimi orqali silliq mushaklarning spazmini keltirib chiqaradi",
+   "w": [
+    "Oshqozon shirasida erimay, ichak devorida to'planib qoladi",
+    "Jigar va buyrak orqali chiqarilib, ichak harakatini kuchaytiradi",
+    "Qon hosil qiluvchi a'zolarni zararlab, ichak epiteliysini yemiradi"
+   ],
+   "x": "«Ichakka u vegetativ nerv tizimi orqali ta'sir ko'rsatib, silliq mushaklarning spazmini keltirib chiqaradi.»"
+  },
+  {
+   "q": "Qo'rg'oshin oshqozon shirasida nima uchun yaxshi eriydi?",
+   "c": "Kislotali muhitda uning eruvchanligi oshadi",
+   "w": [
+    "Ishqoriy muhitda uning eruvchanligi oshadi",
+    "Vegetativ nerv tizimi uning so'rilishini kuchaytiradi",
+    "Qonda aylanib, jigar orqali chiqariladi"
+   ],
+   "x": "«Organizmga kirgan qo'rg'oshin oshqozon shirasida yaxshi eriydi, chunki kislotali muhitda uning eruvchanligi oshadi.»"
+  },
+  {
+   "q": "Qo'rg'oshin sanchig'ida qorin og'rig'i qanday bo'ladi?",
+   "c": "Xurujsimon sanchiq bo'lib, qo'l bilan bosganda yengillashadi",
+   "w": [
+    "Doimiy bo'lib, qo'l bilan bosganda kuchayadi",
+    "Xurujsimon emas, doimiy bo'lib, qabziyatsiz o'tadi",
+    "Bir necha kunga cho'ziladigan, balg'amli yo'tal bilan kechadi"
+   ],
+   "x": "«Qorin og'rig'i xurujsimon bo'lib, sanchiq ko'rinishida paydo bo'ladi va bemor uni qo'li bilan bosganda yengillashishi mumkin.»"
+  },
+  {
+   "q": "Milkdagi chiziq nimadan dalolat beradi?",
+   "c": "Uzoq muddatli zaharlanishdan",
+   "w": [
+    "O'tkir qorin bo'shlig'i kasalligidan",
+    "Gemoglobinning keskin kamayishidan",
+    "Asab tizimi nevritidan"
+   ],
+   "x": "«Milk chizig'i uzoq muddatli zaharlanishdan dalolat beradi.»"
+  },
+  {
+   "q": "Qo'rg'oshin ta'sirini kuchaytiradigan va sindromni qo'zg'atadigan omillar qaysilar?",
+   "c": "Spirtli ichimliklar iste'mol qilish, ochlik, qattiq charchash va ayrim infeksiyalar",
+   "w": [
+    "Ovqatlanish, chekish va dam olishni alohida xonalarda tashkil etish",
+    "Qo'l yuvish joyida 1 foizli xlorid kislota bo'lishi",
+    "Mahalliy so'ruvchi ventilyatsiyani muntazam tozalash"
+   ],
+   "x": "«Spirtli ichimliklar iste'mol qilish, ochlik, qattiq charchash va ayrim infeksiyalar qo'rg'oshinning ta'sirini kuchaytiradi.»"
+  },
+  {
+   "q": "Qo'rg'oshin zaharlanishi tashxisida asosiy ko'rsatkich qaysi?",
+   "c": "Qondagi qo'rg'oshin darajasi, retikulotsitlar va bazofil donador eritrotsitlar",
+   "w": [
+    "Qorindagi sanchiq darajasi, qabziyat davomiyligi va ishtaha pasayishi miqdori",
+    "Milkdagi chiziq, terining kulrang-oqish rangi va tana vazni kamayishi",
+    "Ish joyi havosidagi ruxsat etilgan konsentratsiya va sanitariya tavsifnomasi"
+   ],
+   "x": "«Asosiy ko'rsatkich qondagi qo'rg'oshin darajasi, retikulotsitlar va bazofil donador eritrotsitlar miqdori, siydikda aminolevulin kislota va koproporfirin aniqlanishidir.»"
+  },
+  {
+   "q": "Qo'rg'oshin zaharlanishini davolashning birinchi qadami nima?",
+   "c": "Qo'rg'oshin manbasini bartaraf etish, ya'ni bemorni zaharli muhitdan chetlatish",
+   "w": [
+    "Xelatlovchi vositalar dimerkaprol, kalsiy edetat va suksimerni qo'llash",
+    "Sanchiq vaqtida og'riqni kamaytirish va ichak faoliyatini tiklash",
+    "Bemorni kasb kasalliklari klinikasida kuzatuvda saqlash"
+   ],
+   "x": "«Davolashning birinchi qadami qo'rg'oshin manbasini bartaraf etish, ya'ni bemorni zaharli muhitdan chetlatishdir.»"
+  },
+  {
+   "q": "Qo'rg'oshin ta'sir qiladigan doimiy ish joylarida kimlarning mehnati taqiqlanadi?",
+   "c": "Ayollar va o'smirlar",
+   "w": [
+    "Chekuvchilar va spirtli ichimlik iste'mol qiluvchilar",
+    "Dezintegratsion aerozollar bilan ishlovchilar",
+    "Anemiya va nevrit bilan kasallanganlar"
+   ],
+   "x": "«Qo'rg'oshin ta'sir qiladigan doimiy ish joylarida ayollar va o'smirlar mehnati taqiqlanadi.»"
+  },
+  {
+   "q": "Qo'rg'oshin bilan ishlaganda qo'l yuvish joyida nima bo'lishi kerak?",
+   "c": "1 foizli xlorid kislota",
+   "w": [
+    "Mahalliy so'ruvchi ventilyatsiya",
+    "Qo'rg'oshinni boshqa moddalar bilan almashtirish",
+    "Dimerkaprol, kalsiy edetat va suksimer"
+   ],
+   "x": "«qo'l yuvish joyida 1 foizli xlorid kislota bo'lishi kerak»"
+  }
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "026": [
+  {
+   "q": "Qo'rg'oshin organizmga kirgach asosan qaysi to'qimada to'planadi?",
+   "c": "Suyak to'qimasida, u yerda uzoq yillar saqlanadi",
+   "w": [
+    "Jigarda, u yerda qonga qayta ajraladi",
+    "Buyrakda, u yerda sekin chiqariladi",
+    "Miyada, u yerda asab-ruhiy buzilishlar chaqiradi"
+   ],
+   "x": "«Qo'rg'oshin organizmga kirgach, asosan suyak to'qimasida to'planadi va u yerda uzoq yillar saqlanadi.»"
+  },
+  {
+   "q": "Suyakdagi qo'rg'oshin biologik jihatdan qanday holatda bo'ladi?",
+   "c": "Nofaol shaklda bo'lib, kasallik belgilarini bermaydi",
+   "w": [
+    "Faol shaklda bo'lib, asab-ruhiy buzilishlarni keltirib chiqaradi",
+    "Nofaol shaklda bo'lib, qondagi darajani doimo oshiradi",
+    "Qon bilan almashinib, kasallik belgilarini kuchaytiradi"
+   ],
+   "x": "«Suyakdagi qo'rg'oshin biologik jihatdan nofaol shaklda bo'lib, kasallik belgilarini bermaydi.»"
+  },
+  {
+   "q": "Qo'rg'oshin qon bilan qanday shaklda tarqaladi?",
+   "c": "Qondagi oqsillar va lipoidlar bilan birikib, albuminatlar va fosfatlar ko'rinishida",
+   "w": [
+    "Suyak va tishlarda to'planib, nofaol shakldagi depo ko'rinishida",
+    "Ichak, so'lak bezlari, jigar va buyrak orqali chiqarilib turuvchi ko'rinishda",
+    "Oshqozon shirasida eriydigan kislotali birikma ko'rinishida"
+   ],
+   "x": "«Organizmga kirgan qo'rg'oshin va uning birikmalari qondagi oqsillar va lipoidlar bilan birikib, qo'rg'oshin albuminatlari va fosfatlari ko'rinishida qon bilan tarqaladi.»"
+  },
+  {
+   "q": "Qondagi qo'rg'oshin miqdori nimani aks ettiradi?",
+   "c": "Yaqinda bo'lgan ta'sirni, to'liq zaxirani emas",
+   "w": [
+    "Suyakdagi barcha zaxirani, yaqinda bo'lgan ta'sirni emas",
+    "Yumshoq to'qimalardagi miqdorni, qondagi ta'sirni emas",
+    "Depodan qayta safarbar bo'lgan miqdorni, ish stajini emas"
+   ],
+   "x": "«Shu sababli qondagi miqdor faqat yaqinda bo'lgan ta'sirni aks ettiradi, to'liq zaxirani emas.»"
+  },
+  {
+   "q": "Qo'rg'oshin organizmdan asosan qaysi a'zolar orqali chiqariladi?",
+   "c": "Ichak, so'lak bezlari, jigar va buyrak",
+   "w": [
+    "Suyak, tishlar, miya va mushaklar",
+    "Endokrin tizim, jinsiy a'zolar va suyak",
+    "Nafas yo'llari, teri va yurak-qon tomir tizimi"
+   ],
+   "x": "«Qo'rg'oshin organizmdan asosan ichak, so'lak bezlari, jigar va buyrak orqali chiqariladi.»"
+  },
+  {
+   "q": "Depodagi qo'rg'oshinning qonga qayta chiqishiga qaysi omillar sabab bo'ladi?",
+   "c": "Spirtli ichimliklar, ochlik, qattiq charchash va ayrim infeksiyalar",
+   "w": [
+    "Dezintegratsion aerozol, kondensatsion aerozol va ifloslangan ovqat",
+    "Xelatlovchi vositalar, shifokor ko'rsatmasi va qondagi daraja nazorati",
+    "Ovqatlanish va chekish alohida xonada o'tishi kerak"
+   ],
+   "x": "«Spirtli ichimliklar iste'mol qilish, ochlik, qattiq charchash va ayrim infeksiyalar shunday omillar hisoblanadi.»"
+  },
+  {
+   "q": "Qo'rg'oshin organizmga qaysi yo'llar orqali kiradi?",
+   "c": "Nafas yo'llari, ovqat hazm qilish yo'li va teri",
+   "w": [
+    "Suyak to'qimasi, tishlar va jigar",
+    "Ichak, so'lak bezlari, jigar va buyrak",
+    "Miya, jigar, mushaklar va qon"
+   ],
+   "x": "«Qo'rg'oshin organizmga nafas yo'llari orqali aerozol ko'rinishida, ovqat hazm qilish yo'li orqali ifloslangan ovqat, tamaki va qo'l bilan, hamda teriga ishqalanganda teri orqali kiradi.»"
+  },
+  {
+   "q": "Qo'rg'oshinning kumulyativ xususiyati nimani anglatadi?",
+   "c": "Organizmda to'planib, miqdori vaqt o'tishi bilan ortib borishini",
+   "w": [
+    "Organizmdan butunlay chiqib ketib, miqdori vaqt o'tishi bilan kamayishini",
+    "Faqat suyakda to'planib, boshqa a'zolarga ta'sir qilmasligini",
+    "Qonda aylanib, ichak orqali chiqarilib turishini"
+   ],
+   "x": "«Qo'rg'oshin material kumulyatsiya xususiyatiga ega: u organizmda to'planib, uning miqdori vaqt o'tishi bilan ortib boradi.»"
+  },
+  {
+   "q": "Qo'rg'oshin to'planishini baholash uchun qaysi test asosiy hisoblanadi?",
+   "c": "Qondagi qo'rg'oshin darajasi",
+   "w": [
+    "Siydikdagi qo'rg'oshin miqdori",
+    "Siydikdagi aminolevulin kislota miqdori",
+    "Qondagi albuminatlar va fosfatlar miqdori"
+   ],
+   "x": "«Qo'rg'oshin to'planishini baholash uchun qondagi qo'rg'oshin darajasi asosiy test hisoblanadi, siydikdagi qo'rg'oshin kamroq ishlatiladi.»"
+  },
+  {
+   "q": "Qo'rg'oshin reproduktiv sog'liqqa qanday xavf soladi?",
+   "c": "Gonadotoksik, embriotrop va mutagen ta'sir qiladi",
+   "w": [
+    "Faqat suyak va tishlarda nofaol shaklda saqlanadi",
+    "Qondagi oqsillar va lipoidlar bilan albuminat hosil qiladi",
+    "Kumulyativ ta'sirsiz, faqat o'tkir zaharlanish keltiradi"
+   ],
+   "x": "«Qo'rg'oshin gonadotoksik, embriotrop va mutagen ta'sirga ham ega, shuning uchun reproduktiv sog'liq ham xavf ostida.»"
+  }
+ ],
+ "027": [
+  {
+   "q": "Pnevmokoniozning birinchi bosqichida rentgenda nima aniqlanadi?",
+   "c": "Interstitsial fibroz fonida bronxlar bo'ylab kam sonli mayda tugunchalar",
+   "w": [
+    "Bir tomonlama notekis infiltratlar fonida kam sonli yirik tugunchalar",
+    "Interstitsial fibroz fonida o'pka rasmining ikki tomonlama keskin ortishi",
+    "Plevra ostidagi infiltratlar fonida bronxlar bo'ylab ko'p sonli tugunchalar"
+   ],
+   "x": "«Birinchi bosqichda o'pkada interstitsial fibroz fonida bronxlar bo'ylab kam sonli mayda tugunchalar va o'pka rasmining o'rtacha kuchayishi aniqlanadi.»"
+  },
+  {
+   "q": "Birinchi bosqichda tugunchalar o'pkaning qaysi qismlarida ko'rinadi?",
+   "c": "O'pkaning ikkala tomonida, ko'pincha o'rta va pastki bo'laklarda",
+   "w": [
+    "O'pkaning bir tomonida, ko'pincha yuqori bo'laklarda",
+    "Bronxlardan uzoqda, ko'pincha yuqori va o'rta bo'laklarda",
+    "Yurak atrofida, ko'pincha o'rta bo'laklarda"
+   ],
+   "x": "«Bu tugunchalar o'pkaning ikkala tomonida, ko'pincha o'rta va pastki bo'laklarda ko'rinadi.»"
+  },
+  {
+   "q": "Nima uchun rentgenologik tekshiruv tashxisning asosiy usuli hisoblanadi?",
+   "c": "Fibroz o'pka to'qimasining tuzilishini o'zgartirgani sababli rentgenda ko'rinadi",
+   "w": [
+    "Dastlabki bosqichda klinik belgilar yaqqol bo'lgani sababli rentgenda ko'rinadi",
+    "Tashqi nafas funksiyasi ancha o'zgargani sababli rentgenda ko'rinadi",
+    "Chang tarkibi laboratoriyada o'lchangani sababli rentgenda ko'rinadi"
+   ],
+   "x": "«Fibroz o'pka to'qimasining tuzilishini o'zgartirgani sababli u rentgenda ko'rinadi.»"
+  },
+  {
+   "q": "Silikoz qaysi ish stajidan keyin rivojlanadi va qanday shaklda kechadi?",
+   "c": "3-10 yillik ish stajidan keyin rivojlanadi va asosan tugunchali shaklda kechadi",
+   "w": [
+    "15-20 yildan keyin shakllanadi va asosan interstitsial shaklda bo'ladi",
+    "3-11 yilda rivojlanadi va asosan interstitsial shaklda bo'ladi",
+    "18-20 yillik stajda sekin rivojlanadi va aralash changdan kelib chiqadi"
+   ],
+   "x": "«Silikoz odatda 3-10 yillik ish stajidan keyin rivojlanadi va asosan tugunchali shaklda kechadi.»"
+  },
+  {
+   "q": "Birinchi bosqichda klinik belgilar qanday bo'ladi?",
+   "c": "Klinik belgilar kam yoki umuman bo'lmasligi mumkin",
+   "w": [
+    "Klinik belgilar yaqqol bo'lib, tashqi nafas funksiyasi keskin buziladi",
+    "Nafas yetishmovchiligi va emfizema aniq namoyon bo'ladi",
+    "Yengil yo'tal va jismoniy yuklamada nafas qisilishi doimiy bo'ladi"
+   ],
+   "x": "«Birinchi bosqichda klinik belgilar kam yoki umuman bo'lmasligi mumkin.»"
+  },
+  {
+   "q": "Birinchi bosqichdagi rentgenologik o'zgarishlar qaysi kasalliklar bilan o'xshash bo'lishi mumkin?",
+   "c": "Sil va sarkoidoz kabi o'pka kasalliklari",
+   "w": [
+    "Emfizema va bronxiolit kabi o'pka kasalliklari",
+    "Bronxit va nafas yetishmovchiligi kabi holatlar",
+    "Silikatoz va asbestoz kabi pnevmokoniozlar"
+   ],
+   "x": "«Birinchi bosqichdagi rentgenologik o'zgarishlar boshqa o'pka kasalliklari bilan o'xshash bo'lishi mumkin, shu jumladan sil va sarkoidoz.»"
+  },
+  {
+   "q": "Pnevmokoniozdagi o'zgarishlar o'pkada qanday joylashadi?",
+   "c": "Odatda ikki tomonlama va nisbatan simmetrik",
+   "w": [
+    "Odatda bir tomonlama va notekis",
+    "Odatda faqat yuqori bo'laklarda va asimmetrik",
+    "Odatda plevradan uzoqda va bir tomonlama"
+   ],
+   "x": "«Pnevmokoniozdagi o'zgarishlar odatda ikki tomonlama va nisbatan simmetrik bo'ladi.»"
+  },
+  {
+   "q": "Changli sexlarda ishlovchilar tibbiy ko'rigi tarkibiga nima kiradi?",
+   "c": "Ko'krak qafasi rentgenografiyasi",
+   "w": [
+    "Sil va sarkoidoz bo'yicha ftiziatr xulosasi",
+    "Ish joyidagi chang tarkibini o'lchash natijalari",
+    "Ultrabinafsha nurlari va ishqorli ingalyatsiyalar"
+   ],
+   "x": "«Changli sexlarda ishlovchilar dastlabki va davriy tibbiy ko'rikdan o'tadi, ko'rik tarkibiga ko'krak qafasi rentgenografiyasi kiradi.»"
+  },
+  {
+   "q": "Birinchi bosqich aniqlanganda bemor bilan nima qilinadi?",
+   "c": "Kasb kasalliklari klinikasiga yuboriladi va tashxis tasdiqlanadi",
+   "w": [
+    "Changli ishda qoldirilib, har yili rentgen bilan kuzatiladi",
+    "Changli ishdan chetlatilib, boshqa ishga o'tkazilmasdan kuzatuvsiz qoldiriladi",
+    "Faqat ishqorli ingalyatsiyalar va nafas gimnastikasi tayinlanadi"
+   ],
+   "x": "«Birinchi bosqich aniqlansa, bemor kasb kasalliklari klinikasiga yuboriladi va tashxis tasdiqlanadi.»"
+  },
+  {
+   "q": "Ishdan chiqqandan keyin kasallik qanday ko'rinishda paydo bo'lishi mumkin?",
+   "c": "Kech silikoz ko'rinishida paydo bo'lishi mumkin",
+   "w": [
+    "Chang bilan aloqa to'xtagach, jarayon butunlay to'xtaydi",
+    "Faqat metallokoniozlarda yengilroq shaklda kechadi",
+    "Aralash changli shaklda sekin rivojlanib to'xtaydi"
+   ],
+   "x": "«Ba'zan kasallik ishdan chiqqandan keyin ham kech silikoz ko'rinishida paydo bo'lishi mumkin.»"
+  }
+ ],
+ "028": [
+  {
+   "q": "Pnevmokoniozning ikkinchi bosqichida rentgenda qanday tugunchalar aniqlanadi?",
+   "c": "Atelektaz fonida kattaligi 2-4 mm bo'lgan ko'plab tugunchalar",
+   "w": [
+    "Bronxlar bo'ylab kattaligi 1 mm li kam sonli tugunchalar",
+    "Atelektaz fonida kattaligi 1 mm li kam sonli tugunchalar",
+    "Massiv fibroz fonida qo'shiluvchi biriktiruvchi to'qima tugunlari"
+   ],
+   "x": "«Rentgenda atelektaz, ya'ni o'pka to'qimasining havosiz joylari, fonida kattaligi 2-4 mm bo'lgan ko'plab tugunchalar aniqlanadi.»"
+  },
+  {
+   "q": "Ikkinchi bosqichda o'pka rasmida qanday o'zgarish kuzatiladi?",
+   "c": "Yaqqol deformatsiya: bronx va tomir tuzilmalari qalinlashib, notekis shakl oladi",
+   "w": [
+    "O'rtacha kuchayish: bronx va tomir tuzilmalari ingichkalashib, tekis shakl oladi",
+    "Deformatsiya yo'q: bronx va tomir tuzilmalari aniq chizilib, shaffofligi ortadi",
+    "Bronx va tomir tuzilmalari o'zgarmay, faqat tugunchalar soni ortadi"
+   ],
+   "x": "«Shu bilan birga o'pka rasmining yaqqol deformatsiyasi kuzatiladi: bronx va tomir tuzilmalari qalinlashib, notekis shakl oladi.»"
+  },
+  {
+   "q": "Emfizema rentgenda qanday ko'rinadi?",
+   "c": "To'qima havodorligining ortishi, shaffoflikning ortishi sifatida ko'rinadi",
+   "w": [
+    "To'qima havodorligining pasayishi, xiralashish sifatida ko'rinadi",
+    "O'pka to'qimasining havosiz joylari, soyalar sifatida ko'rinadi",
+    "Bronx devorlarining zichlashishi, tugunchalar sifatida ko'rinadi"
+   ],
+   "x": "«O'pkada emfizema, ya'ni to'qima havodorligining ortishi, rivojlanadi va u rentgenda shaffoflikning ortishi sifatida ko'rinadi.»"
+  },
+  {
+   "q": "Atelektaz nima?",
+   "c": "O'pka to'qimasining havosiz joylari",
+   "w": [
+    "To'qima havodorligining ortishi",
+    "Biriktiruvchi to'qima tugunlarining qo'shilishi",
+    "Bronx devorlarining zichlashishi"
+   ],
+   "x": "«Rentgenda atelektaz, ya'ni o'pka to'qimasining havosiz joylari, fonida kattaligi 2-4 mm bo'lgan ko'plab tugunchalar aniqlanadi.»"
+  },
+  {
+   "q": "Fibroz jarayoni davom etsa, ikkinchi bosqich nimaga o'tadi?",
+   "c": "Uchinchi bosqichga, ya'ni o'pkaning massiv fibroziga",
+   "w": [
+    "Birinchi bosqichga, ya'ni kam sonli tugunchalarga qaytadi",
+    "Interstitsial fibrozga, ya'ni o'rtacha kuchayishga qaytadi",
+    "Koniotuberkulyozga, ya'ni sil kombinatsiyasiga"
+   ],
+   "x": "«Fibroz jarayoni davom etsa, ikkinchi bosqich uchinchi bosqichga, ya'ni o'pkaning massiv fibroziga o'tadi.»"
+  },
+  {
+   "q": "Pnevmokoniozning asoratlariga qaysilar kiradi?",
+   "c": "Sil kasalligining qo'shilishi, o'pka saratoni va pnevmoniya",
+   "w": [
+    "Interstitsial fibroz, atelektaz va emfizema",
+    "Tugunchalar kattalashishi, ko'payishi va rasm deformatsiyasi",
+    "Nafas qisilishi, yo'tal va ko'krak qafasidagi og'riq"
+   ],
+   "x": "«Pnevmokoniozning asoratlariga sil kasalligining qo'shilishi, o'pka saratoni, pnevmoniya, bronxial astma va revmatoid artrit kiradi.»"
+  },
+  {
+   "q": "Koniotuberkulyoz nima?",
+   "c": "Pnevmokonioz va sil kombinatsiyasi",
+   "w": [
+    "Bronxit va emfizema kombinatsiyasi",
+    "Sil va emfizema kombinatsiyasi",
+    "Atelektaz va fibroz kombinatsiyasi"
+   ],
+   "x": "«Koniotuberkulyoz, ya'ni pnevmokonioz va sil kombinatsiyasi, bemor holatini yomonlashtiradi.»"
+  },
+  {
+   "q": "Ikkinchi bosqichda bemor mehnat qobiliyatini baholash uchun qayerga yuboriladi?",
+   "c": "Tibbiy mehnat ekspertizasiga",
+   "w": [
+    "Kasb kasalliklari klinikasiga",
+    "Ftiziatr ko'rigi va balg'am tekshiruviga",
+    "Ish qobiliyatini yo'qotish darajasini aniqlovchi markazga"
+   ],
+   "x": "«Bemor tibbiy mehnat ekspertizasiga yuboriladi, u ish qobiliyatini yo'qotish darajasini aniqlaydi.»"
+  },
+  {
+   "q": "Davolash-profilaktik choralar nimalardan iborat?",
+   "c": "Ultrabinafsha nurlari, ishqorli ingalyatsiyalar va nafas gimnastikasi",
+   "w": [
+    "Changni manbaning o'zida kamaytirish, ventilyatsiya va nafas himoya vositalari",
+    "Tibbiy mehnat ekspertizasi, ijtimoiy kafolatlar va tovon huquqi",
+    "Elektrokardiogramma, ftiziatr ko'rigi va balg'am tekshiruvi"
+   ],
+   "x": "«Davolash-profilaktik choralar ultrabinafsha nurlari, ishqorli ingalyatsiyalar, nafas gimnastikasi, oqsil va vitaminlarga boy ovqatdan iborat.»"
+  },
+  {
+   "q": "Ikkinchi bosqich uchinchi bosqichga o'tganda nima kuzatiladi?",
+   "c": "Biriktiruvchi to'qima tugunlari va bronxial daraxtning keskin deformatsiyasi",
+   "w": [
+    "Kam sonli mayda tugunchalar va o'pka rasmining o'rtacha kuchayishi",
+    "Atelektaz fonida kattaligi 2-4 mm bo'lgan ko'plab tugunchalar",
+    "Faqat bronxlar o'tkazuvchanligining yaxshilanishi va rasm tiklanishi"
+   ],
+   "x": "«Bu bosqichda qo'shiluvchi biriktiruvchi to'qima tugunlari, bronxial daraxtning keskin deformatsiyasi va bronxlar o'tkazuvchanligining buzilishi kuzatiladi.»"
+  }
+ ],
+ "029": [
+  {
+   "q": "Sensibilizatorli astma qachon rivojlanadi?",
+   "c": "Darhol emas, ma'lum yashirin davrdan keyin, bu davr haftalar yoki yillar davom etadi",
+   "w": [
+    "Kuchli ta'sirdan so'ng darhol, bir yoki bir necha marta duch kelgandan keyin",
+    "Dam olishdan keyingi birinchi smenada, bir necha soat o'tgach",
+    "Kuchli ta'sirdan 4-6 soat o'tgach, isitma va qaltirash kuzatiladi"
+   ],
+   "x": "«Sensibilizator ta'sirida astma darhol emas, balki ma'lum yashirin davrdan keyin rivojlanadi: bu davr haftalar yoki yillar davom etadi.»"
+  },
+  {
+   "q": "Irritantli astma qachon paydo bo'ladi?",
+   "c": "Yuqori konsentratsiyada bir yoki bir necha marta duch kelgandan keyin erta paydo bo'ladi",
+   "w": [
+    "Allergen bilan uzoq aloqadan keyin haftalar yoki yillar o'tib paydo bo'ladi",
+    "Ish haftasining birinchi kunida smena boshlangandan bir necha soat o'tgach paydo bo'ladi",
+    "Past harorat va jismoniy yuklamada ish joyi bilan bog'liq holda kuchayadi"
+   ],
+   "x": "«Irritantli astma qo'zg'atuvchi moddaga bir yoki bir necha marta yuqori konsentratsiyada duch kelgandan keyin odatda erta paydo bo'ladi.»"
+  },
+  {
+   "q": "Ish bilan kuchayuvchi astma nima?",
+   "c": "Ish sharoiti tufayli yomonlashadigan, ammo undan kelib chiqmagan astma",
+   "w": [
+    "Ish joyidagi omil ta'sirida paydo bo'lgan yangi astma",
+    "Sensibilizator ta'sirida yashirin davrdan keyin rivojlanadigan astma",
+    "Kuchli gaz yoki bug'ni tasodifan nafas olgandan keyin boshlanadigan astma"
+   ],
+   "x": "«Ish bilan kuchayuvchi astma ish sharoiti tufayli yomonlashadigan, ammo undan kelib chiqmagan astma hisoblanadi, bemorlarning taxminan beshdan bir qismida uchraydi.»"
+  },
+  {
+   "q": "RADS qanday boshlanadi?",
+   "c": "Yuqori konsentratsiyali gaz yoki bug'ni tasodifan nafas olgandan so'ng",
+   "w": [
+    "Allergen bilan har bir aloqada nafas qisilishi xuruji sifatida",
+    "Past harorat va jismoniy yuklama ta'sirida asta-sekin kuchayib",
+    "Kuchli ta'sirdan 4-6 soat o'tgach isitma va qaltirash kuzatilgandan so'ng"
+   ],
+   "x": "«Reaktiv nafas yo'llari disfunksiyasi sindromi, ya'ni RADS, yuqori konsentratsiyali gaz yoki bug'ni tasodifan nafas olgandan so'ng og'ir tarzda boshlanadi.»"
+  },
+  {
+   "q": "RADS holatida birinchi chora nima?",
+   "c": "Ishchini zararlangan xonadan zudlik bilan olib chiqish",
+   "w": [
+    "Ishchiga kundalik daftar yuritishni tavsiya etish",
+    "Ishchini allergik testlar uchun laboratoriyaga yuborish",
+    "Havodagi allergenlar konsentratsiyasini o'lchash"
+   ],
+   "x": "«Bunday holatlarda ishchini zararlangan xonadan zudlik bilan olib chiqish birinchi chora hisoblanadi.»"
+  },
+  {
+   "q": "Organik changlar bilan ishlaganda belgilar qachon kuchli bo'ladi?",
+   "c": "Ish haftasining birinchi kunida, dam olishdan keyingi smenada",
+   "w": [
+    "Ish haftasining oxirida, dam olish kunlarida kuchli bo'ladi",
+    "Smena tugagandan keyin, uyda kechqurun kuchli bo'ladi",
+    "Smena boshlangandan bir necha soat o'tgach yengillashadi"
+   ],
+   "x": "«Organik changlar, masalan paxta changi bilan ishlaganda, belgilar ish haftasining birinchi kunida, ya'ni dam olishdan keyingi birinchi smenada, kuchli bo'ladi va smena boshlangandan bir necha soat o'tgach boshlanadi.»"
+  },
+  {
+   "q": "Yuqori sezuvchanlik pnevmonitida belgilar qachon paydo bo'ladi?",
+   "c": "Kuchli ta'sirdan 4-6 soat o'tgach",
+   "w": [
+    "Kuchli ta'sirdan darhol, smena davomida",
+    "Dam olish kunlarida yengillashib, ish boshlanganda",
+    "Allergen bilan aloqadan haftalar yoki yillar o'tgach"
+   ],
+   "x": "«Yuqori sezuvchanlik pnevmonitida ham belgilar kuchli ta'sirdan 4-6 soat o'tgach paydo bo'ladi, ya'ni isitma, qaltirash, yo'tal, ko'krak siqilishi va nafas qisilishi, ular bir necha soatdan kunlargacha davom etadi.»"
+  },
+  {
+   "q": "Sensibilizatorli shaklda yangi ishchilarda xurujlar qanday bo'ladi?",
+   "c": "Yangi ishchilarda xuruj bo'lmaydi, lekin keyinchalik yuzaga chiqadi",
+   "w": [
+    "Yangi ishchilarda xuruj darhol boshlanadi va keyinchalik yo'qoladi",
+    "Ish boshlangandan so'ng barcha ishchilarda xuruj bir necha soatda paydo bo'ladi",
+    "Yangi ishchilarda xuruj faqat dam olish kunlari kuzatiladi"
+   ],
+   "x": "«Sensibilizatorli shaklda u ish boshlangandan bir necha oy yoki yil o'tib paydo bo'ladi, shuning uchun yangi ishchilarda xuruj bo'lmaydi, lekin keyinchalik yuzaga chiqadi.»"
+  },
+  {
+   "q": "Xurujlarning ish bilan bog'liqligi qanday usul bilan tasdiqlanadi?",
+   "c": "Ketma-ket maksimal ekspirator oqim ish joyida va ishdan tashqarida taqqoslanadi",
+   "w": [
+    "Xurujlar vaqti va ish jarayoni omillar jadvali bilan taqqoslanadi",
+    "Balg'amdagi eozinofillar soni bemorning ish staji bilan taqqoslanadi",
+    "Teri va qon allergik testlari davriy ko'rik natijalari bilan taqqoslanadi"
+   ],
+   "x": "«Xurujlarning ish bilan bog'liqligini tasdiqlash uchun ketma-ket maksimal ekspirator oqim o'lchanadi: u ish joyida va ishdan tashqarida, nazorat qilinadigan muhitda, taqqoslanadi.»"
+  },
+  {
+   "q": "Xurujni qo'zg'atuvchi nospesifik omillarga qaysilar kiradi?",
+   "c": "Past harorat, jismoniy yuklama va chang",
+   "w": [
+    "Xrom birikmalari, bixromatlar va kimyoviy bug'lar",
+    "Izotsianatlar, organik changlar va allergenlar",
+    "Un, tamaki va paxta changi"
+   ],
+   "x": "«Past harorat, jismoniy yuklama va chang kabi nospesifik omillar ham xurujni qo'zg'atadi, ayniqsa ish bilan kuchayuvchi astmada.»"
+  }
+ ],
+ "030": [
+  {
+   "q": "Surunkali kasb kasalliklarida sabablarni aniqlash qancha vaqt ichida tugallanishi kerak?",
+   "c": "Xabarnoma olingandan keyin yetti kun ichida",
+   "w": [
+    "Xabarnoma olingan zahoti, 24 soat ichida",
+    "Tashxis qo'yilgandan keyin 3 kun ichida",
+    "Hisobot muddati tugagandan keyingi oyning 5-kunigacha"
+   ],
+   "x": "«Surunkali kasb kasalliklarida sabablarni aniqlash xabarnoma olingandan keyin yetti kun ichida tugallanishi kerak.»"
+  },
+  {
+   "q": "Surunkali kasb kasalligiga yakuniy tashxis qo'yilgandan keyin xabarnoma qanday yuboriladi?",
+   "c": "Tashxisdan keyin 3 kun ichida davolash muassasasi markazga yuboradi",
+   "w": [
+    "Xabarnoma olingandan keyin yetti kun ichida markaz muassasaga yuboradi",
+    "Tashxisdan keyin 24 soat ichida korxona ma'muriyati yuboradi",
+    "Sabablar aniqlangandan keyin 3 kun ichida kasaba uyushmasi yuboradi"
+   ],
+   "x": "«Surunkali kasb kasalligiga yakuniy tashxis qo'yilgandan keyin 3 kun ichida davolash muassasasi 151/u shaklidagi xabarnomani bemor ishlaydigan obyekt ustidan davlat sanitariya nazoratini olib boruvchi sanitariya-epidemiologik osoyishtalik markaziga yuboradi.»"
+  },
+  {
+   "q": "Sabablarni aniqlovchi komissiya tarkibiga kimlar kiradi?",
+   "c": "Mehnat gigiyenasi vrachi, korxona ma'muriyati, kasaba uyushmasi va mehnat muhofazasi muhandisi",
+   "w": [
+    "Davolash muassasasi boshlig'i, tergov organlari va sex terapevti",
+    "Kasb kasalliklari klinikasi rahbari, ilmiy-tekshirish instituti va tibbiyot oliygohi vakillari",
+    "Tuman bosh vrachi, davlat sanitariya nazorati va kasaba uyushmasi"
+   ],
+   "x": "«Uning tarkibiga markazning mehnat gigiyenasi vrachi, korxona ma'muriyati vakillari, kasaba uyushmasi vakillari, mehnat muhofazasi bo'yicha muhandis va korxonada tibbiy xizmat ko'rsatuvchi muassasa vakillari kiradi.»"
+  },
+  {
+   "q": "Sabablar aniqlangandan keyin qanday hujjat tuziladi?",
+   "c": "362/u shaklidagi tekshiruv qaydnomasi",
+   "w": [
+    "151/u shaklidagi davolash muassasasi xabarnomasi",
+    "363/u shaklidagi markazdagi maxsus jurnal",
+    "152/u shaklidagi hisobga olish kartasi"
+   ],
+   "x": "«Sabablar aniqlangandan keyin 362/u shaklidagi kasb kasalliklari (zaharlanishlari) tekshiruv qaydnomasi tuziladi.»"
+  },
+  {
+   "q": "Tekshiruv qaydnomasi necha nusxada va kimlarga yoziladi?",
+   "c": "To'rt nusxada: markazga, korxona ma'muriyatiga, tibbiy xizmatga va kasaba uyushmasiga",
+   "w": [
+    "Ikki nusxada: markazga va korxonadagi tibbiy xizmatga topshiriladi",
+    "Uch nusxada: markazga, kasaba uyushmasiga va tergov organlariga",
+    "To'rt nusxada: markazga, tergov organlariga, sex terapevtiga va bemorga"
+   ],
+   "x": "«U to'rt nusxada yoziladi: markazga, korxona ma'muriyatiga, korxonadagi tibbiy xizmatga va kasaba uyushmasiga.»"
+  },
+  {
+   "q": "Qaydnomaning 16-bandida nima ko'rsatiladi?",
+   "c": "Kasallikni keltirib chiqargan sabablarni yo'qotish va takrorlanishni oldini olish choralari",
+   "w": [
+    "Bemorning ish staji, kasbi, bajargan ishi va ishlatilgan moddalar",
+    "Aybdor shaxslarga nisbatan ko'riladigan ma'muriy chora va tergov materiallari",
+    "Zararli omillarning laboratoriya va asboblar bilan o'lchangan konsentratsiyalari"
+   ],
+   "x": "«Qaydnomaning 16-bandida kasallikni keltirib chiqargan sabablarni yo'qotish va takrorlanishni oldini olish choralari ko'rsatiladi.»"
+  },
+  {
+   "q": "Materiallar qaysi holatda tergov organlariga topshiriladi?",
+   "c": "Ishlovchi mehnat qobiliyatini butunlay yo'qotsa yoki nogiron bo'lib qolsa",
+   "w": [
+    "Tashxis o'zgarsa yoki aniqlashtirilsa, markazga qo'shimcha ma'lumot berilganda",
+    "Xabarnoma yetti kun ichida ro'yxatga olinmasa yoki jurnalga kiritilmasa",
+    "Zararli omil konsentratsiyalari ruxsat etilgan darajadan oshmasa"
+   ],
+   "x": "«Agar ishlovchi mehnat qobiliyatini butunlay yo'qotsa, nogiron bo'lib qolsa, bir sabab oqibatida ikki va undan ortiq kishi kasallansa yoki o'lim yuz bersa, materiallar tergov organlariga topshiriladi.»"
+  },
+  {
+   "q": "Kasb kasalliklari bo'yicha hisobot qancha muddatda topshiriladi?",
+   "c": "Yiliga ikki marta, har olti oyda",
+   "w": [
+    "Yiliga bir marta, har yili oxirida",
+    "Chorakda bir marta, har uch oyda",
+    "Har oyning 5-kunigacha, oyiga bir marta"
+   ],
+   "x": "«Hisobot yiliga ikki marta, har olti oyda, hisobot muddati tugagandan keyingi oyning 5-kunigacha 152/u shaklidagi hisobga olish kartasi orqali topshiriladi.»"
+  },
+  {
+   "q": "Kasb kasalliklarini qayd qilish, hisobga olish va tekshirish kimning majburiyati?",
+   "c": "Tuman va shahar markazlari bosh vrachlarining",
+   "w": [
+    "Kasb kasalliklari klinikasi rahbarlari va davolash muassasalari boshliqlarining",
+    "Korxona ma'muriyati va kasaba uyushmasi vakillarining",
+    "Mehnat muhofazasi bo'yicha muhandis va sex terapevtining"
+   ],
+   "x": "«Kasb kasalliklarini qayd qilish, hisobga olish va tekshirish esa tuman va shahar markazlari bosh vrachlarining majburiyati.»"
+  },
+  {
+   "q": "Surunkali zaharlanishda tashxis qayerda qo'yiladi?",
+   "c": "Belgilangan maxsus muassasalarda, xususiy tibbiyot muassasalarida emas",
+   "w": [
+    "Xususiy tibbiyot muassasalarida, belgilangan maxsus muassasalarda emas",
+    "Korxonadagi tibbiy xizmat muassasasida, sanitariya-epidemiologik markazda emas",
+    "Tuman va shahar markazlarida, kasb kasalliklari klinikasida emas"
+   ],
+   "x": "«Surunkali zaharlanishda tashxis xususiy tibbiyot muassasalarida emas, balki belgilangan maxsus muassasalarda qo'yiladi.»"
+  }
+ ]
+}
