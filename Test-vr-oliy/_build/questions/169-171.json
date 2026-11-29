@@ -1,0 +1,308 @@
+{
+ "169": [
+  {
+   "q": "Bolalarni mehnatga tayyorlash qaysi yoshdan boshlanadi?",
+   "c": "Maktabgacha yoshdan",
+   "w": [
+    "Maktab yoshidan",
+    "O'smirlik yoshidan",
+    "Kasb-hunar bilim yurtidan"
+   ],
+   "x": "«Bolalarni mehnatga tayyorlash maktabgacha yoshdan boshlanadi»"
+  },
+  {
+   "q": "Mehnat kun tartibida nima profilaktikasi usullaridan biri hisoblanadi?",
+   "c": "Gipokineziya profilaktikasi",
+   "w": [
+    "Gipertenziya profilaktikasi",
+    "Skolioz profilaktikasi",
+    "Yassioyoqlik profilaktikasi"
+   ],
+   "x": "«Mehnat bilan shug'ullanish kun tartibida harakat komponentini oshirib, o'quvchilarda gipokineziya profilaktikasi usullaridan biri hisoblanadi»"
+  },
+  {
+   "q": "Afferent sintezning to'rt komponentidan nechtasi 5-sinf o'quvchisida odatda yo'q?",
+   "c": "To'rt komponentdan ikkitasi",
+   "w": [
+    "To'rt komponentdan to'rttasi",
+    "To'rt komponentdan ikkitasi bor",
+    "To'rt komponentdan komponent yo'q"
+   ],
+   "x": "«afferent sintezning to'rt komponentidan ikkitasi odatda yo'q»"
+  },
+  {
+   "q": "Ortiqcha vertikal yuklama (og'irlik ko'tarish) nimaga olib keladi?",
+   "c": "O'sishning sekinlashuviga",
+   "w": [
+    "O'sishning yaxshilanishiga",
+    "Mushak kuchining oshishiga",
+    "Gipokineziyaning kamayishiga"
+   ],
+   "x": "«Ortiqcha vertikal yuklama, masalan, og'irlik ko'tarish, o'sishning sekinlashuviga olib keladi»"
+  },
+  {
+   "q": "13–14 va 15–16 yoshdagi qizlarning funksional imkoniyatlari o'g'il bolalarnikining necha foizini tashkil etadi?",
+   "c": "Qizlar imkoniyati 86 foizini",
+   "w": [
+    "Qizlar imkoniyati 77 foizini",
+    "Qizlar imkoniyati 60 foizini",
+    "Qizlar imkoniyati 95 foizini"
+   ],
+   "x": "«qizlarning funksional imkoniyatlari o'g'il bolalarning 86 foizini»"
+  },
+  {
+   "q": "17–18 yoshdagi qizlarning funksional imkoniyatlari o'g'il bolalarnikining necha foizi?",
+   "c": "Qizlar imkoniyati 77 foizi",
+   "w": [
+    "Qizlar imkoniyati 86 foizi",
+    "Qizlar imkoniyati 60 foizi",
+    "Qizlar imkoniyati 90 foizi"
+   ],
+   "x": "«13–14 va 15–16 yoshdagi qizlarning funksional imkoniyatlari o'g'il bolalarning 86 foizini, 17–18 yoshda 77 foizini tashkil etadi»"
+  },
+  {
+   "q": "Mushak kuchining farqi 12 yoshda qancha kg ga yetadi?",
+   "c": "Mushak kuchi farqi 12 yoshda 2,5–3 kg",
+   "w": [
+    "Mushak kuchi farqi 12 yoshda 10 kg",
+    "Mushak kuchi farqi 12 yoshda 0,5 kg",
+    "Mushak kuchi farqi 12 yoshda 20 kg"
+   ],
+   "x": "«mushak kuchining farqi 12 yoshda 2,5–3 kg ga yetadi»"
+  },
+  {
+   "q": "Duradgorlik ustaxonasida optimal harorat qancha?",
+   "c": "Duradgorlik ustaxonasida 14–16 °C",
+   "w": [
+    "Duradgorlik ustaxonasida 16–17 °C",
+    "Duradgorlik ustaxonasida 18 °C",
+    "Duradgorlik ustaxonasida 22 °C"
+   ],
+   "x": "«duradgorlik ustaxonasida optimal harorat 14–16 °C»"
+  },
+  {
+   "q": "Chilangarlik ustaxonasida optimal harorat qancha?",
+   "c": "Chilangarlik ustaxonasida 16–17 °C",
+   "w": [
+    "Chilangarlik ustaxonasida 14–16 °C",
+    "Chilangarlik ustaxonasida 18 °C",
+    "Chilangarlik ustaxonasida 22 °C"
+   ],
+   "x": "«chilangarlik ustaxonasida 16–17 °C»"
+  },
+  {
+   "q": "Qaysi kasb-hunar profilida eng yuqori taxikardiya va gipertenziv reaksiyalar kuzatiladi?",
+   "c": "To'quvchi qizlarda",
+   "w": [
+    "Metallurglarda",
+    "Radioelektronika profilida",
+    "Kimyoviy profilda"
+   ],
+   "x": "«to'quvchi qizlarda eng yuqori taxikardiya va gipertenziv reaksiyalar»"
+  }
+ ],
+ "170": [
+  {
+   "q": "Mehnat ta'limini tashkil etishning asosiy fiziologik-gigiyenik tamoyili nima?",
+   "c": "Jismoniy yuklamani asta-sekin oshirish",
+   "w": [
+    "Mehnat operatsiyalarini bir xil saqlash",
+    "Statik ishlarni ustun qo'yish",
+    "Jismoniy yuklamani birdan oshirish"
+   ],
+   "x": "«jismoniy yuklamani asta-sekin oshirish va mehnat operatsiyalarini murakkablashtirish»"
+  },
+  {
+   "q": "Materiallar maktab sharoitida qanday tartibda joylashtiriladi (birinchisi qaysi)?",
+   "c": "Qog'oz",
+   "w": [
+    "Metall",
+    "Yog'och",
+    "Fanera"
+   ],
+   "x": "«qog'oz — gazlama — karton — loy — plastilin — sim — fanera — yog'och — metall»"
+  },
+  {
+   "q": "Qaysi ish chilangarlik ishlariga nisbatan afzal?",
+   "c": "Yog'ochga qo'lda ishlov berish (duradgorlik)",
+   "w": [
+    "Metallga qo'lda ishlov berish",
+    "Statik ishlar",
+    "Bir xil operatsiyalarni takrorlash"
+   ],
+   "x": "«yog'ochga qo'lda ishlov berish (duradgorlik) chilangarlik ishlariga nisbatan afzal»"
+  },
+  {
+   "q": "5–6-sinf o'quvchilari ish me'yori kattalar soatlik me'yorining necha foizini tashkil etadi?",
+   "c": "40 foizini",
+   "w": [
+    "60 foizini",
+    "75 foizini",
+    "90 foizini"
+   ],
+   "x": "«5–6-sinf o'quvchilari uchun kattalar soatlik me'yorining 40 foizini»"
+  },
+  {
+   "q": "9–11-sinflar uchun ish me'yori kattalar me'yorining necha foizi?",
+   "c": "75 foizi",
+   "w": [
+    "40 foizi",
+    "60 foizi",
+    "90 foizi"
+   ],
+   "x": "«9–11-sinflar uchun 75 foizini»"
+  },
+  {
+   "q": "Ishlab chiqarishda 15–16 yoshli o'smirlar kuniga necha soat ishlashi kerak?",
+   "c": "4 soat",
+   "w": [
+    "6 soat",
+    "8 soat",
+    "2 soat"
+   ],
+   "x": "«15–16 yoshli o'smirlar kuniga 4 soat, 16–18 yoshli o'smirlar 6 soat»"
+  },
+  {
+   "q": "Mehnat ta'limiga 8–9-sinflarda haftasiga necha soat ajratiladi?",
+   "c": "3 soat",
+   "w": [
+    "2 soat",
+    "4 soat",
+    "1 soat"
+   ],
+   "x": "«8–9-sinflarda 3 soat»"
+  },
+  {
+   "q": "Mehnat darsi qaysi darslarda o'tkazilganda samaradorligi yuqori bo'ladi?",
+   "c": "3–4-darsda (1-smena)",
+   "w": [
+    "1-darsda (1-smena)",
+    "5-darsda (1-smena)",
+    "4–5-darsda (2-smena)"
+   ],
+   "x": "«3–4-darsda (1-smena) yoki 1–2-darsda (2-smena)»"
+  },
+  {
+   "q": "Dars davomida nechta operatsiya almashinuvi optimal hisoblanadi?",
+   "c": "3–5 operatsiya",
+   "w": [
+    "1–2 operatsiya",
+    "6–10 operatsiya",
+    "10 operatsiya"
+   ],
+   "x": "«Dars davomida 3–5 operatsiya almashinuvi optimal hisoblanadi»"
+  },
+  {
+   "q": "12–13 yoshli o'quvchilar uchun qishloq xo'jaligi ishlarining joiz davomiyligi qancha?",
+   "c": "2 soat",
+   "w": [
+    "3 soat",
+    "1 soat",
+    "4 soat"
+   ],
+   "x": "«12–13 yoshli o'quvchilar uchun 2 soat»"
+  }
+ ],
+ "171": [
+  {
+   "q": "14–15 yoshli o'g'il bolalar uchun smena davomida doimiy yuk ko'tarish me'yori qancha?",
+   "c": "14–15 yoshda 3 kg",
+   "w": [
+    "14–15 yoshda 4 kg",
+    "14–15 yoshda 6 kg",
+    "14–15 yoshda 12 kg"
+   ],
+   "x": "«14–15 yoshda 3 kg, 16–17 yoshda 4 kg»"
+  },
+  {
+   "q": "16–17 yoshli o'g'il bolalar uchun smena davomida doimiy yuk ko'tarish me'yori qancha?",
+   "c": "16–17 yoshda 4 kg",
+   "w": [
+    "16–17 yoshda 3 kg",
+    "16–17 yoshda 7 kg",
+    "16–17 yoshda 11 kg"
+   ],
+   "x": "«ko'tarish va ko'chirish 14–15 yoshda 3 kg, 16–17 yoshda 4 kg»"
+  },
+  {
+   "q": "O'smirlar uchun ochiq havoda −15 °C da havo harakati tezligi qancha?",
+   "c": "Havo tezligi 1 m/s",
+   "w": [
+    "Havo tezligi 3 m/s",
+    "Havo tezligi 5 m/s",
+    "Havo tezligi 8 m/s"
+   ],
+   "x": "«−15 °C da havo harakati tezligi 1 m/s»"
+  },
+  {
+   "q": "O'smirlar uchun 1000–2000 Gts chastotada zararsiz shovqin darajasi qancha?",
+   "c": "1000–2000 Gts da 60–65 dB",
+   "w": [
+    "1000–2000 Gts da 80 dB",
+    "1000–2000 Gts da 95 dB",
+    "1000–2000 Gts da 12–15 dB"
+   ],
+   "x": "«zararsiz shovqin darajasi 1000–2000 Gts chastotada 60–65 dB deb belgilanadi»"
+  },
+  {
+   "q": "Qanday shovqinda o'smirlar ishlamasligi kerak?",
+   "c": "95 dB va undan yuqori shovqinda",
+   "w": [
+    "60 dB va undan yuqori shovqinda",
+    "80 dB shovqinda",
+    "70 dB shovqinda"
+   ],
+   "x": "«95 dB va undan yuqori shovqinda o'smirlar ishlamasligi kerak»"
+  },
+  {
+   "q": "Kasb-hunar ta'limida haftalik yuklama necha o'quv soatini tashkil etishi kerak?",
+   "c": "36 o'quv soatini",
+   "w": [
+    "24 o'quv soatini",
+    "18 o'quv soatini",
+    "48 o'quv soatini"
+   ],
+   "x": "«Haftalik yuklama 36 o'quv soatini tashkil etishi kerak»"
+  },
+  {
+   "q": "Bitiruvdan oldingi ishlab chiqarish amaliyoti qancha davom etadi?",
+   "c": "14–16 hafta",
+   "w": [
+    "3 hafta",
+    "6 hafta",
+    "1–2 hafta"
+   ],
+   "x": "«bitiruvdan oldingi ishlab chiqarish amaliyoti 14–16 hafta davom etadi»"
+  },
+  {
+   "q": "Ishlab chiqarish amaliyoti davrida o'quvchilarni qaysi smenadagi ishlarga jalb etish mumkin emas?",
+   "c": "Tungi smenadagi ishlarga",
+   "w": [
+    "Kunduzgi o'quv ustaxonalaridagi ishlarga",
+    "Yozgi amaliyot davridagi ishlarga",
+    "Ishlab chiqarish ta'limi darslariga"
+   ],
+   "x": "«o'quvchilarni tungi smenadagi ishlarga jalb etish mumkin emas»"
+  },
+  {
+   "q": "Og'irlik ko'tarish muddati o'smirning ish vaqtining qancha qismidan oshmasligi kerak?",
+   "c": "1/3 qismidan",
+   "w": [
+    "1/2 qismidan",
+    "1/4 qismidan",
+    "2/3 qismidan"
+   ],
+   "x": "«og'irlik ko'tarish muddati o'smirning ish vaqtining 1/3 qismidan oshmasligi kerak»"
+  },
+  {
+   "q": "Kasbiy yaroqlilik nima?",
+   "c": "Funksional imkoniyatlarning kasb talablariga mosligi",
+   "w": [
+    "Kasb tanlashning o'smir xohishiga bog'liqligi",
+    "Mehnat shifokorining kasbiy konsultatsiyasi",
+    "Tayanch korxonadagi amaliyot davomiyligi"
+   ],
+   "x": "«Kasbiy yaroqlilik — organizm funksional imkoniyatlarining kasb talablariga eng to'liq mos kelishi»"
+  }
+ ]
+}
