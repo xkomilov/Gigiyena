@@ -1,0 +1,206 @@
+{
+ "044": [
+  {
+   "q": "Shifoxona qurilish tizimi qaysi uchta asosiy gigiyenik vazifani hal qiladi?",
+   "c": "Yuqumli kasalliklar tarqalishining oldini olish, tinch davolash-himoya rejimi va xodimlar uchun qulay sharoit",
+   "w": [
+    "Shifoxonani arzon qurish, bemorlarni ochiq havoda saqlash va xo'jalik xizmatlarini markazlashtirish",
+    "Palatalarni yer usti qavatlarida joylashtirish, koridor kengligini 2,0 m qilish va liftlar o'rnatish",
+    "Bog'-park, xo'jalik hududi va muhandislik inshootlarini funksional zonalarga ajratish tartibi"
+   ],
+   "x": "«Qurilish tizimi uchta asosiy gigiyenik vazifani hal qiladi: kasalliklar, ayniqsa yuqumli kasalliklar tarqalishining oldini olish, bemor uchun tinch va qulay davolash-himoya rejimini ta'minlash hamda tibbiyot xodimlariga va yordamchi xizmatlarga ishlash uchun qulay sharoit yaratish»"
+  },
+  {
+   "q": "Barak tizimini jahonda birinchi marta kim qo'llagan?",
+   "c": "N. I. Pirogov 1854–1856-yillarda Sevastopolda",
+   "w": [
+    "Tibbiyot xodimlari Shveytsariyadagi sil sanatoriyalarida XIX asr oxirida",
+    "Monastirlar qoshidagi 100–200 bemorlik kazarmalar XVII–XVIII asrlarda",
+    "Pavilon tizimi bog' ichida XIX asr oxiri va XX asr boshida"
+   ],
+   "x": "«Barak tizimini jahonda birinchi marta N. I. Pirogov 1854–1856-yillarda Sevastopolda harbiy harakatlar davrida qo'llagan»"
+  },
+  {
+   "q": "Kazarma tipidagi qadimgi shifoxonalar qaysi asrlarda va qanday ko'rinishda qurilgan?",
+   "c": "XVII–XVIII asrlarda monastirlar qoshida 100–200 bemorga mo'ljallangan katta xonalar shaklida",
+   "w": [
+    "XVIII–XIX asrlarda umumiy koridorga ochiladigan, bitta palatada 30 nafargacha bemorli palatalar shaklida",
+    "XIX asr oxirida bog' ichida yengil pavilonlar, sil sanatoriyalari shaklida",
+    "1854–1856-yillarda Sevastopolda yengil yog'och baraklar shaklida"
+   ],
+   "x": "«Shifoxonalarning eng qadimgi turi kazarma tipi bo'lib, XVII–XVIII asrlarda monastirlar qoshida 100–200 bemorga mo'ljallangan katta xonalar shaklida qurilgan»"
+  },
+  {
+   "q": "Markazlashmagan tizimning afzalligi nima?",
+   "c": "Bo'limlar bir-biridan ajratilgan, kasalxona ichi infeksiyalari profilaktikasi eng yaxshi ta'minlanadi",
+   "w": [
+    "Ixcham, arzon va qulay aloqa, bo'limlar izolyatsiyasi va ochiq havodagi maydon cheklangan",
+    "Shifoxona egallaydigan maydon juda katta, qurilish va kommunikatsiyalarni olib borish qimmat",
+    "Operatsiya, rentgen va laboratoriyalar alohida kam qavatli binolarda qayta jihozlanadi"
+   ],
+   "x": "«bo'limlar bir-biridan ajratilgan, kasalxona ichi infeksiyalari profilaktikasi va davolash-himoya rejimi eng yaxshi ta'minlanadi»"
+  },
+  {
+   "q": "Markazlashmagan tizimning kamchiligi nima?",
+   "c": "Shifoxona egallaydigan maydon juda katta, qurilish va kommunikatsiyalarni ko'p binoga olib borish qimmat",
+   "w": [
+    "Bo'limlar izolyatsiyasi va ochiq havodagi maydon cheklangan, davolash bo'limlari bitta binoda",
+    "Kasalxona ichi infeksiyalari keng tarqalib, bitta palatada 30 nafargacha bemor bo'ladi",
+    "Hududdan tashqari o'tmasdan, ixcham va arzon bo'lsa-da, bemorlarni yaxshi ajratmaydi"
+   ],
+   "x": "«Kamchiligi: shifoxona egallaydigan maydon juda katta, qurilish va kommunikatsiyalarni ko'p binoga olib borish qimmat»"
+  },
+  {
+   "q": "Markazlashgan tizimda qaysi bo'limlar bitta ko'p qavatli binoda joylashtiriladi?",
+   "c": "Davolash bo'limlari, poliklinika va ma'muriy xonalar",
+   "w": [
+    "Faqat jarrohlik va terapiya bo'limlari hamda laboratoriya",
+    "Yuqumli kasalliklar, bolalar va radiologiya bo'limlari",
+    "Patologoanatomik va xo'jalik bo'limlari hamda poliklinika"
+   ],
+   "x": "«Markazlashgan tizimda davolash bo'limlari, poliklinika va ma'muriy xonalar (patologoanatomik va xo'jalik bo'limlaridan tashqari) bitta ko'p qavatli binoda joylashtiriladi»"
+  },
+  {
+   "q": "Markazlashgan-blokli tizimda ikkinchi guruh xonalariga qaysilar kiradi?",
+   "c": "Operatsiya xonalari, funksional diagnostika, rentgen, laboratoriyalar va fizioterapiya bo'limlari",
+   "w": [
+    "Har qanday yo'nalishdagi ko'p qavatli palata korpuslari, uzoq muddat barqaror ishlatiladigan xonalar",
+    "Yuqumli kasalliklar, bolalar, radiologiya bo'limlari va poliklinika alohida binolarda",
+    "Davolash bo'limlari, poliklinika va ma'muriy xonalar bitta ko'p qavatli binoda"
+   ],
+   "x": "«Ikkinchi guruh: operatsiya xonalari, funksional diagnostika, rentgen va nur terapiyasi, klinik-diagnostika laboratoriyalari, fizioterapiya bo'limlari»"
+  },
+  {
+   "q": "Ruhiy kasalliklar, yuqumli va sil kasalliklari shifoxonalari turar joydan kamida qancha uzoqlikda joylashtiriladi?",
+   "c": "Kamida 100 m uzoqlikda",
+   "w": [
+    "Kamida 500 m uzoqlikda",
+    "Kamida 30 m uzoqlikda",
+    "Kamida 50 m uzoqlikda"
+   ],
+   "x": "«Ruhiy kasalliklar, yuqumli va sil kasalliklari shifoxonalari turar joydan kamida 100 m, 1000 va undan ortiq o'rinli bo'lsa kamida 500 m uzoqlikda joylashtiriladi»"
+  },
+  {
+   "q": "Shifoxona uchastkasi umumiy maydonining necha foizi qurilgan bo'lishi kerak?",
+   "c": "50 foizi qurilgan, 50 foizi ko'kalamzorlashtirilgan",
+   "w": [
+    "70 foizi qurilgan, 30 foizi ko'kalamzorlashtirilgan",
+    "25 foizi qurilgan, 75 foizi ko'kalamzorlashtirilgan",
+    "100 foizi qurilgan, ko'kalamzor maydon bir o'ringa 25 m²"
+   ],
+   "x": "«Uchastka umumiy maydonining 50 foizi qurilgan, qolgan 50 foizi ko'kalamzorlashtirilgan bo'lishi kerak»"
+  },
+  {
+   "q": "7 yoshgacha bolalar palatalari qaysi qavatdan balandda joylashmaydi?",
+   "c": "Ikkinchi qavatdan",
+   "w": [
+    "Beshinchi qavatdan",
+    "Yerto'la qavatidan",
+    "Yarim yerto'la qavatidan"
+   ],
+   "x": "«Bolalar bo'limlari beshinchi qavatdan, 7 yoshgacha bolalar palatalari ikkinchi qavatdan balandda joylashmaydi»"
+  }
+ ],
+ "045": [
+  {
+   "q": "Qabul bo'limi tarkibiga qaysi xonalar kiradi?",
+   "c": "Vestibyul, ro'yxatxona, buyumlarni saqlash xonasi, ko'rik xonasi, sanitariya o'tkazgichi va muolaja xonasi",
+   "w": [
+    "Palata bo'limi, operatsiya bloki, bokslar, yarim bokslar va yuqumli kasalliklar palatalari",
+    "Funksional diagnostika, fizioterapiya, reabilitatsiya va davolash jismoniy tarbiyasi bo'limlari",
+    "Ovqat bloki, dezinfeksiya kamerali kirxona, markaziy sterilizatsiya bo'limi, ustaxonalar va garaj"
+   ],
+   "x": "«Uning tarkibida vestibyul, ro'yxatxona, buyumlarni saqlash xonasi, ko'rik xonasi, sanitariya o'tkazgichi va muolaja xonasi bo'ladi»"
+  },
+  {
+   "q": "Davolash bo'limlarida koridor kengligi qancha bo'lishi lozim?",
+   "c": "2,0 m bo'lishi lozim",
+   "w": [
+    "2,4–2,8 m bo'lishi lozim",
+    "1,5 m bo'lishi lozim",
+    "3,0 m bo'lishi lozim"
+   ],
+   "x": "«Davolash bo'limlarida koridor kengligi 2,0 m, shoshilinch yordam bo'limlari, operatsiya bloklari va reanimatsiyada 2,4–2,8 m bo'lishi lozim»"
+  },
+  {
+   "q": "Qabul bo'limida vaqtincha yotqizish uchun palatalar soni bir kunda qabul qilinadigan bemorlar sonining qancha foizini tashkil etishi kerak?",
+   "c": "10 foizini",
+   "w": [
+    "5 foizini",
+    "3 foizini",
+    "50 foizini"
+   ],
+   "x": "«ularning soni bir kunda qabul qilinadigan bemorlar sonining 10 foizini tashkil etishi kerak»"
+  },
+  {
+   "q": "Yangi va qayta qurilayotgan shifoxonalarda 1 va 2 o'rinli palatalar qancha foizni tashkil etishi lozim?",
+   "c": "70 foizni",
+   "w": [
+    "50 foizni",
+    "30 foizni",
+    "100 foizni"
+   ],
+   "x": "«1 va 2 o'rinli palatalar 70 foizni tashkil etishi, qolganlari 3 o'rinli bo'lishi lozim»"
+  },
+  {
+   "q": "Intensiv terapiya palatasida bir o'rin uchun qancha maydon ajratiladi?",
+   "c": "Intensiv terapiya palatasida 14 m²",
+   "w": [
+    "Intensiv terapiya palatasida 7 m²",
+    "Intensiv terapiya palatasida 9 m²",
+    "Intensiv terapiya palatasida 22 m²"
+   ],
+   "x": "«intensiv terapiya palatasida 14 m²»"
+  },
+  {
+   "q": "Operatsiya bloki qaysi to'rt zonadan iborat?",
+   "c": "Steril, qat'iy, cheklangan va umumshifoxona rejimi zonalaridan",
+   "w": [
+    "Toza, yiringli, qat'iy va cheklangan zonalar: operatsiya oldi va narkoz xonasi",
+    "Qabul, ko'rik, sanitariya va muolaja xonalari zonalaridan",
+    "Vestibyul, ro'yxatxona, bokslar va yarim bokslar zonalaridan"
+   ],
+   "x": "«Operatsiya bloki to'rt zonadan iborat: steril rejim (operatsiya xonasi), qat'iy rejim (operatsiya oldi, narkoz xonasi), cheklangan rejim (asboblar, ekspress laboratoriya, bemorni uyg'otish xonasi) va umumshifoxona rejimi zonalari»"
+  },
+  {
+   "q": "Umumiy yo'nalishdagi jarrohlik zali kamida qancha maydonga ega bo'lishi lozim?",
+   "c": "Kamida 36 m² maydonga",
+   "w": [
+    "Kamida 42 m² maydonga",
+    "Kamida 48 m² maydonga",
+    "Kamida 12 m² maydonga"
+   ],
+   "x": "«Umumiy yo'nalishdagi jarrohlik zali kamida 36 m²»"
+  },
+  {
+   "q": "Rentgen va nur terapiyasi xonalari qaysi palatalarga gorizontal va vertikal bo'yicha tutash qo'yilmaydi?",
+   "c": "Bolalar va homilador ayollar palatalariga",
+   "w": [
+    "Yuqumli kasalliklar va sil palatalariga",
+    "Operatsiya bloki va reanimatsiya palatalariga",
+    "Intensiv terapiya va yuqori qulaylikdagi palatalarga"
+   ],
+   "x": "«Rentgen va nur terapiyasi xonalari bolalar va homilador ayollar palatalariga gorizontal va vertikal bo'yicha tutash qo'yilmaydi»"
+  },
+  {
+   "q": "Shimoliy kenglik 45° va undan janubda operatsiya xonasi, reanimatsiya va tug'ruq zallari derazalari qaysi tomonga qaratiladi?",
+   "c": "Shimol, shimoli-sharq yoki shimoli-g'arb",
+   "w": [
+    "Janub, janubiy-sharq yoki janubiy-g'arb tomon",
+    "G'arb va janubiy-g'arb tomon, quyoshga qarab",
+    "Janub yoki shimol tomon, har qanday yo'nalishda"
+   ],
+   "x": "«Shimoliy kenglik 45° va undan janubda operatsiya xonasi, reanimatsiya, tug'ruq va seksion zallar derazalari shimol, shimoli-sharq yoki shimoli-g'arbga qaratiladi»"
+  },
+  {
+   "q": "Intensiv terapiya palatalari qaysi tomonlarga joylashtirilmaydi?",
+   "c": "G'arb va janubiy-g'arbga",
+   "w": [
+    "Shimol va shimoli-sharqqa",
+    "Janub va janubiy-sharqqa",
+    "Shimoli-g'arbga"
+   ],
+   "x": "«intensiv terapiya palatalari esa g'arb va janubiy-g'arbga joylashtirilmaydi»"
+  }
+ ]
+}

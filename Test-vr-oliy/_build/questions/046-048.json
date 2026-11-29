@@ -1,0 +1,308 @@
+{
+ "046": [
+  {
+   "q": "Palatalar shifoxonalarda qaysi qavatlarda joylashtiriladi?",
+   "c": "Faqat yer usti qavatlarida",
+   "w": [
+    "Yerto'la qavatlarda",
+    "Yarim yerto'la qavatlarda",
+    "Yerto'la va yarim yerto'la qavatlarda"
+   ],
+   "x": "«Palatalar shifoxonalar, poliklinikalar va dispanserlarda faqat yer usti qavatlarida joylashtiriladi»"
+  },
+  {
+   "q": "Kattalar ruhiy kasalliklar bo'limlari qaysi qavatdan balandda bo'lmaydi?",
+   "c": "Uchinchi qavatdan",
+   "w": [
+    "Ikkinchi qavatdan",
+    "Beshinchi qavatdan",
+    "Yerto'la qavatidan"
+   ],
+   "x": "«Kattalar ruhiy kasalliklar bo'limlari uchinchi qavatdan balandda bo'lmaydi»"
+  },
+  {
+   "q": "Yangi va qayta qurilayotgan shifoxonalarda bir va ikki o'rinli palatalar o'rinlarning qancha foizini tashkil etishi kerak?",
+   "c": "70 foizini",
+   "w": [
+    "50 foizini",
+    "40 foizini",
+    "20 foizini"
+   ],
+   "x": "«bir va ikki o'rinli palatalar o'rinlarning 70 foizini tashkil etishi, qolganlari uch o'rinli bo'lishi kerak»"
+  },
+  {
+   "q": "Yuqumli kasalliklar bo'limlarida o'rinlar qanday taqsimlanadi?",
+   "c": "Bokslarda 20 foiz, yarim bokslarda 40 foiz va palatalarda 40 foiz",
+   "w": [
+    "Bokslarda 40 foiz, yarim bokslarda 20 foiz va palatalarda 40 foiz",
+    "Bokslarda 70 foiz, yarim bokslarda 20 foiz va palatalarda 10 foiz",
+    "Bokslarda 10 foiz, yarim bokslarda 40 foiz va palatalarda 50 foiz"
+   ],
+   "x": "«Yuqumli kasalliklar bo'limlarida o'rinlar bokslarda (20 foiz), yarim bokslarda (40 foiz) va palatalarda (40 foiz) joylashtiriladi»"
+  },
+  {
+   "q": "Intensiv terapiya va operatsiyadan keyingi palatalarda bir o'rin uchun qancha maydon ajratiladi?",
+   "c": "Intensiv terapiya palatalarida 14 m²",
+   "w": [
+    "Intensiv terapiya palatalarida 12 m²",
+    "Intensiv terapiya palatalarida 9 m²",
+    "Intensiv terapiya palatalarida 22 m²"
+   ],
+   "x": "«Intensiv terapiya va operatsiyadan keyingi palatalar 14 m² (qo'shimcha o'ringa 12 m²)»"
+  },
+  {
+   "q": "Bir o'rinli boks uchun qancha maydon ajratiladi?",
+   "c": "Bir o'rinli boks 22 m²",
+   "w": [
+    "Bir o'rinli palata 9 m²",
+    "Bir o'rinli boks 12 m²",
+    "Bir o'rinli boks 14 m²"
+   ],
+   "x": "«bir o'rinli palata 9 m², bir o'rinli boks 22 m²»"
+  },
+  {
+   "q": "Yangi tug'ilgan chaqaloqlar izolyatorida bitta karavotga qancha maydon ajratiladi?",
+   "c": "Bitta karavotga 5 m²",
+   "w": [
+    "Bitta karavotga 6 m²",
+    "Bitta karavotga 9 m²",
+    "Bitta karavotga 12 m²"
+   ],
+   "x": "«Yangi tug'ilgan chaqaloqlar izolyatorida bitta karavotga 5 m², kyuvezga 6 m²»"
+  },
+  {
+   "q": "Palatalarda, shifokor xonalarida, hojatxonalarda va muolaja xonalarida qanday qo'l yuvgichlar o'rnatiladi?",
+   "c": "Issiq va sovuq suv bilan ta'minlangan qo'l yuvgichlar",
+   "w": [
+    "Qo'l quritish elektr moslamalari yoki bir martalik salfetkalar bilan jihozlangan yuvgichlar",
+    "Kabinalar, ko'zgu va ayollar gigiyenasi kabinasi bilan jihozlangan qo'l yuvgichlar",
+    "Dush va hojatxonali sanuzelga ulangan qo'l yuvgichlar"
+   ],
+   "x": "«Palatalarda, shifokor xonalarida, hojatxonalarda va muolaja xonalarida issiq va sovuq suv bilan ta'minlangan qo'l yuvgichlar o'rnatiladi»"
+  },
+  {
+   "q": "Palatalarni sun'iy yoritish uchun yoritgichlar pol sathidan qanday balandlikda o'rnatiladi?",
+   "c": "Pol sathidan 1,7 m balandlikda devorga",
+   "w": [
+    "Pol sathidan 30 sm balandlikda devorga",
+    "Pol sathidan 1,0 m balandlikda devorga",
+    "Pol sathidan 2,0 m balandlikda devorga"
+   ],
+   "x": "«har bir karavot oldida pol sathidan 1,7 m balandlikda devorga o'rnatiladigan umumiy va mahalliy yoritgichlar o'rnatiladi»"
+  },
+  {
+   "q": "Havo muhiti ustidan nazorat yuqumli va sil bo'limlarida qanday davriylikda o'tkaziladi?",
+   "c": "6 oyda bir marta",
+   "w": [
+    "3 oyda bir marta",
+    "12 oyda bir marta",
+    "2 oyda bir marta"
+   ],
+   "x": "«nazorat yuqumli va sil bo'limlarida 6 oyda bir marta, boshqa xonalarda 12 oyda bir marta o'tkaziladi»"
+  }
+ ],
+ "047": [
+  {
+   "q": "Tug'ruq komplekslarida o'rinlar qanday taqsimlanadi?",
+   "c": "60 foizi akusherlik, 30 foizi homiladorlar patologiyasi, 10 foizi ginekologiya bo'limiga",
+   "w": [
+    "30 foizi akusherlik, 60 foizi homiladorlar patologiyasi, 10 foizi ginekologiya bo'limiga",
+    "10 foizi akusherlik, 30 foizi homiladorlar patologiyasi, 60 foizi ginekologiya bo'limiga",
+    "16 foizi tug'ruq zali, 60 foizi akusherlik, 24 foizi chaqaloqlar bo'limiga"
+   ],
+   "x": "«Tug'ruq komplekslarida o'rinlarning 60 foizi akusherlik, 30 foizi homiladorlar patologiyasi, 10 foizi ginekologiya bo'limiga to'g'ri keladi»"
+  },
+  {
+   "q": "Akusherlik bo'limlaridagi tug'ruq zali o'rinlari qancha foizni tashkil etishi kerak?",
+   "c": "16 foizni",
+   "w": [
+    "60 foizni",
+    "30 foizni",
+    "10 foizni"
+   ],
+   "x": "«Akusherlik bo'limlaridagi tug'ruq zali o'rinlari 16 foizni tashkil etishi kerak»"
+  },
+  {
+   "q": "Perinatal markaz tug'ruqxonadan nimasi bilan farq qiladi?",
+   "c": "O'z tarkibida maslahat poliklinikasi, ginekologiya bo'limi, chaqaloqlar patologiyasi hamda reanimatsiya bo'limi borligi",
+   "w": [
+    "Tug'ruq zali, tug'ruqdan keyingi palatalar va chaqaloqlar bo'limi o'zaro qulay bog'langanligi",
+    "Barcha o'rinlarning 60 foizi akusherlik, 30 foizi patologiya bo'limiga to'g'ri kelishi",
+    "Qabul bo'limida filtr va sanitariya-tozalov xonasi (8 m²) tashkil etilishi"
+   ],
+   "x": "«Perinatal markaz tug'ruqxonadan o'z tarkibida maslahat poliklinikasi, ginekologiya bo'limi, chaqaloqlar va chala tug'ilgan chaqaloqlar patologiyasi hamda reanimatsiya va intensiv terapiya bo'limi borligi bilan farq qiladi»"
+  },
+  {
+   "q": "Qabul bo'limida tug'adigan ayollarni qabul qilish uchun nima tashkil etiladi?",
+   "c": "Issiq va sovuq suv bilan ta'minlangan sanitariya-tozalov xonasi (8 m²) bo'lgan filtr",
+   "w": [
+    "Tug'ruq zali 24 m² hamda xodimlar uchun yuvinish xonasi 6 m² tashkil etiladi",
+    "Chaqaloqlar patologiyasi bo'limi alohida izolyatsiya qilingan mustaqil blokda",
+    "Bakterisid lampalar bilan zararsizlantiriladigan aseptik xona"
+   ],
+   "x": "«Tug'ruq komplekslarining qabul bo'limlarida tug'adigan ayollar va homilador ayollarni qabul qilish uchun issiq va sovuq suv bilan ta'minlangan sanitariya-tozalov xonasi (8 m²) bo'lgan filtr tashkil etiladi»"
+  },
+  {
+   "q": "Tug'ruq zali kamida qancha maydonga ega bo'lishi kerak?",
+   "c": "Kamida 24 m² maydonga",
+   "w": [
+    "Kamida 12 m² maydonga",
+    "Kamida 6 m² maydonga",
+    "Kamida 10 m² maydonga"
+   ],
+   "x": "«Tug'ruq zali kamida 24 m²»"
+  },
+  {
+   "q": "Tug'ruq zallarining devorlari nima bilan qoplanadi?",
+   "c": "To'liq balandlikda kafel yoki boshqa namga chidamli materialdan",
+   "w": [
+    "Osma shiftlar va mexanik ta'sirga chidamli, uchqun chiqaradigan material orqali",
+    "Antistatik pollar va suv o'tkazmaydigan material hamda quvurlar orqali",
+    "Faqat bakterisid lampalar nuri ta'sirida zararsizlantiriladigan material orqali"
+   ],
+   "x": "«Tug'ruq zallarining devorlari to'liq balandlikda kafel yoki boshqa namga chidamli material bilan qoplanadi»"
+  },
+  {
+   "q": "Operatsiya, tug'ruq zallari va bog'lov xonalarida nimalar qo'llanilmaydi?",
+   "c": "Osma shiftlar, ularda suv va oqova suv quvurlari o'tmasligi kerak",
+   "w": [
+    "Namga chidamli kafel va antistatik pollar bilan qoplash",
+    "Bakteriologik filtrlarda tozalangan kondisionerlash havosi",
+    "Alohida ventilyatsiya tizimlari va tirsak kranli qo'l yuvgichlar"
+   ],
+   "x": "«Operatsiya, tug'ruq zallari, bog'lov, muolaja xonalari va palatalarda osma shiftlar qo'llanilmaydi; operatsiya, tug'ruq zallari va bog'lov xonalaridan suv va oqova suv quvurlari o'tmasligi kerak»"
+  },
+  {
+   "q": "Aseptika va antiseptika rejimi talab qilinadigan xonalarda bakterisid lampalar quvvati 1 m³ xonaga qancha hisobida olinadi?",
+   "c": "1 Vt hisobida",
+   "w": [
+    "10 Vt hisobida",
+    "0,5 Vt hisobida",
+    "30 Vt hisobida"
+   ],
+   "x": "«Quvvat 1 m³ xonaga 1 Vt hisobida olinadi»"
+  },
+  {
+   "q": "Operatsiya bloki, bog'lov xonalari va tug'ruq zallarida umumiy tozalash qanday davriylikda o'tkaziladi?",
+   "c": "Haftada bir marta",
+   "w": [
+    "Oyda bir marta",
+    "Kuniga bir marta",
+    "Yilda bir marta"
+   ],
+   "x": "«umumiy tozalash haftada bir marta xonalar asbob-uskunalar va mebeldan bo'shatilgan holda o'tkaziladi»"
+  },
+  {
+   "q": "Palatalar deraza va fortochkalar orqali kuniga kamida necha marta shamollatiladi?",
+   "c": "Kuniga kamida 4 marta",
+   "w": [
+    "Kuniga kamida 1 marta",
+    "Kuniga kamida 3 marta",
+    "Kuniga kamida 10 marta"
+   ],
+   "x": "«Palatalar va toza havoga muhtoj xonalar deraza va fortochkalar orqali kuniga kamida 4 marta shamollatiladi»"
+  }
+ ],
+ "048": [
+  {
+   "q": "Yuqumli va sil kasalliklari shifoxonalari turar joy hududidan kamida qancha uzoqlikda joylashtiriladi?",
+   "c": "Kamida 100 m",
+   "w": [
+    "Kamida 500 m",
+    "Kamida 50 m",
+    "Kamida 20 m"
+   ],
+   "x": "«Yuqumli kasalliklar, jumladan sil kasalliklari shifoxonalari turar joy hududidan kamida 100 m uzoqlikda joylashtiriladi»"
+  },
+  {
+   "q": "1000 va undan ortiq o'ringa mo'ljallangan yuqumli kasalliklar shifoxonasi aholi yashash joylaridan kamida qancha uzoqlikda bo'lishi kerak?",
+   "c": "Kamida 500 m uzoqlikda",
+   "w": [
+    "Kamida 100 m uzoqlikda",
+    "Kamida 50 m uzoqlikda",
+    "Kamida 20 m uzoqlikda"
+   ],
+   "x": "«Agar muassasa 1000 va undan ortiq o'ringa mo'ljallangan bo'lsa, aholi yashash joylaridan kamida 500 m uzoqlikda bo'lishi kerak»"
+  },
+  {
+   "q": "Faoliyat yuritayotgan yuqumli va sil shifoxonalarining palata korpuslari bilan turar-joy uylari orasidagi masofa kamida qancha?",
+   "c": "Kamida 50 m masofada",
+   "w": [
+    "Kamida 20 m masofada",
+    "Kamida 100 m masofada",
+    "Kamida 500 m masofada"
+   ],
+   "x": "«palata korpuslari bilan turar-joy uylari orasidagi masofa kamida 50 m, stasionarsiz dispanserlar uchun kamida 20 m bo'ladi»"
+  },
+  {
+   "q": "Yuqumli kasalliklar korpusidan chiqishda transportni zararsizlantirish uchun maydoncha qanday bo'lishi kerak?",
+   "c": "Suv bilan ta'minlangan, betonlangan va oqova suvni yig'adigan zovurga ega yopiq maydoncha",
+   "w": [
+    "Yashil maydon chizig'i bilan ajratilgan, toza va iflos zonalarga bo'lingan maydoncha",
+    "Dush va kiyim almashtirish xonasi (12 m²) bilan jihozlangan maydoncha",
+    "Bakterisid lampalar bilan zararsizlantiriladigan, tirsak kranli qo'l yuvgichli maydoncha"
+   ],
+   "x": "«Bu maydoncha suv bilan ta'minlangan, betonlangan va oqova suvni yig'adigan zovurga ega bo'lishi kerak»"
+  },
+  {
+   "q": "Yuqumli kasalliklar shifoxonalarida qabul-ko'rik bokslari soni 60 o'ringacha nechta bo'ladi?",
+   "c": "60 o'ringacha 2 ta boks",
+   "w": [
+    "60 o'ringacha 3 ta boks",
+    "61–100 o'rinda 3 ta boks",
+    "100 o'ringacha 5 ta boks"
+   ],
+   "x": "«Boks soni bo'limdagi o'rinlarga qarab olinadi: 60 o'ringacha 2 ta, 61–100 o'rinda 3 ta, 100 dan ortiq o'rinda 3 ta va har 50 o'ringa qo'shimcha 1 ta»"
+  },
+  {
+   "q": "Bolalar yuqumli kasalliklari bo'limida qabul-ko'rik bokslari (izolyatorlar) o'rinlar sonining qancha foizini tashkil etadi?",
+   "c": "5 foizini",
+   "w": [
+    "3 foizini",
+    "20 foizini",
+    "40 foizini"
+   ],
+   "x": "«Bolalar yuqumli kasalliklari bo'limida qabul-ko'rik bokslari (izolyatorlar) o'rinlar sonining 5 foizini, bokslar 3 foizini tashkil etadi»"
+  },
+  {
+   "q": "Dezinfeksiya kamerasi zalining balandligi qancha bo'lishi kerak?",
+   "c": "Kamida 3,5–4 m",
+   "w": [
+    "Kamida 2,7 m",
+    "Kamida 3,0 m",
+    "Kamida 6 m"
+   ],
+   "x": "«Dezinfeksiya kamerasi zalining balandligi tushirish bo'limida hosil bo'ladigan yuqori harorat (25–30 °C) hisobga olinib, kamida 3,5–4 m bo'ladi»"
+  },
+  {
+   "q": "Yuqumli kasalliklar shifoxonasida o'rinlar qanday joylashtiriladi?",
+   "c": "20 foizi bokslarda, 40 foizi yarim bokslarda, 40 foizi palatalarda",
+   "w": [
+    "40 foizi bokslarda, 20 foizi yarim bokslarda, 40 foizi palatalarda",
+    "10 foizi bokslarda, 40 foizi yarim bokslarda, 50 foizi palatalarda",
+    "5 foizi bokslarda, 3 foizi yarim bokslarda, 92 foizi palatalarda"
+   ],
+   "x": "«o'rinlarning 20 foizi bokslarda, 40 foizi yarim bokslarda, qolgan 40 foizi palatalarda»"
+  },
+  {
+   "q": "Boks tarkibida nimalar bo'ladi?",
+   "c": "Palata, hojatxona, dush va qo'l yuvgichdan iborat sanuzel hamda tashqariga chiqishga ega tambur",
+   "w": [
+    "Palata va koridor orasidagi shlyuz hamda sanuzel (hojatxona, dush va qo'l yuvgich)",
+    "Dush va kiyim almashtirish bilan sanitariya-tozalov xonasi hamda muolaja xonasi",
+    "Bakteriologik tahlil uchun material olish xonasi va dezinfeksiya kameralari bloki"
+   ],
+   "x": "«Boks tarkibida palata, hojatxona, dush va qo'l yuvgichdan iborat sanuzel hamda tashqariga chiqishga ega tambur bo'ladi»"
+  },
+  {
+   "q": "Yarim boksda palata va koridor orasida nima ko'zda tutiladi?",
+   "c": "Shlyuz",
+   "w": [
+    "Tambur",
+    "Dezinfeksiya kamerasi",
+    "Zovur"
+   ],
+   "x": "«Yarim boksda palata va koridor orasida shlyuz ko'zda tutiladi»"
+  }
+ ]
+}

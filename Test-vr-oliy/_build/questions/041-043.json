@@ -1,0 +1,308 @@
+{
+ "041": [
+  {
+   "q": "Oziq-ovqat mahsuloti xavfsizligining umumiy sanitariya qoidalari qaysi bosqichlarda amal qiladi?",
+   "c": "Oziq-ovqat zanjirining barcha bosqichlarida",
+   "w": [
+    "Ishlab chiqarish va tayyorlash bosqichlarida",
+    "Tashish va saqlash bosqichlarida",
+    "Tarqatish va realizatsiya qilish bosqichlarida"
+   ],
+   "x": "«Oziq-ovqat mahsuloti xavfsizligining umumiy sanitariya qoidalari oziq-ovqat zanjirining barcha bosqichlarida»"
+  },
+  {
+   "q": "Zaharlanishning oldini olishning birinchi tamoyili nima?",
+   "c": "Birlamchi ifloslanishning oldini olish",
+   "w": [
+    "Ikkilamchi ifloslanishni bartaraf etish",
+    "Mikroorganizmlar ko'payishiga yo'l qo'ymaslik",
+    "Yetarli issiqlik ishlovi"
+   ],
+   "x": "«Birinchi tamoyil birlamchi ifloslanishning oldini olish»"
+  },
+  {
+   "q": "Kasal va bakteriya tashuvchilar qachongacha ishdan chetlatiladi?",
+   "c": "To'liq davolanguncha yoki ikki marta laboratoriya tahlili bilan tuzalganligi tasdiqlangunga qadar",
+   "w": [
+    "Smena davomida ish kiyimi va jihozlar almashtirilgunga qadar, xodim gigiyenik o'qitilgunga qadar",
+    "Kasallik belgilari yo'qolib, gigiyenik o'qitishdan o'tgunga qadar, laboratoriya tahlilisiz",
+    "Obyektning sanitariya holati qoniqarli bo'lgunga va tekshiruv karraligi oshirilgunga qadar"
+   ],
+   "x": "«Kasal va bakteriya tashuvchilar to'liq davolanguncha yoki ikki marta laboratoriya tahlili bilan tuzalganligi tasdiqlangunga qadar ishdan chetlatiladi»"
+  },
+  {
+   "q": "Ovqat xavfli haroratda qancha vaqtdan ortiq turmasligi kerak?",
+   "c": "2 soatdan ortiq turmasligi kerak",
+   "w": [
+    "6 soatdan ortiq turmasligi kerak",
+    "15 daqiqadan ortiq turmasligi kerak",
+    "20 daqiqadan ortiq turmasligi kerak"
+   ],
+   "x": "«ovqat bu oraliqda 2 soatdan ortiq turmasligi kerak»"
+  },
+  {
+   "q": "Issiq taomlar qanday haroratda tortiladi?",
+   "c": "Kamida 65 °C da tortiladi",
+   "w": [
+    "Kamida 6 °C da tortiladi",
+    "Kamida 75 °C da tortiladi",
+    "Kamida 80 °C da tortiladi"
+   ],
+   "x": "«issiq taomlar esa kamida 65 °C da tortiladi»"
+  },
+  {
+   "q": "Proteus qaysi haroratda yo'qoladi?",
+   "c": "75 °C dan yuqori haroratda",
+   "w": [
+    "65 °C dan yuqori haroratda",
+    "80 °C dan yuqori haroratda",
+    "6 °C dan past haroratda"
+   ],
+   "x": "«Proteus 75 °C dan yuqori haroratda yo'qoladi»"
+  },
+  {
+   "q": "Nima uchun issiqlik ishlovi toksin bilan ifloslangan mahsulotni xavfsiz qilmaydi?",
+   "c": "Stafilokokk va botulizm toksinlari, mikotoksinlar issiqlikka chidamli",
+   "w": [
+    "Proteus va stafilokokk 75–80 °C da yo'qolib, toksin ham to'liq parchalanadi",
+    "Spora hosil qiluvchilarni giperbarik sterilizatsiya yo'qotganligi sababli mahsulot xavfsizdir",
+    "Quritish, muzlatish va tuz qo'shish toksin miqdorini kamaytirib, mahsulotni xavfsiz qiladi"
+   ],
+   "x": "«Biroq stafilokokk va botulizm toksinlari, mikotoksinlar issiqlikka chidamli»"
+  },
+  {
+   "q": "Oltinchi tamoyil nima?",
+   "c": "Xavf tahlili va kritik nazorat nuqtalari tizimi",
+   "w": [
+    "Davlat sanitariya nazorati va tibbiy ko'riklar",
+    "Sanitariya madaniyatini oshirish",
+    "Har bir zaharlanishni xabar berish va hisobga olish"
+   ],
+   "x": "«Oltinchi tamoyil xavf tahlili va kritik nazorat nuqtalari tizimi»"
+  },
+  {
+   "q": "Konserva va dudlangan mahsulotlarda kislotalilik nechadan yuqori bo'lmasligi lozim?",
+   "c": "4,4 dan yuqori bo'lmasligi lozim",
+   "w": [
+    "4,6 dan yuqori bo'lmasligi lozim",
+    "0,85 dan yuqori bo'lmasligi lozim",
+    "6 dan yuqori bo'lmasligi lozim"
+   ],
+   "x": "«Konserva va dudlangan mahsulotlarda kislotalilik 4,4 dan yuqori bo'lmasligi lozim»"
+  },
+  {
+   "q": "To'qqizinchi tamoyilga ko'ra tibbiyot xodimi zaharlanishni gumon qilgan zahoti nima qiladi?",
+   "c": "Davlat sanitariya nazoratini xabardor qiladi, gumon qilingan mahsulotni iste'moldan chiqaradi va namunalar oladi",
+   "w": [
+    "Bemor yoki tashuvchi xodimlarni ishdan chetlatadi, tekshiruv karraligini oshiradi va jarima belgilaydi",
+    "Xodimlarni gigienik o'qitadi, aholiga konservalash qoidalarini tushuntiradi va targ'ibot ishlari olib boradi",
+    "Mahsulotning pH, suv faolligi va tarkibini aniqlab, saqlash rejimini fizik-kimyoviy xususiyatlarga moslashtiradi"
+   ],
+   "x": "«tibbiyot xodimi gumon qilgan zahoti davlat sanitariya nazoratini xabardor qiladi, gumon qilingan mahsulotni iste'moldan chiqaradi va namunalar oladi»"
+  }
+ ],
+ "042": [
+  {
+   "q": "Oqsil sintezida nechta aminokislota ishtirok etadi va ulardan nechtasi almashtirib bo'lmaydi?",
+   "c": "20 tasi ishtirok etadi, ularning 10 tasi almashtirib bo'lmaydi",
+   "w": [
+    "150 tasi ishtirok etadi, ularning 20 tasi almashtirib bo'lmaydi",
+    "20 tasi ishtirok etadi, ularning 15 tasi almashtirib bo'lmaydi",
+    "10 tasi ishtirok etadi, ularning 20 tasi almashtirib bo'lmaydi"
+   ],
+   "x": "«tabiatda uchraydigan 150 ga yaqin aminokislotadan 20 tasi ishtirok etadi, ularning 10 tasi almashtirib bo'lmaydigan bo'lib»"
+  },
+  {
+   "q": "Oqsilning minimal fiziologik miqdori sutkada 1 kg tana massasiga qancha?",
+   "c": "0,6 g to'laqonli protein",
+   "w": [
+    "0,8–1,2 g to'laqonli protein",
+    "12 g to'laqonli protein",
+    "4,1 g to'laqonli protein"
+   ],
+   "x": "«Oqsilning minimal fiziologik miqdori sutkada 1 kg tana massasiga 0,6 g to'laqonli protein»"
+  },
+  {
+   "q": "Uglevodlar ratsion umumiy quvvat qiymatining qancha qismini ta'minlaydi?",
+   "c": "50–70 % ini ta'minlaydi",
+   "w": [
+    "12 % ini ta'minlaydi",
+    "40 % ini ta'minlaydi",
+    "4 % ini ta'minlaydi"
+   ],
+   "x": "«ratsion umumiy quvvat qiymatining 50–70 % ini ta'minlaydi»"
+  },
+  {
+   "q": "Uglevodlar chuqur yetishmovchiligida (sutkasiga 50 g dan kam) qaysi moddalar glyukoneogenez jarayoniga jalb etiladi?",
+   "c": "Aminokislotalar",
+   "w": [
+    "Vitaminlar",
+    "Mikroelementlar",
+    "Glikoproteidlar"
+   ],
+   "x": "«chuqur yetishmovchilikda (sutkasiga 50 g dan kam) esa aminokislotalar glyukoneogenez jarayoniga jalb etiladi»"
+  },
+  {
+   "q": "1 g yog' organizmda qancha quvvat beradi?",
+   "c": "9,3 kkal quvvat beradi",
+   "w": [
+    "4,1 kkal quvvat beradi",
+    "4 kkal quvvat beradi",
+    "40 kkal quvvat beradi"
+   ],
+   "x": "«1 g yog' organizmda 9,3 kkal quvvat beradi»"
+  },
+  {
+   "q": "Ovqatdagi yog' miqdori ratsion quvvatining qancha foiziga yetishi alimentar bog'liq kasalliklar sababchisi hisoblanadi?",
+   "c": "40 % ga yetishi",
+   "w": [
+    "12 % ga yetishi",
+    "50–70 % ga yetishi",
+    "5–10 % ga yetishi"
+   ],
+   "x": "«Ovqatdagi yog' miqdori ratsion quvvatining 40 % ga yetishi rivojlangan mamlakatlarda alimentar bog'liq kasalliklar sababchisidir»"
+  },
+  {
+   "q": "Vitaminlarning asosiy xususiyati nima?",
+   "c": "Metabolik jarayonlarni boshqaradi va ferment ta'minotida ishtirok etadi, plastik va quvvat ahamiyatiga ega emas",
+   "w": [
+    "Quvvatning eng yuqori zichligiga ega bo'lib, 1 g organizmda 9,3 kkal quvvat beradi",
+    "Insonning asosiy quvvat yetkazib beruvchi makronutrientlari bo'lib, ratsion quvvatining 50–70 % ini beradi",
+    "Plastik, quvvatli, katalitik, regulyator, himoya va harakatlantiruvchi funksiyalarni bajaradi"
+   ],
+   "x": "«ular mikronutrientlar, kundalik ehtiyoj milligramm yoki mikrogrammda ifodalanadi, metabolik jarayonlarning boshqarilishi va ferment ta'minotida ishtirok etadi, ammo plastik va quvvat ahamiyatiga ega emas»"
+  },
+  {
+   "q": "Suvda eruvchi vitaminlar organizmda qanday vazifani bajaradi?",
+   "c": "Ferment jarayonlarida koferment bo'lib ishtirok etadi",
+   "w": [
+    "Biologik membranalar ishini ta'minlab, A, karotinoidlar, E, D, K guruhiga kiradi",
+    "Oqsil sintezida almashtirib bo'lmaydigan aminokislota sifatida qatnashadi",
+    "Uglevodlardan yog' kislotalari sintezlanib, zaxiraga to'planishini ta'minlaydi"
+   ],
+   "x": "«Suvda eruvchi vitaminlar (C, bioflavonoidlar, B guruhi, PP, folatsin, B12, pantotenat, biotin) ferment jarayonlarida koferment bo'lib ishtirok etadi»"
+  },
+  {
+   "q": "Yog'da eruvchi vitaminlar qaysilar?",
+   "c": "A, karotinoidlar, E, D, K",
+   "w": [
+    "C, bioflavonoidlar, B guruhi, PP",
+    "Folatsin, B12, pantotenat, biotin",
+    "C, B12, PP va biotin"
+   ],
+   "x": "«Yog'da eruvchi vitaminlar (A, karotinoidlar, E, D, K) biologik membranalar ishini ta'minlaydi»"
+  },
+  {
+   "q": "5-guruh erkaklari uchun mahsulot to'plamida oqsil qancha belgilangan?",
+   "c": "Oqsil 147 g",
+   "w": [
+    "Oqsil 120 g",
+    "Oqsil 167,7 g",
+    "Oqsil 823,5 g"
+   ],
+   "x": "«5-guruh erkaklari uchun oqsil 147 g, yog' 167,7 g, uglevod 823,5 g»"
+  }
+ ],
+ "043": [
+  {
+   "q": "Qanday mahsulotlar ozuqaviy qiymatga ega va oziq-ovqat deb ataladi?",
+   "c": "Tarkibida nutrientlarning kamida bitta guruhi bo'lgan va yoqimli organoleptik xossalarga ega mahsulotlar",
+   "w": [
+    "Faqat oqsil, yog' va uglevod saqlagan, organoleptik xossalarga bog'liq bo'lmagan mahsulotlar",
+    "Ozuqa moddalari va quvvatga bo'lgan barcha ehtiyojni yolg'iz qondira oladigan ideal mahsulotlar",
+    "Tarkibida nutrientlar bo'lmasa ham tashqi ko'rinishi, rangi va ta'mi yoqimli mahsulotlar"
+   ],
+   "x": "«mahsulotlardan faqat tarkibida nutrientlarning kamida bitta guruhi (oqsil, yog', uglevod, oziq tolalari, vitamin, mineral moddalar) bo'lgan va yoqimli organoleptik xossalarga ega (tashqi ko'rinish, rang, konsistensiya, hid, ta'm) mahsulotlar ozuqaviy qiymatga ega va oziq-ovqat deb ataladi»"
+  },
+  {
+   "q": "Alohida mahsulotning ozuqaviy qiymati nima bilan aniqlanadi?",
+   "c": "Kompozitsion tarkibidagi nutrientlarning borligi va ularning nisbatiga qarab",
+   "w": [
+    "Faqat mahsulotning tashqi ko'rinishi, rangi va ta'miga qarab",
+    "Oqsil, yog' va uglevodlarning quvvat qiymati yig'indisiga qarab, hazmlanishini hisobga olmasdan",
+    "Mahsulotni tanlash va iste'mol qilishning salbiy dinamik stereotipi tezligiga qarab"
+   ],
+   "x": "«Alohida mahsulotning ozuqaviy qiymati uning kompozitsion tarkibida nutrientlarning borligi va ularning nisbati bilan aniqlanadi»"
+  },
+  {
+   "q": "Mahsulotning hazmlanishi nimani bildiradi?",
+   "c": "Mahsulot kimyoviy tarkibining organizmdagi ferment tizimlariga mos kelishini",
+   "w": [
+    "Organizmning ovqat bilan tushayotgan nutrientlardan foydalanish nisbiy darajasini",
+    "Mahsulotni tanlash va iste'mol qilishning salbiy dinamik stereotipi ishlab chiqilish tezligini",
+    "Mahsulot dissimilyatsiyasida organizmda hosil bo'ladigan quvvat miqdorini"
+   ],
+   "x": "«Hazmlanishi mahsulot kimyoviy tarkibining organizmdagi ferment tizimlariga mos kelishini, so'rilishi esa organizmning ovqat bilan tushayotgan nutrientlardan foydalanish nisbiy darajasini bildiradi»"
+  },
+  {
+   "q": "1 g oqsil qancha quvvat beradi?",
+   "c": "4,1 kkal quvvat beradi",
+   "w": [
+    "9,3 kkal quvvat beradi",
+    "4 kkal quvvat beradi",
+    "40 kkal quvvat beradi"
+   ],
+   "x": "«1 g uglevod 4 kkal, oqsil 4,1 kkal, yog' 9,3 kkal quvvat beradi»"
+  },
+  {
+   "q": "Oqsilning biologik qiymati nimani ifodalaydi?",
+   "c": "Oqsil sifatini, ya'ni organizmda oqsilli azotning ushlanib qolish darajasini",
+   "w": [
+    "Mahsulot dissimilyatsiyasida organizmda hosil bo'ladigan quvvat miqdorini",
+    "Mahsulot kimyoviy tarkibining organizmdagi ferment tizimlariga mos kelish darajasini",
+    "Ozuqa moddalari va quvvatga bo'lgan ehtiyojni yolg'iz qondira olish darajasini"
+   ],
+   "x": "«Biologik qiymat organizmdagi oqsilli azot ushlanib qolish darajasini akslantiradi va aminokislotalar muvozanatiga bog'liq»"
+  },
+  {
+   "q": "Aminokislota skori qanday hisoblanadi?",
+   "c": "O'rganilayotgan oqsildagi aminokislota miqdorining standart oqsildagi miqdoriga nisbati foizda",
+   "w": [
+    "Oqsilli azotning organizmda sarflanishi bilan ushlanib qolishi orasidagi farq foizda",
+    "Oqsil quvvat qiymatining ratsion umumiy quvvat qiymatiga nisbati foizda",
+    "Mahsulotdagi oqsil va yog' miqdorining uglevod miqdoriga nisbati foizda"
+   ],
+   "x": "«o'rganilayotgan oqsildagi har bir almashtirib bo'lmaydigan aminokislotaning standart oqsildagi miqdoriga nisbati foizda aniqlanadi»"
+  },
+  {
+   "q": "Chaqaloqlar uchun standart oqsil sifatida qaysi oqsil olinadi?",
+   "c": "Ona sutidagi oqsil standart bo'ladi",
+   "w": [
+    "Tuxum oqsili standart bo'ladi",
+    "Sut kazeini standart bo'ladi",
+    "Go'sht oqsili standart bo'ladi"
+   ],
+   "x": "«Chaqaloqlar uchun standart oqsil sifatida ona sutidagi oqsil»"
+  },
+  {
+   "q": "Aminokislota skorining to'liqsiz tahlilida qaysi uchta eng tanqis aminokislota baholanadi?",
+   "c": "Triptofan, lizin va oltingugurtli aminokislotalar (metionin va sistein)",
+   "w": [
+    "Lizin, treonin va metionin hamda oltingugurtli sistein",
+    "Triptofan, treonin va sistein hamda almashtirib bo'lmaydigan lizin",
+    "Triptofan, metionin va sistein hamda cheklovchi lizin va treonin"
+   ],
+   "x": "«ovqatlanishdagi uchta eng tanqis almashtirib bo'lmaydigan aminokislota: triptofan, lizin va oltingugurtli aminokislotalar (metionin va sistein) majmuasi baholanadi»"
+  },
+  {
+   "q": "Un va yormalarda cheklovchi aminokislotalar qaysilar?",
+   "c": "Lizin va treonin",
+   "w": [
+    "Triptofan, metionin va sistein",
+    "Triptofan va lizin",
+    "Metionin va sistein"
+   ],
+   "x": "«Un va yormalarda cheklovchi aminokislotalar lizin va treonin»"
+  },
+  {
+   "q": "Oziq-ovqat sifatining ikkinchi ajralmas tarkibiy qismi nima?",
+   "c": "Uning xavfsizligi",
+   "w": [
+    "Quvvat qiymati",
+    "Biologik qiymati",
+    "Hazmlanishi"
+   ],
+   "x": "«Oziq-ovqat sifatining ikkinchi ajralmas tarkibiy qismi uning xavfsizligi»"
+  }
+ ]
+}

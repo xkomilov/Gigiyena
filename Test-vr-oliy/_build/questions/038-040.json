@@ -1,0 +1,308 @@
+{
+ "038": [
+  {
+   "q": "Mollyuskalar va dengiz qisqichbaqasimonlari qaysi sababga ko'ra zaharli bo'ladi?",
+   "c": "Toksigenligi oshgan davrdagi mikroskopik suv o'tlari, ya'ni dinoflagellatlarni iste'mol qilishi tufayli",
+   "w": [
+    "Tropik marjonlar orasidagi yirik yirtqich baliqlar, barrakuda va yelkanchini iste'mol qilishi tufayli",
+    "Skumbriya, tunets va sardinada gistamin hosil qiluvchi bakteriyalarni iste'mol qilishi tufayli",
+    "Skombrotoksin va tetrodotoksin saqlovchi fugu baliqlarining organlarini iste'mol qilishi tufayli"
+   ],
+   "x": "«Muayyan sharoitda zaharli bo'ladigan hayvon mahsulotlari qatoriga birinchi navbatda toksigenligi oshgan davrda mikroskopik suv o'tlari, ya'ni dinoflagellatlarni iste'mol qilgan mollyuskalar va dengiz qisqichbaqasimonlari kiradi»"
+  },
+  {
+   "q": "Fikotoksinlar qaysi to'rt guruhga bo'linadi?",
+   "c": "Falajlovchi, ich ketkazuvchi (diareyali), neyrotrop va amnestik toksinlar",
+   "w": [
+    "Saksitoksin, okadaik kislota, brevetoksin va domoik kislota guruhlari",
+    "Mollyuskalar, qisqichbaqasimonlar, baliqlar va marjon baliqlari toksinlari",
+    "Skombrotoksin, tetrodotoksin, siguatoksin va falajlovchi toksinlar"
+   ],
+   "x": "«ustuvor zaharlash belgilariga qarab to'rt guruhga bo'linadi: falajlovchi, ich ketkazuvchi (diareyali), neyrotrop va amnestik toksinlar»"
+  },
+  {
+   "q": "Falajlovchi toksinlar guruhida qaysi toksin yetakchi o'rin tutadi?",
+   "c": "Saksitoksinlar",
+   "w": [
+    "Brevetoksinlar",
+    "Okadaik kislota",
+    "Domoik kislota"
+   ],
+   "x": "«Falajlovchi toksinlar guruhida saksitoksinlar yetakchi o'rin tutadi»"
+  },
+  {
+   "q": "Falajlovchi zaharlanishning dastlabki belgilari qanday?",
+   "c": "Yuz, qo'l va oyoqlarda qarahtlanish, achishish va og'riqli qizish, so'ngra nafas mushaklarining falaji",
+   "w": [
+    "Ko'ngil aynishi, qayt qilish, diareya va qorin og'rig'i hamda titroq va isitma",
+    "Lab, til va halqumda paresteziya, mushak og'riqlari va tortishishlari, issiq va sovuqni sezish o'zgarishi",
+    "Xotiraning buzilishi hamda diatomey suv o'tlari ishlab chiqargan domoik kislota ta'siri"
+   ],
+   "x": "«avval yuz, qo'l va oyoqlarda qarahtlanish, achishish va og'riqli qizish, so'ngra nafas mushaklarining falaji rivojlanadi»"
+  },
+  {
+   "q": "Diareyali (ich ketkazuvchi) toksinlar guruhiga qaysilar kiradi?",
+   "c": "Okadaik kislota, yessotoksin, pektenotoksin va dinofizistoksin",
+   "w": [
+    "Saksitoksinlar va Tinch okeani qirg'oqbo'yi suvlaridagi qizil-qo'ng'ir suv o'tlari toksinlari",
+    "Brevetoksinlar va Meksika qo'ltig'i dinoflagellatlari ishlab chiqaradigan neyrotoksinlar",
+    "Domoik kislota va diatomey suv o'tlari metabolitlari"
+   ],
+   "x": "«Ich ketkazuvchi toksinlar guruhiga okadaik kislota, yessotoksin, pektenotoksin va dinofizistoksin kiradi»"
+  },
+  {
+   "q": "Neyrotoksik zaharlanish ovqat yeyishdan qancha vaqt keyin rivojlanadi?",
+   "c": "Ovqat yeyish vaqtidayoq, bir necha daqiqadan keyin",
+   "w": [
+    "0,5–2 soat ichida, avval yuz va qo'llarda qarahtlanish ko'rinishida",
+    "O'rtacha 6 soatdan keyin lab va til qotishi ko'rinishida",
+    "Bir necha sutkadan keyin xotiraning buzilishi ko'rinishida"
+   ],
+   "x": "«Zaharlanishning neyrotoksik turi ovqat yeyish vaqtidayoq, bir necha daqiqadan keyin rivojlanadi»"
+  },
+  {
+   "q": "Domoik kislota qaysi organizmlar tomonidan ishlab chiqariladi va qayerda to'planadi?",
+   "c": "Diatomey suv o'tlari ishlab chiqaradi va mollyuskalarda to'planadi",
+   "w": [
+    "Dinoflagellatlar ishlab chiqaradi va marjon baliqlarida to'planadi",
+    "Qizil-qo'ng'ir suv o'tlari ishlab chiqaradi va krab hamda lobsterlarda to'planadi",
+    "Bakteriyalar ishlab chiqaradi va skumbriya hamda tunetsda to'planadi"
+   ],
+   "x": "«U diatomey suv o'tlari ishlab chiqaradi va mollyuskalarda to'planadi»"
+  },
+  {
+   "q": "Siguatoksinlar qaysi baliqlarda maksimal darajaga yetadi?",
+   "c": "Barrakuda, yelkanchi, do'ngpeshona kabi yirik yirtqich baliqlarda",
+   "w": [
+    "Skumbriya, tunets va sardina kabi baliqlarda",
+    "Midiya, ustritsa va taroqchalar kabi ikki tabaqali mollyuskalarda",
+    "Fugu kabi baliqlarning terisi, jigari va ikrasida"
+   ],
+   "x": "«Toksin ozuqa zanjiri bo'ylab to'planib, barrakuda, yelkanchi, do'ngpeshona kabi yirik yirtqich baliqlarda maksimal darajaga yetadi»"
+  },
+  {
+   "q": "Skombrotoksin (gistamin) qaysi baliqlarda hosil bo'ladi?",
+   "c": "Skumbriya, tunets va sardinada",
+   "w": [
+    "Barrakuda va yelkanchida",
+    "Cho'rtanbaliq va nalimda",
+    "Fugu va barrakudada"
+   ],
+   "x": "«skombrotoksin (gistamin) esa bakteriyalar ta'sirida skumbriya, tunets va sardinada hosil bo'ladi»"
+  },
+  {
+   "q": "Fikotoksikozlarning asosiy profilaktikasi nimadan iborat?",
+   "c": "Noma'lum yoki toksigenligi oshgan davrdagi mollyuskalarni, yirtqich marjon baliqlarini ovqatlanishda ishlatmaslik",
+   "w": [
+    "Mahsulotni uzoq vaqt xavfli haroratda saqlab, gistamin miqdorini nazorat qilmaslik hamda saralamaslik",
+    "Mollyuskalarni yaxshi qaynatib pishirgandan keyin toksin yo'qolgani uchun ularni cheklovsiz iste'mol qilish",
+    "Toksin tashqi ko'rinish, ta'm yoki hid orqali aniqlangani sababli mahsulotni ko'zdan kechirish kifoya qiladi"
+   ],
+   "x": "«Fikotoksikozlarning asosiy profilaktikasi potensial xavfli mahsulotlarni, ya'ni noma'lum yoki toksigenligi oshgan davrdagi mollyuskalarni, yirtqich marjon baliqlarini ovqatlanishda ishlatmaslikdir»"
+  }
+ ],
+ "039": [
+  {
+   "q": "Klassik ichak infeksiyasi nima?",
+   "c": "O'ziga xos patogen qo'zg'atuvchi bilan yuqumli kasallik",
+   "w": [
+    "Shartli patogen mikroorganizmlar salmoqli miqdorda urug' yoygan ovqatdan kelib chiqadigan o'tkir kasallik",
+    "Bir xil ovqatni yegan ikki va undan ortiq kishida laboratoriya tasdiqlagan kasallanish",
+    "Mahsulotda oldindan hosil bo'lgan toksin tushganda ommaviy kechadigan o'tkir kasallik"
+   ],
+   "x": "«Klassik ichak infeksiyasi esa o'ziga xos patogen qo'zg'atuvchi bilan yuqumli kasallik bo'lib»"
+  },
+  {
+   "q": "Toksikoinfeksiya rivojlanishi uchun mahsulotning 1 g ida tirik bakteriyalar qancha bo'lishi kerak?",
+   "c": "10⁵–10⁶ dan kam bo'lmaganda",
+   "w": [
+    "10⁵ atrofida bo'lganda",
+    "1 mkg dan kam bo'lganda",
+    "10² dan kam bo'lmaganda"
+   ],
+   "x": "«tirik bakteriyalar 10⁵–10⁶ dan kam bo'lmaganda rivojlanadi»"
+  },
+  {
+   "q": "O'tkir ovqat zaharlanishi tashxisi uchun yashirin davr qancha belgilanadi?",
+   "c": "2–72 soat belgilanadi",
+   "w": [
+    "12–36 soat belgilanadi",
+    "2–4 soat belgilanadi",
+    "24–48 soat belgilanadi"
+   ],
+   "x": "«tashxisi uchun 2–72 soat belgilanadi»"
+  },
+  {
+   "q": "Zaharlanishni infeksiyadan farqlovchi eng muhim belgilardan biri qaysi?",
+   "c": "Aybdor mahsulot muomaladan olib tashlangach, kasallanishlar o'z-o'zidan to'xtaydi",
+   "w": [
+    "Manba mahsulot olib tashlanganda ham kasallik tarqalishda davom etadi",
+    "Kasallar bilan aloqada bo'lganlar, oila a'zolari va jamoadagi odamlar kasallanadi",
+    "Yashirin davr uzoqroq bo'lib, kasallik bosqichma-bosqich rivojlanadi"
+   ],
+   "x": "«mahsulot muomaladan olib tashlangach, kasallanishlar o'z-o'zidan to'xtaydi»"
+  },
+  {
+   "q": "Zaharlanishda aybdor mahsulotni iste'mol qilmagan atrofdagi odamlar orasida kasallanish bo'ladimi?",
+   "c": "Yo'q, kasallanganlar bilan aloqa bog'liqligi yo'q",
+   "w": [
+    "Oila a'zolari va jamoadagi odamlar ham kasallanadi",
+    "Kasallar bilan aloqada bo'lganlar majburiy emlanadi",
+    "Tashuvchilar orqali kasallik asta-sekin tarqaladi"
+   ],
+   "x": "«ya'ni kasallanganlar bilan aloqa bog'liqligi yo'q»"
+  },
+  {
+   "q": "Stafilokokkli toksikozda yashirin davr o'rtacha qancha?",
+   "c": "O'rtacha 2–4 soat",
+   "w": [
+    "O'rtacha 12–36 soat",
+    "O'rtacha 2–72 soat",
+    "O'rtacha 24–48 soat"
+   ],
+   "x": "«stafilokokkli toksikozda o'rtacha 2–4 soat, botulizmda 12–36 soat»"
+  },
+  {
+   "q": "Zaharlanish klinikasi qaysi xususiyatga ega?",
+   "c": "Qo'zg'atuvchi yoki toksin turiga xos, masalan botulizmda nevrologik buzilishlar",
+   "w": [
+    "Ichak sindromi bilan birga intoksikatsiya va kasallikning bosqichma-bosqich rivojlanishi",
+    "Yashirin davr uzoqroq bo'lib, kasallik boshqa odamlarga yuqish imkoniyati bilan kechadi",
+    "Harorat ko'pincha ko'tarilmaydi yoki subfebril bo'lib, yagona simptomli o'tadi"
+   ],
+   "x": "«Zaharlanish klinikasi qo'zg'atuvchi yoki toksin turiga xos: botulizmda nevrologik buzilishlar»"
+  },
+  {
+   "q": "Klassik ichak infeksiyasida tashxis qanday tasdiqlanadi?",
+   "c": "Bemor materiallaridan o'ziga xos qo'zg'atuvchi ajratilishi va serologik reaksiyalar orqali",
+   "w": [
+    "Aybdor mahsulotdan va kasallar materialidan ajratilgan o'xshash shtamm yoki toksin orqali",
+    "Guruhli kasallanishda bir vaqtlilik, ommaviylik va yashirin davrning o'ta qisqaligi orqali",
+    "Faqat mahsulotni olib tashlagandan keyin yangi holatlar paydo bo'lmasligi orqali"
+   ],
+   "x": "«Infeksiyada tashxis bemorning materiallaridan o'ziga xos qo'zg'atuvchi ajratilishi va serologik reaksiyalar bilan tasdiqlanadi»"
+  },
+  {
+   "q": "Zaharlanish aniqlangach, qaysi choralar ko'riladi?",
+   "c": "Aybdor mahsulot muomaladan olinadi, bemor yoki tashuvchi xodimlar ishdan chetlatiladi va obyekt ishi to'xtatiladi",
+   "w": [
+    "Kasallarni aniqlash va izolyatsiya, aloqadorlarni kuzatish, dezinfeksiya va kerak bo'lsa profilaktik emlash",
+    "Aloqadorlar kuzatuvga olinadi, majburiy tibbiy ko'rikdan o'tkaziladi va kerak bo'lsa emlanadi",
+    "Faqat bemorlar izolyatsiya qilinadi, mahsulot esa muomalada qoldirilib, obyekt ishi davom ettiriladi"
+   ],
+   "x": "«mahsulot muomaladan olinadi, bemor yoki tashuvchi xodimlar ishdan chetlatiladi va obyekt ishi to'xtatiladi»"
+  },
+  {
+   "q": "Zaharlanish gumon qilinganda shifokor nechta masalani aniqlaydi?",
+   "c": "5 ta masalani aniqlaydi",
+   "w": [
+    "3 ta masalani aniqlaydi",
+    "7 ta masalani aniqlaydi",
+    "2 ta masalani aniqlaydi"
+   ],
+   "x": "«Amalda zaharlanish gumon qilinganda shifokor beshta masalani aniqlaydi»"
+  }
+ ],
+ "040": [
+  {
+   "q": "Zaharlanishni tekshirishdan birinchi navbatdagi maqsad nima?",
+   "c": "Kasallik yoyilib ketishini to'xtatish va kasallanish tashxisini asoslash",
+   "w": [
+    "Mahsulot sifati buzilishiga sabab bo'lgan sanitariya tartibi buzilishlarini aniqlash",
+    "Aybdor shaxsga nisbatan ma'muriy jazo qo'llash va jarima belgilash",
+    "Obyekt ekspluatatsiyasini bekor qilish va nazorat idoralari tekshiruvlari karraligini oshirish"
+   ],
+   "x": "«Zaharlanishni tekshirishdan birinchi navbatdagi maqsad kasallik yoyilib ketishini to'xtatish va kasallanish tashxisini asoslashdir»"
+  },
+  {
+   "q": "Zaharlanishni aniqlagan yoki gumon qilgan shifokor birinchi navbatda nima qilishi shart?",
+   "c": "Zudlik bilan davlat sanitariya-epidemiologiya nazoratini amalga oshiruvchi tashkilotni xabardor qilishi",
+   "w": [
+    "Gumon qilinayotgan ovqat namunalarini olib, kasallanganlarning qusuq massasini yig'ishi",
+    "Jabrlanganlarning oxirgi 48–72 soatdagi ovqat anamnezini batafsil to'plashi",
+    "Obyektning ishini vaqtincha to'xtatib, favqulodda sanitariya tekshiruvini o'tkazishi"
+   ],
+   "x": "«zudlik bilan davlat sanitariya-epidemiologiya nazoratini amalga oshiruvchi tashkilotni xabardor qilishi shart»"
+  },
+  {
+   "q": "Tekshiruvda namunalar nechta guruhga ajratiladi?",
+   "c": "Uchta guruhga: oziq-ovqat, jihoz va xodimlar tahlillari hamda kasallanganlarning materiallari",
+   "w": [
+    "Uchta guruhga: qon, peshob va najas, ya'ni faqat kasallanganlarning materiallari",
+    "Uchta guruhga: namuna, hujjat va ma'muriy jazo bo'yicha xulosa materiallari",
+    "Uchta guruhga: ovqat anamnezi, epidemiya holati va dastlabki tashxis ma'lumotlari"
+   ],
+   "x": "«Namunalar uchta guruhga ajratiladi: gumon qilinayotgan oziq-ovqat yoki uning tarkibiy qismlari; jihozlar, asbob-uskunalar, ish kiyimi, xodimlar qo'li yuvilgan suv va bakteriya tashuvchanlik tahlillari (najas, tomoq surtmasi); kasallanganlarning materiallari»"
+  },
+  {
+   "q": "Non, tuz, shakar va yorma kabilar qachon tekshiriladi?",
+   "c": "Faqat kimyoviy zaharlanish gumon qilinganda tekshiriladi",
+   "w": [
+    "Birinchi navbatda, har qanday zaharlanishda tekshiriladi",
+    "Mikrobli zaharlanish gumon qilinganda tekshiriladi",
+    "Oila a'zolari va hamkasblar orasida kasallik bo'lganda tekshiriladi"
+   ],
+   "x": "«non, tuz, shakar, yorma kabilar esa faqat kimyoviy zaharlanish gumon qilinganda tekshiriladi»"
+  },
+  {
+   "q": "O'tkir ovqat zaharlanishi tashxisi uchun yashirin davr qanday bo'lishi kerak?",
+   "c": "O'ta qisqa, 2–72 soat",
+   "w": [
+    "Qisqa, 24–48 soat",
+    "O'ta qisqa, 12–36 soat",
+    "Qisqa, 48–72 soat"
+   ],
+   "x": "«yashirin davrning o'ta qisqaligi (2–72 soat)»"
+  },
+  {
+   "q": "Oziq-ovqat obyektining favqulodda sanitariya tekshiruvida nima nazarda tutiladi?",
+   "c": "Gumon qilingan oziq-ovqatni ishlab chiqarish va muomalaning har bir bosqichini ekspertiza qilish",
+   "w": [
+    "Gumon qilinayotgan ovqat qoldiqlarini iste'moldan chiqarib tashlash va realizatsiyani taqiqlash",
+    "Jabrlanganlarni so'roqqa tutib, oxirgi 48–72 soatdagi ovqat anamnezini yig'ish",
+    "Tashxis uchun qon gemokulturasi olib, laboratoriyaga jo'natish va mahsulotni yo'qotish"
+   ],
+   "x": "«Bu favqulodda nazorat turi bo'lib, gumon qilingan oziq-ovqatni ishlab chiqarish va muomalaning har bir bosqichini ekspertiza qilishni nazarda tutadi»"
+  },
+  {
+   "q": "Sanitariya tekshiruvida nazoratning asosiy nuqtalari qaysilar?",
+   "c": "Xomashyo hujjatlari, saqlash sharoitlari va muddatlari, taomnoma va brakeraj jurnali",
+   "w": [
+    "Jabrlanganlar soni, paydo bo'lish vaqti, yashirin davr va klinik simptomlar dinamikasi",
+    "Qusuq massasi, najas, peshob va gemokultura uchun olinadigan qon namunalari",
+    "Aybdor shaxsga qo'llanadigan jarima va jinoiy javobgarlikka tortish hujjatlari"
+   ],
+   "x": "«Nazoratning asosiy nuqtalari xomashyo hujjatlari, saqlash sharoitlari va muddatlari, taomnoma va brakeraj jurnali, xodimlar tibbiy ko'riklari hamda ishlatiladigan suv»"
+  },
+  {
+   "q": "Mahsulot qachon «aybdor» deb tan olinadi?",
+   "c": "Mahsulotdan va kasallar materialidan o'xshash shtamm yoki birikma ajratilib, miqdori toksik dozaga mos bo'lganda",
+   "w": [
+    "Mahsulot boshqa korxonadan kelgan bo'lsa va xodim tomog'idan stafilokokk shtammi ajratilmaganda",
+    "Faqat jabrlanganlarning barchasiga umumiy bo'lgan mahsulot gumon qilingan sifatida chegaralanganda",
+    "Kasallar materialidan qo'zg'atuvchi ajratilib, mahsulot namunalarida esa o'xshash shtamm topilmaganda"
+   ],
+   "x": "«Agar mahsulotdan va kasallar materialidan o'xshash shtammlar yoki birikmalar ajratilsa va miqdori toksik boshlang'ich dozaga mos bo'lsa, dastlabki tashxis tasdiqlangan hisoblanadi»"
+  },
+  {
+   "q": "Tekshiruv davomida shifokor bemor yoki tashuvchilar va obyektga nisbatan qanday choralar ko'radi?",
+   "c": "Bemor yoki bakteriya tashuvchilarni ishdan chetlatadi va obyektning ishini to'xtatadi",
+   "w": [
+    "Jabrlanganlarni so'roqqa tutib, gumon qilinuvchi mahsulotni aniqlaydi va dastlabki tashxis qo'yadi",
+    "Aybdor shaxsga ma'muriy jazo (jarima) qo'llaydi va keyingi ishlar yo'nalishini belgilaydi",
+    "Gumon qilingan mahsulot olib kelingan boshqa hududdagi idoraga xabar berib, namuna oladi"
+   ],
+   "x": "«aniqlangan bemorlar yoki bakteriya tashuvchilarni ishdan chetlatadi va obyektning ishini zararsizlantirish hamda sabablarni bartaraf etishgacha to'xtatadi»"
+  },
+  {
+   "q": "Jabrlanganlar uchun og'ir oqibat (o'lim yoki nogironlik) bo'lgan hollarda aybdor shaxslar qanday javobgarlikka tortiladi?",
+   "c": "Jinoiy javobgarlikka tortiladi",
+   "w": [
+    "Ma'muriy jazo (jarima) qo'llanadi",
+    "Obyekt ekspluatatsiyasi bekor qilinadi",
+    "Faqat ishdan chetlatiladi"
+   ],
+   "x": "«Jabrlanganlar uchun og'ir oqibat (o'lim yoki nogironlik) bo'lgan hollarda aybdor shaxslar jinoiy javobgarlikka tortiladi»"
+  }
+ ]
+}
