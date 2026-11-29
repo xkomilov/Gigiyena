@@ -1,0 +1,104 @@
+{
+  "140": [
+    {
+      "q": "Ishlab chiqarish changi deb nimaga aytiladi?",
+      "c": "Ishlab chiqarishda hosil bo'lib, havoda muallaq turuvchi qattiq mayda zarrachalarga",
+      "w": [
+        "Qattiq jismlarning maydalanishi natijasida hosil bo'lgan zaryadli zarrachalarga",
+        "Yuqori haroratli jarayonlarda metall bug'larining sovishidan hosil bo'ladigan zarrachalarga",
+        "Nafas yo'llariga chuqur kiradigan 1–2 mkm li qattiq zarrachalarga"
+      ],
+      "x": "«Ishlab chiqarish changi deb ishlab chiqarish jarayonida hosil bo'ladigan va ma'lum vaqt havoda muallaq holatda turadigan qattiq mayda zarrachalarga aytiladi»"
+    },
+    {
+      "q": "Chang organizmga ta'siriga ko'ra qaysi turlarga bo'linadi?",
+      "c": "Fibrogen, zaharli, allergen, kanserogen, bezovta qiluvchi va ionlantiruvchi",
+      "w": [
+        "O'simlik changi, hayvon changi va sun'iy changlar (polimer, plastmassa)",
+        "Ko'rinadigan chang, mikroskopik chang va submikroskopik chang",
+        "Eruvchan, zaryadlangan va radioaktiv changlar hamda aralash changlar"
+      ],
+      "x": "«chang oltita turga bo'linadi: fibrogen, zaharli, allergen, kanserogen, bezovta qiluvchi (qitiqlovchi) va ionlantiruvchi»"
+    },
+    {
+      "q": "Kondensatsiya aerozoli qanday hosil bo'ladi?",
+      "c": "Yuqori haroratli jarayonlarda metall bug'larining sovishi va kondensatsiyalanishidan",
+      "w": [
+        "Qattiq jismlarning maydalanishi natijasida havoda zaryadli zarrachalar paydo bo'lishidan",
+        "Zarrachalarning yerga tushish tezligi og'irlik kuchi ta'sirida oshishidan",
+        "Yaxshi eriydigan changlarning qonga o'tib organizmdan chiqib ketishidan"
+      ],
+      "x": "«Kondensatsiya aerozoli yuqori haroratli jarayonlarda metall bug'larining sovishi va kondensatsiyalanishi natijasida havoda qattiq zarrachalar paydo bo'lishidir»"
+    },
+    {
+      "q": "Ko'rinadigan chang zarrachalarining kattaligi qancha?",
+      "c": "10 mkm dan yuqori",
+      "w": [
+        "0,25 mkm dan kichik",
+        "10 dan 0,25 mkm gacha",
+        "100 mkm dan yirik"
+      ],
+      "x": "«ko'rinadigan chang (kattaligi 10 mkm dan yuqori)»"
+    },
+    {
+      "q": "Fibrogenlik bo'yicha qanday kattalikdagi changlar juda xavfli hisoblanadi?",
+      "c": "1–2 mkm li changlar",
+      "w": [
+        "10 mkm dan yuqori changlar",
+        "100 mkm va undan yirik changlar",
+        "0,25 mkm dan kichik changlar"
+      ],
+      "x": "«fibrogenlik bo'yicha 1–2 mkm li changlar juda xavfli hisoblanadi»"
+    },
+    {
+      "q": "Eng agressiv fibrogen chang qaysi?",
+      "c": "Kvars changi",
+      "w": [
+        "Olmos changi",
+        "Kraxmal changi",
+        "Amorf kremniy changi"
+      ],
+      "x": "«erkin kristall kremniy oksidi, ya'ni kvars changi eng agressiv fibrogen changdir»"
+    },
+    {
+      "q": "Radioaktiv changning o'pka va limfotsitlarda to'planishi nimaga olib keladi?",
+      "c": "Ichki nurlanishga",
+      "w": [
+        "Pnevmokoniozga",
+        "Portlash va yonish xavfiga",
+        "Zaharliligining kamayishiga"
+      ],
+      "x": "«Bunday changning o'pka va limfotsitlarda to'planishi ichki nurlanishga olib keladi»"
+    },
+    {
+      "q": "Silikoz qaysi chang ta'sirida rivojlanadi?",
+      "c": "Erkin kremniy (IV) oksidi ta'sirida",
+      "w": [
+        "Ko'mir changi, ya'ni antrakoz ta'sirida",
+        "Paxta changi, ya'ni bissinoz ta'sirida",
+        "Metall changlari, ya'ni berilliyoz ta'sirida"
+      ],
+      "x": "«silikoz (erkin kremniy (IV) oksidi ta'sirida)»"
+    },
+    {
+      "q": "Paxta changidan qaysi pnevmokonioz kelib chiqadi?",
+      "c": "Bissinoz kasalligi",
+      "w": [
+        "Antrakoz kasalligi",
+        "Tabakoz kasalligi",
+        "Aminoz kasalligi"
+      ],
+      "x": "«bissinoz (organik changlar: un — aminoz, tamaki — tabakoz, paxta — bissinoz)»"
+    },
+    {
+      "q": "Changga qarshi kurash qaysi yo'nalishdagi tadbirlar bilan olib boriladi?",
+      "c": "Texnologik, sanitar-texnik va tibbiy-profilaktik",
+      "w": [
+        "Mahalliy, umumiy va shaxsiy himoya tadbirlari",
+        "Organik, sun'iy va aralash tadbirlar",
+        "Fizik, kimyoviy va radioaktiv tadbirlar"
+      ],
+      "x": "«chang kasalliklarining oldini olish uch yo'nalishdagi tadbirlar majmuasi bilan olib boriladi: texnologik, sanitar-texnik va tibbiy-profilaktik»"
+    }
+  ]
+}

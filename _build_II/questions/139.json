@@ -1,0 +1,104 @@
+{
+  "139": [
+    {
+      "q": "Ishlab chiqarish toksikologiyasining maqsadi nima?",
+      "c": "Kimyoviy moddalar bilan zararsiz ish sharoitlarini yaratish",
+      "w": [
+        "Zararli moddalarning organizmga kirish yo'llarini aniqlash",
+        "Zaharlanishlarni davolash masalalari bilan shug'ullanish",
+        "Og'ir metallar ta'sirini ekotizimda o'rganish"
+      ],
+      "x": "«Ishlab chiqarish toksikologiyasining maqsadi kimyoviy moddalarni ishlab chiqarishda va qo'llashda zararsiz ish sharoitlarini yaratishdir»"
+    },
+    {
+      "q": "Og'ir metallar guruhiga qaysilar kiradi?",
+      "c": "Qo'rg'oshin, simob, xrom, marganets va ularning birikmalari",
+      "w": [
+        "Selen, germaniy, tellur, mis va ularning birikmalari",
+        "Surik, belila, bronza, latun va ularning birikmalari",
+        "Simob, xlorli ohak, bronza, latun va ularning birikmalari"
+      ],
+      "x": "«Bu guruhga qo'rg'oshin, simob, xrom, marganets va ularning birikmalari kiradi»"
+    },
+    {
+      "q": "Qo'rg'oshin organizmga asosan qaysi yo'l orqali kiradi?",
+      "c": "Nafas yo'llari orqali aerozol ko'rinishida",
+      "w": [
+        "Hazm yo'li orqali ifloslangan ovqat",
+        "Ishqalangan teri orqali, qo'l bilan chekkanda",
+        "Ichak yo'li va siydik yo'llari orqali"
+      ],
+      "x": "«Qo'rg'oshin organizmga asosan nafas yo'llari orqali dezintegratsion yoki kondensatsion aerozol ko'rinishida kiradi»"
+    },
+    {
+      "q": "Qo'rg'oshin bilan surunkali zaharlanish nima deb ataladi?",
+      "c": "Saturnizm deb ataladi",
+      "w": [
+        "Merkurializm deb ataladi",
+        "Mikrosaturnizm deb ataladi",
+        "Eretizm deb ataladi"
+      ],
+      "x": "«surunkali zaharlanish ko'p uchraydi va u saturnizm deb ataladi»"
+    },
+    {
+      "q": "Simob bilan zaharlanish kasalligi nima deyiladi?",
+      "c": "Merkurializm deyiladi",
+      "w": [
+        "Saturnizm deyiladi",
+        "Mikrosaturnizm deyiladi",
+        "Simobli eretizm deyiladi"
+      ],
+      "x": "«simob bilan zaharlanish kasalligi merkurializm deyiladi»"
+    },
+    {
+      "q": "Qo'rg'oshinning havodagi ruxsat etilgan chegaraviy konsentratsiyasi qancha?",
+      "c": "Havodagi chegaraviy konsentratsiya 0,1 mg/m³",
+      "w": [
+        "Konsentratsiya 0,01 mg/m³ havoda",
+        "Havodagi miqdor 1,5 mg/m³ dan oshmasligi",
+        "Ruxsat etilgan qiymat 18 mg/m³ havoda"
+      ],
+      "x": "«havodagi ruxsat etilgan chegaraviy konsentratsiya 0,1 mg/m³»"
+    },
+    {
+      "q": "Siydikda qancha simob bo'lsa, zaharlanishning birinchi belgilari haqida gapirish mumkin?",
+      "c": "0,01 mg/l va undan ortiq",
+      "w": [
+        "0,1 mg/l va undan ortiq",
+        "1 mg/l va undan ortiq",
+        "18 mg/l va undan ortiq"
+      ],
+      "x": "«siydikda 0,01 mg/l va undan ortiq simob bo'lsa, zaharlanishning birinchi belgilari haqida gapirish mumkin»"
+    },
+    {
+      "q": "Simob bilan ishlaydigan xonalarda ish joyi harorati necha °C dan oshmasligi kerak?",
+      "c": "18 °C dan oshmasligi",
+      "w": [
+        "20 °C dan oshmasligi",
+        "25 °C dan oshmasligi",
+        "40 °C dan oshmasligi"
+      ],
+      "x": "«ish joyi harorati 18 °C dan oshmasligi»"
+    },
+    {
+      "q": "Ochiq simob bilan ishlashga kimlar qo'yilmaydi?",
+      "c": "Ayollar va o'smirlar",
+      "w": [
+        "Stomatologlar va bosmaxona xodimlari",
+        "Mashinasozlik va akkumulyator xodimlari",
+        "Elektr lampalar ishlab chiqaruvchi xodimlar"
+      ],
+      "x": "«Ochiq simob bilan ishlashga ayollar va o'smirlar qo'yilmaydi»"
+    },
+    {
+      "q": "Qo'rg'oshin bilan zaharlanishning ilk belgilaridan biri qaysi?",
+      "c": "Milkda qo'rg'oshin hoshiyasi paydo bo'lishi",
+      "w": [
+        "Qo'l va qovoq tremori hamda eretizm paydo bo'lishi",
+        "Siydikda simob miqdorining 0,01 mg/l bo'lishi",
+        "Ishtaha yo'qolishi va ozib ketish hamda stomatit"
+      ],
+      "x": "«milkda qo'rg'oshin hoshiyasining paydo bo'lishi»"
+    }
+  ]
+}
