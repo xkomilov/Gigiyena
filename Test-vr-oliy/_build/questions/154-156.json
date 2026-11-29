@@ -1,0 +1,308 @@
+{
+ "154": [
+  {
+   "q": "Kun tartibining ikki yetakchi omili qaysilar?",
+   "c": "Adekvat jismoniy harakatchanlik va yetarli uyqu",
+   "w": [
+    "Ovqatlanish tartibi va havoda bo'lish vaqti",
+    "Majburiy mashg'ulotlar va bo'sh vaqt",
+    "Ish qobiliyati va emotsional holat"
+   ],
+   "x": "«Kun tartibining ikki yetakchi omili — adekvat jismoniy harakatchanlik va yetarli uyqu»"
+  },
+  {
+   "q": "3–7 yoshdagi bolalarning uzluksiz uyg'oq bo'lishining eng ko'p davomiyligi qancha?",
+   "c": "5,5–6 soat",
+   "w": [
+    "2–2,5 soat",
+    "3–4 soat",
+    "5–6 soat"
+   ],
+   "x": "«3–7 yoshdagi bolalarning uzluksiz uyg'oq bo'lishining eng ko'p davomiyligi 5,5–6 soat»"
+  },
+  {
+   "q": "Maktabgacha ta'lim muassasasida ochiq havoda sayr kuniga qancha bo'ladi?",
+   "c": "Kamida 3–4 soat",
+   "w": [
+    "Kamida 5–6 soat",
+    "Kamida 2–2,5 soat",
+    "Kamida 1,5 soat"
+   ],
+   "x": "«Ochiq havoda sayr kuniga kamida 3–4 soat bo'ladi»"
+  },
+  {
+   "q": "Harakatchan o'yinlar sayrning qaysi qismida o'tkaziladi?",
+   "c": "Sayrning oxirida, bolalar xonaga qaytishidan oldin",
+   "w": [
+    "Sayrning boshida, kunduzgi uyqudan keyin",
+    "Uyqudan oldin yotoqxonada",
+    "Bolalar uyga ketishidan oldin yotoqxonada"
+   ],
+   "x": "«harakatchan o'yinlar sayrning oxirida bolalar xonaga qaytishidan oldin o'tkaziladi»"
+  },
+  {
+   "q": "Maktabgacha yoshdagi bolalarning sutkalik umumiy uyqusi qancha?",
+   "c": "12–12,5 soat",
+   "w": [
+    "11,5 soat",
+    "18–16,5 soat",
+    "14–13 soat"
+   ],
+   "x": "«Maktabgacha yoshdagi bolalarning sutkalik umumiy uyqusi 12–12,5 soat»"
+  },
+  {
+   "q": "Uyquga qiyin ketadigan bolalar qanday yotqiziladi?",
+   "c": "Birinchi yotqiziladi va oxirida ko'tariladi",
+   "w": [
+    "Oxirida yotqiziladi va birinchi ko'tariladi",
+    "Faqat kunduzgi uyquda yotqiziladi",
+    "Uyqudan oldin harakatchan o'yin o'tkaziladi"
+   ],
+   "x": "«uyquga qiyin ketadigan va yengil uxlaydigan bolalar birinchi yotqiziladi va oxirida ko'tariladi»"
+  },
+  {
+   "q": "Katta (5–6 yosh) va tayyorlov guruhlarida uyqu uchun qancha vaqt ajratiladi?",
+   "c": "11,5 soat",
+   "w": [
+    "10 soat",
+    "14,5–13,5 soat",
+    "18–16,5 soat"
+   ],
+   "x": "«katta (5–6 yosh) va tayyorlov (6–7 yosh) guruhlarida 11,5 soat»"
+  },
+  {
+   "q": "Hayotning birinchi yilidagi bolalar havoda sutkada kamida qancha bo'lishi kerak?",
+   "c": "Kamida 5–6 soat",
+   "w": [
+    "Kamida 3–4 soat",
+    "Kamida 2 soat",
+    "Kamida 8–12 soat"
+   ],
+   "x": "«Hayotning birinchi yilidagi bolalar havoda sutkada kamida 5–6 soat bo'lishi kerak»"
+  },
+  {
+   "q": "11–14 yoshdagi o'quvchilarning uyqu davomiyligi qancha?",
+   "c": "10–9 soat",
+   "w": [
+    "11–10 soat",
+    "9–8 soat",
+    "14–13 soat"
+   ],
+   "x": "«11–14 yoshda 10–9 soat»"
+  },
+  {
+   "q": "Kichik maktab yoshida ochiq havoda bo'lishning umumiy davomiyligi qancha?",
+   "c": "Kamida 3–3,5 soat",
+   "w": [
+    "Kamida 2,5–3 soat",
+    "Kamida 2–2,5 soat",
+    "Kamida 1–1,5 soat"
+   ],
+   "x": "«Ochiq havoda bo'lishning umumiy davomiyligi kichik maktab yoshida kamida 3–3,5 soat»"
+  }
+ ],
+ "155": [
+  {
+   "q": "Organizm tashqi muhitga qanday boshqaruv vositasida moslashadi?",
+   "c": "Asab va gumoral boshqaruv vositasida",
+   "w": [
+    "Asab to'qimasi va funksional tizimlar vositasida",
+    "Trenirovka va chiniqtirish vositasida",
+    "Tashqi muhit bilan aloqa vositasida"
+   ],
+   "x": "«Organizm tashqi muhitga asab va gumoral boshqaruv vositasida doimo moslashib boradi»"
+  },
+  {
+   "q": "Bolalar gigiyenasida moslashish qanday tushunilishi kerak?",
+   "c": "Omillarga tezroq va tejamliroq reaksiya",
+   "w": [
+    "Sezgirlikning pasayishi va qo'zg'alish bo'sag'asining ko'tarilishi",
+    "Sezgirlikning oshishi va qo'zg'alish bo'sag'asining pasayishi",
+    "Omillarga tezroq, lekin tejamsizroq reaksiya"
+   ],
+   "x": "«omillarga tezroq va tejamliroq, ya'ni takomillashtirilgan reaksiya»"
+  },
+  {
+   "q": "Yosh bolalarda chiniqtirish samarasi qancha saqlanadi?",
+   "c": "Chiniqtirish samarasi 3–10 kun saqlanadi",
+   "w": [
+    "Chiniqtirish samarasi 1–2 kun saqlanadi",
+    "Chiniqtirish samarasi 30 kun saqlanadi",
+    "Chiniqtirish samarasi 6–7 kun saqlanadi"
+   ],
+   "x": "«chiniqtirish samarasi 3–10 kun saqlanadi»"
+  },
+  {
+   "q": "Dezadaptatsiya reaksiyalari qaysi kunlarda kuzatiladi?",
+   "c": "Har bir ta'tildan keyingi dastlabki kunlarda",
+   "w": [
+    "Har bir ta'tildan oldingi dastlabki kunlarda",
+    "Yil o'rtasidagi dastlabki kunlarda",
+    "Maktabdan qaytgandan keyingi dastlabki kunlarda"
+   ],
+   "x": "«Har bir ta'tildan keyingi dastlabki kunlarda ish qobiliyati biroz pasayadi»"
+  },
+  {
+   "q": "Dezadaptatsiya reaksiyalari qachon aniqroq namoyon bo'ladi?",
+   "c": "Tanaffus qancha uzoq bo'lsa",
+   "w": [
+    "Tanaffus qancha qisqa bo'lsa",
+    "Tanaffus qisqa va yengil bo'lsa",
+    "Tanaffus uzoq va yengil bo'lsa"
+   ],
+   "x": "«tizimli o'quv faoliyatidagi tanaffus qanchalik uzoq bo'lsa, shunchalik aniq namoyon bo'ladi»"
+  },
+  {
+   "q": "6–7 yoshda yozishning uzluksiz davomiyligi qancha bo'lishi kerak?",
+   "c": "5 daqiqagacha",
+   "w": [
+    "10 daqiqagacha",
+    "15 daqiqagacha",
+    "25–30 daqiqagacha"
+   ],
+   "x": "«yozish uzluksiz davomiyligi 6–7 yoshda 5 daqiqagacha»"
+  },
+  {
+   "q": "Birinchi sinf o'quvchisi nega yozishga qiynaladi?",
+   "c": "Qo'l panjasining mayda mushaklari yaxshi rivojlanmagan",
+   "w": [
+    "Qo'l panjasining mayda mushaklari yaxshi rivojlangan",
+    "Maktabga moslashish davri yaxshi o'tgan",
+    "Bosh miya po'stlog'i hujayralari yaxshi rivojlangan"
+   ],
+   "x": "«Birinchi sinf o'quvchisi hali yozishga qiynaladi, chunki 6–7 yoshda qo'l panjasining mayda mushaklari yaxshi rivojlanmagan»"
+  },
+  {
+   "q": "Biologik ritm deb nimaga aytiladi?",
+   "c": "Organizm faoliyati intensivligining o'zini-o'zi qo'llab-quvvatlovchi takrorlanuvchi o'zgarishi",
+   "w": [
+    "Organizm faoliyati intensivligining bir marta bo'ladigan o'zgarishi va qaytmasligi",
+    "Bosh miya katta yarim sharlari po'stlog'i faolligining tushlikdan keyin pasayishi",
+    "Kun tartibining ma'lum vaqt oralig'ida qat'iy takrorlanuvchi dasturi"
+   ],
+   "x": "«biologik ritm deb organizm faoliyati intensivligining ma'lum vaqt oralig'ida o'zini-o'zi qo'llab-quvvatlovchi va shu vaqt o'tgach takrorlanuvchi o'zgarishiga aytiladi»"
+  },
+  {
+   "q": "Yaslilarga, bog'chaga yoki maktabga kirish o'sishga qanday ta'sir qilishi mumkin?",
+   "c": "O'sishni bir necha haftaga sekinlashtirishi mumkin",
+   "w": [
+    "O'sishni bir necha haftaga tezlashtirishi mumkin",
+    "O'sishda sezilarli orqada qolishga olib kelmaydi",
+    "O'sishni neyroendokrin mexanizmlar yordamida tezlashtiradi"
+   ],
+   "x": "«yaslilarga, bolalar bog'chasiga yoki maktabga kirish kabi bola uchun psixologik murakkab holatlar o'sishni bir necha haftaga sekinlashtirishi mumkin»"
+  },
+  {
+   "q": "Moslashish davri qanday rejimda o'tishi kerak?",
+   "c": "Yengillashtirilgan rejimda",
+   "w": [
+    "Uzoq muddatli tanaffussiz rejimda",
+    "Yuklama oshirilgan rejimda",
+    "Davomiyligi uzaytirilgan rejimda"
+   ],
+   "x": "«moslashish davri esa yengillashtirilgan rejim bilan o'tishi kerak»"
+  }
+ ],
+ "156": [
+  {
+   "q": "Bolalarni MTMga birinchi marta qabul qilish qanday tibbiy xulosa asosida amalga oshiriladi?",
+   "c": "Hududiy davolash-profilaktika muassasasi xulosasi asosida",
+   "w": [
+    "Tarbiyachi va ota-onalar so'rovnomasi asosida o'tkaziladigan xulosa asosida",
+    "Maktab shifokori bergan sog'lig'i holati to'g'risidagi xulosa asosida",
+    "Bolalar muassasasi ota-onalari bergan xulosa asosida"
+   ],
+   "x": "«hududiy davolash-profilaktika muassasasi bergan sog'lig'i holati to'g'risidagi tibbiy xulosa asosida amalga oshirilishi tavsiya etiladi»"
+  },
+  {
+   "q": "Bolalarni har kuni ertalab qabul qilish (filtr)ni kim o'tkazadi?",
+   "c": "Tarbiyachilar",
+   "w": [
+    "Uchastka pediatri",
+    "Logoped",
+    "Ota-onalar"
+   ],
+   "x": "«uni tarbiyachilar o'tkazadi va ota-onalardan bolaning sog'lig'i haqida so'raydi»"
+  },
+  {
+   "q": "MTM guruhlarida 3 yoshgacha bolalar soni nechtadan ko'p bo'lmaydi?",
+   "c": "20 tadan",
+   "w": [
+    "25 tadan",
+    "30 tadan",
+    "15 tadan"
+   ],
+   "x": "«3 yoshgacha 20 tadan, 3 yoshdan oshganda 25 tadan»"
+  },
+  {
+   "q": "Maktabga o'quv yili boshiga qaysi yoshga to'lmagan bolalar maktabgacha ta'lim sharoitida o'qitiladi?",
+   "c": "6 yosh 6 oyga to'lmagan bolalar",
+   "w": [
+    "7 yoshga to'lmagan bolalar",
+    "5 yoshga to'lmagan bolalar",
+    "6 yosh 5 oyga to'lgan bolalar"
+   ],
+   "x": "«o'quv yili boshiga 6 yosh 6 oyga to'lmagan bolalarni o'qitish maktabgacha ta'lim muassasasi sharoitida»"
+  },
+  {
+   "q": "Kern–Irasek testi nechta topshiriqdan iborat?",
+   "c": "3 topshiriq",
+   "w": [
+    "2 topshiriq",
+    "6 topshiriq",
+    "9 topshiriq"
+   ],
+   "x": "«Kern–Irasek testi natijalari (odamchani chizish, qisqa iborani ko'chirish, nuqtalar guruhini ko'chirish — 3 topshiriq)»"
+  },
+  {
+   "q": "Kern–Irasek testida necha ball olgan bola o'qishga tayyor emas hisoblanadi?",
+   "c": "Testda 9 va undan ortiq ball",
+   "w": [
+    "Testda 3 ball va undan kam",
+    "Testda 6 ball va undan kam",
+    "Testda 15 ball va undan kam"
+   ],
+   "x": "«Kern–Irasek testida 9 va undan ortiq ball olgan»"
+  },
+  {
+   "q": "Birinchi chuqurlashtirilgan tekshiruv qachon o'tkaziladi?",
+   "c": "Maktabga kirishdan oldingi yilning oktabr–noyabr oylarida",
+   "w": [
+    "Maktabga kirishdan oldin aprel–may oylarida o'tkaziladi",
+    "Maktabga kirishdan oldingi yilning aprel–may oylarida",
+    "Maktabga kirishdan oldin oktabr–aprel oylarida"
+   ],
+   "x": "«Birinchi chuqurlashtirilgan tekshiruv maktabga kirishdan oldingi yilning oktabr–noyabr oylarida»"
+  },
+  {
+   "q": "Takroriy tibbiy ko'rik qachon o'tkaziladi?",
+   "c": "Maktabga kirishdan oldin aprel–may oylarida",
+   "w": [
+    "Maktabga kirishdan oldingi yilning oktabr–noyabr oylarida",
+    "Maktabga kirishdan oldin oktabr–noyabr oylarida",
+    "Maktabga kirishdan keyin oktabr–noyabr oylarida"
+   ],
+   "x": "«Takroriy tibbiy ko'rik maktabga kirishdan oldin (aprel–may oylarida)»"
+  },
+  {
+   "q": "Tovush talaffuzi nuqsonlari bilan kim shug'ullanadi?",
+   "c": "Logoped",
+   "w": [
+    "Tarbiyachi",
+    "Uchastka pediatri",
+    "Tarbiyachi yordamchisi"
+   ],
+   "x": "«tovush talaffuzi nuqsonlari bilan logoped shug'ullanadi»"
+  },
+  {
+   "q": "Biologik rivojlanishda orqada qolgan bolalar uchun so'nggi yilda bo'y o'sishi qanchadan kam bo'lsa maktabga qabul kechiktiriladi?",
+   "c": "4 sm dan kam",
+   "w": [
+    "12 sm dan kam",
+    "1 sm dan kam",
+    "10 sm dan kam"
+   ],
+   "x": "«so'nggi yilda bo'y o'sishi 4 sm dan kam»"
+  }
+ ]
+}
