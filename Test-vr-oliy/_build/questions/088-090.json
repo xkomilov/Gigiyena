@@ -1,0 +1,308 @@
+{
+ "088": [
+  {
+   "q": "Ishlab chiqarishdagi meteorologik omil deb nima aytiladi?",
+   "c": "Ish sharoitida ishlovchilarning issiqlik holatiga ta'sir etuvchi fizik omillar yig'indisi",
+   "w": [
+    "Havoning fizik holati va tashqi havo harorati yig'indisi",
+    "Texnologik jarayonning xususiyatlari va ish og'irligi kategoriyasi yig'indisi",
+    "Yashovchilar faoliyati va qurilish materiallarining xossalari yig'indisi"
+   ],
+   "x": "«Ishlab chiqarishdagi meteorologik omil deb ish sharoitida ishlovchilarning issiqlik holatiga ta'sir etuvchi fizik omillar yig'indisi aytiladi»"
+  },
+  {
+   "q": "Mikroiqlim asosan organizmning nimasiga ta'sir qiladi?",
+   "c": "Organizmning termoregulyatsiyasiga",
+   "w": [
+    "Suv-tuz almashinuviga va teri haroratiga",
+    "Nafas va yurak-qon tomir tizimlariga",
+    "Issiqlikni subyektiv his etishiga va kasallanishga"
+   ],
+   "x": "«Mikroiqlim asosan organizmning termoregulyatsiyasiga ta'sir qiladi»"
+  },
+  {
+   "q": "Turar joy mikroiqlimi nimalarga bog'liq?",
+   "c": "Joylashish xususiyati, qurilish materiallari xossalari, yashovchilar faoliyati va iqlim sharoiti",
+   "w": [
+    "Texnologik jarayon xususiyatlari, ish og'irligi kategoriyasi va issiqlik manbalari sirti",
+    "Havo harorati, namlik, harakat tezligi va issiqlik nurlanishi",
+    "Ish xonalari eskizi, o'lchash nuqtalari va asbob-uskunalar tekshiruvi"
+   ],
+   "x": "«uylarning joylashish xususiyatiga, qurilish materiallarining xossalariga, yashovchilar faoliyatiga va joyning iqlim sharoitiga bog'liq»"
+  },
+  {
+   "q": "Ishlab chiqarishda mikroiqlim asosan nimaga bog'liq?",
+   "c": "Texnologik jarayonning xususiyatlariga",
+   "w": [
+    "Yashovchilar faoliyatiga va qurilish materiallariga",
+    "Ish xonalari eskizi va o'lchash nuqtalariga",
+    "Tashqi havo harorati va ish kategoriyasiga"
+   ],
+   "x": "«Ishlab chiqarishda esa mikroiqlim asosan texnologik jarayonning xususiyatlariga bog'liq»"
+  },
+  {
+   "q": "Isituvchi mikroiqlimda teri harorati qanchagacha ko'tarilishi mumkin?",
+   "c": "Teri harorati 38 °C gacha ko'tariladi",
+   "w": [
+    "Teri harorati 30 °C gacha ko'tariladi",
+    "Teri harorati 34 °C gacha ko'tariladi",
+    "Teri harorati 14 °C gacha ko'tariladi"
+   ],
+   "x": "«teri harorati 38 °C gacha ko'tarilishi»"
+  },
+  {
+   "q": "Sovituvchi mikroiqlimda umumiy shamollash kasalliklari necha marta ko'p uchraydi?",
+   "c": "2,5 marta ko'p uchraydi",
+   "w": [
+    "2 marta ko'p uchraydi",
+    "3 marta ko'p uchraydi",
+    "5,5 marta ko'p uchraydi"
+   ],
+   "x": "«umumiy shamollash kasalliklari (2,5 marta ko'p) uchraydi»"
+  },
+  {
+   "q": "Tashqi havo harorati qanday bo'lsa, normalashda iliq davr hisoblanadi?",
+   "c": "+10 °C dan yuqori bo'lsa",
+   "w": [
+    "+10 °C dan past bo'lsa",
+    "+20 °C dan yuqori bo'lsa",
+    "+14 °C dan past bo'lsa"
+   ],
+   "x": "«tashqi havo harorati +10 °C dan yuqori bo'lsa iliq, past bo'lsa sovuq davr»"
+  },
+  {
+   "q": "Yo'l qo'yiladigan ko'rsatkichlar qachon qo'llanadi?",
+   "c": "Texnik, texnologik va iqtisodiy sabablarga ko'ra optimal sharoitni ta'minlash mumkin bo'lmaganda",
+   "w": [
+    "Barcha mintaqalarda ish joylariga tatbiq etilib, organizmning issiqlik holatini qulay saqlaganda",
+    "Ish og'irligi yengil kategoriyaga kirib, organizmning issiqlik holati qulay saqlanganda",
+    "Havo harakati tezligi va namlik optimal qiymatlardan yuqori ko'tarilib ketganda"
+   ],
+   "x": "«texnik, texnologik va iqtisodiy sabablarga ko'ra optimal sharoitni ta'minlash mumkin bo'lmaganda qo'llanadi»"
+  },
+  {
+   "q": "Mehnat sharoitlarining gigiyenik tasnifida issiqlik yuklamasi qaysi indeks bilan baholanadi?",
+   "c": "WBGT indeksi",
+   "w": [
+    "Samarali haroratlar indeksi",
+    "Kata-termometr indeksi",
+    "Issiqlik sezgisi indeksi"
+   ],
+   "x": "«issiqlik yuklamasi WBGT indeksi bilan baholanadi»"
+  },
+  {
+   "q": "Havo harakati tezligi qaysi asboblar bilan o'lchanadi?",
+   "c": "Anemometr va kata-termometr",
+   "w": [
+    "Psixrometr va gigrometr",
+    "Termometr va termograf",
+    "Gigrometr va gigrograf"
+   ],
+   "x": "«havo harakati tezligi anemometr va kata-termometr bilan o'lchanadi»"
+  }
+ ],
+ "089": [
+  {
+   "q": "Troposfera havosida azot necha foizni tashkil etadi?",
+   "c": "Azot 78,1 foiz",
+   "w": [
+    "Azot 21 foiz",
+    "Azot 0,04 foiz",
+    "Azot 15,4 foiz"
+   ],
+   "x": "«azot 78,1 foiz (78,08)»"
+  },
+  {
+   "q": "Atmosfera massasining 80 foizi qaysi qatlamda to'plangan?",
+   "c": "Troposferada",
+   "w": [
+    "Stratosferada",
+    "Ionosferada",
+    "Ozon qatlamida"
+   ],
+   "x": "«Troposferada atmosfera massasining 80 foizi to'plangan»"
+  },
+  {
+   "q": "Ozon qatlami qaysi balandlikda joylashgan?",
+   "c": "30–50 km balandlikda",
+   "w": [
+    "10–12 km balandlikda",
+    "2–4 km balandlikda",
+    "4–6 km balandlikda"
+   ],
+   "x": "«30–50 km balandlikda ozon qatlami joylashgan»"
+  },
+  {
+   "q": "Dengiz sathida kislorodning partsial bosimi qancha?",
+   "c": "213 gPa (160 mm Hg) ga yaqin",
+   "w": [
+    "160 gPa (213 mm Hg) ga yaqin",
+    "120 gPa (40 mm Hg) ga yaqin",
+    "100 gPa (80 mm Hg) ga yaqin"
+   ],
+   "x": "«213 gPa (160 mm Hg) ga yaqin»"
+  },
+  {
+   "q": "Balandlikning 2–4 km zonasi qanday nomlanadi?",
+   "c": "To'liq kompensatsiya zonasi",
+   "w": [
+    "Indifferent zona",
+    "Noto'liq kompensatsiya zonasi",
+    "Kritik zona"
+   ],
+   "x": "«2–4 km to'liq kompensatsiya zonasi»"
+  },
+  {
+   "q": "Azotning yuqori bosimdagi ta'siri qanday?",
+   "c": "Markaziy asab tizimiga narkotik ta'sir qiladi",
+   "w": [
+    "Qonda erib kesson kasalligini keltirib chiqaradi",
+    "Oqsillar tarkibiga kirib, to'g'ridan-to'g'ri o'zlashtiriladi",
+    "Nafas markazini qo'zg'atib, atsidozni keltirib chiqaradi"
+   ],
+   "x": "«yuqori bosimda markaziy asab tizimiga narkotik ta'sir qiladi»"
+  },
+  {
+   "q": "Karbonat angidrid havodan necha baravar og'ir?",
+   "c": "1,5 baravar og'ir",
+   "w": [
+    "2 baravar og'ir",
+    "3 baravar og'ir",
+    "4 baravar og'ir"
+   ],
+   "x": "«havodan 1,5 baravar og'ir»"
+  },
+  {
+   "q": "Karbonat angidridning qanday konsentratsiyasida hushdan ketish va o'lim bo'ladi?",
+   "c": "10–12 foizda",
+   "w": [
+    "0,5 foizda",
+    "1–2 foizda",
+    "3,4–4,7 foizda"
+   ],
+   "x": "«10–12 foizda hushdan ketish va o'lim bo'ladi»"
+  },
+  {
+   "q": "Ozon qatlami nimani yutadi?",
+   "c": "Qattiq kosmik nurlanish va ultrabinafsha nurlarning bir qismini",
+   "w": [
+    "Troposferadagi ifloslantiruvchi gazlar va azot oksidlarini",
+    "Ionosferadagi elektr o'tkazuvchanlik va ionlashgan havoni",
+    "Chiqarilgan havodagi karbonat angidrid va suv bug'larini"
+   ],
+   "x": "«U qattiq kosmik qisqa to'lqinli nurlanishni, shu jumladan ultrabinafsha nurlarning bir qismini yutadi»"
+  },
+  {
+   "q": "Atmosfera ifloslanishi boshqa muhit obyektlariga qaraganda nega kuchliroq?",
+   "c": "Barcha antropogen chiqindilar avvalo havoga tushadi",
+   "w": [
+    "Barcha ifloslantiruvchilar avvalo suv va ovqatga tushadi",
+    "Havodagi zararli moddalar jigarga tushib, qonga o'tadi",
+    "Korxonalar chiqindilari faqat aholi yashash punktlariga tarqaladi"
+   ],
+   "x": "«chunki barcha antropogen chiqindilar avvalo havoga tushadi»"
+  }
+ ],
+ "090": [
+  {
+   "q": "Odamlar bo'ladigan xona havosida karbonat angidrid uchun ruxsat etilgan chegaraviy konsentratsiya qancha?",
+   "c": "0,1 foiz",
+   "w": [
+    "0,5 foiz",
+    "1,5 foiz",
+    "0,03 foiz"
+   ],
+   "x": "«ruxsat etilgan chegaraviy konsentratsiya 0,1 foiz»"
+  },
+  {
+   "q": "Havodagi karbonat angidridning 0,1 foiz ruxsat etilgan miqdorini kim asoslagan?",
+   "c": "Nemis olimi M. Pettenkofer",
+   "w": [
+    "Rus olimi Nagorniy va Subotin",
+    "Nemis olimi Reberg va Kalmikov",
+    "Nemis olimi Subotin va Reberg"
+   ],
+   "x": "«uni XIX asr oxirida nemis olimi M. Pettenkofer asoslagan»"
+  },
+  {
+   "q": "Karbonat angidridning 0,1 foiz miqdori qanday belgilangan?",
+   "c": "Havo tozaligining mezoni sifatida",
+   "w": [
+    "Organizmga bevosita ta'siriga qarab",
+    "Zaharlanish belgilari chegarasi sifatida",
+    "Ish qobiliyati pasayishi mezoni sifatida"
+   ],
+   "x": "«balki havo tozaligining mezoni sifatida belgilangan»"
+  },
+  {
+   "q": "Toza havoda karbonat angidrid miqdori qanchagacha bo'ladi?",
+   "c": "0,07 foizgacha",
+   "w": [
+    "0,1 foizgacha",
+    "0,15 foizgacha",
+    "0,04 foizgacha"
+   ],
+   "x": "«Toza havoda CO₂ 0,07 foizgacha»"
+  },
+  {
+   "q": "Mo'tadil ifloslangan havoda umumiy mikrob soni qancha bo'ladi?",
+   "c": "Mikrob soni 7000 gacha",
+   "w": [
+    "Mikrob soni 3000 gacha",
+    "Mikrob soni 4000 gacha",
+    "Mikrob soni 7000 dan ortiq"
+   ],
+   "x": "«mikrob soni 7000 gacha»"
+  },
+  {
+   "q": "Turar joylarda havo almashinuvi karraligi soatiga qancha bo'lishi kerak?",
+   "c": "Soatiga 0,5–1",
+   "w": [
+    "Soatiga 2–3",
+    "Soatiga 5–6",
+    "Soatiga 20–30"
+   ],
+   "x": "«Turar joylarda almashinuv karraligi soatiga 0,5–1»"
+  },
+  {
+   "q": "Operatsiya xonalari va kinozallarda almashinuv karraligi qancha bo'lishi kerak?",
+   "c": "Karraligi 5–6 bo'lishi kerak",
+   "w": [
+    "Karraligi 2–3 bo'lishi kerak",
+    "Karraligi 0,5–1 bo'lishi kerak",
+    "Karraligi 20–30 bo'lishi kerak"
+   ],
+   "x": "«operatsiya xonalari va kinozallarda 5–6 bo'lishi kerak»"
+  },
+  {
+   "q": "Kalmikov ekspress usulida shpritsga nima olinadi?",
+   "c": "Fenolftaleinli ishqoriy eritma",
+   "w": [
+    "Fenolftaleinli kislotali eritma",
+    "Ammiak va indolli ishqoriy eritma",
+    "Skatol va merkaptanli kislotali eritma"
+   ],
+   "x": "«20 ml shpritsning yarmiga fenolftaleinli ishqoriy eritma olinib»"
+  },
+  {
+   "q": "Davolash muassasalari palatalarida deraza va fortochkalar orqali shamollatish qanchalik tez-tez o'tkaziladi?",
+   "c": "Sutkada kamida 4 marta",
+   "w": [
+    "Sutkada kamida 2 marta",
+    "Sutkada kamida 3 marta",
+    "Sutkada kamida 5 marta"
+   ],
+   "x": "«sutkada kamida 4 marta amalga oshiriladi»"
+  },
+  {
+   "q": "Operatsiya, tug'ruq va reanimatsiya xonalarida havo muhitining holati qanchalik tez-tez tekshiriladi?",
+   "c": "3 oyda bir marta",
+   "w": [
+    "Oyda bir marta",
+    "Sutkada bir marta",
+    "Sutkada 4 marta"
+   ],
+   "x": "«havo muhitining holati 3 oyda bir marta tekshiriladi»"
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "091": [
+  {
+   "q": "Atmosfera ifloslanishining qaysi guruhi eng ko'p sonli?",
+   "c": "Kimyoviy moddalar",
+   "w": [
+    "Chang",
+    "Radionuklidlar",
+    "Issiqlik ifloslanishi"
+   ],
+   "x": "«Kimyoviy moddalar — eng ko'p sonli guruh»"
+  },
+  {
+   "q": "Ko'p shaharlarda havo ifloslanishining 80–90 foizini nima tashkil qiladi?",
+   "c": "Avtotransport chiqindilari",
+   "w": [
+    "Sanoat korxonalari chiqindilari",
+    "Qishloq xo'jaligi agrokimyoviy ishlovi",
+    "Chorvachilik obyektlari chiqindilari"
+   ],
+   "x": "«avtotransport chiqindilari havo ifloslanishining 80–90 foizini tashkil qiladi»"
+  },
+  {
+   "q": "Shaharlarda havo harorati qishloq joyga qaraganda qanday?",
+   "c": "Bir necha daraja yuqori",
+   "w": [
+    "Bir necha daraja past",
+    "Bir necha foiz yuqori",
+    "Bir necha foiz past"
+   ],
+   "x": "«shaharlarda havo harorati qishloq joyga qaraganda bir necha daraja yuqori»"
+  },
+  {
+   "q": "Atmosferani ifloslaydigan zaharli moddalarning taxminan necha foizi transportdan chiqadi?",
+   "c": "Taxminan 40 foizi",
+   "w": [
+    "Taxminan 20 foizi",
+    "Taxminan 15 foizi",
+    "Taxminan 25 foizi"
+   ],
+   "x": "«taxminan 40 foizi transportdan»"
+  },
+  {
+   "q": "Avtomobil chiqindilari taxminan nechta gazdan iborat?",
+   "c": "200 ga yaqin gazdan",
+   "w": [
+    "10 000 ga yaqin gazdan",
+    "60 ga yaqin gazdan",
+    "560 ga yaqin gazdan"
+   ],
+   "x": "«Avtomobil chiqindilari 200 ga yaqin gazdan iborat»"
+  },
+  {
+   "q": "Avtomobil chiqindilari tarkibida benzinga qo'shiladigan qaysi modda bor?",
+   "c": "Tetraetil qo'rg'oshin",
+   "w": [
+    "Sulfid angidrid",
+    "Akrolein va formaldegid",
+    "Aromatik uglevodorodlar"
+   ],
+   "x": "«benzinga qo'shiladigan tetraetil qo'rg'oshin»"
+  },
+  {
+   "q": "Pastliklarda ifloslantiruvchilar nega to'planadi?",
+   "c": "Havo kam harakatlanadi",
+   "w": [
+    "Balandroq quvur chiqindilarni tarqatadi",
+    "Yog'ingarchilik chiqindilarni yuvib ketadi",
+    "Shamol tezligi va yo'nalishi o'zgaradi"
+   ],
+   "x": "«pastliklarda havo kam harakatlanadi va ifloslantiruvchi to'planadi»"
+  },
+  {
+   "q": "Harorat inversiyasi nimaga olib keladi?",
+   "c": "Vertikal havo almashinuvi qiyinlashadi",
+   "w": [
+    "Vertikal havo almashinuvi tezlashadi",
+    "Namlik va shamol tezligi kamayadi",
+    "Chiqindilar miqdori kamayadi"
+   ],
+   "x": "«harorat inversiyasi (vertikal havo almashinuvi qiyinlashadi)»"
+  },
+  {
+   "q": "Ustuvor ifloslantiruvchilar qanday moddalar?",
+   "c": "Eng ko'p chiqariladigan va xavfi yuqori moddalar",
+   "w": [
+    "Eng kam chiqariladigan va xavfi past moddalar",
+    "Havoga chiqarilishi taqiqlanadigan zaharli moddalar",
+    "O'z-o'zini tozalashda hosil bo'ladigan moddalar"
+   ],
+   "x": "«Ustuvor ifloslantiruvchilar — eng ko'p chiqariladigan va xavfi yuqori moddalar»"
+  },
+  {
+   "q": "Havoda bir necha moddaning ta'siri hisobga olinganda PDK ga nisbatlar yig'indisi qancha bo'lishi kerak?",
+   "c": "1 dan oshmasligi kerak",
+   "w": [
+    "2 dan oshmasligi kerak",
+    "5 dan oshmasligi kerak",
+    "10 dan oshmasligi kerak"
+   ],
+   "x": "«konsentratsiyalarning PDK ga nisbatlari yig'indisi 1 dan oshmasligi kerak»"
+  }
+ ],
+ "092": [
+  {
+   "q": "O'zbekistonda chiqindilar umumiy miqdorining 53 foizini nima tashkil qiladi?",
+   "c": "Uglerod oksidi",
+   "w": [
+    "Oltingugurt angidridi",
+    "Uglevodorodlar",
+    "Azot oksidlari"
+   ],
+   "x": "«Umumiy miqdorning 53 foizi uglerod oksidi»"
+  },
+  {
+   "q": "Oltingugurt gazining umumiy miqdorining necha foizi O'zbekistonga to'g'ri keladi?",
+   "c": "86 foizi",
+   "w": [
+    "60 foizi",
+    "53 foizi",
+    "15 foizi"
+   ],
+   "x": "«uning 86 foizi O'zbekistonga to'g'ri keladi»"
+  },
+  {
+   "q": "Ko'mir to'liq yonganda oxirgi mahsulot sifatida nima hosil bo'ladi?",
+   "c": "CO₂ va suv bug'i",
+   "w": [
+    "Is gazi va qurum",
+    "Qurum va qatronsimon moddalar",
+    "Yonmagan zarralar va uglevodorodlar"
+   ],
+   "x": "«oxirgi mahsulot sifatida CO₂ va suv bug'ini beradi»"
+  },
+  {
+   "q": "Havo yetarli bo'lmasa yoki harorat past bo'lsa, ko'p miqdorda nima hosil bo'ladi?",
+   "c": "Is gazi",
+   "w": [
+    "Sulfit angidrid",
+    "Azot oksidi",
+    "Ozon"
+   ],
+   "x": "«ko'p miqdorda is gazi»"
+  },
+  {
+   "q": "Metallurgiya kombinatida bir sutkada qancha is gazi chiqishi mumkin?",
+   "c": "1000–2500 tonna",
+   "w": [
+    "200 million tonna",
+    "717 ming tonna",
+    "380 ming tonna"
+   ],
+   "x": "«bir sutkada 1000–2500 tonna is gazi chiqishi mumkin»"
+  },
+  {
+   "q": "Ko'mir yonganda tarkibidagi oltingugurtning taxminan necha foizi atmosferaga ko'tariladi?",
+   "c": "Taxminan 90 foizi",
+   "w": [
+    "Taxminan 60 foizi",
+    "Taxminan 15 foizi",
+    "Taxminan 53 foizi"
+   ],
+   "x": "«ularning taxminan 90 foizi havo bilan aralashib»"
+  },
+  {
+   "q": "Azot oksidlari qaysi xususiyatli tabiiy moddalar guruhiga kiradi?",
+   "c": "Mutagen xususiyatli",
+   "w": [
+    "Fotokimyoviy xususiyatli",
+    "Ta'sirchan xususiyatli",
+    "Zaharli xususiyatli"
+   ],
+   "x": "«Azot oksidlari mutagen xususiyatli tabiiy moddalar guruhiga kiradi»"
+  },
+  {
+   "q": "Zaharli tumanlarda birinchi o'limlar qachon boshlangan?",
+   "c": "Uchinchi kunga kelib",
+   "w": [
+    "Birinchi kunga kelib",
+    "Ikkinchi kunga kelib",
+    "Ob-havo yaxshilangach"
+   ],
+   "x": "«birinchi o'limlar uchinchi kunga kelib boshlangan»"
+  },
+  {
+   "q": "Sanoati rivojlangan shaharlarda bolalar va kattalarda birinchi o'rinda qaysi kasalliklar turadi?",
+   "c": "Nafas a'zolari kasalliklari",
+   "w": [
+    "Teri kasalliklari",
+    "Yurak-qon tomir kasalliklari",
+    "Immun tizimi kasalliklari"
+   ],
+   "x": "«nafas a'zolari kasalliklari birinchi o'rinda (30–80 foiz)»"
+  },
+  {
+   "q": "Chiqindilarni kamaytirish uchun qanday yoqilg'ilar qo'llanadi?",
+   "c": "Kam oltingugurtli yoqilg'ilar",
+   "w": [
+    "Ko'p oltingugurtli yoqilg'ilar",
+    "Yuqori oltingugurtli ko'mir yoqilg'ilar",
+    "Ko'p oltingugurtli mazut yoqilg'ilar"
+   ],
+   "x": "«kam oltingugurtli yoqilg'ilar»"
+  }
+ ],
+ "093": [
+  {
+   "q": "Paxtaning 4–5-navlarida cho'p-xas va tuproq qancha bo'lishi mumkin?",
+   "c": "20 foizgacha cho'p-xas va tuproq",
+   "w": [
+    "6 foizgacha cho'p-xas va tuproq",
+    "35 foizgacha cho'p-xas va tuproq",
+    "80 foizgacha cho'p-xas va tuproq"
+   ],
+   "x": "«20 foizgacha cho'p-xas va turli tarkibli tuproq bo'lishi mumkin»"
+  },
+  {
+   "q": "Dispersligi bo'yicha ko'rinadigan chang zarralari qanday o'lchamda?",
+   "c": "10 mkm dan yirik",
+   "w": [
+    "10–0,25 mkm",
+    "0,25 mkm dan kichik",
+    "5 mkm gacha"
+   ],
+   "x": "«ko'rinadigan chang (10 mkm dan yirik)»"
+  },
+  {
+   "q": "Fibrogenlik jihatidan qaysi zarralar eng xavfli?",
+   "c": "1–2 mkm li zarralar",
+   "w": [
+    "0,25 mkm dan kichik zarralar",
+    "10 mkm dan yirik zarralar",
+    "0,1–100 mkm li zarralar"
+   ],
+   "x": "«1–2 mkm li zarralar fibrogenlik jihatidan eng xavfli»"
+  },
+  {
+   "q": "Alveolalarga asosan qanday kattalikdagi zarralar kiradi?",
+   "c": "5 mkm gacha zarralar",
+   "w": [
+    "10 mkm gacha zarralar",
+    "10–0,25 mkm li zarralar",
+    "100 mkm gacha zarralar"
+   ],
+   "x": "«Alveolalarga asosan 5 mkm gacha zarralar kiradi»"
+  },
+  {
+   "q": "Qaysi zarralar og'irlik kuchi ta'sirida tez cho'kadi?",
+   "c": "100 mkm dan yirik zarralar",
+   "w": [
+    "0,25–0,1 mkm va kichik zarralar",
+    "0,1–100 mkm zarralar",
+    "1–2 mkm li zarralar"
+   ],
+   "x": "«100 mkm dan yirik zarralar og'irlik kuchi ta'sirida tez cho'kadi»"
+  },
+  {
+   "q": "Nam sedimentatsiyada qaysi yog'ingarchilik eng yaxshi hisoblanadi?",
+   "c": "Qor parchalari va uzoq mayda yomg'ir",
+   "w": [
+    "Og'irlik kuchi ta'sirida tushadigan zarralar",
+    "Quruq sedimentatsiya va yirik zarralar",
+    "Suv, o'simlik mahsulotlari va tuproq ifloslanishi"
+   ],
+   "x": "«qor parchalari va uzoq mayda yomg'ir eng yaxshi»"
+  },
+  {
+   "q": "Atmosfera changi miqdori qaysi usulda aniqlanadi?",
+   "c": "Filtrda ushlangan changni tortish usulida",
+   "w": [
+    "Mikroskopda zarralarni o'lchash usulida",
+    "Atseton bug'i yordamida preparat tayyorlash usulida",
+    "Siklonlar yordamida chang tutish usulida"
+   ],
+   "x": "«filtr sathida ushlangan chang tortish usuli bilan topiladi»"
+  },
+  {
+   "q": "Yirik muallaq zarralar uchun qaysi qurilma qo'llanadi?",
+   "c": "Siklonlar",
+   "w": [
+    "Elektr filtrlari",
+    "Skrubberlar",
+    "Mato filtrlari"
+   ],
+   "x": "«siklonlar (yirik muallaq zarralar uchun)»"
+  },
+  {
+   "q": "Ultrabinafsha nur kamayganda bolalarda qaysi kasallik ko'payadi?",
+   "c": "Raxit",
+   "w": [
+    "Allergiya",
+    "Kamqonlik",
+    "Fibroz"
+   ],
+   "x": "«D vitaminining yetarli sintez qilinmasligi raxitga olib keladi»"
+  },
+  {
+   "q": "Daraxtlar uch-to'rt qator, butalar ikki qator ekilsa, yozda atmosfera havosi necha foiz tozalanadi?",
+   "c": "40–60 foiz",
+   "w": [
+    "10–15 foiz",
+    "30–80 foiz",
+    "6–35 foiz"
+   ],
+   "x": "«yozda atmosfera havosi 40–60 foiz, qishda 10–15 foiz tozalanadi»"
+  }
+ ]
+}
