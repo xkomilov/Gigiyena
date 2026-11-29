@@ -1,0 +1,308 @@
+{
+ "145": [
+  {
+   "q": "Salomatlik nimalar bilan belgilanadi?",
+   "c": "Funksiyalarning yaxshi darajasi va jismoniy rivojlanish uyg'unligi",
+   "w": [
+    "Funksional og'ishlar bo'lmasligi va kasalliklar yo'qligi",
+    "Surunkali kasalliklar bor-yo'qligini bilish va morfologik rivojlanish",
+    "Morfologik rivojlanish va funksional qobiliyat darajasi"
+   ],
+   "x": "«turli tizimlar funksiyalarining yaxshi darajasi hamda jismoniy rivojlanishning uyg'unligi bilan ham belgilanadi»"
+  },
+  {
+   "q": "JSST ta'rifiga ko'ra salomatlik nima?",
+   "c": "To'liq jismoniy, ruhiy va ijtimoiy farovonlik holati",
+   "w": [
+    "Kasallik va jarohatlar yo'qligi holati",
+    "Organizm funksiyalarining tashqi muhit bilan muvozanati",
+    "Biologik yoshga mos hayotiy faoliyat holati"
+   ],
+   "x": "«to'liq jismoniy, ruhiy va ijtimoiy farovonlik holatidir»"
+  },
+  {
+   "q": "Salomatlikning aniqlovchi belgilariga qaysilar kiradi?",
+   "c": "Kasallikning yo'qligi, uyg'un rivojlanish, normal funksiyalar",
+   "w": [
+    "Kasallanish chastotasi, murojaat va kasalxonaga yotqizish",
+    "Salomatlik indeksi va kasallanish ko'rsatkichlari",
+    "Jismoniy rivojlanish ko'rsatkichlari va nogironlik ma'lumotlari"
+   ],
+   "x": "«tekshiruv paytida hech qanday kasallikning yo'qligi; uyg'un va yoshga mos rivojlanish (jismoniy va ruhiy); funksiyalarning normal darajasi; kasalliklarga moyillikning yo'qligi»"
+  },
+  {
+   "q": "Salomatlik indeksi nima?",
+   "c": "Bir yil davomida kasal bo'lmagan bolalarning tekshirilganlar orasidagi ulushi",
+   "w": [
+    "Surunkali kasalliklar va funksional og'ishlar chastotasi",
+    "Bolalar nogironligi ma'lumotlari ulushi",
+    "Kasalxonaga yotqizilgan bolalarning tekshirilganlar orasidagi ulushi"
+   ],
+   "x": "«salomatlik indeksi (bir yil davomida kasal bo'lmagan bolalarning tekshirilganlar orasidagi ulushi, foizda)»"
+  },
+  {
+   "q": "Jamoat salomatligi tushunchasi bo'yicha kim fikr bildirgan?",
+   "c": "Akademik Yu. P. Lisitsin",
+   "w": [
+    "Akademik Yu. E. Veltishchev",
+    "Rossiya Tibbiyot fanlari akademiyasi",
+    "Bolalar salomatligi ilmiy markazi"
+   ],
+   "x": "«Akademik Yu. P. Lisitsin fikricha, jamoat salomatligi individual salomatlik belgilari yig'indisidan tashkil topsa-da»"
+  },
+  {
+   "q": "Akademik Yu. E. Veltishchev salomatlikni qanday ta'riflaydi?",
+   "c": "Bolaning biologik yoshiga mos hayotiy faoliyat holati",
+   "w": [
+    "Kasallik va jarohatlar yo'qligi holati",
+    "To'liq jismoniy, ruhiy va ijtimoiy farovonlik",
+    "Organizm funksiyalarining tashqi muhit bilan muvozanati"
+   ],
+   "x": "«salomatlik — bolaning biologik yoshiga mos hayotiy faoliyat holati»"
+  },
+  {
+   "q": "Amaliyotda bolalar aholisi salomatligi dinamikasi ko'pincha nima bo'yicha baholanadi?",
+   "c": "Kasallanish bo'yicha",
+   "w": [
+    "Jismoniy rivojlanish bo'yicha",
+    "Nogironlik bo'yicha",
+    "Salomatlik guruhlari bo'yicha"
+   ],
+   "x": "«Amaliyotda bolalar aholisi salomatligi dinamikasi ko'pincha kasallanish bo'yicha baholanadi»"
+  },
+  {
+   "q": "Rivojlanishning kritik holatlari nima?",
+   "c": "Kasalliklarni taqlid qiluvchi, lekin ulardan farq qiluvchi holatlar",
+   "w": [
+    "Geteroxroniyalar fazalari almashinuvi holatlari",
+    "Kasalliklarni taqlid qiluvchi surunkali yuqumli holatlar",
+    "Davolashsiz tuzalmaydigan surunkali kasalliklar"
+   ],
+   "x": "«Kattalardan farqli ravishda bolaga kasalliklarni taqlid qiluvchi, lekin aslida ulardan farq qiluvchi alohida holatlar xos»"
+  },
+  {
+   "q": "Jismoniy rivojlanishni baholashda nimalar hisobga olinadi?",
+   "c": "Biologik yetuklik darajasi va morfofunksional uyg'unlik",
+   "w": [
+    "Kasallanish chastotasi va murojaat soni",
+    "Salomatlik indeksi va nogironlik ma'lumotlari",
+    "Jismoniy rivojlanish va kasalxonaga yotqizish chastotasi"
+   ],
+   "x": "«uni baholashda biologik yetuklik darajasi va bolalar morfofunksional holatining uyg'unligi hisobga olinadi»"
+  },
+  {
+   "q": "Maktab o'quvchilari salomatligi ustidan davriy tibbiy kuzatuvlar nimaga imkon beradi?",
+   "c": "Umumiy qonuniyatlarni aniqlashga",
+   "w": [
+    "Funksional qobiliyatni aniqlashga",
+    "Sog'lomlashtirish tadbirlarini o'tkazishga",
+    "Nogironlik ma'lumotlarini yig'ishga"
+   ],
+   "x": "«bolalar kontingenti rivojlanishi va salomatligi shakllanishining umumiy qonuniyatlarini aniqlashga imkon beradi»"
+  }
+ ],
+ "146": [
+  {
+   "q": "Salomatlik guruhlarining birinchisiga qaysi bolalar kiradi?",
+   "c": "Normal rivojlanishga ega, og'ishlari bo'lmagan sog'lom bolalar",
+   "w": [
+    "Surunkali kasalliklari remissiya bosqichidagi bolalar",
+    "Surunkali kasalliklari faol bosqichdagi bolalar",
+    "Nogiron bolalar"
+   ],
+   "x": "«Birinchi salomatlik guruhiga normal jismoniy va ruhiy rivojlanishga ega, anatomik nuqsonlari, funksional va morfofunksional og'ishlari bo'lmagan sog'lom bolalar kiradi»"
+  },
+  {
+   "q": "Ikkinchi salomatlik guruhiga qaysi bolalar kiradi?",
+   "c": "Surunkali kasalliklari yo'q, ayrim funksional buzilishlari bor bolalar",
+   "w": [
+    "Normal rivojlanishga ega, anatomik nuqsonlari bo'lmagan sog'lom bolalar",
+    "Og'ir surunkali kasalliklari va aniq dekompensatsiyasi bor bolalar",
+    "Surunkali kasalliklari faol bosqichda bo'lgan bolalar"
+   ],
+   "x": "«Ikkinchi guruhga surunkali kasalliklari yo'q, ammo ayrim funksional va morfofunksional buzilishlari bor bolalar»"
+  },
+  {
+   "q": "Uchinchi salomatlik guruhiga qaysi bolalar kiradi?",
+   "c": "Kamdan-kam zo'rayadigan kompensatsiyalangan surunkali kasalliklari bor bolalar",
+   "w": [
+    "Surunkali kasalliklari yo'q, ammo funksional buzilishlari bor bolalar",
+    "Surunkali kasalliklari faol bosqichda bo'lgan bolalar",
+    "Doimiy terapiyani talab qiladigan dekompensatsiyalangan bolalar"
+   ],
+   "x": "«klinik remissiya bosqichidagi, kamdan-kam zo'rayadigan, funksional imkoniyatlari saqlangan yoki kompensatsiyalangan»"
+  },
+  {
+   "q": "Beshinchi salomatlik guruhiga qaysi bolalar kiradi?",
+   "c": "Og'ir surunkali kasalliklari bor, klinik remissiyalari kam, zo'rayadigan bolalar",
+   "w": [
+    "Surunkali kasalliklari remissiya bosqichida, funksional imkoniyatlari saqlangan bolalar",
+    "Normal jismoniy va ruhiy rivojlanishga ega sog'lom bolalar",
+    "Surunkali kasalliklari yo'q, ammo ayrim funksional buzilishlari bor bolalar"
+   ],
+   "x": "«og'ir surunkali kasalliklari bo'lgan, klinik remissiyalari kam, tez-tez zo'rayadigan»"
+  },
+  {
+   "q": "Gigiyenik nuqtai nazardan qaysi guruhni ajratish prinsipial ahamiyatga ega?",
+   "c": "Ikkinchi guruhni",
+   "w": [
+    "Birinchi guruhni",
+    "Uchinchi guruhni",
+    "Beshinchi guruhni"
+   ],
+   "x": "«Gigiyenik nuqtai nazardan ikkinchi guruhni ajratish prinsipial ahamiyatga ega»"
+  },
+  {
+   "q": "Funksional og'ishlar bolalarda ko'pincha qaysi yoshda paydo bo'ladi?",
+   "c": "1–3 yoshda",
+   "w": [
+    "4–7 yoshda",
+    "8–12 yoshda",
+    "13–16 yoshda"
+   ],
+   "x": "«Funksional og'ishlar bolalarda ko'pincha 1–3 yoshda paydo bo'ladi»"
+  },
+  {
+   "q": "Ko'krak yoshida funksional og'ishlarning eng yuqori darajasi qaysi tizimlarda?",
+   "c": "Qon va allergik belgilar",
+   "w": [
+    "Ovqat hazm qilish",
+    "Yurak-qon tomir tizimi va ko'rish a'zolari",
+    "Asab va nafas tizimlari"
+   ],
+   "x": "«ko'krak yoshida — qon va allergik belgilar»"
+  },
+  {
+   "q": "Maktab yoshida funksional og'ishlarning eng yuqori darajasi qaysi tizimlarda?",
+   "c": "Yurak-qon tomir tizimi va ko'rish a'zolari",
+   "w": [
+    "Qon va allergik belgilar",
+    "Ovqat hazm qilish",
+    "Asab, nafas va siydik ajratish tizimlari"
+   ],
+   "x": "«maktab yoshida — yurak-qon tomir tizimi va ko'rish a'zolari»"
+  },
+  {
+   "q": "Kasalliklar tarkibida doim birinchi o'rinda qaysi kasalliklar turadi?",
+   "c": "Nafas a'zolari kasalliklari",
+   "w": [
+    "Yurak-qon tomir kasalliklari",
+    "Siydik ajratish tizimi kasalliklari",
+    "Teri kasalliklari"
+   ],
+   "x": "«Kasalliklar tarkibida har doim nafas a'zolari kasalliklari (60–70 foiz) birinchi o'rinda turadi»"
+  },
+  {
+   "q": "Ikkinchi guruh bolalarining necha foizida surunkali patologiya shakllanadi?",
+   "c": "46,5 foizida",
+   "w": [
+    "20–40 foizida",
+    "30–50 foizida",
+    "12–30 foizida"
+   ],
+   "x": "«Ikkinchi guruh bolalarining 46,5 foizida surunkali patologiya shakllanadi»"
+  }
+ ],
+ "147": [
+  {
+   "q": "Jismoniy rivojlanish nimani aks ettiradi?",
+   "c": "Jarayon dinamikasini",
+   "w": [
+    "Holatning lahzali tavsifini",
+    "Tana vaznining lahzali o'lchamini",
+    "Kasallanish chastotasini"
+   ],
+   "x": "«atamasi holatning lahzali tavsifini emas, jarayon dinamikasini aks ettiradi»"
+  },
+  {
+   "q": "Asosiy somatometrik ko'rsatkichlar qaysilar?",
+   "c": "Tana uzunligi, vazni va ko'krak qafasi aylanasi",
+   "w": [
+    "O'pkaning hayotiy sig'imi va qo'l panjasining siqish kuchi",
+    "Qad-qomat, mushaklar holati va yog' to'planishi",
+    "Doimiy tishlar soni va jinsiy yetilish darajasi"
+   ],
+   "x": "«asosiy somatometrik ko'rsatkichlar — tana uzunligi va vazni hamda ko'krak qafasi aylanasi»"
+  },
+  {
+   "q": "Funksional (fiziometrik) ko'rsatkichlar qaysilar?",
+   "c": "O'pkaning hayotiy sig'imi va qo'l siqish kuchi",
+   "w": [
+    "Tana uzunligi va vazni hamda ko'krak aylanasi",
+    "Qad-qomat, mushaklar holati va yog' to'planishi",
+    "Terining elastikligi, jinsiy yetilish va tana shakli"
+   ],
+   "x": "«O'pkaning hayotiy sig'imi (O'HS) va qo'l panjasining siqish kuchi funksional, fiziometrik ko'rsatkichlardir»"
+  },
+  {
+   "q": "Somatoskopik ko'rsatkichlarga qaysilar kiradi?",
+   "c": "Qad-qomat, mushaklar holati, yog' to'planishi, jinsiy yetilish",
+   "w": [
+    "Tana uzunligi va vazni, ko'krak qafasi aylanasi va yillik o'sishi",
+    "O'pkaning hayotiy sig'imi va qo'l panjasining siqish kuchi bilan birga",
+    "Doimiy tishlar soni, tana proporsiyalari va biologik yosh"
+   ],
+   "x": "«Ko'krak qafasi, orqa va tovon shakli, qad-qomat, mushaklar holati, yog' to'planishi, terining elastikligi, jinsiy yetilish somatoskopik ko'rsatkichlarga kiradi»"
+  },
+  {
+   "q": "Morfofunksional holat uyg'un deb qachon hisoblanadi?",
+   "c": "Ko'rsatkichlar P25–P75 oralig'ida bo'lsa",
+   "w": [
+    "Ko'rsatkichlar M−2,1σ va undan past bo'lsa",
+    "Ko'rsatkichlar M+2,1σ va undan yuqori bo'lsa",
+    "Ko'rsatkichlar P25 dan past bo'lsa"
+   ],
+   "x": "«morfofunksional holat uyg'un deb hisoblanadi, agar ko'rsatkichlar P25–P75 oralig'ida bo'lsa»"
+  },
+  {
+   "q": "Qaysi holat keskin nouyg'un hisoblanadi?",
+   "c": "M−2,1σ va undan past ko'rsatkichlar",
+   "w": [
+    "P25–P75 oralig'idagi ko'rsatkichlar",
+    "M−1,1σ dan M−2,0σ gacha ko'rsatkichlar",
+    "M+1,1σ dan M+2,0σ gacha ko'rsatkichlar"
+   ],
+   "x": "«keskin nouyg'un holat M−2,1σ va undan past hamda M+2,1σ va undan yuqori ko'rsatkichlarda aniqlanadi»"
+  },
+  {
+   "q": "Ortiqcha tana vaznli bolalarda necha foiz hollarda sog'liq buzilishi uchraydi?",
+   "c": "90 foiz hollarda",
+   "w": [
+    "36 foiz hollarda",
+    "50 foiz hollarda",
+    "32 foiz hollarda"
+   ],
+   "x": "«ortiqcha tana vaznli bolalarda 90 foiz hollarda sog'liq buzilishi»"
+  },
+  {
+   "q": "Uchinchi xavf guruhiga qaysi bolalar kiradi?",
+   "c": "Jismoniy rivojlanishi keskin nouyg'un barcha bolalar",
+   "w": [
+    "Rivojlanish muddatlari buzilgan, ammo uyg'unligi saqlangan bolalar",
+    "Ortiqcha tana vazni tufayli nouyg'un bolalar",
+    "Tana vazni yetishmasligi tufayli nouyg'un bolalar"
+   ],
+   "x": "«Uchinchi xavf guruhiga jismoniy rivojlanishi keskin nouyg'un barcha bolalar kiradi»"
+  },
+  {
+   "q": "Zamonaviy qizlarda hayz ko'rishning boshlanishi qaysi yoshda?",
+   "c": "13 yosh – 13 yosh 5 oy",
+   "w": [
+    "12 yosh 6 oy – 12 yosh 11 oy",
+    "15 yosh – 16 yosh",
+    "10 yosh – 12 yosh"
+   ],
+   "x": "«hozir 13 yosh – 13 yosh 5 oy»"
+  },
+  {
+   "q": "Moskvalik maktab o'quvchilarida qo'l panjasi siqish kuchi taxminan qancha kamaygan?",
+   "c": "18–20 foizga kamaygan",
+   "w": [
+    "15 foizga kamaygan",
+    "3 foizga kamaygan",
+    "32 foizga kamaygan"
+   ],
+   "x": "«qo'l panjasi siqish kuchi taxminan 18–20 foizga, O'HS 15 foizga kamaygan»"
+  }
+ ]
+}
