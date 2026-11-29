@@ -1,0 +1,308 @@
+{
+ "136": [
+  {
+   "q": "Stomatologiya muassasasining yerto'la qismida qaysi xonalar joylashtirilishi mumkin?",
+   "c": "Sanitariya-maishiy xonalar, ventilyatsiya kameralari, kompressor qurilmalari",
+   "w": [
+    "Davolash xonalari, rentgen xonasi, operatsiya xonasi va laboratoriyalar",
+    "Tish-texnika laboratoriyasi, amalgama xonasi va davolash xonalari",
+    "Rentgen xonasi, amalgama xonasi, tish-texnika laboratoriyasi va operatsiya xonasi"
+   ],
+   "x": "«Muassasaning yerto'la qismida faqat sanitariya-maishiy xonalar (garderob, dushxona, omborxona), ventilyatsiya kameralari va kompressor qurilmalari joylashtirilishi mumkin»"
+  },
+  {
+   "q": "Davolash xonalari derazalariga qanday himoya vositalari o'rnatilishi kerak?",
+   "c": "Soyabon, plyonka, jalyuzi",
+   "w": [
+    "Linoleum, relin, keramik plitka",
+    "Ventilyatsiya, konditsionerlar, fortochkalar",
+    "Germetik kapsulalar, simob o'tkazmaydigan hoshiyalar"
+   ],
+   "x": "«derazalarga quyoshdan himoyalovchi vositalar (soyabon, plyonka, jalyuzi) o'rnatilishi kerak»"
+  },
+  {
+   "q": "Amalgama bilan ishlash stollari qanday materialdan bo'lishi kerak?",
+   "c": "Simob o'tkazmaydigan materialdan va chetlarida hoshiyali",
+   "w": [
+    "Elektr tokini o'tkazmaydigan materialdan va chetlarida ochiq tortmali",
+    "Ochiq tortmalar bilan jihozlangan neytral och rangli materialdan",
+    "Linoleum yoki kafel bilan qoplangan va ostida tortmali"
+   ],
+   "x": "«amalgama bilan ishlash stollari simob o'tkazmaydigan materialdan va chetlarida hoshiyali»"
+  },
+  {
+   "q": "Simobli amalgama qo'llaniladigan xonalarda qanday amalgama ishlatilishi shart?",
+   "c": "Germetik yopiq kapsulalarda chiqariladigan",
+   "w": [
+    "Ochiq idishlarda chiqariladigan",
+    "Ochiq tortmalarda saqlanadigan",
+    "Poldagi qoplamada tayyorlanadigan"
+   ],
+   "x": "«faqat germetik yopiq kapsulalarda chiqariladigan amalgama ishlatilishi shart»"
+  },
+  {
+   "q": "Stomatologiya xonasidagi rentgen apparatining haftalik ish yuklamasi qancha bo'lishi mumkin?",
+   "c": "Haftalik yuklama 40 mA·min gacha",
+   "w": [
+    "Haftalik yuklama 10 mA·min gacha",
+    "Haftalik yuklama 1,0 mA·min gacha",
+    "Haftalik yuklama 400 mA·min gacha"
+   ],
+   "x": "«haftalik ish yuklamasi 40 mA·min gacha bo'lgan»"
+  },
+  {
+   "q": "Muassasa xonasiga qaysi rentgen apparatini joylashtirishga yo'l qo'yilmaydi?",
+   "c": "Ortopantomograf",
+   "w": [
+    "Maqsadli tasvirlar uchun rentgen apparati",
+    "Raqamli tasvir qabul qiluvchi qurilma",
+    "Fotolaboratoriya ishlovi talab qilinmaydigan apparat"
+   ],
+   "x": "«ortopantomografni muassasa xonasiga joylashtirishga yo'l qo'yilmaydi»"
+  },
+  {
+   "q": "Rentgen apparati o'rnatilganda nurlanish dozasi quvvati qanchadan oshmasligi kerak?",
+   "c": "Doza quvvati 1,0 mkZv/soat dan oshmasligi",
+   "w": [
+    "Doza quvvati 10 mkZv/soat dan oshmasligi",
+    "Doza quvvati 40 mkZv/soat dan oshmasligi",
+    "Doza quvvati 3 mkZv/soat dan oshmasligi"
+   ],
+   "x": "«rentgen nurlanish dozasi quvvati 1,0 mkZv/soat dan oshmasligi kerak»"
+  },
+  {
+   "q": "Konditsionerlar havo tozalash filtrlari qancha muddatda almashtiriladi?",
+   "c": "Filtrlar har 6 oyda almashtiriladi",
+   "w": [
+    "Filtrlar har 2 oyda almashtiriladi",
+    "Filtrlar har 12 oyda almashtiriladi",
+    "Filtrlar har 3 oyda almashtiriladi"
+   ],
+   "x": "«konditsionerlar havo tozalash filtrlari har 6 oyda almashtiriladi»"
+  },
+  {
+   "q": "Nechta stomatologik kreslosi bor muassasalarda tabiiy shamollatishga yo'l qo'yiladi?",
+   "c": "3 tadan ko'p bo'lmagan stomatologik kreslosi bor",
+   "w": [
+    "6 tadan ko'p bo'lmagan stomatologik kreslosi bor",
+    "10 tadan ko'p bo'lmagan stomatologik kreslosi bor",
+    "40 tadan ko'p bo'lmagan stomatologik kreslosi bor"
+   ],
+   "x": "«3 tadan ko'p bo'lmagan stomatologik kreslosi bor muassasalarda tabiiy shamollatishga yo'l qo'yiladi»"
+  },
+  {
+   "q": "Sterilizatsiya qutilarida sterillangan buyumlar ochilgandan keyin necha soatdan ortiq ishlatilmaydi?",
+   "c": "Ochilgandan keyin 6 soatdan ortiq",
+   "w": [
+    "Ochilgandan keyin 2 soatdan ortiq",
+    "Ochilgandan keyin 12 soatdan ortiq",
+    "Ochilgandan keyin 40 soatdan ortiq"
+   ],
+   "x": "«ochilgandan keyin 6 soatdan ortiq ishlatilmaydi»"
+  }
+ ],
+ "137": [
+  {
+   "q": "Loyihalashda xonalar maydonlarining normadan necha foizgacha chetga chiqishiga yo'l qo'yiladi?",
+   "c": "Normadan 15 foizgacha chetga chiqish",
+   "w": [
+    "Normadan 5 foizgacha chetga chiqish",
+    "Normadan 30 foizgacha chetga chiqish",
+    "Normadan 50 foizgacha chetga chiqish"
+   ],
+   "x": "«xonalar maydonlarining belgilangan normalardan 15 foizgacha chetga chiqishiga yo'l qo'yiladi»"
+  },
+  {
+   "q": "Bolalar shifoxonalari va bo'limlari binoning qaysi qavatidan yuqori bo'lmagan qismida joylashtiriladi?",
+   "c": "Beshinchi qavatdan yuqori bo'lmagan qismida",
+   "w": [
+    "Ikkinchi qavatdan yuqori bo'lmagan qismida",
+    "Uchinchi qavatdan yuqori bo'lmagan qismida",
+    "Yerto'la qavatdan yuqori bo'lmagan qismida"
+   ],
+   "x": "«Bolalar shifoxonalari va bo'limlari binoning beshinchi qavatidan yuqori bo'lmagan qismida»"
+  },
+  {
+   "q": "7 yoshgacha bolalar palatalari qaysi qavatlarda joylashtiriladi?",
+   "c": "Ikkinchi qavatdan yuqori bo'lmagan qavatlarda",
+   "w": [
+    "Beshinchi qavatdan yuqori bo'lmagan qavatlarda",
+    "Uchinchi qavatdan yuqori bo'lmagan qavatlarda",
+    "Yerto'la va yarim yerto'la qavatlarda"
+   ],
+   "x": "«7 yoshgacha bolalar palatalari va bolalar ruhiy kasalliklari bo'limlari ikkinchi qavatdan yuqori bo'lmagan qavatlarda joylashtiriladi»"
+  },
+  {
+   "q": "Poliklinikada vestibyul-garderob maydoni har bir tashrif buyuruvchi uchun qancha?",
+   "c": "Har bir tashrif buyuruvchi uchun 0,38 m²",
+   "w": [
+    "Har bir tashrif buyuruvchi uchun 0,2 m²",
+    "Har bir tashrif buyuruvchi uchun 8 m²",
+    "Har bir tashrif buyuruvchi uchun 12 m²"
+   ],
+   "x": "«vestibyul-garderob har bir tashrif buyuruvchi uchun 0,38 m²»"
+  },
+  {
+   "q": "Umumiy yo'nalishdagi jarrohlik zali maydoni qancha?",
+   "c": "Umumiy yo'nalishdagi jarrohlik zali 36 m²",
+   "w": [
+    "Umumiy yo'nalishdagi jarrohlik zali 42 m²",
+    "Umumiy yo'nalishdagi jarrohlik zali 48 m²",
+    "Umumiy yo'nalishdagi jarrohlik zali 24 m²"
+   ],
+   "x": "«jarrohlik zali umumiy yo'nalishda 36 m²»"
+  },
+  {
+   "q": "Yurak va qon-tomir neyroxirurgik operatsiyalar zali maydoni qancha?",
+   "c": "Yurak va qon-tomir operatsiyalari zali 42 m²",
+   "w": [
+    "Yurak va qon-tomir operatsiyalari zali 36 m²",
+    "Yurak va qon-tomir operatsiyalari zali 48 m²",
+    "Yurak va qon-tomir operatsiyalari zali 24 m²"
+   ],
+   "x": "«yurak va qon-tomir neyroxirurgik operatsiyalar uchun 42 m²»"
+  },
+  {
+   "q": "Flyuorografiya xonasi maydoni kamida qancha bo'lishi kerak?",
+   "c": "Kamida 20 m²",
+   "w": [
+    "Kamida 14 m²",
+    "Kamida 30 m²",
+    "Kamida 6 m²"
+   ],
+   "x": "«flyuorografiya xonasi kamida 20 m²»"
+  },
+  {
+   "q": "Maishiy chiqindi maydoni palata va davolash-tashxis binolaridan kamida qancha masofada bo'ladi?",
+   "c": "Kamida 25 m",
+   "w": [
+    "Kamida 30 m",
+    "Kamida 15 m",
+    "Kamida 50 m"
+   ],
+   "x": "«maishiy chiqindi maydoni palata va davolash-tashxis binolaridan kamida 25 m uzoqlikda bo'ladi»"
+  },
+  {
+   "q": "Palatalar derazalari ostida nimalar joylashtirilmaydi?",
+   "c": "Travmatologik punktlar, qabul-diagnostika bo'limlari, avtotransport kirish yo'li",
+   "w": [
+    "Bog'-park, xo'jalik hududi va muhandislik inshootlari, davolash korpuslari",
+    "Davolash korpuslari, patologoanatomiya, bog'-park va xo'jalik hududi",
+    "Palata binolari, bog'-park va muhandislik inshootlari, xo'jalik hududi"
+   ],
+   "x": "«Palatalar derazalari ostida travmatologik punktlar, qabul-diagnostika bo'limlari, avtotransport kirish yo'li»"
+  },
+  {
+   "q": "Xonalar maydonining necha foizdan ortiq kamayishi loyihani qayta ishlashga qaytarishga sabab bo'ladi?",
+   "c": "Maydonning 15 foizdan ortiq kamayishi",
+   "w": [
+    "Maydonning 5 foizdan ortiq kamayishi",
+    "Maydonning 30 foizdan ortiq kamayishi",
+    "Maydonning 25 foizdan ortiq kamayishi"
+   ],
+   "x": "«xonalar maydonining 15 foizdan ortiq kamayishi»"
+  }
+ ],
+ "138": [
+  {
+   "q": "Yuqumli kasalliklar bo'limlarida o'rinlar boks, yarim boks va palatalarda qanday taqsimlanadi?",
+   "c": "20 foiz o'rin boksda, 40 foiz yarim boksda, 40 foiz palatada",
+   "w": [
+    "40 foiz o'rin boksda, 20 foiz yarim boksda, 40 foiz palatada",
+    "40 foiz o'rin boksda, 40 foiz yarim boksda, 20 foiz palatada",
+    "10 foiz o'rin boksda, 30 foiz yarim boksda, 60 foiz palatada"
+   ],
+   "x": "«shifoxonalarda 20 foiz o'rin boksda, 40 foiz yarim boksda, qolgan 40 foiz palatada»"
+  },
+  {
+   "q": "Boks yoki yarim bokslardagi o'rinlar soni nechtadan oshmaydi?",
+   "c": "O'rinlar soni 2 tadan oshmaydi",
+   "w": [
+    "O'rinlar soni 4 tadan oshmaydi",
+    "O'rinlar soni 6 tadan oshmaydi",
+    "O'rinlar soni 10 tadan oshmaydi"
+   ],
+   "x": "«boks yoki yarim bokslardagi o'rinlar soni 2 tadan oshmaydi»"
+  },
+  {
+   "q": "Qabul-ko'rik boksi maydoni qancha?",
+   "c": "Qabul-ko'rik boksi 16 m²",
+   "w": [
+    "Qabul-ko'rik boksi 12 m²",
+    "Qabul-ko'rik boksi 22 m²",
+    "Qabul-ko'rik boksi 24 m²"
+   ],
+   "x": "«Qabul-ko'rik boksi maydoni 16 m²»"
+  },
+  {
+   "q": "Boks 1 koykaga necha m² bo'lishi kerak?",
+   "c": "Boks 1 koykaga 17 m²",
+   "w": [
+    "Boks 1 koykaga 24 m²",
+    "Boks 1 koykaga 15 m²",
+    "Boks 1 koykaga 20 m²"
+   ],
+   "x": "«boks — 1 koykaga 17 m², 2 koykaga 24 m²»"
+  },
+  {
+   "q": "Yarim boks 2 koykaga necha m² bo'lishi kerak?",
+   "c": "Yarim boks 2 koykaga 20 m²",
+   "w": [
+    "Yarim boks 2 koykaga 17 m²",
+    "Yarim boks 2 koykaga 24 m²",
+    "Yarim boks 2 koykaga 15 m²"
+   ],
+   "x": "«yarim boks — 1 koykaga 15 m², 2 koykaga 20 m²»"
+  },
+  {
+   "q": "Yarim boksda palata va koridor o'rtasida nima ko'zda tutiladi?",
+   "c": "Shlyuz ko'zda tutiladi",
+   "w": [
+    "Tambur ko'zda tutiladi",
+    "Dush ko'zda tutiladi",
+    "Hojatxona ko'zda tutiladi"
+   ],
+   "x": "«yarim boksda palata va koridor o'rtasida shlyuz, boksda tashqariga chiqishga ega tambur ko'zda tutiladi»"
+  },
+  {
+   "q": "Boksirovkalangan palatalarda qaysi bemorlarni joylashtirib bo'lmaydi?",
+   "c": "Havo-tomchi infeksiyali bemorlarni",
+   "w": [
+    "Bolalarni va o'rinlar soni 2 tadan oshmaydigan bemorlarni",
+    "Dezinfeksiya kamerasiga yuboriladigan bemorlarni",
+    "Boks va yarim boksdagi bemorlarni"
+   ],
+   "x": "«havo-tomchi infeksiyali bemorlarni joylashtirib bo'lmaydi»"
+  },
+  {
+   "q": "Yuqumli kasalliklar korpusi boshqa korpuslardan nima bilan ajratiladi?",
+   "c": "Yashil maydon",
+   "w": [
+    "Beton maydon",
+    "Xandaq",
+    "Yopiq maydoncha"
+   ],
+   "x": "«Yuqumli kasalliklar korpusi boshqa korpuslardan yashil maydon bilan ajratiladi»"
+  },
+  {
+   "q": "Sil va yuqumli kasalliklar bemorlari palatalari derazalari qaysi tomonga yo'naltiriladi?",
+   "c": "Janub, janubi-sharq",
+   "w": [
+    "Shimol, shimoli-g'arb",
+    "G'arb, janubi-g'arb",
+    "Shimol, shimoli-sharq"
+   ],
+   "x": "«sil va yuqumli kasalliklar bemorlari palatalari — janub, janubi-sharq»"
+  },
+  {
+   "q": "Oqova suvlar shahar kanalizatsiyasiga tushirilishidan oldin qoldiq xlor me'yori qancha?",
+   "c": "Qoldiq xlor me'yori 3 mg/l",
+   "w": [
+    "Qoldiq xlor me'yori 0,5 mg/l",
+    "Qoldiq xlor me'yori 15 mg/l",
+    "Qoldiq xlor me'yori 30 mg/l"
+   ],
+   "x": "«xlorlash orqali zararsizlantiriladi (qoldiq xlor me'yori 3 mg/l)»"
+  }
+ ]
+}
