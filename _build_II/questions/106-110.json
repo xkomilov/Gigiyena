@@ -1,0 +1,512 @@
+{
+  "106": [
+    {
+      "q": "Suxarining ho'llanish vaqti nimani bildiradi?",
+      "c": "Non suvni yengil chaynash mumkin bo'lguncha shimishini",
+      "w": [
+        "Non suvni xamirga o'xshaguncha shimishini",
+        "Suxari mog'orlamasdan saqlanish muddatini",
+        "Non kislotaliligining suvga o'tish darajasini"
+      ],
+      "x": "«Ho'llanishni aniqlash uchun suxari bo'lagi xona haroratidagi (15–20 °C) suvga solinib, vaqt belgilanadi: shu vaqt ichida non suvni shu darajada shimishi kerakki, uni yengil chaynash mumkin bo'lsin, ammo xamirga o'xshab qolmasin»"
+    },
+    {
+      "q": "Qolipga solingan non (buxanka) uchun ho'llanish vaqti necha daqiqa?",
+      "c": "5 daqiqa",
+      "w": [
+        "8 daqiqa",
+        "10 daqiqa",
+        "15 daqiqa"
+      ],
+      "x": "«Qolipga solingan non (buxanka) uchun bu vaqt 5 daqiqa, pechda pishirilgan non uchun 8 daqiqa»"
+    },
+    {
+      "q": "Idishdagi un poldan va devordan qanday masofada joylashtiriladi?",
+      "c": "Poldan 15 sm, devordan 50 sm masofada",
+      "w": [
+        "Devordan 15 sm, poldan 50 sm masofada",
+        "Peshtaxtalar orasi 75 sm masofada",
+        "Idishsiz un devordan 50 sm, poldan 75 sm masofada"
+      ],
+      "x": "«idishdagi un poldan 15 sm va devordan 50 sm masofada joylashgan peshtaxtalarda turadi, peshtaxtalar orasi kamida 75 sm bo'lishi kerak»"
+    },
+    {
+      "q": "Qotgan non (suxari) tashqi ko'rinishi qanday bo'lishi kerak?",
+      "c": "Turdagi non uchun xos, mog'orlamagan va kuymagan",
+      "w": [
+        "Achchiq, begona hidli va mog'orlagan bo'lishi",
+        "Zararkunandalar bo'lishi, ho'llanishi 15 daqiqa",
+        "Ta'mi va hidi o'zgargan, qolipli bo'lishi"
+      ],
+      "x": "«Qotgan non (suxari) uchun sifat ko'rsatkichlari quyidagicha: tashqi ko'rinishi shu turdagi non uchun xos bo'lib, mog'orlamagan va kuymagan bo'lishi; ta'mi va hidi yoqimli, begona ta'm va hidsiz, achchiq bo'lmasligi; non zararkunandalari bo'lmasligi; ho'llanishi 5–8 daqiqa»"
+    },
+    {
+      "q": "Hidi va ta'mi o'zgargan, ifloslangan non uchun nima taqiqlanadi?",
+      "c": "Qayta ishlash uchun qaytarish taqiqlanadi",
+      "w": [
+        "Chorva mollari uchun yemga yuboriladi",
+        "Ekspeditsiya xonasiga darhol yuboriladi",
+        "Muddati o'tgan non savdoda saqlanadi"
+      ],
+      "x": "«Hidi va ta'mi o'zgargan, ifloslangan, begona qo'shimchali, zararkunandalar bilan zararlangan, qolipdan zararlangan non va qandolat mahsulotlarini qayta ishlash uchun qaytarish taqiqlanadi»"
+    },
+    {
+      "q": "Pechdan chiqarilgan non darhol qayerga joylashtiriladi?",
+      "c": "Maxsus lotoklarga joylashtiriladi",
+      "w": [
+        "Savdo korxonalariga darhol yetkaziladi",
+        "Qandolat mahsulotlari bilan birga",
+        "Ekspeditsiya xonasida 24 soat saqlanadi"
+      ],
+      "x": "«Pechdan chiqarilgan non darhol maxsus lotoklarga joylashtirilib, ekspeditsiya xonasiga yuboriladi»"
+    },
+    {
+      "q": "Og'irligi 200 g va undan kam bo'lgan donali mahsulotlar savdo korxonalariga necha soatgacha yetkazilishi kerak?",
+      "c": "16 soatgacha",
+      "w": [
+        "24 soatgacha",
+        "36 soatgacha",
+        "12 soatgacha"
+      ],
+      "x": "«16 soatgacha — og'irligi 200 g va undan kam bo'lgan donali mahsulotlar (shu jumladan bulochkalar)»"
+    },
+    {
+      "q": "Distribyutorlar non va qandolat mahsulotlarini qancha vaqt saqlashi mumkin?",
+      "c": "24 soatdan ko'p bo'lmagan vaqt",
+      "w": [
+        "16 soatdan ko'p bo'lmagan vaqt",
+        "36 soatdan ko'p bo'lmagan vaqt",
+        "Atmosfera yog'inlarigacha bo'lgan vaqt"
+      ],
+      "x": "«Non va qandolat mahsulotlarini olib-sotish bilan shug'ullanuvchi shaxslar (distribyutorlar) mahsulotni faqat unga mos saqlash shartlarini ta'minlash imkoni bo'lganda 24 soatdan ko'p bo'lmagan vaqt saqlashi mumkin»"
+    },
+    {
+      "q": "Kremli qandolat mahsulotlari ishlab chiqarilgandan keyin va sotishdan oldin qanday haroratgacha sovitiladi?",
+      "c": "Ishlab chiqarilgandan keyin va sotishdan oldin +4 °C gacha",
+      "w": [
+        "Ishlab chiqarilgandan keyin va sotishdan oldin +10 °C gacha",
+        "Sotishdan keyin, ishlab chiqarish paytida +4 °C gacha",
+        "Ishlab chiqarishda +15 °C gacha"
+      ],
+      "x": "«Kremli qandolat mahsulotlari ishlab chiqarilgandan keyin va sotishdan oldin +4 °C gacha sovitiladi»"
+    },
+    {
+      "q": "Issiq mavsumda ochiladigan deraza va darchalar nima bilan himoyalanadi?",
+      "c": "To'rlar bilan himoyalanadi",
+      "w": [
+        "Kimyoviy vositalar bilan himoyalanadi",
+        "Profilaktik dezinfeksiya bilan himoyalanadi",
+        "Deratizatsiya vositalari qo'llanadi"
+      ],
+      "x": "«issiq mavsumda ochiladigan deraza va darchalar to'rlar bilan himoyalanadi»"
+    }
+  ],
+  "107": [
+    {
+      "q": "Issiq taomlar qanday haroratda tarqatiladi?",
+      "c": "+60...+65 °C da tarqatiladi",
+      "w": [
+        "+15 °C da tarqatiladi",
+        "+2...+6 °C da tarqatiladi",
+        "+40...+45 °C da tarqatiladi"
+      ],
+      "x": "«Issiq taomlar (sho'rva, sous, issiq ichimlik, asosiy taom va garnir) +60...+65 °C da tarqatiladi»"
+    },
+    {
+      "q": "Sut mahsulotlari qanday haroratda beriladi?",
+      "c": "+15 ± 2 °C da beriladi",
+      "w": [
+        "+60...+65 °C da beriladi",
+        "+2...+6 °C da beriladi",
+        "+2...+6 °C da saqlanadi"
+      ],
+      "x": "«sut mahsulotlari +15 ± 2 °C da beriladi»"
+    },
+    {
+      "q": "Bolalar muassasasida kunlik sinama necha soat davomida saqlanadi?",
+      "c": "24 soat davomida saqlanadi",
+      "w": [
+        "48 soat davomida saqlanadi",
+        "12 soat davomida saqlanadi",
+        "72 soat davomida saqlanadi"
+      ],
+      "x": "«Sinamalar steril yoki qaynatilgan shisha idishlarga, qopqoqli idishlarga olinib, bolalar muassasasida 24 soat, umumiy ovqatlanish korxonalarida kamida 48 soat davomida +2...+6 °C da saqlanadi»"
+    },
+    {
+      "q": "Idishlarning yog'sizlanganligi qanday tekshiriladi?",
+      "c": "Idish filtr qog'ozi bilan artilib, reaktiv tomiziladi",
+      "w": [
+        "Idish suv bilan yuvilib, quritiladi",
+        "Idish xlorli ohak bilan dezinfeksiya qilinadi",
+        "Idish kaliy yodid bilan artilib, ko'k rang kuzatiladi"
+      ],
+      "x": "«idish filtr qog'ozi bilan artilib»"
+    },
+    {
+      "q": "Xlorli ohak bilan dezinfeksiya sifati qanday tekshiriladi?",
+      "c": "Kaliy yodid va kraxmal aralashmasiga ho'llangan tampon bilan tekshiriladi",
+      "w": [
+        "Filtr qog'ozi va 1 foizli vodorod peroksid bilan tekshiriladi",
+        "Qaynatilgan shisha idishga solinib, +2...+6 °C da tekshiriladi",
+        "Kunlik sinama olib, 24 soat davomida tekshiriladi"
+      ],
+      "x": "«inventarlarning xlorli ohak bilan dezinfeksiyasi sifati haftasiga bir marta kaliy yodid va kraxmal aralashmasiga ho'llangan tampon bilan tekshiriladi»"
+    },
+    {
+      "q": "Umumiy ovqatlanish korxonalariga qanday go'sht qabul qilinmaydi?",
+      "c": "Veterinariya-sanitariya ekspertizasi xulosasi bo'lmagan go'sht",
+      "w": [
+        "Tozalangan va ichki a'zolari olingan parranda go'shti",
+        "Veterinariya-sanitariya ekspertizasi xulosasi mavjud go'sht",
+        "Sifatli, yaroqlilik muddati o'tmagan mahsulotlar"
+      ],
+      "x": "«veterinariya-sanitariya ekspertizasi xulosasi bo'lmagan go'sht, subproduktlar va tuxum mahsulotlari, tozalanmagan va ichki a'zolari olinmagan parranda go'shti qabul qilinmaydi»"
+    },
+    {
+      "q": "Tayyor taom qachon tarqatishga ruxsat etiladi?",
+      "c": "Tibbiyot xodimi jurnalida yozuv qayd etgandan keyin",
+      "w": [
+        "Taom sifatli tayyorlanganda, darhol tarqatiladi",
+        "Sinamalar olinib, 24 soat saqlangandan keyin",
+        "Mahsulot og'irligi normadan oshganda"
+      ],
+      "x": "«tibbiyot xodimi taomlar sifatini nazorat qilish jurnalida tarqatilishiga ruxsat etilganligi haqida yozuv qayd etgandan keyin tarqatiladi»"
+    },
+    {
+      "q": "Go'sht to'liq pishganligi qanday aniqlanadi?",
+      "c": "Filtr qog'ozi ko'kimtir rangga bo'yalmasa",
+      "w": [
+        "Filtr qog'ozi sariq rangga bo'yalsa",
+        "Kesma filtr qog'ozi sariq rangga bo'yalsa",
+        "Go'shtdan bo'lak kesib, filtr qog'ozi ustida"
+      ],
+      "x": "«go'shtdan (baliq, parranda) bo'lak kesib olinib, kesma 1 foizli vodorod peroksid eritmasi bilan ho'llangan filtr qog'oziga qo'yiladi: termik ishlov yetarli bo'lmasa, qog'oz ko'kimtir rangga bo'yaladi»"
+    },
+    {
+      "q": "Tayyor oziq-ovqat mahsulotlari qayerda joylashtirilmaydi?",
+      "c": "Xomashyo va yarim tayyor mahsulotlar ustida",
+      "w": [
+        "Tozalangan idishlar va inventarlar ustida",
+        "Qadoqlangan sut mahsulotlari ustida",
+        "Laboratoriya tahlili namunalari ustida"
+      ],
+      "x": "«Tayyor oziq-ovqat mahsulotlari xomashyo va yarim tayyor mahsulotlarning ustida joylashtirilmaydi»"
+    },
+    {
+      "q": "Qaysi holatda laboratoriya tahlili o'tkaziladi?",
+      "c": "Ovqatdan zaharlanishga shubha tug'ilganda",
+      "w": [
+        "Tayyor taom tarqatilgandan keyin",
+        "Kunlik sinama har kuni olinganda",
+        "Idishlar yuvilgandan keyin har haftada"
+      ],
+      "x": "«Tahlil ovqatdan zaharlanishga shubha tug'ilganda, ovqatda xos bo'lmagan begona ta'm yoki hid aniqlanganda»"
+    }
+  ],
+  "108": [
+    {
+      "q": "Shovqin nima?",
+      "c": "Turli chastotali, jadallikdagi tovushlarning tartibsiz majmuasi",
+      "w": [
+        "Tebranma harakatda bo'lgan har qanday jism shovqin manbai",
+        "Inson qulog'i 16 dan 20 000 Gts gacha qabul qiladigan tebranish",
+        "Eshitish bo'sag'asidan og'riq bo'sag'asigacha 140 dB"
+      ],
+      "x": "«turli chastotali, jadallikdagi va balandlikdagi tovushlarning tartibsiz majmuasi bo'lib, chastota (Gts) va jadallik kuchi bilan xarakterlanadi»"
+    },
+    {
+      "q": "Inson qulog'i qanday tebranishlarni tovush sifatida qabul qiladi?",
+      "c": "16 dan 20 000 Gts gacha",
+      "w": [
+        "20 dan 16 000 Gts gacha",
+        "100 dan 1000 Gts gacha",
+        "1000 dan 4000 Gts gacha"
+      ],
+      "x": "«Inson qulog'i bir soniyada 16 dan 20 000 Gts gacha bo'lgan tebranishlarni tovush sifatida qabul qiladi»"
+    },
+    {
+      "q": "Shovqin jadalligi qaysi birlikda ifodalanadi?",
+      "c": "Decibel (dB) birligida, logarifmik shkalada",
+      "w": [
+        "Gts birligida, chastota shkalasida",
+        "Bel birligida, lineyli shkalada",
+        "Pascal (Pa) birligida, og'riq bo'sag'asida"
+      ],
+      "x": "«Shovqin jadalligi decibel (dB) birligida ifodalanadigan logarifmik shkala bilan baholanadi»"
+    },
+    {
+      "q": "Shovqinni o'lchashda qayerda o'lchanadi?",
+      "c": "Doimiy ish joylarida, ish zonasining kamida 3 nuqtasida",
+      "w": [
+        "Savdo va saqlash xonalarida, ikki nuqtada",
+        "Mashinalar ichida, kamida 5 nuqtada",
+        "Mikrofon ishchining quloq balandligida, 1 nuqtada"
+      ],
+      "x": "«Shovqinni o'lchash doimiy ish joylarida (mashinalarni boshqarish organlari, pultlar oldida, kabinalar ichida) yoki mashinalarga xizmat ko'rsatish xonalarida, ish zonasining kamida 3 nuqtasida o'tkaziladi»"
+    },
+    {
+      "q": "Shovqin o'lchagich mikrofoni qanday joylashtiriladi?",
+      "c": "1,5 m balandlikda, mashinalardan 0,5–1 m masofada",
+      "w": [
+        "1 m balandlikda, mashinalardan 1,5 m masofada",
+        "Kabinalarda markazida, kishidan 2 m uzoqlikda",
+        "Mashinalar yonida, kishidan 1 m uzoqlikda"
+      ],
+      "x": "«Mikrofon 1,5 m balandlikda va mashinalardan 0,5–1 m masofada (kabinalarda ularning markazida), o'lchayotgan kishidan kamida 0,5 m uzoqlikda o'rnatiladi»"
+    },
+    {
+      "q": "Shovqinni spektr tarkibini aniqlash uchun qaysi asbob ishlatiladi?",
+      "c": "Shovqinga adaptatsiya",
+      "w": [
+        "Oddiy shovqin o'lchagich, faqat umumiy darajani",
+        "Osillograf, dozimetr va magnitofon, faqat yozish",
+        "Mikrofon va kompressor ishlatiladi"
+      ],
+      "x": "«Shovqinning ishchilar organizmiga ta'siri» ..."
+    },
+    {
+      "q": "Ishchilarning eshitish sezuvchanligi qaysi usul bilan o'lchanadi?",
+      "c": "Audiometr yordamida havo va suyak orqali",
+      "w": [
+        "Shovqin o'lchagich va osillograf yordamida",
+        "Dozimetr va statistik taqsimlanish analizatori",
+        "Kabinalarda o'lchash, ISHV-1 asbobida ishlash"
+      ],
+      "x": "«Shovqinli ish joylaridagi xodimlarda eshitish sezuvchanligi audiometr yordamida (havo va suyak orqali eshitish bo'sag'alari) o'lchanadi»"
+    },
+    {
+      "q": "Eshitish bo'sag'asi 15 dB dan oshmasa va 3 daqiqada tiklansa, nima bildiradi?",
+      "c": "Organizmning shovqinga adaptatsiyasini",
+      "w": [
+        "Eshitish analizatorining charchashini",
+        "Turg'un pasayishni, og'ir quloqlikni",
+        "Shovqinning ishchi organizmiga ta'siri"
+      ],
+      "x": "«bo'sag'aning 15 dB dan oshmasligi va shovqin to'xtagandan keyin 3 daqiqagacha tiklanishi adaptatsiyani»"
+    },
+    {
+      "q": "Shovqin ta'siridan himoya qilish uchun ishchilarga qanday shaxsiy vositalar beriladi?",
+      "c": "Shlemlar, quloqliklar va vkladishlar",
+      "w": [
+        "Audiometr, shumomer va ISHV-1 asbobi",
+        "Ish va dam olish tartibi, ko'riklar",
+        "Mikrofon, magnitofon va osillograf"
+      ],
+      "x": "«Ishchilarni eshitish a'zosi uchun shaxsiy himoya vositalari — shovqinga qarshi shlemlar, quloqliklar va vkladishlar bilan ta'minlash shovqin ta'sirini kamaytiradi»"
+    },
+    {
+      "q": "Inson qulog'i eng yaxshi qaysi chastotali tovushni eshitadi?",
+      "c": "1000 Gts chastotali tovushni",
+      "w": [
+        "500 Gts chastotali tovushni",
+        "4000 Gts chastotali tovushni",
+        "16 Gts chastotali tovushni"
+      ],
+      "x": "«Inson qulog'i 1000 Gts chastotali tovushni eng yaxshi eshitadi, shu sababli u standart ton hisoblanadi»"
+    }
+  ],
+  "109": [
+    {
+      "q": "Shovqin o'lchashda mikrofon ishchining qaysi balandligida ushlanadi?",
+      "c": "Ishchining quloq balandligida",
+      "w": [
+        "Pol va devorlardan 1,5 m balandlikda",
+        "Mashinalardan 0,5–1 m masofada",
+        "Jihozlarning 2/3 qismi yoqilgan holda"
+      ],
+      "x": "«Mikrofon ishchining quloq balandligida, pol va devorlardan 1 m uzoqlikda ushlanadi»"
+    },
+    {
+      "q": "Sexda shovqin o'lchanganda tarqatuvchi jihozlarning qancha qismi yoqilgan bo'lishi kerak?",
+      "c": "Kamida 2/3 qismi yoqilgan bo'lishi",
+      "w": [
+        "Kamida 1/3 qismi yoqilgan bo'lishi",
+        "Kamida yarmi yoqilgan bo'lishi",
+        "Jihozlarning 1/3 qismi yoqilgan bo'lishi"
+      ],
+      "x": "«Sexlarda o'lchash vaqtida shovqin tarqatuvchi jihozlarning kamida 2/3 qismi yoqilgan bo'lishi kerak»"
+    },
+    {
+      "q": "Shovqin natijalari qaysi varaqaga to'ldiriladi?",
+      "c": "Maxsus qayd varaqasiga, № 334/x",
+      "w": [
+        "Standart bayonnomaga, ikki nusxada",
+        "Sanitariya xulosasiga, ikki nusxada",
+        "SanQvaM bo'yicha xulosaga"
+      ],
+      "x": "«Ish joyida shovqinni o'lchashda natijalar maxsus qayd varaqasiga (№ 334/x) to'ldiriladi»"
+    },
+    {
+      "q": "O'lchash natijalari bayonnomada kim tomonidan imzolanadi?",
+      "c": "O'lchashni amalga oshirgan shaxs imzolaydi",
+      "w": [
+        "Natijalarni oktava polosalari bo'yicha yozadi",
+        "Bayonnomani shifokor yolg'iz imzolaydi",
+        "Natijalar oktava polosalari bo'yicha"
+      ],
+      "x": "«Natijalar standart bayonnomaga yoziladi, uni o'lchashni amalga oshirgan shaxs imzolaydi»"
+    },
+    {
+      "q": "Doimiy ish joylarida shovqinning umumiy va ekvivalent darajasi necha dBA dan oshmasligi lozim?",
+      "c": "80 dBA dan oshmasligi lozim",
+      "w": [
+        "50 dBA dan oshmasligi lozim",
+        "85 dBA dan oshmasligi lozim",
+        "90 dBA dan oshmasligi lozim"
+      ],
+      "x": "«Doimiy ish joylarida shovqinning umumiy va ekvivalent darajasi 80 dBA dan oshmasligi lozim»"
+    },
+    {
+      "q": "Mehnat og'irligi va keskinligi ortganda shovqinning me'yor darajasi qanchagacha pasayadi?",
+      "c": "50 dBA gacha",
+      "w": [
+        "80 dBA gacha",
+        "70 dBA gacha",
+        "60 dBA gacha"
+      ],
+      "x": "«shu sababli mehnat og'irligi va keskinligi ortgan sari shovqinning me'yor darajasi 50 dBA gacha pasayadi»"
+    },
+    {
+      "q": "Eshitish yo'qolishi nimaga bog'liq?",
+      "c": "Ekvivalent shovqin darajasi va ish stajiga",
+      "w": [
+        "Ekvivalent shovqin darajasi va ish vaqtiga",
+        "Shovqin chastotasi va ta'sir doimiyligi",
+        "Tovush chastotasi va kuchi"
+      ],
+      "x": "«Eshitish yo'qolishi ekvivalent shovqin darajasi va ish stajiga bog'liq»"
+    },
+    {
+      "q": "85 dBA da 10 yillik stajdan keyin eshitish yo'qolishi necha foiz bo'ladi?",
+      "c": "3 foiz",
+      "w": [
+        "10 foiz",
+        "17 foiz",
+        "29 foiz"
+      ],
+      "x": "«masalan, 85 dBA da 10 yillik stajdan keyin eshitish yo'qolishi 3 foiz, 90 dBA da 10 foiz, 100 dBA da 29 foiz, 110 dBA da 55 foizga yetadi»"
+    },
+    {
+      "q": "ISHV-1 asbobida shovqin kuchi qaysi birlikda o'lchanadi?",
+      "c": "Shovqin kuchi dBA da o'lchanadi",
+      "w": [
+        "Shovqin kuchi dB da o'lchanadi",
+        "Shovqin darajasi shkala bo'yicha o'lchanadi",
+        "Shovqin chastotasi sekin rejimda o'lchanadi"
+      ],
+      "x": "«ISHV-1 asbobida ishlashda shovqin kuchi dBA da o'lchanadi»"
+    },
+    {
+      "q": "Dalolatnoma necha nusxada tuziladi?",
+      "c": "Kamida ikki nusxada",
+      "w": [
+        "Kamida bir nusxada tuziladi",
+        "Kamida uch nusxada tuziladi",
+        "Obyekt rahbari tomonidan tuziladi"
+      ],
+      "x": "«Sanitariya-epidemiologik tekshiruv o'tkazilganligi haqidagi dalolatnoma kamida ikki nusxada tuziladi»"
+    }
+  ],
+  "110": [
+    {
+      "q": "Shovqinning yo'l qo'yiladigan darajasi nima?",
+      "c": "Odamni sezilarli bezovta qilmaydigan shovqin darajasi",
+      "w": [
+        "Odamni sezilarli bezovta qiladigan shovqin darajasi",
+        "Ishlab chiqarish uskunalari ishlagandagi shovqin",
+        "Shovqin manbai chiqaradigan tebranish darajasi"
+      ],
+      "x": "«Odamni sezilarli bezovta qilmaydigan, organizmning funksional tizimlarida va shovqinga sezgir a'zolarda jiddiy o'zgarishlarga olib kelmaydigan hamda sanitariya qoidalari va normalarida belgilanadigan shovqin darajasi shovqinning yo'l qo'yiladigan darajasi hisoblanadi»"
+    },
+    {
+      "q": "Shovqin ta'sirini oldini olish uchun ishlab chiqarishda eng samarali tadbir qaysi?",
+      "c": "Shovqinni manbaida kamaytirish",
+      "w": [
+        "Ish kuni va dam olishni tashkil etish",
+        "Shaxsiy himoya vositalarini berish",
+        "Tibbiy-profilaktik ko'riklar"
+      ],
+      "x": "«Shovqinga qarshi choralar orasida eng samaralisi manbada kamaytirish»"
+    },
+    {
+      "q": "Shovqinni kamaytirish uchun parchinlash o'rniga nima qo'llanadi?",
+      "c": "Payvandlash",
+      "w": [
+        "Presslash",
+        "Shtamplash",
+        "Tebranish yutuvchi materiallar"
+      ],
+      "x": "«parchinlashni payvandlash, shtamplashni presslash bilan almashtirish»"
+    },
+    {
+      "q": "Doimiy ish joylarida shovqinning umumiy va ekvivalent darajasi necha dBA dan oshmasligi kerak?",
+      "c": "80 dBA dan oshmasligi kerak",
+      "w": [
+        "50 dBA dan oshmasligi kerak",
+        "85 dBA dan oshmasligi kerak",
+        "90 dBA dan oshmasligi kerak"
+      ],
+      "x": "«Doimiy ish joylarida shovqinning umumiy va ekvivalent darajasi 80 dBA dan oshmasligi kerak»"
+    },
+    {
+      "q": "Tebranish necha daqiqalik ish kuni uchun me'yorlanadi?",
+      "c": "480 daqiqalik ish kuni",
+      "w": [
+        "240 daqiqalik ish kuni",
+        "360 daqiqalik ish kuni",
+        "600 daqiqalik ish kuni"
+      ],
+      "x": "«Tebranish 480 daqiqalik ish kuni uchun me'yorlanadi»"
+    },
+    {
+      "q": "Jihozlarga gigiyenik baho berishda tebranish va shovqin qaysi bosqichda tekshiriladi?",
+      "c": "Mashina va mexanizmlar loyihalash bosqichida",
+      "w": [
+        "Mashina va mexanizmlar ishlab chiqarilgandan keyin",
+        "Mashina va mexanizmlar ishlatilgandan keyin",
+        "Mashina va mexanizmlar ishlatilishidan oldin"
+      ],
+      "x": "«Jihozlarga gigiyenik baho berishda mashina va mexanizmlar loyihalash bosqichida tebranish va shovqin darajasining ruxsat etilgan ko'rsatkichlarga mosligi tekshiriladi»"
+    },
+    {
+      "q": "Vibroasboblar uchun qanday tashkiliy chora ko'riladi?",
+      "c": "Rezina qoplamlar bilan o'raladi",
+      "w": [
+        "Metall qoplamlar bilan o'rash",
+        "Vibroasboblar uchun ko'rik",
+        "Vibroasboblarni doimiy ishlatish"
+      ],
+      "x": "«Tashkiliy choralarga vibroasboblarni rezina qoplamlar bilan o'rash, tebranish ko'rsatkichlari ustidan nazorat, qo'shimcha omillarni kamaytirish kiradi»"
+    },
+    {
+      "q": "Ishchi xonada shovqin va tebranish necha nuqtada o'lchanadi?",
+      "c": "Kamida 3 nuqtada",
+      "w": [
+        "Kamida 2 nuqtada",
+        "Kamida 5 nuqtada",
+        "Ish joylarida 1 nuqtada"
+      ],
+      "x": "«Shifokor texnologik jarayonni o'rganish asosida ish joylaridagi qaysi nuqtalarda shovqin va tebranishni o'lchashni belgilaydi (ishchi xonada kamida 3 nuqtada)»"
+    },
+    {
+      "q": "Tebranish qanday chastota tarkibi bo'yicha baholanadi?",
+      "c": "Past, o'rta va yuqori chastotali",
+      "w": [
+        "Ta'sir davomiyligi va shovqin kuchi",
+        "Ta'sir davomiyligi va chastota tarkibi",
+        "Tebranish manbai va ishchi yoshi"
+      ],
+      "x": "«chastota tarkibi (past, o'rta, yuqori chastotali) va ta'sir yo'nalishi (vertikal, gorizontal) hisobga olinadi»"
+    },
+    {
+      "q": "Shovqin spektri bo'yicha qanday turlarga bo'linadi?",
+      "c": "Keng yo'lli yoki tonli",
+      "w": [
+        "Doimiy yoki impulsli",
+        "Tebranuvchi yoki uzilib turuvchi",
+        "Vertikal yoki gorizontal"
+      ],
+      "x": "«Shovqin spektri bo'yicha keng yo'lli yoki tonli, vaqt bo'yicha doimiy yoki doimiy bo'lmagan (tebranuvchi, uzilib turuvchi, impulsli) bo'lishi baholanadi»"
+    }
+  ]
+}
